@@ -390,5 +390,208 @@
    "RVV 1990 art. 52",
    "RVV 1990 art. 56"
   ]
+ },
+ {
+  "id": "nl_bw_01",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "module": "Autosnelweg en autoweg",
+  "order": 9,
+  "title": "Autosnelweg en autoweg",
+  "minutes": 10,
+  "summary": "Wie mag de autosnelweg en autoweg op, wat is daar verboden en hoe lees je de rijstrooksignalering boven de weg?",
+  "sections": [
+   {
+    "heading": "Toegang en verboden",
+    "body": "Een autosnelweg (bord G1) is alleen toegankelijk voor motorvoertuigen die minstens 60 km/h mogen en kunnen rijden; op een autoweg (G3) is dat 50 km/h (RVV 1990 art. 42). Keren, achteruitrijden en stilstaan op de rijbaan zijn er verboden. De vluchtstrook, vluchthaven en berm gebruik je alleen in noodgevallen (art. 43). Op een rijbaan met drie of meer rijstroken mogen vrachtauto's en combinaties langer dan 7 meter alleen de twee rechterstroken gebruiken, behalve om voor te sorteren.",
+    "bullets": [
+     "Autosnelweg: minimaal 60 km/h kunnen en mogen.",
+     "Autoweg: minimaal 50 km/h.",
+     "Niet keren, niet achteruit, niet stilstaan op de rijbaan."
+    ]
+   },
+   {
+    "heading": "Rijstrooksignalering",
+    "body": "Boven veel autosnelwegen hangen matrixborden (art. 73). Een groene pijl of een snelheid in een rode cirkel (A3) betekent dat je de rijstrook mag gebruiken; die snelheid is dan een echte maximumsnelheid. Een rood kruis betekent dat je de rijstrook niet meer mag gebruiken. Een witte schuine pijl is de voorwaarschuwing voor een rood kruis: ga op tijd naar de rijstrook waar de pijl naartoe wijst. Een spitsstrook gebruik je alleen als die met een pijl of snelheid is opengesteld.",
+    "bullets": [
+     "Rood kruis = rijstrook dicht.",
+     "Witte pijl = verlaat de strook in de richting van de pijl.",
+     "Snelheid in rode cirkel = wettelijke limiet."
+    ]
+   }
+  ],
+  "key_points": [
+   "Autosnelweg alleen voor voertuigen die ≥ 60 km/h kunnen en mogen (art. 42).",
+   "Autoweg: ≥ 50 km/h.",
+   "Keren, achteruitrijden en stilstaan op de rijbaan verboden (art. 43).",
+   "Rood kruis: rijstrook niet gebruiken (art. 73).",
+   "Vrachtauto's en combinaties > 7 m: alleen twee rechterstroken bij 3+ stroken."
+  ],
+  "exam_tips": [
+   "Snelheden op matrixborden zijn bindend, geen advies.",
+   "Vragen over bromfietsen of trekkers op de autosnelweg toetsen de 60 km/h-eis."
+  ],
+  "tags": [
+   "autosnelweg",
+   "autoweg",
+   "rijstrooksignalering"
+  ],
+  "sources": [
+   "RVV 1990 art. 42",
+   "RVV 1990 art. 43",
+   "RVV 1990 art. 73",
+   "RVV 1990 bijlage 1, borden G1-G4"
+  ]
+ },
+ {
+  "id": "nl_bw_02",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "module": "Erf",
+  "order": 10,
+  "title": "Erf en woonwijken",
+  "minutes": 7,
+  "summary": "Op een erf (bord G5) gelden eigen regels voor snelheid, parkeren en de positie van voetgangers.",
+  "sections": [
+   {
+    "heading": "Regels op een erf",
+    "body": "Een erf begint bij bord G5 en eindigt bij G6. Op een erf mogen voetgangers de hele breedte van de weg gebruiken en kunnen kinderen op straat spelen (RVV 1990 art. 44). Bestuurders rijden er niet harder dan 15 km/h (art. 45). Parkeren mag alleen op plaatsen die daarvoor zijn aangeduid, bijvoorbeeld met een P of parkeervakken (art. 46).",
+    "bullets": [
+     "Erf: maximaal 15 km/h.",
+     "Voetgangers mogen de volle breedte gebruiken.",
+     "Parkeren alleen op aangegeven plaatsen."
+    ]
+   },
+   {
+    "heading": "Rijden op een erf",
+    "body": "Omdat voetgangers en spelende kinderen overal op de weg kunnen zijn, rijd je extra langzaam en ben je klaar om te stoppen. Voetgangers hebben op een erf geen voorrang, maar zij mogen je wel hinderen: zij mogen er lopen waar ze willen, en jij past je snelheid aan. Kijk ook uit voor drempels, plantenbakken en geparkeerde auto's die het zicht beperken.",
+    "bullets": [
+     "Reken op kinderen achter geparkeerde auto's.",
+     "Remklaar rijden is de norm."
+    ]
+   }
+  ],
+  "key_points": [
+   "Erf: bord G5 begin, G6 einde.",
+   "Maximaal 15 km/h (art. 45).",
+   "Voetgangers mogen de volle breedte gebruiken (art. 44).",
+   "Parkeren alleen op aangeduide plaatsen (art. 46)."
+  ],
+  "exam_tips": [
+   "Het oude 'stapvoets' is vervangen door 15 km/h.",
+   "Parkeervragen op een erf: alleen in vakken of bij P."
+  ],
+  "tags": [
+   "erf",
+   "woonwijk",
+   "snelheid"
+  ],
+  "sources": [
+   "RVV 1990 art. 44",
+   "RVV 1990 art. 45",
+   "RVV 1990 art. 46",
+   "RVV 1990 bijlage 1, borden G5 en G6"
+  ]
+ },
+ {
+  "id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "module": "Rotondes, overwegen en tunnels",
+  "order": 11,
+  "title": "Rotondes, overwegen, bruggen en tunnels",
+  "minutes": 9,
+  "summary": "Bijzondere weggedeelten waar eigen regels en risico's gelden: rotondes, spoorwegovergangen, beweegbare bruggen en tunnels.",
+  "sections": [
+   {
+    "heading": "Rotondes en overwegen",
+    "body": "Een rotonde wordt aangekondigd met J9 en bij de rotonde staat D1 (verplichte rijrichting). Meestal staan bij het oprijden haaientanden of bord B6: dan heeft het verkeer op de rotonde voorrang. Staan die er niet, dan is de rotonde gelijkwaardig en gaat verkeer van rechts (dat de rotonde oprijdt) voor. Bij het verlaten van de rotonde geef je richting aan naar rechts. Bij een overweg betekent rood knipperlicht stoppen (art. 71). Op een overweg mag je nooit stilstaan (art. 23): rijd pas op als je er ook helemaal af kunt.",
+    "bullets": [
+     "Haaientanden bij de ingang: verkeer op de rotonde gaat voor.",
+     "Overweg: rood knipperlicht = stoppen."
+    ]
+   },
+   {
+    "heading": "Bruggen en tunnels",
+    "body": "Bij een beweegbare brug (J15) betekent rood licht of rood knipperlicht stoppen (art. 72). In een tunnel is stilstaan verboden, behalve bij file of nood (art. 23). Krijg je pech in een tunnel, rijd dan zo mogelijk de tunnel uit. Lukt dat niet: alarmlichten aan, zo dicht mogelijk tegen de tunnelwand, motor uit en sleutel in het contact, zodat hulpdiensten je auto kunnen verplaatsen. Bij brand loop je weg van de brand naar de nooduitgang. Keer of rijd nooit achteruit in een tunnel.",
+    "bullets": [
+     "Pech in tunnel: sleutel in het contact laten.",
+     "Brand: weg van de rook, naar de nooduitgang."
+    ]
+   }
+  ],
+  "key_points": [
+   "Haaientanden/B6 bij rotonde: verkeer op de rotonde heeft voorrang.",
+   "Rotonde zonder tekens: verkeer van rechts gaat voor.",
+   "Overweg: rood knipperlicht = stoppen (art. 71); nooit stilstaan op de overweg.",
+   "Brug: rood licht = stoppen (art. 72).",
+   "Tunnel: niet stilstaan; bij pech motor uit, sleutel erin."
+  ],
+  "exam_tips": [
+   "Rotondevragen: kijk of er haaientanden staan.",
+   "Tunnelvragen gaan vaak over de sleutel en de nooduitgang."
+  ],
+  "tags": [
+   "rotonde",
+   "overweg",
+   "tunnel",
+   "brug"
+  ],
+  "sources": [
+   "RVV 1990 art. 23",
+   "RVV 1990 art. 71",
+   "RVV 1990 art. 72",
+   "RVV 1990 art. 80",
+   "RVV 1990 bijlage 1, borden D1, J9-J15",
+   "Rijkswaterstaat: Pech, file, ongeval of brand in een tunnel"
+  ]
+ },
+ {
+  "id": "nl_bw_04",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "module": "Weggebruikers en manoeuvres",
+  "order": 12,
+  "title": "Kwetsbare weggebruikers, keren en slepen",
+  "minutes": 8,
+  "summary": "Hoe je omgaat met fietsers, kinderen en langzaam verkeer, en welke regels gelden bij keren, achteruitrijden en slepen.",
+  "sections": [
+   {
+    "heading": "Kwetsbare en langzame weggebruikers",
+    "body": "Fietsers, voetgangers en kinderen zijn bij een aanrijding het meest kwetsbaar. Haal fietsers in met ruime zijafstand en houd rekening met slingeren, zeker bij wind of bij kinderen. Bord J21 waarschuwt voor kinderen, bijvoorbeeld bij scholen. Landbouwtrekkers en andere langzame voertuigen rijden in de regel maximaal 25 km/h (RVV 1990 art. 22a); haal ze alleen in als je het hele inhaaltraject kunt overzien.",
+    "bullets": [
+     "Fietsers: ruime zijafstand.",
+     "J21: kinderen in de buurt.",
+     "Tractor: meestal maximaal 25 km/h."
+    ]
+   },
+   {
+    "heading": "Keren, achteruitrijden en slepen",
+    "body": "Keren en achteruitrijden zijn bijzondere manoeuvres: je laat al het andere verkeer voorgaan (art. 54). Bord F7 is een keerverbod en op een autosnelweg of autoweg is keren en achteruitrijden altijd verboden. Sleep je een ander motorvoertuig, dan mag de afstand tussen de achterkant van het trekkende voertuig en de voorkant van het gesleepte voertuig niet meer dan 5 meter zijn (art. 53).",
+    "bullets": [
+     "Keren/achteruit: iedereen gaat voor.",
+     "F7: keerverbod.",
+     "Slepen: maximaal 5 m tussenruimte."
+    ]
+   }
+  ],
+  "key_points": [
+   "Keren en achteruitrijden: overig verkeer gaat voor (art. 54).",
+   "F7 = keerverbod.",
+   "Slepen: maximaal 5 m tussen de voertuigen (art. 53).",
+   "Landbouwtrekkers: in de regel max. 25 km/h (art. 22a).",
+   "J21 waarschuwt voor kinderen."
+  ],
+  "exam_tips": [
+   "De 5-meterregel bij slepen komt vaak terug.",
+   "Bij gevaarherkenning: kinderen, fietsers en bussen zijn bronnen van onverwacht gedrag."
+  ],
+  "tags": [
+   "kwetsbare weggebruikers",
+   "keren",
+   "slepen"
+  ],
+  "sources": [
+   "RVV 1990 art. 22a",
+   "RVV 1990 art. 53",
+   "RVV 1990 art. 54",
+   "RVV 1990 bijlage 1, borden F7 en J21"
+  ]
  }
 ]

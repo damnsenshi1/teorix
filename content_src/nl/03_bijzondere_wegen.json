@@ -1,0 +1,1067 @@
+{
+ "lessons": [
+  {
+   "id": "nl_bw_01",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "module": "Autosnelweg en autoweg",
+   "order": 1,
+   "title": "Autosnelweg en autoweg",
+   "minutes": 10,
+   "summary": "Wie mag de autosnelweg en autoweg op, wat is daar verboden en hoe lees je de rijstrooksignalering boven de weg?",
+   "sections": [
+    {
+     "heading": "Toegang en verboden",
+     "body": "Een autosnelweg (bord G1) is alleen toegankelijk voor motorvoertuigen die minstens 60 km/h mogen en kunnen rijden; op een autoweg (G3) is dat 50 km/h (RVV 1990 art. 42). Keren, achteruitrijden en stilstaan op de rijbaan zijn er verboden. De vluchtstrook, vluchthaven en berm gebruik je alleen in noodgevallen (art. 43). Op een rijbaan met drie of meer rijstroken mogen vrachtauto's en combinaties langer dan 7 meter alleen de twee rechterstroken gebruiken, behalve om voor te sorteren.",
+     "bullets": [
+      "Autosnelweg: minimaal 60 km/h kunnen en mogen.",
+      "Autoweg: minimaal 50 km/h.",
+      "Niet keren, niet achteruit, niet stilstaan op de rijbaan."
+     ]
+    },
+    {
+     "heading": "Rijstrooksignalering",
+     "body": "Boven veel autosnelwegen hangen matrixborden (art. 73). Een groene pijl of een snelheid in een rode cirkel (A3) betekent dat je de rijstrook mag gebruiken; die snelheid is dan een echte maximumsnelheid. Een rood kruis betekent dat je de rijstrook niet meer mag gebruiken. Een witte schuine pijl is de voorwaarschuwing voor een rood kruis: ga op tijd naar de rijstrook waar de pijl naartoe wijst. Een spitsstrook gebruik je alleen als die met een pijl of snelheid is opengesteld.",
+     "bullets": [
+      "Rood kruis = rijstrook dicht.",
+      "Witte pijl = verlaat de strook in de richting van de pijl.",
+      "Snelheid in rode cirkel = wettelijke limiet."
+     ]
+    }
+   ],
+   "key_points": [
+    "Autosnelweg alleen voor voertuigen die ≥ 60 km/h kunnen en mogen (art. 42).",
+    "Autoweg: ≥ 50 km/h.",
+    "Keren, achteruitrijden en stilstaan op de rijbaan verboden (art. 43).",
+    "Rood kruis: rijstrook niet gebruiken (art. 73).",
+    "Vrachtauto's en combinaties > 7 m: alleen twee rechterstroken bij 3+ stroken."
+   ],
+   "exam_tips": [
+    "Snelheden op matrixborden zijn bindend, geen advies.",
+    "Vragen over bromfietsen of trekkers op de autosnelweg toetsen de 60 km/h-eis."
+   ],
+   "tags": [
+    "autosnelweg",
+    "autoweg",
+    "rijstrooksignalering"
+   ],
+   "sources": [
+    "RVV 1990 art. 42",
+    "RVV 1990 art. 43",
+    "RVV 1990 art. 73",
+    "RVV 1990 bijlage 1, borden G1-G4"
+   ]
+  },
+  {
+   "id": "nl_bw_02",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "module": "Erf",
+   "order": 2,
+   "title": "Erf en woonwijken",
+   "minutes": 7,
+   "summary": "Op een erf (bord G5) gelden eigen regels voor snelheid, parkeren en de positie van voetgangers.",
+   "sections": [
+    {
+     "heading": "Regels op een erf",
+     "body": "Een erf begint bij bord G5 en eindigt bij G6. Op een erf mogen voetgangers de hele breedte van de weg gebruiken en kunnen kinderen op straat spelen (RVV 1990 art. 44). Bestuurders rijden er niet harder dan 15 km/h (art. 45). Parkeren mag alleen op plaatsen die daarvoor zijn aangeduid, bijvoorbeeld met een P of parkeervakken (art. 46).",
+     "bullets": [
+      "Erf: maximaal 15 km/h.",
+      "Voetgangers mogen de volle breedte gebruiken.",
+      "Parkeren alleen op aangegeven plaatsen."
+     ]
+    },
+    {
+     "heading": "Rijden op een erf",
+     "body": "Omdat voetgangers en spelende kinderen overal op de weg kunnen zijn, rijd je extra langzaam en ben je klaar om te stoppen. Voetgangers hebben op een erf geen voorrang, maar zij mogen je wel hinderen: zij mogen er lopen waar ze willen, en jij past je snelheid aan. Kijk ook uit voor drempels, plantenbakken en geparkeerde auto's die het zicht beperken.",
+     "bullets": [
+      "Reken op kinderen achter geparkeerde auto's.",
+      "Remklaar rijden is de norm."
+     ]
+    }
+   ],
+   "key_points": [
+    "Erf: bord G5 begin, G6 einde.",
+    "Maximaal 15 km/h (art. 45).",
+    "Voetgangers mogen de volle breedte gebruiken (art. 44).",
+    "Parkeren alleen op aangeduide plaatsen (art. 46)."
+   ],
+   "exam_tips": [
+    "Het oude 'stapvoets' is vervangen door 15 km/h.",
+    "Parkeervragen op een erf: alleen in vakken of bij P."
+   ],
+   "tags": [
+    "erf",
+    "woonwijk",
+    "snelheid"
+   ],
+   "sources": [
+    "RVV 1990 art. 44",
+    "RVV 1990 art. 45",
+    "RVV 1990 art. 46",
+    "RVV 1990 bijlage 1, borden G5 en G6"
+   ]
+  },
+  {
+   "id": "nl_bw_03",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "module": "Rotondes, overwegen en tunnels",
+   "order": 3,
+   "title": "Rotondes, overwegen, bruggen en tunnels",
+   "minutes": 9,
+   "summary": "Bijzondere weggedeelten waar eigen regels en risico's gelden: rotondes, spoorwegovergangen, beweegbare bruggen en tunnels.",
+   "sections": [
+    {
+     "heading": "Rotondes en overwegen",
+     "body": "Een rotonde wordt aangekondigd met J9 en bij de rotonde staat D1 (verplichte rijrichting). Meestal staan bij het oprijden haaientanden of bord B6: dan heeft het verkeer op de rotonde voorrang. Staan die er niet, dan is de rotonde gelijkwaardig en gaat verkeer van rechts (dat de rotonde oprijdt) voor. Bij het verlaten van de rotonde geef je richting aan naar rechts. Bij een overweg betekent rood knipperlicht stoppen (art. 71). Op een overweg mag je nooit stilstaan (art. 23): rijd pas op als je er ook helemaal af kunt.",
+     "bullets": [
+      "Haaientanden bij de ingang: verkeer op de rotonde gaat voor.",
+      "Overweg: rood knipperlicht = stoppen."
+     ]
+    },
+    {
+     "heading": "Bruggen en tunnels",
+     "body": "Bij een beweegbare brug (J15) betekent rood licht of rood knipperlicht stoppen (art. 72). In een tunnel is stilstaan verboden, behalve bij file of nood (art. 23). Krijg je pech in een tunnel, rijd dan zo mogelijk de tunnel uit. Lukt dat niet: alarmlichten aan, zo dicht mogelijk tegen de tunnelwand, motor uit en sleutel in het contact, zodat hulpdiensten je auto kunnen verplaatsen. Bij brand loop je weg van de brand naar de nooduitgang. Keer of rijd nooit achteruit in een tunnel.",
+     "bullets": [
+      "Pech in tunnel: sleutel in het contact laten.",
+      "Brand: weg van de rook, naar de nooduitgang."
+     ]
+    }
+   ],
+   "key_points": [
+    "Haaientanden/B6 bij rotonde: verkeer op de rotonde heeft voorrang.",
+    "Rotonde zonder tekens: verkeer van rechts gaat voor.",
+    "Overweg: rood knipperlicht = stoppen (art. 71); nooit stilstaan op de overweg.",
+    "Brug: rood licht = stoppen (art. 72).",
+    "Tunnel: niet stilstaan; bij pech motor uit, sleutel erin."
+   ],
+   "exam_tips": [
+    "Rotondevragen: kijk of er haaientanden staan.",
+    "Tunnelvragen gaan vaak over de sleutel en de nooduitgang."
+   ],
+   "tags": [
+    "rotonde",
+    "overweg",
+    "tunnel",
+    "brug"
+   ],
+   "sources": [
+    "RVV 1990 art. 23",
+    "RVV 1990 art. 71",
+    "RVV 1990 art. 72",
+    "RVV 1990 art. 80",
+    "RVV 1990 bijlage 1, borden D1, J9-J15",
+    "Rijkswaterstaat: Pech, file, ongeval of brand in een tunnel"
+   ]
+  },
+  {
+   "id": "nl_bw_04",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "module": "Weggebruikers en manoeuvres",
+   "order": 4,
+   "title": "Kwetsbare weggebruikers, keren en slepen",
+   "minutes": 8,
+   "summary": "Hoe je omgaat met fietsers, kinderen en langzaam verkeer, en welke regels gelden bij keren, achteruitrijden en slepen.",
+   "sections": [
+    {
+     "heading": "Kwetsbare en langzame weggebruikers",
+     "body": "Fietsers, voetgangers en kinderen zijn bij een aanrijding het meest kwetsbaar. Haal fietsers in met ruime zijafstand en houd rekening met slingeren, zeker bij wind of bij kinderen. Bord J21 waarschuwt voor kinderen, bijvoorbeeld bij scholen. Landbouwtrekkers en andere langzame voertuigen rijden in de regel maximaal 25 km/h (RVV 1990 art. 22a); haal ze alleen in als je het hele inhaaltraject kunt overzien.",
+     "bullets": [
+      "Fietsers: ruime zijafstand.",
+      "J21: kinderen in de buurt.",
+      "Tractor: meestal maximaal 25 km/h."
+     ]
+    },
+    {
+     "heading": "Keren, achteruitrijden en slepen",
+     "body": "Keren en achteruitrijden zijn bijzondere manoeuvres: je laat al het andere verkeer voorgaan (art. 54). Bord F7 is een keerverbod en op een autosnelweg of autoweg is keren en achteruitrijden altijd verboden. Sleep je een ander motorvoertuig, dan mag de afstand tussen de achterkant van het trekkende voertuig en de voorkant van het gesleepte voertuig niet meer dan 5 meter zijn (art. 53).",
+     "bullets": [
+      "Keren/achteruit: iedereen gaat voor.",
+      "F7: keerverbod.",
+      "Slepen: maximaal 5 m tussenruimte."
+     ]
+    }
+   ],
+   "key_points": [
+    "Keren en achteruitrijden: overig verkeer gaat voor (art. 54).",
+    "F7 = keerverbod.",
+    "Slepen: maximaal 5 m tussen de voertuigen (art. 53).",
+    "Landbouwtrekkers: in de regel max. 25 km/h (art. 22a).",
+    "J21 waarschuwt voor kinderen."
+   ],
+   "exam_tips": [
+    "De 5-meterregel bij slepen komt vaak terug.",
+    "Bij gevaarherkenning: kinderen, fietsers en bussen zijn bronnen van onverwacht gedrag."
+   ],
+   "tags": [
+    "kwetsbare weggebruikers",
+    "keren",
+    "slepen"
+   ],
+   "sources": [
+    "RVV 1990 art. 22a",
+    "RVV 1990 art. 53",
+    "RVV 1990 art. 54",
+    "RVV 1990 bijlage 1, borden F7 en J21"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "nl_bw_01_q01",
+   "lesson_id": "nl_bw_01",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Een bromfiets (maximaal 45 km/h) wil de autosnelweg op. Mag dat?",
+   "options": [
+    "Ja, als hij op de vluchtstrook blijft",
+    "Nee, op de autosnelweg mogen alleen motorvoertuigen die minstens 60 km/h mogen en kunnen rijden",
+    "Ja, buiten de spits"
+   ],
+   "correct_index": 1,
+   "explanation": "Een bromfiets haalt de minimale snelheid niet en hoort daarom niet op de autosnelweg.",
+   "rule": "Een autosnelweg is alleen toegankelijk voor motorvoertuigen die ten minste 60 km/h mogen en kunnen rijden (RVV 1990 art. 42).",
+   "option_notes": [
+    "Fout: de vluchtstrook is alleen voor noodgevallen.",
+    "Goed: de 60 km/h-eis sluit bromfietsen uit.",
+    "Fout: tijdstip doet er niet toe voor de toegangseis."
+   ],
+   "tip": "Snelweg = 60 kunnen én mogen.",
+   "source": "RVV 1990 art. 42",
+   "difficulty": "easy",
+   "tags": [
+    "autosnelweg",
+    "bromfiets"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_01_q02",
+   "lesson_id": "nl_bw_01",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Welke minimumsnelheid moet een motorvoertuig kunnen en mogen rijden om op een autoweg (bord G3) te komen?",
+   "options": [
+    "40 km/h",
+    "60 km/h",
+    "50 km/h"
+   ],
+   "correct_index": 2,
+   "explanation": "Voor een autoweg is de eis lager dan voor een autosnelweg.",
+   "rule": "Een autoweg is alleen toegankelijk voor motorvoertuigen die ten minste 50 km/h mogen en kunnen rijden (RVV 1990 art. 42).",
+   "option_notes": [
+    "Fout: 40 km/h is te laag voor een autoweg.",
+    "Fout: 60 km/h is de eis voor de autosnelweg.",
+    "Goed: voor een autoweg is dat 50 km/h."
+   ],
+   "tip": "Autoweg 50, autosnelweg 60.",
+   "source": "RVV 1990 art. 42",
+   "difficulty": "medium",
+   "tags": [
+    "autoweg"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_01_q03",
+   "lesson_id": "nl_bw_01",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je hebt op de autosnelweg de afrit gemist. Wat mag je doen?",
+   "options": [
+    "Doorrijden naar de volgende afrit",
+    "Op de vluchtstrook achteruitrijden naar de afrit",
+    "Bij de eerstvolgende opening in de middenberm keren"
+   ],
+   "correct_index": 0,
+   "explanation": "Achteruitrijden en keren zijn op de autosnelweg verboden; je neemt de volgende afrit.",
+   "rule": "Op een autosnelweg zijn keren en achteruitrijden verboden; de vluchtstrook is alleen voor noodgevallen (RVV 1990 art. 43).",
+   "option_notes": [
+    "Goed: rijd door en neem de volgende afrit.",
+    "Fout: achteruitrijden is verboden en een afslag missen is geen noodgeval.",
+    "Fout: keren op de autosnelweg is verboden en levensgevaarlijk."
+   ],
+   "tip": "Afrit gemist? Volgende afrit.",
+   "source": "RVV 1990 art. 43",
+   "difficulty": "easy",
+   "tags": [
+    "autosnelweg"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_01_q04",
+   "lesson_id": "nl_bw_01",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Boven jouw rijstrook verschijnt een rood kruis op het matrixbord. Wat moet je doen?",
+   "options": [
+    "Langzamer gaan rijden, maximaal 50 km/h",
+    "Deze rijstrook zo snel mogelijk veilig verlaten",
+    "Op deze strook stoppen tot het kruis verdwijnt"
+   ],
+   "correct_index": 1,
+   "explanation": "Een rood kruis betekent dat de rijstrook niet meer gebruikt mag worden, bijvoorbeeld door een ongeval of werkzaamheden verderop.",
+   "rule": "Rijstrooksignalering: een rood kruis betekent dat de rijstrook niet mag worden gebruikt (RVV 1990 art. 73).",
+   "option_notes": [
+    "Fout: een rood kruis is geen snelheidsaanwijzing.",
+    "Goed: verlaat de strook tijdig en veilig.",
+    "Fout: stoppen op de rijbaan is juist gevaarlijk en niet de bedoeling."
+   ],
+   "tip": "Rood kruis = strook dicht, niet erop blijven.",
+   "source": "RVV 1990 art. 73",
+   "difficulty": "easy",
+   "tags": [
+    "rijstrooksignalering"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_01_q05",
+   "lesson_id": "nl_bw_01",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Op het matrixbord boven jouw rijstrook staat een witte pijl die schuin naar rechts wijst. Wat betekent dat?",
+   "options": [
+    "Je mag ook de vluchtstrook gebruiken",
+    "Rechts houden is aanbevolen, maar niet nodig",
+    "Je rijstrook wordt verderop afgesloten; ga op tijd naar rechts"
+   ],
+   "correct_index": 2,
+   "explanation": "De witte pijl is de voorwaarschuwing voor een rood kruis verderop.",
+   "rule": "Een witte pijl op de rijstrooksignalering is een voorwaarschuwing voor een rood kruis; verlaat de strook in de richting van de pijl (RVV 1990 art. 73).",
+   "option_notes": [
+    "Fout: de vluchtstrook blijft alleen voor noodgevallen.",
+    "Fout: de pijl is een duidelijke opdracht om te wisselen, geen vrijblijvend advies.",
+    "Goed: verderop gaat jouw strook dicht."
+   ],
+   "tip": "Witte pijl nu = rood kruis straks.",
+   "source": "RVV 1990 art. 73",
+   "difficulty": "medium",
+   "tags": [
+    "rijstrooksignalering"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_01_q06",
+   "lesson_id": "nl_bw_01",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Boven jouw rijstrook toont het matrixbord 70 in een rode cirkel. Langs de weg staat een bord met 100. Hoe hard mag je?",
+   "options": [
+    "70 km/h",
+    "100 km/h",
+    "85 km/h, het gemiddelde"
+   ],
+   "correct_index": 0,
+   "explanation": "Een snelheid in een rode cirkel op een matrixbord is een maximumsnelheid. Bij tegenstrijdige limieten geldt de laagste.",
+   "rule": "Een maximumsnelheid op de rijstrooksignalering (A3) is bindend (RVV 1990 art. 73); bij verschillende aanduidingen geldt de laagste (art. 63b).",
+   "option_notes": [
+    "Goed: de 70 op het matrixbord is bindend en de laagste.",
+    "Fout: het vaste bord wordt hier overstemd door de lagere matrixlimiet.",
+    "Fout: een gemiddelde nemen bestaat niet in de regels."
+   ],
+   "tip": "Rode cirkel boven de weg = wet.",
+   "source": "RVV 1990 art. 63b en 73",
+   "difficulty": "medium",
+   "tags": [
+    "rijstrooksignalering",
+    "snelheid"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_01_q07",
+   "lesson_id": "nl_bw_01",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Op een autosnelweg met drie rijstroken rijdt een vrachtauto. Welke rijstroken mag hij gebruiken (als hij niet voorsorteert)?",
+   "options": [
+    "Alle drie",
+    "Alleen de meest rechtse",
+    "De twee rechterrijstroken"
+   ],
+   "correct_index": 2,
+   "explanation": "Vrachtauto's en lange combinaties blijven op wegen met drie of meer stroken uit de linkerstrook.",
+   "rule": "Op een rijbaan met drie of meer rijstroken mogen vrachtauto's en combinaties langer dan 7 m alleen de twee rechterrijstroken gebruiken, behalve bij voorsorteren (RVV 1990 art. 43).",
+   "option_notes": [
+    "Fout: de linkerstrook is voor hen verboden.",
+    "Fout: hij mag ook de middelste strook gebruiken, bijvoorbeeld om in te halen.",
+    "Goed: de twee rechterstroken."
+   ],
+   "tip": "Vrachtauto: nooit helemaal links bij drie stroken.",
+   "source": "RVV 1990 art. 43",
+   "difficulty": "hard",
+   "tags": [
+    "autosnelweg",
+    "vrachtauto"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_01_q08",
+   "lesson_id": "nl_bw_01",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je rijdt met een personenauto en een lange caravan; de combinatie is 11 meter lang. De autosnelweg heeft vier rijstroken. Op welke rijstroken mag je rijden (je sorteert niet voor)?",
+   "options": [
+    "Alleen op de rechterstrook",
+    "Op de twee rechterrijstroken",
+    "Op elke strook, want je rijdt een personenauto"
+   ],
+   "correct_index": 1,
+   "explanation": "Niet alleen vrachtauto's, maar ook combinaties langer dan 7 meter blijven op de twee rechterrijstroken.",
+   "rule": "Combinaties langer dan 7 m mogen op een rijbaan met drie of meer rijstroken alleen de twee rechterrijstroken gebruiken (RVV 1990 art. 43).",
+   "option_notes": [
+    "Fout: de tweede strook van rechts mag je ook gebruiken.",
+    "Goed: twee rechterrijstroken voor combinaties boven 7 m.",
+    "Fout: de lengte van de combinatie telt, niet het type trekkend voertuig."
+   ],
+   "tip": "Langer dan 7 meter = rechts blijven.",
+   "source": "RVV 1990 art. 43",
+   "difficulty": "hard",
+   "tags": [
+    "autosnelweg",
+    "caravan"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_01_q09",
+   "lesson_id": "nl_bw_01",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je wordt moe op de autosnelweg en wilt even uitrusten. Waar stop je?",
+   "options": [
+    "Op een parkeerplaats langs de autosnelweg",
+    "Op de vluchtstrook met alarmlichten aan",
+    "Op de rechterrijstrook als het rustig is"
+   ],
+   "correct_index": 0,
+   "explanation": "Vermoeidheid is geen noodgeval voor de vluchtstrook; je rijdt naar een parkeerplaats of verzorgingsplaats.",
+   "rule": "Stilstaan op de rijbaan van een autosnelweg is verboden en de vluchtstrook is alleen voor noodgevallen (RVV 1990 art. 43).",
+   "option_notes": [
+    "Goed: een parkeer- of verzorgingsplaats is de juiste plek.",
+    "Fout: rust nemen is geen noodsituatie; de vluchtstrook is levensgevaarlijk om op te staan.",
+    "Fout: stilstaan op de rijbaan is altijd verboden."
+   ],
+   "tip": "Moe? Volgende P-plaats, niet de vluchtstrook.",
+   "source": "RVV 1990 art. 43",
+   "difficulty": "medium",
+   "tags": [
+    "autosnelweg",
+    "vluchtstrook"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_02_q01",
+   "lesson_id": "nl_bw_02",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Wat is de maximumsnelheid op een erf (bord G5)?",
+   "options": [
+    "15 km/h",
+    "30 km/h",
+    "20 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "Op een erf mag je niet harder dan 15 km/h.",
+   "rule": "Bestuurders op een erf rijden niet sneller dan 15 km/h (RVV 1990 art. 45).",
+   "option_notes": [
+    "Goed: 15 km/h op een erf.",
+    "Fout: 30 km/h geldt in een 30-zone, niet op een erf.",
+    "Fout: 20 km/h is geen wettelijke limiet voor een erf."
+   ],
+   "tip": "Erf = 15.",
+   "source": "RVV 1990 art. 45",
+   "difficulty": "easy",
+   "tags": [
+    "erf",
+    "snelheid"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_02_q02",
+   "lesson_id": "nl_bw_02",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Op een erf lopen twee volwassenen midden op de weg. Wat is juist?",
+   "options": [
+    "Ze moeten aan de kant gaan, de rijbaan is voor voertuigen",
+    "Je moet ze met de claxon waarschuwen",
+    "Ze mogen de hele breedte van de weg gebruiken"
+   ],
+   "correct_index": 2,
+   "explanation": "Op een erf mogen voetgangers overal lopen; jij past je snelheid aan.",
+   "rule": "Voetgangers mogen op een erf de gehele breedte van de weg gebruiken (RVV 1990 art. 44).",
+   "option_notes": [
+    "Fout: op een erf is er geen aparte rijbaan voor alleen voertuigen.",
+    "Fout: claxonneren mag alleen om dreigend gevaar af te wenden.",
+    "Goed: voetgangers mogen hier de volle breedte gebruiken."
+   ],
+   "tip": "Erf = de voetganger is thuis.",
+   "source": "RVV 1990 art. 44",
+   "difficulty": "medium",
+   "tags": [
+    "erf",
+    "voetgangers"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_02_q03",
+   "lesson_id": "nl_bw_02",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Waar mag je op een erf parkeren?",
+   "options": [
+    "Alleen op plaatsen die daarvoor zijn aangeduid",
+    "Overal langs de kant van de weg",
+    "Overal, als je binnen 15 minuten terug bent"
+   ],
+   "correct_index": 0,
+   "explanation": "Op een erf is parkeren alleen toegestaan op plaatsen die met een P of vakken zijn aangegeven.",
+   "rule": "Op een erf is parkeren verboden, behalve op plaatsen die als parkeerplaats zijn aangeduid (RVV 1990 art. 46).",
+   "option_notes": [
+    "Goed: alleen op aangegeven parkeerplaatsen.",
+    "Fout: buiten de aangeduide plaatsen is parkeren op een erf verboden.",
+    "Fout: een korte parkeertijd maakt het niet toegestaan."
+   ],
+   "tip": "Erf: zonder P geen parkeren.",
+   "source": "RVV 1990 art. 46",
+   "difficulty": "medium",
+   "tags": [
+    "erf",
+    "parkeren"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_02_q04",
+   "lesson_id": "nl_bw_02",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Op een erf staat een rij geparkeerde auto's. Je ziet tussen twee auto's een bal de weg op rollen. Wat doe je?",
+   "options": [
+    "Uitwijken naar het midden en doorrijden",
+    "Direct afremmen en klaar zijn om te stoppen, er kan een kind achteraan komen",
+    "Claxonneren en met dezelfde snelheid doorrijden"
+   ],
+   "correct_index": 1,
+   "explanation": "Een rollende bal is een klassiek signaal dat er een kind achteraan kan rennen.",
+   "rule": "Je moet kunnen stoppen binnen de afstand die je kunt overzien en die vrij is (RVV 1990 art. 19); op een erf spelen kinderen op straat (art. 44).",
+   "option_notes": [
+    "Fout: uitwijken lost het gevaar van een overstekend kind niet op.",
+    "Goed: remmen en anticiperen op een kind.",
+    "Fout: claxonneren voorkomt niet dat een kind de weg op rent."
+   ],
+   "tip": "Bal op straat = kind erachter.",
+   "source": "RVV 1990 art. 19 en 44",
+   "difficulty": "easy",
+   "tags": [
+    "erf",
+    "gevaarherkenning",
+    "kinderen"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_02_q05",
+   "lesson_id": "nl_bw_02",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Welk bord geeft het einde van een erf aan?",
+   "options": [
+    "G6",
+    "G2",
+    "G4"
+   ],
+   "correct_index": 0,
+   "explanation": "G5 is het begin van het erf en G6 het einde.",
+   "rule": "Bord G5: erf; bord G6: einde erf (RVV 1990 bijlage 1).",
+   "option_notes": [
+    "Goed: G6 geeft het einde van het erf aan.",
+    "Fout: G2 is het einde van de autosnelweg.",
+    "Fout: G4 is het einde van de autoweg."
+   ],
+   "tip": "G5/G6 = erf aan/uit.",
+   "source": "RVV 1990 bijlage 1, borden G5 en G6",
+   "difficulty": "hard",
+   "tags": [
+    "erf",
+    "verkeersborden"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_02_q06",
+   "lesson_id": "nl_bw_02",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je rijdt met 15 km/h over een erf. Een kind fietst vanuit een zijpad links van je de weg op. Er staan geen borden. Wat is de beste reactie?",
+   "options": [
+    "Gas geven om het kind voor te zijn",
+    "Doorrijden, het kind komt van links",
+    "Afremmen en het kind ruimte geven"
+   ],
+   "correct_index": 2,
+   "explanation": "Ook al heb je volgens de regel misschien voorrang, op een erf met kinderen rijd je defensief en voorkom je een aanrijding.",
+   "rule": "Gedrag dat gevaar veroorzaakt is verboden (WVW 1994 art. 5); op een erf moet je rekenen op spelende kinderen (RVV 1990 art. 44 en 45).",
+   "option_notes": [
+    "Fout: versnellen vergroot het gevaar.",
+    "Fout: voorrang mag je niet afdwingen ten koste van een kind.",
+    "Goed: remmen en ruimte geven is de veilige keuze."
+   ],
+   "tip": "Kinderen houden zich niet aan voorrangsregels; jij wel aan veiligheid.",
+   "source": "WVW 1994 art. 5; RVV 1990 art. 44",
+   "difficulty": "medium",
+   "tags": [
+    "erf",
+    "kinderen",
+    "gevaarherkenning"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_02_q07",
+   "lesson_id": "nl_bw_02",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je bent op een erf en ziet bord G6. Op de weg daarna staan geen snelheidsborden, je bent binnen de bebouwde kom. Wat is nu je maximumsnelheid?",
+   "options": [
+    "15 km/h",
+    "30 km/h",
+    "50 km/h"
+   ],
+   "correct_index": 2,
+   "explanation": "Na het erf geldt weer de algemene limiet binnen de bebouwde kom, tenzij borden iets anders aangeven.",
+   "rule": "Binnen de bebouwde kom geldt voor motorvoertuigen 50 km/h (RVV 1990 art. 20); de 15 km/h van art. 45 geldt alleen op het erf.",
+   "option_notes": [
+    "Fout: 15 km/h geldt alleen tot bord G6.",
+    "Fout: 30 km/h geldt alleen met een zonebord of A1-bord.",
+    "Goed: zonder borden weer 50 km/h binnen de bebouwde kom."
+   ],
+   "tip": "Einde erf = terug naar de gewone limiet.",
+   "source": "RVV 1990 art. 20 en 45",
+   "difficulty": "hard",
+   "tags": [
+    "erf",
+    "snelheid"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_03_q01",
+   "lesson_id": "nl_bw_03",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je nadert een rotonde. Bij de ingang liggen haaientanden. Een auto rijdt op de rotonde van links naar je toe. Wie gaat voor?",
+   "options": [
+    "Jij, want je komt van rechts",
+    "De auto op de rotonde",
+    "Degene die de rotonde het eerst verlaat"
+   ],
+   "correct_index": 1,
+   "explanation": "De haaientanden betekenen dat jij voorrang verleent aan het verkeer op de rotonde.",
+   "rule": "Haaientanden: verleen voorrang aan bestuurders op de kruisende weg (RVV 1990 art. 80).",
+   "option_notes": [
+    "Fout: de haaientanden gaan boven 'rechts gaat voor'.",
+    "Goed: verkeer op de rotonde heeft hier voorrang.",
+    "Fout: wie het eerst afslaat speelt geen rol."
+   ],
+   "tip": "Haaientanden bij de rotonde = rotonde gaat voor.",
+   "source": "RVV 1990 art. 80",
+   "difficulty": "easy",
+   "tags": [
+    "rotonde",
+    "haaientanden"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_03_q02",
+   "lesson_id": "nl_bw_03",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je rijdt op een kleine rotonde met bord D1, maar bij geen van de ingangen staan haaientanden of voorrangsborden. Van rechts wil een auto de rotonde oprijden. Wie gaat voor?",
+   "options": [
+    "Jij, verkeer op een rotonde heeft altijd voorrang",
+    "Wie het grootst is",
+    "De auto die de rotonde oprijdt, want die komt van rechts"
+   ],
+   "correct_index": 2,
+   "explanation": "Zonder voorrangstekens is de rotonde een gelijkwaardig kruispunt en gaat verkeer van rechts voor.",
+   "rule": "Zonder voorrangsregelende tekens geldt dat bestuurders voorrang verlenen aan van rechts naderende bestuurders (RVV 1990 art. 15).",
+   "option_notes": [
+    "Fout: voorrang op de rotonde bestaat alleen als dat met tekens is geregeld.",
+    "Fout: de grootte van het voertuig speelt geen rol.",
+    "Goed: rechts gaat voor bij een rotonde zonder tekens."
+   ],
+   "tip": "Rotonde zonder haaientanden = gewoon kruispunt.",
+   "source": "RVV 1990 art. 15",
+   "difficulty": "hard",
+   "tags": [
+    "rotonde",
+    "gelijkwaardig kruispunt"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_03_q03",
+   "lesson_id": "nl_bw_03",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je wilt een rotonde bij de volgende afslag verlaten. Wat doe je met je richtingaanwijzer?",
+   "options": [
+    "Rechts aangeven voordat je de rotonde verlaat",
+    "Links aangeven, zolang je op de rotonde rijdt",
+    "Niets, op een rotonde hoef je nooit richting aan te geven"
+   ],
+   "correct_index": 0,
+   "explanation": "Het verlaten van de rotonde is afslaan naar rechts; dat geef je aan zodat wachtend verkeer en fietsers weten wat je doet.",
+   "rule": "Wie afslaat, maakt dit tijdig kenbaar met de richtingaanwijzer (RVV 1990 art. 17 en 55).",
+   "option_notes": [
+    "Goed: rechts aangeven bij het verlaten.",
+    "Fout: links aangeven op de rotonde wekt de verkeerde indruk.",
+    "Fout: bij het verlaten van de rotonde geef je wel richting aan."
+   ],
+   "tip": "Eraf = rechts knipperen.",
+   "source": "RVV 1990 art. 17 en 55",
+   "difficulty": "easy",
+   "tags": [
+    "rotonde",
+    "richting aangeven"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_03_q04",
+   "lesson_id": "nl_bw_03",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je nadert een spoorwegovergang. De rode lichten beginnen te knipperen maar de slagbomen zijn nog open. Wat doe je?",
+   "options": [
+    "Snel doorrijden voordat de bomen dichtgaan",
+    "Stoppen voor de overweg",
+    "Langzaam doorrijden als je geen trein ziet"
+   ],
+   "correct_index": 1,
+   "explanation": "Rood knipperlicht bij een overweg betekent stoppen, ook als de bomen nog omhoog staan.",
+   "rule": "Rood knipperlicht bij een overweg betekent stoppen (RVV 1990 art. 71).",
+   "option_notes": [
+    "Fout: doorrijden bij rood knipperlicht is verboden en levensgevaarlijk.",
+    "Goed: stoppen bij rood knipperlicht.",
+    "Fout: een trein kan snel en onverwacht komen; het licht geldt altijd."
+   ],
+   "tip": "Rood knippert = trein komt.",
+   "source": "RVV 1990 art. 71",
+   "difficulty": "easy",
+   "tags": [
+    "overweg"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_03_q05",
+   "lesson_id": "nl_bw_03",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Na een spoorwegovergang staat het verkeer in de file. Als je nu de overweg oprijdt, kom je op de rails stil te staan. Wat doe je?",
+   "options": [
+    "Oprijden, de lichten knipperen niet",
+    "Voor de overweg wachten tot er na de overweg plaats is",
+    "Oprijden en het verkeer voor je met de claxon aansporen"
+   ],
+   "correct_index": 1,
+   "explanation": "Stilstaan op een overweg is verboden en gevaarlijk; je rijdt pas op als je er helemaal overheen kunt.",
+   "rule": "Stilstaan op een overweg is verboden (RVV 1990 art. 23).",
+   "option_notes": [
+    "Fout: de lichten kunnen gaan knipperen terwijl je op het spoor staat.",
+    "Goed: wachten tot er plaats is achter de overweg.",
+    "Fout: claxonneren lost de file niet op en is alleen voor dreigend gevaar."
+   ],
+   "tip": "Pas het spoor op als je er ook af kunt.",
+   "source": "RVV 1990 art. 23",
+   "difficulty": "medium",
+   "tags": [
+    "overweg",
+    "file"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_03_q06",
+   "lesson_id": "nl_bw_03",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je krijgt pech in een tunnel en kunt de tunnel niet meer uitrijden. Wat is het juiste advies?",
+   "options": [
+    "Alarmlichten aan, motor uit, sleutel in het contact laten en via de tunnelwand naar de hulppost lopen",
+    "Motor uit, auto afsluiten en de sleutel meenemen",
+    "In de auto blijven wachten met de motor aan"
+   ],
+   "correct_index": 0,
+   "explanation": "Met de sleutel in het contact kunnen hulpdiensten je auto snel verplaatsen; zelf zoek je veilig hulp langs de tunnelwand.",
+   "rule": "Rijkswaterstaat: bij pech in een tunnel alarmlichten aan, zo dicht mogelijk tegen de tunnelwand, motor uit en sleutel in het contact; stilstaan in een tunnel is verder verboden (RVV 1990 art. 23).",
+   "option_notes": [
+    "Goed: dit is het officiële tunneladvies.",
+    "Fout: met de sleutel mee kan de auto niet worden verplaatst door hulpdiensten.",
+    "Fout: met draaiende motor in de auto wachten is niet het advies."
+   ],
+   "tip": "Tunnel: sleutel blijft in de auto.",
+   "source": "Rijkswaterstaat: Pech, file, ongeval of brand in een tunnel",
+   "difficulty": "medium",
+   "tags": [
+    "tunnel",
+    "pech"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_03_q07",
+   "lesson_id": "nl_bw_03",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "In een tunnel staat verderop een auto in brand. Het verkeer staat stil. Wat doe je?",
+   "options": [
+    "Keren en de tunnel uitrijden waar je vandaan kwam",
+    "Achteruitrijden tot buiten de tunnel",
+    "Rechts parkeren, motor uit, sleutel erin en via de dichtstbijzijnde nooduitgang de tunnel verlaten"
+   ],
+   "correct_index": 2,
+   "explanation": "Keren en achteruitrijden in een tunnel zijn levensgevaarlijk; je vlucht te voet weg van de rook.",
+   "rule": "Rijkswaterstaat: bij brand in de tunnel nooit keren of achteruitrijden, motor uit, sleutel in het contact en via de nooduitgang de tunnel verlaten.",
+   "option_notes": [
+    "Fout: keren in een tunnel veroorzaakt botsingen en blokkeert hulpdiensten.",
+    "Fout: achteruitrijden is in een tunnel gevaarlijk en wordt afgeraden.",
+    "Goed: te voet naar de nooduitgang, weg van de brand."
+   ],
+   "tip": "Brand in de tunnel = lopen, niet rijden.",
+   "source": "Rijkswaterstaat: Pech, file, ongeval of brand in een tunnel",
+   "difficulty": "medium",
+   "tags": [
+    "tunnel",
+    "brand"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_03_q08",
+   "lesson_id": "nl_bw_03",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je nadert een beweegbare brug. Er brandt een rood knipperlicht, maar de brug is nog dicht en je ziet geen boot. Wat doe je?",
+   "options": [
+    "Stoppen",
+    "Doorrijden, de brug ligt er nog",
+    "Doorrijden met alarmlichten aan"
+   ],
+   "correct_index": 0,
+   "explanation": "Bij een brug betekenen rood licht en rood knipperlicht dat je moet stoppen; de brug kan elk moment opengaan.",
+   "rule": "Bruglichten: rood licht of rood knipperlicht betekent stoppen (RVV 1990 art. 72).",
+   "option_notes": [
+    "Goed: rood knipperlicht bij een brug = stoppen.",
+    "Fout: de brug kan op het punt staan om open te gaan.",
+    "Fout: alarmlichten geven geen recht om door rood te rijden."
+   ],
+   "tip": "Brug + rood = stop, net als bij het spoor.",
+   "source": "RVV 1990 art. 72",
+   "difficulty": "medium",
+   "tags": [
+    "brug"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_04_q01",
+   "lesson_id": "nl_bw_04",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je sleept een auto met pech weg met een sleepkabel. Wat is de maximale afstand tussen de achterkant van jouw auto en de voorkant van de gesleepte auto?",
+   "options": [
+    "3 meter",
+    "10 meter",
+    "5 meter"
+   ],
+   "correct_index": 2,
+   "explanation": "Bij slepen mag de tussenruimte niet groter zijn dan 5 meter.",
+   "rule": "Een motorvoertuig mag geen ander voertuig slepen als de afstand tussen beide meer dan 5 m bedraagt (RVV 1990 art. 53).",
+   "option_notes": [
+    "Fout: 3 meter is wel toegestaan, maar niet de maximale afstand.",
+    "Fout: 10 meter is te veel.",
+    "Goed: maximaal 5 meter tussenruimte."
+   ],
+   "tip": "Slepen: max 5 m kabel tussen de auto's.",
+   "source": "RVV 1990 art. 53",
+   "difficulty": "medium",
+   "tags": [
+    "slepen"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_04_q02",
+   "lesson_id": "nl_bw_04",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je wilt in een straat keren. Er komt een fietser aan. Wie gaat voor?",
+   "options": [
+    "De fietser",
+    "Jij, je bent al begonnen",
+    "Jij, als je richting aangeeft"
+   ],
+   "correct_index": 0,
+   "explanation": "Keren is een bijzondere manoeuvre: het overige verkeer gaat voor.",
+   "rule": "Bestuurders die keren laten het overige verkeer voorgaan (RVV 1990 art. 54).",
+   "option_notes": [
+    "Goed: de fietser gaat voor.",
+    "Fout: ook tijdens het keren moet je ander verkeer laten gaan.",
+    "Fout: richting aangeven geeft geen voorrang."
+   ],
+   "tip": "Keren = laagste rang.",
+   "source": "RVV 1990 art. 54",
+   "difficulty": "easy",
+   "tags": [
+    "keren"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_04_q03",
+   "lesson_id": "nl_bw_04",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Wat betekent bord F7 (rond, rode rand, zwarte pijl die omkeert met een rode streep erdoor)?",
+   "options": [
+    "Verplichte rijrichting",
+    "Keerverbod",
+    "Verboden in te halen"
+   ],
+   "correct_index": 1,
+   "explanation": "F7 verbiedt keren.",
+   "rule": "Bord F7: keerverbod (RVV 1990 bijlage 1).",
+   "option_notes": [
+    "Fout: geboden rijrichtingen zijn blauwe D-borden.",
+    "Goed: F7 = keren verboden.",
+    "Fout: het inhaalverbod is F1 met twee auto's."
+   ],
+   "tip": "Doorgestreepte U-bocht = niet keren.",
+   "source": "RVV 1990 bijlage 1, bord F7",
+   "difficulty": "easy",
+   "tags": [
+    "keren",
+    "verkeersborden"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_04_q04",
+   "lesson_id": "nl_bw_04",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je rijdt achter een landbouwtrekker op een weg buiten de bebouwde kom. Wat is de meest waarschijnlijke snelheid van zo'n trekker?",
+   "options": [
+    "Ongeveer 45 km/h, net als een bromfiets",
+    "Maximaal 25 km/h, onder voorwaarden 40 km/h",
+    "Even hard als jij, 80 km/h"
+   ],
+   "correct_index": 1,
+   "explanation": "Landbouwtrekkers zijn langzaam verkeer; reken op een groot snelheidsverschil en een lange inhaalactie die je moet kunnen overzien.",
+   "rule": "Landbouw- of bosbouwtrekkers en motorrijtuigen met beperkte snelheid rijden in de regel maximaal 25 km/h, in bepaalde gevallen 40 km/h (RVV 1990 art. 22a).",
+   "option_notes": [
+    "Fout: 45 km/h is de limiet van een bromfiets, niet van een trekker.",
+    "Goed: meestal 25 km/h, onder voorwaarden 40 km/h.",
+    "Fout: trekkers mogen niet zo hard als een auto buiten de kom."
+   ],
+   "tip": "Tractor = groot snelheidsverschil, rustig blijven.",
+   "source": "RVV 1990 art. 22a",
+   "difficulty": "hard",
+   "tags": [
+    "landbouwverkeer",
+    "snelheid"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_04_q05",
+   "lesson_id": "nl_bw_04",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je wilt een fietser inhalen op een smalle weg met harde zijwind. Wat doe je?",
+   "options": [
+    "Inhalen met ruime zijafstand en pas als dat kan zonder tegenliggers",
+    "Dicht langs de fietser rijden, dan ben je er snel voorbij",
+    "Claxonneren zodat de fietser naar de berm uitwijkt"
+   ],
+   "correct_index": 0,
+   "explanation": "Fietsers kunnen door wind slingeren. Je haalt pas in als je genoeg zijruimte kunt geven.",
+   "rule": "Gedrag dat gevaar of hinder veroorzaakt is verboden (WVW 1994 art. 5); inhalen gebeurt links met voldoende ruimte (RVV 1990 art. 11).",
+   "option_notes": [
+    "Goed: ruime afstand, en wachten als die ruimte er niet is.",
+    "Fout: dicht langs rijden is gevaarlijk bij slingeren door de wind.",
+    "Fout: claxonneren om iemand weg te drukken is niet toegestaan en schrikt de fietser af."
+   ],
+   "tip": "Wind + fietser = extra zijruimte.",
+   "source": "WVW 1994 art. 5; RVV 1990 art. 11",
+   "difficulty": "easy",
+   "tags": [
+    "fietsers",
+    "inhalen"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_04_q06",
+   "lesson_id": "nl_bw_04",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je ziet bord J21 (rode driehoek met twee rennende kinderen). Het is 08.15 uur. Wat verwacht je en wat doe je?",
+   "options": [
+    "Een speeltuin waar je moet stoppen",
+    "Kinderen die mogelijk plotseling oversteken; je gaat langzamer rijden en bent remklaar",
+    "Een verplichte snelheid van 30 km/h"
+   ],
+   "correct_index": 1,
+   "explanation": "J21 waarschuwt voor kinderen, bijvoorbeeld bij een school. Zeker rond schooltijd pas je je snelheid aan.",
+   "rule": "Bord J21: waarschuwing voor kinderen (RVV 1990 bijlage 1); je moet kunnen stoppen binnen de vrije afstand (art. 19).",
+   "option_notes": [
+    "Fout: J21 is geen stopbord.",
+    "Goed: anticiperen op overstekende kinderen.",
+    "Fout: een waarschuwingsbord stelt zelf geen maximumsnelheid vast."
+   ],
+   "tip": "Waarschuwingsbord = vooruitkijken en vaart minderen.",
+   "source": "RVV 1990 bijlage 1, bord J21",
+   "difficulty": "medium",
+   "tags": [
+    "kinderen",
+    "waarschuwingsborden"
+   ],
+   "visual_key": "warning"
+  },
+  {
+   "id": "nl_bw_04_q07",
+   "lesson_id": "nl_bw_04",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Je rijdt achteruit een parkeervak uit. Een voetganger loopt achter je langs over het parkeerterrein. Wat is juist?",
+   "options": [
+    "De voetganger moet wachten, jij bent al aan het rijden",
+    "Jij mag doorrijden als je alarmlichten aan staan",
+    "Jij laat de voetganger voorgaan"
+   ],
+   "correct_index": 2,
+   "explanation": "Achteruitrijden is een bijzondere manoeuvre. Iedereen, ook een voetganger, gaat voor.",
+   "rule": "Bestuurders die achteruitrijden laten het overige verkeer voorgaan (RVV 1990 art. 54).",
+   "option_notes": [
+    "Fout: wie achteruit rijdt, heeft juist de minste rechten.",
+    "Fout: alarmlichten geven geen voorrang.",
+    "Goed: de voetganger gaat voor."
+   ],
+   "tip": "Achteruit = iedereen gaat voor.",
+   "source": "RVV 1990 art. 54",
+   "difficulty": "easy",
+   "tags": [
+    "achteruitrijden"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "nl_bw_04_q08",
+   "lesson_id": "nl_bw_04",
+   "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+   "text": "Op een smalle dijkweg rijdt een trekker met een brede aanhanger. Over 150 meter komt een bocht naar links waar je niet doorheen kunt kijken. Wat doe je?",
+   "options": [
+    "Achter de trekker blijven tot je een recht stuk weg kunt overzien",
+    "Direct inhalen, de trekker rijdt toch maar 25 km/h",
+    "Inhalen en in de bocht weer invoegen"
+   ],
+   "correct_index": 0,
+   "explanation": "Je haalt alleen in als je het hele inhaaltraject kunt overzien en vrij is; een onoverzichtelijke bocht maakt dat onmogelijk.",
+   "rule": "Je moet kunnen stoppen binnen de afstand die je kunt overzien en die vrij is (RVV 1990 art. 19); gevaar veroorzaken is verboden (WVW 1994 art. 5).",
+   "option_notes": [
+    "Goed: wachten tot je veilig kunt inhalen.",
+    "Fout: de lage snelheid van de trekker maakt de bocht niet overzichtelijker; de inhaalweg is langer dan je denkt.",
+    "Fout: invoegen in een bocht zonder zicht op tegenliggers is levensgevaarlijk."
+   ],
+   "tip": "Geen zicht = geen inhaalactie.",
+   "source": "RVV 1990 art. 19; WVW 1994 art. 5",
+   "difficulty": "medium",
+   "tags": [
+    "inhalen",
+    "landbouwverkeer",
+    "gevaarherkenning"
+   ],
+   "visual_key": null
+  }
+ ]
+}
