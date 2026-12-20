@@ -1,0 +1,1308 @@
+{
+ "lessons": [
+  {
+   "id": "ca_sd_01",
+   "category": "Safe Driving",
+   "module": "Space Management",
+   "order": 0,
+   "title": "Scanning, following distance and blind spots",
+   "minutes": 9,
+   "summary": "How far ahead to look, the three-second rule, when to add space, and how to check blind spots.",
+   "sections": [
+    {
+     "heading": "Look ahead and keep scanning",
+     "body": "Scan the road at least 10 seconds ahead of your vehicle so you can spot hazards early and avoid last-minute moves. Keep your eyes moving: check the sides of the road, your mirrors and intersections, and look both ways even when you have a green light or are stopped at a STOP sign.",
+     "bullets": [
+      "Look at least 10 seconds ahead.",
+      "Check mirrors often.",
+      "Look left and right at every intersection."
+     ]
+    },
+    {
+     "heading": "The three-second rule",
+     "body": "To judge following distance, note when the vehicle ahead passes a fixed object, then count 'one-thousand-one, one-thousand-two, one-thousand-three'. If you pass the object before you finish, you are too close. Allow more space when a tailgater is behind you, when following a motorcyclist on metal grates or gravel, and in bad weather. If someone merges in too closely, take your foot off the accelerator to rebuild the gap.",
+     "bullets": [
+      "Minimum three seconds behind the vehicle ahead.",
+      "More space in poor conditions and behind motorcycles.",
+      "Someone cuts in: ease off the accelerator."
+     ]
+    },
+    {
+     "heading": "Blind spots and tailgaters",
+     "body": "Mirrors do not show everything. Before changing lanes, turning, merging, backing up, pulling away from the curb or opening your door, look over your shoulder by turning only your head. Do not drive in another vehicle's blind spot. If a driver is tailgating you, keep your course and speed and move to the right when it is safe so they can pass.",
+     "bullets": [
+      "Shoulder check: turn only your head.",
+      "Don't linger in others' blind spots.",
+      "Tailgater: steady speed, then let them by."
+     ]
+    }
+   ],
+   "key_points": [
+    "Scan at least 10 seconds ahead.",
+    "Keep at least a three-second following distance.",
+    "Add space behind motorcycles, in bad weather and with tailgaters.",
+    "Shoulder-check before every lane change."
+   ],
+   "exam_tips": [
+    "Answers that brake-check or speed up to deal with a tailgater are always wrong.",
+    "Mirrors alone are never enough for a lane change on the test."
+   ],
+   "tags": [
+    "following distance",
+    "scanning",
+    "blind spots"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 8: Safe Driving – Scanning, Tailgating, Blind Spots"
+   ]
+  },
+  {
+   "id": "ca_sd_02",
+   "category": "Safe Driving",
+   "module": "Communicating",
+   "order": 0,
+   "title": "Signals, horn and headlights",
+   "minutes": 9,
+   "summary": "Turn and hand signals, proper horn use, and the headlight rules for darkness, bad weather and oncoming traffic.",
+   "sections": [
+    {
+     "heading": "Signaling",
+     "body": "Signal before turning, changing lanes, slowing down or stopping, and before pulling away from or toward the curb, even if no one seems to be around. Signal at least 100 feet before a turn and at least five seconds before changing lanes on a freeway. If your signal lights fail or are hard to see in bright sun, use hand signals: arm straight out for a left turn, arm bent upward for a right turn, arm bent downward to slow or stop.",
+     "bullets": [
+      "100 feet before a turn.",
+      "5 seconds before a freeway lane change.",
+      "Hand signals: out = left, up = right, down = slow/stop."
+     ]
+    },
+    {
+     "heading": "Using the horn",
+     "body": "Use the horn to let other drivers know you are there, to warn them of a hazard, or to avoid a collision. On narrow mountain roads where you cannot see at least 200 feet ahead, a tap of the horn warns oncoming traffic. Do not use the horn to express anger; honking at pedestrians or animals can startle them into danger.",
+     "bullets": [
+      "Horn = warning, not anger.",
+      "Mountain road, view under 200 feet: tap the horn."
+     ]
+    },
+    {
+     "heading": "Headlight rules",
+     "body": "Headlights are required from 30 minutes after sunset until 30 minutes before sunrise, whenever you cannot see 1,000 feet ahead, and whenever conditions require windshield wipers. Dim your high beams within 500 feet of an oncoming vehicle and within 300 feet of a vehicle you are following. Driving with only parking lights on is illegal. Use headlights on mountain roads and in tunnels too.",
+     "bullets": [
+      "30 minutes after sunset to 30 before sunrise.",
+      "Visibility under 1,000 feet: lights on.",
+      "Wipers on = low beams on.",
+      "Dim: 500 ft oncoming, 300 ft following."
+     ]
+    }
+   ],
+   "key_points": [
+    "Signal 100 feet before turning.",
+    "Low beams whenever wipers are needed.",
+    "Dim high beams at 500 feet (oncoming) and 300 feet (following).",
+    "Headlights: 30 minutes after sunset to 30 minutes before sunrise.",
+    "Never drive on parking lights alone."
+   ],
+   "exam_tips": [
+    "500 vs 300 feet for dimming is a frequent mix-up – oncoming is the bigger number.",
+    "Hand-signal questions describe the arm position; the left arm is always used."
+   ],
+   "tags": [
+    "signals",
+    "headlights",
+    "horn"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 5: An Introduction to Driving – Signaling, Horn, Headlights",
+    "CVC §22108, §22111, §24400, §24409"
+   ]
+  },
+  {
+   "id": "ca_sd_03",
+   "category": "Safe Driving",
+   "module": "Conditions",
+   "order": 0,
+   "title": "Rain, fog, snow and night driving",
+   "minutes": 9,
+   "summary": "How much to slow down in rain, snow and ice, how to drive in fog, wind and darkness, and how to handle glare and flooded roads.",
+   "sections": [
+    {
+     "heading": "Rain, snow and ice",
+     "body": "Slow down at the first sign of rain, drizzle or snow; roads are slickest when rain first mixes with oil on the pavement. Reduce speed by 5 to 10 mph on wet roads, by half on packed snow, and to no more than 5 mph on ice. If you cannot see farther than 100 feet, do not drive faster than 30 mph. Bridges, overpasses and shaded areas freeze first.",
+     "bullets": [
+      "Wet: 5–10 mph slower.",
+      "Packed snow: half speed.",
+      "Ice: 5 mph or less.",
+      "Visibility under 100 feet: 30 mph max."
+     ]
+    },
+    {
+     "heading": "Fog, smoke and wind",
+     "body": "The best advice for heavy fog or smoke is not to drive. If you must, drive slowly with low-beam headlights; high beams reflect off the fog and create glare. Never drive with only parking or fog lights. Increase following distance and avoid passing. If it is too thick, pull completely off the road, turn on emergency flashers and wait. In high winds, slow down, grip the wheel firmly and do not use cruise control.",
+     "bullets": [
+      "Fog: low beams, never high beams.",
+      "Too thick: pull off and use flashers.",
+      "High wind: no cruise control."
+     ]
+    },
+    {
+     "heading": "Night driving, glare and flooded roads",
+     "body": "At night, make sure you can stop within the distance your headlights light up. If an oncoming driver's lights are too bright, look toward the right edge of your lane rather than at the lights. After leaving a brightly lit area, drive slowly until your eyes adjust. You cannot judge the depth of floodwater by looking, so find another route; if you must cross shallow water, drive slowly and test your brakes afterward.",
+     "bullets": [
+      "Out-driving your headlights is dangerous.",
+      "Bright oncoming lights: look at the right edge.",
+      "After water: test the brakes."
+     ]
+    }
+   ],
+   "key_points": [
+    "Wet road: slow 5–10 mph; packed snow: half; ice: max 5 mph.",
+    "Visibility under 100 feet: no faster than 30 mph.",
+    "Fog: low beams only.",
+    "Bridges and shady spots freeze first.",
+    "Glare: look at the right edge of your lane."
+   ],
+   "exam_tips": [
+    "The test likes the specific reductions: 5–10 mph, half, 5 mph.",
+    "Any answer using high beams in fog is wrong."
+   ],
+   "tags": [
+    "weather",
+    "night driving",
+    "fog"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 8: Safe Driving – Driving in Hazardous Conditions, Darkness, Sun Glare, Flooded Roads"
+   ]
+  },
+  {
+   "id": "ca_sd_04",
+   "category": "Safe Driving",
+   "module": "Emergencies",
+   "order": 0,
+   "title": "Skids, hydroplaning and vehicle emergencies",
+   "minutes": 9,
+   "summary": "Recovering from skids and hydroplaning, braking with and without ABS, and handling blowouts, breakdowns and running off the pavement.",
+   "sections": [
+    {
+     "heading": "Skids and braking",
+     "body": "If your vehicle starts to skid on a slippery surface, slowly take your foot off the accelerator, do not use the brakes, and turn the steering wheel in the direction you want the vehicle to go. With four-wheel ABS, press firmly on the brake pedal and let the system work. Without ABS, pump the brakes gently. After driving through deep water, dry your brakes by pressing lightly on the gas and brake at the same time.",
+     "bullets": [
+      "Skid: off the gas, no brakes, steer where you want to go.",
+      "ABS: firm, steady pressure.",
+      "No ABS: pump gently."
+     ]
+    },
+    {
+     "heading": "Hydroplaning and blowouts",
+     "body": "Hydroplaning happens when tires ride on a layer of water and lose contact with the road. To prevent it, slow down in rain and avoid standing water. If it happens, slow down gradually and do not brake. If a tire blows out, hold the steering wheel firmly with both hands, avoid sudden braking, gradually release the accelerator and pull off the road when it is safe.",
+     "bullets": [
+      "Hydroplaning: ease off, don't brake.",
+      "Blowout: firm grip, gradual slowdown."
+     ]
+    },
+    {
+     "heading": "Off the pavement and breakdowns",
+     "body": "If your wheels drop off the pavement, grip the wheel, take your foot off the accelerator, brake gently, check traffic and steer carefully back onto the road without jerking the wheel. If your vehicle breaks down on a freeway, pull onto the right shoulder, exit on the right side, call for help (511 or a call box), and stay buckled inside unless it is unsafe. Never run your engine in a closed garage: carbon monoxide can kill.",
+     "bullets": [
+      "Dropped wheel: slow first, then steer back gently.",
+      "Freeway breakdown: right shoulder, stay buckled.",
+      "No engine in a closed garage."
+     ]
+    }
+   ],
+   "key_points": [
+    "Skid: ease off the accelerator and steer where you want to go.",
+    "Hydroplaning: slow gradually, no hard braking.",
+    "ABS: firm steady pressure; no ABS: pump gently.",
+    "Blowout: hold the wheel firmly, slow gradually.",
+    "Freeway breakdown: right shoulder, stay inside and buckled."
+   ],
+   "exam_tips": [
+    "'Slam on the brakes' is almost never the right answer in skid, hydroplaning or blowout questions.",
+    "Know the difference between ABS (firm pressure) and non-ABS (pump) braking."
+   ],
+   "tags": [
+    "skids",
+    "emergencies",
+    "hydroplaning"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 8: Safe Driving – Skids, Hydroplaning, Vehicle Emergencies",
+    "California Driver Handbook, Section 8 (Continued)"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "ca_sd_01_q01",
+   "lesson_id": "ca_sd_01",
+   "category": "Safe Driving",
+   "text": "How far ahead should you scan the road while driving?",
+   "options": [
+    "At least 10 seconds ahead",
+    "About 3 seconds ahead",
+    "Only as far as the vehicle in front of you"
+   ],
+   "correct_index": 0,
+   "explanation": "Looking well ahead gives you time to react and avoid sudden moves.",
+   "rule": "Scan the road at least 10 seconds ahead of your vehicle.",
+   "option_notes": [
+    "Correct: 10 seconds is the handbook standard for scanning.",
+    "Wrong: 3 seconds is the minimum following distance, not the scanning distance.",
+    "Wrong: fixing your eyes on one vehicle hides hazards farther ahead."
+   ],
+   "tip": "Scan 10, follow 3.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Scanning",
+   "difficulty": "easy",
+   "tags": [
+    "following distance",
+    "scanning",
+    "blind spots"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_01_q02",
+   "lesson_id": "ca_sd_01",
+   "category": "Safe Driving",
+   "text": "What is the minimum following distance recommended under normal conditions?",
+   "options": [
+    "One second",
+    "Two car lengths at any speed",
+    "Three seconds"
+   ],
+   "correct_index": 2,
+   "explanation": "The three-second rule gives you time to react if the vehicle ahead stops.",
+   "rule": "Use the three-second rule: you should pass a fixed point no sooner than three seconds after the vehicle ahead.",
+   "option_notes": [
+    "Wrong: one second is tailgating.",
+    "Wrong: a fixed car-length measure does not grow with speed the way a time gap does.",
+    "Correct: three seconds is the minimum."
+   ],
+   "tip": "Count 'one-thousand-one…three' after the car ahead passes a sign.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Tailgating; CVC §21703",
+   "difficulty": "easy",
+   "tags": [
+    "following distance",
+    "scanning",
+    "blind spots"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_01_q03",
+   "lesson_id": "ca_sd_01",
+   "category": "Safe Driving",
+   "text": "Another driver merges into the gap ahead of you, leaving too little space. What should you do?",
+   "options": [
+    "Brake hard so the other driver notices the gap was too small",
+    "Change lanes immediately without checking",
+    "Take your foot off the accelerator to rebuild the gap"
+   ],
+   "correct_index": 2,
+   "explanation": "Easing off the gas restores following distance smoothly.",
+   "rule": "If a vehicle merges in too closely, take your foot off the accelerator to create space ahead.",
+   "option_notes": [
+    "Wrong: hard braking invites a rear-end collision.",
+    "Wrong: unchecked lane changes cause sideswipe crashes.",
+    "Correct: easing off rebuilds a safe gap."
+   ],
+   "tip": "Cut off? Ease off.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Tailgating",
+   "difficulty": "medium",
+   "tags": [
+    "following distance",
+    "scanning",
+    "blind spots"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_01_q04",
+   "lesson_id": "ca_sd_01",
+   "category": "Safe Driving",
+   "text": "A driver is tailgating you on a multilane road. What is the best response?",
+   "options": [
+    "Keep your course and speed, then move right when it is safe",
+    "Tap your brakes to warn them",
+    "Speed up to put more distance between you and the tailgater"
+   ],
+   "correct_index": 0,
+   "explanation": "Let the tailgater pass instead of engaging with them.",
+   "rule": "With a tailgater behind you, maintain your course and speed, then merge right when safe to let them pass.",
+   "option_notes": [
+    "Correct: steady, then let them go by.",
+    "Wrong: brake-checking can cause a rear-end crash.",
+    "Wrong: speeding up just leads to faster tailgating."
+   ],
+   "tip": "Tailgater: don't fight, get out of the way.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Tailgating",
+   "difficulty": "medium",
+   "tags": [
+    "following distance",
+    "scanning",
+    "blind spots"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_01_q05",
+   "lesson_id": "ca_sd_01",
+   "category": "Safe Driving",
+   "text": "When should you increase your following distance beyond three seconds?",
+   "options": [
+    "When following a vehicle at night on a lit freeway with no traffic",
+    "When following a motorcycle on a metal bridge grating or gravel",
+    "Only when the vehicle ahead is a large truck"
+   ],
+   "correct_index": 1,
+   "explanation": "Motorcycles can lose traction on metal surfaces and gravel, so extra space is needed.",
+   "rule": "Create more space when following motorcyclists on metal surfaces or gravel, when being tailgated, and in poor conditions.",
+   "option_notes": [
+    "Wrong: a lit, empty freeway is not one of the listed situations.",
+    "Correct: motorcycles may slow or wobble on these surfaces.",
+    "Wrong: trucks need extra space too, but they are not the only case."
+   ],
+   "tip": "Bike + grate/gravel = extra space.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Tailgating",
+   "difficulty": "medium",
+   "tags": [
+    "following distance",
+    "scanning",
+    "blind spots"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_01_q06",
+   "lesson_id": "ca_sd_01",
+   "category": "Safe Driving",
+   "text": "How should you check your blind spot before changing lanes?",
+   "options": [
+    "Use only the inside rearview mirror",
+    "Turn your whole body and the steering wheel toward the lane",
+    "Look over your shoulder, turning only your head"
+   ],
+   "correct_index": 2,
+   "explanation": "Only a head turn shows the area your mirrors miss.",
+   "rule": "Check blind spots by looking over your shoulder, turning only your head, so you do not steer in that direction.",
+   "option_notes": [
+    "Wrong: mirrors leave blind areas beside the vehicle.",
+    "Wrong: turning your body can pull the wheel and drift you.",
+    "Correct: a quick head turn checks the blind spot."
+   ],
+   "tip": "Head, not shoulders.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Blind Spots",
+   "difficulty": "easy",
+   "tags": [
+    "following distance",
+    "scanning",
+    "blind spots"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_01_q07",
+   "lesson_id": "ca_sd_01",
+   "category": "Safe Driving",
+   "text": "Before opening your door to get out on the street side, what should you do?",
+   "options": [
+    "Check your mirror and look over your shoulder for bicycles and vehicles",
+    "Open the door slowly, since approaching traffic is required to go around an open door",
+    "Sound the horn to warn approaching traffic"
+   ],
+   "correct_index": 0,
+   "explanation": "Opening a door into traffic can strike a cyclist or motorcyclist.",
+   "rule": "Check blind spots before opening your door; open it only when it is safe and leave it open no longer than necessary.",
+   "option_notes": [
+    "Correct: look for traffic, especially bicycles, first.",
+    "Wrong: you may not open a door into moving traffic.",
+    "Wrong: the horn is not a substitute for looking."
+   ],
+   "tip": "Look before you open.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Blind Spots; CVC §22517",
+   "difficulty": "hard",
+   "tags": [
+    "following distance",
+    "scanning",
+    "blind spots"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_01_q08",
+   "lesson_id": "ca_sd_01",
+   "category": "Safe Driving",
+   "text": "You are driving alongside another vehicle on a multilane road. Why should you avoid staying there?",
+   "options": [
+    "It is illegal to drive side by side",
+    "You may be in its blind spot",
+    "It reduces your fuel economy"
+   ],
+   "correct_index": 1,
+   "explanation": "Driving beside another vehicle can keep you hidden in its blind spot.",
+   "rule": "Avoid driving alongside other vehicles or in their blind spots; speed up or drop back so the driver can see you.",
+   "option_notes": [
+    "Wrong: driving side by side is not illegal by itself.",
+    "Correct: the other driver may not see you when changing lanes.",
+    "Wrong: the safety concern is visibility, not fuel."
+   ],
+   "tip": "Don't hide next to other cars.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Collision Avoidance",
+   "difficulty": "medium",
+   "tags": [
+    "following distance",
+    "scanning",
+    "blind spots"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_01_q09",
+   "lesson_id": "ca_sd_01",
+   "category": "Safe Driving",
+   "text": "You are stopped at a red light that turns green. What should you do before entering the intersection?",
+   "options": [
+    "Go immediately so you don't hold up traffic",
+    "Look only to the left, since traffic from that side reaches you first",
+    "Look left, right and left again for vehicles and pedestrians"
+   ],
+   "correct_index": 2,
+   "explanation": "Red-light runners and late-crossing pedestrians make it necessary to look before going on green.",
+   "rule": "Look both ways at intersections even when you have a green light or have stopped at a STOP sign.",
+   "option_notes": [
+    "Wrong: drivers running the red can strike you.",
+    "Wrong: traffic and pedestrians can come from either side.",
+    "Correct: check left-right-left before moving."
+   ],
+   "tip": "Green light? Still look both ways.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Scanning",
+   "difficulty": "hard",
+   "tags": [
+    "following distance",
+    "scanning",
+    "blind spots"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_02_q01",
+   "lesson_id": "ca_sd_02",
+   "category": "Safe Driving",
+   "text": "How do you signal a left turn with a hand signal?",
+   "options": [
+    "Left arm extended straight out",
+    "Left arm bent upward at the elbow",
+    "Left arm bent downward at the elbow"
+   ],
+   "correct_index": 0,
+   "explanation": "A straight-out arm means a left turn.",
+   "rule": "Hand signals are given with the left arm: straight out for a left turn, bent up for a right turn, bent down to slow or stop.",
+   "option_notes": [
+    "Correct: arm straight out = left.",
+    "Wrong: arm bent upward means a right turn.",
+    "Wrong: arm bent downward means slowing or stopping."
+   ],
+   "tip": "Left = straight out, like pointing left.",
+   "source": "California Driver Handbook, Section 5: An Introduction to Driving – Signaling; CVC §22111",
+   "difficulty": "easy",
+   "tags": [
+    "signals",
+    "headlights",
+    "horn"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_02_q02",
+   "lesson_id": "ca_sd_02",
+   "category": "Safe Driving",
+   "text": "What does a driver's left arm bent upward at the elbow mean?",
+   "options": [
+    "Slowing or stopping",
+    "Turning right",
+    "Turning left"
+   ],
+   "correct_index": 1,
+   "explanation": "An arm bent upward signals a right turn.",
+   "rule": "Hand signal for a right turn: left hand and arm extended and bent upward.",
+   "option_notes": [
+    "Wrong: slowing or stopping is shown with the arm bent down.",
+    "Correct: arm up means right turn.",
+    "Wrong: a left turn is the arm straight out."
+   ],
+   "tip": "Up = right.",
+   "source": "California Driver Handbook, Section 5: An Introduction to Driving – Signaling; CVC §22111",
+   "difficulty": "medium",
+   "tags": [
+    "signals",
+    "headlights",
+    "horn"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_02_q03",
+   "lesson_id": "ca_sd_02",
+   "category": "Safe Driving",
+   "text": "When must your low-beam headlights be on during the day?",
+   "options": [
+    "Whenever you are driving on a freeway or expressway",
+    "Only between 6 p.m. and 6 a.m.",
+    "Whenever conditions require your windshield wipers"
+   ],
+   "correct_index": 2,
+   "explanation": "California requires low beams when weather requires continuous use of wipers.",
+   "rule": "If conditions require windshield wipers because of rain, fog or snow, you must turn on your low-beam headlights.",
+   "option_notes": [
+    "Wrong: daytime freeway driving does not by itself require headlights.",
+    "Wrong: the night rule is based on sunset and sunrise, not fixed clock times.",
+    "Correct: wipers on, low beams on."
+   ],
+   "tip": "Wipers on? Lights on.",
+   "source": "California Driver Handbook, Section 5: An Introduction to Driving – Headlights; CVC §24400",
+   "difficulty": "easy",
+   "tags": [
+    "signals",
+    "headlights",
+    "horn"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_02_q04",
+   "lesson_id": "ca_sd_02",
+   "category": "Safe Driving",
+   "text": "When must you dim your high beams for a vehicle coming toward you?",
+   "options": [
+    "Within 500 feet",
+    "Within 300 feet",
+    "Within 1,000 feet"
+   ],
+   "correct_index": 0,
+   "explanation": "Dim high beams within 500 feet of an oncoming vehicle.",
+   "rule": "Dim high beams within 500 feet of a vehicle coming toward you and within 300 feet of a vehicle you are following.",
+   "option_notes": [
+    "Correct: 500 feet for oncoming vehicles.",
+    "Wrong: 300 feet applies to a vehicle you are following.",
+    "Wrong: 1,000 feet is the visibility threshold for turning headlights on."
+   ],
+   "tip": "Oncoming 500, following 300.",
+   "source": "California Driver Handbook, Section 5: An Introduction to Driving – Headlights; CVC §24409",
+   "difficulty": "medium",
+   "tags": [
+    "signals",
+    "headlights",
+    "horn"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_02_q05",
+   "lesson_id": "ca_sd_02",
+   "category": "Safe Driving",
+   "text": "You are following another vehicle at night with your high beams on. When must you switch to low beams?",
+   "options": [
+    "Within 100 feet of it",
+    "Within 300 feet of it",
+    "Within 500 feet of it"
+   ],
+   "correct_index": 1,
+   "explanation": "Dim within 300 feet of a vehicle you are following.",
+   "rule": "Use low beams within 300 feet of a vehicle ahead so you do not blind the driver through the mirrors.",
+   "option_notes": [
+    "Wrong: 100 feet is too close; your high beams would already glare.",
+    "Correct: 300 feet when following.",
+    "Wrong: 500 feet is the oncoming-vehicle distance."
+   ],
+   "tip": "Following = 300.",
+   "source": "California Driver Handbook, Section 5: An Introduction to Driving – Headlights; CVC §24409",
+   "difficulty": "medium",
+   "tags": [
+    "signals",
+    "headlights",
+    "horn"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_02_q06",
+   "lesson_id": "ca_sd_02",
+   "category": "Safe Driving",
+   "text": "When are headlights legally required, regardless of weather?",
+   "options": [
+    "From sunset to sunrise",
+    "From 1 hour after sunset until 1 hour before sunrise",
+    "From 30 minutes after sunset until 30 minutes before sunrise"
+   ],
+   "correct_index": 2,
+   "explanation": "Headlights are required during darkness, defined as 30 minutes after sunset to 30 minutes before sunrise.",
+   "rule": "Turn on headlights from 30 minutes after sunset until 30 minutes before sunrise, and any time you cannot see 1,000 feet ahead.",
+   "option_notes": [
+    "Wrong: the legal window starts 30 minutes after sunset, not at sunset.",
+    "Wrong: one hour is not the legal standard.",
+    "Correct: the 30-minute buffer on each end defines darkness."
+   ],
+   "tip": "30 after sunset, 30 before sunrise.",
+   "source": "California Driver Handbook, Section 5: An Introduction to Driving – Headlights; CVC §280, §24400",
+   "difficulty": "hard",
+   "tags": [
+    "signals",
+    "headlights",
+    "horn"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_02_q07",
+   "lesson_id": "ca_sd_02",
+   "category": "Safe Driving",
+   "text": "When should you use your horn?",
+   "options": [
+    "To warn others of a hazard or avoid a collision",
+    "To let another driver know they made a dangerous mistake",
+    "To ask a pedestrian to cross faster"
+   ],
+   "correct_index": 0,
+   "explanation": "The horn is a warning device.",
+   "rule": "Use the horn to let others know you are there, to warn of a hazard, or to avoid a collision.",
+   "option_notes": [
+    "Correct: the horn is for warnings.",
+    "Wrong: using the horn to scold other drivers can provoke road rage.",
+    "Wrong: honking can startle pedestrians into danger."
+   ],
+   "tip": "Horn = 'watch out', never 'hurry up'.",
+   "source": "California Driver Handbook, Section 5: An Introduction to Driving – Horn; CVC §27001",
+   "difficulty": "medium",
+   "tags": [
+    "signals",
+    "headlights",
+    "horn"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_02_q08",
+   "lesson_id": "ca_sd_02",
+   "category": "Safe Driving",
+   "text": "On a narrow mountain road, when should you tap your horn?",
+   "options": [
+    "Every time another vehicle comes into view on the road ahead or behind",
+    "When you cannot see at least 200 feet ahead, such as at a blind curve",
+    "Only when your headlights are off"
+   ],
+   "correct_index": 1,
+   "explanation": "A tap of the horn warns oncoming drivers where your view is blocked.",
+   "rule": "On narrow mountain roads, use your horn where you cannot see at least 200 feet ahead.",
+   "option_notes": [
+    "Wrong: honking at every vehicle is unnecessary and confusing.",
+    "Correct: blind spots on mountain roads call for a horn tap.",
+    "Wrong: headlights should be on in mountain areas, and the horn rule is about visibility."
+   ],
+   "tip": "Blind mountain curve: honk lightly.",
+   "source": "California Driver Handbook, Section 5: An Introduction to Driving – Horn; CVC §21662",
+   "difficulty": "hard",
+   "tags": [
+    "signals",
+    "headlights",
+    "horn"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_02_q09",
+   "lesson_id": "ca_sd_02",
+   "category": "Safe Driving",
+   "text": "Is it legal to drive with only your parking lights on?",
+   "options": [
+    "Yes, at dusk",
+    "Yes, in light fog",
+    "No, never"
+   ],
+   "correct_index": 2,
+   "explanation": "Parking lights alone are not a legal substitute for headlights.",
+   "rule": "It is illegal to drive using only parking lights; use headlights.",
+   "option_notes": [
+    "Wrong: dusk calls for headlights, not parking lights.",
+    "Wrong: fog requires low-beam headlights.",
+    "Correct: driving on parking lights alone is illegal."
+   ],
+   "tip": "Parking lights are for parking.",
+   "source": "California Driver Handbook, Section 5: An Introduction to Driving – Headlights; CVC §24800",
+   "difficulty": "easy",
+   "tags": [
+    "signals",
+    "headlights",
+    "horn"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_02_q10",
+   "lesson_id": "ca_sd_02",
+   "category": "Safe Driving",
+   "text": "You are about to pull away from the curb and no other vehicles are in sight. Should you signal?",
+   "options": [
+    "Yes, always signal when pulling away from the curb",
+    "No, signals are only needed when vehicles are near",
+    "Only if a bicyclist is visible"
+   ],
+   "correct_index": 0,
+   "explanation": "You may not see every road user, so always signal.",
+   "rule": "Signal before pulling next to or away from the curb, even if you do not see any other vehicles.",
+   "option_notes": [
+    "Correct: always signal.",
+    "Wrong: unseen bicyclists or pedestrians may be nearby.",
+    "Wrong: the rule applies whether or not you see anyone."
+   ],
+   "tip": "Signal even when it seems empty.",
+   "source": "California Driver Handbook, Section 5: An Introduction to Driving – Signaling; CVC §22107",
+   "difficulty": "medium",
+   "tags": [
+    "signals",
+    "headlights",
+    "horn"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_03_q01",
+   "lesson_id": "ca_sd_03",
+   "category": "Safe Driving",
+   "text": "How much should you reduce your speed on a wet road?",
+   "options": [
+    "By half",
+    "5 to 10 mph",
+    "To 5 mph"
+   ],
+   "correct_index": 1,
+   "explanation": "On wet roads, slow by 5 to 10 mph.",
+   "rule": "Reduce speed by 5 to 10 mph on wet roads, by half on packed snow, and to no more than 5 mph on ice.",
+   "option_notes": [
+    "Wrong: half speed is for packed snow.",
+    "Correct: 5–10 mph slower on wet pavement.",
+    "Wrong: 5 mph is for ice."
+   ],
+   "tip": "Wet 5–10, snow half, ice 5.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Driving in Hazardous Conditions",
+   "difficulty": "easy",
+   "tags": [
+    "weather",
+    "night driving",
+    "fog"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_03_q02",
+   "lesson_id": "ca_sd_03",
+   "category": "Safe Driving",
+   "text": "How fast should you drive on ice?",
+   "options": [
+    "No more than 15 mph",
+    "Half the posted speed limit",
+    "No more than 5 mph"
+   ],
+   "correct_index": 2,
+   "explanation": "Ice requires extremely slow speed.",
+   "rule": "On ice, slow to no more than 5 mph.",
+   "option_notes": [
+    "Wrong: 15 mph is too fast for ice.",
+    "Wrong: half speed is the guideline for packed snow.",
+    "Correct: 5 mph maximum on ice."
+   ],
+   "tip": "Ice = crawl at 5.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Driving in Hazardous Conditions",
+   "difficulty": "medium",
+   "tags": [
+    "weather",
+    "night driving",
+    "fog"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_03_q03",
+   "lesson_id": "ca_sd_03",
+   "category": "Safe Driving",
+   "text": "In heavy rain you cannot see farther than 100 feet. What is the highest safe speed?",
+   "options": [
+    "20 mph",
+    "30 mph",
+    "45 mph"
+   ],
+   "correct_index": 1,
+   "explanation": "With visibility under 100 feet, do not exceed 30 mph.",
+   "rule": "If you cannot see farther than 100 feet, it is not safe to drive faster than 30 mph.",
+   "option_notes": [
+    "Wrong: 20 mph is not the stated limit, though slower may be needed.",
+    "Correct: 30 mph maximum.",
+    "Wrong: 45 mph does not allow you to stop within your sight distance."
+   ],
+   "tip": "100 feet visible → 30 mph max.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Driving in Hazardous Conditions",
+   "difficulty": "medium",
+   "tags": [
+    "weather",
+    "night driving",
+    "fog"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_03_q04",
+   "lesson_id": "ca_sd_03",
+   "category": "Safe Driving",
+   "text": "Which headlights should you use when driving in fog?",
+   "options": [
+    "Low beams",
+    "High beams, so you can see farther",
+    "Parking lights only"
+   ],
+   "correct_index": 0,
+   "explanation": "High beams reflect off fog and make it harder to see.",
+   "rule": "In fog or smoke, drive slowly with low-beam headlights; never use only parking or fog lights.",
+   "option_notes": [
+    "Correct: low beams are best in fog.",
+    "Wrong: high beams reflect back and create glare.",
+    "Wrong: parking lights alone are illegal while driving."
+   ],
+   "tip": "Fog = low beams.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Fog or Heavy Smoke",
+   "difficulty": "easy",
+   "tags": [
+    "weather",
+    "night driving",
+    "fog"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_03_q05",
+   "lesson_id": "ca_sd_03",
+   "category": "Safe Driving",
+   "text": "The fog becomes so thick that you can barely see. What should you do?",
+   "options": [
+    "Keep going slowly in your lane with your hazard flashers and high beams on",
+    "Follow closely behind another vehicle's taillights",
+    "Pull completely off the road, turn on emergency flashers and wait"
+   ],
+   "correct_index": 2,
+   "explanation": "If fog is too thick to drive, get off the road and wait.",
+   "rule": "If the fog is too thick, pull off the road, turn on your emergency flashers and wait until visibility improves.",
+   "option_notes": [
+    "Wrong: driving in the lane when you cannot see risks a chain-reaction crash.",
+    "Wrong: following closely leaves no time to stop.",
+    "Correct: get out of traffic and wait."
+   ],
+   "tip": "Can't see? Pull off and wait.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Fog or Heavy Smoke",
+   "difficulty": "hard",
+   "tags": [
+    "weather",
+    "night driving",
+    "fog"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_03_q06",
+   "lesson_id": "ca_sd_03",
+   "category": "Safe Driving",
+   "text": "Which part of the road usually freezes first in cold weather?",
+   "options": [
+    "Bridges, overpasses and shaded areas",
+    "Sunny stretches of freeway",
+    "Uphill grades"
+   ],
+   "correct_index": 0,
+   "explanation": "Bridges and shaded spots lose heat faster and freeze first.",
+   "rule": "Slow down at the first sign of rain or snow; shaded areas and bridges can freeze first.",
+   "option_notes": [
+    "Correct: bridges and shade freeze before other surfaces.",
+    "Wrong: sun-warmed pavement freezes later.",
+    "Wrong: grades are not the stated freezing risk."
+   ],
+   "tip": "Bridges ice up first.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Driving in Hazardous Conditions",
+   "difficulty": "medium",
+   "tags": [
+    "weather",
+    "night driving",
+    "fog"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_03_q07",
+   "lesson_id": "ca_sd_03",
+   "category": "Safe Driving",
+   "text": "An oncoming vehicle's headlights are blinding you at night. Where should you look?",
+   "options": [
+    "Directly at its headlights to judge its position",
+    "Toward the right edge of your lane",
+    "At the center line"
+   ],
+   "correct_index": 1,
+   "explanation": "Looking at the right edge keeps you on course without being blinded.",
+   "rule": "If an oncoming driver does not dim their lights, look toward the right edge of your lane instead of at the lights.",
+   "option_notes": [
+    "Wrong: staring at the lights temporarily blinds you.",
+    "Correct: use the right edge as your guide.",
+    "Wrong: looking at the center line moves your eyes closer to the glare."
+   ],
+   "tip": "Glare: eyes to the right edge.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Darkness",
+   "difficulty": "hard",
+   "tags": [
+    "weather",
+    "night driving",
+    "fog"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_03_q08",
+   "lesson_id": "ca_sd_03",
+   "category": "Safe Driving",
+   "text": "Strong winds are blowing on the freeway. What should you avoid?",
+   "options": [
+    "Gripping the steering wheel firmly",
+    "Reducing your speed",
+    "Using cruise control"
+   ],
+   "correct_index": 2,
+   "explanation": "Cruise control reduces your ability to react to gusts.",
+   "rule": "In high winds, reduce speed, keep a firm grip on the wheel, watch for debris and do not use cruise control.",
+   "option_notes": [
+    "Wrong: a firm grip is recommended, not something to avoid.",
+    "Wrong: slowing down is recommended in wind.",
+    "Correct: do not use cruise control in high winds."
+   ],
+   "tip": "Wind: hands firm, cruise off.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – High Winds",
+   "difficulty": "medium",
+   "tags": [
+    "weather",
+    "night driving",
+    "fog"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_03_q09",
+   "lesson_id": "ca_sd_03",
+   "category": "Safe Driving",
+   "text": "The road ahead is covered by moving floodwater and you cannot tell how deep it is. What should you do?",
+   "options": [
+    "Find another route",
+    "Drive through quickly to avoid stalling",
+    "Follow the tracks of the vehicle ahead"
+   ],
+   "correct_index": 0,
+   "explanation": "Water depth is hard to judge and can sweep a vehicle off the road.",
+   "rule": "Do not drive through floodwater whose depth you cannot judge; find another route. If you must cross shallow water, drive slowly and test your brakes afterward.",
+   "option_notes": [
+    "Correct: the safest choice is another route.",
+    "Wrong: speed increases the risk of losing control or stalling.",
+    "Wrong: conditions can change after the vehicle ahead passed."
+   ],
+   "tip": "Turn around, don't drown.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Flooded Roads",
+   "difficulty": "hard",
+   "tags": [
+    "weather",
+    "night driving",
+    "fog"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_04_q01",
+   "lesson_id": "ca_sd_04",
+   "category": "Safe Driving",
+   "text": "Your car starts to skid on a slippery road. What should you do first?",
+   "options": [
+    "Brake hard",
+    "Slowly take your foot off the accelerator and steer where you want to go",
+    "Turn the wheel sharply the opposite way"
+   ],
+   "correct_index": 1,
+   "explanation": "Easing off the gas and steering where you want to go lets the tires regain grip.",
+   "rule": "If you skid, slowly remove your foot from the accelerator, do not use the brakes, and turn the steering wheel in the direction you want the vehicle to go.",
+   "option_notes": [
+    "Wrong: hard braking locks the wheels and worsens the skid.",
+    "Correct: off the gas and steer smoothly.",
+    "Wrong: sharp over-correction can spin the vehicle."
+   ],
+   "tip": "Skid: no gas, no brake, smooth steering.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Skids",
+   "difficulty": "medium",
+   "tags": [
+    "skids",
+    "emergencies",
+    "hydroplaning"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_04_q02",
+   "lesson_id": "ca_sd_04",
+   "category": "Safe Driving",
+   "text": "Your car has four-wheel anti-lock brakes (ABS) and you must stop quickly. How should you brake?",
+   "options": [
+    "Pump the brake pedal rapidly",
+    "Apply the parking brake",
+    "Press firmly and keep steady pressure on the pedal"
+   ],
+   "correct_index": 2,
+   "explanation": "With ABS, firm and steady pressure lets the system prevent lockup.",
+   "rule": "With four-wheel ABS, apply firm pressure on the brake pedal and do not pump it.",
+   "option_notes": [
+    "Wrong: pumping is for vehicles without ABS.",
+    "Wrong: the parking brake can lock the rear wheels.",
+    "Correct: firm, steady pressure."
+   ],
+   "tip": "ABS = stomp and steer, don't pump.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Skids",
+   "difficulty": "medium",
+   "tags": [
+    "skids",
+    "emergencies",
+    "hydroplaning"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_04_q03",
+   "lesson_id": "ca_sd_04",
+   "category": "Safe Driving",
+   "text": "Your car begins to hydroplane on a wet road. What should you do?",
+   "options": [
+    "Slow down gradually without braking",
+    "Brake firmly to regain traction",
+    "Speed up to push through the water"
+   ],
+   "correct_index": 0,
+   "explanation": "Braking while hydroplaning can cause a skid.",
+   "rule": "If you hydroplane, slow down gradually and do not use the brakes.",
+   "option_notes": [
+    "Correct: ease off gradually.",
+    "Wrong: braking on water can lock the wheels.",
+    "Wrong: speed causes hydroplaning in the first place."
+   ],
+   "tip": "Hydroplaning: ease off, hands steady.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Hydroplaning",
+   "difficulty": "easy",
+   "tags": [
+    "skids",
+    "emergencies",
+    "hydroplaning"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_04_q04",
+   "lesson_id": "ca_sd_04",
+   "category": "Safe Driving",
+   "text": "A front tire blows out at freeway speed. What should you do?",
+   "options": [
+    "Brake hard immediately to stop before the tire comes apart",
+    "Hold the wheel firmly, ease off the accelerator and slow gradually",
+    "Steer quickly onto the shoulder"
+   ],
+   "correct_index": 1,
+   "explanation": "Sudden braking or steering after a blowout can cause loss of control.",
+   "rule": "If a tire blows out, hold the steering wheel firmly, avoid sudden braking, gradually release the accelerator, then pull off when safe.",
+   "option_notes": [
+    "Wrong: hard braking can pull the car sharply.",
+    "Correct: firm grip, gradual slowdown.",
+    "Wrong: a sudden swerve can roll or spin the vehicle."
+   ],
+   "tip": "Blowout: hold on, slow down slowly.",
+   "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Tire Blowout",
+   "difficulty": "medium",
+   "tags": [
+    "skids",
+    "emergencies",
+    "hydroplaning"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_04_q05",
+   "lesson_id": "ca_sd_04",
+   "category": "Safe Driving",
+   "text": "Your right wheels drift off the pavement onto the shoulder. What is the correct recovery?",
+   "options": [
+    "Jerk the wheel back to the left immediately before the car slows down too much",
+    "Accelerate to climb back onto the road",
+    "Grip the wheel, ease off the accelerator, brake gently, then steer back carefully"
+   ],
+   "correct_index": 2,
+   "explanation": "Jerking the wheel can send the car across lanes.",
+   "rule": "If you drive off the pavement, grip the wheel, take your foot off the accelerator, brake gently, check traffic and steer carefully back on.",
+   "option_notes": [
+    "Wrong: a sudden jerk can cause a rollover or a crossover crash.",
+    "Wrong: speed makes it harder to return safely.",
+    "Correct: slow first, then return gently."
+   ],
+   "tip": "Off the edge: slow down, then ease back.",
+   "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Driving Off the Pavement",
+   "difficulty": "hard",
+   "tags": [
+    "skids",
+    "emergencies",
+    "hydroplaning"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_04_q06",
+   "lesson_id": "ca_sd_04",
+   "category": "Safe Driving",
+   "text": "Your car breaks down on the freeway. What should you do?",
+   "options": [
+    "Pull onto the right shoulder, exit on the right side and call for help",
+    "Stop in your lane and wait for traffic to clear",
+    "Leave the car and walk along the freeway shoulder to the next exit to find help"
+   ],
+   "correct_index": 0,
+   "explanation": "The right shoulder keeps you out of traffic, and exiting on the right keeps you away from passing vehicles.",
+   "rule": "If your vehicle breaks down on a freeway, pull onto the right shoulder, exit on the right, call 511 or use a call box, and stay buckled inside unless it is unsafe.",
+   "option_notes": [
+    "Correct: right shoulder, right side, call for help.",
+    "Wrong: stopping in a lane invites a rear-end crash.",
+    "Wrong: walking along a freeway is dangerous."
+   ],
+   "tip": "Breakdown: right shoulder, right door.",
+   "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Freeway Breakdown",
+   "difficulty": "easy",
+   "tags": [
+    "skids",
+    "emergencies",
+    "hydroplaning"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_04_q07",
+   "lesson_id": "ca_sd_04",
+   "category": "Safe Driving",
+   "text": "Your car does not have ABS and you need to stop quickly on a slippery road. What should you do?",
+   "options": [
+    "Hold the brake pedal to the floor",
+    "Gently pump the brakes",
+    "Shift into park"
+   ],
+   "correct_index": 1,
+   "explanation": "Pumping prevents the wheels from locking without ABS.",
+   "rule": "Without ABS, gently pump the brakes; if the pedal sinks to the floor, keep pumping gently or downshift and use the emergency brake carefully.",
+   "option_notes": [
+    "Wrong: holding the pedal hard locks the wheels on slick roads.",
+    "Correct: gentle pumping avoids lockup.",
+    "Wrong: shifting into park while moving can damage the transmission and cause loss of control."
+   ],
+   "tip": "No ABS = pump.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Skids",
+   "difficulty": "medium",
+   "tags": [
+    "skids",
+    "emergencies",
+    "hydroplaning"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_04_q08",
+   "lesson_id": "ca_sd_04",
+   "category": "Safe Driving",
+   "text": "After driving through deep water, your brakes feel weak. How can you dry them?",
+   "options": [
+    "Drive at freeway speed for a few miles so the air dries them",
+    "Pull the parking brake several times",
+    "Press the gas and brake pedals lightly at the same time for a short distance"
+   ],
+   "correct_index": 2,
+   "explanation": "Light pressure on both pedals creates friction that dries the brakes.",
+   "rule": "If your brakes get wet, lightly press the accelerator and brake pedal at the same time until the brakes dry.",
+   "option_notes": [
+    "Wrong: high speed with weak brakes is dangerous.",
+    "Wrong: the parking brake does not dry the service brakes.",
+    "Correct: light brake drag dries them."
+   ],
+   "tip": "Wet brakes: light gas + light brake.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Skids, Wet Brakes",
+   "difficulty": "hard",
+   "tags": [
+    "skids",
+    "emergencies",
+    "hydroplaning"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_sd_04_q09",
+   "lesson_id": "ca_sd_04",
+   "category": "Safe Driving",
+   "text": "Why should you never start your vehicle in a closed garage?",
+   "options": [
+    "Carbon monoxide can build up and kill",
+    "The engine can overheat quickly without moving air to cool it",
+    "The battery may drain"
+   ],
+   "correct_index": 0,
+   "explanation": "Exhaust contains odorless, deadly carbon monoxide.",
+   "rule": "Never start a vehicle in a closed garage; carbon monoxide can cause tiredness, dizziness, headache and death.",
+   "option_notes": [
+    "Correct: carbon monoxide poisoning is the danger.",
+    "Wrong: overheating is not the main danger.",
+    "Wrong: the battery is not the safety issue."
+   ],
+   "tip": "Closed garage + engine = CO danger.",
+   "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Carbon Monoxide",
+   "difficulty": "medium",
+   "tags": [
+    "skids",
+    "emergencies",
+    "hydroplaning"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  }
+ ]
+}
