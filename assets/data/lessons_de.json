@@ -658,5 +658,149 @@
    "Umweltbundesamt: Altöl",
    "§ 29 StVZO"
   ]
+ },
+ {
+  "id": "de_tec_01",
+  "category": "Fahrzeugtechnik",
+  "module": "Fahrwerk und Bremsen",
+  "order": 14,
+  "title": "Bremsen, ABS und ESP",
+  "minutes": 9,
+  "summary": "Wie die Bremsanlage funktioniert, was ABS und ESP leisten und wie man Bremsversagen und Überhitzung vermeidet.",
+  "sections": [
+   {
+    "heading": "Bremsanlage",
+    "body": "Die Betriebsbremse arbeitet hydraulisch: Bremsflüssigkeit überträgt die Pedalkraft auf die Radbremsen. Bremsflüssigkeit nimmt mit der Zeit Wasser auf; dadurch sinkt ihr Siedepunkt und es können Dampfblasen entstehen, die die Bremswirkung plötzlich verringern. Deshalb wird sie nach Herstellerangabe regelmäßig gewechselt. Bei langen Gefällen werden die Bremsen heiß und lassen nach (Fading) – besser einen kleineren Gang einlegen und die Motorbremse nutzen. Der Bremskraftverstärker arbeitet nur bei laufendem Motor.",
+    "bullets": [
+     "Rote Bremswarnleuchte: sofort anhalten und prüfen lassen",
+     "Bergab: gleicher Gang wie bergauf"
+    ]
+   },
+   {
+    "heading": "ABS und Bremsassistent",
+    "body": "Das Antiblockiersystem verhindert, dass die Räder bei einer Vollbremsung blockieren. Dadurch bleibt das Fahrzeug lenkbar, man kann also während der Bremsung einem Hindernis ausweichen. Bei einer Gefahrbremsung mit ABS tritt man das Bremspedal kräftig durch und hält den Druck; bei Schaltwagen zusätzlich die Kupplung treten. Das Pulsieren im Pedal ist normal. ABS verkürzt den Bremsweg nicht in jedem Fall – auf losem Schotter oder Neuschnee kann er sogar länger werden.",
+    "bullets": []
+   },
+   {
+    "heading": "ESP",
+    "body": "Das elektronische Stabilitätsprogramm erkennt, wenn das Fahrzeug über- oder untersteuert, und bremst einzelne Räder gezielt ab, um es zu stabilisieren. ESP kann die Grenzen der Physik nicht aufheben: Wer zu schnell in eine Kurve fährt, kann trotzdem von der Straße abkommen.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "ABS = lenkfähig bei Vollbremsung; Pedal voll durchtreten und halten.",
+   "Bremsflüssigkeit zieht Wasser – regelmäßig wechseln.",
+   "Lange Gefälle: Motorbremse nutzen, um Fading zu vermeiden."
+  ],
+  "exam_tips": [
+   "„ABS verkürzt den Bremsweg immer“ ist eine typische falsche Aussage.",
+   "Stotterbremsen ist mit ABS falsch – das macht das System selbst."
+  ],
+  "tags": [
+   "Bremsen",
+   "ABS",
+   "ESP",
+   "Fahrzeugtechnik"
+  ],
+  "sources": [
+   "§ 41 StVZO",
+   "ADAC: Bremsflüssigkeit und ABS",
+   "Herstellerangaben/Betriebsanleitung"
+  ]
+ },
+ {
+  "id": "de_tec_02",
+  "category": "Fahrzeugtechnik",
+  "module": "Fahrwerk und Bremsen",
+  "order": 15,
+  "title": "Reifen, Profil und Winterreifen",
+  "minutes": 9,
+  "summary": "Mindestprofiltiefe, Winterreifenpflicht mit Alpine-Symbol, Reifendruck und Verhalten bei Aquaplaning.",
+  "sections": [
+   {
+    "heading": "Profiltiefe und Zustand",
+    "body": "Die Hauptrillen eines Reifens müssen am ganzen Umfang mindestens 1,6 mm tief sein (§ 36 StVZO). Fachleute wie der ADAC empfehlen für Sommerreifen mindestens 3 mm und für Winterreifen mindestens 4 mm, weil die Haftung bei Nässe und Schnee darunter deutlich nachlässt. Am Fahrzeug dürfen nicht Diagonal- und Radialreifen gemischt werden. Der Reifendruck wird bei kalten Reifen nach Herstellerangabe geprüft.",
+    "bullets": [
+     "Gesetzliches Minimum: 1,6 mm",
+     "Empfehlung: Sommer 3 mm, Winter 4 mm"
+    ]
+   },
+   {
+    "heading": "Winterreifenpflicht",
+    "body": "Bei Glatteis, Schneeglätte, Schneematsch, Eisglätte oder Reifglätte darf ein Kraftfahrzeug nur mit Reifen gefahren werden, die die Anforderungen des § 36 Abs. 4 StVZO erfüllen (§ 2 Abs. 3a StVO). Seit dem 1. Oktober 2024 sind das nur noch Reifen mit dem Alpine-Symbol (Bergpiktogramm mit Schneeflocke); reine M+S-Reifen genügen nicht mehr. Die Pflicht ist situativ, nicht an ein Datum gebunden. Wer gegen sie verstößt, muss mit Bußgeld und einem Punkt rechnen.",
+    "bullets": []
+   },
+   {
+    "heading": "Aquaplaning",
+    "body": "Bei Wasser auf der Fahrbahn kann sich ein Wasserkeil unter den Reifen schieben, das Fahrzeug verliert den Kontakt zur Straße. Anzeichen: Die Lenkung wird plötzlich leicht. Dann auskuppeln, nicht bremsen und das Lenkrad gerade halten, bis die Reifen wieder greifen. Vorbeugend helfen gute Profiltiefe und angepasste Geschwindigkeit.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Mindestprofil 1,6 mm (§ 36 StVZO).",
+   "Winterliche Glätte: nur Reifen mit Alpine-Symbol (seit 1.10.2024).",
+   "Aquaplaning: auskuppeln, nicht bremsen, nicht lenken."
+  ],
+  "exam_tips": [
+   "Die Winterreifenpflicht hat kein festes Datum – „von Oktober bis Ostern“ ist nur eine Faustregel."
+  ],
+  "tags": [
+   "Reifen",
+   "Winterreifen",
+   "Aquaplaning"
+  ],
+  "sources": [
+   "§ 36 StVZO",
+   "§ 2 Abs. 3a StVO",
+   "ADAC: Alpine-Symbol ist Pflicht beim Winterreifen (2024)"
+  ]
+ },
+ {
+  "id": "de_tec_03",
+  "category": "Fahrzeugtechnik",
+  "module": "Licht und Kontrolle",
+  "order": 16,
+  "title": "Beleuchtung, Kontrollleuchten und Hauptuntersuchung",
+  "minutes": 9,
+  "summary": "Wann welches Licht benutzt wird, was Kontrollleuchten bedeuten und welche Fristen für die Hauptuntersuchung gelten.",
+  "sections": [
+   {
+    "heading": "Beleuchtung (§ 17 StVO)",
+    "body": "Während der Dämmerung, bei Dunkelheit oder wenn die Sichtverhältnisse es erfordern, sind die vorgeschriebenen Beleuchtungseinrichtungen zu benutzen. Nur mit Standlicht darf nicht gefahren werden. Fernlicht ist rechtzeitig abzublenden, wenn ein Fahrzeug entgegenkommt oder mit geringem Abstand vorausfährt. Nebelscheinwerfer dürfen nur bei erheblicher Sichtbehinderung durch Nebel, Schneefall oder Regen eingeschaltet werden, die Nebelschlussleuchte nur, wenn durch Nebel die Sichtweite unter 50 m liegt.",
+    "bullets": [
+     "Nebelschlussleuchte: Nebel und Sicht unter 50 m",
+     "Bei Beladung Leuchtweite anpassen"
+    ]
+   },
+   {
+    "heading": "Kontrollleuchten",
+    "body": "Rote Kontrollleuchten zeigen sicherheitskritische Störungen an, etwa zu geringen Öldruck, Bremsfehler oder zu hohe Kühlmitteltemperatur – dann so bald wie möglich anhalten und den Motor abstellen. Gelbe Leuchten weisen auf Störungen hin, die bald in einer Werkstatt geprüft werden müssen, etwa die Motorkontrollleuchte. Grüne und blaue Leuchten informieren über eingeschaltete Funktionen, z. B. Blinker oder Fernlicht.",
+    "bullets": []
+   },
+   {
+    "heading": "Hauptuntersuchung",
+    "body": "Neue Pkw müssen erstmals nach 36 Monaten zur Hauptuntersuchung, danach alle 24 Monate (§ 29 und Anlage VIII StVZO). Die Abgasuntersuchung ist Teil der HU. Die Prüfplakette am hinteren Kennzeichen zeigt, wann die nächste HU fällig ist: Die Zahl in der Mitte ist das Jahr, die oben stehende Zahl der Monat.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Nebelschlussleuchte nur bei Nebel mit Sicht unter 50 m.",
+   "Rot = anhalten; Gelb = Werkstatt; Grün/Blau = Info.",
+   "HU Pkw: erstmals nach 36 Monaten, dann alle 24 Monate."
+  ],
+  "exam_tips": [
+   "Achten Sie bei Lichtfragen darauf, ob „Nebelscheinwerfer“ oder „Nebelschlussleuchte“ gefragt ist."
+  ],
+  "tags": [
+   "Licht",
+   "Kontrollleuchten",
+   "Hauptuntersuchung"
+  ],
+  "sources": [
+   "§ 17 StVO",
+   "§ 29 StVZO",
+   "Anlage VIII StVZO",
+   "§ 23 StVO"
+  ]
  }
 ]
