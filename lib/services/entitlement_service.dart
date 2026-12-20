@@ -1,4 +1,5 @@
 import 'package:flutter/foundation.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import '../core/app_config.dart';
 import 'supabase_service.dart';
 import 'purchases/purchase_backend_stub.dart'
@@ -18,6 +19,16 @@ class EntitlementService extends ChangeNotifier {
   final PurchaseBackend _backend = PurchaseBackend();
   bool _pro = false;
   bool _plus = false;
+  DateTime? _lastVerified;
+
+  // Last store-verified state is cached so a paying user keeps access while
+  // offline or when RevenueCat is briefly unreachable. The cache only ever
+  // holds state returned by RevenueCat and expires after [_offlineGrace].
+  static const _cacheProKey = 'ent_cache_pro_v1';
+  static const _cachePlusKey = 'ent_cache_plus_v1';
+  static const _cacheAtKey = 'ent_cache_at_ms_v1';
+  static const _offlineGrace = Duration(days: 3);
+  static const _refreshThrottle = Duration(seconds: 60);
 
   bool get pro => _pro;
   bool get plus => _plus || _pro;
@@ -38,9 +49,13 @@ class EntitlementService extends ChangeNotifier {
     // verified store/RevenueCat state; stale local debug flags are never trusted.
     _pro = false;
     _plus = false;
-    notifyListeners();
 
-    if (kIsWeb || _apiKey.isEmpty) return;
+    if (kIsWeb || _apiKey.isEmpty) {
+      notifyListeners();
+      return;
+    }
+    await _loadCachedState();
+    notifyListeners();
     try {
       final uid = SupabaseService.client?.auth.currentUser?.id;
       await _backend.initialize(
@@ -49,46 +64,69 @@ class EntitlementService extends ChangeNotifier {
         proEntitlementId: AppConfig.proEntitlementId,
         plusEntitlementId: AppConfig.plusEntitlementId,
         onState: (pro, plus) {
-          _pro = pro;
-          _plus = plus || pro;
-          notifyListeners();
+          _applyState({'pro': pro, 'plus': plus});
         },
       );
-      await refresh();
+      await refresh(force: true);
     } catch (_) {
-      _pro = false;
-      _plus = false;
+      // Keep the cached verified state; never grant anything new here.
       notifyListeners();
     }
   }
 
+  Future<void> _loadCachedState() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final at = prefs.getInt(_cacheAtKey);
+      if (at == null) return;
+      final when = DateTime.fromMillisecondsSinceEpoch(at);
+      if (DateTime.now().difference(when) > _offlineGrace) return;
+      _pro = prefs.getBool(_cacheProKey) ?? false;
+      _plus = (prefs.getBool(_cachePlusKey) ?? false) || _pro;
+    } catch (_) {}
+  }
+
+  Future<void> _saveCachedState() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setBool(_cacheProKey, _pro);
+      await prefs.setBool(_cachePlusKey, _plus);
+      await prefs.setInt(_cacheAtKey, DateTime.now().millisecondsSinceEpoch);
+    } catch (_) {}
+  }
+
+  Future<void> _clearCachedState() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.remove(_cacheProKey);
+      await prefs.remove(_cachePlusKey);
+      await prefs.remove(_cacheAtKey);
+    } catch (_) {}
+  }
+
+  /// Applies a state verified by RevenueCat. A null state means the backend
+  /// gave no answer, so the current state is kept.
   Future<void> _applyState(Map<String, bool>? state) async {
-    if (state == null) {
-      _pro = false;
-      _plus = false;
-    } else {
-      _pro = state['pro'] ?? false;
-      _plus = (state['plus'] ?? false) || _pro;
-    }
+    if (state == null) return;
+    _pro = state['pro'] ?? false;
+    _plus = (state['plus'] ?? false) || _pro;
+    _lastVerified = DateTime.now();
+    await _saveCachedState();
     notifyListeners();
   }
 
-  Future<void> refresh() async {
-    if (!configured) {
-      _pro = false;
-      _plus = false;
-      notifyListeners();
-      return;
-    }
+  Future<void> refresh({bool force = false}) async {
+    if (!configured) return;
+    final last = _lastVerified;
+    if (!force && last != null && DateTime.now().difference(last) < _refreshThrottle) return;
     try {
       await _applyState(await _backend.refresh(
         proEntitlementId: AppConfig.proEntitlementId,
         plusEntitlementId: AppConfig.plusEntitlementId,
       ));
     } catch (_) {
-      _pro = false;
-      _plus = false;
-      notifyListeners();
+      // Network/store error: keep the last verified state instead of
+      // silently downgrading a paying user.
     }
   }
 
@@ -163,37 +201,38 @@ class EntitlementService extends ChangeNotifier {
         plusEntitlementId: AppConfig.plusEntitlementId,
       ));
     } catch (_) {
-      _pro = false;
-      _plus = false;
-      notifyListeners();
+      // Keep current state; the next successful refresh corrects it.
     }
   }
 
   Future<void> detachAccountIdentity() async {
-    if (!configured) {
-      _pro = false;
-      _plus = false;
-      notifyListeners();
-      return;
-    }
+    // Signing out must never leave the previous account's access behind.
+    _pro = false;
+    _plus = false;
+    _lastVerified = null;
+    await _clearCachedState();
+    notifyListeners();
+    if (!configured) return;
     try {
       await _applyState(await _backend.logOut(
         proEntitlementId: AppConfig.proEntitlementId,
         plusEntitlementId: AppConfig.plusEntitlementId,
       ));
-    } catch (_) {
-      _pro = false;
-      _plus = false;
-      notifyListeners();
-    }
+    } catch (_) {}
   }
 
-  // Kept only so older debug-only store UI references still compile.
-  // It intentionally never grants paid access: debug and release both remain
-  // Free unless RevenueCat/store verification returns a real entitlement.
+  /// Debug builds only: lets developers preview Plus/Pro screens without a
+  /// store purchase. Release builds compile this to a no-op that always
+  /// resets to Free, and the value is never written to the cache.
   Future<void> setDebugEntitlements({required bool pro, required bool plus}) async {
-    _pro = false;
-    _plus = false;
+    if (kDebugMode) {
+      _pro = pro;
+      _plus = plus || pro;
+      _lastVerified = DateTime.now().add(const Duration(days: 365));
+    } else {
+      _pro = false;
+      _plus = false;
+    }
     notifyListeners();
   }
 }
