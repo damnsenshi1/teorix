@@ -1,0 +1,518 @@
+{
+ "lessons": [
+  {
+   "id": "tr_kavram_01",
+   "category": "Trafik ve Cevre",
+   "module": "Trafik Kavramları",
+   "order": 0,
+   "title": "Karayolu ve bölümleri",
+   "minutes": 8,
+   "summary": "Karayolu, taşıt yolu, şerit, banket, yaya yolu, ayırıcı ve ada gibi yol bölümlerinin resmî tanımlarını öğretir.",
+   "sections": [
+    {
+     "heading": "Karayolu ve taşıt yolu",
+     "body": "Yönetmeliğe göre karayolu, trafik için kamunun yararlanmasına açık olan arazi şeridi, köprüler ve alanlardır. Karayolunun taşıtların genel olarak kullandığı kısmına taşıt yolu denir. Taşıt yolu, çizgilerle şeritlere bölünür; şerit, taşıtların dizi hâlinde güvenle ilerleyebilmesi için ayrılmış bölümdür.",
+     "bullets": [
+      "Karayolu: kamuya açık arazi şeridi, köprü ve alanlar.",
+      "Taşıt yolu: taşıtların kullandığı kısım.",
+      "Şerit: çizgilerle ayrılmış, tek sıra taşıt için bölüm."
+     ]
+    },
+    {
+     "heading": "Banket, yaya yolu, ayırıcı ve ada",
+     "body": "Banket, yaya yolu ayrılmamış karayolunda taşıt yolu kenarı ile şev başı veya hendek iç üst kenarı arasında kalan kısımdır; olağan olarak yaya ve hayvanlar kullanır, araçlar ise ancak zorunlu hâllerde yararlanır. Yaya yolu (kaldırım) taşıt yolu ile mülkler arasındaki, yalnız yayalara ayrılmış kısımdır. Ayırıcı, taşıt yollarını birbirinden ayıran ve geçişi engelleyen ya da zorlaştıran yapıdır; ada ise araçların giremediği, yayaların durup bekleyebildiği koruma alanıdır.",
+     "bullets": [
+      "Banket araçlar için yalnız zorunlu hâllerde kullanılır.",
+      "Ayırıcı bulunan yol bölünmüş yoldur.",
+      "Ada araçların giremeyeceği koruma alanıdır."
+     ]
+    },
+    {
+     "heading": "Geçiş yolu",
+     "body": "Geçiş yolu, bir mülke girip çıkmak için yapılan, karayoluna bağlanan ve karayolu sınır çizgisi içinde kalan yol kısmıdır. Geçiş yolunun önüne veya üzerine park etmek yasaktır; çünkü mülkten çıkacak aracın yolunu kapatır.",
+     "bullets": []
+    }
+   ],
+   "key_points": [
+    "Taşıt yolu, karayolunun taşıtlara ayrılan kısmıdır.",
+    "Banket yaya ve hayvanlar içindir; araç ancak zorunlu hâlde girer.",
+    "Ayırıcı yolu ikiye bölerse yol 'bölünmüş yol' olur.",
+    "Ada: araç giremez, yaya bekler."
+   ],
+   "exam_tips": [
+    "Banket ile yaya yolu sık karıştırılır: banket, yaya yolu olmayan yollarda bulunur.",
+    "Şerit tanımında 'dizi hâlinde' ifadesi anahtar kelimedir."
+   ],
+   "tags": [
+    "karayolu",
+    "tanım",
+    "şerit",
+    "banket"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 3"
+   ]
+  },
+  {
+   "id": "tr_kavram_02",
+   "category": "Trafik ve Cevre",
+   "module": "Trafik Kavramları",
+   "order": 0,
+   "title": "Trafik, yol kullanıcıları ve araç türleri",
+   "minutes": 9,
+   "summary": "Trafik, sürücü, yolcu, yaya, trafik kazası, geçiş hakkı ve geçiş üstünlüğü kavramlarını; otomobil, minibüs, kamyonet gibi araç tanımlarını açıklar.",
+   "sections": [
+    {
+     "heading": "Trafik ve yol kullanıcıları",
+     "body": "Trafik; yayaların, hayvanların ve araçların karayolları üzerindeki durum ve hareketleridir. Sürücü, karayolunda motorlu veya motorsuz bir aracı sevk ve idare eden kişidir; bisiklet kullanan kişi de sürücüdür. Yolcu, araçta bulunan ama sürücü ve hizmetli olmayan kişidir. Yaya ise araçta bulunmayan, karayolunda duran veya yürüyen kişidir.",
+     "bullets": [
+      "Bisikletli de sürücüdür.",
+      "Trafik kazası için en az bir aracın hareket hâlinde olması gerekir."
+     ]
+    },
+    {
+     "heading": "Geçiş hakkı ve geçiş üstünlüğü",
+     "body": "Geçiş hakkı, yayaların ve sürücülerin yolu kullanırken diğerlerine göre sahip olduğu önceliktir; örneğin yaya geçidindeki yayanın önceliği bir geçiş hakkıdır. Geçiş üstünlüğü ise ambulans, itfaiye, polis gibi belirli araçların görev sırasında, can ve mal güvenliğini tehlikeye atmamak şartıyla trafik kısıtlama ve yasaklarına bağlı olmamasıdır.",
+     "bullets": [
+      "Geçiş hakkı: herkesin sahip olabileceği öncelik.",
+      "Geçiş üstünlüğü: yalnız görevdeki belirli araçlar."
+     ]
+    },
+    {
+     "heading": "Araç ve taşıt türleri",
+     "body": "Araç; motorlu, motorsuz ve özel amaçlı taşıtlar ile iş makineleri ve lastik tekerlekli traktörlerin genel adıdır. Taşıt ise insan, hayvan ve yük taşımaya yarayan araçlardır. Otomobil sürücü dahil en çok 9 oturma yeri olan insan taşıtıdır; minibüs sürücü dahil oturma yeri 17'yi geçmeyen otobüstür; kamyonet azami yüklü ağırlığı 3.500 kg'ı geçmeyen yük taşıtıdır, bunu aşan yük taşıtı kamyondur.",
+     "bullets": [
+      "Otomobil: sürücü dahil en çok 9 koltuk.",
+      "Kamyonet: azami yüklü ağırlık en çok 3.500 kg.",
+      "Römork: motorlu araçla çekilen motorsuz araç."
+     ]
+    }
+   ],
+   "key_points": [
+    "Trafik = yaya + hayvan + araçların yoldaki hâl ve hareketleri.",
+    "Geçiş üstünlüğü yalnız görev sırasında geçerlidir.",
+    "Otomobil ≤ 9 oturma yeri (sürücü dahil).",
+    "Kamyonet ≤ 3.500 kg azami yüklü ağırlık."
+   ],
+   "exam_tips": [
+    "'Geçiş hakkı' ile 'geçiş üstünlüğü' sorularda bilerek karıştırılır.",
+    "Bisiklet kullanan kişinin 'yaya' değil 'sürücü' olduğunu unutma."
+   ],
+   "tags": [
+    "trafik",
+    "geçiş üstünlüğü",
+    "araç türleri"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 3",
+    "2918 sayılı Karayolları Trafik Kanunu md. 3"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "tr_kavram_01_q01",
+   "lesson_id": "tr_kavram_01",
+   "category": "Trafik ve Cevre",
+   "text": "Yaya yolu ayrılmamış bir karayolunda, taşıt yolu kenarı ile hendek iç üst kenarı arasında kalan kısma ne ad verilir?",
+   "options": [
+    "Banket",
+    "Refüj (ayırıcı)",
+    "Şerit",
+    "Geçiş yolu"
+   ],
+   "correct_index": 0,
+   "explanation": "Taşıt yolunun dışında, hendek ya da şeve kadar uzanan kısım banket olarak tanımlanır.",
+   "rule": "Banket; yaya yolu ayrılmamış karayolunda taşıt yolu kenarı ile şev başı veya hendek iç üst kenarı arasındaki kısımdır.",
+   "option_notes": [
+    "Doğru. Banket, yaya yolu olmayan yollarda taşıt yolu ile şev/hendek arasındaki kısımdır.",
+    "Ayırıcı iki taşıt yolunu birbirinden ayırır; yol kenarında değil yolun ortasında bulunur.",
+    "Şerit, taşıt yolunun çizgilerle bölünmüş bir parçasıdır; yol kenarındaki toprak kısım değildir.",
+    "Geçiş yolu, bir mülke girip çıkmak için yapılan yol kısmıdır; yol kenar şeridi değildir."
+   ],
+   "tip": "Banket = kaldırımı olmayan yolun 'kenar payı'.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3 (Banket)",
+   "difficulty": "easy",
+   "tags": [
+    "banket",
+    "tanım"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavram_01_q02",
+   "lesson_id": "tr_kavram_01",
+   "category": "Trafik ve Cevre",
+   "text": "Banketi olağan durumda kimler kullanır?",
+   "options": [
+    "Yavaş giden motorlu araçlar",
+    "Yayalar ve hayvanlar; araçlar yalnız zorunlu hâllerde",
+    "Yalnızca bisiklet ve motorlu bisikletler",
+    "Sollama yapmak isteyen araçlar"
+   ],
+   "correct_index": 1,
+   "explanation": "Banket öncelikle yaya ve hayvanlar içindir; araçlar arıza gibi zorunlu hâllerde banketi kullanabilir.",
+   "rule": "Banket olağan olarak yaya ve hayvanlarca kullanılır; araçlar ancak zorunlu hâllerde yararlanır.",
+   "option_notes": [
+    "Yavaş araçlar banketten değil taşıt yolunun en sağından gider; banket araç yolu değildir.",
+    "Doğru. Yönetmelik banketi yaya ve hayvanlara bırakır, araçlar ancak zorunlu hâlde yararlanır.",
+    "Banket bisikletlilere ayrılmış bir yol değildir; bisiklet yolu ayrı bir düzenlemedir.",
+    "Banketten geçme yapmak kurala aykırıdır; geçme soldaki şeritten yapılır."
+   ],
+   "tip": "Banket 'yürüyenlerin' yeridir; aracın oraya çıkması istisnadır.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3 (Banket)",
+   "difficulty": "medium",
+   "tags": [
+    "banket"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavram_01_q03",
+   "lesson_id": "tr_kavram_01",
+   "category": "Trafik ve Cevre",
+   "text": "Taşıtların dizi hâlinde güvenle ilerleyebilmesi için taşıt yolunun çizgilerle ayrılmış bölümüne ne denir?",
+   "options": [
+    "Banket",
+    "Şerit",
+    "Kavşak",
+    "Ada"
+   ],
+   "correct_index": 1,
+   "explanation": "Taşıt yolunu boyuna bölen çizgilerin oluşturduğu her bölüm bir şerittir.",
+   "rule": "Şerit; taşıtların dizi hâlinde güvenli seyredebilmesi için taşıt yolunun çizgilerle ayrılmış bölümüdür.",
+   "option_notes": [
+    "Banket taşıt yolunun dışında kalan kenar kısımdır; çizgilerle ayrılan sürüş bölümü değildir.",
+    "Doğru. Şerit, tek sıra taşıt için çizgilerle ayrılmış bölümdür.",
+    "Kavşak iki ya da daha fazla yolun kesiştiği ortak alandır.",
+    "Ada araçların giremediği, yayaların beklediği koruma alanıdır."
+   ],
+   "tip": "Bir sıra araç = bir şerit.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3 (Şerit)",
+   "difficulty": "easy",
+   "tags": [
+    "şerit",
+    "tanım"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavram_01_q04",
+   "lesson_id": "tr_kavram_01",
+   "category": "Trafik ve Cevre",
+   "text": "Taşıt yollarını birbirinden ayıran ve araçların karşı tarafa geçişini engelleyen ya da zorlaştıran yapıya ne denir?",
+   "options": [
+    "Ayırıcı",
+    "Banket",
+    "Geçiş yolu",
+    "Yaya yolu"
+   ],
+   "correct_index": 0,
+   "explanation": "Ayırıcı (halk arasında refüj) karşılıklı trafik akımlarını fiziksel olarak ayırır.",
+   "rule": "Ayırıcı; taşıt yollarını veya yol bölümlerini ayıran, geçişi engelleyen ya da zorlaştıran yapı, tertibat veya gereçtir.",
+   "option_notes": [
+    "Doğru. Ayırıcı, taşıt yollarını ayıran ve geçişi engelleyen/zorlaştıran yapıdır.",
+    "Banket yol kenarındaki kısımdır; iki taşıt yolunu birbirinden ayırmaz.",
+    "Geçiş yolu mülke giriş-çıkış içindir; trafik yönlerini ayırmaz.",
+    "Yaya yolu taşıt yolu ile mülkler arasındaki yaya kısmıdır."
+   ],
+   "tip": "Ayırıcı varsa yol 'bölünmüş yol' sayılır.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3 (Ayırıcı)",
+   "difficulty": "medium",
+   "tags": [
+    "ayırıcı",
+    "bölünmüş yol"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavram_01_q05",
+   "lesson_id": "tr_kavram_01",
+   "category": "Trafik ve Cevre",
+   "text": "Araçların giremediği, yayaların karşıya geçerken durup bekleyebildiği ve koruyucu tertibatla belirlenmiş alana ne ad verilir?",
+   "options": [
+    "Banket",
+    "Ada",
+    "Kavşak ortak alanı",
+    "Bisiklet yolu"
+   ],
+   "correct_index": 1,
+   "explanation": "Ada, yayaların güvenle bekleyip taşıtlara inip bindiği korumalı alandır.",
+   "rule": "Ada; yayaların geçip durabildiği, taşıttan inip bindiği, araçların giremediği, koruyucu tertibatla belirlenmiş alandır.",
+   "option_notes": [
+    "Banket yol kenarında bulunur ve zorunlu hâlde araçlar da kullanabilir.",
+    "Doğru. Ada, yayaların bekleyebildiği, araçların giremediği alandır.",
+    "Kavşak ortak alanı araçların geçtiği alandır; araçlara kapalı değildir.",
+    "Bisiklet yolu bisikletlilere ayrılmıştır; yayaların bekleme alanı değildir."
+   ],
+   "tip": "Ada = yayanın 'sığınağı'.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3 (Ada)",
+   "difficulty": "medium",
+   "tags": [
+    "ada",
+    "yaya"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavram_01_q06",
+   "lesson_id": "tr_kavram_01",
+   "category": "Trafik ve Cevre",
+   "text": "Bir mülke girip çıkmak için yapılan, karayoluna bağlanan ve karayolu sınırı içinde kalan yol kısmının önüne park edilmesiyle ilgili kural hangisidir?",
+   "options": [
+    "Mülk sahibinin aracı değilse 5 dakika park edilebilir",
+    "Yalnız gece saatlerinde park yasaktır",
+    "Dörtlü ikaz lambaları yakılırsa park edilebilir",
+    "Geçiş yolu önüne ve üzerine park etmek yasaktır"
+   ],
+   "correct_index": 3,
+   "explanation": "Geçiş yolu mülkten çıkacak aracın yoludur; önünü kapatmak park yasağıdır.",
+   "rule": "Geçiş yollarının önü ve üzeri, parketmenin yasak olduğu yerler arasındadır.",
+   "option_notes": [
+    "5 dakika duraklamada bekleme süresidir; geçiş yolu önüne park yine yasaktır.",
+    "Yasak saatle sınırlı değildir; mülkten çıkışı her zaman engeller.",
+    "Dörtlüler park yasağını kaldırmaz; yalnız uyarı amaçlıdır.",
+    "Doğru. Geçiş yollarının önü ve üzeri park yasağı kapsamındadır."
+   ],
+   "tip": "Kapı önü = park yok.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3 (Geçiş yolu) ve md. 115",
+   "difficulty": "hard",
+   "tags": [
+    "geçiş yolu",
+    "park"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavram_01_q07",
+   "lesson_id": "tr_kavram_01",
+   "category": "Trafik ve Cevre",
+   "text": "Yönetmeliğe göre 'karayolu' kavramı neyi kapsar?",
+   "options": [
+    "Trafik için kamunun yararlanmasına açık arazi şeridi, köprüler ve alanları",
+    "Yalnızca asfalt kaplı taşıt yollarını",
+    "Sadece şehirlerarası yolları",
+    "Yalnızca motorlu taşıtların girebildiği yolları"
+   ],
+   "correct_index": 0,
+   "explanation": "Karayolu tanımı geniştir: kamuya açık arazi şeridi ile köprü ve alanlar dahildir.",
+   "rule": "Karayolu; trafik için kamunun yararlanmasına açık olan arazi şeridi, köprüler ve alanlardır.",
+   "option_notes": [
+    "Doğru. Tanım köprü ve alanları da içine alır.",
+    "Kaplama türü tanımda ölçüt değildir; toprak yol da kamuya açıksa karayoludur.",
+    "Şehir içi caddeler de karayoludur; tanım yerleşim yeri ayrımı yapmaz.",
+    "Bu tanım otoyola yakındır; karayolu yaya ve motorsuz araçlara da açıktır."
+   ],
+   "tip": "'Kamuya açık' ifadesi karayolunu özel alandan ayırır.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3 (Karayolu)",
+   "difficulty": "medium",
+   "tags": [
+    "karayolu",
+    "tanım"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavram_02_q01",
+   "lesson_id": "tr_kavram_02",
+   "category": "Trafik ve Cevre",
+   "text": "Karayolunda bisiklet kullanan kişi trafik mevzuatına göre hangi gruptadır?",
+   "options": [
+    "Yaya",
+    "Sürücü",
+    "Yolcu",
+    "Hizmetli"
+   ],
+   "correct_index": 1,
+   "explanation": "Bisiklet motorsuz bir araçtır; onu yöneten kişi sürücü sayılır.",
+   "rule": "Sürücü; karayolunda motorlu veya motorsuz bir aracı sevk ve idare eden kişidir.",
+   "option_notes": [
+    "Yaya araçta bulunmayan kişidir; bisiklet kullanan kişi bir aracı yönetmektedir.",
+    "Doğru. Motorlu veya motorsuz bir aracı sevk ve idare eden herkes sürücüdür.",
+    "Yolcu aracı kullanmayan, araçta bulunan kişidir; bisikleti süren kişi yolcu değildir.",
+    "Hizmetli araçta görevli kişidir; bisiklet kullanan kişiyi tanımlamaz."
+   ],
+   "tip": "Pedal çeviren de direksiyon tutan gibi sürücüdür.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3 (Sürücü)",
+   "difficulty": "easy",
+   "tags": [
+    "sürücü",
+    "bisiklet"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavram_02_q02",
+   "lesson_id": "tr_kavram_02",
+   "category": "Trafik ve Cevre",
+   "text": "Görev sırasındaki ambulansın, can ve mal güvenliğini tehlikeye atmamak şartıyla kırmızı ışıkta geçebilmesi hangi kavramla açıklanır?",
+   "options": [
+    "Geçiş hakkı",
+    "Takip hakkı",
+    "Öncelikli yol hakkı",
+    "Geçiş üstünlüğü"
+   ],
+   "correct_index": 3,
+   "explanation": "Ambulans, itfaiye ve polis gibi araçlar görevdeyken geçiş üstünlüğüne sahiptir.",
+   "rule": "Geçiş üstünlüğü; görev sırasında belirli araç sürücülerinin, can ve mal güvenliğini tehlikeye atmamak şartıyla trafik kısıtlama ve yasaklarına bağlı olmamasıdır.",
+   "option_notes": [
+    "Geçiş hakkı yol kullanıcılarının birbirine göre önceliğidir; yasaklardan muafiyet anlamına gelmez.",
+    "Mevzuatta böyle bir kavram yoktur; takip mesafesiyle karıştırılmamalıdır.",
+    "Ana yol önceliği yol türüne bağlıdır; aracın görevine bağlı muafiyet değildir.",
+    "Doğru. Görevdeki belirli araçların kısıtlama ve yasaklara bağlı olmaması geçiş üstünlüğüdür."
+   ],
+   "tip": "'Üstünlük' yasaklardan muafiyet, 'hak' sıradaki önceliktir.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3 (Geçiş üstünlüğü)",
+   "difficulty": "medium",
+   "tags": [
+    "geçiş üstünlüğü"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavram_02_q03",
+   "lesson_id": "tr_kavram_02",
+   "category": "Trafik ve Cevre",
+   "text": "Yaya geçidine gelmiş bir yayanın, yaklaşan araçlardan önce geçebilmesi hangi kavramla ifade edilir?",
+   "options": [
+    "Geçiş üstünlüğü",
+    "Duraklama hakkı",
+    "Geçiş hakkı",
+    "Mecburi yön"
+   ],
+   "correct_index": 2,
+   "explanation": "Yaya geçidinde öncelik yayadadır; bu bir geçiş hakkıdır.",
+   "rule": "Geçiş hakkı; yayaların ve araç sürücülerinin yolu kullanırken diğerlerine göre sahip olduğu öncelik hakkıdır.",
+   "option_notes": [
+    "Geçiş üstünlüğü yalnız görevdeki belirli araçlara tanınır; yayalara değil.",
+    "Duraklama aracın kısa süreli durdurulmasıdır; öncelik kavramı değildir.",
+    "Doğru. Yayanın diğer yol kullanıcılarına göre önceliği geçiş hakkıdır.",
+    "Mecburi yön bir levha türüdür; öncelik kavramı değildir."
+   ],
+   "tip": "Hak herkese, üstünlük göreve verilir.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3 (Geçiş hakkı)",
+   "difficulty": "medium",
+   "tags": [
+    "geçiş hakkı",
+    "yaya"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavram_02_q04",
+   "lesson_id": "tr_kavram_02",
+   "category": "Trafik ve Cevre",
+   "text": "Yönetmeliğe göre otomobil, sürücü dahil en fazla kaç oturma yeri olan insan taşıtıdır?",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "17"
+   ],
+   "correct_index": 1,
+   "explanation": "Sürücü dahil 9 oturma yerini aşan yolcu taşıtı otomobil sayılmaz.",
+   "rule": "Otomobil; sürücü dahil en fazla 9 oturma yeri olan, insan taşımak için imal edilmiş motorlu taşıttır.",
+   "option_notes": [
+    "8 sayısı sürücü hariç koltuk sayısı gibi düşünülerek yapılan yaygın bir hatadır.",
+    "Doğru. Otomobil sürücü dahil en çok 9 oturma yerine sahiptir.",
+    "10 ve üzeri oturma yeri olan yolcu taşıtları otobüs/minibüs sınıfına girer.",
+    "17, minibüsün sürücü dahil oturma yeri üst sınırıdır."
+   ],
+   "tip": "9'a kadar otomobil, 17'ye kadar minibüs.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3 (Otomobil)",
+   "difficulty": "medium",
+   "tags": [
+    "otomobil",
+    "araç türleri"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavram_02_q05",
+   "lesson_id": "tr_kavram_02",
+   "category": "Trafik ve Cevre",
+   "text": "Kamyoneti kamyondan ayıran ölçüt nedir?",
+   "options": [
+    "Kasasının kapalı olması",
+    "Azami yüklü ağırlığının 7.500 kg'ı geçmemesi",
+    "Dizel motorlu olmaması",
+    "Azami yüklü ağırlığının 3.500 kg'ı geçmemesi"
+   ],
+   "correct_index": 3,
+   "explanation": "Ayrım ağırlığa göre yapılır: 3.500 kg ve altı kamyonet.",
+   "rule": "Kamyonet; azami yüklü ağırlığı 3.500 kg'ı geçmeyen, yük taşımak için imal edilmiş motorlu taşıttır.",
+   "option_notes": [
+    "Kasa tipi sınıflandırma ölçütü değildir; açık kasalı kamyonet de vardır.",
+    "7.500 kg, C1 sınıfı ehliyetin kamyon üst sınırıdır; kamyonet ölçütü değildir.",
+    "Yakıt türü araç sınıfını belirlemez.",
+    "Doğru. 3.500 kg'a kadar yük taşıtı kamyonet, üzeri kamyondur."
+   ],
+   "tip": "3,5 ton çizgisi: altı kamyonet, üstü kamyon.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3 (Kamyonet, Kamyon)",
+   "difficulty": "medium",
+   "tags": [
+    "kamyonet",
+    "araç türleri"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavram_02_q06",
+   "lesson_id": "tr_kavram_02",
+   "category": "Trafik ve Cevre",
+   "text": "Aşağıdaki olaylardan hangisi tanım gereği 'trafik kazası' sayılır?",
+   "options": [
+    "Park hâlindeki araca rüzgârla devrilen ağacın zarar vermesi",
+    "Seyir hâlindeki bir otomobilin park hâlindeki araca çarpıp hasar vermesi",
+    "Kaldırımda yürüyen iki yayanın çarpışıp düşmesi",
+    "Garajda motoru çalıştırılırken aracın yanması"
+   ],
+   "correct_index": 1,
+   "explanation": "Trafik kazası için karayolunda en az bir aracın hareket hâlinde olması ve ölüm, yaralanma ya da zarar doğması gerekir.",
+   "rule": "Trafik kazası; karayolunda hareket hâlindeki bir veya birden fazla aracın karıştığı, ölüm, yaralanma veya zararla sonuçlanan olaydır.",
+   "option_notes": [
+    "Burada hareket hâlinde bir araç yoktur; tanımın temel unsuru eksiktir.",
+    "Doğru. En az bir aracın hareket hâlinde olduğu ve hasarla sonuçlanan olay trafik kazasıdır.",
+    "Olaya hiçbir araç karışmamıştır; trafik kazası tanımı araç gerektirir.",
+    "Garaj karayolu değildir ve araç seyir hâlinde değildir."
+   ],
+   "tip": "Kaza = karayolu + hareketli araç + zarar.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3 (Trafik kazası)",
+   "difficulty": "hard",
+   "tags": [
+    "trafik kazası",
+    "tanım"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavram_02_q07",
+   "lesson_id": "tr_kavram_02",
+   "category": "Trafik ve Cevre",
+   "text": "Römork nedir?",
+   "options": [
+    "Motorlu bir araçla çekilen, insan veya yük taşıyan motorsuz araç",
+    "Römork ve yarı römork çekmek için yapılmış motorlu araç",
+    "Azami yüklü ağırlığı 3.500 kg'ı geçmeyen yük taşıtı",
+    "Tarımda kullanılan lastik tekerlekli motorlu araç"
+   ],
+   "correct_index": 0,
+   "explanation": "Römork motorsuzdur ve bir motorlu araç tarafından çekilir.",
+   "rule": "Römork; motorlu bir araçla çekilen, insan veya yük taşımak için imal edilmiş motorsuz araçtır.",
+   "option_notes": [
+    "Doğru. Römorkun kendi motoru yoktur; motorlu araçla çekilir.",
+    "Bu çekicinin tanımıdır; römork çekilen araçtır.",
+    "Bu tanım römorku değil kamyoneti anlatır.",
+    "Bu lastik tekerlekli traktörün tanımıdır."
+   ],
+   "tip": "Çeken çekici, çekilen römork.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3 (Römork)",
+   "difficulty": "easy",
+   "tags": [
+    "römork",
+    "araç türleri"
+   ],
+   "visual_key": null
+  }
+ ]
+}
