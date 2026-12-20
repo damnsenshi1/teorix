@@ -196,5 +196,199 @@
    "RVV 1990 art. 25",
    "RVV 1990 art. 26"
   ]
+ },
+ {
+  "id": "nl_vr_01",
+  "category": "Voorrang en voor laten gaan",
+  "module": "Kruispunten",
+  "order": 5,
+  "title": "Gelijkwaardige kruispunten",
+  "minutes": 9,
+  "summary": "Op een kruispunt zonder borden, lichten of haaientanden geldt de hoofdregel: verkeer van rechts gaat voor. Met twee belangrijke uitzonderingen.",
+  "sections": [
+   {
+    "heading": "Rechts gaat voor",
+    "body": "Op een gelijkwaardig kruispunt moet je voorrang verlenen aan bestuurders die van rechts naderen (RVV 1990 art. 15 lid 1). Bestuurders zijn alle weggebruikers behalve voetgangers: dus ook fietsers, bromfietsers en ruiters. Komt iemand van links, dan heb jij voorrang op hem, maar je blijft natuurlijk opletten of hij dat ook doet.",
+    "bullets": [
+     "Van rechts = voorrang verlenen.",
+     "Ook een fietser of ruiter van rechts gaat voor."
+    ]
+   },
+   {
+    "heading": "Uitzonderingen: onverhard en tram",
+    "body": "Wie van een onverharde weg komt, verleent voorrang aan verkeer op een verharde weg, ook als dat van links komt. Daarnaast verlenen alle bestuurders voorrang aan trams (art. 15). Borden en haaientanden gaan wel boven deze regels: staan er voor de tram haaientanden, dan moet ook de tram voorrang verlenen (art. 63). Verder mag je een kruispunt nooit blokkeren: rijd pas door als je het kruispunt ook weer kunt verlaten (art. 14).",
+    "bullets": [
+     "Onverhard verleent voorrang aan verhard.",
+     "Tram heeft voorrang, tenzij borden iets anders regelen.",
+     "Kruispunt nooit blokkeren."
+    ]
+   }
+  ],
+  "key_points": [
+   "Gelijkwaardig kruispunt: verkeer van rechts gaat voor (art. 15).",
+   "Onverharde weg verleent voorrang aan verharde weg.",
+   "Trams hebben voorrang op kruispunten.",
+   "Een kruispunt niet blokkeren (art. 14)."
+  ],
+  "exam_tips": [
+   "Kijk eerst of er borden, haaientanden of lichten zijn; pas daarna geldt 'rechts gaat voor'.",
+   "Een zandweg die uitkomt op asfalt is een klassieke strikvraag."
+  ],
+  "tags": [
+   "voorrang",
+   "gelijkwaardig kruispunt",
+   "tram"
+  ],
+  "sources": [
+   "RVV 1990 art. 14",
+   "RVV 1990 art. 15",
+   "RVV 1990 art. 63"
+  ]
+ },
+ {
+  "id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "module": "Voorrangsborden",
+  "order": 6,
+  "title": "Voorrangsborden, haaientanden en lichten",
+  "minutes": 9,
+  "summary": "Welke borden voorrang regelen (B1 t/m B7), wat haaientanden betekenen en wat er gebeurt als verkeerslichten en borden elkaar tegenspreken.",
+  "sections": [
+   {
+    "heading": "De B-borden",
+    "body": "Bord B1 geeft een voorrangsweg aan: op de kruispunten van die weg heb je voorrang. B2 is het einde van de voorrangsweg. B3 betekent dat je op het eerstvolgende kruispunt voorrang hebt; B4 en B5 doen hetzelfde voor een zijweg links of rechts. B6 (omgekeerde driehoek) betekent dat je voorrang verleent aan bestuurders op de kruisende weg. Bij B7 (STOP) moet je eerst volledig stoppen en daarna voorrang verlenen.",
+    "bullets": [
+     "B1/B3 = jij hebt voorrang.",
+     "B6/B7 = jij verleent voorrang; bij B7 altijd eerst stoppen."
+    ]
+   },
+   {
+    "heading": "Haaientanden en rangorde",
+    "body": "Haaientanden (witte driehoeken op het wegdek met de punt naar je toe) betekenen dat je voorrang verleent aan bestuurders op de kruisende weg (RVV 1990 art. 80). Verkeerstekens gaan boven de verkeersregels (art. 63) en verkeerslichten gaan boven tekens die de voorrang regelen (art. 64). Brandt het licht op groen, dan mag je dus doorrijden, ook al staat er een B6. Zijn de lichten uit of knippert geel, dan gelden de borden en haaientanden weer.",
+    "bullets": [
+     "Haaientanden = voorrang verlenen.",
+     "Licht gaat boven voorrangsbord."
+    ]
+   }
+  ],
+  "key_points": [
+   "B1 voorrangsweg, B2 einde voorrangsweg.",
+   "B3: voorrang op het eerstvolgende kruispunt.",
+   "B6 voorrang verlenen, B7 stoppen en voorrang verlenen.",
+   "Haaientanden = voorrang verlenen (art. 80).",
+   "Verkeerslichten gaan boven voorrangsborden (art. 64)."
+  ],
+  "exam_tips": [
+   "Een STOP-vraag test of je ook stopt als de weg vrij is: dat moet altijd.",
+   "Lichten uit of geel knipperend: kijk naar de borden."
+  ],
+  "tags": [
+   "voorrangsborden",
+   "haaientanden",
+   "verkeerslichten"
+  ],
+  "sources": [
+   "RVV 1990 bijlage 1, borden B1-B7",
+   "RVV 1990 art. 63",
+   "RVV 1990 art. 64",
+   "RVV 1990 art. 75",
+   "RVV 1990 art. 79",
+   "RVV 1990 art. 80"
+  ]
+ },
+ {
+  "id": "nl_vr_03",
+  "category": "Voorrang en voor laten gaan",
+  "module": "Afslaan en manoeuvres",
+  "order": 7,
+  "title": "Afslaan en bijzondere manoeuvres",
+  "minutes": 8,
+  "summary": "Wie gaat voor als je afslaat, wegrijdt, een uitrit verlaat, invoegt of van rijstrook wisselt.",
+  "sections": [
+   {
+    "heading": "Afslaan",
+    "body": "Wie afslaat, laat het tegemoetkomende verkeer op dezelfde weg voorgaan, en ook het verkeer dat naast of vlak achter je op dezelfde weg rijdt, zoals fietsers rechts van je (RVV 1990 art. 18). Sla je linksaf, dan laat je ook tegemoetkomende bestuurders voorgaan die op hetzelfde kruispunt rechtsaf slaan. Voor trams gelden deze afslaanregels niet: een afslaande tram hoeft het rechtdoorgaande verkeer niet voor te laten gaan.",
+    "bullets": [
+     "Afslaan = rechtdoorgaand verkeer op dezelfde weg gaat voor.",
+     "Linksaf laat ook tegemoetkomend rechtsaf voorgaan."
+    ]
+   },
+   {
+    "heading": "Bijzondere manoeuvres",
+    "body": "Bij een bijzondere manoeuvre laat je al het andere verkeer voorgaan (art. 54). Daaronder vallen: wegrijden vanaf een parkeerplaats of de kant van de weg, achteruitrijden, keren, een uitrit in- of uitrijden, invoegen en van rijstrook wisselen. Kom je een uitrit uit over het trottoir, dan laat je dus ook voetgangers en fietsers voorgaan.",
+    "bullets": [
+     "Uitrit, wegrijden, keren, achteruit: iedereen gaat voor.",
+     "Invoegen en rijstrook wisselen: verkeer op de strook gaat voor."
+    ]
+   }
+  ],
+  "key_points": [
+   "Afslaand verkeer laat rechtdoorgaand verkeer op dezelfde weg voorgaan (art. 18).",
+   "Linksaf laat tegemoetkomend rechtsaf voorgaan.",
+   "Afslaanregels gelden niet voor trams.",
+   "Bijzondere manoeuvre = al het verkeer voor laten gaan (art. 54)."
+  ],
+  "exam_tips": [
+   "Bij afslaan voorrang verwar je makkelijk met 'van rechts': afslaan gaat over dezelfde weg.",
+   "Uitrit = altijd voor laten gaan, ook voetgangers."
+  ],
+  "tags": [
+   "afslaan",
+   "bijzondere manoeuvre",
+   "invoegen"
+  ],
+  "sources": [
+   "RVV 1990 art. 18",
+   "RVV 1990 art. 54",
+   "RVV 1990 art. 15"
+  ]
+ },
+ {
+  "id": "nl_vr_04",
+  "category": "Voorrang en voor laten gaan",
+  "module": "Voetgangers en openbaar vervoer",
+  "order": 8,
+  "title": "Voetgangers, bussen en hulpdiensten",
+  "minutes": 8,
+  "summary": "Wanneer laat je voetgangers, bussen, trams en voorrangsvoertuigen voorgaan?",
+  "sections": [
+   {
+    "heading": "Voetgangers",
+    "body": "Bij een voetgangersoversteekplaats (zebra) laat je voetgangers voorgaan die oversteken of op het punt staan dat te doen (RVV 1990 art. 49). Dat geldt niet als voor de voetganger een rood voetgangerslicht geldt. Blinden met een witte stok en mensen die zich moeilijk kunnen voortbewegen laat je altijd voorgaan, ook buiten een zebra.",
+    "bullets": [
+     "Zebra: voetganger op of bij de oversteek gaat voor.",
+     "Witte stok: altijd voor laten gaan."
+    ]
+   },
+   {
+    "heading": "Bussen, trams en voorrangsvoertuigen",
+    "body": "Binnen de bebouwde kom geef je een lijnbus die bij een halte wil wegrijden en richting aangeeft de gelegenheid om weg te rijden (art. 56). Stilstaande trams en bussen waar mensen in- en uitstappen passeer je zo dat die passagiers veilig kunnen in- en uitstappen (art. 52). Voorrangsvoertuigen met blauw zwaailicht en/of tweetonige hoorn laat je altijd voorgaan (art. 50); maak ruimte zonder gevaar te veroorzaken.",
+    "bullets": [
+     "Bus binnen de kom die richting aangeeft: laten wegrijden.",
+     "Zwaailicht en sirene: ruimte maken en voor laten gaan."
+    ]
+   }
+  ],
+  "key_points": [
+   "Zebra: voetgangers die oversteken of willen oversteken gaan voor (art. 49).",
+   "Niet bij een rood voetgangerslicht.",
+   "Bus binnen de bebouwde kom laten wegrijden als hij richting aangeeft (art. 56).",
+   "Voorrangsvoertuigen altijd voor laten gaan (art. 50)."
+  ],
+  "exam_tips": [
+   "De busregel geldt alleen binnen de bebouwde kom.",
+   "'Op het punt staan over te steken' telt ook: wacht niet tot iemand al op de zebra staat."
+  ],
+  "tags": [
+   "voetgangers",
+   "bus",
+   "hulpdiensten"
+  ],
+  "sources": [
+   "RVV 1990 art. 49",
+   "RVV 1990 art. 50",
+   "RVV 1990 art. 52",
+   "RVV 1990 art. 56"
+  ]
  }
 ]

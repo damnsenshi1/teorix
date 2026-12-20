@@ -907,5 +907,878 @@
    "gehandicaptenparkeerplaats"
   ],
   "visual_key": null
+ },
+ {
+  "id": "nl_vr_01_q01",
+  "lesson_id": "nl_vr_01",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je nadert een kruispunt zonder borden, haaientanden of verkeerslichten. Van rechts komt een personenauto. Wie gaat voor?",
+  "options": [
+   "De auto van rechts",
+   "Jij, als je als eerste bij het kruispunt bent",
+   "Degene die rechtdoor gaat"
+  ],
+  "correct_index": 0,
+  "explanation": "Op een gelijkwaardig kruispunt heeft verkeer van rechts voorrang.",
+  "rule": "Op kruispunten verlenen bestuurders voorrang aan van rechts naderende bestuurders (RVV 1990 art. 15 lid 1).",
+  "option_notes": [
+   "Goed: verkeer van rechts gaat voor.",
+   "Fout: wie het eerst aankomt speelt geen rol bij de voorrangsregel.",
+   "Fout: rechtdoor gaan geeft op zich geen voorrang op een gelijkwaardig kruispunt."
+  ],
+  "tip": "Geen borden? Kijk naar rechts.",
+  "source": "RVV 1990 art. 15",
+  "difficulty": "easy",
+  "tags": [
+   "gelijkwaardig kruispunt"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_01_q02",
+  "lesson_id": "nl_vr_01",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je rijdt op een onverharde zandweg en komt uit op een geasfalteerde weg. Van links nadert een auto op het asfalt. Er staan geen borden. Wie gaat voor?",
+  "options": [
+   "Jij, want de auto komt van links",
+   "De auto op de verharde weg",
+   "Wie het langzaamst rijdt"
+  ],
+  "correct_index": 1,
+  "explanation": "Een bestuurder op een onverharde weg verleent voorrang aan bestuurders op de verharde weg, ongeacht de richting.",
+  "rule": "Bestuurders op een onverharde weg verlenen voorrang aan bestuurders op een verharde weg (RVV 1990 art. 15 lid 2).",
+  "option_notes": [
+   "Fout: de onverhard-regel gaat hier boven 'rechts gaat voor'.",
+   "Goed: verhard gaat voor onverhard.",
+   "Fout: snelheid bepaalt de voorrang niet."
+  ],
+  "tip": "Zand op asfalt = voorrang verlenen.",
+  "source": "RVV 1990 art. 15",
+  "difficulty": "medium",
+  "tags": [
+   "onverharde weg"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_01_q03",
+  "lesson_id": "nl_vr_01",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Op een gelijkwaardig kruispunt nadert van links een tram. Jij gaat rechtdoor. Wie gaat voor?",
+  "options": [
+   "Jij, de tram komt van links",
+   "Jij, als je richting aangeeft",
+   "De tram"
+  ],
+  "correct_index": 2,
+  "explanation": "Trams hebben op kruispunten voorrang, ook als ze van links komen.",
+  "rule": "Bestuurders verlenen op kruispunten voorrang aan trams (RVV 1990 art. 15).",
+  "option_notes": [
+   "Fout: de tramregel gaat boven 'rechts gaat voor'.",
+   "Fout: richting aangeven geeft geen voorrang.",
+   "Goed: de tram heeft hier voorrang."
+  ],
+  "tip": "Tram wint op een gelijkwaardig kruispunt.",
+  "source": "RVV 1990 art. 15",
+  "difficulty": "easy",
+  "tags": [
+   "tram"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_01_q04",
+  "lesson_id": "nl_vr_01",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Op een gelijkwaardig kruispunt komt van rechts een fietser. Jij wilt rechtdoor met de auto. Wat doe je?",
+  "options": [
+   "Doorrijden: een auto heeft voorrang op een fietser",
+   "Claxonneren en dan doorrijden",
+   "De fietser voor laten gaan"
+  ],
+  "correct_index": 2,
+  "explanation": "Een fietser is ook een bestuurder; van rechts heeft hij voorrang.",
+  "rule": "Voorrang van rechts geldt voor alle bestuurders, dus ook fietsers (RVV 1990 art. 15 lid 1).",
+  "option_notes": [
+   "Fout: het soort voertuig maakt niet uit voor voorrang van rechts.",
+   "Fout: claxonneren mag alleen om gevaar af te wenden en geeft geen voorrang.",
+   "Goed: de fietser komt van rechts en gaat voor."
+  ],
+  "tip": "Een fiets is ook verkeer van rechts.",
+  "source": "RVV 1990 art. 15",
+  "difficulty": "easy",
+  "tags": [
+   "fietsers",
+   "gelijkwaardig kruispunt"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_01_q05",
+  "lesson_id": "nl_vr_01",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Op een gelijkwaardig kruispunt komt van rechts een ruiter te paard. Wie gaat voor?",
+  "options": [
+   "De ruiter",
+   "Jij, een ruiter is een voetganger",
+   "Jij, want je rijdt in een motorvoertuig"
+  ],
+  "correct_index": 0,
+  "explanation": "Een ruiter is in het RVV een bestuurder en geen voetganger, dus ook voor hem geldt voorrang van rechts.",
+  "rule": "Bestuurders zijn alle weggebruikers behalve voetgangers; van rechts naderende bestuurders hebben voorrang (RVV 1990 art. 1 en 15).",
+  "option_notes": [
+   "Goed: de ruiter komt van rechts en is bestuurder.",
+   "Fout: een ruiter geldt niet als voetganger.",
+   "Fout: een motorvoertuig heeft geen voorrang op andere bestuurders."
+  ],
+  "tip": "Paard van rechts? Ook voor laten gaan.",
+  "source": "RVV 1990 art. 15",
+  "difficulty": "hard",
+  "tags": [
+   "ruiter"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_01_q06",
+  "lesson_id": "nl_vr_01",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je staat voor een kruispunt met groen licht. Achter het kruispunt staat het verkeer stil en er is geen plaats voor jouw auto. Wat doe je?",
+  "options": [
+   "Het kruispunt oprijden, je hebt groen",
+   "Voor het kruispunt wachten tot je het weer kunt verlaten",
+   "Doorrijden en met alarmlichten op het kruispunt wachten"
+  ],
+  "correct_index": 1,
+  "explanation": "Je mag niet op een kruispunt gaan staan als je het niet kunt verlaten; ook groen licht verandert dat niet.",
+  "rule": "Bestuurders mogen een kruispunt niet blokkeren (RVV 1990 art. 14).",
+  "option_notes": [
+   "Fout: groen geeft geen recht om het kruispunt te blokkeren.",
+   "Goed: wachten voor het kruispunt.",
+   "Fout: alarmlichten maken blokkeren niet toegestaan."
+  ],
+  "tip": "Alleen het kruispunt op als je er ook af kunt.",
+  "source": "RVV 1990 art. 14",
+  "difficulty": "easy",
+  "tags": [
+   "kruispunt blokkeren"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_01_q07",
+  "lesson_id": "nl_vr_01",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je rijdt op een voorrangsweg (B1). Een tram komt uit een zijstraat; op het spoor vlak voor de kruising liggen haaientanden voor de tram. Wie gaat voor?",
+  "options": [
+   "De tram, trams hebben altijd voorrang",
+   "Jij, de haaientanden gelden ook voor de tram",
+   "Degene die van rechts komt"
+  ],
+  "correct_index": 1,
+  "explanation": "De tram heeft van zichzelf voorrang, maar verkeerstekens gaan boven die regel. Haaientanden voor de tram betekenen dat de tram voorrang verleent.",
+  "rule": "Verkeerstekens gaan boven verkeersregels (RVV 1990 art. 63); haaientanden betekenen voorrang verlenen (art. 80).",
+  "option_notes": [
+   "Fout: de tramregel is een verkeersregel en wordt hier door een verkeersteken opzij gezet.",
+   "Goed: de haaientanden verplichten de tram om jou voor te laten gaan.",
+   "Fout: met voorrangsmarkering speelt 'van rechts' geen rol."
+  ],
+  "tip": "Teken boven regel, ook voor de tram.",
+  "source": "RVV 1990 art. 63 en 80",
+  "difficulty": "hard",
+  "tags": [
+   "tram",
+   "haaientanden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_01_q08",
+  "lesson_id": "nl_vr_01",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Jij rijdt op een verharde weg. Van rechts komt een tractor uit een onverharde landweg. Er staan geen borden. Wie heeft voorrang?",
+  "options": [
+   "De tractor, hij komt van rechts",
+   "De tractor, landbouwverkeer heeft altijd voorrang",
+   "Jij, want de tractor komt van een onverharde weg"
+  ],
+  "correct_index": 2,
+  "explanation": "De tractor komt van een onverharde weg en moet daarom jou voorrang verlenen, ook al komt hij van rechts.",
+  "rule": "Bestuurders op een onverharde weg verlenen voorrang aan bestuurders op een verharde weg (RVV 1990 art. 15 lid 2).",
+  "option_notes": [
+   "Fout: de onverhard-regel gaat voor 'van rechts'.",
+   "Fout: landbouwverkeer heeft geen algemene voorrang.",
+   "Goed: jij zit op de verharde weg; let wel op of de tractor ook stopt."
+  ],
+  "tip": "Onverhard verliest altijd van verhard.",
+  "source": "RVV 1990 art. 15",
+  "difficulty": "medium",
+  "tags": [
+   "onverharde weg"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_01_q09",
+  "lesson_id": "nl_vr_01",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Op een gelijkwaardig kruispunt kom jij van het zuiden en wil je rechtdoor. Een bromfietser komt van links (west). Wat is juist?",
+  "options": [
+   "Jij hebt voorrang, maar je let op of de bromfietser je die ook geeft",
+   "De bromfietser heeft voorrang omdat hij kwetsbaar is",
+   "Jullie moeten beiden stoppen"
+  ],
+  "correct_index": 0,
+  "explanation": "De bromfietser komt van links en moet jou voorrang verlenen. Toch blijf je alert, want niet iedereen houdt zich aan de regel.",
+  "rule": "Op een gelijkwaardig kruispunt verlenen bestuurders voorrang aan verkeer van rechts (RVV 1990 art. 15 lid 1).",
+  "option_notes": [
+   "Goed: van links moet hij jou laten gaan; jij blijft wel opletten.",
+   "Fout: kwetsbaarheid geeft geen voorrang volgens de wet.",
+   "Fout: er is geen regel dat iedereen moet stoppen op een gelijkwaardig kruispunt."
+  ],
+  "tip": "Voorrang hebben is niet hetzelfde als voorrang nemen.",
+  "source": "RVV 1990 art. 15",
+  "difficulty": "medium",
+  "tags": [
+   "bromfiets",
+   "gelijkwaardig kruispunt"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_02_q01",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Wat betekent een omgekeerde driehoek met rode rand en wit vlak (bord B6)?",
+  "options": [
+   "Voorrangsweg",
+   "Voorrang verlenen aan bestuurders op de kruisende weg",
+   "Stoppen en daarna voorrang verlenen"
+  ],
+  "correct_index": 1,
+  "explanation": "B6 verplicht je voorrang te verlenen; stoppen hoeft alleen als dat nodig is.",
+  "rule": "Bord B6: verleen voorrang aan bestuurders op de kruisende weg (RVV 1990 bijlage 1).",
+  "option_notes": [
+   "Fout: een voorrangsweg is B1, de gele ruit.",
+   "Goed: B6 = voorrang verlenen.",
+   "Fout: dat is de betekenis van B7, het STOP-bord."
+  ],
+  "tip": "Punt naar beneden = jij geeft voorrang.",
+  "source": "RVV 1990 bijlage 1, bord B6",
+  "difficulty": "easy",
+  "tags": [
+   "voorrangsborden"
+  ],
+  "visual_key": "yield"
+ },
+ {
+  "id": "nl_vr_02_q02",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je nadert een STOP-bord (B7). Je ziet goed dat de kruisende weg helemaal leeg is. Wat moet je doen?",
+  "options": [
+   "Langzaam doorrijden, er komt toch niemand",
+   "Alleen stoppen als er verkeer nadert",
+   "Eerst volledig stoppen, daarna doorrijden"
+  ],
+  "correct_index": 2,
+  "explanation": "Bij B7 is stoppen altijd verplicht, ook als er niemand aankomt.",
+  "rule": "Bord B7: stop en verleen voorrang aan bestuurders op de kruisende weg (RVV 1990 bijlage 1; stopstreep art. 79).",
+  "option_notes": [
+   "Fout: doorrollen is bij een stopbord niet toegestaan.",
+   "Fout: dat is de regel bij B6; bij B7 stop je altijd.",
+   "Goed: eerst tot stilstand komen, dan voorrang verlenen en verder."
+  ],
+  "tip": "STOP betekent wielen stil.",
+  "source": "RVV 1990 bijlage 1, bord B7",
+  "difficulty": "easy",
+  "tags": [
+   "stopbord"
+  ],
+  "visual_key": "stop"
+ },
+ {
+  "id": "nl_vr_02_q03",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je rijdt op een weg met bord B1 (gele ruit met witte rand). Wat betekent dat voor de kruispunten op deze weg?",
+  "options": [
+   "Je hebt voorrang op de kruispunten van deze weg",
+   "Je hebt alleen voorrang op het eerstvolgende kruispunt",
+   "Je moet bij elk kruispunt voorrang verlenen aan verkeer van rechts"
+  ],
+  "correct_index": 0,
+  "explanation": "Een voorrangsweg geeft voorrang op alle kruispunten tot het bord einde voorrangsweg (B2).",
+  "rule": "Bord B1: voorrangsweg (RVV 1990 bijlage 1).",
+  "option_notes": [
+   "Goed: op de hele voorrangsweg heb je voorrang op kruisend verkeer.",
+   "Fout: alleen het eerstvolgende kruispunt is de betekenis van B3.",
+   "Fout: op een voorrangsweg geldt 'rechts gaat voor' niet tegenover zijwegen."
+  ],
+  "tip": "Gele ruit = hele weg voorrang, tot B2.",
+  "source": "RVV 1990 bijlage 1, bord B1",
+  "difficulty": "easy",
+  "tags": [
+   "voorrangsweg"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_02_q04",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je passeert een driehoekig waarschuwingsbord met een zwart kruis met verdikte verticale streep (B3). Wat betekent dat?",
+  "options": [
+   "Gevaarlijk kruispunt, voorrang van rechts",
+   "Je hebt voorrang op het eerstvolgende kruispunt",
+   "Je moet bij het volgende kruispunt stoppen"
+  ],
+  "correct_index": 1,
+  "explanation": "B3 kondigt een voorrangskruispunt aan: alleen op dat eerstvolgende kruispunt heb jij voorrang.",
+  "rule": "Bord B3: voorrangskruispunt (RVV 1990 bijlage 1).",
+  "option_notes": [
+   "Fout: een gevaarlijk kruispunt zonder voorrangsregeling is J8.",
+   "Goed: alleen op het eerstvolgende kruispunt voorrang.",
+   "Fout: stoppen wordt met B7 aangegeven."
+  ],
+  "tip": "Dikke streep = jouw weg is de belangrijke.",
+  "source": "RVV 1990 bijlage 1, bord B3",
+  "difficulty": "medium",
+  "tags": [
+   "voorrangsborden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_02_q05",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Op jouw weghelft liggen vlak voor het kruispunt witte driehoeken met de punt naar je toe. Wat betekent dat?",
+  "options": [
+   "Je moet voorrang verlenen aan bestuurders op de kruisende weg",
+   "Je nadert een verkeersdrempel",
+   "Je moet stoppen bij de streep, ook als de weg vrij is"
+  ],
+  "correct_index": 0,
+  "explanation": "Dit zijn haaientanden; ze hebben dezelfde betekenis als bord B6.",
+  "rule": "Haaientanden: verleen voorrang aan bestuurders op de kruisende weg (RVV 1990 art. 80).",
+  "option_notes": [
+   "Goed: haaientanden = voorrang verlenen.",
+   "Fout: drempels worden anders gemarkeerd en met bord J38 aangekondigd.",
+   "Fout: verplicht stoppen hoort bij een stopstreep en bord B7."
+  ],
+  "tip": "Tanden naar je toe = jij laat gaan.",
+  "source": "RVV 1990 art. 80",
+  "difficulty": "easy",
+  "tags": [
+   "haaientanden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_02_q06",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Bij een kruispunt staat voor jou een B6-bord, maar het verkeerslicht voor jouw richting is groen. Wat geldt?",
+  "options": [
+   "Het groene licht: je mag doorrijden",
+   "Het B6-bord: je verleent voorrang aan kruisend verkeer",
+   "Je moet stoppen en dan pas doorrijden"
+  ],
+  "correct_index": 0,
+  "explanation": "Verkeerslichten gaan boven de borden die voorrang regelen. Het bord is bedoeld voor als de lichten uit zijn.",
+  "rule": "Verkeerslichten gaan boven verkeerstekens die de voorrang regelen (RVV 1990 art. 64).",
+  "option_notes": [
+   "Goed: het groene licht is leidend.",
+   "Fout: het bord geldt pas als de lichten niet werken.",
+   "Fout: er is geen verplichting om bij groen eerst te stoppen."
+  ],
+  "tip": "Licht > bord > regel.",
+  "source": "RVV 1990 art. 64",
+  "difficulty": "medium",
+  "tags": [
+   "verkeerslichten",
+   "rangorde"
+  ],
+  "visual_key": "yield"
+ },
+ {
+  "id": "nl_vr_02_q07",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "De verkeerslichten op een kruispunt knipperen geel. Voor jou staat een B6-bord. Wat doe je?",
+  "options": [
+   "Doorrijden, geel knipperlicht betekent vrije doorgang",
+   "Voorrang verlenen aan het verkeer op de kruisende weg",
+   "Voorrang verlenen aan alles van rechts, het bord geldt niet"
+  ],
+  "correct_index": 1,
+  "explanation": "Geel knipperlicht waarschuwt voor een gevaarlijk punt. De voorrang wordt dan geregeld door de borden.",
+  "rule": "Geel knipperlicht betekent: gevaarlijk punt, voorzichtigheid geboden (RVV 1990 art. 75); dan gelden de voorrangsborden.",
+  "option_notes": [
+   "Fout: geel knipperlicht geeft geen voorrang.",
+   "Goed: het B6-bord bepaalt nu de voorrang.",
+   "Fout: het bord geldt juist wel als de lichten geel knipperen."
+  ],
+  "tip": "Knipperend geel? Kijk naar de borden.",
+  "source": "RVV 1990 art. 75",
+  "difficulty": "medium",
+  "tags": [
+   "verkeerslichten",
+   "voorrangsborden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_02_q08",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je passeert bord B2 (gele ruit met zwarte schuine strepen). Op het volgende kruispunt staan geen borden of markeringen. Wat geldt daar?",
+  "options": [
+   "Je houdt voorrang tot het volgende B1-bord",
+   "De gewone voorrangsregels: verkeer van rechts gaat voor",
+   "Je moet stoppen bij het kruispunt"
+  ],
+  "correct_index": 1,
+  "explanation": "B2 is het einde van de voorrangsweg. Zonder andere tekens is het kruispunt gelijkwaardig.",
+  "rule": "Bord B2: einde voorrangsweg (RVV 1990 bijlage 1); daarna geldt art. 15 lid 1.",
+  "option_notes": [
+   "Fout: na B2 heb je geen voorrang meer.",
+   "Goed: rechts gaat weer voor.",
+   "Fout: er is geen stopplicht zonder bord B7."
+  ],
+  "tip": "Doorgestreepte ruit = voorrang voorbij.",
+  "source": "RVV 1990 bijlage 1, bord B2; art. 15",
+  "difficulty": "hard",
+  "tags": [
+   "voorrangsweg"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_03_q01",
+  "lesson_id": "nl_vr_03",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je slaat op een kruispunt linksaf. Een tegemoetkomende auto gaat rechtdoor. Wie gaat voor?",
+  "options": [
+   "De tegemoetkomende auto",
+   "Jij, je stond er het eerst",
+   "Jij, als je richting aangeeft"
+  ],
+  "correct_index": 0,
+  "explanation": "Als afslaander laat je het tegemoetkomende verkeer op dezelfde weg voorgaan.",
+  "rule": "Afslaande bestuurders laten tegemoetkomend verkeer op dezelfde weg voorgaan (RVV 1990 art. 18 lid 1).",
+  "option_notes": [
+   "Goed: rechtdoorgaand tegemoetkomend verkeer gaat voor.",
+   "Fout: wie er het eerst staat speelt geen rol.",
+   "Fout: richting aangeven is verplicht maar geeft geen voorrang."
+  ],
+  "tip": "Afslaan = wachten op rechtdoor.",
+  "source": "RVV 1990 art. 18",
+  "difficulty": "easy",
+  "tags": [
+   "afslaan"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_03_q02",
+  "lesson_id": "nl_vr_03",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je wilt linksaf. Een tegemoetkomende auto wil op hetzelfde kruispunt rechtsaf, dezelfde straat in als jij. Wie gaat voor?",
+  "options": [
+   "Jij, je bent eerder begonnen met afslaan",
+   "De tegemoetkomende rechtsafslaander",
+   "Wie van rechts komt"
+  ],
+  "correct_index": 1,
+  "explanation": "Linksafslaand verkeer laat tegemoetkomend rechtsafslaand verkeer op hetzelfde kruispunt voorgaan.",
+  "rule": "Een linksafslaande bestuurder laat tegemoetkomende bestuurders die op hetzelfde kruispunt rechtsaf slaan voorgaan (RVV 1990 art. 18 lid 2).",
+  "option_notes": [
+   "Fout: wie eerder begint is niet bepalend.",
+   "Goed: rechtsaf tegemoetkomend gaat voor linksaf.",
+   "Fout: bij afslaan op dezelfde weg geldt art. 18, niet de regel van rechts."
+  ],
+  "tip": "Linksaf wacht op bijna alles.",
+  "source": "RVV 1990 art. 18",
+  "difficulty": "hard",
+  "tags": [
+   "afslaan"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_03_q03",
+  "lesson_id": "nl_vr_03",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je slaat rechtsaf. Rechts naast je, op de fietsstrook, rijdt een fietser rechtdoor. Wie gaat voor?",
+  "options": [
+   "De fietser",
+   "Jij, je rijdt voor de fietser",
+   "Jij, als je ruim op tijd richting aangeeft"
+  ],
+  "correct_index": 0,
+  "explanation": "De fietser rijdt naast je op dezelfde weg rechtdoor en heeft voorrang op jou als afslaander.",
+  "rule": "Afslaande bestuurders laten verkeer dat naast of vlak achter hen op dezelfde weg rijdt voorgaan (RVV 1990 art. 18 lid 1).",
+  "option_notes": [
+   "Goed: de fietser rechtdoor heeft voorrang.",
+   "Fout: ook als je iets voor ligt, gaat de rechtdoorgaande fietser voor.",
+   "Fout: richting aangeven maakt de fietser niet wachtplichtig."
+  ],
+  "tip": "Rechtsaf? Eerst spiegel en dode hoek.",
+  "source": "RVV 1990 art. 18",
+  "difficulty": "easy",
+  "tags": [
+   "afslaan",
+   "fietsers"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_03_q04",
+  "lesson_id": "nl_vr_03",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je rijdt een parkeergarage uit via een uitrit over het trottoir naar de weg. Wie laat je voorgaan?",
+  "options": [
+   "Alleen het verkeer op de rijbaan",
+   "Alleen voetgangers op het trottoir",
+   "Al het verkeer: voetgangers, fietsers en het verkeer op de rijbaan"
+  ],
+  "correct_index": 2,
+  "explanation": "Een uitrit verlaten is een bijzondere manoeuvre. Je laat dan iedereen voorgaan.",
+  "rule": "Bestuurders die een bijzondere manoeuvre uitvoeren, zoals een uitrit verlaten, laten het overige verkeer voorgaan (RVV 1990 art. 54).",
+  "option_notes": [
+   "Fout: ook voetgangers en fietsers op het trottoir en fietspad gaan voor.",
+   "Fout: ook het verkeer op de rijbaan gaat voor.",
+   "Goed: bij een uitrit laat je al het verkeer voorgaan."
+  ],
+  "tip": "Uitrit = laagste rang.",
+  "source": "RVV 1990 art. 54",
+  "difficulty": "medium",
+  "tags": [
+   "uitrit",
+   "bijzondere manoeuvre"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_03_q05",
+  "lesson_id": "nl_vr_03",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je staat geparkeerd langs de rijbaan en wilt wegrijden. Een fietser nadert van achteren. Wat doe je?",
+  "options": [
+   "De fietser voor laten gaan",
+   "Wegrijden, want je geeft richting aan",
+   "Wegrijden als de fietser nog meer dan 10 meter weg is"
+  ],
+  "correct_index": 0,
+  "explanation": "Wegrijden is een bijzondere manoeuvre: het overige verkeer, ook de fietser, gaat voor.",
+  "rule": "Bestuurders die wegrijden laten het overige verkeer voorgaan (RVV 1990 art. 54).",
+  "option_notes": [
+   "Goed: de fietser gaat voor.",
+   "Fout: richting aangeven is verplicht, maar geeft geen voorrang.",
+   "Fout: er bestaat geen vaste 10-meterregel; je mag niemand hinderen."
+  ],
+  "tip": "Wegrijden = eerst iedereen laten passeren.",
+  "source": "RVV 1990 art. 54",
+  "difficulty": "easy",
+  "tags": [
+   "wegrijden",
+   "bijzondere manoeuvre"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_03_q06",
+  "lesson_id": "nl_vr_03",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je rijdt over de invoegstrook naar de doorgaande rijbaan van de autosnelweg. Wat geldt?",
+  "options": [
+   "Het verkeer op de doorgaande rijbaan moet voor jou opschuiven",
+   "Je laat het verkeer op de doorgaande rijbaan voorgaan",
+   "Je hebt voorrang, want je komt van rechts"
+  ],
+  "correct_index": 1,
+  "explanation": "Invoegen is een bijzondere manoeuvre. Jij past je snelheid aan en voegt in op een gat.",
+  "rule": "Bestuurders die invoegen laten het overige verkeer voorgaan (RVV 1990 art. 54).",
+  "option_notes": [
+   "Fout: opschuiven is beleefd, maar niet verplicht voor de doorgaande rijbaan.",
+   "Goed: het verkeer op de doorgaande rijbaan gaat voor.",
+   "Fout: van rechts komen geeft bij invoegen geen voorrang."
+  ],
+  "tip": "Invoegen: snelheid aanpassen, gat zoeken.",
+  "source": "RVV 1990 art. 54",
+  "difficulty": "easy",
+  "tags": [
+   "invoegen",
+   "autosnelweg"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_03_q07",
+  "lesson_id": "nl_vr_03",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je wisselt op een weg met twee rijstroken van de rechter- naar de linkerrijstrook. Op de linkerrijstrook nadert een motor van achteren. Wie gaat voor?",
+  "options": [
+   "Jij, je gaf als eerste richting aan",
+   "Jij, de motor moet afstand houden",
+   "De motorrijder"
+  ],
+  "correct_index": 2,
+  "explanation": "Van rijstrook wisselen is een bijzondere manoeuvre: het verkeer op de andere strook gaat voor.",
+  "rule": "Bestuurders die van rijstrook wisselen laten het overige verkeer voorgaan (RVV 1990 art. 54).",
+  "option_notes": [
+   "Fout: richting aangeven geeft geen voorrang.",
+   "Fout: afstand houden is jouw verantwoordelijkheid bij het wisselen.",
+   "Goed: de motor op de linkerstrook gaat voor."
+  ],
+  "tip": "Wisselen = invoegen in een andere strook.",
+  "source": "RVV 1990 art. 54",
+  "difficulty": "medium",
+  "tags": [
+   "rijstrook wisselen"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_03_q08",
+  "lesson_id": "nl_vr_03",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je gaat op een kruispunt zonder borden rechtdoor. Een tegemoetkomende tram slaat voor je linksaf. Wie gaat voor?",
+  "options": [
+   "Jij, een afslaand voertuig moet rechtdoorgaand verkeer laten gaan",
+   "Wie het eerst op het kruispunt is",
+   "De tram"
+  ],
+  "correct_index": 2,
+  "explanation": "De afslaanregels gelden niet voor trams, en op kruispunten verleen je voorrang aan trams.",
+  "rule": "Art. 18 lid 1 en 2 (afslaan) gelden niet voor trambestuurders; bestuurders verlenen voorrang aan trams (RVV 1990 art. 15 en 18).",
+  "option_notes": [
+   "Fout: deze afslaanregel is niet op trams van toepassing.",
+   "Fout: wie het eerst is, bepaalt de voorrang niet.",
+   "Goed: de tram gaat ook bij afslaan voor."
+  ],
+  "tip": "Tram slaat af? Nog steeds voorrang.",
+  "source": "RVV 1990 art. 15 en 18",
+  "difficulty": "hard",
+  "tags": [
+   "tram",
+   "afslaan"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_04_q01",
+  "lesson_id": "nl_vr_04",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je nadert een zebrapad zonder verkeerslichten. Op de stoep staat een voetganger die duidelijk wil oversteken. Wat doe je?",
+  "options": [
+   "Doorrijden, hij staat nog niet op de zebra",
+   "Stoppen en de voetganger laten oversteken",
+   "Claxonneren zodat hij blijft staan"
+  ],
+  "correct_index": 1,
+  "explanation": "Ook een voetganger die op het punt staat over te steken laat je voorgaan.",
+  "rule": "Bestuurders laten voetgangers die op een voetgangersoversteekplaats oversteken of kennelijk willen oversteken voorgaan (RVV 1990 art. 49).",
+  "option_notes": [
+   "Fout: de regel geldt ook voor wie op het punt staat over te steken.",
+   "Goed: je laat de voetganger oversteken.",
+   "Fout: claxonneren om voorrang te nemen is niet toegestaan."
+  ],
+  "tip": "Zebra + iemand aan de rand = stoppen.",
+  "source": "RVV 1990 art. 49",
+  "difficulty": "easy",
+  "tags": [
+   "zebra",
+   "voetgangers"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_04_q02",
+  "lesson_id": "nl_vr_04",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Een voetganger met een witte stok wil een straat oversteken op een plek waar geen zebra is. Wat doe je?",
+  "options": [
+   "Doorrijden: zonder zebra heeft een voetganger geen voorrang",
+   "Toeteren om te laten merken dat je eraan komt",
+   "Hem voor laten gaan"
+  ],
+  "correct_index": 2,
+  "explanation": "Blinde en slechtziende voetgangers met een witte stok laat je altijd voorgaan, ook buiten een zebra.",
+  "rule": "Bestuurders laten blinden met een witte stok en personen die zich moeilijk kunnen voortbewegen voorgaan (RVV 1990 art. 49).",
+  "option_notes": [
+   "Fout: voor blinden geldt de regel ook buiten de zebra.",
+   "Fout: toeteren kan schrikken veroorzaken en lost niets op.",
+   "Goed: stoppen en voor laten gaan."
+  ],
+  "tip": "Witte stok = altijd stoppen.",
+  "source": "RVV 1990 art. 49",
+  "difficulty": "easy",
+  "tags": [
+   "voetgangers",
+   "blinden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_04_q03",
+  "lesson_id": "nl_vr_04",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Binnen de bebouwde kom staat een lijnbus bij een halte. De buschauffeur zet zijn richtingaanwijzer aan om weg te rijden. Je rijdt vlak achter de bus. Wat moet je doen?",
+  "options": [
+   "De bus de gelegenheid geven om weg te rijden",
+   "Snel langs de bus rijden voordat hij vertrekt",
+   "Doorrijden, je zit op de doorgaande rijbaan"
+  ],
+  "correct_index": 0,
+  "explanation": "Binnen de bebouwde kom moet je een bus die van de halte wil wegrijden en richting aangeeft laten vertrekken.",
+  "rule": "Binnen de bebouwde kom geven bestuurders een bus die van een halte wil wegrijden en richting aangeeft de gelegenheid om weg te rijden (RVV 1990 art. 56).",
+  "option_notes": [
+   "Goed: de bus mag wegrijden; jij wacht.",
+   "Fout: snel passeren is juist wat de regel wil voorkomen.",
+   "Fout: binnen de bebouwde kom gaat deze busregel voor."
+  ],
+  "tip": "Bus knippert binnen de kom = bus vertrekt eerst.",
+  "source": "RVV 1990 art. 56",
+  "difficulty": "easy",
+  "tags": [
+   "bus"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_04_q04",
+  "lesson_id": "nl_vr_04",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Buiten de bebouwde kom wil een bus van een halte langs de rijbaan wegrijden en geeft richting aan. Welke regel geldt?",
+  "options": [
+   "De bus heeft voorrang, net als binnen de bebouwde kom",
+   "Je moet altijd stoppen voor de bus",
+   "De bus voert een bijzondere manoeuvre uit en laat het verkeer voorgaan"
+  ],
+  "correct_index": 2,
+  "explanation": "De speciale busregel geldt alleen binnen de bebouwde kom. Buiten de kom is wegrijden voor de bus een gewone bijzondere manoeuvre, al houd je natuurlijk wel rekening met hem.",
+  "rule": "De verplichting om de bus te laten wegrijden geldt binnen de bebouwde kom (RVV 1990 art. 56); elders geldt art. 54 voor de wegrijdende bus.",
+  "option_notes": [
+   "Fout: de busregel is beperkt tot de bebouwde kom.",
+   "Fout: een algemene stopplicht voor bussen bestaat niet.",
+   "Goed: buiten de kom moet de bus zelf het verkeer voor laten gaan."
+  ],
+  "tip": "Busregel = alleen binnen de kom.",
+  "source": "RVV 1990 art. 54 en 56",
+  "difficulty": "hard",
+  "tags": [
+   "bus"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_04_q05",
+  "lesson_id": "nl_vr_04",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Achter je nadert een ambulance met blauwe zwaailichten en sirene. Wat doe je?",
+  "options": [
+   "Op je rijstrook blijven en je snelheid aanhouden",
+   "Direct vol in de remmen, waar je ook bent",
+   "Ruimte maken en de ambulance voor laten gaan, zonder gevaar te veroorzaken"
+  ],
+  "correct_index": 2,
+  "explanation": "Een voorrangsvoertuig laat je altijd voorgaan; je maakt ruimte op een veilige en voorspelbare manier.",
+  "rule": "Weggebruikers laten voorrangsvoertuigen voorgaan (RVV 1990 art. 50).",
+  "option_notes": [
+   "Fout: je moet het voorrangsvoertuig ruimte geven.",
+   "Fout: plotseling hard remmen kan een kop-staartbotsing veroorzaken.",
+   "Goed: rustig ruimte maken en laten passeren."
+  ],
+  "tip": "Blauw licht: rustig opzij, niet in paniek.",
+  "source": "RVV 1990 art. 50",
+  "difficulty": "easy",
+  "tags": [
+   "voorrangsvoertuig"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_04_q06",
+  "lesson_id": "nl_vr_04",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Een tram staat stil bij een halte midden op de weg. Er stappen mensen uit die naar de stoep lopen. Je wilt de tram rechts passeren. Wat moet je doen?",
+  "options": [
+   "De passagiers de gelegenheid geven om veilig uit te stappen en over te steken",
+   "Doorrijden, trams mag je rechts inhalen",
+   "Claxonneren zodat de passagiers blijven staan"
+  ],
+  "correct_index": 0,
+  "explanation": "Rechts passeren van een tram mag, maar in- en uitstappende passagiers moeten veilig kunnen passeren.",
+  "rule": "Bestuurders die een stilstaande tram of bus passeren aan de kant waar passagiers in- of uitstappen, geven hun daartoe de gelegenheid (RVV 1990 art. 52).",
+  "option_notes": [
+   "Goed: wachten tot de passagiers veilig over zijn.",
+   "Fout: rechts inhalen mag, maar niet ten koste van uitstappende passagiers.",
+   "Fout: claxonneren om voorrang te nemen is niet toegestaan."
+  ],
+  "tip": "Tramhalte zonder perron = uitstappers gaan voor.",
+  "source": "RVV 1990 art. 52",
+  "difficulty": "medium",
+  "tags": [
+   "tram",
+   "voetgangers"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_04_q07",
+  "lesson_id": "nl_vr_04",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Bij een zebrapad met verkeerslichten heb jij groen. Een voetganger begint toch over te steken terwijl het voetgangerslicht rood is. Wat is juist?",
+  "options": [
+   "De voetganger heeft voorrang, want hij loopt op een zebra",
+   "De voetganger heeft geen voorrang, maar je moet wel een aanrijding voorkomen",
+   "Je mag doorrijden zonder af te remmen"
+  ],
+  "correct_index": 1,
+  "explanation": "De zebravoorrang vervalt als voor de voetganger een rood licht geldt. Toch blijf je verplicht gevaar te vermijden.",
+  "rule": "De voorrang voor voetgangers op een oversteekplaats geldt niet waar voor hen een rood voetgangerslicht geldt (RVV 1990 art. 49); gevaar veroorzaken is altijd verboden (WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: bij een rood voetgangerslicht vervalt de zebravoorrang.",
+   "Goed: geen voorrang voor hem, maar jij remt wel om een ongeluk te voorkomen.",
+   "Fout: ook met voorrang mag je geen gevaar veroorzaken."
+  ],
+  "tip": "Recht hebben is iets anders dan iemand aanrijden.",
+  "source": "RVV 1990 art. 49; WVW 1994 art. 5",
+  "difficulty": "hard",
+  "tags": [
+   "zebra",
+   "verkeerslichten"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_04_q08",
+  "lesson_id": "nl_vr_04",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je slaat rechtsaf een zijstraat in. Direct na de bocht ligt een zebrapad waarop een voetganger loopt. Wat doe je?",
+  "options": [
+   "Doorrijden, je hebt al voorrang genomen bij het afslaan",
+   "Achter de voetganger langs rijden zodra hij halverwege is",
+   "Stoppen voor de zebra en de voetganger laten oversteken"
+  ],
+  "correct_index": 2,
+  "explanation": "Op een zebrapad laat je voetgangers voorgaan, ook als je net bent afgeslagen.",
+  "rule": "Bestuurders laten voetgangers op een voetgangersoversteekplaats voorgaan (RVV 1990 art. 49).",
+  "option_notes": [
+   "Fout: afslaan geeft geen voorrang op voetgangers op de zebra.",
+   "Fout: je wacht tot de voetganger veilig over is, niet tot halverwege.",
+   "Goed: stoppen en de voetganger laten oversteken."
+  ],
+  "tip": "Na het afslaan direct zebra? Langzaam de bocht in.",
+  "source": "RVV 1990 art. 49",
+  "difficulty": "medium",
+  "tags": [
+   "zebra",
+   "afslaan"
+  ],
+  "visual_key": null
  }
 ]
