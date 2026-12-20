@@ -1,3 +1,5 @@
+import 'package:flutter/foundation.dart' show kReleaseMode;
+
 class AppConfig {
   static const appName = 'TeoriX';
   static const developerName = 'Senshi Labs';
@@ -32,18 +34,28 @@ class AppConfig {
   static const proMonthlyProductId = 'teorix_pro_monthly';
   static const proYearlyProductId = 'teorix_pro_yearly';
 
-  // Google official test ad units are used unless dart-defines replace them.
+  // AdMob (TeoriX app ca-app-pub-7535388691423199~3232805908).
+  // Release builds serve real ads; debug/profile builds always use Google's
+  // official test units so developers never click their own live ads.
+  // Build-time dart-defines can still override every unit.
+  static const _realBannerId = 'ca-app-pub-7535388691423199/4766892191';
+  static const _realInterstitialId = 'ca-app-pub-7535388691423199/7890236210';
+  static const _realRewardedId = 'ca-app-pub-7535388691423199/7248072531';
+  static const _testBannerId = 'ca-app-pub-3940256099942544/6300978111';
+  static const _testInterstitialId = 'ca-app-pub-3940256099942544/1033173712';
+  static const _testRewardedId = 'ca-app-pub-3940256099942544/5224354917';
+
   static const bannerAdUnitId = String.fromEnvironment(
     'ADMOB_BANNER_ID',
-    defaultValue: 'ca-app-pub-3940256099942544/6300978111',
+    defaultValue: kReleaseMode ? _realBannerId : _testBannerId,
   );
   static const interstitialAdUnitId = String.fromEnvironment(
     'ADMOB_INTERSTITIAL_ID',
-    defaultValue: 'ca-app-pub-3940256099942544/1033173712',
+    defaultValue: kReleaseMode ? _realInterstitialId : _testInterstitialId,
   );
   static const rewardedAdUnitId = String.fromEnvironment(
     'ADMOB_REWARDED_ID',
-    defaultValue: 'ca-app-pub-3940256099942544/5224354917',
+    defaultValue: kReleaseMode ? _realRewardedId : _testRewardedId,
   );
 
   static const freeDailyExamLimit = 3;

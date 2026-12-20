@@ -6,10 +6,10 @@
         android:label="TeoriX"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
-        <!-- Google resmi TEST App ID. Yayina cikarken gercek AdMob App ID ile degistir. -->
+        <!-- TeoriX AdMob App ID (debug builds still request Google test ad units). -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713" />
+            android:value="ca-app-pub-7535388691423199~3232805908" />
         <activity
             android:name=".MainActivity"
             android:exported="true"
