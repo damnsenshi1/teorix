@@ -767,7 +767,7 @@
    "explanation": "You may not see every road user, so always signal.",
    "rule": "Signal before pulling next to or away from the curb, even if you do not see any other vehicles.",
    "option_notes": [
-    "Correct: always signal.",
+    "Correct: always signal, even when the road looks empty.",
     "Wrong: unseen bicyclists or pedestrians may be nearby.",
     "Wrong: the rule applies whether or not you see anyone."
    ],
@@ -798,7 +798,7 @@
    "option_notes": [
     "Wrong: half speed is for packed snow.",
     "Correct: 5–10 mph slower on wet pavement.",
-    "Wrong: 5 mph is for ice."
+    "Wrong: slowing to 5 mph is the guideline for ice."
    ],
    "tip": "Wet 5–10, snow half, ice 5.",
    "source": "California Driver Handbook, Section 8: Safe Driving – Driving in Hazardous Conditions",
@@ -855,7 +855,7 @@
    "rule": "If you cannot see farther than 100 feet, it is not safe to drive faster than 30 mph.",
    "option_notes": [
     "Wrong: 20 mph is not the stated limit, though slower may be needed.",
-    "Correct: 30 mph maximum.",
+    "Correct: 30 mph is the maximum safe speed in that case.",
     "Wrong: 45 mph does not allow you to stop within your sight distance."
    ],
    "tip": "100 feet visible → 30 mph max.",
