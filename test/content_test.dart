@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teorix/data/lesson_repository.dart';
 import 'package:teorix/data/question_repository.dart';
 import 'package:teorix/data/traffic_sign_repository.dart';
@@ -6,6 +7,7 @@ import 'package:teorix/models/country_profile.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+  setUp(() => SharedPreferences.setMockInitialValues({}));
 
   test('all country packs load and every lesson has practice questions', () async {
     for (final profile in CountryCatalog.all) {

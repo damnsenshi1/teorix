@@ -60,6 +60,7 @@ jobs:
         run: |
           mkdir -p /tmp/out
           cp *.log /tmp/out/ 2>/dev/null || true
+          cp pubspec.lock /tmp/out/ 2>/dev/null || true
           {
             echo "sha=$SHA"
             echo "ref=$REF"
