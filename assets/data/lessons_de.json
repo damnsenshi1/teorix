@@ -515,5 +515,148 @@
    "Anlage 2 StVO, Zeichen 209, 215, 220, 267",
    "Anlage 3 StVO, Zeichen 325.1"
   ]
+ },
+ {
+  "id": "de_umw_01",
+  "category": "Umweltschutz",
+  "module": "Umweltbewusst fahren",
+  "order": 11,
+  "title": "Kraftstoffsparend und vorausschauend fahren",
+  "minutes": 8,
+  "summary": "Wie Fahrweise, Reifendruck, Dachaufbauten und Zusatzverbraucher den Kraftstoffverbrauch und damit den CO₂-Ausstoß beeinflussen.",
+  "sections": [
+   {
+    "heading": "Fahrweise",
+    "body": "Wer vorausschauend fährt, muss seltener bremsen und wieder beschleunigen – das spart Kraftstoff. Früh hochschalten und im höchstmöglichen Gang mit niedriger Drehzahl fahren senkt den Verbrauch deutlich; als Faustwert gilt das Hochschalten bei etwa 2000 Umdrehungen pro Minute. Wer auf eine rote Ampel zurollt, lässt das Auto im eingelegten Gang ausrollen: Moderne Motoren schalten dabei die Kraftstoffzufuhr ab (Schubabschaltung), während im Leerlauf weiter Kraftstoff verbraucht wird.",
+    "bullets": [
+     "Im Gang rollen statt auskuppeln",
+     "Gleichmäßig fahren, unnötiges Beschleunigen vermeiden"
+    ]
+   },
+   {
+    "heading": "Fahrzeug und Zusatzverbraucher",
+    "body": "Zu niedriger Reifendruck erhöht den Rollwiderstand und damit den Verbrauch; deshalb regelmäßig prüfen und bei Beladung erhöhen. Dachboxen und Fahrradträger auf dem Dach erhöhen den Luftwiderstand und sollten nach Gebrauch abgebaut werden. Unnötiger Ballast im Kofferraum, Klimaanlage und Heckscheibenheizung kosten ebenfalls Energie. Mit steigender Geschwindigkeit wächst der Luftwiderstand überproportional.",
+    "bullets": [
+     "Reifendruck: Angaben im Tankdeckel oder in der Betriebsanleitung",
+     "Dachbox nach dem Urlaub abbauen"
+    ]
+   }
+  ],
+  "key_points": [
+   "Früh hochschalten, niedertourig fahren (etwa 2000/min).",
+   "Rollen im Gang nutzt die Schubabschaltung – Leerlauf verbraucht Kraftstoff.",
+   "Zu niedriger Reifendruck und Dachaufbauten erhöhen den Verbrauch."
+  ],
+  "exam_tips": [
+   "In der Prüfung ist „Auskuppeln beim Zurollen auf die Ampel“ eine typische falsche Antwort.",
+   "Höheres Tempo bedeutet nicht proportional, sondern überproportional mehr Verbrauch."
+  ],
+  "tags": [
+   "Umwelt",
+   "Kraftstoffsparen",
+   "Fahrweise"
+  ],
+  "sources": [
+   "Umweltbundesamt: Spritsparendes Fahren",
+   "ADAC: Spritspartipps",
+   "§ 1 Abs. 2 StVO"
+  ]
+ },
+ {
+  "id": "de_umw_02",
+  "category": "Umweltschutz",
+  "module": "Umweltbewusst fahren",
+  "order": 12,
+  "title": "Lärm, Abgase und Umweltzonen",
+  "minutes": 8,
+  "summary": "Verbote zum Schutz vor Lärm und Abgasen, Regeln für Umweltzonen und warum Kurzstrecken die Umwelt besonders belasten.",
+  "sections": [
+   {
+    "heading": "Unnötiger Lärm und Abgase (§ 30 StVO)",
+    "body": "Bei der Benutzung von Fahrzeugen sind unnötiger Lärm und vermeidbare Abgasbelästigungen verboten. Insbesondere ist es verboten, Fahrzeugmotoren unnötig laufen zu lassen und Fahrzeugtüren übermäßig laut zu schließen. Innerhalb geschlossener Ortschaften ist unnützes Hin- und Herfahren verboten, wenn andere dadurch belästigt werden. Dazu gehört auch das Warmlaufenlassen des Motors im Stand, etwa beim Eiskratzen.",
+    "bullets": [
+     "Motor beim Eiskratzen aus",
+     "Kein „Cruisen“ in der Innenstadt"
+    ]
+   },
+   {
+    "heading": "Umweltzonen",
+    "body": "Umweltzonen sind mit Zeichen 270.1 gekennzeichnet und enden mit Zeichen 270.2. In ihnen dürfen nur Kraftfahrzeuge fahren, die eine Plakette tragen, die durch ein Zusatzzeichen freigegeben ist – in der Regel die grüne Plakette (Schadstoffgruppe 4 nach der 35. BImSchV). Die Plakette muss sichtbar an der Windschutzscheibe angebracht sein.",
+    "bullets": []
+   },
+   {
+    "heading": "Kurzstrecken und Kaltstart",
+    "body": "Ein kalter Motor verbraucht mehr Kraftstoff und stößt mehr Schadstoffe aus, weil der Katalysator erst bei Betriebstemperatur richtig arbeitet. Gerade Kurzstrecken unter wenigen Kilometern belasten daher Umwelt und Motor überdurchschnittlich. Wer kann, geht kurze Wege zu Fuß, fährt Rad oder bildet Fahrgemeinschaften.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Unnötiges Laufenlassen des Motors ist nach § 30 StVO verboten – auch zum Warmlaufen.",
+   "Umweltzone: Zeichen 270.1, Einfahrt nur mit freigegebener Plakette.",
+   "Katalysator wirkt erst bei Betriebstemperatur."
+  ],
+  "exam_tips": [
+   "Achten Sie auf das Zusatzzeichen unter 270.1 – es nennt die erlaubten Plakettenfarben."
+  ],
+  "tags": [
+   "Lärm",
+   "Abgase",
+   "Umweltzone"
+  ],
+  "sources": [
+   "§ 30 Abs. 1 StVO",
+   "Anlage 2 StVO, Zeichen 270.1 und 270.2",
+   "35. BImSchV (Kennzeichnungsverordnung)",
+   "Umweltbundesamt: Umweltzonen"
+  ]
+ },
+ {
+  "id": "de_umw_03",
+  "category": "Umweltschutz",
+  "module": "Fahrzeug und Umwelt",
+  "order": 13,
+  "title": "Wartung, Betriebsstoffe und Entsorgung",
+  "minutes": 8,
+  "summary": "Umweltgerechter Umgang mit Altöl, Batterien, Reifen und Waschwasser sowie die Rolle von Wartung für Verbrauch und Emissionen.",
+  "sections": [
+   {
+    "heading": "Altöl und Betriebsstoffe",
+    "body": "Altöl ist ein gefährlicher Abfall: Ein Liter kann große Mengen Grundwasser verunreinigen. Wer Motoröl an Endverbraucher verkauft, muss gebrauchtes Öl bis zur Menge des gekauften Öls kostenlos zurücknehmen oder eine Annahmestelle in der Nähe nachweisen (§ 8 AltölV). Öl gehört niemals in den Gully, auf den Boden oder in den Hausmüll. Tropft Öl aus dem Fahrzeug, ist eine Werkstatt aufzusuchen.",
+    "bullets": [
+     "Altöl: Rückgabe beim Händler",
+     "Kühlmittel und Bremsflüssigkeit fachgerecht entsorgen"
+    ]
+   },
+   {
+    "heading": "Waschen, Batterien und Reifen",
+    "body": "Wer sein Auto auf der Straße oder im Hof wäscht, lässt Öl- und Reinigerreste ungeklärt in die Kanalisation oder das Erdreich laufen; viele Gemeinden verbieten das deshalb. Waschanlagen haben Ölabscheider. Altbatterien und Starterbatterien gehören nicht in den Hausmüll, sondern zurück in den Handel oder zu Sammelstellen. Alte Reifen nimmt der Reifenhändler oder der Wertstoffhof an.",
+    "bullets": []
+   },
+   {
+    "heading": "Wartung spart Energie",
+    "body": "Ein regelmäßig gewartetes Fahrzeug verbraucht weniger und stößt weniger Schadstoffe aus. Luftfilter, Zündung und Reifen in gutem Zustand senken den Verbrauch. Die Abgasuntersuchung ist Teil der Hauptuntersuchung.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Altöl beim Händler zurückgeben – Rücknahmepflicht nach § 8 AltölV.",
+   "Auto in der Waschanlage mit Ölabscheider waschen.",
+   "Batterien und Reifen zurück zum Handel oder Wertstoffhof."
+  ],
+  "exam_tips": [
+   "Sätze wie „kleine Mengen Altöl in den Restmüll“ sind in der Prüfung immer falsch."
+  ],
+  "tags": [
+   "Umwelt",
+   "Altöl",
+   "Entsorgung",
+   "Wartung"
+  ],
+  "sources": [
+   "§ 8 Altölverordnung (AltölV)",
+   "Wasserhaushaltsgesetz § 5",
+   "Umweltbundesamt: Altöl",
+   "§ 29 StVZO"
+  ]
  }
 ]
