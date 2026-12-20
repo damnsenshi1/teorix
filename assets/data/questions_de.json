@@ -3676,5 +3676,652 @@
   ],
   "visual_key": null,
   "penalty_points": 2
+ },
+ {
+  "id": "de_ges_01_q01",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Welche Höchstgeschwindigkeit gilt für Pkw innerhalb geschlossener Ortschaften, wenn kein Zeichen etwas anderes anordnet?",
+  "options": [
+   "30 km/h",
+   "50 km/h",
+   "60 km/h"
+  ],
+  "correct_index": 1,
+  "explanation": "Die allgemeine innerörtliche Höchstgeschwindigkeit beträgt 50 km/h.",
+  "rule": "Die zulässige Höchstgeschwindigkeit beträgt auch unter günstigsten Umständen innerhalb geschlossener Ortschaften für alle Kraftfahrzeuge 50 km/h (§ 3 Abs. 3 Nr. 1 StVO).",
+  "option_notes": [
+   "Falsch. 30 km/h gelten nur, wo es angeordnet ist, etwa in Tempo-30-Zonen.",
+   "Richtig. Innerorts gilt für alle Kraftfahrzeuge 50 km/h.",
+   "Falsch. 60 km/h sind innerorts nur zulässig, wenn ein Zeichen dies erlaubt."
+  ],
+  "tip": "Ortsschild = 50.",
+  "source": "§ 3 Abs. 3 Nr. 1 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Geschwindigkeit",
+   "Innerorts"
+  ],
+  "visual_key": "speed50",
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_01_q02",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie schnell dürfen Sie mit dem Pkw auf einer Landstraße außerorts mit nur einem Fahrstreifen je Richtung höchstens fahren?",
+  "options": [
+   "80 km/h",
+   "120 km/h",
+   "100 km/h",
+   "130 km/h"
+  ],
+  "correct_index": 2,
+  "explanation": "Pkw dürfen auf normalen Landstraßen höchstens 100 km/h fahren.",
+  "rule": "Außerhalb geschlossener Ortschaften gilt für Pkw und andere Kfz bis 3,5 t eine Höchstgeschwindigkeit von 100 km/h (§ 3 Abs. 3 Nr. 2c StVO).",
+  "option_notes": [
+   "Falsch. 80 km/h gelten für Pkw mit Anhänger oder Lkw über 3,5 t.",
+   "Falsch. Eine 120-km/h-Grenze für Landstraßen gibt es in Deutschland nicht.",
+   "Richtig. Außerorts beträgt das Limit für Pkw 100 km/h.",
+   "Falsch. 130 km/h ist die Richtgeschwindigkeit auf Autobahnen und vergleichbaren Straßen."
+  ],
+  "tip": "Landstraße = 100.",
+  "source": "§ 3 Abs. 3 Nr. 2c StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Geschwindigkeit",
+   "Außerorts"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_01_q03",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie schnell darf ein Pkw mit Anhänger ohne besondere Zulassung auf der Autobahn höchstens fahren?",
+  "options": [
+   "80 km/h",
+   "60 km/h",
+   "100 km/h",
+   "130 km/h"
+  ],
+  "correct_index": 0,
+  "explanation": "Ohne Tempo-100-Zulassung sind Pkw-Gespanne auf 80 km/h begrenzt.",
+  "rule": "Auf Autobahnen beträgt die Höchstgeschwindigkeit für Pkw mit Anhänger 80 km/h (§ 18 Abs. 5 Nr. 1 StVO); 100 km/h nur nach der 9. Ausnahmeverordnung zur StVO.",
+  "option_notes": [
+   "Richtig. Für Pkw mit Anhänger gilt auch auf der Autobahn 80 km/h.",
+   "Falsch. 60 km/h gelten z. B. für Lkw über 7,5 t außerorts, nicht für Pkw-Gespanne.",
+   "Falsch. 100 km/h sind nur mit Tempo-100-Zulassung und Plakette erlaubt.",
+   "Falsch. Die Richtgeschwindigkeit gilt nur für Fahrzeuge ohne eigenes Tempolimit."
+  ],
+  "tip": "Gespann = 80, mit Plakette 100.",
+  "source": "§ 18 Abs. 5 StVO; 9. StVO-Ausnahmeverordnung",
+  "difficulty": "medium",
+  "tags": [
+   "Anhänger",
+   "Geschwindigkeit"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_01_q04",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet die Autobahn-Richtgeschwindigkeit von 130 km/h?",
+  "options": [
+   "Pkw dürfen auf Autobahnen nicht schneller als 130 km/h fahren",
+   "Sie gilt nur bei Nässe und Dunkelheit",
+   "Sie ist eine Empfehlung, kein Limit"
+  ],
+  "correct_index": 2,
+  "explanation": "130 km/h werden empfohlen; wer schneller fährt, riskiert bei einem Unfall eine Mithaftung.",
+  "rule": "Auf Autobahnen und vergleichbaren Straßen wird empfohlen, auch bei günstigen Bedingungen nicht schneller als 130 km/h zu fahren (Autobahn-Richtgeschwindigkeits-Verordnung).",
+  "option_notes": [
+   "Falsch. Die Richtgeschwindigkeit ist kein Verbot, sondern eine Empfehlung.",
+   "Falsch. Die Richtgeschwindigkeit gilt unabhängig von Wetter und Tageszeit.",
+   "Richtig. Bei einem Unfall kann eine höhere Geschwindigkeit aber zu Mithaftung führen."
+  ],
+  "tip": "Richtgeschwindigkeit = Empfehlung, kein Limit.",
+  "source": "Autobahn-Richtgeschwindigkeits-Verordnung § 1",
+  "difficulty": "medium",
+  "tags": [
+   "Richtgeschwindigkeit"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_ges_01_q05",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Mit welcher Geschwindigkeit dürfen Sie mit montierten Schneeketten höchstens fahren?",
+  "options": [
+   "50 km/h",
+   "30 km/h",
+   "80 km/h"
+  ],
+  "correct_index": 0,
+  "explanation": "Schneeketten begrenzen das Tempo auf maximal 50 km/h.",
+  "rule": "Wer Schneeketten benutzt, darf nicht schneller als 50 km/h fahren (§ 3 Abs. 4 StVO).",
+  "option_notes": [
+   "Richtig. Mit Schneeketten gilt auch unter günstigsten Umständen höchstens 50 km/h.",
+   "Falsch. 30 km/h sind zu niedrig angesetzt; die StVO nennt einen höheren Wert.",
+   "Falsch. 80 km/h würden Ketten und Fahrzeug überlasten."
+  ],
+  "tip": "Ketten = 50.",
+  "source": "§ 3 Abs. 4 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Schneeketten"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_ges_01_q06",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Sie fahren außerorts mit dem Pkw auf einer Bundesstraße mit zwei markierten Fahrstreifen je Richtung. Es gibt keine Geschwindigkeitszeichen. Was gilt?",
+  "options": [
+   "Höchstens 100 km/h wie auf jeder Landstraße",
+   "Es gilt nur die Richtgeschwindigkeit 130",
+   "Höchstens 120 km/h"
+  ],
+  "correct_index": 1,
+  "explanation": "Auf Außerortsstraßen mit mindestens zwei markierten Fahrstreifen je Richtung gilt für Pkw keine 100-km/h-Grenze.",
+  "rule": "Die Höchstgeschwindigkeiten nach § 3 Abs. 3 Nr. 2 StVO gelten nicht auf Straßen mit mindestens zwei durch Fahrstreifenbegrenzung oder Leitlinien markierten Fahrstreifen für jede Richtung; dort gilt die Richtgeschwindigkeit.",
+  "option_notes": [
+   "Falsch. Die 100-km/h-Grenze gilt nicht auf Straßen mit zwei markierten Fahrstreifen je Richtung.",
+   "Richtig. Wie auf Autobahnen wird 130 km/h empfohlen.",
+   "Falsch. Eine allgemeine 120-km/h-Grenze gibt es nicht."
+  ],
+  "tip": "Zwei Streifen pro Richtung = kein 100er-Limit.",
+  "source": "§ 3 Abs. 3 StVO; Autobahn-Richtgeschwindigkeits-Verordnung",
+  "difficulty": "medium",
+  "tags": [
+   "Geschwindigkeit",
+   "Getrennte Fahrbahnen"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_01_q07",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Sie fahren in eine Tempo-30-Zone ein und passieren mehrere Kreuzungen. Bis wann gilt die Begrenzung?",
+  "options": [
+   "Bis zur nächsten Kreuzung",
+   "Nur in der Nähe von Schulen und Kindergärten",
+   "Bis zum Zeichen „Ende der Tempo-30-Zone“"
+  ],
+  "correct_index": 2,
+  "explanation": "Eine Tempo-30-Zone gilt für alle Straßen der Zone, bis sie mit Zeichen 274.2 endet.",
+  "rule": "Zeichen 274.1: Beginn einer Tempo-30-Zone; die Anordnung gilt bis zum Zeichen 274.2 (Anlage 2 StVO).",
+  "option_notes": [
+   "Falsch. Zonenbegrenzungen enden nicht an Kreuzungen.",
+   "Falsch. Die Zone gilt im gesamten gekennzeichneten Bereich.",
+   "Richtig. Erst Zeichen 274.2 beendet die Zone."
+  ],
+  "tip": "Zone gilt bis zum Zonen-Ende-Schild.",
+  "source": "Anlage 2 StVO, Zeichen 274.1 und 274.2",
+  "difficulty": "hard",
+  "tags": [
+   "Tempo-30-Zone"
+  ],
+  "visual_key": "speed30",
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_01_q08",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Ein Fahranfänger in der Probezeit fährt innerorts mit 76 km/h statt 50 km/h und wird geblitzt. Was folgt für die Probezeit?",
+  "options": [
+   "Aufbauseminar und Verlängerung der Probezeit auf vier Jahre",
+   "Nichts, Geschwindigkeitsverstöße zählen in der Probezeit nicht",
+   "Nur eine Verwarnung ohne weitere Folgen"
+  ],
+  "correct_index": 0,
+  "explanation": "26 km/h zu schnell ist ein schwerwiegender Verstoß (A-Verstoß) in der Probezeit.",
+  "rule": "Geschwindigkeitsüberschreitungen ab 21 km/h sind schwerwiegende Zuwiderhandlungen (Anlage 12 FeV); ein A-Verstoß führt zu Aufbauseminar und Verlängerung der Probezeit um zwei Jahre (§ 2a StVG).",
+  "option_notes": [
+   "Richtig. Eine Überschreitung um mehr als 20 km/h ist ein A-Verstoß.",
+   "Falsch. Geschwindigkeitsverstöße ab 21 km/h zählen als schwerwiegende Verstöße.",
+   "Falsch. Ein A-Verstoß löst weitergehende Maßnahmen aus."
+  ],
+  "tip": "Probezeit: über 20 zu schnell = Seminar.",
+  "source": "§ 2a StVG; Anlage 12 FeV",
+  "difficulty": "hard",
+  "tags": [
+   "Probezeit",
+   "Geschwindigkeit"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_02_q01",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Durch Nebel beträgt die Sichtweite etwa 40 m. Wie schnell dürfen Sie auf einer Landstraße höchstens fahren?",
+  "options": [
+   "80 km/h",
+   "100 km/h, weil das Tempolimit gilt",
+   "30 km/h, weil Nebel immer Tempo 30 bedeutet",
+   "50 km/h, wenn nicht noch langsamer nötig ist"
+  ],
+  "correct_index": 3,
+  "explanation": "Bei Sicht unter 50 m durch Nebel, Schnee oder Regen gilt höchstens 50 km/h.",
+  "rule": "Beträgt die Sichtweite durch Nebel, Schneefall oder Regen weniger als 50 m, darf nicht schneller als 50 km/h gefahren werden, wenn nicht eine geringere Geschwindigkeit geboten ist (§ 3 Abs. 1 StVO).",
+  "option_notes": [
+   "Falsch. Bei unter 50 m Sicht ist das deutlich zu schnell.",
+   "Falsch. Die Sichtregel des § 3 Abs. 1 StVO geht dem allgemeinen Limit vor.",
+   "Falsch. Die StVO nennt 50 km/h als Höchstwert; ggf. muss man langsamer fahren.",
+   "Richtig. Bei Sicht unter 50 m gilt höchstens 50 km/h."
+  ],
+  "tip": "Unter 50 m Sicht = höchstens 50 km/h.",
+  "source": "§ 3 Abs. 1 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Nebel",
+   "Sichtweite"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_ges_02_q02",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie können Sie bei Nebel auf der Landstraße die Sichtweite abschätzen?",
+  "options": [
+   "An den Mittelleitlinien, die 50 m lang sind",
+   "An den Leitpfosten (meist 50 m Abstand)",
+   "Am Tacho, der bei Nebel die Sichtweite anzeigt"
+  ],
+  "correct_index": 1,
+  "explanation": "Leitpfosten stehen üblicherweise im Abstand von 50 m und dienen als Schätzhilfe.",
+  "rule": "Bei Sicht unter 50 m gilt Tempo 50 (§ 3 Abs. 1 StVO); die Leitpfosten (Leiteinrichtungen nach Anlage 4 StVO) helfen, die Sichtweite einzuschätzen.",
+  "option_notes": [
+   "Falsch. Leitlinien und Lücken sind viel kürzer als 50 m.",
+   "Richtig. Sieht man nur noch einen Pfosten, liegt die Sicht unter 50 m.",
+   "Falsch. Der Tacho zeigt nur die Geschwindigkeit."
+  ],
+  "tip": "Ein Pfosten sichtbar = weniger als 50 m Sicht.",
+  "source": "§ 3 Abs. 1 StVO; Anlage 4 StVO, Zeichen 620",
+  "difficulty": "medium",
+  "tags": [
+   "Leitpfosten",
+   "Sichtweite"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_ges_02_q03",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie schnell dürfen Sie in einer unübersichtlichen Kurve höchstens fahren?",
+  "options": [
+   "So schnell, wie das Verkehrszeichen erlaubt",
+   "So schnell, dass Sie hinter der Kurve ausweichen können",
+   "So, dass Sie auf Sichtweite anhalten können"
+  ],
+  "correct_index": 2,
+  "explanation": "Man muss vor einem Hindernis hinter der Kurve noch anhalten können.",
+  "rule": "Es darf nur so schnell gefahren werden, dass innerhalb der übersehbaren Strecke gehalten werden kann (§ 3 Abs. 1 StVO).",
+  "option_notes": [
+   "Falsch. Das Zeichen nennt eine Obergrenze, keine passende Kurvengeschwindigkeit.",
+   "Falsch. Ausweichen ist nicht immer möglich; maßgeblich ist das Anhalten.",
+   "Richtig. Das ist das Gebot des Fahrens auf Sicht."
+  ],
+  "tip": "Sicht endet = Anhalteweg endet.",
+  "source": "§ 3 Abs. 1 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Fahren auf Sicht"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_ges_02_q04",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Auf einer sehr schmalen, kurvigen Straße kann Gegenverkehr nicht ausweichen. Innerhalb welcher Strecke müssen Sie anhalten können?",
+  "options": [
+   "Innerhalb der Hälfte der übersehbaren Strecke",
+   "Innerhalb der ganzen übersehbaren Strecke",
+   "Innerhalb von 50 m, unabhängig von der Sicht"
+  ],
+  "correct_index": 0,
+  "explanation": "Auf schmalen Straßen teilen sich beide Fahrzeuge die übersehbare Strecke – jeder braucht die Hälfte.",
+  "rule": "Auf Fahrbahnen, die so schmal sind, dass dort entgegenkommende Fahrzeuge gefährdet werden könnten, muss innerhalb der Hälfte der übersehbaren Strecke gehalten werden können (§ 3 Abs. 1 StVO).",
+  "option_notes": [
+   "Richtig. Auf schmalen Straßen gilt die halbe Sichtweite.",
+   "Falsch. Das genügt hier nicht, weil auch der Gegenverkehr einen Anhalteweg braucht.",
+   "Falsch. Es kommt auf die tatsächliche Sichtweite an, nicht auf eine feste Meterzahl."
+  ],
+  "tip": "Schmal und kein Ausweichen = halbe Sicht.",
+  "source": "§ 3 Abs. 1 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Fahren auf Sicht",
+   "Schmale Straße"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_ges_02_q05",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Ist es erlaubt, auf einer freien Landstraße ohne Grund deutlich langsamer als nötig zu fahren, sodass sich eine Kolonne bildet?",
+  "options": [
+   "Ja, langsames Fahren ist immer sicherer und deshalb erlaubt",
+   "Nein, ohne triftigen Grund nicht",
+   "Ja, solange mindestens 50 km/h gefahren werden"
+  ],
+  "correct_index": 1,
+  "explanation": "Wer ohne triftigen Grund langsam fährt und den Verkehr behindert, verstößt gegen § 3 Abs. 2 StVO.",
+  "rule": "Ohne triftigen Grund dürfen Kraftfahrzeuge nicht so langsam fahren, dass sie den Verkehrsfluss behindern (§ 3 Abs. 2 StVO).",
+  "option_notes": [
+   "Falsch. Unbegründet langsames Fahren behindert und provoziert riskante Überholmanöver.",
+   "Richtig. § 3 Abs. 2 StVO verbietet das.",
+   "Falsch. Eine solche Mindestgrenze gibt es auf Landstraßen nicht; entscheidend ist der triftige Grund."
+  ],
+  "tip": "Langsam nur mit Grund.",
+  "source": "§ 3 Abs. 2 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Zu langsam"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_ges_02_q06",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Nachts steht ein Reh auf der Fahrbahn, Ihr Fernlicht ist eingeschaltet. Was tun Sie?",
+  "options": [
+   "Fernlicht anlassen, damit das Tier besser zu sehen ist",
+   "Mit hoher Geschwindigkeit vorbeifahren, bevor es losläuft",
+   "Abblenden, hupen und bremsen"
+  ],
+  "correct_index": 2,
+  "explanation": "Abblenden, hupen und bremsen geben dem Tier die Chance zu flüchten.",
+  "rule": "Die Geschwindigkeit ist den Verhältnissen anzupassen (§ 3 Abs. 1 StVO); bei Wild auf der Fahrbahn: abblenden, hupen, bremsen (ADAC). Zeichen 142 warnt vor Wildwechsel.",
+  "option_notes": [
+   "Falsch. Fernlicht blendet das Tier, es bleibt oft wie erstarrt stehen.",
+   "Falsch. Das Tier kann jederzeit unberechenbar loslaufen.",
+   "Richtig. So kann das Tier die Fahrbahn verlassen."
+  ],
+  "tip": "Wild im Licht: abblenden, hupen, bremsen.",
+  "source": "ADAC: Wildunfall; Anlage 1 StVO, Zeichen 142",
+  "difficulty": "easy",
+  "tags": [
+   "Wildwechsel"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_02_q07",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Ein Hase läuft bei 90 km/h plötzlich vor Ihr Auto, Gegenverkehr ist nah. Was ist meist die sicherere Reaktion?",
+  "options": [
+   "Kräftig bremsen und das Lenkrad gerade halten",
+   "Ruckartig ausweichen, um das Tier zu verschonen",
+   "Vollbremsen und gleichzeitig nach links lenken"
+  ],
+  "correct_index": 0,
+  "explanation": "Bei kleinen Tieren ist ein Ausweichmanöver meist gefährlicher als der Zusammenstoß.",
+  "rule": "Bei Wild auf der Fahrbahn wird empfohlen, kontrolliert zu bremsen und die Spur zu halten, statt riskant auszuweichen (ADAC); Gefährdung anderer ist zu vermeiden (§ 1 Abs. 2 StVO).",
+  "option_notes": [
+   "Richtig. Ein Zusammenstoß mit einem Kleintier ist weniger gefährlich als ein Ausweichmanöver.",
+   "Falsch. Ausweichen kann zur Kollision mit Gegenverkehr oder Bäumen führen.",
+   "Falsch. Der Gegenverkehr macht ein Ausweichen nach links lebensgefährlich."
+  ],
+  "tip": "Kleines Tier = bremsen, nicht ausweichen.",
+  "source": "ADAC: Wildunfall; § 1 Abs. 2 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Wildwechsel",
+   "Ausweichen"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_02_q08",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie verändert sich der Bremsweg auf vereister Fahrbahn im Vergleich zu trockenem Asphalt?",
+  "options": [
+   "Er bleibt gleich, wenn ABS vorhanden ist",
+   "Er kann um ein Vielfaches länger werden",
+   "Er verdoppelt sich ungefähr, mehr nicht"
+  ],
+  "correct_index": 1,
+  "explanation": "Glatteis verlängert den Bremsweg um ein Vielfaches – deshalb deutlich langsamer fahren.",
+  "rule": "Die Geschwindigkeit ist insbesondere den Straßen- und Wetterverhältnissen anzupassen (§ 3 Abs. 1 StVO).",
+  "option_notes": [
+   "Falsch. ABS kann die geringe Reibung auf Eis nicht ausgleichen.",
+   "Richtig. Auf Eis ist die Haftung sehr gering.",
+   "Falsch. Auf Eis kann er weit mehr als das Doppelte betragen."
+  ],
+  "tip": "Eis = mehrfacher Bremsweg.",
+  "source": "§ 3 Abs. 1 StVO; ADAC: Fahren im Winter",
+  "difficulty": "medium",
+  "tags": [
+   "Glätte",
+   "Bremsweg"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_ges_03_q01",
+  "lesson_id": "de_ges_03",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Sie fahren auf der Landstraße 80 km/h. Welcher Sicherheitsabstand entspricht der Faustregel „halber Tacho“?",
+  "options": [
+   "20 m",
+   "80 m",
+   "40 m"
+  ],
+  "correct_index": 2,
+  "explanation": "Halber Tacho: 80 km/h → 40 m Abstand.",
+  "rule": "Der Abstand muss so groß sein, dass auch bei plötzlichem Bremsen des Vorausfahrenden gehalten werden kann (§ 4 Abs. 1 StVO); Faustregel: Hälfte der Geschwindigkeit in Metern.",
+  "option_notes": [
+   "Falsch. 20 m wären nur ein Viertel des Tachowerts und damit viel zu wenig.",
+   "Falsch. Das wäre der volle Tachowert – mehr als die Faustregel verlangt.",
+   "Richtig. Die Hälfte von 80 ergibt 40 m."
+  ],
+  "tip": "Tacho halbieren = Meter.",
+  "source": "§ 4 Abs. 1 StVO; ADAC",
+  "difficulty": "easy",
+  "tags": [
+   "Abstand",
+   "Halber Tacho"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_03_q02",
+  "lesson_id": "de_ges_03",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie prüfen Sie den Abstand mit der 2-Sekunden-Regel?",
+  "options": [
+   "Ab einem Fixpunkt zwei Sekunden zählen",
+   "Zwei Sekunden nach dem Vordermann den Blinker setzen",
+   "Zwei Sekunden lang auf den Tacho schauen und den angezeigten Wert halbieren"
+  ],
+  "correct_index": 0,
+  "explanation": "Wer den Fixpunkt vor dem Ende der zwei Sekunden erreicht, fährt zu dicht auf.",
+  "rule": "Ausreichender Abstand ist Pflicht (§ 4 Abs. 1 StVO); die 2-Sekunden-Regel ist eine Faustregel zur Kontrolle (ADAC).",
+  "option_notes": [
+   "Richtig. So ergeben sich etwa zwei Sekunden Abstand.",
+   "Falsch. Der Blinker hat mit der Abstandsmessung nichts zu tun.",
+   "Falsch. Längeres Schauen auf den Tacho lenkt ab und misst keinen Abstand."
+  ],
+  "tip": "Leitpfosten als Fixpunkt nutzen.",
+  "source": "§ 4 Abs. 1 StVO; ADAC",
+  "difficulty": "medium",
+  "tags": [
+   "Abstand",
+   "Zwei-Sekunden-Regel"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_03_q03",
+  "lesson_id": "de_ges_03",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Es regnet stark und die Fahrbahn ist nass. Wie verhalten Sie sich beim Abstand?",
+  "options": [
+   "Den Abstand verringern, um im Spritzwasser des Vordermanns die Rückleuchten zu sehen",
+   "Den Abstand vergrößern",
+   "Den gleichen Abstand wie bei Trockenheit einhalten"
+  ],
+  "correct_index": 1,
+  "explanation": "Bei Nässe und Glätte reicht der halbe Tacho nicht mehr aus.",
+  "rule": "Der Abstand muss so groß sein, dass bei plötzlichem Bremsen des Vordermanns gehalten werden kann (§ 4 Abs. 1 StVO); bei Nässe ist der Bremsweg länger.",
+  "option_notes": [
+   "Falsch. Dichtes Auffahren verkürzt die Reaktionszeit gefährlich.",
+   "Richtig. Längerer Bremsweg erfordert mehr Abstand.",
+   "Falsch. Der Bremsweg ist bei Nässe länger, der Abstand muss wachsen."
+  ],
+  "tip": "Nass = mehr Abstand.",
+  "source": "§ 4 Abs. 1 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Abstand",
+   "Nässe"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_03_q04",
+  "lesson_id": "de_ges_03",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Ein Fahrer hinter Ihnen fährt sehr dicht auf. Dürfen Sie kurz stark bremsen, um ihn zu warnen?",
+  "options": [
+   "Ja, das ist eine erlaubte Warnung",
+   "Ja, wenn Sie vorher die Warnblinkanlage einschalten",
+   "Nein, das ist verboten"
+  ],
+  "correct_index": 2,
+  "explanation": "Das „Ausbremsen“ eines Dränglers ist verboten und gefährlich.",
+  "rule": "Wer vorausfährt, darf nicht ohne zwingenden Grund stark bremsen (§ 4 Abs. 1 StVO).",
+  "option_notes": [
+   "Falsch. Starkes Bremsen ohne zwingenden Grund ist verboten und kann einen Auffahrunfall verursachen.",
+   "Falsch. Warnblinken rechtfertigt keine grundlose Vollbremsung.",
+   "Richtig. Sicherer ist es, Abstand nach vorn zu vergrößern oder den Drängler vorbeizulassen."
+  ],
+  "tip": "Drängler? Ruhig bleiben, nicht bremsen.",
+  "source": "§ 4 Abs. 1 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Bremsen ohne Grund"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_03_q05",
+  "lesson_id": "de_ges_03",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Welchen Mindestabstand müssen Lkw über 3,5 t auf der Autobahn bei Geschwindigkeiten über 50 km/h zum Vorausfahrenden einhalten?",
+  "options": [
+   "25 m",
+   "50 m",
+   "100 m",
+   "Halber Tacho, mindestens 80 m"
+  ],
+  "correct_index": 1,
+  "explanation": "Für Lkw über 3,5 t und Busse gilt auf Autobahnen über 50 km/h ein Mindestabstand von 50 m.",
+  "rule": "Wer einen Lkw mit einer zulässigen Gesamtmasse über 3,5 t oder einen Kraftomnibus führt, muss auf Autobahnen bei mehr als 50 km/h mindestens 50 m Abstand halten (§ 4 Abs. 3 StVO).",
+  "option_notes": [
+   "Falsch. 25 m wären zu wenig; die StVO nennt einen höheren Wert.",
+   "Richtig. § 4 Abs. 3 StVO schreibt 50 m vor.",
+   "Falsch. 100 m sind kein gesetzlicher Mindestabstand für Lkw.",
+   "Falsch. Für Lkw ist ein fester Mindestabstand von 50 m festgelegt."
+  ],
+  "tip": "Lkw Autobahn = 50 m (Leitpfostenabstand).",
+  "source": "§ 4 Abs. 3 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Abstand",
+   "Lkw"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_03_q06",
+  "lesson_id": "de_ges_03",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Warum müssen langsame Fahrzeuge und Züge über 7 m Länge außerorts einen größeren Abstand zum Vordermann halten?",
+  "options": [
+   "Damit Überholende sich vor ihnen einordnen können",
+   "Damit sie bei Gefälle nicht auffahren",
+   "Weil sie wegen ihres Gewichts längere Bremswege haben"
+  ],
+  "correct_index": 0,
+  "explanation": "Lange und langsame Fahrzeuge lassen Überholenden eine Lücke zum Einscheren.",
+  "rule": "Wer ein Kfz mit besonderer Geschwindigkeitsbeschränkung oder einen Zug über 7 m Länge führt, muss außerorts so viel Abstand halten, dass ein überholendes Kfz einscheren kann (§ 4 Abs. 2 StVO).",
+  "option_notes": [
+   "Richtig. So bleibt eine Lücke zum Einscheren.",
+   "Falsch. Der Grund ist ein anderer: Der Abstand dient Überholenden.",
+   "Falsch. Das mag zutreffen, ist aber nicht der Zweck dieser speziellen Regel."
+  ],
+  "tip": "Langes Gespann = Lücke lassen.",
+  "source": "§ 4 Abs. 2 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Abstand",
+   "Einscheren"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_ges_03_q07",
+  "lesson_id": "de_ges_03",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Sie fahren 120 km/h auf der Autobahn. Welcher Abstand entspricht mindestens der Faustregel?",
+  "options": [
+   "30 m",
+   "120 m",
+   "60 m",
+   "40 m"
+  ],
+  "correct_index": 2,
+  "explanation": "120 km/h ÷ 2 = 60 m Sicherheitsabstand.",
+  "rule": "Ausreichender Abstand nach § 4 Abs. 1 StVO; Faustregel: halber Tacho in Metern (ADAC).",
+  "option_notes": [
+   "Falsch. 30 m sind nur ein Viertel des Tachowerts.",
+   "Falsch. Der volle Tachowert ist mehr als die Faustregel fordert.",
+   "Richtig. Halber Tacho bei 120 km/h ergibt 60 m.",
+   "Falsch. 40 m entsprechen der Faustregel bei 80 km/h."
+  ],
+  "tip": "120 → 60 m, also mehr als ein Leitpfostenabstand.",
+  "source": "§ 4 Abs. 1 StVO; ADAC",
+  "difficulty": "easy",
+  "tags": [
+   "Abstand",
+   "Halber Tacho"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
  }
 ]

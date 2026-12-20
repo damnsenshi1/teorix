@@ -802,5 +802,152 @@
    "Anlage VIII StVZO",
    "§ 23 StVO"
   ]
+ },
+ {
+  "id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "module": "Geschwindigkeit",
+  "order": 17,
+  "title": "Zulässige Höchstgeschwindigkeiten",
+  "minutes": 9,
+  "summary": "Die allgemeinen Tempolimits für Pkw innerorts, außerorts und auf Autobahnen, die Richtgeschwindigkeit und Sonderfälle wie Anhänger und Schneeketten.",
+  "sections": [
+   {
+    "heading": "Allgemeine Höchstgeschwindigkeiten (§ 3 Abs. 3 StVO)",
+    "body": "Innerhalb geschlossener Ortschaften gilt für alle Kraftfahrzeuge 50 km/h. Außerhalb geschlossener Ortschaften dürfen Pkw und andere Kfz bis 3,5 t höchstens 100 km/h fahren. Pkw mit Anhänger, Lkw über 3,5 t bis 7,5 t und Busse sind außerorts auf 80 km/h begrenzt. Diese Außerorts-Grenzen gelten nicht auf Autobahnen und nicht auf Straßen, deren Fahrbahnen baulich getrennt sind oder die mindestens zwei markierte Fahrstreifen pro Richtung haben.",
+    "bullets": [
+     "Innerorts 50, außerorts 100 (Pkw)",
+     "Pkw mit Anhänger: 80 – auch auf der Autobahn"
+    ]
+   },
+   {
+    "heading": "Autobahn und Richtgeschwindigkeit",
+    "body": "Für Pkw gibt es auf Autobahnen kein allgemeines Tempolimit; empfohlen wird eine Richtgeschwindigkeit von 130 km/h. Sie gilt auch auf Außerortsstraßen mit baulich getrennten Fahrbahnen oder mindestens zwei markierten Fahrstreifen je Richtung. Wer schneller fährt und in einen Unfall verwickelt wird, kann trotz fehlenden Verschuldens teilweise haften. Mit Schneeketten sind höchstens 50 km/h erlaubt (§ 3 Abs. 4 StVO).",
+    "bullets": [
+     "Richtgeschwindigkeit: 130 km/h",
+     "Schneeketten: max. 50 km/h"
+    ]
+   },
+   {
+    "heading": "Zonen und Schrittgeschwindigkeit",
+    "body": "Zeichen 274.1 kennzeichnet eine Tempo-30-Zone; die Begrenzung gilt bis zum Zonenende (274.2), auch nach Kreuzungen. Im verkehrsberuhigten Bereich und beim Vorbeifahren an Bussen mit Warnblinklicht gilt Schrittgeschwindigkeit. Ein Geschwindigkeitszeichen (274) gilt dagegen bis zu seiner Aufhebung oder bis zum Ende der Strecke, auf die ein Zusatzzeichen hinweist.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Pkw: innerorts 50, außerorts 100, Autobahn Richtgeschwindigkeit 130.",
+   "Pkw mit Anhänger: außerorts und auf Autobahnen 80 km/h (100 nur mit Tempo-100-Zulassung).",
+   "Schneeketten: höchstens 50 km/h."
+  ],
+  "exam_tips": [
+   "Richtgeschwindigkeit ist eine Empfehlung, keine Höchstgeschwindigkeit – Prüfungsfragen spielen mit diesem Unterschied."
+  ],
+  "tags": [
+   "Geschwindigkeit",
+   "Tempolimit",
+   "Richtgeschwindigkeit"
+  ],
+  "sources": [
+   "§ 3 Abs. 3 und 4 StVO",
+   "§ 18 Abs. 5 StVO",
+   "Autobahn-Richtgeschwindigkeits-Verordnung",
+   "Anlage 2 StVO, Zeichen 274, 274.1"
+  ]
+ },
+ {
+  "id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "module": "Geschwindigkeit",
+  "order": 18,
+  "title": "Angepasste Geschwindigkeit, Sicht und Witterung",
+  "minutes": 9,
+  "summary": "Warum die erlaubte Höchstgeschwindigkeit nicht immer die richtige ist: Fahren auf Sicht, Nebel, Glätte und Wildwechsel.",
+  "sections": [
+   {
+    "heading": "Fahren auf Sicht (§ 3 Abs. 1 StVO)",
+    "body": "Wer ein Fahrzeug führt, darf nur so schnell fahren, dass er es ständig beherrscht. Die Geschwindigkeit ist den Straßen-, Verkehrs-, Sicht- und Wetterverhältnissen sowie den persönlichen Fähigkeiten und den Eigenschaften von Fahrzeug und Ladung anzupassen. Man darf nur so schnell fahren, dass man innerhalb der übersehbaren Strecke halten kann. Auf Straßen, die so schmal sind, dass entgegenkommende Fahrzeuge gefährdet werden könnten, muss man sogar innerhalb der Hälfte der übersehbaren Strecke halten können.",
+    "bullets": [
+     "Anhalteweg ≤ Sichtweite",
+     "Schmale Straße: Anhalteweg ≤ halbe Sichtweite"
+    ]
+   },
+   {
+    "heading": "Nebel, Schnee und Regen",
+    "body": "Beträgt die Sichtweite durch Nebel, Schneefall oder Regen weniger als 50 m, darf nicht schneller als 50 km/h gefahren werden, wenn nicht eine geringere Geschwindigkeit geboten ist. Die Leitpfosten am Straßenrand stehen in der Regel im Abstand von 50 m und helfen beim Schätzen der Sichtweite. Bei Glätte verlängert sich der Bremsweg um ein Vielfaches.",
+    "bullets": [
+     "Sicht unter 50 m: höchstens 50 km/h"
+    ]
+   },
+   {
+    "heading": "Zu langsam und Wildwechsel",
+    "body": "Ohne triftigen Grund darf man nicht so langsam fahren, dass der Verkehrsfluss behindert wird (§ 3 Abs. 2 StVO). Bei Wildwechsel (Zeichen 142) gilt: Tempo reduzieren, bei Tieren auf der Straße abblenden, hupen und bremsen. Ein riskantes Ausweichmanöver ist oft gefährlicher als der Zusammenstoß mit einem kleinen Tier.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Sicht unter 50 m durch Nebel, Schnee oder Regen: max. 50 km/h.",
+   "Fahren auf Sicht: innerhalb der übersehbaren Strecke anhalten können.",
+   "Leitpfosten stehen in der Regel 50 m auseinander."
+  ],
+  "exam_tips": [
+   "Ist die Höchstgeschwindigkeit 100 km/h und die Sicht 40 m, ist 100 km/h trotzdem verboten – die Sichtregel geht vor."
+  ],
+  "tags": [
+   "Angepasste Geschwindigkeit",
+   "Sicht",
+   "Nebel",
+   "Wild"
+  ],
+  "sources": [
+   "§ 3 Abs. 1 und 2 StVO",
+   "Anlage 1 StVO, Zeichen 142",
+   "ADAC: Wildunfall"
+  ]
+ },
+ {
+  "id": "de_ges_03",
+  "category": "Geschwindigkeit und Abstand",
+  "module": "Abstand",
+  "order": 19,
+  "title": "Sicherheitsabstand",
+  "minutes": 8,
+  "summary": "Wie groß der Abstand zum Vorausfahrenden sein muss, welche Faustregeln gelten und welche Sonderregeln für Lkw bestehen.",
+  "sections": [
+   {
+    "heading": "Ausreichender Abstand (§ 4 Abs. 1 StVO)",
+    "body": "Der Abstand zu einem vorausfahrenden Fahrzeug muss in der Regel so groß sein, dass auch dann hinter ihm gehalten werden kann, wenn es plötzlich gebremst wird. Wer vorausfährt, darf nicht ohne zwingenden Grund stark bremsen. Als Faustregel außerorts gilt der „halbe Tacho“: Abstand in Metern = Hälfte der gefahrenen Geschwindigkeit in km/h. Das entspricht etwa dem Weg, der in 1,8 Sekunden zurückgelegt wird – deshalb auch die 2-Sekunden-Regel.",
+    "bullets": [
+     "100 km/h → mindestens 50 m",
+     "Zählen: „einundzwanzig, zweiundzwanzig“"
+    ]
+   },
+   {
+    "heading": "Wann mehr Abstand nötig ist",
+    "body": "Bei Nässe, Glätte, schlechter Sicht, mit Anhänger oder schwerer Beladung verlängert sich der Bremsweg – der Abstand ist entsprechend zu vergrößern. Hinter Motorrädern und Lkw sollte mehr Platz bleiben, weil man an Lkw nicht vorbeisieht. Ein zu geringer Abstand ist eine der häufigsten Unfallursachen auf Autobahnen.",
+    "bullets": []
+   },
+   {
+    "heading": "Lkw und lange Fahrzeuge",
+    "body": "Lkw über 3,5 t und Busse müssen auf Autobahnen bei mehr als 50 km/h mindestens 50 m Abstand halten (§ 4 Abs. 3 StVO). Langsame Fahrzeuge und Züge über 7 m Länge müssen außerorts so viel Abstand halten, dass ein Überholender sich vor ihnen einordnen kann (§ 4 Abs. 2 StVO).",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Faustregel: halber Tacho in Metern bzw. 2 Sekunden.",
+   "Kein starkes Bremsen ohne zwingenden Grund.",
+   "Lkw über 3,5 t und Busse auf Autobahnen: mindestens 50 m Abstand bei über 50 km/h."
+  ],
+  "exam_tips": [
+   "Rechenfragen: halber Tacho – bei 80 km/h also 40 m."
+  ],
+  "tags": [
+   "Abstand",
+   "Halber Tacho",
+   "Sicherheitsabstand"
+  ],
+  "sources": [
+   "§ 4 StVO",
+   "ADAC: Abstand halten – Faustregeln"
+  ]
  }
 ]
