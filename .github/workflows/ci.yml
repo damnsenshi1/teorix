@@ -23,6 +23,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+          cache: gradle
 
       - uses: subosito/flutter-action@v2
         with:
@@ -55,8 +56,8 @@ jobs:
           retry() {
             for n in 1 2 3; do
               "$@" && return 0
-              echo "::warning::attempt $n failed (Maven 429 is common), retrying in 45s"
-              sleep 45
+              echo "::warning::attempt $n failed (Maven 429 is common), retrying in 90s"
+              sleep 90
             done
             return 1
           }
