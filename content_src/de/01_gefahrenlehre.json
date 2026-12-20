@@ -1,0 +1,958 @@
+{
+ "lessons": [
+  {
+   "id": "de_gef_01",
+   "category": "Gefahrenlehre",
+   "module": "Mensch und Wahrnehmung",
+   "order": 0,
+   "title": "Wahrnehmung, Reaktion und Ablenkung",
+   "minutes": 9,
+   "summary": "Wie lange es dauert, eine Gefahr zu erkennen und zu reagieren, und warum Handy und Bildschirme während der Fahrt verboten sind.",
+   "sections": [
+    {
+     "heading": "Von der Wahrnehmung zur Bremsung",
+     "body": "Zwischen dem Auftauchen einer Gefahr und dem Beginn der Bremsung vergeht die Reaktionszeit. In der Fahrschule rechnet man mit etwa einer Sekunde. In dieser Zeit fährt das Auto ungebremst weiter: bei 50 km/h rund 14 Meter, bei 100 km/h rund 28 Meter. Wer abgelenkt, müde oder alkoholisiert ist, reagiert deutlich später und verlängert so den Anhalteweg.",
+     "bullets": [
+      "Reaktionszeit ≈ 1 s (Faustwert der Fahrschulausbildung)",
+      "In 1 s legt man v ÷ 3,6 Meter zurück"
+     ]
+    },
+    {
+     "heading": "Blicktechnik und Vorausschau",
+     "body": "Wer weit vorausschaut, erkennt Gefahren früher und gewinnt Zeit. Der Blick sollte regelmäßig zwischen Nahbereich, Fernbereich und Spiegeln wechseln. Bremsbereitschaft bedeutet: Fuß vom Gas nehmen und über dem Bremspedal halten, sobald eine Situation unklar wird, etwa bei spielenden Kindern am Rand oder einem Ball, der auf die Straße rollt.",
+     "bullets": [
+      "Blick nicht starr auf einen Punkt richten",
+      "Bei Unklarheit: Gas weg, bremsbereit"
+     ]
+    },
+    {
+     "heading": "Handy und Bildschirme (§ 23 Abs. 1a StVO)",
+     "body": "Ein elektronisches Gerät, das der Kommunikation, Information oder Organisation dient, darf während der Fahrt nicht in der Hand gehalten werden. Erlaubt ist die Bedienung nur per Sprachsteuerung oder mit einem kurzen Blick bei gleichzeitig angepasster Blickzuwendung. Das Verbot gilt nicht, wenn das Fahrzeug steht und der Motor vollständig ausgeschaltet ist; das Abschalten durch die Start-Stopp-Automatik zählt nicht. Ein einfacher Verstoß kostet 100 Euro und einen Punkt.",
+     "bullets": [
+      "Ampelhalt mit Start-Stopp = Fahrt im Sinne der Vorschrift",
+      "Halterung + Sprachsteuerung erlaubt"
+     ]
+    }
+   ],
+   "key_points": [
+    "Reaktionszeit etwa 1 Sekunde – bei 50 km/h rund 14 m Weg ohne Bremswirkung.",
+    "Handy in der Hand nur bei stehendem Fahrzeug und vollständig ausgeschaltetem Motor.",
+    "Handyverstoß (Pkw, einfach): 100 Euro, 1 Punkt."
+   ],
+   "exam_tips": [
+    "Fragen zur Start-Stopp-Automatik sind eine typische Falle: Motor „aus“ durch Automatik zählt nicht.",
+    "Bei Rechenfragen zur Reaktion: km/h geteilt durch 3,6 ergibt Meter pro Sekunde."
+   ],
+   "tags": [
+    "Wahrnehmung",
+    "Reaktion",
+    "Ablenkung",
+    "Handy"
+   ],
+   "sources": [
+    "§ 23 Abs. 1a StVO",
+    "§ 1 StVO",
+    "ADAC: Handy am Steuer – Regeln und Bußgelder (2026)"
+   ]
+  },
+  {
+   "id": "de_gef_02",
+   "category": "Gefahrenlehre",
+   "module": "Mensch und Wahrnehmung",
+   "order": 0,
+   "title": "Alkohol, Drogen und Müdigkeit",
+   "minutes": 10,
+   "summary": "Promillegrenzen, das absolute Alkoholverbot für Fahranfänger und die Gefahren von Cannabis, Medikamenten und Übermüdung.",
+   "sections": [
+    {
+     "heading": "Promillegrenzen",
+     "body": "Ab 0,5 Promille Blutalkohol oder 0,25 mg/l Atemalkohol liegt eine Ordnungswidrigkeit vor (§ 24a StVG). Beim ersten Verstoß drohen 500 Euro, zwei Punkte und ein Monat Fahrverbot. Schon ab 0,3 Promille macht man sich strafbar, wenn Ausfallerscheinungen auftreten oder ein Unfall passiert (relative Fahruntüchtigkeit). Ab 1,1 Promille gilt man nach der Rechtsprechung als absolut fahruntüchtig – das ist immer eine Straftat nach § 316 StGB.",
+     "bullets": [
+      "0,3 ‰ + Ausfallerscheinung = Straftat",
+      "0,5 ‰ = Ordnungswidrigkeit",
+      "1,1 ‰ = absolute Fahruntüchtigkeit"
+     ]
+    },
+    {
+     "heading": "Alkoholverbot für Fahranfänger",
+     "body": "Wer sich in der Probezeit befindet oder das 21. Lebensjahr noch nicht vollendet hat, darf als Fahrer weder Alkohol zu sich nehmen noch die Fahrt unter Alkoholwirkung antreten (§ 24c StVG). Dasselbe gilt für Cannabis (THC). Ein Verstoß in der Probezeit ist ein schwerwiegender Verstoß: Es folgen ein Aufbauseminar und eine Verlängerung der Probezeit auf insgesamt vier Jahre.",
+     "bullets": [
+      "Probezeit oder unter 21: 0,0 Promille",
+      "Gilt auch für THC"
+     ]
+    },
+    {
+     "heading": "Cannabis, Medikamente und Müdigkeit",
+     "body": "Für THC gilt im Straßenverkehr ein Grenzwert von 3,5 ng/ml im Blutserum (§ 24a Abs. 1a StVG); Mischkonsum mit Alkohol ist gesondert verboten. Viele Medikamente beeinträchtigen ebenfalls die Fahrtüchtigkeit – Beipackzettel lesen. Müdigkeit wirkt ähnlich wie Alkohol: Sekundenschlaf kann jederzeit eintreten. Das einzige wirksame Mittel ist eine Pause mit Schlaf; offene Fenster oder laute Musik helfen nicht zuverlässig.",
+     "bullets": [
+      "Alkoholabbau nur etwa 0,1 bis 0,2 Promille pro Stunde",
+      "Kaffee beschleunigt den Abbau nicht"
+     ]
+    }
+   ],
+   "key_points": [
+    "0,5 ‰ / 0,25 mg/l Atemalkohol: Ordnungswidrigkeit (§ 24a StVG).",
+    "Fahranfänger in der Probezeit und unter 21: absolutes Alkoholverbot (§ 24c StVG).",
+    "THC-Grenzwert: 3,5 ng/ml Blutserum."
+   ],
+   "exam_tips": [
+    "Die Prüfung fragt gern, ob man mit 0,4 ‰ sicher straffrei ist – nein, bei Ausfallerscheinungen droht schon ab 0,3 ‰ eine Strafe.",
+    "Ab 21 Jahren endet das Alkoholverbot nur, wenn auch die Probezeit vorbei ist."
+   ],
+   "tags": [
+    "Alkohol",
+    "Drogen",
+    "Müdigkeit",
+    "Fahranfänger"
+   ],
+   "sources": [
+    "§ 24a StVG",
+    "§ 24c StVG",
+    "§ 316 StGB",
+    "ADAC: Promillegrenze und Alkohol am Steuer"
+   ]
+  },
+  {
+   "id": "de_gef_03",
+   "category": "Gefahrenlehre",
+   "module": "Verkehrsteilnehmer",
+   "order": 0,
+   "title": "Kinder, ältere Menschen und Radfahrer",
+   "minutes": 9,
+   "summary": "Besondere Rücksicht gegenüber schwächeren Verkehrsteilnehmern, Verhalten an Bussen und Mindestabstände beim Überholen von Radfahrern.",
+   "sections": [
+    {
+     "heading": "Kinder, Hilfsbedürftige und ältere Menschen",
+     "body": "Gegenüber Kindern, hilfsbedürftigen und älteren Menschen müssen Fahrzeugführer sich so verhalten, dass eine Gefährdung ausgeschlossen ist – insbesondere durch Verminderung der Geschwindigkeit und Bremsbereitschaft (§ 3 Abs. 2a StVO). Kinder können Geschwindigkeiten und Entfernungen schlecht einschätzen, sind klein und werden hinter parkenden Autos leicht übersehen. Ältere Menschen brauchen oft länger zum Überqueren der Fahrbahn.",
+     "bullets": [
+      "Kinder bis zum vollendeten 8. Lebensjahr müssen mit dem Rad den Gehweg benutzen",
+      "Kinder bis zum vollendeten 10. Lebensjahr dürfen den Gehweg benutzen"
+     ]
+    },
+    {
+     "heading": "Busse an Haltestellen (§ 20 StVO)",
+     "body": "Linien- und gekennzeichnete Schulbusse, die sich mit eingeschaltetem Warnblinklicht einer Haltestelle nähern, dürfen nicht überholt werden. Hält ein solcher Bus mit Warnblinklicht, darf man nur mit Schrittgeschwindigkeit und in ausreichendem Abstand vorbeifahren – das gilt auch für den Gegenverkehr. Notfalls muss man warten. Ohne Warnblinklicht darf an haltenden Bussen nur vorsichtig vorbeigefahren werden, beim Ein- und Aussteigen rechts nur mit Schrittgeschwindigkeit.",
+     "bullets": [
+      "Bus fährt von einer gekennzeichneten Haltestelle ab: ihn abfahren lassen"
+     ]
+    },
+    {
+     "heading": "Radfahrer und Fußgänger überholen",
+     "body": "Beim Überholen von Fußgängern, Radfahrern und Elektrokleinstfahrzeugen beträgt der Mindestseitenabstand innerorts 1,5 m und außerorts 2 m (§ 5 Abs. 4 StVO). Radfahrer dürfen nebeneinander fahren, wenn der Verkehr nicht behindert wird. Beim Rechtsabbiegen müssen Kraftfahrer besonders auf geradeaus fahrende Radfahrer achten, die Vorrang haben.",
+     "bullets": [
+      "Innerorts 1,5 m, außerorts 2 m Seitenabstand"
+     ]
+    }
+   ],
+   "key_points": [
+    "Schulbus mit Warnblinklicht an Haltestelle: nur Schrittgeschwindigkeit, auch im Gegenverkehr.",
+    "Bus mit Warnblinklicht beim Annähern an Haltestelle: Überholverbot.",
+    "Seitenabstand zu Radfahrern: innerorts 1,5 m, außerorts 2 m."
+   ],
+   "exam_tips": [
+    "Achten Sie darauf, ob der Bus fährt (Überholverbot) oder steht (Schrittgeschwindigkeit).",
+    "Die Schrittgeschwindigkeit gilt auch für den Gegenverkehr – eine beliebte Falle."
+   ],
+   "tags": [
+    "Kinder",
+    "Radfahrer",
+    "Bus",
+    "Schwache Verkehrsteilnehmer"
+   ],
+   "sources": [
+    "§ 3 Abs. 2a StVO",
+    "§ 20 StVO",
+    "§ 5 Abs. 4 StVO",
+    "§ 2 Abs. 5 StVO"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "de_gef_01_q01",
+   "lesson_id": "de_gef_01",
+   "category": "Gefahrenlehre",
+   "text": "Sie stehen an einer roten Ampel, die Start-Stopp-Automatik hat den Motor abgeschaltet. Dürfen Sie das Smartphone in die Hand nehmen, um eine Nachricht zu lesen?",
+   "options": [
+    "Ja, weil der Motor in diesem Moment nicht läuft",
+    "Ja, sofern die Ampel voraussichtlich noch länger als 30 Sekunden Rot zeigt und niemand wartet",
+    "Nein, denn das Abschalten durch die Start-Stopp-Automatik zählt nicht",
+    "Ja, wenn das Smartphone mit der Freisprechanlage gekoppelt ist"
+   ],
+   "correct_index": 2,
+   "explanation": "An der Ampel gilt das Handyverbot weiter, solange der Motor nur durch die Automatik ruht.",
+   "rule": "Ein Gerät darf nur aufgenommen werden, wenn das Fahrzeug steht und der Motor vollständig ausgeschaltet ist (§ 23 Abs. 1a StVO).",
+   "option_notes": [
+    "Falsch. Das Abschalten durch die Start-Stopp-Automatik gilt ausdrücklich nicht als Ausschalten.",
+    "Falsch. Eine solche Zeitgrenze gibt es nicht; entscheidend ist allein der vollständig ausgeschaltete Motor.",
+    "Richtig. Erlaubt ist es nur, wenn das Fahrzeug steht und der Motor vollständig ausgeschaltet ist.",
+    "Falsch. Die Kopplung erlaubt die Sprachbedienung, nicht aber das Aufnehmen des Geräts in die Hand."
+   ],
+   "tip": "Start-Stopp = Motor „an“ im Sinne des Handyverbots.",
+   "source": "§ 23 Abs. 1a StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Handy",
+    "Ablenkung"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_gef_01_q02",
+   "lesson_id": "de_gef_01",
+   "category": "Gefahrenlehre",
+   "text": "Welche Folge droht einem Pkw-Fahrer, der während der Fahrt ein Handy in der Hand hält, ohne dass jemand gefährdet wird?",
+   "options": [
+    "55 Euro Verwarnungsgeld ohne Punkt",
+    "100 Euro Bußgeld und ein Punkt in Flensburg",
+    "200 Euro, zwei Punkte und ein Monat Fahrverbot"
+   ],
+   "correct_index": 1,
+   "explanation": "Der Grundtatbestand ohne Gefährdung kostet 100 Euro und bringt einen Punkt.",
+   "rule": "Handy am Steuer (Pkw, ohne Gefährdung): 100 Euro, 1 Punkt; mit Gefährdung 150 Euro, 2 Punkte, 1 Monat Fahrverbot.",
+   "option_notes": [
+    "Falsch. Der Handyverstoß ist kein Verwarnungsgeldfall unter 60 Euro, sondern ein Bußgeld mit Punkt.",
+    "Richtig. Der einfache Verstoß wird mit 100 Euro und einem Punkt geahndet.",
+    "Falsch. Diese Folgen gelten erst, wenn es zusätzlich zu einer Sachbeschädigung kommt."
+   ],
+   "tip": "Handy = 100 Euro + 1 Punkt – „eins, null, null, eins“.",
+   "source": "Bußgeldkatalog (BKatV), Tatbestand Handyverstoß; § 23 Abs. 1a StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Handy",
+    "Bußgeld"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_gef_01_q03",
+   "lesson_id": "de_gef_01",
+   "category": "Gefahrenlehre",
+   "text": "Welche Nutzung des Navigationsgeräts ist während der Fahrt zulässig?",
+   "options": [
+    "Eine Zieleingabe per Sprachbefehl, während das Gerät fest in der Halterung sitzt",
+    "Das Ziel bei langsamer Fahrt per Hand im Menü eintippen",
+    "Das Gerät kurz aus der Halterung nehmen, um die Karte zu vergrößern",
+    "Das Gerät auf dem Schoß ablegen und gelegentlich hinschauen"
+   ],
+   "correct_index": 0,
+   "explanation": "Sprachsteuerung und ein kurzer Blick auf ein fest angebrachtes Gerät sind erlaubt; Halten und längeres Tippen nicht.",
+   "rule": "Geräte dürfen genutzt werden, wenn sie weder aufgenommen noch gehalten werden und nur eine kurze, den Verhältnissen angepasste Blickzuwendung nötig ist (§ 23 Abs. 1a StVO).",
+   "option_notes": [
+    "Richtig. Sprachsteuerung ohne Aufnehmen des Geräts ist ausdrücklich erlaubt.",
+    "Falsch. Eine längere manuelle Eingabe erfordert mehr als einen kurzen Blick und ist verboten.",
+    "Falsch. Das Aufnehmen oder Halten des Geräts ist während der Fahrt grundsätzlich untersagt.",
+    "Falsch. Das Gerät liegt dann nicht fest und lenkt den Blick dauerhaft von der Straße ab."
+   ],
+   "tip": "Halterung + Stimme = ok; Hand + Tippen = nicht ok.",
+   "source": "§ 23 Abs. 1a StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Handy",
+    "Sprachsteuerung"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_gef_01_q04",
+   "lesson_id": "de_gef_01",
+   "category": "Gefahrenlehre",
+   "text": "Mit welcher Strecke müssen Sie bei 50 km/h während einer Reaktionszeit von einer Sekunde ungefähr rechnen, bevor die Bremse überhaupt wirkt?",
+   "options": [
+    "Etwa 5 Meter",
+    "Etwa 25 Meter",
+    "Etwa 50 Meter",
+    "Etwa 14 Meter"
+   ],
+   "correct_index": 3,
+   "explanation": "In einer Sekunde legt man bei 50 km/h knapp 14 Meter zurück – noch ohne jede Bremswirkung.",
+   "rule": "Weg pro Sekunde = Geschwindigkeit in km/h geteilt durch 3,6.",
+   "option_notes": [
+    "Falsch. 5 Meter entsprächen nur etwa 18 km/h in einer Sekunde.",
+    "Falsch. 25 Meter entsprechen dem normalen Bremsweg bei 50 km/h, nicht dem Reaktionsweg.",
+    "Falsch. Das wäre der Reaktionsweg bei etwa 180 km/h und viel zu viel.",
+    "Richtig. 50 km/h ÷ 3,6 ≈ 13,9 m pro Sekunde."
+   ],
+   "tip": "Durch 3,6 teilen: 50 → 14 m, 100 → 28 m.",
+   "source": "Faustwert der Fahrschulausbildung (Reaktionszeit 1 s); § 3 Abs. 1 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Reaktion",
+    "Rechnen"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_gef_01_q05",
+   "lesson_id": "de_gef_01",
+   "category": "Gefahrenlehre",
+   "text": "Sie schauen bei 100 km/h zwei Sekunden lang auf den Bildschirm des Infotainmentsystems. Welche Strecke legen Sie dabei etwa „im Blindflug“ zurück?",
+   "options": [
+    "Rund 28 Meter",
+    "Rund 100 Meter",
+    "Rund 56 Meter"
+   ],
+   "correct_index": 2,
+   "explanation": "Bei 100 km/h sind es knapp 28 Meter pro Sekunde, in zwei Sekunden also über 50 Meter ohne Blick nach vorn.",
+   "rule": "Weg pro Sekunde = km/h ÷ 3,6; Ablenkung verlängert die Strecke ohne Beobachtung.",
+   "option_notes": [
+    "Falsch. 28 Meter fährt man in nur einer Sekunde bei 100 km/h.",
+    "Falsch. Das wären fast vier Sekunden bei 100 km/h.",
+    "Richtig. 100 ÷ 3,6 ≈ 27,8 m pro Sekunde, also etwa 56 m in zwei Sekunden."
+   ],
+   "tip": "Jede Sekunde Wegschauen bei Tempo 100 ≈ 28 m.",
+   "source": "§ 23 Abs. 1a StVO; Faustwert der Fahrschulausbildung",
+   "difficulty": "medium",
+   "tags": [
+    "Ablenkung",
+    "Reaktion"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_gef_01_q06",
+   "lesson_id": "de_gef_01",
+   "category": "Gefahrenlehre",
+   "text": "Ein Ball rollt zwischen geparkten Autos auf die Fahrbahn. Was ist die richtige erste Reaktion?",
+   "options": [
+    "Hupen und mit gleicher Geschwindigkeit weiterfahren",
+    "Sofort bremsen, weil ein Kind hinterherlaufen kann",
+    "Nach links ausweichen und am Ball vorbeifahren",
+    "Nur den Fuß vom Gas nehmen und die Lage beobachten"
+   ],
+   "correct_index": 1,
+   "explanation": "Wer einen Ball sieht, muss mit einem Kind rechnen und sofort bremsen.",
+   "rule": "Gegenüber Kindern ist durch Verminderung der Geschwindigkeit und Bremsbereitschaft eine Gefährdung auszuschließen (§ 3 Abs. 2a StVO).",
+   "option_notes": [
+    "Falsch. Hupen ersetzt keine Bremsung; ein Kind reagiert womöglich gar nicht auf das Signal.",
+    "Richtig. Ein Ball ist ein typisches Warnsignal für ein nachfolgendes Kind.",
+    "Falsch. Ausweichen ohne Bremsen gefährdet den Gegenverkehr und das möglicherweise folgende Kind.",
+    "Falsch. Gas wegnehmen reicht hier nicht; das Kind kann unmittelbar auf die Fahrbahn laufen."
+   ],
+   "tip": "Ball auf der Straße = Kind dahinter.",
+   "source": "§ 3 Abs. 2a StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Bremsbereitschaft"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_gef_01_q07",
+   "lesson_id": "de_gef_01",
+   "category": "Gefahrenlehre",
+   "text": "Welche Blicktechnik hilft am besten, Gefahren frühzeitig zu erkennen?",
+   "options": [
+    "Den Blick regelmäßig zwischen Fernbereich, Nahbereich und Spiegeln wechseln lassen",
+    "Den Blick fest auf das Heck des vorausfahrenden Fahrzeugs richten",
+    "Vor allem regelmäßig auf den Tacho achten, damit die gefahrene Geschwindigkeit jederzeit genau stimmt"
+   ],
+   "correct_index": 0,
+   "explanation": "Ein wandernder Blick erfasst Gefahren früher als ein starrer Blick auf einen Punkt.",
+   "rule": "Wer am Verkehr teilnimmt, muss ständige Vorsicht walten lassen (§ 1 Abs. 1 StVO); dazu gehört vorausschauendes Beobachten.",
+   "option_notes": [
+    "Richtig. So entsteht ein vollständiges Bild der Verkehrslage.",
+    "Falsch. Wer nur auf das Vorderfahrzeug starrt, erkennt Gefahren weiter vorn zu spät.",
+    "Falsch. Häufige lange Blicke auf den Tacho fehlen bei der Beobachtung der Straße."
+   ],
+   "tip": "Weit voraus, nah dran, Spiegel – im Wechsel.",
+   "source": "§ 1 Abs. 1 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Wahrnehmung",
+    "Blicktechnik"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_gef_01_q08",
+   "lesson_id": "de_gef_01",
+   "category": "Gefahrenlehre",
+   "text": "Warum ist eine Unterhaltung über die Freisprecheinrichtung in schwierigen Verkehrslagen trotzdem riskant?",
+   "options": [
+    "Weil Telefonieren über die Freisprecheinrichtung grundsätzlich verboten ist",
+    "Weil das Radio dabei automatisch lauter gestellt werden muss",
+    "Weil das Gespräch Aufmerksamkeit bindet und die Reaktion verzögern kann",
+    "Weil man dabei die Hände nicht mehr am Lenkrad haben darf"
+   ],
+   "correct_index": 2,
+   "explanation": "Gedankliche Ablenkung verlängert die Reaktionszeit, auch wenn die Hände frei sind.",
+   "rule": "Wer ein Fahrzeug führt, muss sich so verhalten, dass niemand gefährdet wird (§ 1 Abs. 2 StVO); in schwierigen Situationen das Gespräch beenden.",
+   "option_notes": [
+    "Falsch. Die Freisprecheinrichtung ist erlaubt; das Risiko liegt in der geistigen Ablenkung.",
+    "Falsch. Das hat mit der Lautstärke nichts zu tun; entscheidend ist die gebundene Aufmerksamkeit.",
+    "Richtig. Auch ohne Hand am Gerät ist man gedanklich abgelenkt.",
+    "Falsch. Gerade die Freisprecheinrichtung lässt beide Hände am Lenkrad."
+   ],
+   "tip": "Hände frei heißt nicht Kopf frei.",
+   "source": "§ 1 Abs. 2 StVO; § 23 Abs. 1a StVO",
+   "difficulty": "hard",
+   "tags": [
+    "Ablenkung",
+    "Reaktion"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_gef_01_q09",
+   "lesson_id": "de_gef_01",
+   "category": "Gefahrenlehre",
+   "text": "Was verlängert die Reaktionszeit typischerweise am stärksten?",
+   "options": [
+    "Müdigkeit, Alkohol oder Ablenkung durch Bildschirme",
+    "Eine kurze Pause vor Fahrtantritt",
+    "Fahren mit eingeschaltetem Abblendlicht am Tag",
+    "Eine aufrechte Sitzposition mit leicht angewinkelten Armen"
+   ],
+   "correct_index": 0,
+   "explanation": "Ermüdung, Alkohol und Ablenkung sind die wichtigsten Ursachen einer verspäteten Reaktion.",
+   "rule": "Wer nicht sicher fahren kann, darf kein Fahrzeug führen (§ 2 Abs. 1 FeV); Ablenkung ist durch § 23 Abs. 1a StVO begrenzt.",
+   "option_notes": [
+    "Richtig. Diese Faktoren verzögern Wahrnehmung und Entscheidung deutlich.",
+    "Falsch. Pausen erholen und verkürzen eher die Reaktionszeit.",
+    "Falsch. Licht verbessert die Sichtbarkeit und hat keinen Einfluss auf die eigene Reaktion.",
+    "Falsch. Eine richtige Sitzposition hilft sogar, schneller zu lenken und zu bremsen."
+   ],
+   "tip": "Müde, betrunken, abgelenkt = späte Reaktion.",
+   "source": "§ 2 Abs. 1 FeV; § 23 Abs. 1a StVO",
+   "difficulty": "hard",
+   "tags": [
+    "Reaktion",
+    "Gefahr"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_gef_02_q01",
+   "lesson_id": "de_gef_02",
+   "category": "Gefahrenlehre",
+   "text": "Sie sind 20 Jahre alt und haben Ihren Führerschein seit drei Jahren. Wie viel Alkohol dürfen Sie vor einer Fahrt trinken?",
+   "options": [
+    "Bis unter 0,5 Promille, weil die Probezeit vorbei ist",
+    "Gar keinen, weil Sie das 21. Lebensjahr noch nicht vollendet haben",
+    "Bis unter 0,3 Promille, solange keine Ausfallerscheinungen auftreten"
+   ],
+   "correct_index": 1,
+   "explanation": "Das Alkoholverbot gilt in der Probezeit und zusätzlich bis zum vollendeten 21. Lebensjahr.",
+   "rule": "In der Probezeit oder vor Vollendung des 21. Lebensjahres ist Alkohol am Steuer verboten (§ 24c StVG).",
+   "option_notes": [
+    "Falsch. Das Alkoholverbot gilt auch nach der Probezeit bis zum 21. Geburtstag.",
+    "Richtig. § 24c StVG verbietet Alkohol am Steuer vor Vollendung des 21. Lebensjahres.",
+    "Falsch. Für unter 21-Jährige gibt es keine Toleranz, auch nicht unter 0,3 Promille."
+   ],
+   "tip": "Probezeit ODER unter 21 = 0,0.",
+   "source": "§ 24c StVG",
+   "difficulty": "easy",
+   "tags": [
+    "Alkohol",
+    "Fahranfänger"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_gef_02_q02",
+   "lesson_id": "de_gef_02",
+   "category": "Gefahrenlehre",
+   "text": "Ab welchem Blutalkoholwert begeht ein erfahrener Fahrer ohne Ausfallerscheinungen eine Ordnungswidrigkeit?",
+   "options": [
+    "Ab 0,3 Promille",
+    "Ab 0,8 Promille",
+    "Ab 1,1 Promille",
+    "Ab 0,5 Promille"
+   ],
+   "correct_index": 3,
+   "explanation": "Die Ordnungswidrigkeitengrenze liegt bei 0,5 Promille im Blut bzw. 0,25 mg/l in der Atemluft.",
+   "rule": "Ordnungswidrig handelt, wer mit 0,5 Promille oder mehr bzw. 0,25 mg/l Atemalkohol fährt (§ 24a Abs. 1 StVG).",
+   "option_notes": [
+    "Falsch. 0,3 Promille ist die Grenze für eine Straftat nur in Verbindung mit Ausfallerscheinungen.",
+    "Falsch. Die frühere 0,8-Promille-Grenze gilt seit Langem nicht mehr.",
+    "Falsch. Ab 1,1 Promille liegt bereits absolute Fahruntüchtigkeit und damit eine Straftat vor.",
+    "Richtig. 0,5 Promille oder 0,25 mg/l Atemalkohol sind die Grenze des § 24a StVG."
+   ],
+   "tip": "0,5 = Bußgeld, 1,1 = Straftat.",
+   "source": "§ 24a Abs. 1 StVG",
+   "difficulty": "easy",
+   "tags": [
+    "Alkohol",
+    "Promille"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_gef_02_q03",
+   "lesson_id": "de_gef_02",
+   "category": "Gefahrenlehre",
+   "text": "Sie haben 0,4 Promille und fahren in Schlangenlinien. Was gilt?",
+   "options": [
+    "Es passiert nichts, weil der Wert unter 0,5 Promille liegt",
+    "Sie können sich wegen Trunkenheit im Verkehr strafbar machen",
+    "Sie erhalten nur ein Verwarnungsgeld ohne Punkte",
+    "Es gilt automatisch ein Fahrverbot von einem Monat, aber keine Strafe"
+   ],
+   "correct_index": 1,
+   "explanation": "Schon ab 0,3 Promille kann eine Straftat vorliegen, wenn alkoholtypische Fahrfehler oder ein Unfall hinzukommen.",
+   "rule": "Wer infolge Alkohols nicht sicher fahren kann, macht sich strafbar (§ 316 StGB); ab 0,3 ‰ mit Ausfallerscheinungen nimmt die Rechtsprechung relative Fahruntüchtigkeit an.",
+   "option_notes": [
+    "Falsch. Die 0,5-Grenze schützt nicht, wenn alkoholbedingte Ausfallerscheinungen auftreten.",
+    "Richtig. Ab 0,3 Promille mit Ausfallerscheinungen liegt relative Fahruntüchtigkeit vor.",
+    "Falsch. Bei Ausfallerscheinungen geht es um eine Straftat, nicht um ein Verwarnungsgeld.",
+    "Falsch. Das Fahrverbot ist die Folge der 0,5-Ordnungswidrigkeit; hier droht eine Strafe."
+   ],
+   "tip": "0,3 + Fahrfehler = Strafrecht.",
+   "source": "§ 316 StGB; ADAC Promillegrenze",
+   "difficulty": "medium",
+   "tags": [
+    "Alkohol",
+    "Straftat"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_gef_02_q04",
+   "lesson_id": "de_gef_02",
+   "category": "Gefahrenlehre",
+   "text": "Ein 25-jähriger Fahranfänger in der Probezeit trinkt ein Glas Bier und fährt. Welche Folge hat das für die Probezeit?",
+   "options": [
+    "Keine, weil er schon über 21 Jahre alt ist",
+    "Die Probezeit wird um ein Jahr verlängert",
+    "Er muss ein Aufbauseminar besuchen und die Probezeit verlängert sich um zwei Jahre",
+    "Die Fahrerlaubnis wird sofort und ohne Seminar entzogen"
+   ],
+   "correct_index": 2,
+   "explanation": "Der Verstoß gegen § 24c StVG führt in der Probezeit zum Aufbauseminar und zur Verlängerung auf vier Jahre.",
+   "rule": "Bei einem schwerwiegenden Verstoß in der Probezeit wird ein Aufbauseminar angeordnet; die Probezeit verlängert sich um zwei Jahre (§ 2a Abs. 2, 2a StVG).",
+   "option_notes": [
+    "Falsch. Das Alkoholverbot gilt für alle in der Probezeit, unabhängig vom Alter.",
+    "Falsch. Die Verlängerung beträgt zwei Jahre, nicht ein Jahr.",
+    "Richtig. Ein Alkoholverstoß in der Probezeit ist ein schwerwiegender Verstoß.",
+    "Falsch. Beim ersten schwerwiegenden Verstoß wird ein Aufbauseminar angeordnet, kein sofortiger Entzug."
+   ],
+   "tip": "Probezeit gilt unabhängig vom Alter.",
+   "source": "§ 2a StVG; § 24c StVG",
+   "difficulty": "medium",
+   "tags": [
+    "Alkohol",
+    "Fahranfänger"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_gef_02_q05",
+   "lesson_id": "de_gef_02",
+   "category": "Gefahrenlehre",
+   "text": "Wie schnell baut der Körper Alkohol ungefähr ab?",
+   "options": [
+    "Um etwa 0,1 bis 0,2 Promille pro Stunde",
+    "Um etwa 0,5 Promille pro Stunde",
+    "Um etwa 0,1 Promille pro Tag",
+    "Je nach Kaffeemenge bis zu 1 Promille pro Stunde"
+   ],
+   "correct_index": 0,
+   "explanation": "Weil der Abbau nur 0,1 bis 0,2 Promille pro Stunde beträgt, ist morgens oft noch Restalkohol im Blut.",
+   "rule": "Fahruntüchtigkeit durch Restalkohol ist ebenso strafbar bzw. ordnungswidrig wie frischer Alkohol (§ 24a StVG, § 316 StGB).",
+   "option_notes": [
+    "Richtig. Der Abbau ist langsam und lässt sich nicht beschleunigen.",
+    "Falsch. Dieser Wert ist viel zu hoch; nach einer Nacht kann noch Restalkohol vorhanden sein.",
+    "Falsch. Das wäre viel zu langsam; der Abbau erfolgt stündlich um 0,1 bis 0,2 Promille.",
+    "Falsch. Kaffee macht vielleicht wacher, baut aber keinen Alkohol schneller ab."
+   ],
+   "tip": "Nach einer langen Partynacht: morgens nicht fahren.",
+   "source": "ADAC Promillegrenze; § 24a StVG",
+   "difficulty": "medium",
+   "tags": [
+    "Alkohol",
+    "Abbau"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_gef_02_q06",
+   "lesson_id": "de_gef_02",
+   "category": "Gefahrenlehre",
+   "text": "Welcher THC-Grenzwert im Blutserum gilt für Fahrer, die nicht unter das Fahranfänger-Verbot fallen?",
+   "options": [
+    "1,0 ng/ml",
+    "0,5 ng/ml",
+    "10 ng/ml",
+    "3,5 ng/ml"
+   ],
+   "correct_index": 3,
+   "explanation": "Seit 2024 ist der THC-Grenzwert von 3,5 ng/ml im Blutserum gesetzlich geregelt.",
+   "rule": "Ordnungswidrig handelt, wer mit 3,5 ng/ml THC oder mehr im Blutserum ein Kraftfahrzeug führt (§ 24a Abs. 1a StVG); Fahranfänger und unter 21-Jährige dürfen überhaupt kein THC konsumieren (§ 24c StVG).",
+   "option_notes": [
+    "Falsch. 1,0 ng/ml war der frühere analytische Grenzwert; heute gilt ein gesetzlich festgelegter höherer Wert.",
+    "Falsch. Dieser Wert wird mit der 0,5-Promille-Grenze für Alkohol verwechselt.",
+    "Falsch. Die Grenze liegt deutlich niedriger, bei 3,5 ng/ml.",
+    "Richtig. Ab diesem Wert handelt man nach § 24a Abs. 1a StVG ordnungswidrig."
+   ],
+   "tip": "Cannabis: 3,5 – für Fahranfänger 0.",
+   "source": "§ 24a Abs. 1a StVG; § 24c StVG",
+   "difficulty": "medium",
+   "tags": [
+    "Cannabis",
+    "Drogen"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_gef_02_q07",
+   "lesson_id": "de_gef_02",
+   "category": "Gefahrenlehre",
+   "text": "Sie merken auf der Autobahn, dass Ihnen die Augen zufallen. Was hilft wirklich?",
+   "options": [
+    "Fenster öffnen, kalte Luft hereinlassen und die Musik deutlich lauter stellen",
+    "Schneller fahren, um früher anzukommen",
+    "Am nächsten Parkplatz anhalten und eine Pause mit kurzem Schlaf einlegen"
+   ],
+   "correct_index": 2,
+   "explanation": "Gegen Übermüdung hilft nur Schlaf; Ablenkungsmanöver verschleiern das Problem nur.",
+   "rule": "Wer infolge körperlicher Mängel – auch Übermüdung – nicht sicher fahren kann, darf nicht fahren (§ 2 Abs. 1 FeV, § 315c StGB).",
+   "option_notes": [
+    "Falsch. Frische Luft und Musik helfen höchstens wenige Minuten und verhindern keinen Sekundenschlaf.",
+    "Falsch. Höheres Tempo verlängert den Anhalteweg und verschärft die Gefahr.",
+    "Richtig. Nur Schlaf beseitigt Müdigkeit wirksam."
+   ],
+   "tip": "Müde? Pause und Schlaf, nicht Musik.",
+   "source": "§ 2 Abs. 1 FeV; § 315c Abs. 1 Nr. 1 b StGB",
+   "difficulty": "easy",
+   "tags": [
+    "Müdigkeit"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_gef_02_q08",
+   "lesson_id": "de_gef_02",
+   "category": "Gefahrenlehre",
+   "text": "Ihr Arzt verschreibt ein Medikament mit dem Hinweis „kann die Reaktionsfähigkeit beeinträchtigen“. Was müssen Sie beachten?",
+   "options": [
+    "Ärztlich verordnete Medikamente erlauben das Fahren immer",
+    "Sie dürfen nur fahren, wenn Sie trotz des Medikaments sicher fahren können",
+    "Sie dürfen fahren, solange Sie keinen Alkohol trinken",
+    "Sie müssen eine Bescheinigung des Arztes im Auto mitführen"
+   ],
+   "correct_index": 1,
+   "explanation": "Entscheidend ist die tatsächliche Fahrtüchtigkeit; ein Rezept ist keine Fahrerlaubnis.",
+   "rule": "Wer sich infolge geistiger oder körperlicher Mängel nicht sicher im Verkehr bewegen kann, darf nur teilnehmen, wenn Vorsorge getroffen ist (§ 2 Abs. 1 FeV).",
+   "option_notes": [
+    "Falsch. Auch verordnete Medikamente können fahruntüchtig machen; dann darf man nicht fahren.",
+    "Richtig. Jeder Fahrer ist für die eigene Fahrtüchtigkeit selbst verantwortlich.",
+    "Falsch. Das Medikament allein kann bereits die Fahrtüchtigkeit aufheben.",
+    "Falsch. Eine solche Bescheinigung macht die Fahrt nicht sicher und ist nicht vorgeschrieben."
+   ],
+   "tip": "Beipackzettel lesen, im Zweifel nicht fahren.",
+   "source": "§ 2 Abs. 1 FeV; § 316 StGB",
+   "difficulty": "hard",
+   "tags": [
+    "Medikamente"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_gef_02_q09",
+   "lesson_id": "de_gef_02",
+   "category": "Gefahrenlehre",
+   "text": "Ab welchem Wert gilt ein Kraftfahrer nach der Rechtsprechung immer als fahruntüchtig, auch ohne Ausfallerscheinungen?",
+   "options": [
+    "Ab 1,1 Promille",
+    "Ab 0,5 Promille",
+    "Ab 1,6 Promille"
+   ],
+   "correct_index": 0,
+   "explanation": "Ab 1,1 Promille kommt es auf Fahrfehler nicht mehr an – die Fahrt ist immer strafbar.",
+   "rule": "Trunkenheit im Verkehr (§ 316 StGB); die Grenze der absoluten Fahruntüchtigkeit von 1,1 ‰ beruht auf der Rechtsprechung des BGH.",
+   "option_notes": [
+    "Richtig. Ab 1,1 Promille liegt absolute Fahruntüchtigkeit vor, also stets eine Straftat.",
+    "Falsch. 0,5 Promille ist die Ordnungswidrigkeitengrenze, nicht die Grenze der absoluten Fahruntüchtigkeit.",
+    "Falsch. 1,6 Promille ist die Grenze, ab der eine MPU zwingend angeordnet wird."
+   ],
+   "tip": "1,1 = immer Straftat, 1,6 = MPU.",
+   "source": "§ 316 StGB; ADAC Promillegrenze",
+   "difficulty": "hard",
+   "tags": [
+    "Alkohol",
+    "Straftat"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_gef_03_q01",
+   "lesson_id": "de_gef_03",
+   "category": "Gefahrenlehre",
+   "text": "Ein Schulbus steht mit eingeschaltetem Warnblinklicht an einer Haltestelle auf der Gegenfahrbahn. Wie verhalten Sie sich?",
+   "options": [
+    "Normal weiterfahren, denn die Regel gilt nur für Fahrzeuge hinter dem Bus",
+    "Mit höchstens 30 km/h vorbeifahren",
+    "Nur mit Schrittgeschwindigkeit und ausreichendem Abstand vorbeifahren, notfalls warten",
+    "Anhalten und warten, bis der Bus abgefahren ist"
+   ],
+   "correct_index": 2,
+   "explanation": "Auch auf der Gegenfahrbahn darf man an einem Bus mit Warnblinklicht nur mit Schrittgeschwindigkeit vorbeifahren.",
+   "rule": "An Bussen, die an Haltestellen mit Warnblinklicht halten, darf nur mit Schrittgeschwindigkeit vorbeigefahren werden; das gilt auch für den Gegenverkehr (§ 20 Abs. 4 StVO).",
+   "option_notes": [
+    "Falsch. Die Schrittgeschwindigkeit gilt ausdrücklich auch für den Gegenverkehr.",
+    "Falsch. 30 km/h ist viel zu schnell; vorgeschrieben ist Schrittgeschwindigkeit.",
+    "Richtig. Aussteigende Kinder dürfen nicht gefährdet werden.",
+    "Falsch. Warten ist nur nötig, wenn Fahrgäste sonst gefährdet würden; grundsätzlich darf man mit Schrittgeschwindigkeit vorbei."
+   ],
+   "tip": "Warnblinker am stehenden Bus = Schritttempo für alle.",
+   "source": "§ 20 Abs. 4 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Bus",
+    "Schulbus"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_gef_03_q02",
+   "lesson_id": "de_gef_03",
+   "category": "Gefahrenlehre",
+   "text": "Ein Linienbus vor Ihnen nähert sich mit eingeschaltetem Warnblinklicht einer Haltestelle. Was ist verboten?",
+   "options": [
+    "Den Bus zu überholen",
+    "Hinter dem Bus zu bremsen",
+    "Den Abstand zum Bus zu vergrößern",
+    "Hinter dem Bus anzuhalten, bis Fahrgäste ausgestiegen sind"
+   ],
+   "correct_index": 0,
+   "explanation": "Solange der Bus mit Warnblinklicht auf die Haltestelle zufährt, besteht Überholverbot.",
+   "rule": "Omnibusse des Linienverkehrs und gekennzeichnete Schulbusse, die sich einer Haltestelle nähern und Warnblinklicht eingeschaltet haben, dürfen nicht überholt werden (§ 20 Abs. 3 StVO).",
+   "option_notes": [
+    "Richtig. Busse, die sich mit Warnblinklicht einer Haltestelle nähern, dürfen nicht überholt werden.",
+    "Falsch. Bremsen ist hier gerade richtig, um dem Bus Raum zu lassen.",
+    "Falsch. Mehr Abstand ist sinnvoll und nicht verboten.",
+    "Falsch. Warten hinter dem Bus ist erlaubt und schützt die Fahrgäste."
+   ],
+   "tip": "Bus fährt mit Warnblinker = nicht überholen.",
+   "source": "§ 20 Abs. 3 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Bus",
+    "Überholen"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_gef_03_q03",
+   "lesson_id": "de_gef_03",
+   "category": "Gefahrenlehre",
+   "text": "Welchen Seitenabstand müssen Sie innerorts mindestens einhalten, wenn Sie mit dem Pkw einen Radfahrer überholen?",
+   "options": [
+    "1,0 m",
+    "1,5 m",
+    "2,0 m"
+   ],
+   "correct_index": 1,
+   "explanation": "Innerorts schreibt die StVO beim Überholen von Radfahrern 1,5 m Seitenabstand vor.",
+   "rule": "Beim Überholen mit Kraftfahrzeugen von Fußgängern, Radfahrern und Elektrokleinstfahrzeugen beträgt der Mindestseitenabstand innerorts 1,5 m, außerorts 2 m (§ 5 Abs. 4 StVO).",
+   "option_notes": [
+    "Falsch. 1 m ist zu wenig; die StVO verlangt innerorts mindestens 1,5 m.",
+    "Richtig. Innerorts beträgt der Mindestseitenabstand 1,5 m.",
+    "Falsch. 2 m gelten außerorts, nicht innerorts."
+   ],
+   "tip": "Innen 1,5 – außen 2.",
+   "source": "§ 5 Abs. 4 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Radfahrer",
+    "Seitenabstand"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_gef_03_q04",
+   "lesson_id": "de_gef_03",
+   "category": "Gefahrenlehre",
+   "text": "Sie wollen auf einer Landstraße außerorts eine Radfahrerin überholen. Der Gegenverkehr lässt nur 1,5 m Seitenabstand zu. Was tun Sie?",
+   "options": [
+    "Mit 1,5 m Abstand überholen, weil das der gesetzliche Mindestabstand ist",
+    "Hupen, damit die Radfahrerin weiter nach rechts fährt",
+    "Hinter der Radfahrerin bleiben, bis mit 2 m Seitenabstand überholt werden kann"
+   ],
+   "correct_index": 2,
+   "explanation": "Wenn der vorgeschriebene Seitenabstand nicht möglich ist, darf nicht überholt werden.",
+   "rule": "Außerorts muss beim Überholen von Radfahrern ein Seitenabstand von mindestens 2 m eingehalten werden (§ 5 Abs. 4 StVO).",
+   "option_notes": [
+    "Falsch. 1,5 m genügen nur innerorts; außerorts sind 2 m vorgeschrieben.",
+    "Falsch. Hupen zum Wegdrängen ist unzulässig und gefährdet die Radfahrerin.",
+    "Richtig. Außerorts beträgt der Mindestabstand 2 m."
+   ],
+   "tip": "Kein Platz für 2 m = dahinter bleiben.",
+   "source": "§ 5 Abs. 4 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Radfahrer",
+    "Seitenabstand"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_gef_03_q05",
+   "lesson_id": "de_gef_03",
+   "category": "Gefahrenlehre",
+   "text": "Ein etwa sechsjähriges Kind fährt mit dem Fahrrad auf dem Gehweg und will die Straße an einer Einmündung überqueren. Was ist richtig?",
+   "options": [
+    "Das Kind muss auf der Fahrbahn fahren und hat dort Vorfahrt",
+    "Das Kind darf über die Fahrbahn fahren, wenn ein Erwachsener vorausfährt",
+    "Kinder unter acht Jahren dürfen gar nicht Rad fahren",
+    "Das Kind muss zum Überqueren absteigen; Sie sollten bremsbereit sein"
+   ],
+   "correct_index": 3,
+   "explanation": "Kinder bis zum vollendeten 8. Lebensjahr fahren auf dem Gehweg und steigen vor dem Überqueren ab – trotzdem bremsbereit bleiben.",
+   "rule": "Kinder bis zum vollendeten 8. Lebensjahr müssen mit Fahrrädern Gehwege benutzen; vor dem Überqueren einer Fahrbahn müssen sie absteigen (§ 2 Abs. 5 StVO).",
+   "option_notes": [
+    "Falsch. Kinder unter acht Jahren müssen den Gehweg benutzen.",
+    "Falsch. Auch mit Begleitung muss vor dem Überqueren abgestiegen werden.",
+    "Falsch. Sie dürfen Rad fahren, müssen dafür aber den Gehweg nutzen.",
+    "Richtig. Radfahrende Kinder müssen vor dem Überqueren einer Fahrbahn absteigen."
+   ],
+   "tip": "Kind unter 8 auf dem Rad = Gehweg, absteigen an der Straße.",
+   "source": "§ 2 Abs. 5 StVO; § 3 Abs. 2a StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Radfahren"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_gef_03_q06",
+   "lesson_id": "de_gef_03",
+   "category": "Gefahrenlehre",
+   "text": "Eine ältere Person mit Gehstock überquert langsam die Fahrbahn, während Ihre Ampel auf Grün springt. Wie verhalten Sie sich?",
+   "options": [
+    "Anfahren, weil Sie Grün haben und die Person Rot",
+    "Warten, bis die Person die Fahrbahn verlassen hat",
+    "Hupen, damit die Person schneller geht",
+    "Langsam und mit wenig Abstand hinter der Person vorbeifahren"
+   ],
+   "correct_index": 1,
+   "explanation": "Hilfsbedürftige und ältere Menschen müssen die Fahrbahn in Ruhe räumen können.",
+   "rule": "Gegenüber Kindern, Hilfsbedürftigen und älteren Menschen ist eine Gefährdung auszuschließen (§ 3 Abs. 2a StVO); Fußgänger müssen bei Rot ihren Weg zügig fortsetzen dürfen (§ 37 Abs. 2 StVO).",
+   "option_notes": [
+    "Falsch. Grün befreit nicht von der Rücksicht gegenüber Menschen, die die Fahrbahn noch räumen.",
+    "Richtig. Gegenüber älteren Menschen ist jede Gefährdung auszuschließen.",
+    "Falsch. Hupen kann die Person erschrecken und zu Stürzen führen.",
+    "Falsch. Dicht vorbeifahren gefährdet und bedrängt die Person."
+   ],
+   "tip": "Grün heißt fahren dürfen – nicht fahren müssen.",
+   "source": "§ 3 Abs. 2a StVO; § 37 Abs. 2 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Ältere Menschen"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_gef_03_q07",
+   "lesson_id": "de_gef_03",
+   "category": "Gefahrenlehre",
+   "text": "Sie biegen innerorts rechts ab. Auf dem Radweg neben Ihnen fährt ein Radfahrer geradeaus. Wer muss warten?",
+   "options": [
+    "Sie, weil Sie als Abbieger Radfahrer in gleicher Richtung durchfahren lassen müssen",
+    "Der Radfahrer, weil der Radweg nicht zur Fahrbahn gehört",
+    "Wer zuerst an der Einmündung ist, darf zuerst fahren"
+   ],
+   "correct_index": 0,
+   "explanation": "Abbieger müssen Radfahrer, die auf oder neben der Fahrbahn in gleicher Richtung fahren, durchfahren lassen.",
+   "rule": "Wer abbiegen will, muss Fahrräder auf oder neben der Fahrbahn in der gleichen Richtung durchfahren lassen (§ 9 Abs. 3 StVO); innerorts mit Lkw über 3,5 t nur mit Schrittgeschwindigkeit.",
+   "option_notes": [
+    "Richtig. Wer abbiegt, muss den Radverkehr in gleicher Richtung durchlassen.",
+    "Falsch. Radfahrer auf dem Radweg in gleicher Richtung haben Vorrang vor Abbiegern.",
+    "Falsch. Beim Abbiegen gilt kein „Wer zuerst kommt“-Prinzip."
+   ],
+   "tip": "Schulterblick nach rechts vor jedem Rechtsabbiegen.",
+   "source": "§ 9 Abs. 3 StVO",
+   "difficulty": "hard",
+   "tags": [
+    "Radfahrer",
+    "Abbiegen"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_gef_03_q08",
+   "lesson_id": "de_gef_03",
+   "category": "Gefahrenlehre",
+   "text": "Ein Linienbus will von einer gekennzeichneten Haltestelle abfahren und hat den Blinker gesetzt. Sie nähern sich von hinten. Was gilt?",
+   "options": [
+    "Sie haben Vorrang, weil Sie im fließenden Verkehr sind",
+    "Der Bus muss warten, bis die Fahrbahn hinter ihm vollständig frei ist, weil er in den fließenden Verkehr einfährt",
+    "Sie müssen dem Bus das Abfahren ermöglichen und notfalls warten",
+    "Sie dürfen hupen, damit der Bus stehen bleibt"
+   ],
+   "correct_index": 2,
+   "explanation": "Linien- und Schulbussen ist das Abfahren von gekennzeichneten Haltestellen zu ermöglichen.",
+   "rule": "Omnibussen des Linienverkehrs und Schulbussen ist das Abfahren von gekennzeichneten Haltestellen zu ermöglichen; wenn nötig, müssen andere Fahrzeuge warten (§ 20 Abs. 5 StVO).",
+   "option_notes": [
+    "Falsch. Gegenüber Bussen, die von gekennzeichneten Haltestellen abfahren, müssen andere Fahrzeuge warten.",
+    "Falsch. Das wäre die allgemeine Regel für das Anfahren; für Linienbusse gilt eine Sonderregel.",
+    "Richtig. Linienbusse und Schulbusse dürfen an gekennzeichneten Haltestellen abfahren.",
+    "Falsch. Hupen ändert nichts daran, dass Sie den Bus abfahren lassen müssen."
+   ],
+   "tip": "Bus blinkt an der Haltestelle = Bus darf raus.",
+   "source": "§ 20 Abs. 5 StVO",
+   "difficulty": "hard",
+   "tags": [
+    "Bus",
+    "Haltestelle"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_gef_03_q09",
+   "lesson_id": "de_gef_03",
+   "category": "Gefahrenlehre",
+   "text": "Woran erkennen Sie in einem Wohngebiet am ehesten, dass Kinder plötzlich auf die Fahrbahn laufen könnten?",
+   "options": [
+    "An einem Verkehrszeichen „Tempo 30“",
+    "An Fahrrädern, Bällen oder Schulranzen am Straßenrand",
+    "An parkenden Autos, bei denen Scheinwerfer oder Rückfahrleuchten eingeschaltet sind"
+   ],
+   "correct_index": 1,
+   "explanation": "Spielzeug, Fahrräder und Schulranzen sind typische Hinweise, dass Kinder in der Nähe sind.",
+   "rule": "Gegenüber Kindern ist durch Verminderung der Geschwindigkeit und Bremsbereitschaft eine Gefährdung auszuschließen (§ 3 Abs. 2a StVO).",
+   "option_notes": [
+    "Falsch. Tempo 30 senkt das Risiko, sagt aber nichts über Kinder in diesem Moment.",
+    "Richtig. Solche Hinweise deuten auf Kinder in der Nähe hin.",
+    "Falsch. Das deutet auf ein Fahrzeug hin, das anfahren will, nicht auf Kinder."
+   ],
+   "tip": "Spielzeug am Rand = Fuß vom Gas.",
+   "source": "§ 3 Abs. 2a StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Parkende Autos"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  }
+ ]
+}
