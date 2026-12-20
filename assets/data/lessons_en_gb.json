@@ -1116,5 +1116,143 @@
   "sources": [
    "Highway Code rules 121, 139, 155, 156, 231, 237"
   ]
+ },
+ {
+  "id": "gb_mwy_01",
+  "category": "Motorway rules",
+  "module": "Joining and lane discipline",
+  "order": 25,
+  "title": "Who may use motorways, joining and lane discipline",
+  "minutes": 10,
+  "summary": "Who is banned from motorways, how to join from a slip road, keeping left, overtaking only on the right and what to do if you miss your exit.",
+  "sections": [
+   {
+    "heading": "Who may use a motorway and joining",
+    "body": "Motorways must not be used by pedestrians, holders of provisional motorcycle licences, riders of motorcycles under 50 cc, cyclists, horse riders, certain slow-moving vehicles, agricultural vehicles, and powered wheelchairs or mobility scooters (rule 253). Learner car drivers may only use a motorway when accompanied by an approved driving instructor in a car with dual controls. When you join, give priority to traffic already on the motorway, check for a safe gap and match your speed to fit safely into the traffic flow in the left-hand lane; do not cross solid white lines that separate lanes or use the hard shoulder (rule 259).",
+    "bullets": [
+     "Stay in the left lane long enough to adjust to the speed of traffic before overtaking.",
+     "Do not reverse, cross the central reservation or drive against the traffic (rule 263)."
+    ]
+   },
+   {
+    "heading": "Lane discipline and overtaking",
+    "body": "Keep in the left lane unless overtaking, and return to the left lane once you have safely passed slower vehicles (rule 264). On motorways with three or more lanes, vehicles towing trailers, goods vehicles over 7.5 tonnes and some other large vehicles must not use the right-hand lane except in prescribed circumstances (rule 265). Overtake only on the right; do not overtake on the left or move to a lane on your left to overtake, unless traffic is moving slowly in queues and the lane on your right is moving more slowly (rules 267 and 268). If you miss your exit, carry on to the next one (rule 263).",
+    "bullets": [
+     "Move out of the left lane, if safe, to give room to vehicles stopped on the hard shoulder or emergency workers (rule 264).",
+     "Leave by the slip road; reduce speed on the slip road, not on the main carriageway (rule 273)."
+    ]
+   }
+  ],
+  "key_points": [
+   "Learners may drive on motorways only with an ADI in a dual-control car (rule 253).",
+   "Give priority to motorway traffic when joining (rule 259).",
+   "Keep left unless overtaking (rule 264).",
+   "Missed your exit? Go on to the next one (rule 263)."
+  ],
+  "exam_tips": [
+   "'Who may not use a motorway' questions list cyclists, horse riders, learners without an ADI and small motorcycles.",
+   "Overtaking on the left is only acceptable in slow-moving queues."
+  ],
+  "tags": [
+   "motorway",
+   "joining",
+   "lane discipline",
+   "overtaking"
+  ],
+  "sources": [
+   "Highway Code rules 253, 259, 263, 264, 265, 267, 268, 273"
+  ]
+ },
+ {
+  "id": "gb_mwy_02",
+  "category": "Motorway rules",
+  "module": "Signals and smart motorways",
+  "order": 26,
+  "title": "Motorway signals, smart motorways and road studs",
+  "minutes": 10,
+  "summary": "What overhead signals, red X signs and variable limits mean, how hard shoulders and emergency areas work on smart motorways, and the meaning of coloured road studs.",
+  "sections": [
+   {
+    "heading": "Signals and the red X",
+    "body": "Motorway signals warn of hazards ahead, such as incidents, fog or people working on the road (rule 255). Flashing amber lights warn of a hazard: slow down and do not speed up again until you pass a signal that is not flashing, or one that gives the 'all clear' (rule 257). A red X or red flashing lights above your lane mean that lane is closed: you must not drive in it beyond the signal and should move into another lane (rule 258). Speed limits shown in a red circle on overhead signs are mandatory and are enforced (rule 261).",
+    "bullets": [
+     "Red X = lane closed; don't use it.",
+     "Speed limit in a red circle = legal limit."
+    ]
+   },
+   {
+    "heading": "Hard shoulders, emergency areas and studs",
+    "body": "On some motorways the hard shoulder is used as a traffic lane: use it only when a speed limit is shown above it. If a red X or a blank sign is shown above it, it is for emergency use only (rule 269). Emergency areas are marked by blue signs with an orange SOS telephone symbol; they are for emergencies only (rule 270). Reflective road studs help at night: white mark the lanes or the middle of the road, red mark the left edge of the carriageway, amber mark the central reservation, and green mark the edge at lay-bys and slip roads (rule 132).",
+    "bullets": [
+     "Blank sign over hard shoulder = emergency use only.",
+     "Green/yellow studs mark temporary lane changes at roadworks."
+    ]
+   }
+  ],
+  "key_points": [
+   "Flashing amber: hazard ahead, slow down (rule 257).",
+   "Red X: you must not drive in that lane (rule 258).",
+   "Speed limits in a red ring on gantries are mandatory (rule 261).",
+   "Studs: white lanes, red left edge, amber central reservation, green slip roads (rule 132)."
+  ],
+  "exam_tips": [
+   "Studs are a favourite question – learn the four colours.",
+   "Hard shoulder as a lane: only when a speed limit is displayed over it."
+  ],
+  "tags": [
+   "motorway",
+   "smart motorway",
+   "red X",
+   "road studs"
+  ],
+  "sources": [
+   "Highway Code rules 132, 255, 257, 258, 261, 269, 270"
+  ]
+ },
+ {
+  "id": "gb_mwy_03",
+  "category": "Motorway rules",
+  "module": "Stopping and breakdowns",
+  "order": 27,
+  "title": "Stopping, breakdowns and rejoining",
+  "minutes": 10,
+  "summary": "When you may stop on a motorway, what to do if you break down on the hard shoulder or in a live lane, and how to rejoin safely.",
+  "sections": [
+   {
+    "heading": "When you may stop",
+    "body": "You must not stop on the carriageway, hard shoulder, slip road, central reservation or verge except in an emergency, or when told to do so by the police, traffic officers, an emergency sign or flashing red light signals (rule 271). Do not stop on the hard shoulder to make or receive mobile phone calls. You must not pick up or set down anyone, or walk on a motorway, except in an emergency (rule 272). Service areas are the safest places to stop (rule 275).",
+    "bullets": [
+     "Feeling tired is not an emergency reason to stop on the hard shoulder.",
+     "Never pick up hitch-hikers on a motorway."
+    ]
+   },
+   {
+    "heading": "Breaking down",
+    "body": "If your vehicle develops a problem, leave at the next exit or pull into a service area if you can. If you cannot, pull onto the hard shoulder or into an emergency area and stop as far to the left as possible. If it is safe, get out of the vehicle on the side away from the traffic – on the hard shoulder this is the left – make sure your passengers do the same, and wait behind the barrier where there is one. Do not return to the vehicle and do not put a warning triangle on the motorway (rules 275–277). If you cannot get off the carriageway, keep your seat belt on and hazard lights on, and call 999 (rule 277). When rejoining from the hard shoulder, build up speed on the hard shoulder and watch for a safe gap (rule 278).",
+    "bullets": [
+     "Use hazard lights and sidelights at night or in poor visibility.",
+     "From an emergency area, call the operator on the emergency phone to rejoin (rule 278)."
+    ]
+   }
+  ],
+  "key_points": [
+   "Stop only in an emergency (rule 271).",
+   "Get out on the side away from traffic and wait behind the barrier (rule 277).",
+   "No warning triangles on motorways (rule 276).",
+   "Stranded in a live lane: seat belt on, hazard lights on, call 999 (rule 277)."
+  ],
+  "exam_tips": [
+   "Breakdown questions: get out on the left, away from traffic, stand well back.",
+   "Rejoining: build up speed on the hard shoulder first."
+  ],
+  "tags": [
+   "motorway",
+   "breakdown",
+   "hard shoulder",
+   "emergency"
+  ],
+  "sources": [
+   "Highway Code rules 271, 272, 275, 276, 277, 278"
+  ]
  }
 ]
