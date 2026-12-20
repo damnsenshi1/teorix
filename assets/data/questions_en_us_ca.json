@@ -4569,5 +4569,881 @@
   ],
   "visual_key": null,
   "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_01_q01",
+  "lesson_id": "ca_ad_01",
+  "category": "Alcohol and Drugs",
+  "text": "What is the maximum legal BAC for a driver 21 or older driving a regular passenger car?",
+  "options": [
+   "Below 0.08%",
+   "Below 0.05%",
+   "Below 0.10%"
+  ],
+  "correct_index": 0,
+  "explanation": "Driving at 0.08% or higher is illegal for drivers 21 and older.",
+  "rule": "It is illegal to drive with a BAC of 0.08% or higher if you are 21 or older.",
+  "option_notes": [
+   "Correct: 0.08% is the adult limit.",
+   "Wrong: 0.05% is the PAS threshold used for drivers under 21.",
+   "Wrong: 0.10% is an old limit no longer used in California."
+  ],
+  "tip": "Adults: 0.08.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – BAC Limits; CVC §23152(b)",
+  "difficulty": "easy",
+  "tags": [
+   "BAC",
+   "DUI"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_01_q02",
+  "lesson_id": "ca_ad_01",
+  "category": "Alcohol and Drugs",
+  "text": "What BAC is illegal for a driver under 21?",
+  "options": [
+   "0.01% or higher",
+   "0.04% or higher",
+   "0.08% or higher"
+  ],
+  "correct_index": 0,
+  "explanation": "California has a zero-tolerance 0.01% limit for drivers under 21.",
+  "rule": "It is illegal for a person under 21 to drive with a BAC of 0.01% or higher.",
+  "option_notes": [
+   "Correct: 0.01% for drivers under 21.",
+   "Wrong: 0.04% is the commercial and for-hire limit.",
+   "Wrong: 0.08% is the adult limit."
+  ],
+  "tip": "Under 21: practically zero.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – BAC Limits; CVC §23136",
+  "difficulty": "easy",
+  "tags": [
+   "BAC",
+   "DUI"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_01_q03",
+  "lesson_id": "ca_ad_01",
+  "category": "Alcohol and Drugs",
+  "text": "What is the BAC limit for a person driving a vehicle that requires a commercial driver's license?",
+  "options": [
+   "0.01%",
+   "0.04%",
+   "0.08%"
+  ],
+  "correct_index": 1,
+  "explanation": "Commercial drivers are held to a 0.04% limit.",
+  "rule": "It is illegal to drive with a BAC of 0.04% or higher when you need a commercial driver's license.",
+  "option_notes": [
+   "Wrong: 0.01% is the under-21 and DUI-probation limit.",
+   "Correct: 0.04% applies to commercial drivers.",
+   "Wrong: 0.08% is for adult drivers of ordinary vehicles."
+  ],
+  "tip": "Commercial = half the adult limit.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – BAC Limits; CVC §23152(d)",
+  "difficulty": "medium",
+  "tags": [
+   "BAC",
+   "DUI"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_01_q04",
+  "lesson_id": "ca_ad_01",
+  "category": "Alcohol and Drugs",
+  "text": "A 30-year-old rideshare driver is carrying a paying passenger. What is the driver's BAC limit?",
+  "options": [
+   "0.08%",
+   "0.04%",
+   "0.01%"
+  ],
+  "correct_index": 1,
+  "explanation": "Drivers carrying passengers for hire have a 0.04% limit.",
+  "rule": "It is illegal to drive with a BAC of 0.04% or higher when a passenger for hire is in the vehicle.",
+  "option_notes": [
+   "Wrong: the for-hire rule lowers the limit below 0.08%.",
+   "Correct: 0.04% applies when carrying passengers for hire.",
+   "Wrong: 0.01% applies to drivers under 21 or on DUI probation."
+  ],
+  "tip": "Paying passengers = 0.04.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – BAC Limits; CVC §23152(e)",
+  "difficulty": "medium",
+  "tags": [
+   "BAC",
+   "DUI"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_01_q05",
+  "lesson_id": "ca_ad_01",
+  "category": "Alcohol and Drugs",
+  "text": "A 35-year-old driver is on probation for a previous DUI. What BAC limit applies?",
+  "options": [
+   "0.08%, the normal adult limit",
+   "0.04%",
+   "0.01%"
+  ],
+  "correct_index": 2,
+  "explanation": "Drivers on DUI probation have a 0.01% limit at any age.",
+  "rule": "It is illegal for a person of any age who is on DUI probation to drive with a BAC of 0.01% or higher.",
+  "option_notes": [
+   "Wrong: probation lowers the limit below the normal adult level.",
+   "Wrong: 0.04% is the commercial and for-hire limit.",
+   "Correct: 0.01% while on DUI probation."
+  ],
+  "tip": "DUI probation = treated like under 21.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – BAC Limits; CVC §23154",
+  "difficulty": "hard",
+  "tags": [
+   "BAC",
+   "DUI"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_01_q06",
+  "lesson_id": "ca_ad_01",
+  "category": "Alcohol and Drugs",
+  "text": "A driver's BAC is 0.06%, but the officer sees clear signs of impairment. Can the driver be arrested for DUI?",
+  "options": [
+   "No, because a BAC below 0.08% cannot support a DUI arrest",
+   "Only if the driver is under 25",
+   "Yes, impaired driving can be a DUI below the limit"
+  ],
+  "correct_index": 2,
+  "explanation": "Impairment, not just BAC, can support a DUI arrest.",
+  "rule": "You can be arrested for DUI even with a BAC below the legal limit if you are impaired by alcohol or drugs.",
+  "option_notes": [
+   "Wrong: the 0.08% limit is not a safe harbor.",
+   "Wrong: there is no special under-25 rule.",
+   "Correct: impairment at any BAC can lead to arrest."
+  ],
+  "tip": "Under 0.08 ≠ automatically legal.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – BAC Limits; CVC §23152(a)",
+  "difficulty": "medium",
+  "tags": [
+   "BAC",
+   "DUI"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_01_q07",
+  "lesson_id": "ca_ad_01",
+  "category": "Alcohol and Drugs",
+  "text": "According to the handbook, how much alcohol can affect your ability to drive safely?",
+  "options": [
+   "Even one drink",
+   "Only amounts that bring BAC to 0.08%",
+   "Only hard liquor, not beer or wine"
+  ],
+  "correct_index": 0,
+  "explanation": "Alcohol affects driving at levels well below the legal limit.",
+  "rule": "Even one drink can affect your ability to drive safely; almost everyone feels negative effects below the legal limit.",
+  "option_notes": [
+   "Correct: one drink can affect you.",
+   "Wrong: effects begin well below 0.08%.",
+   "Wrong: beer and wine contain the same alcohol as liquor, per standard drink."
+  ],
+  "tip": "One drink counts.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Alcohol and Driving",
+  "difficulty": "easy",
+  "tags": [
+   "BAC",
+   "DUI"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_01_q08",
+  "lesson_id": "ca_ad_01",
+  "category": "Alcohol and Drugs",
+  "text": "Which combination is illegal under California's DUI law?",
+  "options": [
+   "Driving after taking any medicine at all, even one that causes no side effects",
+   "Driving with a sealed bottle of wine in the trunk",
+   "Any combination of alcohol and drugs that reduces your ability to drive safely"
+  ],
+  "correct_index": 2,
+  "explanation": "Combining alcohol and drugs in a way that impairs driving is a DUI.",
+  "rule": "It is illegal to drive under the influence of any combination of alcohol or drugs that decreases your ability to drive safely.",
+  "option_notes": [
+   "Wrong: medicine is a problem only if it impairs your driving.",
+   "Wrong: sealed containers in the trunk are allowed.",
+   "Correct: any impairing combination is illegal."
+  ],
+  "tip": "Mixing makes it worse – and illegal.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Drugs; CVC §23152(g)",
+  "difficulty": "hard",
+  "tags": [
+   "BAC",
+   "DUI"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_02_q01",
+  "lesson_id": "ca_ad_02",
+  "category": "Alcohol and Drugs",
+  "text": "What does California's implied consent law mean?",
+  "options": [
+   "Police must get a court warrant before every breath or blood test",
+   "You may choose to skip testing without consequence",
+   "By driving, you agree to a chemical test if suspected of DUI"
+  ],
+  "correct_index": 2,
+  "explanation": "Driving in California means you have consented to breath, blood or urine testing.",
+  "rule": "When you drive in California, you consent to a breath, blood or urine test if an officer suspects you of DUI.",
+  "option_notes": [
+   "Wrong: implied consent exists so a test can be required after a lawful DUI arrest.",
+   "Wrong: refusing has serious consequences.",
+   "Correct: driving means consent to testing."
+  ],
+  "tip": "License in hand = consent given.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Implied Consent; CVC §23612",
+  "difficulty": "easy",
+  "tags": [
+   "implied consent",
+   "DUI penalties"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_02_q02",
+  "lesson_id": "ca_ad_02",
+  "category": "Alcohol and Drugs",
+  "text": "What happens if you refuse a required chemical test after a DUI arrest?",
+  "options": [
+   "DMV suspends or revokes your driving privilege",
+   "Nothing, if you later pass a field sobriety test",
+   "You receive only a warning letter"
+  ],
+  "correct_index": 0,
+  "explanation": "Refusing a required test leads to suspension or revocation.",
+  "rule": "If you refuse to take a required test, DMV will suspend or revoke your driving privilege; for a refused blood or urine test this can be for one year.",
+  "option_notes": [
+   "Correct: refusal triggers suspension or revocation.",
+   "Wrong: field tests do not cancel a refusal.",
+   "Wrong: the consequence is far more than a warning."
+  ],
+  "tip": "Refuse = lose your license.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Implied Consent; CVC §13353",
+  "difficulty": "medium",
+  "tags": [
+   "implied consent",
+   "DUI penalties"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_02_q03",
+  "lesson_id": "ca_ad_02",
+  "category": "Alcohol and Drugs",
+  "text": "After a breath test, can an officer also require a blood or urine test?",
+  "options": [
+   "No, one test is the limit",
+   "Yes, to check for drugs",
+   "Only with the driver's written permission"
+  ],
+  "correct_index": 1,
+  "explanation": "Officers may require a further test for drugs even after a breath test.",
+  "rule": "An officer can ask you to take a blood or urine test to detect drugs even after you have taken a breath test.",
+  "option_notes": [
+   "Wrong: a breath test does not detect drugs, so another test may follow.",
+   "Correct: blood or urine tests detect drugs.",
+   "Wrong: implied consent covers these tests."
+  ],
+  "tip": "Breath finds alcohol; blood or urine finds drugs.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Implied Consent",
+  "difficulty": "medium",
+  "tags": [
+   "implied consent",
+   "DUI penalties"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_02_q04",
+  "lesson_id": "ca_ad_02",
+  "category": "Alcohol and Drugs",
+  "text": "You are arrested for DUI and the officer takes your license. How long is the temporary license you receive?",
+  "options": [
+   "10 days",
+   "30 days",
+   "90 days"
+  ],
+  "correct_index": 1,
+  "explanation": "The officer may issue a 30-day temporary license.",
+  "rule": "Under Administrative Per Se, the officer may take your license and issue a 30-day temporary license.",
+  "option_notes": [
+   "Wrong: 10 days is the time to request a DMV hearing.",
+   "Correct: the temporary license lasts 30 days.",
+   "Wrong: 90 days is not the temporary license period."
+  ],
+  "tip": "30-day paper license, 10 days to ask for a hearing.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Administrative Per Se; CVC §13382",
+  "difficulty": "hard",
+  "tags": [
+   "implied consent",
+   "DUI penalties"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_02_q05",
+  "lesson_id": "ca_ad_02",
+  "category": "Alcohol and Drugs",
+  "text": "After a DUI arrest, how long do you have to request a DMV hearing?",
+  "options": [
+   "10 days from the arrest",
+   "30 days from the arrest",
+   "Until your court date"
+  ],
+  "correct_index": 0,
+  "explanation": "You have 10 days from the arrest to request a hearing.",
+  "rule": "You may request a DMV hearing within 10 days of the arrest to contest the Administrative Per Se action.",
+  "option_notes": [
+   "Correct: you have 10 days to request the hearing.",
+   "Wrong: 30 days is the life of the temporary license.",
+   "Wrong: the DMV process is separate from court."
+  ],
+  "tip": "Ten days to fight it.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Administrative Per Se; CVC §13558",
+  "difficulty": "hard",
+  "tags": [
+   "implied consent",
+   "DUI penalties"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_02_q06",
+  "lesson_id": "ca_ad_02",
+  "category": "Alcohol and Drugs",
+  "text": "How long does a DUI conviction stay on your driving record?",
+  "options": [
+   "3 years",
+   "7 years",
+   "10 years"
+  ],
+  "correct_index": 2,
+  "explanation": "DUI convictions remain on the record for 10 years.",
+  "rule": "A DUI conviction will remain on your driving record for 10 years.",
+  "option_notes": [
+   "Wrong: 3 years is far too short for DUI.",
+   "Wrong: 7 years is not the stated period.",
+   "Correct: it stays on the record for 10 years."
+  ],
+  "tip": "DUI record: a decade.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – DUI Convictions",
+  "difficulty": "medium",
+  "tags": [
+   "implied consent",
+   "DUI penalties"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_02_q07",
+  "lesson_id": "ca_ad_02",
+  "category": "Alcohol and Drugs",
+  "text": "Which of these can be required after a DUI conviction?",
+  "options": [
+   "Retaking only the vision test at a DMV field office before driving again",
+   "Replacing your vehicle's tires",
+   "Installing an ignition interlock device"
+  ],
+  "correct_index": 2,
+  "explanation": "An ignition interlock device may be required after a DUI conviction.",
+  "rule": "After a DUI conviction you may have to complete a DUI program, file proof of insurance, and install an ignition interlock device.",
+  "option_notes": [
+   "Wrong: a vision test is not a DUI penalty.",
+   "Wrong: vehicle tires have nothing to do with DUI penalties.",
+   "Correct: an ignition interlock device may be required."
+  ],
+  "tip": "Interlock = breath test before the car starts.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – DUI Convictions; CVC §23575",
+  "difficulty": "medium",
+  "tags": [
+   "implied consent",
+   "DUI penalties"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_02_q08",
+  "lesson_id": "ca_ad_02",
+  "category": "Alcohol and Drugs",
+  "text": "What is the maximum jail time the handbook lists for a DUI conviction?",
+  "options": [
+   "Up to six months",
+   "Up to 30 days",
+   "Up to two years in state prison"
+  ],
+  "correct_index": 0,
+  "explanation": "A DUI conviction can bring up to six months in jail.",
+  "rule": "A DUI conviction may include jail time of up to six months, along with fines and other penalties.",
+  "option_notes": [
+   "Correct: up to six months.",
+   "Wrong: the handbook lists a longer maximum.",
+   "Wrong: two years is not the stated maximum for a standard DUI."
+  ],
+  "tip": "DUI: up to 6 months behind bars.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – DUI Convictions",
+  "difficulty": "easy",
+  "tags": [
+   "implied consent",
+   "DUI penalties"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_03_q01",
+  "lesson_id": "ca_ad_03",
+  "category": "Alcohol and Drugs",
+  "text": "A 19-year-old's preliminary alcohol screening (PAS) test shows 0.05%. What may the officer do?",
+  "options": [
+   "Release the driver because the BAC is under 0.08%",
+   "Require a breath or blood test",
+   "Issue only a parking ticket"
+  ],
+  "correct_index": 1,
+  "explanation": "A PAS reading of 0.05% or more lets the officer require further testing.",
+  "rule": "If a PAS shows a BAC of 0.05% or higher for a driver under 21, the officer may require a breath or blood test, and a later result of 0.05% or more can lead to a DUI arrest.",
+  "option_notes": [
+   "Wrong: the under-21 rules apply, not the adult limit.",
+   "Correct: a breath or blood test may be required.",
+   "Wrong: this is a serious alcohol offense, not a parking matter."
+  ],
+  "tip": "PAS 0.05+ → real test.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Drivers Under 21; CVC §23140",
+  "difficulty": "medium",
+  "tags": [
+   "under 21",
+   "zero tolerance"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_03_q02",
+  "lesson_id": "ca_ad_03",
+  "category": "Alcohol and Drugs",
+  "text": "A driver under 21 is convicted of DUI with a BAC of 0.01% or higher. What can DMV do?",
+  "options": [
+   "Issue a warning letter and require a traffic safety class",
+   "Suspend the license for 30 days",
+   "Revoke the driving privilege for one year"
+  ],
+  "correct_index": 2,
+  "explanation": "Under-21 DUI convictions can bring a one-year revocation.",
+  "rule": "If a driver under 21 is convicted of DUI with a BAC of 0.01% or higher, DMV may revoke the driving privilege for one year and require a DUI program.",
+  "option_notes": [
+   "Wrong: the penalty is much stronger than a warning.",
+   "Wrong: 30 days is the temporary license period, not this penalty.",
+   "Correct: a one-year revocation."
+  ],
+  "tip": "Under 21 + any alcohol = a year without driving.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Drivers Under 21",
+  "difficulty": "hard",
+  "tags": [
+   "under 21",
+   "zero tolerance"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_03_q03",
+  "lesson_id": "ca_ad_03",
+  "category": "Alcohol and Drugs",
+  "text": "A 20-year-old is caught driving with an opened can of beer that belongs to a friend. What penalty can apply?",
+  "options": [
+   "Vehicle impoundment up to 30 days and a one-year suspension",
+   "None, because the beer belongs to the passenger and not to the driver",
+   "A fine only, with no effect on the license"
+  ],
+  "correct_index": 0,
+  "explanation": "Under-21 drivers carrying alcohol illegally face impoundment and suspension.",
+  "rule": "If you are under 21 and carry alcohol in the vehicle in violation of the law, the vehicle may be impounded up to 30 days, you may be fined, and your license may be suspended for one year.",
+  "option_notes": [
+   "Correct: impound up to 30 days and one-year suspension.",
+   "Wrong: the driver is responsible for alcohol in the vehicle.",
+   "Wrong: the license can be suspended."
+  ],
+  "tip": "Under 21: the alcohol in the car is your problem.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Drivers Under 21; CVC §23224",
+  "difficulty": "medium",
+  "tags": [
+   "under 21",
+   "zero tolerance"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_03_q04",
+  "lesson_id": "ca_ad_03",
+  "category": "Alcohol and Drugs",
+  "text": "A 17-year-old without a driver's license is caught with alcohol in a vehicle. What can happen to their future license?",
+  "options": [
+   "Nothing; there is no license to suspend",
+   "DMV may delay issuing a license for up to one year",
+   "They must wait until age 21 to apply for any driver's license"
+  ],
+  "correct_index": 1,
+  "explanation": "If the minor has no license, DMV can delay the first license.",
+  "rule": "If you are under 21 and do not have a license when cited for alcohol in the vehicle, DMV may delay issuing your first license for up to one year.",
+  "option_notes": [
+   "Wrong: the penalty can apply to a future license.",
+   "Correct: the first license may be delayed up to one year.",
+   "Wrong: there is no automatic wait until 21."
+  ],
+  "tip": "No license yet? It can be delayed a year.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Drivers Under 21",
+  "difficulty": "hard",
+  "tags": [
+   "under 21",
+   "zero tolerance"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_03_q05",
+  "lesson_id": "ca_ad_03",
+  "category": "Alcohol and Drugs",
+  "text": "Which BAC limit applies to an 18-year-old driver?",
+  "options": [
+   "0.01%",
+   "0.05%",
+   "0.08%"
+  ],
+  "correct_index": 0,
+  "explanation": "All drivers under 21 have a 0.01% limit.",
+  "rule": "Drivers under 21 may not drive with a BAC of 0.01% or higher.",
+  "option_notes": [
+   "Correct: 0.01% for anyone under 21.",
+   "Wrong: 0.05% is a PAS threshold, not the driving limit.",
+   "Wrong: 0.08% applies only at 21 and older."
+  ],
+  "tip": "18 is an adult, but under 21 for alcohol.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Drivers Under 21; CVC §23136",
+  "difficulty": "easy",
+  "tags": [
+   "under 21",
+   "zero tolerance"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_03_q06",
+  "lesson_id": "ca_ad_03",
+  "category": "Alcohol and Drugs",
+  "text": "When may a driver under 21 carry closed containers of alcohol in the vehicle as part of a job?",
+  "options": [
+   "Never, under any circumstances",
+   "When working for someone licensed to sell alcohol off-site",
+   "When delivering it as a favor to a friend who is over 21"
+  ],
+  "correct_index": 1,
+  "explanation": "Employees of an off-site alcohol seller may transport closed containers for work.",
+  "rule": "Drivers under 21 may carry closed alcohol containers when working for someone with an off-site liquor sales license.",
+  "option_notes": [
+   "Wrong: the law includes a work exception.",
+   "Correct: the off-site seller employment exception.",
+   "Wrong: personal deliveries are not an exception."
+  ],
+  "tip": "Work for a liquor store = narrow exception.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Drivers Under 21; CVC §23224",
+  "difficulty": "medium",
+  "tags": [
+   "under 21",
+   "zero tolerance"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_03_q07",
+  "lesson_id": "ca_ad_03",
+  "category": "Alcohol and Drugs",
+  "text": "Why do the under-21 alcohol rules apply even when the driver has not been drinking?",
+  "options": [
+   "Because every driver under 21 is legally presumed to be impaired by alcohol",
+   "They do not; the rules only apply after drinking",
+   "Because carrying alcohol illegally in the vehicle is itself a violation"
+  ],
+  "correct_index": 2,
+  "explanation": "Carrying alcohol in a vehicle illegally is an offense on its own for drivers under 21.",
+  "rule": "A driver under 21 may not carry alcohol in the vehicle except under the specific legal exceptions; drinking is not required for a violation.",
+  "option_notes": [
+   "Wrong: no one is presumed impaired.",
+   "Wrong: possession in the vehicle is enough.",
+   "Correct: carrying alcohol illegally is the violation."
+  ],
+  "tip": "Under 21: having it can be enough.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Drivers Under 21; CVC §23224",
+  "difficulty": "easy",
+  "tags": [
+   "under 21",
+   "zero tolerance"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_04_q01",
+  "lesson_id": "ca_ad_04",
+  "category": "Alcohol and Drugs",
+  "text": "Where must an open container of alcohol be kept while driving?",
+  "options": [
+   "In the glove box",
+   "Under the driver's seat, if the cap is screwed back on tightly",
+   "In the trunk or an area where passengers do not sit"
+  ],
+  "correct_index": 2,
+  "explanation": "Open containers must be out of the passenger area.",
+  "rule": "An opened alcohol container must be kept in the trunk or in a place where passengers do not sit; the glove box is not allowed.",
+  "option_notes": [
+   "Wrong: the glove box is specifically not allowed.",
+   "Wrong: under the seat is within the passenger area.",
+   "Correct: trunk or non-passenger area."
+  ],
+  "tip": "Open bottle? Trunk.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Open Containers; CVC §23225",
+  "difficulty": "easy",
+  "tags": [
+   "open container",
+   "cannabis",
+   "medications"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_04_q02",
+  "lesson_id": "ca_ad_04",
+  "category": "Alcohol and Drugs",
+  "text": "Your adult passenger wants to drink a beer while you drive. Is it legal?",
+  "options": [
+   "No, passengers may not drink in a vehicle on the road",
+   "Yes, as long as the driver does not drink",
+   "Yes, if the passenger is over 21 and the driver stays completely sober"
+  ],
+  "correct_index": 0,
+  "explanation": "Open-container and drinking laws apply to passengers too.",
+  "rule": "It is illegal to drink any alcohol while driving or riding as a passenger in a vehicle, except in vehicles such as buses, taxis, campers or motorhomes.",
+  "option_notes": [
+   "Correct: passengers may not drink in an ordinary vehicle.",
+   "Wrong: the law covers passengers as well.",
+   "Wrong: being over 21 does not create an exception."
+  ],
+  "tip": "Nobody drinks in the car.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Open Containers; CVC §23221",
+  "difficulty": "medium",
+  "tags": [
+   "open container",
+   "cannabis",
+   "medications"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_04_q03",
+  "lesson_id": "ca_ad_04",
+  "category": "Alcohol and Drugs",
+  "text": "In which vehicle may a passenger legally drink alcohol?",
+  "options": [
+   "A pickup truck",
+   "A taxi",
+   "A sedan with a sober driver"
+  ],
+  "correct_index": 1,
+  "explanation": "The open-container restrictions do not apply to passengers in buses, taxis, campers or motorhomes.",
+  "rule": "The drinking and open-container rules do not apply to passengers in a bus, taxi, camper or motorhome.",
+  "option_notes": [
+   "Wrong: a pickup is an ordinary vehicle under the law.",
+   "Correct: taxis are an exception for passengers.",
+   "Wrong: a sober driver does not exempt passengers in a sedan."
+  ],
+  "tip": "Bus, taxi, camper, motorhome.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Open Containers; CVC §23229",
+  "difficulty": "medium",
+  "tags": [
+   "open container",
+   "cannabis",
+   "medications"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_04_q04",
+  "lesson_id": "ca_ad_04",
+  "category": "Alcohol and Drugs",
+  "text": "Is it legal for a passenger to smoke cannabis in a moving car?",
+  "options": [
+   "Yes, if the driver does not smoke",
+   "Yes, if the windows are open",
+   "No"
+  ],
+  "correct_index": 2,
+  "explanation": "Smoking or ingesting cannabis while driving or riding as a passenger is illegal.",
+  "rule": "It is illegal to smoke or eat a cannabis product while driving or riding as a passenger in a vehicle.",
+  "option_notes": [
+   "Wrong: the rule applies to passengers too.",
+   "Wrong: open windows do not create an exception.",
+   "Correct: it is illegal for passengers and drivers."
+  ],
+  "tip": "Cannabis: not in a moving car, by anyone.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Open Containers; CVC §23220",
+  "difficulty": "easy",
+  "tags": [
+   "open container",
+   "cannabis",
+   "medications"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_04_q05",
+  "lesson_id": "ca_ad_04",
+  "category": "Alcohol and Drugs",
+  "text": "Your doctor prescribed a medication that makes you drowsy. Can you be charged with DUI for driving after taking it?",
+  "options": [
+   "Yes, if it impairs your driving",
+   "No, prescriptions are exempt",
+   "Only if you also drank alcohol"
+  ],
+  "correct_index": 0,
+  "explanation": "DUI law applies to any drug that impairs driving, including prescriptions.",
+  "rule": "The law does not distinguish between illegal drugs and medications from a doctor or pharmacy; driving impaired by either is DUI.",
+  "option_notes": [
+   "Correct: impairment by any drug can be DUI.",
+   "Wrong: there is no prescription exemption.",
+   "Wrong: alcohol is not required for a drug DUI."
+  ],
+  "tip": "Prescribed ≠ permitted to drive impaired.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Drugs and Medications; CVC §23152(f)",
+  "difficulty": "medium",
+  "tags": [
+   "open container",
+   "cannabis",
+   "medications"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_04_q06",
+  "lesson_id": "ca_ad_04",
+  "category": "Alcohol and Drugs",
+  "text": "Before driving after taking an over-the-counter cold medicine, what should you do?",
+  "options": [
+   "Drink coffee to counter any drowsiness",
+   "Read the label and know its effects",
+   "Drive only on side streets"
+  ],
+  "correct_index": 1,
+  "explanation": "Many over-the-counter medicines cause drowsiness.",
+  "rule": "Read medication labels and know the effects of any drug you use before you drive.",
+  "option_notes": [
+   "Wrong: coffee does not remove the drug's impairment.",
+   "Correct: read the label and know the effects.",
+   "Wrong: impaired driving is illegal on every road."
+  ],
+  "tip": "Check the label before the key.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Drugs and Medications",
+  "difficulty": "easy",
+  "tags": [
+   "open container",
+   "cannabis",
+   "medications"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_04_q07",
+  "lesson_id": "ca_ad_04",
+  "category": "Alcohol and Drugs",
+  "text": "Can an opened bottle of wine be carried in the glove compartment if no one drinks from it?",
+  "options": [
+   "Yes, if the cork is pushed back in",
+   "Yes, if the vehicle has no trunk",
+   "No, the glove box is not an allowed location"
+  ],
+  "correct_index": 2,
+  "explanation": "The glove box is part of the passenger area and is not allowed for open containers.",
+  "rule": "Open containers may not be kept in the glove box; use the trunk or an area where passengers do not sit.",
+  "option_notes": [
+   "Wrong: a re-corked bottle is still an opened container.",
+   "Wrong: without a trunk, use an area where passengers do not sit, not the glove box.",
+   "Correct: the glove box is not allowed."
+  ],
+  "tip": "Glove box = passenger area.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Open Containers; CVC §23225",
+  "difficulty": "hard",
+  "tags": [
+   "open container",
+   "cannabis",
+   "medications"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ad_04_q08",
+  "lesson_id": "ca_ad_04",
+  "category": "Alcohol and Drugs",
+  "text": "How does a person's tolerance to alcohol change with age?",
+  "options": [
+   "Tolerance to alcohol decreases as you age",
+   "Tolerance increases with age, so older drivers can drink more",
+   "Tolerance does not change over a lifetime"
+  ],
+  "correct_index": 0,
+  "explanation": "The handbook warns that tolerance to alcohol decreases with age.",
+  "rule": "As you age, your tolerance to alcohol decreases, so the same amount can affect you more.",
+  "option_notes": [
+   "Correct: tolerance goes down with age.",
+   "Wrong: the opposite is true.",
+   "Wrong: tolerance does change with age."
+  ],
+  "tip": "Older = less tolerance.",
+  "source": "California Driver Handbook, Section 9: Alcohol and Drugs – Alcohol and Driving",
+  "difficulty": "hard",
+  "tags": [
+   "open container",
+   "cannabis",
+   "medications"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
  }
 ]

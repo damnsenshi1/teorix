@@ -983,5 +983,202 @@
    "California Driver Handbook, Section 7: Laws and Rules of the Road – Emergency Vehicles, Road Workers and Work Zones, Slow-Moving Vehicles",
    "CVC §21806, §21706, §21809"
   ]
+ },
+ {
+  "id": "ca_ad_01",
+  "category": "Alcohol and Drugs",
+  "module": "DUI Law",
+  "order": 19,
+  "title": "Blood alcohol limits",
+  "minutes": 7,
+  "summary": "The BAC limits for adult, commercial, for-hire and under-21 drivers, and why you can be arrested below the limit.",
+  "sections": [
+   {
+    "heading": "The legal limits",
+    "body": "It is illegal to drive with a blood alcohol concentration (BAC) of 0.08% or higher if you are 21 or older. The limit is 0.04% if you hold a commercial driver's license or are driving passengers for hire, and 0.01% if you are under 21 or are on probation for a DUI. Driving under the influence of any drug, or any combination of alcohol and drugs, that impairs your ability to drive safely is also illegal.",
+    "bullets": [
+     "21 and older: 0.08%.",
+     "Commercial license or passengers for hire: 0.04%.",
+     "Under 21 or on DUI probation: 0.01%."
+    ]
+   },
+   {
+    "heading": "Impairment below the limit",
+    "body": "The BAC numbers are not a safe amount to drink. Almost everyone feels negative effects of alcohol at levels below the legal limit, and even one drink can affect your ability to drive. If an officer observes that you are impaired, you can be arrested for DUI even if your BAC is below the limit or no BAC test is done. Tolerance to alcohol also decreases as people age.",
+    "bullets": [
+     "Below the limit is not automatically legal.",
+     "Even one drink affects driving.",
+     "Tolerance falls with age."
+    ]
+   }
+  ],
+  "key_points": [
+   "0.08% for drivers 21+.",
+   "0.04% for commercial drivers and for-hire passenger drivers.",
+   "0.01% for drivers under 21 and anyone on DUI probation.",
+   "Impaired driving is illegal at any BAC."
+  ],
+  "exam_tips": [
+   "Know the four numbers: 0.08, 0.04, 0.01 – and who each applies to.",
+   "Answers claiming you are safe or legal just because you are under 0.08 are traps."
+  ],
+  "tags": [
+   "BAC",
+   "DUI"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 9: Alcohol and Drugs – Blood Alcohol Concentration (BAC) Limits",
+   "CVC §23152, §23136, §23154"
+  ]
+ },
+ {
+  "id": "ca_ad_02",
+  "category": "Alcohol and Drugs",
+  "module": "DUI Law",
+  "order": 20,
+  "title": "Implied consent and DUI consequences",
+  "minutes": 8,
+  "summary": "What implied consent means, the penalty for refusing a chemical test, and what happens after a DUI arrest or conviction.",
+  "sections": [
+   {
+    "heading": "Implied consent",
+    "body": "By driving in California, you have consented to a breath, blood or urine test if an officer suspects you of driving under the influence. An officer may also require a blood or urine test to check for drugs, even after a breath test. If you refuse a required test, DMV will suspend or revoke your driving privilege, and refusing a blood or urine test can result in a one-year suspension or revocation.",
+    "bullets": [
+     "Driving = consent to chemical testing.",
+     "Refusal brings suspension or revocation."
+    ]
+   },
+   {
+    "heading": "Arrest and Administrative Per Se",
+    "body": "When you are arrested for DUI, DMV must take action against your driving privilege under the Administrative Per Se law, separate from any court case. The officer may take your license and give you a 30-day temporary license. You have 10 days from the arrest to request a DMV hearing.",
+    "bullets": [
+     "30-day temporary license.",
+     "10 days to request a DMV hearing.",
+     "DMV action is separate from court."
+    ]
+   },
+   {
+    "heading": "If you are convicted",
+    "body": "A DUI conviction can bring suspension or revocation, a required DUI program, proof of insurance filing (SR 22/SR 1P), reissue fees, possible installation of an ignition interlock device, up to six months in jail, fines and impoundment of your vehicle. The conviction stays on your driving record for 10 years, and you may also be sued if someone is hurt.",
+    "bullets": [
+     "Up to 6 months in jail.",
+     "Ignition interlock may be required.",
+     "Stays on your record 10 years."
+    ]
+   }
+  ],
+  "key_points": [
+   "Driving means consenting to breath, blood or urine tests.",
+   "Refusing a test leads to suspension or revocation.",
+   "After arrest: 30-day temporary license, 10 days to request a hearing.",
+   "DUI convictions stay on your record for 10 years."
+  ],
+  "exam_tips": [
+   "'Implied consent' questions ask what you agreed to by driving – a chemical test.",
+   "Two time limits often confused: 30-day temporary license and 10 days to request a hearing."
+  ],
+  "tags": [
+   "implied consent",
+   "DUI penalties"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 9: Alcohol and Drugs – Implied Consent, DUI Arrests, DUI Convictions",
+   "CVC §23612, §13353, §13353.2"
+  ]
+ },
+ {
+  "id": "ca_ad_03",
+  "category": "Alcohol and Drugs",
+  "module": "Under 21",
+  "order": 21,
+  "title": "Drivers under 21",
+  "minutes": 7,
+  "summary": "Zero-tolerance rules for drivers under 21, preliminary breath tests, and carrying alcohol in the vehicle.",
+  "sections": [
+   {
+    "heading": "Zero tolerance",
+    "body": "Drivers under 21 may not drive with a BAC of 0.01% or higher. If a preliminary alcohol screening (PAS) test shows 0.05% or higher, the officer may require a breath or blood test; if that test also shows 0.05% or higher, the driver may be arrested for DUI and the driving privilege may be suspended. A DUI conviction at 0.01% or higher can bring a one-year revocation and a required DUI program.",
+    "bullets": [
+     "Under 21: 0.01% limit.",
+     "PAS at 0.05%+ can lead to a full test and DUI arrest.",
+     "Conviction: possible one-year revocation."
+    ]
+   },
+   {
+    "heading": "Alcohol in the vehicle",
+    "body": "A driver under 21 may not carry alcohol in the vehicle unless the legal exceptions apply, such as being accompanied as the law allows with the container full, sealed and unopened, or carrying closed containers while working for an off-site alcohol seller. Violations can lead to impoundment of the vehicle for up to 30 days, a fine and a one-year suspension; if the person has no license yet, getting one may be delayed up to one year.",
+    "bullets": [
+     "Unopened, sealed containers only, and only within the exceptions.",
+     "Impound up to 30 days.",
+     "One-year suspension or license delay."
+    ]
+   }
+  ],
+  "key_points": [
+   "Under 21: illegal to drive with 0.01% BAC or more.",
+   "PAS result of 0.05%+ can lead to a required breath or blood test.",
+   "Illegal alcohol in the car: impound up to 30 days and one-year suspension.",
+   "Unlicensed minors can have their first license delayed up to one year."
+  ],
+  "exam_tips": [
+   "For under-21 questions, 0.01% is the limit – 0.05% is only the PAS threshold for further testing.",
+   "Remember that the penalties apply even if the driver was not drinking."
+  ],
+  "tags": [
+   "under 21",
+   "zero tolerance"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 9: Alcohol and Drugs – Drivers Under 21",
+   "CVC §23136, §23140, §23224"
+  ]
+ },
+ {
+  "id": "ca_ad_04",
+  "category": "Alcohol and Drugs",
+  "module": "Open Containers and Drugs",
+  "order": 22,
+  "title": "Open containers, cannabis and medications",
+  "minutes": 8,
+  "summary": "Where alcohol and cannabis containers may be kept, who the rules apply to, and how prescription and over-the-counter drugs fall under DUI law.",
+  "sections": [
+   {
+    "heading": "Open containers and cannabis",
+    "body": "It is illegal to drink alcohol, or to smoke or eat a cannabis product, while driving or while riding as a passenger. Any opened container of alcohol or open cannabis package must be kept in the trunk or in an area where passengers do not sit; the glove box does not count. The rule does not apply to passengers in a bus, taxi, camper or motorhome.",
+    "bullets": [
+     "Open containers go in the trunk.",
+     "Glove box is not allowed.",
+     "Passengers cannot drink or use cannabis either."
+    ]
+   },
+   {
+    "heading": "Medications and other drugs",
+    "body": "DUI law covers any drug that affects your ability to drive, including prescription and over-the-counter medicines. The law makes no distinction between illegal drugs and medication from a doctor or pharmacy. Read labels, know the effects of what you take, and do not drive if a medicine causes drowsiness or dizziness. Combining alcohol and drugs multiplies the danger.",
+    "bullets": [
+     "Prescription drugs can be DUI.",
+     "Read every medication label.",
+     "Alcohol + drugs is especially dangerous."
+    ]
+   }
+  ],
+  "key_points": [
+   "No drinking or cannabis use by the driver or passengers.",
+   "Open containers must be in the trunk or non-passenger area.",
+   "Glove box is not a legal place for an open container.",
+   "Prescription and over-the-counter drugs can be grounds for DUI."
+  ],
+  "exam_tips": [
+   "The glove box is the favorite wrong answer for open-container questions.",
+   "'It was prescribed by my doctor' is not a defense to DUI."
+  ],
+  "tags": [
+   "open container",
+   "cannabis",
+   "medications"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 9: Alcohol and Drugs – Open Containers, Drugs and Medications",
+   "CVC §23152(f), §23220, §23222, §23223, §23225, §23229"
+  ]
  }
 ]
