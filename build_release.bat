@@ -15,12 +15,12 @@ if errorlevel 1 goto :fail
 
 echo.
 echo [2/6] Flutter temizleniyor...
-flutter clean
+call flutter clean
 if errorlevel 1 goto :fail
 
 echo.
 echo [3/6] Paketler yukleniyor...
-flutter pub get
+call flutter pub get
 if errorlevel 1 goto :fail
 
 echo.
@@ -33,7 +33,7 @@ echo Surum: !FULLVER!
 
 echo.
 echo [5/6] Release APK (direct kanal) olusturuluyor...
-flutter build apk --release --flavor direct
+call flutter build apk --release --flavor direct
 if errorlevel 1 goto :fail
 
 echo.
@@ -53,7 +53,7 @@ if errorlevel 1 goto :fail
 
 echo.
 echo [+] Google Play AAB (play kanal, guncelleyicisiz) olusturuluyor...
-flutter build appbundle --release --flavor play
+call flutter build appbundle --release --flavor play
 if errorlevel 1 goto :fail
 copy /Y "%~dp0build\app\outputs\bundle\playRelease\app-play-release.aab" "!OUTDIR!\TeoriX-!VERSION!-Play.aab" >nul
 if errorlevel 1 goto :fail
