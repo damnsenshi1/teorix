@@ -1180,5 +1180,198 @@
    "California Driver Handbook, Section 9: Alcohol and Drugs – Open Containers, Drugs and Medications",
    "CVC §23152(f), §23220, §23222, §23223, §23225, §23229"
   ]
+ },
+ {
+  "id": "ca_pk_01",
+  "category": "Parking and Curb Rules",
+  "module": "Curb Colors",
+  "order": 23,
+  "title": "Curb colors",
+  "minutes": 7,
+  "summary": "What white, green, yellow, red and blue painted curbs mean and who may stop or park at each.",
+  "sections": [
+   {
+    "heading": "The five curb colors",
+    "body": "California uses painted curbs to show parking rules. White means stop only long enough to pick up or drop off passengers. Green means park for a limited time, which is posted on a sign or painted on the curb. Yellow means stop only as long as the posted time to load or unload passengers or freight. Red means no stopping, standing or parking. Blue is reserved for disabled persons, or someone driving them, with a disabled person placard or special plates.",
+    "bullets": [
+     "White = passenger pick-up and drop-off.",
+     "Green = limited-time parking.",
+     "Yellow = loading.",
+     "Red = no stopping.",
+     "Blue = disabled parking."
+    ]
+   },
+   {
+    "heading": "Details that are tested",
+    "body": "Drivers of noncommercial vehicles in a yellow zone are usually required to stay with the vehicle. Buses may stop in a red zone only where it is marked for buses. Never park in the crosshatched (striped) area next to a blue disabled parking space, because it gives room for wheelchair lifts and ramps.",
+    "bullets": [
+     "Yellow zone: noncommercial drivers usually stay with the vehicle.",
+     "Red zone: only marked bus stops for buses.",
+     "No parking in the striped area beside a blue space."
+    ]
+   }
+  ],
+  "key_points": [
+   "White: passengers only, briefly.",
+   "Green: time-limited parking.",
+   "Yellow: loading and unloading for the posted time.",
+   "Red: no stopping, standing or parking.",
+   "Blue: disabled placard or plate required."
+  ],
+  "exam_tips": [
+   "White and yellow are the most confused: white is passengers only; yellow adds freight.",
+   "The crosshatched area next to a blue space is never a parking space."
+  ],
+  "tags": [
+   "curb colors",
+   "parking"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 6: Navigating the Roads – Parking at Colored Curbs",
+   "CVC §21458, §22507.8"
+  ]
+ },
+ {
+  "id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "module": "Illegal Parking",
+  "order": 24,
+  "title": "Where you may not park",
+  "minutes": 8,
+  "summary": "Distances from fire hydrants, crosswalks and ramps, and the places where parking is never allowed.",
+  "sections": [
+   {
+    "heading": "Distances to remember",
+    "body": "Do not park within 15 feet of a fire hydrant or the entrance to a fire station driveway. Do not park within 20 feet of a marked or unmarked crosswalk, or within 15 feet of a crosswalk where a curb extension is present, so drivers can see pedestrians. Do not park within 3 feet of a sidewalk ramp for disabled persons or in front of a curb that provides wheelchair access.",
+    "bullets": [
+     "Fire hydrant: 15 feet.",
+     "Crosswalk: 20 feet (15 with a curb extension).",
+     "Disabled sidewalk ramp: 3 feet."
+    ]
+   },
+   {
+    "heading": "Places that are always off-limits",
+    "body": "Never park on a crosswalk or sidewalk, partly blocking a sidewalk, or in front of a driveway. You may not double park, park between a safety zone and the curb, park in a tunnel or on a bridge unless signs allow it, or park on the wrong side of the street. A zero-emission vehicle space may be used only by a zero-emission vehicle. Parking on a freeway is allowed only in an emergency, when an officer requires it, or where stopping is specifically permitted.",
+    "bullets": [
+     "No double parking.",
+     "No parking in tunnels or on bridges unless signed.",
+     "Freeway: emergencies only."
+    ]
+   }
+  ],
+  "key_points": [
+   "15 feet from a fire hydrant or fire station driveway.",
+   "20 feet from a crosswalk; 15 feet with a curb extension.",
+   "3 feet from a disabled sidewalk ramp.",
+   "Never double park or block a driveway or sidewalk."
+  ],
+  "exam_tips": [
+   "The 20-foot crosswalk rule (daylighting) is newer – older study materials may not have it.",
+   "Bridges and tunnels are off-limits unless a sign says otherwise."
+  ],
+  "tags": [
+   "parking",
+   "no parking"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking",
+   "CVC §22500, §22514, §22522"
+  ]
+ },
+ {
+  "id": "ca_pk_03",
+  "category": "Parking and Curb Rules",
+  "module": "Parking Technique",
+  "order": 25,
+  "title": "Parking on hills and parallel parking",
+  "minutes": 8,
+  "summary": "Which way to turn your wheels on hills with and without a curb, and the steps and distances for parallel parking.",
+  "sections": [
+   {
+    "heading": "Parking on a hill",
+    "body": "Always set the parking brake and leave the vehicle in park, or in gear for a manual transmission. Facing downhill, turn your front wheels into the curb or toward the side of the road. Facing uphill with a curb, turn your front wheels away from the curb and let the vehicle roll back a few inches so the wheel gently touches the curb. With no curb, uphill or downhill, turn the wheels to the right so the vehicle would roll away from the center of the road if the brakes failed.",
+    "bullets": [
+     "Downhill: wheels toward the curb.",
+     "Uphill with curb: wheels away from the curb.",
+     "No curb: wheels to the right (toward the shoulder)."
+    ]
+   },
+   {
+    "heading": "Parallel parking",
+    "body": "Find a space at least three feet longer than your vehicle and signal. Pull alongside the vehicle in front of the space with about two feet between you, stop when your rear bumper lines up with the front of the space, check your blind spots, and back in at about a 45-degree angle. Straighten out as your rear wheel nears the curb. When parked, your vehicle must be parallel to and within 18 inches of the curb.",
+    "bullets": [
+     "Space: 3 feet longer than your car.",
+     "About 2 feet beside the other car.",
+     "Back in at about 45 degrees.",
+     "Finish within 18 inches of the curb."
+    ]
+   }
+  ],
+  "key_points": [
+   "Downhill: wheels into the curb.",
+   "Uphill with curb: wheels away from the curb.",
+   "No curb: wheels toward the side of the road.",
+   "Parked within 18 inches of the curb.",
+   "Always set the parking brake."
+  ],
+  "exam_tips": [
+   "Think 'which way would the car roll?' – the wheels should steer it into the curb or off the road.",
+   "Uphill with a curb is the only case where the wheels point away from the curb."
+  ],
+  "tags": [
+   "parking on hills",
+   "parallel parking"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 6: Navigating the Roads – Parking on a Hill, Parallel Parking",
+   "CVC §22509, §22502"
+  ]
+ },
+ {
+  "id": "ca_pk_04",
+  "category": "Parking and Curb Rules",
+  "module": "Parking Technique",
+  "order": 26,
+  "title": "Backing, leaving your vehicle and freeway stops",
+  "minutes": 7,
+  "summary": "Backing safely, what to do before leaving a parked vehicle, and the rules for stopping on a freeway.",
+  "sections": [
+   {
+    "heading": "Backing and leaving the vehicle",
+    "body": "Before backing, check behind the vehicle and look over your shoulder; during the drive test you may be asked to back in a straight line for about three vehicle lengths within about three feet of the curb. Before leaving a parked vehicle, turn it off, set the parking brake, and look carefully for passing vehicles, bicycles and motorcycles before opening your door.",
+    "bullets": [
+     "Look over your shoulder when backing.",
+     "Engine off and parking brake set before leaving.",
+     "Check for bicycles before opening the door."
+    ]
+   },
+   {
+    "heading": "Stopping on a freeway",
+    "body": "Stopping or parking on a freeway is allowed only in an emergency, when directed by an officer, or where specifically permitted. If you must stop, park completely off the pavement, turn on your emergency flashers, and stay in your vehicle with the doors locked until help arrives. A vehicle left stopped, parked or abandoned on a freeway for more than four hours may be removed.",
+    "bullets": [
+     "Get completely off the pavement.",
+     "Stay inside with doors locked.",
+     "Left more than 4 hours: may be towed."
+    ]
+   }
+  ],
+  "key_points": [
+   "Turn off the engine and set the parking brake before leaving the vehicle.",
+   "Check for cyclists before opening your door.",
+   "Freeway stops: emergencies only, completely off the pavement.",
+   "Vehicles left on a freeway over four hours may be removed."
+  ],
+  "exam_tips": [
+   "Freeway breakdown questions favor staying in the vehicle with the seat belt on.",
+   "Four hours is the freeway abandonment threshold."
+  ],
+  "tags": [
+   "backing",
+   "freeway stops"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 6: Navigating the Roads – Backing, Illegal Parking",
+   "CVC §22515, §22517, §22651"
+  ]
  }
 ]

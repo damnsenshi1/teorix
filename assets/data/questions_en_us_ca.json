@@ -5445,5 +5445,929 @@
   ],
   "visual_key": null,
   "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_01_q01",
+  "lesson_id": "ca_pk_01",
+  "category": "Parking and Curb Rules",
+  "text": "What does a red curb mean?",
+  "options": [
+   "No stopping, standing or parking",
+   "Parking for disabled persons only",
+   "Loading and unloading only"
+  ],
+  "correct_index": 0,
+  "explanation": "Red curbs prohibit stopping, standing and parking.",
+  "rule": "A red curb means no stopping, standing or parking; buses may stop only in red zones marked for buses.",
+  "option_notes": [
+   "Correct: red means no stopping at all.",
+   "Wrong: blue curbs are for disabled persons.",
+   "Wrong: loading zones are yellow."
+  ],
+  "tip": "Red = don't even stop.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parking at Colored Curbs; CVC §21458",
+  "difficulty": "easy",
+  "tags": [
+   "curb colors",
+   "parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_01_q02",
+  "lesson_id": "ca_pk_01",
+  "category": "Parking and Curb Rules",
+  "text": "What may you do at a white curb?",
+  "options": [
+   "Park for up to 30 minutes while you run a short errand nearby",
+   "Load freight for up to one hour",
+   "Stop only long enough to pick up or drop off passengers"
+  ],
+  "correct_index": 2,
+  "explanation": "White curbs are for brief passenger stops.",
+  "rule": "A white curb means stop only long enough to pick up or drop off passengers.",
+  "option_notes": [
+   "Wrong: white curbs are not for parking.",
+   "Wrong: freight loading is for yellow curbs.",
+   "Correct: passengers only, briefly."
+  ],
+  "tip": "White = whisk passengers in and out.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parking at Colored Curbs; CVC §21458",
+  "difficulty": "easy",
+  "tags": [
+   "curb colors",
+   "parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_01_q03",
+  "lesson_id": "ca_pk_01",
+  "category": "Parking and Curb Rules",
+  "text": "What does a green curb mean?",
+  "options": [
+   "Parking reserved only for electric vehicles while they are charging",
+   "Parking for as long as you like",
+   "Parking for a limited time, as posted on a sign or the curb"
+  ],
+  "correct_index": 2,
+  "explanation": "Green curbs allow parking for a limited time.",
+  "rule": "A green curb means you may park for a limited time; the limit may be posted on a sign or painted on the curb.",
+  "option_notes": [
+   "Wrong: green curbs are not reserved for electric vehicles.",
+   "Wrong: the time is limited.",
+   "Correct: time-limited parking."
+  ],
+  "tip": "Green = go-time is limited.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parking at Colored Curbs; CVC §21458",
+  "difficulty": "medium",
+  "tags": [
+   "curb colors",
+   "parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_01_q04",
+  "lesson_id": "ca_pk_01",
+  "category": "Parking and Curb Rules",
+  "text": "What is a yellow curb used for?",
+  "options": [
+   "Loading and unloading passengers or freight for the posted time",
+   "Disabled parking",
+   "Parking for taxis and rideshare vehicles waiting for passengers, with no time limit"
+  ],
+  "correct_index": 0,
+  "explanation": "Yellow curbs are loading zones.",
+  "rule": "At a yellow curb, stop no longer than the posted time to load or unload passengers or freight; noncommercial drivers usually must stay with the vehicle.",
+  "option_notes": [
+   "Correct: yellow = loading zone.",
+   "Wrong: blue curbs are for disabled parking.",
+   "Wrong: yellow zones are not limited to taxis."
+  ],
+  "tip": "Yellow = loading.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parking at Colored Curbs; CVC §21458",
+  "difficulty": "medium",
+  "tags": [
+   "curb colors",
+   "parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_01_q05",
+  "lesson_id": "ca_pk_01",
+  "category": "Parking and Curb Rules",
+  "text": "Who may park at a blue curb?",
+  "options": [
+   "Anyone for up to 15 minutes, as long as the driver stays with the vehicle nearby",
+   "A disabled person, or someone driving them, with a placard or special plates",
+   "Delivery vehicles"
+  ],
+  "correct_index": 1,
+  "explanation": "Blue curbs are reserved for vehicles with a disabled person placard or plates.",
+  "rule": "Blue curbs are for disabled persons or drivers of disabled persons who display a special placard or disabled plates.",
+  "option_notes": [
+   "Wrong: there is no short-term exception for others.",
+   "Correct: placard or plate required.",
+   "Wrong: deliveries use yellow loading zones."
+  ],
+  "tip": "Blue = placard or plate only.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parking at Colored Curbs; CVC §22507.8",
+  "difficulty": "easy",
+  "tags": [
+   "curb colors",
+   "parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_01_q06",
+  "lesson_id": "ca_pk_01",
+  "category": "Parking and Curb Rules",
+  "text": "May you park in the crosshatched (striped) area next to a blue disabled parking space?",
+  "options": [
+   "Yes, if you have a disabled placard",
+   "Yes, for up to 10 minutes",
+   "No, never"
+  ],
+  "correct_index": 2,
+  "explanation": "The crosshatched area provides room for wheelchair lifts and must stay clear.",
+  "rule": "Never park in the crosshatched area next to a disabled parking space, even with a placard.",
+  "option_notes": [
+   "Wrong: a placard allows the blue space, not the striped access aisle.",
+   "Wrong: there is no short-term exception.",
+   "Correct: the striped area must never be used for parking."
+  ],
+  "tip": "Stripes beside blue = keep clear.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parking at Colored Curbs; CVC §22507.8",
+  "difficulty": "hard",
+  "tags": [
+   "curb colors",
+   "parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_01_q07",
+  "lesson_id": "ca_pk_01",
+  "category": "Parking and Curb Rules",
+  "text": "You are driving your own car and stop at a yellow curb to unload boxes. What does the handbook say about leaving the vehicle?",
+  "options": [
+   "Noncommercial drivers are usually required to stay with the vehicle",
+   "You may leave it for up to one hour",
+   "You may leave it as long as your hazard lights are flashing the entire time"
+  ],
+  "correct_index": 0,
+  "explanation": "Yellow zones are primarily for commercial loading.",
+  "rule": "In a yellow zone, drivers of noncommercial vehicles are usually required to stay with the vehicle.",
+  "option_notes": [
+   "Correct: stay with the vehicle.",
+   "Wrong: the time limit is the posted one, and you usually must stay.",
+   "Wrong: hazard lights do not change the rule."
+  ],
+  "tip": "Personal car in a yellow zone: stay with it.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parking at Colored Curbs",
+  "difficulty": "hard",
+  "tags": [
+   "curb colors",
+   "parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_01_q08",
+  "lesson_id": "ca_pk_01",
+  "category": "Parking and Curb Rules",
+  "text": "May a city bus stop in a red zone?",
+  "options": [
+   "Yes, in any red zone",
+   "Only in red zones marked for buses",
+   "No, buses must always use yellow loading zones"
+  ],
+  "correct_index": 1,
+  "explanation": "Buses may stop in red zones designated as bus stops.",
+  "rule": "Red curbs mean no stopping, standing or parking, except that buses may stop in red zones marked for buses.",
+  "option_notes": [
+   "Wrong: only red zones marked for buses.",
+   "Correct: marked bus zones only.",
+   "Wrong: bus stops are often red zones."
+  ],
+  "tip": "Red zone + bus sign = bus stop.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parking at Colored Curbs",
+  "difficulty": "medium",
+  "tags": [
+   "curb colors",
+   "parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_02_q01",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "How close to a fire hydrant may you park?",
+  "options": [
+   "No closer than 5 feet",
+   "No closer than 10 feet",
+   "No closer than 15 feet"
+  ],
+  "correct_index": 2,
+  "explanation": "Parking within 15 feet of a hydrant is illegal.",
+  "rule": "Do not park within 15 feet of a fire hydrant or the entrance to a fire station driveway.",
+  "option_notes": [
+   "Wrong: 5 feet is too close.",
+   "Wrong: 10 feet is still too close.",
+   "Correct: at least 15 feet."
+  ],
+  "tip": "Hydrant = 15.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking; CVC §22514",
+  "difficulty": "easy",
+  "tags": [
+   "parking",
+   "no parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_02_q02",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "How close to a crosswalk may you park (no curb extension present)?",
+  "options": [
+   "No closer than 20 feet",
+   "No closer than 10 feet",
+   "No closer than 30 feet"
+  ],
+  "correct_index": 0,
+  "explanation": "California's daylighting rule bans parking within 20 feet of a crosswalk.",
+  "rule": "Do not park within 20 feet of a marked or unmarked crosswalk, or within 15 feet where a curb extension is present.",
+  "option_notes": [
+   "Correct: keep at least 20 feet from the crosswalk.",
+   "Wrong: 10 feet is not enough to keep pedestrians visible.",
+   "Wrong: 30 feet is not the stated distance."
+  ],
+  "tip": "Crosswalk = 20 feet of clear view.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking; CVC §22500(n)",
+  "difficulty": "medium",
+  "tags": [
+   "parking",
+   "no parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_02_q03",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "A crosswalk has a curb extension (bulb-out). How close to it may you park?",
+  "options": [
+   "No closer than 20 feet",
+   "No closer than 15 feet",
+   "No closer than 3 feet"
+  ],
+  "correct_index": 1,
+  "explanation": "Where a curb extension exists, the distance is 15 feet.",
+  "rule": "The no-parking distance is 20 feet from a crosswalk, or 15 feet where a curb extension is present.",
+  "option_notes": [
+   "Wrong: 20 feet applies when there is no curb extension.",
+   "Correct: 15 feet with a curb extension.",
+   "Wrong: 3 feet is the disabled-ramp distance."
+  ],
+  "tip": "Bulb-out = 15, no bulb-out = 20.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking; CVC §22500(n)",
+  "difficulty": "hard",
+  "tags": [
+   "parking",
+   "no parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_02_q04",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "How close may you park to a sidewalk ramp for disabled persons?",
+  "options": [
+   "No closer than 15 feet",
+   "You may park right next to it",
+   "No closer than 3 feet"
+  ],
+  "correct_index": 2,
+  "explanation": "Keep at least 3 feet from a disabled access ramp.",
+  "rule": "Do not park within 3 feet of a sidewalk ramp for disabled persons or in front of a curb that provides wheelchair access.",
+  "option_notes": [
+   "Wrong: 15 feet is the hydrant distance.",
+   "Wrong: parking next to the ramp can block it.",
+   "Correct: at least 3 feet."
+  ],
+  "tip": "Ramp = 3 feet.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking; CVC §22522",
+  "difficulty": "medium",
+  "tags": [
+   "parking",
+   "no parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_02_q05",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "May you double park to drop off a package quickly?",
+  "options": [
+   "No, double parking is illegal",
+   "Yes, if your hazard lights are on and you stay close by",
+   "Yes, for up to 5 minutes"
+  ],
+  "correct_index": 0,
+  "explanation": "Double parking is prohibited.",
+  "rule": "Never double park, even briefly.",
+  "option_notes": [
+   "Correct: double parking is illegal.",
+   "Wrong: hazard lights do not make double parking legal.",
+   "Wrong: there is no time exception."
+  ],
+  "tip": "No double parking, period.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking; CVC §22500(h)",
+  "difficulty": "easy",
+  "tags": [
+   "parking",
+   "no parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_02_q06",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "May you park on a bridge?",
+  "options": [
+   "Yes, if you leave room for traffic",
+   "No, unless signs permit it",
+   "Yes, at night only"
+  ],
+  "correct_index": 1,
+  "explanation": "Parking in tunnels or on bridges is prohibited unless signs allow it.",
+  "rule": "Do not park in a tunnel or on a bridge unless permitted by signs.",
+  "option_notes": [
+   "Wrong: leaving room is not enough; it is prohibited.",
+   "Correct: only where signs allow.",
+   "Wrong: time of day does not matter."
+  ],
+  "tip": "Bridges and tunnels: no parking unless signed.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking; CVC §22500(j), (k)",
+  "difficulty": "medium",
+  "tags": [
+   "parking",
+   "no parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_02_q07",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "Where is it illegal to park, even if the curb is not painted?",
+  "options": [
+   "Next to a green curb",
+   "In front of your own house, on a residential street",
+   "Between a safety zone and the curb"
+  ],
+  "correct_index": 2,
+  "explanation": "Parking between a safety zone and the curb is prohibited.",
+  "rule": "Do not park between a safety zone and the curb, in front of a driveway, on a sidewalk, or on the wrong side of the street.",
+  "option_notes": [
+   "Wrong: green curbs allow time-limited parking.",
+   "Wrong: parking in front of a house is generally allowed unless it blocks a driveway.",
+   "Correct: safety zones must stay accessible."
+  ],
+  "tip": "Safety zone area = no parking.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking; CVC §22500(c)",
+  "difficulty": "hard",
+  "tags": [
+   "parking",
+   "no parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_02_q08",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "Who may park in a space reserved for zero-emission vehicles?",
+  "options": [
+   "Only a zero-emission vehicle",
+   "Any vehicle for up to 30 minutes",
+   "Hybrid vehicles of any type"
+  ],
+  "correct_index": 0,
+  "explanation": "Zero-emission spaces are reserved for zero-emission vehicles.",
+  "rule": "Do not park in a space designated for zero-emission vehicles unless you are driving one.",
+  "option_notes": [
+   "Correct: only zero-emission vehicles.",
+   "Wrong: there is no short-term exception.",
+   "Wrong: a hybrid with a gasoline engine is not a zero-emission vehicle."
+  ],
+  "tip": "ZEV space = ZEV only.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking",
+  "difficulty": "medium",
+  "tags": [
+   "parking",
+   "no parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_02_q09",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "May you park on the left side of a two-way street, facing oncoming traffic?",
+  "options": [
+   "Yes, if the spot is open and the street is not too busy",
+   "No, that is parking on the wrong side of the street",
+   "Only at night"
+  ],
+  "correct_index": 1,
+  "explanation": "Parking on the wrong side of the street is illegal.",
+  "rule": "Do not park on the wrong side of the street; park in the direction of traffic.",
+  "option_notes": [
+   "Wrong: an open spot does not make it legal.",
+   "Correct: it is the wrong side of the street.",
+   "Wrong: the rule applies day and night."
+  ],
+  "tip": "Park facing the same way as traffic.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking; CVC §22502",
+  "difficulty": "easy",
+  "tags": [
+   "parking",
+   "no parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_02_q10",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "How close may you park to the entrance of a fire station driveway?",
+  "options": [
+   "No closer than 3 feet",
+   "No closer than 50 feet",
+   "No closer than 15 feet"
+  ],
+  "correct_index": 2,
+  "explanation": "Keep 15 feet from a fire station driveway entrance.",
+  "rule": "Do not park within 15 feet of a fire station driveway or a fire hydrant.",
+  "option_notes": [
+   "Wrong: 3 feet is the disabled ramp distance.",
+   "Wrong: 50 feet is not the stated distance.",
+   "Correct: keep at least 15 feet from the driveway."
+  ],
+  "tip": "Fire station or hydrant: 15 feet.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking; CVC §22514",
+  "difficulty": "hard",
+  "tags": [
+   "parking",
+   "no parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_03_q01",
+  "lesson_id": "ca_pk_03",
+  "category": "Parking and Curb Rules",
+  "text": "You are parking downhill next to a curb. Which way should your front wheels point?",
+  "options": [
+   "Toward the curb",
+   "Away from the curb",
+   "Straight ahead"
+  ],
+  "correct_index": 0,
+  "explanation": "Wheels turned into the curb stop the car from rolling into traffic.",
+  "rule": "When parking downhill, turn your front wheels into the curb or toward the side of the road.",
+  "option_notes": [
+   "Correct: toward the curb.",
+   "Wrong: away from the curb is for uphill with a curb.",
+   "Wrong: straight wheels let the car roll into the street."
+  ],
+  "tip": "Downhill: into the curb.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parking on a Hill; CVC §22509",
+  "difficulty": "easy",
+  "tags": [
+   "parking on hills",
+   "parallel parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_03_q02",
+  "lesson_id": "ca_pk_03",
+  "category": "Parking and Curb Rules",
+  "text": "You are parking uphill next to a curb. Which way should your front wheels point?",
+  "options": [
+   "Toward the curb",
+   "Away from the curb",
+   "Straight ahead"
+  ],
+  "correct_index": 1,
+  "explanation": "Turning the wheels away from the curb lets the tire rest against it if the car rolls back.",
+  "rule": "Facing uphill with a curb, turn the front wheels away from the curb and let the vehicle roll back a few inches so the wheel touches the curb.",
+  "option_notes": [
+   "Wrong: turned toward the curb, the car would roll back into the street.",
+   "Correct: away from the curb.",
+   "Wrong: straight wheels offer no protection."
+  ],
+  "tip": "Uphill + curb: away, then roll back gently.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parking on a Hill; CVC §22509",
+  "difficulty": "medium",
+  "tags": [
+   "parking on hills",
+   "parallel parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_03_q03",
+  "lesson_id": "ca_pk_03",
+  "category": "Parking and Curb Rules",
+  "text": "You are parking on a hill with no curb. Which way should you turn your wheels?",
+  "options": [
+   "To the left, toward the center of the road, so the car rolls into the lane",
+   "Straight ahead",
+   "To the right, so the car would roll away from the center of the road"
+  ],
+  "correct_index": 2,
+  "explanation": "Without a curb, turn the wheels so the car would roll off the road, not into traffic.",
+  "rule": "When there is no curb, uphill or downhill, turn the wheels to the right so the vehicle will roll away from the center of the road if the brakes fail.",
+  "option_notes": [
+   "Wrong: the car would roll into traffic.",
+   "Wrong: straight wheels let it roll down the roadway.",
+   "Correct: to the right, toward the shoulder."
+  ],
+  "tip": "No curb: always to the right.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parking on a Hill",
+  "difficulty": "medium",
+  "tags": [
+   "parking on hills",
+   "parallel parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_03_q04",
+  "lesson_id": "ca_pk_03",
+  "category": "Parking and Curb Rules",
+  "text": "What should you always do when parking on a hill?",
+  "options": [
+   "Set the parking brake and leave the vehicle in park or in gear",
+   "Leave the vehicle in neutral",
+   "Leave the engine running so the transmission holds the vehicle"
+  ],
+  "correct_index": 0,
+  "explanation": "The parking brake and park or gear keep the vehicle from rolling.",
+  "rule": "Always set your parking brake and leave the vehicle in park, or in gear if it has a manual transmission.",
+  "option_notes": [
+   "Correct: brake set, park or gear.",
+   "Wrong: neutral lets the vehicle roll.",
+   "Wrong: you must stop the engine when leaving a vehicle."
+  ],
+  "tip": "Hill parking: brake on, in park.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parking on a Hill; CVC §22515",
+  "difficulty": "easy",
+  "tags": [
+   "parking on hills",
+   "parallel parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_03_q05",
+  "lesson_id": "ca_pk_03",
+  "category": "Parking and Curb Rules",
+  "text": "When parallel parking, how long should the space be compared with your vehicle?",
+  "options": [
+   "The same length",
+   "At least three feet longer",
+   "At least ten feet longer"
+  ],
+  "correct_index": 1,
+  "explanation": "A space three feet longer leaves room to maneuver.",
+  "rule": "Look for a space at least three feet longer than your vehicle.",
+  "option_notes": [
+   "Wrong: the same length leaves no room to maneuver.",
+   "Correct: at least three feet longer.",
+   "Wrong: ten feet is more than needed."
+  ],
+  "tip": "Space = car + 3 feet.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parallel Parking",
+  "difficulty": "medium",
+  "tags": [
+   "parking on hills",
+   "parallel parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_03_q06",
+  "lesson_id": "ca_pk_03",
+  "category": "Parking and Curb Rules",
+  "text": "When you pull alongside the car in front of the space to parallel park, about how much space should be between the two cars?",
+  "options": [
+   "About six inches",
+   "About six feet",
+   "About two feet"
+  ],
+  "correct_index": 2,
+  "explanation": "About two feet of side space gives room to back in.",
+  "rule": "Pull alongside the vehicle in front of the space, leaving about two feet between your vehicle and it.",
+  "option_notes": [
+   "Wrong: six inches risks a scrape.",
+   "Wrong: six feet puts you too far out in the lane.",
+   "Correct: about two feet of side space is right."
+  ],
+  "tip": "Side gap: about 2 feet.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parallel Parking",
+  "difficulty": "hard",
+  "tags": [
+   "parking on hills",
+   "parallel parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_03_q07",
+  "lesson_id": "ca_pk_03",
+  "category": "Parking and Curb Rules",
+  "text": "After parallel parking, how close to the curb must your wheels be?",
+  "options": [
+   "Within 18 inches",
+   "Within 6 inches",
+   "Within 3 feet"
+  ],
+  "correct_index": 0,
+  "explanation": "Parked vehicles must be within 18 inches of the curb.",
+  "rule": "When parallel parked, your vehicle must be parallel to and within 18 inches of the curb.",
+  "option_notes": [
+   "Correct: within 18 inches.",
+   "Wrong: 6 inches is closer than required.",
+   "Wrong: 3 feet is too far from the curb."
+  ],
+  "tip": "18 inches max from the curb.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parallel Parking; CVC §22502",
+  "difficulty": "hard",
+  "tags": [
+   "parking on hills",
+   "parallel parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_03_q08",
+  "lesson_id": "ca_pk_03",
+  "category": "Parking and Curb Rules",
+  "text": "At about what angle should you back into a parallel parking space?",
+  "options": [
+   "15 degrees",
+   "45 degrees",
+   "90 degrees"
+  ],
+  "correct_index": 1,
+  "explanation": "Backing in at about 45 degrees positions the car for the space.",
+  "rule": "Back into the space at about a 45-degree angle, then straighten as your rear wheel nears the curb.",
+  "option_notes": [
+   "Wrong: 15 degrees is too shallow to reach the curb.",
+   "Correct: about 45 degrees.",
+   "Wrong: 90 degrees is a perpendicular angle."
+  ],
+  "tip": "Parallel parking: back in at 45°.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Parallel Parking",
+  "difficulty": "medium",
+  "tags": [
+   "parking on hills",
+   "parallel parking"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_04_q01",
+  "lesson_id": "ca_pk_04",
+  "category": "Parking and Curb Rules",
+  "text": "What should you do before getting out of your parked vehicle?",
+  "options": [
+   "Leave the engine running if you will be back soon",
+   "Open the door quickly to avoid blocking traffic",
+   "Turn off the vehicle and set the parking brake"
+  ],
+  "correct_index": 2,
+  "explanation": "An unattended vehicle must have the engine off and brake set.",
+  "rule": "Before leaving your vehicle, turn it off, set the parking brake, and check for passing vehicles, bicycles and motorcycles before opening the door.",
+  "option_notes": [
+   "Wrong: leaving a vehicle running and unattended is illegal.",
+   "Wrong: you must check for traffic before opening a door.",
+   "Correct: engine off, brake set."
+  ],
+  "tip": "Off, brake, look, then open.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Leaving Your Vehicle; CVC §22515",
+  "difficulty": "easy",
+  "tags": [
+   "backing",
+   "freeway stops"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_04_q02",
+  "lesson_id": "ca_pk_04",
+  "category": "Parking and Curb Rules",
+  "text": "Your car has a problem on the freeway and you must stop. Where should you stop?",
+  "options": [
+   "Completely off the pavement",
+   "In the right lane with your hazard lights on, as close to the edge as possible",
+   "In the center median lane"
+  ],
+  "correct_index": 0,
+  "explanation": "A stopped vehicle in a lane is likely to be hit.",
+  "rule": "If you must stop on a freeway, park completely off the pavement and stay in the vehicle with the doors locked until help arrives.",
+  "option_notes": [
+   "Correct: get completely off the pavement.",
+   "Wrong: stopping in a lane is very dangerous.",
+   "Wrong: the median is not a safe stopping lane."
+  ],
+  "tip": "Off the pavement or keep moving.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking",
+  "difficulty": "medium",
+  "tags": [
+   "backing",
+   "freeway stops"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_04_q03",
+  "lesson_id": "ca_pk_04",
+  "category": "Parking and Curb Rules",
+  "text": "How long may a vehicle be left stopped or parked on a freeway before it may be removed?",
+  "options": [
+   "One hour",
+   "Four hours",
+   "24 hours"
+  ],
+  "correct_index": 1,
+  "explanation": "Vehicles left on a freeway for more than four hours may be removed.",
+  "rule": "A vehicle stopped, parked or left on a freeway for more than four hours may be removed.",
+  "option_notes": [
+   "Wrong: one hour is shorter than the stated threshold.",
+   "Correct: more than four hours allows removal.",
+   "Wrong: 24 hours is longer than the stated threshold."
+  ],
+  "tip": "Freeway: 4 hours, then towed.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking; CVC §22651",
+  "difficulty": "hard",
+  "tags": [
+   "backing",
+   "freeway stops"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_04_q04",
+  "lesson_id": "ca_pk_04",
+  "category": "Parking and Curb Rules",
+  "text": "While waiting for help after stopping on a freeway shoulder, what should you do?",
+  "options": [
+   "Stand behind your car on the shoulder to warn approaching traffic",
+   "Walk to the nearest exit",
+   "Stay in the vehicle with the doors locked"
+  ],
+  "correct_index": 2,
+  "explanation": "Staying inside is safer than standing near freeway traffic.",
+  "rule": "If you must stop on a freeway, stay in your vehicle with the doors locked until help arrives.",
+  "option_notes": [
+   "Wrong: standing behind the car exposes you to traffic.",
+   "Wrong: walking along a freeway is dangerous.",
+   "Correct: stay inside, doors locked."
+  ],
+  "tip": "Stay inside, buckled, locked.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking",
+  "difficulty": "medium",
+  "tags": [
+   "backing",
+   "freeway stops"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_04_q05",
+  "lesson_id": "ca_pk_04",
+  "category": "Parking and Curb Rules",
+  "text": "When backing up, how should you look behind you?",
+  "options": [
+   "Look over your shoulder through the rear window",
+   "Use only the rearview camera, since it shows the area behind the bumper",
+   "Use only the side mirrors"
+  ],
+  "correct_index": 0,
+  "explanation": "Cameras and mirrors have blind areas.",
+  "rule": "When backing, check behind the vehicle and turn your head to look over your shoulder through the rear window.",
+  "option_notes": [
+   "Correct: turn and look back.",
+   "Wrong: a camera has a limited view and should not be your only check.",
+   "Wrong: side mirrors do not show the area directly behind you."
+  ],
+  "tip": "Backing: turn your head.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Backing",
+  "difficulty": "easy",
+  "tags": [
+   "backing",
+   "freeway stops"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_04_q06",
+  "lesson_id": "ca_pk_04",
+  "category": "Parking and Curb Rules",
+  "text": "During a drive test, you are asked to back in a straight line. About how far, and how close to the curb?",
+  "options": [
+   "About one vehicle length, touching the curb",
+   "About three vehicle lengths, staying within about three feet of the curb",
+   "About ten vehicle lengths, in the middle of the lane"
+  ],
+  "correct_index": 1,
+  "explanation": "The handbook describes backing three vehicle lengths within three feet of the curb.",
+  "rule": "Straight-line backing: back up in a straight line for about three vehicle lengths, staying within about three feet of the curb.",
+  "option_notes": [
+   "Wrong: touching the curb is not the goal.",
+   "Correct: three lengths, within three feet.",
+   "Wrong: that is much farther than the exercise requires."
+  ],
+  "tip": "Back straight: 3 lengths, 3 feet.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Backing",
+  "difficulty": "hard",
+  "tags": [
+   "backing",
+   "freeway stops"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_pk_04_q07",
+  "lesson_id": "ca_pk_04",
+  "category": "Parking and Curb Rules",
+  "text": "You are parked on the street and want to open your driver's door. What should you check for?",
+  "options": [
+   "Only for cars and trucks in the nearest lane",
+   "Nothing, if your hazard lights are on",
+   "Passing vehicles, bicycles and motorcycles"
+  ],
+  "correct_index": 2,
+  "explanation": "Car doors opened into traffic often strike bicyclists.",
+  "rule": "Before exiting, look carefully for passing vehicles, bicycles and motorcycles, and open the door only when it is safe.",
+  "option_notes": [
+   "Wrong: bicycles and motorcycles are easy to miss.",
+   "Wrong: hazard lights do not protect a cyclist from a door.",
+   "Correct: check for all traffic."
+  ],
+  "tip": "Door zone: look for bikes.",
+  "source": "California Driver Handbook, Section 6: Navigating the Roads – Leaving Your Vehicle; CVC §22517",
+  "difficulty": "medium",
+  "tags": [
+   "backing",
+   "freeway stops"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
  }
 ]
