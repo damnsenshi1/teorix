@@ -1,0 +1,105 @@
+name: TeoriX Release (signed APK + AAB)
+
+# Builds the signed direct-channel APK and the Google Play AAB and publishes
+# both as a GitHub Release. Runs only when:
+#   - a commit message on teorix-tamamlama or main contains "[release]", and
+#   - the signing secrets exist (TEORIX_KEYSTORE_BASE64, TEORIX_KEYSTORE_PASSWORD,
+#     TEORIX_KEY_ALIAS, TEORIX_KEY_PASSWORD).
+# The keystore is decoded to the runner's temp dir and deleted afterwards; it
+# is never committed or printed.
+on:
+  push:
+    branches: [main, teorix-tamamlama]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: contains(github.event.head_commit.message, '[release]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      KS_B64: ${{ secrets.TEORIX_KEYSTORE_BASE64 }}
+      KS_PASS: ${{ secrets.TEORIX_KEYSTORE_PASSWORD }}
+      KEY_ALIAS: ${{ secrets.TEORIX_KEY_ALIAS }}
+      KEY_PASS: ${{ secrets.TEORIX_KEY_PASSWORD }}
+    steps:
+      - name: Check signing secrets
+        id: secrets
+        run: |
+          if [ -z "$KS_B64" ] || [ -z "$KS_PASS" ] || [ -z "$KEY_ALIAS" ] || [ -z "$KEY_PASS" ]; then
+            echo "Signing secrets are missing; skipping release."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.secrets.outputs.ok == 'true'
+
+      - uses: actions/setup-java@v4
+        if: steps.secrets.outputs.ok == 'true'
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - uses: subosito/flutter-action@v2
+        if: steps.secrets.outputs.ok == 'true'
+        with:
+          channel: stable
+          cache: true
+
+      - name: Write signing config
+        if: steps.secrets.outputs.ok == 'true'
+        run: |
+          KS="$RUNNER_TEMP/teorix-upload.jks"
+          # certutil output may contain whitespace/newlines; strip before decoding.
+          printf '%s' "$KS_B64" | tr -d '\r\n\t ' | base64 -d > "$KS"
+          {
+            echo "storeFile=$KS"
+            echo "storePassword=$KS_PASS"
+            echo "keyAlias=$KEY_ALIAS"
+            echo "keyPassword=$KEY_PASS"
+          } > android/key.properties
+
+      - name: Build signed APK and AAB
+        if: steps.secrets.outputs.ok == 'true'
+        run: |
+          set -o pipefail
+          flutter pub get
+          retry() { for n in 1 2 3; do "$@" && return 0; echo "::warning::attempt $n failed, retrying in 90s"; sleep 90; done; return 1; }
+          retry flutter build apk --release --flavor direct
+          retry flutter build appbundle --release --flavor play
+
+      - name: Verify signature is the release key (not debug)
+        if: steps.secrets.outputs.ok == 'true'
+        run: |
+          OWNER=$(keytool -printcert -jarfile build/app/outputs/bundle/playRelease/app-play-release.aab | grep -m1 '^Owner:')
+          echo "$OWNER"
+          if echo "$OWNER" | grep -q "Android Debug"; then echo "AAB is debug-signed"; exit 1; fi
+
+      - name: Publish GitHub Release
+        if: steps.secrets.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VER=$(grep '^version:' pubspec.yaml | awk '{print $2}')
+          NAME=${VER%%+*}; CODE=${VER##*+}
+          TAG="v${NAME}-${CODE}"
+          mkdir -p out
+          cp build/app/outputs/flutter-apk/app-direct-release.apk "out/TeoriX-${NAME}-${CODE}.apk"
+          cp build/app/outputs/bundle/playRelease/app-play-release.aab "out/TeoriX-${NAME}-${CODE}-Play.aab"
+          gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$TAG" out/* --prerelease --target "$GITHUB_SHA" \
+            --title "TeoriX ${NAME} (${CODE})" \
+            --notes "APK: telefona doğrudan kurulum (beta). AAB: Google Play Console'a yüklenecek paket."
+
+      - name: Remove signing material
+        if: always()
+        run: rm -f "$RUNNER_TEMP/teorix-upload.jks" android/key.properties
