@@ -8,6 +8,7 @@ import '../widgets/tx_widgets.dart';
 import 'exam_plan_screen.dart';
 import 'reminder_screen.dart';
 import 'update_settings_screen.dart';
+import '../services/app_update_service.dart';
 
 class PreferencesScreen extends StatefulWidget {
   const PreferencesScreen({super.key});
@@ -64,7 +65,7 @@ class _PreferencesScreenState extends State<PreferencesScreen> {
         ])),
         const SizedBox(height: 12),
         _tile(Icons.event_note_rounded, TxText.t('exam_plan'), _t('Sınava kalan güne göre kişisel tempo','Persoonlijk tempo op basis van resterende dagen','Persönliches Tempo nach verbleibenden Tagen','Personal pace based on days remaining'), () => Navigator.push(context, MaterialPageRoute(builder: (_) => const ExamPlanScreen()))),
-        _tile(Icons.system_update_rounded, _t('Uygulama Güncellemeleri','App-updates','App-Updates','App Updates'), _t('Sürüm kontrolü ve Play Store güncellemesi','Versiecontrole en Play Store-update','Versionsprüfung und Play-Store-Update','Version check and Play Store update'), () => Navigator.push(context, MaterialPageRoute(builder: (_) => const UpdateSettingsScreen()))),
+        _tile(Icons.system_update_rounded, _t('Uygulama Güncellemeleri','App-updates','App-Updates','App Updates'), AppUpdateService.directChannel ? _t('Otomatik indirme, sürüm kontrolü ve uygulama içi kurulum','Automatisch downloaden, versiecontrole en installatie in de app','Automatischer Download, Versionsprüfung und Installation in der App','Automatic download, version check and in-app installation') : _t('Sürüm kontrolü ve Play Store güncellemesi','Versiecontrole en Play Store-update','Versionsprüfung und Play-Store-Update','Version check and Play Store update'), () => Navigator.push(context, MaterialPageRoute(builder: (_) => const UpdateSettingsScreen()))),
         _tile(Icons.notifications_active_rounded, TxText.t('study_reminders'), _t('Günlük bildirim saatini ayarla','Stel dagelijkse meldingstijd in','Tägliche Erinnerungszeit einstellen','Set a daily reminder time'), () => Navigator.push(context, MaterialPageRoute(builder: (_) => const ReminderScreen()))),
         _tile(Icons.cloud_upload_outlined, _t('İlerlemeyi Yedekle','Voortgang back-uppen','Fortschritt sichern','Back Up Progress'), _t('Hesabınla mevcut ülke ilerlemesini eşitle','Synchroniseer voortgang met je account','Fortschritt mit deinem Konto synchronisieren','Sync this country progress with your account'), () async {
           final msg = await SyncService.uploadProgress();

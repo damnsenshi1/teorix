@@ -119,5 +119,10 @@ class NotificationService {
     await _plugin.show(8101, _t('TeoriX $version hazır','TeoriX $version is klaar','TeoriX $version ist verfügbar','TeoriX $version is ready'), notes.trim().isEmpty ? _t('Yeni sürüm indirilmeye hazır.','Nieuwe versie is klaar om te downloaden.','Neue Version ist zum Download bereit.','A new version is ready to download.') : notes, _updateDetails());
   }
 
+  Future<void> showUpdateDownloaded(String version) async {
+    if (kIsWeb) return;
+    await initialize();
+    await _plugin.show(8102, _t('Güncelleme indirildi','Update gedownload','Update heruntergeladen','Update downloaded'), _t('TeoriX $version indirildi. Ayarlar > Uygulama Güncellemeleri bölümünden kurulumu tamamla.','TeoriX $version is gedownload. Voltooi de installatie via Instellingen > App-updates.','TeoriX $version wurde heruntergeladen. Schließe die Installation unter Einstellungen > App-Updates ab.','TeoriX $version downloaded. Finish installation in Settings > App Updates.'), _updateDetails());
+  }
 
 }

@@ -47,10 +47,28 @@ jobs:
         continue-on-error: true
         run: set -o pipefail; flutter test 2>&1 | tee test.log
 
-      - name: build apk (debug)
+      - name: build direct APK + play AAB
         id: apk
         continue-on-error: true
-        run: set -o pipefail; flutter build apk --debug 2>&1 | tail -150 | tee apk.log
+        run: |
+          set -o pipefail
+          retry() {
+            for n in 1 2 3; do
+              "$@" && return 0
+              echo "::warning::attempt $n failed (Maven 429 is common), retrying in 45s"
+              sleep 45
+            done
+            return 1
+          }
+          {
+            retry flutter build apk --debug --flavor direct &&
+            retry flutter build appbundle --release --flavor play &&
+            M=$(find build/app/intermediates -path '*playRelease*' -name AndroidManifest.xml | head -1) &&
+            echo "play manifest: $M" &&
+            if grep -q REQUEST_INSTALL_PACKAGES "$M"; then echo "ERROR: play build contains REQUEST_INSTALL_PACKAGES"; exit 1; else echo "OK: play build has no install permission"; fi &&
+            D=$(find build/app/intermediates -path '*directDebug*' -name AndroidManifest.xml | head -1) &&
+            grep -q REQUEST_INSTALL_PACKAGES "$D" && echo "OK: direct build has install permission"
+          } 2>&1 | tail -200 | tee apk.log
 
       - name: Publish results to ci-sonuc branch
         if: always()

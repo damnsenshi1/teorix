@@ -32,15 +32,15 @@ if "!VERSION!"=="" set VERSION=unknown
 echo Surum: !FULLVER!
 
 echo.
-echo [5/6] Release APK olusturuluyor...
-flutter build apk --release
+echo [5/6] Release APK (direct kanal) olusturuluyor...
+flutter build apk --release --flavor direct
 if errorlevel 1 goto :fail
 
 echo.
 echo [6/6] APK adlandiriliyor...
 set OUTDIR=%~dp0release
 if not exist "!OUTDIR!" mkdir "!OUTDIR!"
-set SRC=%~dp0build\app\outputs\flutter-apk\app-release.apk
+set SRC=%~dp0build\app\outputs\flutter-apk\app-direct-release.apk
 set DEST=!OUTDIR!\TeoriX-!VERSION!-Beta.apk
 
 if not exist "!SRC!" (
@@ -49,6 +49,13 @@ if not exist "!SRC!" (
 )
 
 copy /Y "!SRC!" "!DEST!" >nul
+if errorlevel 1 goto :fail
+
+echo.
+echo [+] Google Play AAB (play kanal, guncelleyicisiz) olusturuluyor...
+flutter build appbundle --release --flavor play
+if errorlevel 1 goto :fail
+copy /Y "%~dp0build\app\outputs\bundle\playRelease\app-play-release.aab" "!OUTDIR!\TeoriX-!VERSION!-Play.aab" >nul
 if errorlevel 1 goto :fail
 
 echo.

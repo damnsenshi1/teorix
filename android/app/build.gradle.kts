@@ -36,6 +36,19 @@ android {
         versionName = flutter.versionName
     }
 
+    // Distribution channels:
+    //   play   -> Google Play AAB, updates only through the store.
+    //   direct -> beta APK hosted on GitHub, updates itself in-app.
+    flavorDimensions += "distribution"
+    productFlavors {
+        create("play") {
+            dimension = "distribution"
+        }
+        create("direct") {
+            dimension = "distribution"
+        }
+    }
+
     signingConfigs {
         if (hasReleaseKeystore) {
             create("release") {
