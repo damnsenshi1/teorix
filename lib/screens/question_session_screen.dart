@@ -20,6 +20,7 @@ import '../services/app_settings_service.dart';
 import '../widgets/tx_widgets.dart';
 import '../widgets/traffic_sign_visual.dart';
 import '../widgets/banner_ad_slot.dart';
+import '../widgets/smart_teacher_sheet.dart';
 import 'store_screen.dart';
 import 'lesson_detail_screen.dart';
 
@@ -159,7 +160,8 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
   }
 
   Future<void> _teacher() async {
-    if (questions.isEmpty) return;
+    // Never reveal answers while an exam is still running.
+    if (questions.isEmpty || (widget.examMode && !finished)) return;
     await _openTeacherForQuestion(questions[index]);
   }
 
@@ -218,29 +220,35 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
   }
 
   void _showTeacherSheet(Question q, {required bool pro}) {
+    final i = questions.indexOf(q);
+    final selected = i >= 0 ? answers[i] : null;
+    final lesson = lessonMap[q.lessonId];
     showModalBottomSheet(
       context: context,
+      isScrollControlled: true,
       showDragHandle: true,
-      builder: (_) => SafeArea(child: Padding(
-        padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
-        child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Row(children: [
-            const Icon(Icons.psychology_alt_rounded, color: TxColors.purple),
-            const SizedBox(width: 9),
-            Text(TxText.t('smart_teacher'), style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 18)),
-            const Spacer(),
-            if (pro) const Text('PRO', style: TextStyle(color: TxColors.gold, fontSize: 10, fontWeight: FontWeight.w900)),
-          ]),
-          const SizedBox(height: 12),
-          Text(q.explanation, style: const TextStyle(height: 1.5)),
-          const SizedBox(height: 14),
-          TxCard(child: Text(_t('Hafıza ipucu: Sorunun anahtar kelimelerini bul, kuralı önce belirle; sonra şıkları ele. “${_pretty(q.category)}” sorularında kavramı ezberlemek yerine nedenini anlamaya odaklan.','Geheugentip: zoek de sleutelwoorden, bepaal eerst de regel en elimineer daarna de opties. Begrijp bij “${_pretty(q.category)}” vooral waarom de regel geldt.','Merktipp: Finde die Schlüsselwörter, bestimme zuerst die Regel und schließe dann Antworten aus. Verstehe bei „${_pretty(q.category)}“ vor allem das Warum.','Memory tip: find the keywords, identify the rule first, then eliminate options. For “${_pretty(q.category)}”, focus on understanding why the rule works.'), style: const TextStyle(color: TxColors.muted, height: 1.45))),
-          if (!pro) ...[
-            const SizedBox(height: 10),
-            Text(TxText.t('basic_explanation_free'), style: const TextStyle(color: TxColors.muted, fontSize: 10, height: 1.35)),
-          ],
-        ]),
-      )),
+      builder: (sheetContext) => SmartTeacherSheet(
+        question: q,
+        selected: selected,
+        pro: pro,
+        lesson: lesson,
+        onOpenLesson: lesson == null
+            ? null
+            : () {
+                Navigator.pop(sheetContext);
+                Navigator.push(context, MaterialPageRoute(builder: (_) => LessonDetailScreen(lesson: lesson)));
+              },
+        onPractice: q.lessonId.isEmpty
+            ? null
+            : () {
+                Navigator.pop(sheetContext);
+                Navigator.push(context, MaterialPageRoute(builder: (_) => QuestionSessionScreen(lessonId: q.lessonId, questionCount: 5)));
+              },
+        onUpgrade: () {
+          Navigator.pop(sheetContext);
+          Navigator.push(context, MaterialPageRoute(builder: (_) => const StoreScreen()));
+        },
+      ),
     );
   }
 
@@ -353,7 +361,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
         actions: [
           IconButton(onPressed: _toggleFavorite, tooltip: _t('Favori','Favoriet','Favorit','Favorite'), icon: Icon(isFavorite ? Icons.star_rounded : Icons.star_border_rounded, color: isFavorite ? TxColors.gold : Colors.white)),
           if (widget.examMode) IconButton(onPressed: () => setState(() => flagged.contains(index) ? flagged.remove(index) : flagged.add(index)), tooltip: _t('İşaretle','Markeren','Markieren','Flag'), icon: Icon(flagged.contains(index) ? Icons.flag_rounded : Icons.flag_outlined, color: flagged.contains(index) ? TxColors.gold : Colors.white)),
-          PopupMenuButton<String>(onSelected: (v) { if (v == 'note') _openNote(); if (v == 'teacher') _teacher(); if (v == 'report') _reportCurrent(); }, itemBuilder: (_) => [PopupMenuItem(value: 'teacher', child: ListTile(leading: const Icon(Icons.psychology_alt_rounded), title: Text(TxText.t('smart_teacher')))), PopupMenuItem(value: 'note', child: ListTile(leading: const Icon(Icons.note_alt_outlined), title: Text(_t('Not Al','Notitie','Notiz','Note')))), PopupMenuItem(value: 'report', child: ListTile(leading: const Icon(Icons.flag_outlined), title: Text(_t('Hata Bildir','Melden','Melden','Report'))))]),
+          PopupMenuButton<String>(onSelected: (v) { if (v == 'note') _openNote(); if (v == 'teacher') _teacher(); if (v == 'report') _reportCurrent(); }, itemBuilder: (_) => [if (!widget.examMode || finished) PopupMenuItem(value: 'teacher', child: ListTile(leading: const Icon(Icons.psychology_alt_rounded), title: Text(TxText.t('smart_teacher')))), PopupMenuItem(value: 'note', child: ListTile(leading: const Icon(Icons.note_alt_outlined), title: Text(_t('Not Al','Notitie','Notiz','Note')))), PopupMenuItem(value: 'report', child: ListTile(leading: const Icon(Icons.flag_outlined), title: Text(_t('Hata Bildir','Melden','Melden','Report'))))]),
         ],
       ),
       body: SafeArea(

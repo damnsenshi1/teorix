@@ -26,13 +26,11 @@ class QuestionRepository {
     final t = ContentTranslationService.instance;
     final out = <Question>[];
     for (final q in questions) {
-      out.add(Question(
-        id: q.id, lessonId: q.lessonId, category: q.category,
+      // Smart Teacher fields are translated on demand when the sheet opens.
+      out.add(q.copyWith(
         text: await t.translate(q.text, source: active.primaryLocale, target: target),
         options: await t.translateLines(q.options, source: active.primaryLocale, target: target),
-        correctIndex: q.correctIndex,
         explanation: await t.translate(q.explanation, source: active.primaryLocale, target: target),
-        difficulty: q.difficulty, tags: q.tags, visualKey: q.visualKey, penaltyPoints: q.penaltyPoints,
       ));
     }
     return out;
