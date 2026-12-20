@@ -324,5 +324,196 @@
    "§ 13 StVO",
    "Anlage 2 StVO, Zeichen 201, 224, 283, 286, 293, 295"
   ]
+ },
+ {
+  "id": "de_vor_01",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "module": "Vorfahrt",
+  "order": 7,
+  "title": "Rechts vor links und Grundregeln der Vorfahrt",
+  "minutes": 9,
+  "summary": "Wann „rechts vor links“ gilt, wer keine Vorfahrt hat und wie sich Wartepflichtige und Vorfahrtberechtigte verhalten müssen.",
+  "sections": [
+   {
+    "heading": "Rechts vor links",
+    "body": "An Kreuzungen und Einmündungen hat Vorfahrt, wer von rechts kommt (§ 8 Abs. 1 StVO). Das gilt immer dann, wenn weder Polizei, Ampel noch Verkehrszeichen die Vorfahrt anders regeln. In Tempo-30-Zonen und Wohngebieten ist rechts vor links die Regel. Kommen an einer Kreuzung von allen vier Seiten Fahrzeuge gleichzeitig, müssen sich die Beteiligten verständigen – einer verzichtet durch deutliches Zeichen.",
+    "bullets": [
+     "Rechts vor links gilt nicht für Fahrzeuge, die aus Feld- oder Waldwegen kommen",
+     "Ausfahrten aus Grundstücken und Parkplätzen haben keine Vorfahrt"
+    ]
+   },
+   {
+    "heading": "Pflichten der Beteiligten",
+    "body": "Wer die Vorfahrt zu beachten hat, muss rechtzeitig durch mäßige Geschwindigkeit erkennen lassen, dass er warten wird. Weiterfahren darf er nur, wenn er übersehen kann, dass er den Vorfahrtberechtigten weder gefährdet noch wesentlich behindert (§ 8 Abs. 2 StVO). Auch der Vorfahrtberechtigte muss vorsichtig bleiben: Vorfahrt ist kein Recht, einen Unfall in Kauf zu nehmen (§ 11 Abs. 3 StVO). Wer Vorfahrt hat, darf sich nur nach Verständigung darauf verlassen, dass ihm der andere den Vorrang lässt.",
+    "bullets": [
+     "Wartepflichtige: deutlich langsamer werden, notfalls anhalten",
+     "Vorfahrtberechtigte: trotzdem bremsbereit"
+    ]
+   }
+  ],
+  "key_points": [
+   "Ohne Regelung durch Polizei, Ampel oder Zeichen gilt rechts vor links.",
+   "Feld- und Waldwege sowie Grundstücksausfahrten haben keine Vorfahrt.",
+   "Wartepflichtige müssen ihre Wartepflicht durch mäßige Geschwindigkeit erkennen lassen."
+  ],
+  "exam_tips": [
+   "Prüfen Sie in Bildfragen immer zuerst, ob ein Zeichen vorhanden ist – erst dann rechts vor links anwenden.",
+   "Ein Feldweg-Einmünder von rechts hat keine Vorfahrt, auch wenn er rechts kommt."
+  ],
+  "tags": [
+   "Vorfahrt",
+   "Rechts vor links"
+  ],
+  "sources": [
+   "§ 8 StVO",
+   "§ 10 StVO",
+   "§ 11 Abs. 3 StVO"
+  ]
+ },
+ {
+  "id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "module": "Vorfahrt",
+  "order": 8,
+  "title": "Vorfahrtzeichen und abknickende Vorfahrt",
+  "minutes": 9,
+  "summary": "Die Zeichen 205, 206, 301, 306 und 307, die abknickende Vorfahrt und das richtige Verhalten am STOP-Schild.",
+  "sections": [
+   {
+    "heading": "Die wichtigsten Vorfahrtzeichen",
+    "body": "Zeichen 205 („Vorfahrt gewähren!“, auf der Spitze stehendes Dreieck) verpflichtet zum Warten vor der Kreuzung. Zeichen 206 („Halt. Vorfahrt gewähren!“, achteckiges STOP-Schild) verlangt zusätzlich vollständiges Anhalten – an der Haltlinie, sonst dort, wo die Straße einzusehen ist. Zeichen 301 (rotes Dreieck mit schwarzem Balken) gibt Vorfahrt nur an der nächsten Kreuzung. Zeichen 306 (gelbe Raute) kennzeichnet eine Vorfahrtstraße bis zum Zeichen 307 „Ende der Vorfahrtstraße“.",
+    "bullets": [
+     "Vor 205 und 206 darf bis 10 m nicht gehalten werden, wenn sie dadurch verdeckt würden",
+     "Auf Vorfahrtstraßen gilt außerorts Parkverbot (Zeichen 306)"
+    ]
+   },
+   {
+    "heading": "Abknickende Vorfahrt",
+    "body": "Ein Zusatzzeichen unter 205, 206 oder 306 zeigt, wenn die Vorfahrtstraße an der Kreuzung abbiegt. Wer der abknickenden Vorfahrtstraße folgen will, muss den Fahrtrichtungsanzeiger benutzen. Wer sie geradeaus verlässt, muss ebenfalls blinken, weil er die Vorfahrtstraße verlässt. Fahrzeuge auf der Vorfahrtstraße untereinander behandeln sich wie an einer normalen Kreuzung: Wer nach links abbiegt, lässt Gegenverkehr durch.",
+    "bullets": [
+     "Wartepflichtige Straßen untereinander: rechts vor links"
+    ]
+   }
+  ],
+  "key_points": [
+   "206 = vollständig anhalten, auch bei freier Sicht.",
+   "301 = Vorfahrt nur an der nächsten Kreuzung; 306 = Vorfahrtstraße bis 307.",
+   "Abknickende Vorfahrt: Folgen und Verlassen mit Blinker anzeigen."
+  ],
+  "exam_tips": [
+   "Das Zusatzzeichen „abknickende Vorfahrt“ zeigt die dicke Linie als Vorfahrtstraße – sehen Sie genau hin, woher Sie kommen.",
+   "Unter zwei wartepflichtigen Fahrzeugen gilt wieder rechts vor links."
+  ],
+  "tags": [
+   "Vorfahrtzeichen",
+   "STOP",
+   "Abknickende Vorfahrt"
+  ],
+  "sources": [
+   "§ 8 StVO",
+   "Anlage 2 StVO, Zeichen 205, 206",
+   "Anlage 3 StVO, Zeichen 301, 306, 307"
+  ]
+ },
+ {
+  "id": "de_vor_03",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "module": "Verkehrsregelung",
+  "order": 9,
+  "title": "Ampeln, Grünpfeil und Polizei",
+  "minutes": 9,
+  "summary": "Reihenfolge der Verkehrsregelungen, Bedeutung der Lichtzeichen, das Grünpfeil-Schild und die Zeichen von Polizeibeamten.",
+  "sections": [
+   {
+    "heading": "Rangfolge der Regelungen",
+    "body": "Zeichen und Weisungen der Polizeibeamten gehen allen anderen Anordnungen und sonstigen Regeln vor (§ 36 Abs. 1 StVO). Lichtzeichen (Ampeln) gehen Vorrangregeln und vorrangregelnden Verkehrszeichen vor (§ 37 Abs. 1 StVO). Erst danach gelten Verkehrszeichen und zuletzt die allgemeinen Regeln wie rechts vor links. Ist eine Ampel ausgeschaltet oder blinkt gelb, gelten die aufgestellten Vorfahrtzeichen.",
+    "bullets": [
+     "Polizei → Ampel → Verkehrszeichen → allgemeine Regeln"
+    ]
+   },
+   {
+    "heading": "Lichtzeichen",
+    "body": "Die Farbfolge ist Grün – Gelb – Rot – Rot und Gelb – Grün (§ 37 Abs. 2 StVO). Gelb ordnet an, vor der Kreuzung auf das nächste Zeichen zu warten; wer nicht mehr gefahrlos anhalten kann, darf weiterfahren. Rot bedeutet „Halt vor der Kreuzung“. Ein grüner Pfeil im Lichtzeichen gibt den Verkehr nur in Pfeilrichtung frei. Das Blechschild mit grünem Pfeil auf schwarzem Grund neben Rot erlaubt das Rechtsabbiegen nach dem Anhalten, wenn niemand behindert oder gefährdet wird.",
+    "bullets": [
+     "Grünpfeil-Schild: erst anhalten, nur vom rechten Fahrstreifen"
+    ]
+   },
+   {
+    "heading": "Zeichen der Polizei",
+    "body": "Arm seitlich ausgestreckt oder beide Arme: Halt für den Verkehr, der quer zur Richtung der Arme fährt, also von vorn und hinten. Arm senkrecht nach oben: „Vorsicht, auf das nächste Zeichen warten“ – für Verkehr in der Kreuzung bedeutet das: Kreuzung räumen. Die Zeichen der Polizei gelten auch dann, wenn die Ampel etwas anderes zeigt.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Polizei vor Ampel vor Zeichen vor rechts vor links.",
+   "Grünpfeil-Schild: anhalten, dann vorsichtig rechts abbiegen.",
+   "Gelb: vor der Kreuzung warten, wenn gefahrlos möglich."
+  ],
+  "exam_tips": [
+   "Wenn ein Polizist und eine grüne Ampel sich widersprechen, gilt immer der Polizist.",
+   "Unterscheiden Sie den leuchtenden grünen Pfeil (freigegeben) vom grünen Pfeil-Blechschild (erst anhalten)."
+  ],
+  "tags": [
+   "Ampel",
+   "Grünpfeil",
+   "Polizei",
+   "Lichtzeichen"
+  ],
+  "sources": [
+   "§ 36 StVO",
+   "§ 37 StVO"
+  ]
+ },
+ {
+  "id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "module": "Verkehrszeichen",
+  "order": 10,
+  "title": "Kreisverkehr, Bahnübergang und Gebote",
+  "minutes": 9,
+  "summary": "Verhalten im Kreisverkehr, Vorrang von Schienenfahrzeugen und die Bedeutung wichtiger Gebots- und Verbotszeichen wie Einbahnstraße und verkehrsberuhigter Bereich.",
+  "sections": [
+   {
+    "heading": "Kreisverkehr",
+    "body": "Steht an der Einfahrt Zeichen 215 (Kreisverkehr) unter Zeichen 205, hat der Verkehr auf der Kreisfahrbahn Vorfahrt (§ 8 Abs. 1a StVO). Beim Einfahren darf der Fahrtrichtungsanzeiger nicht benutzt werden; beim Ausfahren muss geblinkt werden. Auf der Kreisfahrbahn ist das Halten verboten. Die Mittelinsel darf nur von Fahrzeugen überfahren werden, die wegen ihrer Größe sonst nicht durchkämen.",
+    "bullets": [
+     "Einfahren: nicht blinken",
+     "Ausfahren: rechts blinken"
+    ]
+   },
+   {
+    "heading": "Bahnübergänge",
+    "body": "Schienenfahrzeuge haben an Bahnübergängen mit Andreaskreuz Vorrang (§ 19 StVO). Man nähert sich mit mäßiger Geschwindigkeit. Warten muss man vor dem Andreaskreuz, wenn sich ein Zug nähert, rotes Blinklicht oder gelbe und rote Lichtzeichen leuchten, Schranken sich senken oder geschlossen sind oder ein Bahnbediensteter Halt gebietet. Kann der Übergang wegen des Verkehrs nicht zügig überquert werden, wird ebenfalls vor dem Andreaskreuz gewartet.",
+    "bullets": []
+   },
+   {
+    "heading": "Wichtige Gebote und Verbote",
+    "body": "Zeichen 267 verbietet die Einfahrt, Zeichen 220 kennzeichnet die Einbahnstraße. Im verkehrsberuhigten Bereich (Zeichen 325.1) gilt Schrittgeschwindigkeit, Fußgänger dürfen die ganze Straßenbreite benutzen und Kinderspiele sind überall erlaubt; geparkt werden darf nur auf gekennzeichneten Flächen. Blaue runde Zeichen sind Gebote, etwa Zeichen 209 „Vorgeschriebene Fahrtrichtung rechts“.",
+    "bullets": [
+     "Verkehrsberuhigten Bereich verlassen: wie aus einem Grundstück, also mit höchster Sorgfalt"
+    ]
+   }
+  ],
+  "key_points": [
+   "Kreisverkehr mit 215 + 205: Kreis hat Vorfahrt, beim Einfahren nicht blinken.",
+   "Bahnübergang: Warten bei Rotlicht, sich senkenden Schranken oder herannahendem Zug.",
+   "Verkehrsberuhigter Bereich: Schrittgeschwindigkeit, Parken nur auf markierten Flächen."
+  ],
+  "exam_tips": [
+   "In Bildfragen zum Kreisverkehr ist „blinken beim Einfahren“ fast immer die falsche Antwort.",
+   "Rote Ränder = Verbot, blaue Kreise = Gebot – so ordnen Sie unbekannte Zeichen schnell ein."
+  ],
+  "tags": [
+   "Kreisverkehr",
+   "Bahnübergang",
+   "Verkehrszeichen"
+  ],
+  "sources": [
+   "§ 8 Abs. 1a StVO",
+   "§ 10 StVO",
+   "§ 19 StVO",
+   "Anlage 2 StVO, Zeichen 209, 215, 220, 267",
+   "Anlage 3 StVO, Zeichen 325.1"
+  ]
  }
 ]
