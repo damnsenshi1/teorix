@@ -979,5 +979,142 @@
    "Highway Code rules 211, 220, 225, 265",
    "GOV.UK – Speed limits"
   ]
+ },
+ {
+  "id": "gb_hand_01",
+  "category": "Vehicle handling",
+  "module": "Lights",
+  "order": 22,
+  "title": "Headlights, hazard lights and parking lights",
+  "minutes": 9,
+  "summary": "When you must use headlights, how to avoid dazzling others, the limited situations for using hazard warning lights while moving, and when parked cars need lights.",
+  "sections": [
+   {
+    "heading": "Headlights and dazzle",
+    "body": "You must use headlights at night, which the Highway Code defines as the period between half an hour after sunset and half an hour before sunrise, on roads without street lighting, and when visibility is seriously reduced (rule 113). You must not use lights in a way that dazzles or causes discomfort to other road users (rule 114). Use dipped headlights at night in built-up areas and in dull daytime weather so that you can be seen (rule 115). Dip your main beam when meeting oncoming traffic and when following another vehicle.",
+    "bullets": [
+     "Night = half an hour after sunset to half an hour before sunrise.",
+     "Main beam only when it will not dazzle anyone."
+    ]
+   },
+   {
+    "heading": "Hazard lights and parking lights",
+    "body": "Hazard warning lights may be used when your vehicle is stationary, to warn that it is temporarily obstructing traffic. You must never use them as an excuse for dangerous or illegal parking. While driving, you may only use them on a motorway or unrestricted dual carriageway to warn drivers behind of a hazard or obstruction ahead, and only for long enough to ensure your warning has been seen (rule 116). At night, cars must display parking lights when parked on a road or lay-by with a speed limit greater than 30 mph (rule 249). On roads with a limit of 30 mph or less, cars may park without lights if at least 10 metres from a junction, close to the kerb and facing the direction of traffic flow (rule 250).",
+    "bullets": [
+     "Parking in fog: avoid it; if unavoidable, leave parking lights or sidelights on (rule 251)."
+    ]
+   }
+  ],
+  "key_points": [
+   "Night: ½ hour after sunset to ½ hour before sunrise (rule 113).",
+   "Hazard lights while moving: only motorway or unrestricted dual carriageway, to warn of a hazard ahead (rule 116).",
+   "Parking lights needed at night where the limit is over 30 mph (rule 249).",
+   "Never use lights to dazzle (rule 114)."
+  ],
+  "exam_tips": [
+   "Hazard lights are not a 'thank you' signal and not a licence to park illegally.",
+   "'Over 30 mph' triggers parking lights – 30 mph or less with conditions does not."
+  ],
+  "tags": [
+   "vehicle handling",
+   "lights",
+   "hazard lights",
+   "night driving"
+  ],
+  "sources": [
+   "Highway Code rules 113, 114, 115, 116, 249, 250, 251"
+  ]
+ },
+ {
+  "id": "gb_hand_02",
+  "category": "Vehicle handling",
+  "module": "Control and manoeuvres",
+  "order": 23,
+  "title": "Road position, hills and reversing",
+  "minutes": 9,
+  "summary": "Keeping to the left, using both hands, parking on hills and reversing safely, as set out in the Highway Code.",
+  "sections": [
+   {
+    "heading": "Road position and steering",
+    "body": "Once moving, keep to the left unless road signs or markings indicate otherwise, or you are overtaking, turning right or passing parked vehicles (rule 160). Keep well to the left on right-hand bends: this improves your view of the road and helps avoid the risk of colliding with traffic approaching from the opposite direction. Drive with both hands on the wheel where possible to keep full control. At traffic-calming features, keep a steady reduced speed and do not accelerate between them.",
+    "bullets": [
+     "Right-hand bend: keep left for a better view.",
+     "Both hands on the wheel where possible."
+    ]
+   },
+   {
+    "heading": "Parking on hills and reversing",
+    "body": "When you park facing uphill, turn your steering wheel away from the kerb and leave the vehicle in a forward gear; when facing downhill, turn the wheel towards the kerb and leave it in reverse. Make sure the parking brake is firmly applied, and in an automatic select 'park' (rule 252). Choose an appropriate place to turn or reverse (rule 200). Do not reverse from a side road into a main road (rule 201). Before reversing, check all around for pedestrians – especially children – and if you cannot see clearly, get someone to guide you (rule 202). You must not reverse your vehicle further than necessary (rule 203).",
+    "bullets": [
+     "Uphill: wheels away from kerb, first gear.",
+     "Downhill: wheels into kerb, reverse gear."
+    ]
+   }
+  ],
+  "key_points": [
+   "Keep left; on right-hand bends keep well left (rule 160).",
+   "Uphill parking: wheels away from kerb, forward gear (rule 252).",
+   "Downhill parking: wheels towards kerb, reverse gear (rule 252).",
+   "Never reverse from a side road into a main road (rule 201)."
+  ],
+  "exam_tips": [
+   "Hill parking questions swap 'towards' and 'away from' – think about which way the car would roll.",
+   "Reversing questions: slow, look all round, get help if you can't see."
+  ],
+  "tags": [
+   "vehicle handling",
+   "steering",
+   "parking on hills",
+   "reversing"
+  ],
+  "sources": [
+   "Highway Code rules 160, 200, 201, 202, 203, 252"
+  ]
+ },
+ {
+  "id": "gb_hand_03",
+  "category": "Vehicle handling",
+  "module": "Road conditions",
+  "order": 24,
+  "title": "Ice, water, heat and narrow roads",
+  "minutes": 9,
+  "summary": "Handling the car on ice and snow, through floods, in hot weather and on single-track roads and climbing lanes.",
+  "sections": [
+   {
+    "heading": "Ice, snow and water",
+    "body": "On icy or snowy roads, drive at a slow speed in as high a gear as possible, accelerate and brake very gently, and drive particularly slowly on bends where loss of control is more likely; brake progressively on the straight before you reach a bend (rule 231). Check your grip on the road surface when there is snow or ice by choosing a safe place to brake gently: if the steering feels unresponsive, this may indicate ice. After driving through deep water, test your brakes at the first safe opportunity by pushing gently on the pedal; if they are not fully effective, apply light pressure while driving slowly to dry them out (rule 121).",
+    "bullets": [
+     "Ice: high gear, gentle inputs, slow on bends.",
+     "Quiet tyre noise can mean ice."
+    ]
+   },
+   {
+    "heading": "Heat, narrow roads and climbing lanes",
+    "body": "In hot weather, keep the vehicle well ventilated to avoid drowsiness; road surfaces may become soft, or slippery if it rains after a dry spell (rule 237). On single-track roads, pull into a passing place on your left, or wait opposite a passing place on your right, to let oncoming traffic pass or to allow following traffic to overtake; never park in passing places (rules 155 and 156). Climbing or crawler lanes on hills allow slower vehicles to move over; watch for traffic merging at the end of the lane (rule 139).",
+    "bullets": [
+     "Single-track: passing place on your left – pull in; on your right – wait opposite.",
+     "After a long dry spell, the first rain makes roads slippery."
+    ]
+   }
+  ],
+  "key_points": [
+   "Icy roads: slow speed, high gear, gentle steering and braking (rule 231).",
+   "Brake before the bend, not on it.",
+   "Single-track roads: use passing places, don't park in them (rules 155–156).",
+   "Hot weather: soft or slippery road surfaces (rule 237)."
+  ],
+  "exam_tips": [
+   "Ice questions reward 'high gear, gentle'; snow questions often add 'brake on the straight'.",
+   "Passing-place questions test which side to pull in and where to wait."
+  ],
+  "tags": [
+   "vehicle handling",
+   "ice",
+   "water",
+   "single-track roads"
+  ],
+  "sources": [
+   "Highway Code rules 121, 139, 155, 156, 231, 237"
+  ]
  }
 ]
