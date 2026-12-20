@@ -78,8 +78,10 @@ Deno.serve(async (req) => {
   const admin = createClient(supabaseUrl, serviceRole, { auth: { persistSession: false } })
 
   // Idempotency: RevenueCat retries reuse the same event id.
-  const { data: existing } = await admin.from('purchase_events').select('event_id').eq('event_id', eventId).maybeSingle()
-  if (existing) return json(200, { ok: true, duplicate: true })
+  // Only a fully processed event is a duplicate; a failed attempt must be
+  // reprocessed when RevenueCat retries it.
+  const { data: existing } = await admin.from('purchase_events').select('event_id, processed_at').eq('event_id', eventId).maybeSingle()
+  if (existing?.processed_at) return json(200, { ok: true, duplicate: true })
 
   const entitlementIds = Array.isArray(event.entitlement_ids)
     ? event.entitlement_ids.filter((e): e is string => typeof e === 'string')
@@ -87,7 +89,7 @@ Deno.serve(async (req) => {
   const userCandidates = candidateUserIds(event)
   const userId = userCandidates.find(looksLikeUuid)
 
-  await admin.from('purchase_events').insert({
+  await admin.from('purchase_events').upsert({
     event_id: eventId,
     app_user_id: String(event.app_user_id ?? ''),
     event_type: eventType,
@@ -96,7 +98,7 @@ Deno.serve(async (req) => {
     store: event.store ?? null,
     environment: event.environment ?? null,
     payload: body,
-  })
+  }, { onConflict: 'event_id' })
 
   // Dashboard TEST can prove delivery without modifying access.
   if (eventType === 'TEST') {

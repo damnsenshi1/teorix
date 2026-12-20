@@ -7,13 +7,13 @@ class AppConfig {
   // must never be placed in the app.
   static const supabaseUrl = String.fromEnvironment(
     'SUPABASE_URL',
-    defaultValue: 'https://ofajtgacffxfdaylcgex.supabase.co',
+    defaultValue: 'https://cenqhsofncpajvcnjbhp.supabase.co',
   );
   static const supabasePublishableKey = String.fromEnvironment(
     'SUPABASE_PUBLISHABLE_KEY',
     defaultValue: String.fromEnvironment(
       'SUPABASE_ANON_KEY',
-      defaultValue: 'sb_publishable_7DI7vp9jfRBprYG-4rmdJw_bp6lq2s8',
+      defaultValue: 'sb_publishable_wXWu7qB3t7nKb_HWgAXWrQ_u2JBezfT',
     ),
   );
 
