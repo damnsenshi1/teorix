@@ -139,5 +139,144 @@
   "sources": [
    "Highway Code rules 91, 93, 94, 115, 262"
   ]
+ },
+ {
+  "id": "gb_att_01",
+  "category": "Attitude",
+  "module": "Consideration",
+  "order": 4,
+  "title": "Courtesy, horn and headlight signals",
+  "minutes": 8,
+  "summary": "What the Highway Code says about patience, retaliation, the horn and flashing headlights, and why these are tested under Attitude.",
+  "sections": [
+   {
+    "heading": "Being considerate",
+    "body": "Rule 147 asks you to be considerate to other road users: be patient, try to be understanding when others make mistakes, and do not retaliate or show aggression. Rule 144 makes driving dangerously, carelessly or without reasonable consideration an offence. Rule 168 says that if another driver is overtaking you, you should maintain a steady course and speed and never obstruct them, and rule 169 asks slower vehicles to pull in safely to let long queues pass.",
+    "bullets": [
+     "Never throw anything from a vehicle (rule 147).",
+     "If someone cuts in, drop back rather than closing the gap (rule 168)."
+    ]
+   },
+   {
+    "heading": "Horn and headlight flashes",
+    "body": "The horn and headlight flash have one meaning: to let other road users know you are there (rules 110 and 112). They must never be used to show anger, to greet someone or to give priority. You must not use the horn while stationary on the road, or while moving in a built-up area between 11.30 pm and 7.00 am, unless another road user poses a danger. Do not assume that someone flashing their headlights is inviting you to proceed (rule 111).",
+    "bullets": [
+     "The horn is a warning, not a rebuke.",
+     "A flash from another driver could mean something else entirely – make your own decision."
+    ]
+   }
+  ],
+  "key_points": [
+   "Horn banned in built-up areas between 11.30 pm and 7 am (unless danger).",
+   "Flash headlights only to let others know you are there (rule 110).",
+   "Don't assume a headlight flash means 'go' (rule 111).",
+   "When being overtaken, keep a steady course and speed (rule 168)."
+  ],
+  "exam_tips": [
+   "Questions about provoked or aggressive drivers expect you to stay calm and not react.",
+   "Watch for distractors that use the horn or headlights to 'tell off' other drivers."
+  ],
+  "tags": [
+   "attitude",
+   "courtesy",
+   "horn",
+   "headlights"
+  ],
+  "sources": [
+   "Highway Code rules 110, 111, 112, 144, 147, 168, 169"
+  ]
+ },
+ {
+  "id": "gb_att_02",
+  "category": "Attitude",
+  "module": "Following distance",
+  "order": 5,
+  "title": "Keeping a safe gap and avoiding tailgating",
+  "minutes": 8,
+  "summary": "The two-second rule, how it changes in wet and icy conditions, and why tailgating is one of the clearest signs of a poor attitude.",
+  "sections": [
+   {
+    "heading": "The two-second rule",
+    "body": "Rule 126 tells you to drive at a speed that lets you stop well within the distance you can see to be clear, and to leave enough space between you and the vehicle in front. On roads carrying fast traffic and in tunnels where visibility is reduced, the gap should be at least two seconds. Pick a fixed point such as a lamp post; when the vehicle ahead passes it, say 'Only a fool breaks the two-second rule'. If you reach the point before finishing, you are too close.",
+    "bullets": [
+     "At least 2 seconds on high-speed roads and in tunnels.",
+     "At least double that in wet weather.",
+     "Up to ten times greater on icy roads."
+    ]
+   },
+   {
+    "heading": "Why tailgating is dangerous",
+    "body": "Driving too close to the vehicle ahead leaves you no time to react if it brakes, and it intimidates the driver in front. Rule 126 says the gap should be at least doubled on wet roads and increased still more on icy roads. If someone is tailgating you, do not speed up or brake suddenly: ease off gradually to increase the gap in front of you, so that if you do need to stop you can do so gently.",
+    "bullets": [
+     "Large vehicles should leave a four-second gap in tunnels (rule 126).",
+     "If you have to stop in a tunnel, leave at least 5 metres to the vehicle ahead."
+    ]
+   }
+  ],
+  "key_points": [
+   "Two-second gap minimum on fast roads and in tunnels.",
+   "Wet roads: at least four seconds (double).",
+   "Icy roads: gap up to ten times greater.",
+   "Stopped in a tunnel: at least 5 metres gap."
+  ],
+  "exam_tips": [
+   "Expect a question asking what to do when someone tailgates you – increase the gap ahead.",
+   "Know the doubling for wet roads and the ten times figure for ice."
+  ],
+  "tags": [
+   "attitude",
+   "following distance",
+   "two-second rule",
+   "tailgating"
+  ],
+  "sources": [
+   "Highway Code rules 126, 227, 230"
+  ]
+ },
+ {
+  "id": "gb_att_03",
+  "category": "Attitude",
+  "module": "Priority and patience",
+  "order": 6,
+  "title": "Giving way to emergency vehicles, buses and pedestrians",
+  "minutes": 8,
+  "summary": "How to react calmly to emergency vehicles, buses pulling out and pedestrians at crossings without putting anyone at risk.",
+  "sections": [
+   {
+    "heading": "Emergency and incident vehicles",
+    "body": "Ambulances, fire engines, police, doctors and other emergency vehicles may use flashing blue, red or green lights, sirens or flashing headlights (rule 219). Look and listen for them, and consider where they are heading. Help them pass by pulling to the side if it is safe, but avoid stopping on a bend, a narrow section of road or the brow of a hill, and do not brake harshly on approach to a junction or roundabout. Never break the law – for example by entering a bus lane or crossing a red light – to make way, unless directed by the police.",
+    "bullets": [
+     "Traffic officer and incident support vehicles use flashing amber lights.",
+     "Don't endanger yourself, others or the emergency vehicle when moving aside."
+    ]
+   },
+   {
+    "heading": "Buses and pedestrians",
+    "body": "You should give priority to buses and coaches signalling to pull away from stops, if you can do so safely (rule 223). At crossings be patient: give pedestrians plenty of time, and do not harass them by revving your engine or edging forward (rule 194). At zebra crossings you must give way once someone has moved onto the crossing, and you should not wave people across, because another vehicle may be approaching (rule 195).",
+    "bullets": [
+     "Don't use your horn or wave to invite pedestrians to cross.",
+     "Buses may pull out sharply – be ready to slow down."
+    ]
+   }
+  ],
+  "key_points": [
+   "Emergency vehicles: blue, red or green lights, sirens or flashing headlights.",
+   "Don't stop on a bend, a narrow road or a hill brow to let them pass.",
+   "Give priority to buses signalling to pull out, if safe (rule 223).",
+   "Don't wave pedestrians across a zebra (rule 195)."
+  ],
+  "exam_tips": [
+   "Answers that involve breaking another rule (red light, bus lane) to let an emergency vehicle through are wrong.",
+   "'Patience' answers – waiting, not revving, not hurrying pedestrians – are usually right in this category."
+  ],
+  "tags": [
+   "attitude",
+   "emergency vehicles",
+   "buses",
+   "pedestrians"
+  ],
+  "sources": [
+   "Highway Code rules 194, 195, 219, 223"
+  ]
  }
 ]
