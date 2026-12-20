@@ -179,7 +179,7 @@
    "text": "What is the only purpose of flashing your headlights according to the Highway Code?",
    "options": [
     "To let other road users know you are there",
-    "To tell another driver they may pull out",
+    "To tell another driver that they may pull out in front of you",
     "To thank a driver who has let you through",
     "To show annoyance at a dangerous driver"
    ],
@@ -460,7 +460,7 @@
     "Brake sharply to make them back off",
     "Gradually increase the gap to the vehicle in front",
     "Speed up to get away from them",
-    "Pull onto the verge to let them past"
+    "Pull onto the verge straight away to let them get past you"
    ],
    "correct_index": 1,
    "explanation": "With extra space ahead you can slow gradually, giving the tailgater more time to react.",
@@ -644,7 +644,7 @@
    "text": "Which flashing light colours can emergency vehicles use in the UK?",
    "options": [
     "Blue, red or green",
-    "Blue only",
+    "Blue lights only",
     "Amber or blue",
     "Red or amber"
    ],
@@ -800,7 +800,7 @@
    "options": [
     "Edge forward to show you want to go",
     "Rev the engine so they hurry up",
-    "Drive around them carefully",
+    "Drive slowly around them, leaving plenty of room on the crossing",
     "Wait patiently until they have crossed"
    ],
    "correct_index": 3,

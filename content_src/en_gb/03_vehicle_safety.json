@@ -151,7 +151,7 @@
    "options": [
     "1 mm",
     "1.6 mm",
-    "2 mm",
+    "2.0 mm",
     "3 mm"
    ],
    "correct_index": 1,
@@ -181,7 +181,7 @@
    "text": "Across which part of a car tyre must the minimum legal tread depth be present?",
    "options": [
     "The central three-quarters of the tread, all the way round",
-    "The outer edges only",
+    "The outer edges of the tread only, on both sides of the tyre",
     "Any single point on the tyre",
     "Half of the tread width"
    ],
@@ -306,7 +306,7 @@
    "options": [
     "It makes the brake lights flicker",
     "It can lead to brake failure and a crash",
-    "It only affects the parking brake",
+    "It only affects the parking brake, not the footbrake",
     "It causes the engine to overheat"
    ],
    "correct_index": 1,
@@ -585,7 +585,7 @@
    "options": [
     "The door on the kerb side",
     "The door nearest the traffic",
-    "Any door, if an adult is present",
+    "Any door, as long as an adult is present",
     "The boot of an estate car"
    ],
    "correct_index": 0,
@@ -750,7 +750,7 @@
     "Correct: annex 6 warns against overfilling, and spilt diesel creates a slippery hazard.",
     "A full tank is not harmful to the engine.",
     "Overfilling does not affect gauge accuracy in a meaningful way.",
-    "There is no such fine."
+    "There is no such fine; the concern is fuel spilling onto the road."
    ],
    "tip": "Stop at the click.",
    "source": "Highway Code annex 6",
@@ -831,7 +831,7 @@
    "category": "Safety and your vehicle",
    "text": "What does rule 97 say about your clothing and footwear when driving?",
    "options": [
-    "Driving barefoot is always illegal",
+    "Driving barefoot or in sandals is always illegal in the UK",
     "You must wear high-visibility clothing in the car",
     "They must not prevent you using the controls properly",
     "Only motorcyclists have clothing rules"
@@ -862,7 +862,7 @@
    "category": "Safety and your vehicle",
    "text": "Who sets the maximum weight you may tow?",
    "options": [
-    "Only the trailer manufacturer",
+    "Only the trailer manufacturer, using the plate on the trailer",
     "The police at the start of each journey",
     "Your licence and the vehicle manufacturer",
     "The insurer only"

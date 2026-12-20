@@ -398,7 +398,7 @@
    "text": "You are stopped at red traffic lights and your phone rings. What does the law say?",
    "options": [
     "You may answer it because the car is not moving",
-    "You may answer it if the handbrake is on",
+    "You may answer it if the handbrake is firmly on and the gear is in neutral",
     "You must not pick it up while you are driving, even at the lights",
     "You may answer it if you keep the call under a minute"
    ],
@@ -462,7 +462,7 @@
     "You get a warning letter because you are a new driver",
     "Your licence is revoked and you must retake both tests",
     "You must attend a speed awareness course",
-    "You get 3 points and keep your licence"
+    "You receive 3 penalty points but keep your full licence as normal"
    ],
    "correct_index": 1,
    "explanation": "The phone offence carries 6 points, the exact threshold that revokes a licence within 2 years of passing.",
@@ -492,7 +492,7 @@
    "options": [
     "To tell someone you are running late",
     "When the road is clear and traffic is light",
-    "When you are driving below 20 mph",
+    "When you are driving below 20 mph in slow, queuing traffic in town",
     "To call 999 in an emergency when it is unsafe to stop"
    ],
    "correct_index": 3,
@@ -833,7 +833,7 @@
    "options": [
     "Switch to main beam to warn the other driver",
     "Slow down and stop if necessary",
-    "Close one eye until the vehicle has passed",
+    "Close one eye until the vehicle has passed so that one eye keeps its night vision",
     "Steer towards the kerb and accelerate"
    ],
    "correct_index": 1,

@@ -254,7 +254,7 @@
   "text": "You are stopped at red traffic lights and your phone rings. What does the law say?",
   "options": [
    "You may answer it because the car is not moving",
-   "You may answer it if the handbrake is on",
+   "You may answer it if the handbrake is firmly on and the gear is in neutral",
    "You must not pick it up while you are driving, even at the lights",
    "You may answer it if you keep the call under a minute"
   ],
@@ -318,7 +318,7 @@
    "You get a warning letter because you are a new driver",
    "Your licence is revoked and you must retake both tests",
    "You must attend a speed awareness course",
-   "You get 3 points and keep your licence"
+   "You receive 3 penalty points but keep your full licence as normal"
   ],
   "correct_index": 1,
   "explanation": "The phone offence carries 6 points, the exact threshold that revokes a licence within 2 years of passing.",
@@ -348,7 +348,7 @@
   "options": [
    "To tell someone you are running late",
    "When the road is clear and traffic is light",
-   "When you are driving below 20 mph",
+   "When you are driving below 20 mph in slow, queuing traffic in town",
    "To call 999 in an emergency when it is unsafe to stop"
   ],
   "correct_index": 3,
@@ -689,7 +689,7 @@
   "options": [
    "Switch to main beam to warn the other driver",
    "Slow down and stop if necessary",
-   "Close one eye until the vehicle has passed",
+   "Close one eye until the vehicle has passed so that one eye keeps its night vision",
    "Steer towards the kerb and accelerate"
   ],
   "correct_index": 1,
@@ -812,7 +812,7 @@
   "text": "What is the only purpose of flashing your headlights according to the Highway Code?",
   "options": [
    "To let other road users know you are there",
-   "To tell another driver they may pull out",
+   "To tell another driver that they may pull out in front of you",
    "To thank a driver who has let you through",
    "To show annoyance at a dangerous driver"
   ],
@@ -1093,7 +1093,7 @@
    "Brake sharply to make them back off",
    "Gradually increase the gap to the vehicle in front",
    "Speed up to get away from them",
-   "Pull onto the verge to let them past"
+   "Pull onto the verge straight away to let them get past you"
   ],
   "correct_index": 1,
   "explanation": "With extra space ahead you can slow gradually, giving the tailgater more time to react.",
@@ -1277,7 +1277,7 @@
   "text": "Which flashing light colours can emergency vehicles use in the UK?",
   "options": [
    "Blue, red or green",
-   "Blue only",
+   "Blue lights only",
    "Amber or blue",
    "Red or amber"
   ],
@@ -1433,7 +1433,7 @@
   "options": [
    "Edge forward to show you want to go",
    "Rev the engine so they hurry up",
-   "Drive around them carefully",
+   "Drive slowly around them, leaving plenty of room on the crossing",
    "Wait patiently until they have crossed"
   ],
   "correct_index": 3,
@@ -1526,7 +1526,7 @@
   "options": [
    "1 mm",
    "1.6 mm",
-   "2 mm",
+   "2.0 mm",
    "3 mm"
   ],
   "correct_index": 1,
@@ -1556,7 +1556,7 @@
   "text": "Across which part of a car tyre must the minimum legal tread depth be present?",
   "options": [
    "The central three-quarters of the tread, all the way round",
-   "The outer edges only",
+   "The outer edges of the tread only, on both sides of the tyre",
    "Any single point on the tyre",
    "Half of the tread width"
   ],
@@ -1681,7 +1681,7 @@
   "options": [
    "It makes the brake lights flicker",
    "It can lead to brake failure and a crash",
-   "It only affects the parking brake",
+   "It only affects the parking brake, not the footbrake",
    "It causes the engine to overheat"
   ],
   "correct_index": 1,
@@ -1960,7 +1960,7 @@
   "options": [
    "The door on the kerb side",
    "The door nearest the traffic",
-   "Any door, if an adult is present",
+   "Any door, as long as an adult is present",
    "The boot of an estate car"
   ],
   "correct_index": 0,
@@ -2125,7 +2125,7 @@
    "Correct: annex 6 warns against overfilling, and spilt diesel creates a slippery hazard.",
    "A full tank is not harmful to the engine.",
    "Overfilling does not affect gauge accuracy in a meaningful way.",
-   "There is no such fine."
+   "There is no such fine; the concern is fuel spilling onto the road."
   ],
   "tip": "Stop at the click.",
   "source": "Highway Code annex 6",
@@ -2206,7 +2206,7 @@
   "category": "Safety and your vehicle",
   "text": "What does rule 97 say about your clothing and footwear when driving?",
   "options": [
-   "Driving barefoot is always illegal",
+   "Driving barefoot or in sandals is always illegal in the UK",
    "You must wear high-visibility clothing in the car",
    "They must not prevent you using the controls properly",
    "Only motorcyclists have clothing rules"
@@ -2237,7 +2237,7 @@
   "category": "Safety and your vehicle",
   "text": "Who sets the maximum weight you may tow?",
   "options": [
-   "Only the trailer manufacturer",
+   "Only the trailer manufacturer, using the plate on the trailer",
    "The police at the start of each journey",
    "Your licence and the vehicle manufacturer",
    "The insurer only"
