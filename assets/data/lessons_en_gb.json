@@ -419,5 +419,147 @@
    "Highway Code rules 98, 123",
    "Highway Code annex 6 – Vehicle maintenance, safety and security"
   ]
+ },
+ {
+  "id": "gb_marg_01",
+  "category": "Safety margins",
+  "module": "Stopping distances",
+  "order": 10,
+  "title": "Typical stopping distances",
+  "minutes": 10,
+  "summary": "The Highway Code table of typical stopping distances, how thinking and braking distance combine, and how speed changes them.",
+  "sections": [
+   {
+    "heading": "Thinking plus braking distance",
+    "body": "The overall stopping distance is the thinking distance (how far you travel before you react and press the brake) plus the braking distance (how far the car travels once the brakes are on). The Highway Code table in rule 126 gives typical figures for a car with good brakes and tyres on a dry road. Thinking distance rises in proportion to speed – roughly 3 metres for every 10 mph – but braking distance rises much faster, because doubling the speed roughly quadruples the braking distance.",
+    "bullets": [
+     "20 mph: 6 m + 6 m = 12 m (three car lengths).",
+     "30 mph: 9 m + 14 m = 23 m (six car lengths).",
+     "40 mph: 12 m + 24 m = 36 m (nine car lengths)."
+    ]
+   },
+   {
+    "heading": "The higher speeds",
+    "body": "At higher speeds the braking part dominates. These distances are typical figures only: they will be longer if the road is wet or icy, if your tyres or brakes are worn, if you are tired or distracted, or if the vehicle is heavily loaded. Rule 126 says you should drive at a speed that will allow you to stop well within the distance you can see to be clear.",
+    "bullets": [
+     "50 mph: 15 m + 38 m = 53 m (thirteen car lengths).",
+     "60 mph: 18 m + 55 m = 73 m (eighteen car lengths).",
+     "70 mph: 21 m + 75 m = 96 m (twenty-four car lengths)."
+    ]
+   }
+  ],
+  "key_points": [
+   "30 mph = 23 m; 50 mph = 53 m; 70 mph = 96 m.",
+   "Thinking distance = about 3 m per 10 mph.",
+   "Stopping distance = thinking + braking distance.",
+   "Always be able to stop within the distance you can see to be clear."
+  ],
+  "exam_tips": [
+   "Learn the 'overall' figures; the test often asks for the total at 30, 50, 60 or 70 mph.",
+   "Watch for distractors that give only the braking or only the thinking part."
+  ],
+  "tags": [
+   "safety margins",
+   "stopping distances",
+   "speed"
+  ],
+  "sources": [
+   "Highway Code rule 126 (typical stopping distances table)"
+  ]
+ },
+ {
+  "id": "gb_marg_02",
+  "category": "Safety margins",
+  "module": "Weather",
+  "order": 11,
+  "title": "Rain, ice, snow, fog and wind",
+  "minutes": 10,
+  "summary": "How bad weather changes stopping distances and the safety margins you need, with the Highway Code figures for wet and icy roads.",
+  "sections": [
+   {
+    "heading": "Wet, icy and snowy roads",
+    "body": "In wet weather, stopping distances will be at least double those required for stopping on dry roads (rule 227). If the steering becomes unresponsive, it probably means that water is preventing the tyres from gripping the road: ease off the accelerator and slow down gradually. In icy and snowy weather, stopping distances can be ten times greater than on dry roads (rule 230). Rule 231 says drive at a slow speed in as high a gear as possible, accelerate and brake very gently, and drive particularly slowly on bends.",
+    "bullets": [
+     "Clear all snow and ice from windows, lights and the roof before setting off (rule 229).",
+     "Do not overtake snowploughs unless the lane you will be using has been cleared (rule 230)."
+    ]
+   },
+   {
+    "heading": "Fog and wind",
+    "body": "Before entering fog check your mirrors and slow down. Use headlights when visibility is seriously reduced, generally when you cannot see for more than 100 metres (rule 226). You may also use front or rear fog lights, but you must switch them off when visibility improves (rule 236). In fog, brake early so your brake lights warn drivers behind (rule 235). In windy weather, high-sided vehicles are most affected, but strong gusts can also blow cyclists, motorcyclists, horse riders and cars off course, especially on open roads and when passing bridges or gaps in hedges (rule 232).",
+    "bullets": [
+     "Fog can be patchy; do not speed up just because it seems to clear (rule 234).",
+     "Give cyclists and motorcyclists extra room in strong wind."
+    ]
+   }
+  ],
+  "key_points": [
+   "Wet roads: stopping distances at least double.",
+   "Ice and snow: up to ten times greater.",
+   "Seriously reduced visibility: generally under 100 metres.",
+   "Unresponsive steering in rain: ease off the accelerator."
+  ],
+  "exam_tips": [
+   "Expect 'double' for wet and 'ten times' for ice – and don't mix them up.",
+   "Fog-light questions: on when visibility is seriously reduced, off as soon as it improves."
+  ],
+  "tags": [
+   "safety margins",
+   "weather",
+   "ice",
+   "fog",
+   "wind"
+  ],
+  "sources": [
+   "Highway Code rules 226, 227, 229, 230, 231, 232, 234, 235, 236"
+  ]
+ },
+ {
+  "id": "gb_marg_03",
+  "category": "Safety margins",
+  "module": "Braking and skids",
+  "order": 12,
+  "title": "Braking, ABS and skid control",
+  "minutes": 9,
+  "summary": "How to brake safely, what to do in an emergency stop or a skid, what ABS does and does not do, and why coasting is dangerous.",
+  "sections": [
+   {
+    "heading": "Braking",
+    "body": "The safest way to brake is early and lightly (rule 117); brake more firmly as you begin to stop, then ease the pressure just before the vehicle comes to rest to avoid a jerky stop. In an emergency, brake immediately, but try to avoid braking so harshly that you lock your wheels, because locked wheels can lead to loss of control (rule 118). With ABS, follow the vehicle handbook: in an emergency, apply the footbrake firmly and do not release the pressure until the vehicle has slowed to the desired speed (rule 120). ABS helps you keep steering control, but it does not necessarily shorten the stopping distance.",
+    "bullets": [
+     "Early and light braking gives drivers behind time to react.",
+     "ABS does not replace a safe following gap."
+    ]
+   },
+   {
+    "heading": "Skids, water and coasting",
+    "body": "Skidding is usually caused by the driver braking, accelerating or steering too harshly, or driving too fast for the conditions (rule 119). If you skid, ease off the brake or accelerator and try to steer smoothly in the direction of the skid – if the rear slides to the right, steer to the right. After driving through deep water, test your brakes at the first safe opportunity by pushing gently on the pedal (rule 121). Coasting – travelling in neutral or with the clutch pressed down – reduces driver control: engine braking is lost, the vehicle speeds up downhill and steering response is reduced (rule 122).",
+    "bullets": [
+     "Steer into the skid, release the cause.",
+     "Wet brakes: apply light pressure while driving slowly to dry them."
+    ]
+   }
+  ],
+  "key_points": [
+   "Brake early and lightly (rule 117).",
+   "Emergency: brake hard but avoid locking the wheels (rule 118).",
+   "ABS: keep firm pressure on the brake (rule 120).",
+   "Skid: release the cause and steer in the direction of the skid (rule 119).",
+   "Coasting reduces control (rule 122)."
+  ],
+  "exam_tips": [
+   "'Rear wheels skid to the left – which way do you steer?' Left.",
+   "ABS questions: it helps steering control, it does not guarantee shorter stops."
+  ],
+  "tags": [
+   "safety margins",
+   "braking",
+   "ABS",
+   "skidding",
+   "coasting"
+  ],
+  "sources": [
+   "Highway Code rules 117, 118, 119, 120, 121, 122"
+  ]
  }
 ]
