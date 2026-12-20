@@ -1,0 +1,891 @@
+{
+ "lessons": [
+  {
+   "id": "gb_veh_01",
+   "category": "Safety and your vehicle",
+   "module": "Vehicle checks",
+   "order": 0,
+   "title": "Tyres, fluids and warning lights",
+   "minutes": 9,
+   "summary": "The legal tyre tread depth, how often to check tyres and fluids, and what to do when a warning light comes on.",
+   "sections": [
+    {
+     "heading": "Tyres",
+     "body": "Cars, light vans and light trailers must have a tread depth of at least 1.6 mm across the central three-quarters of the breadth of the tread and around the entire circumference (Highway Code annex 6). Tyres must also be correctly inflated and free from cuts and defects. Check pressures weekly and before long journeys, when the tyres are cold, using the figures in your vehicle handbook. Under- or over-inflated tyres affect braking and steering.",
+     "bullets": [
+      "Minimum legal tread for cars: 1.6 mm over the central three-quarters.",
+      "Check pressures when tyres are cold.",
+      "Look for cuts, bulges and objects stuck in the tread."
+     ]
+    },
+    {
+     "heading": "Fluids, lights and warning signs",
+     "body": "Annex 6 advises checking fluid levels at least weekly, including brake fluid – low brake fluid may result in brake failure and a crash. Lights, indicators, reflectors and number plates must be kept clean and clear, and lights must be properly adjusted so that they do not dazzle others. Do not ignore warning lights: if one stays on after starting or comes on while driving, stop and investigate, because it could indicate a dangerous fault developing.",
+     "bullets": [
+      "Brake fluid, oil, coolant and screen wash should be checked regularly.",
+      "Exhaust emissions must not exceed prescribed levels."
+     ]
+    }
+   ],
+   "key_points": [
+    "Car tyre tread: at least 1.6 mm over central three-quarters, all the way round.",
+    "Check tyre pressures weekly, when cold.",
+    "Check fluid levels at least weekly.",
+    "Never ignore a warning light – stop and investigate."
+   ],
+   "exam_tips": [
+    "The tread question nearly always offers 1 mm, 1.6 mm, 2 mm and 2.5 mm – remember 1.6.",
+    "'Central three-quarters' is the area, not the whole width."
+   ],
+   "tags": [
+    "vehicle safety",
+    "tyres",
+    "maintenance",
+    "warning lights"
+   ],
+   "sources": [
+    "Highway Code annex 6 – Vehicle maintenance, safety and security"
+   ]
+  },
+  {
+   "id": "gb_veh_02",
+   "category": "Safety and your vehicle",
+   "module": "Restraints",
+   "order": 0,
+   "title": "Seat belts, child seats and head restraints",
+   "minutes": 9,
+   "summary": "Who is legally responsible for seat belts, the child seat rules (12 years or 135 cm) and how to set up head restraints and airbag-protected seats.",
+   "sections": [
+    {
+     "heading": "Seat belts and the driver's responsibility",
+     "body": "You must wear a seat belt in cars, vans and other goods vehicles if one is fitted (rule 99). Adults are responsible for wearing their own belts, but the driver must make sure that children under 14 wear a seat belt or sit in an approved child restraint (rule 100). The fine for not wearing a belt, or for carrying a child under 14 who is not properly restrained, can be up to £500. There are only a few exemptions, such as a valid medical certificate.",
+     "bullets": [
+      "Driver responsible for children under 14.",
+      "Passengers aged 14 and over are responsible for themselves."
+     ]
+    },
+    {
+     "heading": "Child restraints and head restraints",
+     "body": "Children must use the correct child car seat until they are 12 years old or 135 cm tall, whichever comes first (GOV.UK). A rear-facing baby seat must never be fitted into a seat protected by an active frontal airbag (rule 101). Before setting off, adjust your seat and head restraint properly (rule 97): the head restraint should be set so it gives protection to the head and neck in a collision, which is why it must not simply be left in its lowest position.",
+     "bullets": [
+      "Children should enter and leave by the kerbside door (rule 102).",
+      "Use child locks where fitted (rule 102)."
+     ]
+    }
+   ],
+   "key_points": [
+    "Driver responsible for under-14s being restrained.",
+    "Child seat until 12 years or 135 cm (whichever first).",
+    "Never put a rear-facing baby seat in front of an active airbag.",
+    "Fine up to £500 for not wearing a seat belt."
+   ],
+   "exam_tips": [
+    "The 'who is responsible' question: passenger aged 14 or over = the passenger.",
+    "135 cm is about 4 feet 5 inches."
+   ],
+   "tags": [
+    "vehicle safety",
+    "seat belts",
+    "child seats",
+    "airbags"
+   ],
+   "sources": [
+    "Highway Code rules 97, 99, 100, 101, 102",
+    "GOV.UK – Seat belts: the law"
+   ]
+  },
+  {
+   "id": "gb_veh_03",
+   "category": "Safety and your vehicle",
+   "module": "Security, loading and the environment",
+   "order": 0,
+   "title": "Security, loads, fuel and the environment",
+   "minutes": 8,
+   "summary": "How to secure your vehicle, load and tow safely, handle fuel safely and reduce pollution, as required by the Highway Code.",
+   "sections": [
+    {
+     "heading": "Security and fuel",
+     "body": "When you leave the vehicle, remove the ignition key, engage the steering lock and lock the car, even if you only leave it for a few minutes (annex 6). Do not leave valuables on show. Never smoke or use a mobile phone on the forecourt of a petrol station, as these are major fire risks. Do not overfill the tank and check that the fuel cap is secure and its seal intact, so that fuel cannot spill onto the road. Do not leave a parked vehicle unattended with the engine running (rule 123).",
+     "bullets": [
+      "Lock the car even for a short stop.",
+      "A loose or missing fuel cap can let fuel spill onto the road."
+     ]
+    },
+    {
+     "heading": "Loading, towing and the environment",
+     "body": "You must not overload your vehicle or tow more than your licence or the manufacturer allows (rule 98). Secure any load so that it cannot fall or move, and fit towing mirrors if a trailer or load blocks your view. Trailers must have a secondary coupling such as a safety chain. To reduce pollution, rule 123 says you must not leave the engine running unnecessarily while stationary on a public road: if you expect to be stationary for more than a couple of minutes, apply the parking brake and switch off.",
+     "bullets": [
+      "Plan journeys and avoid unnecessary engine idling to cut pollution.",
+      "Exhaust emissions must not exceed prescribed levels (annex 6)."
+     ]
+    }
+   ],
+   "key_points": [
+    "Remove key, engage steering lock, lock the car.",
+    "Don't smoke or use a phone on a petrol forecourt.",
+    "Switch off if stationary for more than a couple of minutes (rule 123).",
+    "Don't overload; secure loads; trailers need a secondary coupling (rule 98)."
+   ],
+   "exam_tips": [
+    "Look for the answer that combines key out, steering lock on and doors locked.",
+    "Environmental questions reward switching off when stationary rather than idling."
+   ],
+   "tags": [
+    "vehicle safety",
+    "security",
+    "loading",
+    "environment"
+   ],
+   "sources": [
+    "Highway Code rules 98, 123",
+    "Highway Code annex 6 – Vehicle maintenance, safety and security"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "gb_veh_01_q01",
+   "lesson_id": "gb_veh_01",
+   "category": "Safety and your vehicle",
+   "text": "What is the minimum legal tread depth for car tyres?",
+   "options": [
+    "1 mm",
+    "1.6 mm",
+    "2 mm",
+    "3 mm"
+   ],
+   "correct_index": 1,
+   "explanation": "The legal minimum for car tyres is 1.6 mm.",
+   "rule": "Cars must have a tread depth of at least 1.6 mm across the central three-quarters of the tread and around the entire circumference.",
+   "option_notes": [
+    "1 mm is the figure for some motorcycles and large vehicles, not cars.",
+    "Correct: annex 6 states at least 1.6 mm for cars.",
+    "2 mm is a common recommendation for replacing tyres, but not the legal minimum.",
+    "3 mm is a safety margin some experts suggest, not the law."
+   ],
+   "tip": "One point six – the legal limit.",
+   "source": "Highway Code annex 6",
+   "difficulty": "easy",
+   "tags": [
+    "vehicle safety",
+    "tyres",
+    "maintenance",
+    "warning lights"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_01_q02",
+   "lesson_id": "gb_veh_01",
+   "category": "Safety and your vehicle",
+   "text": "Across which part of a car tyre must the minimum legal tread depth be present?",
+   "options": [
+    "The central three-quarters of the tread, all the way round",
+    "The outer edges only",
+    "Any single point on the tyre",
+    "Half of the tread width"
+   ],
+   "correct_index": 0,
+   "explanation": "The 1.6 mm requirement applies across the central three-quarters and right round the tyre.",
+   "rule": "Tread of at least 1.6 mm across the central three-quarters of the breadth of the tread and around the entire circumference.",
+   "option_notes": [
+    "Correct: annex 6 specifies the central three-quarters of the breadth around the whole circumference.",
+    "The rule concerns the central band, not the shoulders of the tyre.",
+    "The depth must be met across the band and around the entire circumference.",
+    "The requirement is three-quarters, not half."
+   ],
+   "tip": "Middle three-quarters, all round.",
+   "source": "Highway Code annex 6",
+   "difficulty": "medium",
+   "tags": [
+    "vehicle safety",
+    "tyres",
+    "maintenance",
+    "warning lights"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_01_q03",
+   "lesson_id": "gb_veh_01",
+   "category": "Safety and your vehicle",
+   "text": "When is the best time to check your tyre pressures?",
+   "options": [
+    "When the tyres are cold",
+    "Straight after a long motorway drive",
+    "Only during the annual MOT",
+    "When the tyres look flat"
+   ],
+   "correct_index": 0,
+   "explanation": "Heat raises the pressure, so measure cold tyres for an accurate reading.",
+   "rule": "Check tyre pressures weekly, before a journey, when tyres are cold.",
+   "option_notes": [
+    "Correct: annex 6 says check pressures when tyres are cold.",
+    "Warm tyres give a falsely high reading.",
+    "Pressures should be checked weekly, not once a year.",
+    "By the time a tyre looks flat, the pressure is already dangerously low."
+   ],
+   "tip": "Cold tyres, true reading.",
+   "source": "Highway Code annex 6",
+   "difficulty": "easy",
+   "tags": [
+    "vehicle safety",
+    "tyres",
+    "maintenance",
+    "warning lights"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_01_q04",
+   "lesson_id": "gb_veh_01",
+   "category": "Safety and your vehicle",
+   "text": "How can incorrect tyre pressures affect your car?",
+   "options": [
+    "They only affect fuel economy",
+    "They have no effect if the tread is legal",
+    "They can affect braking and steering",
+    "They only matter on motorways"
+   ],
+   "correct_index": 2,
+   "explanation": "Wrong pressures reduce grip and change how the car brakes and steers.",
+   "rule": "Under-inflated or over-inflated tyres can affect braking and steering.",
+   "option_notes": [
+    "Fuel economy is affected, but safety is affected too.",
+    "Tread depth and pressure are separate; both matter.",
+    "Correct: annex 6 says under- or over-inflated tyres adversely affect braking and steering.",
+    "Pressures affect handling on every road."
+   ],
+   "tip": "Pressure = control.",
+   "source": "Highway Code annex 6",
+   "difficulty": "medium",
+   "tags": [
+    "vehicle safety",
+    "tyres",
+    "maintenance",
+    "warning lights"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_01_q05",
+   "lesson_id": "gb_veh_01",
+   "category": "Safety and your vehicle",
+   "text": "A warning light comes on and stays on while you are driving. What should you do?",
+   "options": [
+    "Ignore it until your next service",
+    "Switch the engine off and on again while moving",
+    "Stop safely and investigate the cause",
+    "Drive faster to reach a garage sooner"
+   ],
+   "correct_index": 2,
+   "explanation": "A warning light may indicate a serious fault, so stop safely and find out what it means.",
+   "rule": "Do not ignore warning signs; if a light stays on or comes on while driving, stop and investigate.",
+   "option_notes": [
+    "Annex 6 says do not ignore warning signs; the fault could be dangerous.",
+    "Turning off the engine while moving can affect steering and braking assistance.",
+    "Correct: annex 6 says if a warning light comes on, stop and investigate.",
+    "Driving harder could make the fault worse."
+   ],
+   "tip": "Light on? Pull over and look it up.",
+   "source": "Highway Code annex 6",
+   "difficulty": "medium",
+   "tags": [
+    "vehicle safety",
+    "tyres",
+    "maintenance",
+    "warning lights"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_01_q06",
+   "lesson_id": "gb_veh_01",
+   "category": "Safety and your vehicle",
+   "text": "Why is a low brake fluid level dangerous?",
+   "options": [
+    "It makes the brake lights flicker",
+    "It can lead to brake failure and a crash",
+    "It only affects the parking brake",
+    "It causes the engine to overheat"
+   ],
+   "correct_index": 1,
+   "explanation": "The hydraulic braking system relies on brake fluid; too little can cause the brakes to fail.",
+   "rule": "Check fluid levels at least weekly; low brake fluid may result in brake failure and a crash.",
+   "option_notes": [
+    "Brake lights are electrical and not affected by fluid level.",
+    "Correct: annex 6 warns that low brake fluid may result in brake failure.",
+    "Most parking brakes are mechanical; the hydraulic footbrake is the risk.",
+    "Engine temperature depends on coolant, not brake fluid."
+   ],
+   "tip": "No fluid, no stop.",
+   "source": "Highway Code annex 6",
+   "difficulty": "medium",
+   "tags": [
+    "vehicle safety",
+    "tyres",
+    "maintenance",
+    "warning lights"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_01_q07",
+   "lesson_id": "gb_veh_01",
+   "category": "Safety and your vehicle",
+   "text": "How often does the Highway Code advise you to check your car's fluid levels?",
+   "options": [
+    "Only when a warning light comes on",
+    "At least weekly",
+    "Once a year at the MOT",
+    "Every six months at a service"
+   ],
+   "correct_index": 1,
+   "explanation": "Regular weekly checks of oil, coolant, brake fluid and screen wash catch problems early.",
+   "rule": "Check fluid levels, including brake fluid, at least weekly.",
+   "option_notes": [
+    "Waiting for a warning light means a problem may already exist.",
+    "Correct: annex 6 recommends checking fluid levels at least weekly.",
+    "The MOT is not a substitute for regular owner checks.",
+    "Fluid levels can drop well between services."
+   ],
+   "tip": "Weekly walk-round check.",
+   "source": "Highway Code annex 6",
+   "difficulty": "easy",
+   "tags": [
+    "vehicle safety",
+    "tyres",
+    "maintenance",
+    "warning lights"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_01_q08",
+   "lesson_id": "gb_veh_01",
+   "category": "Safety and your vehicle",
+   "text": "Your headlights are set too high after loading the boot heavily. Why does this matter?",
+   "options": [
+    "It increases fuel consumption",
+    "It is only a problem in daylight",
+    "They may dazzle other road users",
+    "It makes the indicators flash faster"
+   ],
+   "correct_index": 2,
+   "explanation": "Lights pointing too high dazzle oncoming drivers; use the beam adjuster or have them reset.",
+   "rule": "Headlights must be properly adjusted to prevent dazzling other road users.",
+   "option_notes": [
+    "Headlight aim does not affect fuel use.",
+    "Headlights matter mostly at night, when misaimed beams dazzle.",
+    "Correct: annex 6 says lights must be properly adjusted to prevent dazzling others.",
+    "Indicator speed is unaffected by headlight aim."
+   ],
+   "tip": "Heavy boot? Lower the beam.",
+   "source": "Highway Code annex 6",
+   "difficulty": "hard",
+   "tags": [
+    "vehicle safety",
+    "tyres",
+    "maintenance",
+    "warning lights"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_02_q01",
+   "lesson_id": "gb_veh_02",
+   "category": "Safety and your vehicle",
+   "text": "Who is legally responsible for making sure a 12-year-old passenger wears a seat belt?",
+   "options": [
+    "The driver",
+    "The child",
+    "The child's parent, even if not in the car",
+    "The vehicle owner"
+   ],
+   "correct_index": 0,
+   "explanation": "The driver must ensure that every child under 14 is properly restrained.",
+   "rule": "Drivers must ensure that children under 14 years old wear seat belts or sit in an approved child restraint.",
+   "option_notes": [
+    "Correct: rule 100 makes the driver responsible for children under 14.",
+    "Children under 14 are not legally responsible for their own restraint.",
+    "Responsibility lies with whoever is driving.",
+    "Ownership is irrelevant; the driver is responsible."
+   ],
+   "tip": "Under 14 = driver's job.",
+   "source": "Highway Code rule 100",
+   "difficulty": "easy",
+   "tags": [
+    "vehicle safety",
+    "seat belts",
+    "child seats",
+    "airbags"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_02_q02",
+   "lesson_id": "gb_veh_02",
+   "category": "Safety and your vehicle",
+   "text": "Your adult passenger, aged 30, refuses to wear a seat belt. Who is responsible for the offence?",
+   "options": [
+    "You, as the driver",
+    "The passenger",
+    "Both of you equally",
+    "Nobody, if the journey is short"
+   ],
+   "correct_index": 1,
+   "explanation": "Adults and young people aged 14 or over are legally responsible for their own seat belts.",
+   "rule": "Passengers aged 14 and over are responsible for wearing their own seat belt.",
+   "option_notes": [
+    "The driver is responsible only for children under 14.",
+    "Correct: passengers aged 14 and over are responsible for wearing their own belts.",
+    "The law places the responsibility on the adult passenger alone.",
+    "Short journeys are not an exemption."
+   ],
+   "tip": "14 and over: own responsibility.",
+   "source": "Highway Code rule 99; GOV.UK – Seat belts: the law",
+   "difficulty": "easy",
+   "tags": [
+    "vehicle safety",
+    "seat belts",
+    "child seats",
+    "airbags"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_02_q03",
+   "lesson_id": "gb_veh_02",
+   "category": "Safety and your vehicle",
+   "text": "Until when must a child normally use a child car seat?",
+   "options": [
+    "Until they are 10 years old",
+    "Until they are 150 cm tall",
+    "Until they are 12 years old or 135 cm tall, whichever comes first",
+    "Until they are 14 years old"
+   ],
+   "correct_index": 2,
+   "explanation": "The correct child seat is required until a child reaches 12 years or 135 cm in height, whichever comes first.",
+   "rule": "Children must use the right child car seat until they're 12 years old or 135 cm tall, whichever comes first.",
+   "option_notes": [
+    "10 is too young; the rule uses 12 years or 135 cm.",
+    "150 cm is not the threshold in UK law.",
+    "Correct: GOV.UK states 12 years or 135 cm.",
+    "14 is the age at which passengers become responsible for their own belt."
+   ],
+   "tip": "Twelve or 135.",
+   "source": "GOV.UK – Seat belts: the law; Highway Code rule 100",
+   "difficulty": "medium",
+   "tags": [
+    "vehicle safety",
+    "seat belts",
+    "child seats",
+    "airbags"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_02_q04",
+   "lesson_id": "gb_veh_02",
+   "category": "Safety and your vehicle",
+   "text": "Where must you never fit a rear-facing baby seat?",
+   "options": [
+    "In the rear seat behind the driver",
+    "In a seat protected by an active frontal airbag",
+    "In the middle rear seat",
+    "In any car with ISOFIX fittings"
+   ],
+   "correct_index": 1,
+   "explanation": "An inflating frontal airbag can cause serious injury to a baby in a rear-facing seat.",
+   "rule": "You must not fit a rear-facing baby seat into a seat protected by an active frontal airbag.",
+   "option_notes": [
+    "Rear seats are generally a safe place for a rear-facing seat.",
+    "Correct: rule 101 says never fit one where an active frontal airbag protects the seat.",
+    "A properly fitted seat in the middle rear position is allowed.",
+    "ISOFIX is a secure fitting system, not a restriction."
+   ],
+   "tip": "Airbag active? No rear-facing seat.",
+   "source": "Highway Code rule 101",
+   "difficulty": "medium",
+   "tags": [
+    "vehicle safety",
+    "seat belts",
+    "child seats",
+    "airbags"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_02_q05",
+   "lesson_id": "gb_veh_02",
+   "category": "Safety and your vehicle",
+   "text": "What is the maximum fine for not wearing a seat belt when you are required to?",
+   "options": [
+    "£100",
+    "£200",
+    "£500",
+    "£1,000"
+   ],
+   "correct_index": 2,
+   "explanation": "Not wearing a seat belt can result in a fine of up to £500.",
+   "rule": "You can be fined up to £500 if you do not wear a seat belt when you're required to.",
+   "option_notes": [
+    "£100 is the minimum speeding fine, not the seat belt maximum.",
+    "£200 is the mobile phone fixed penalty.",
+    "Correct: GOV.UK says you can be fined up to £500.",
+    "£1,000 is the maximum for driving without a valid MOT."
+   ],
+   "tip": "Belt off, up to £500.",
+   "source": "GOV.UK – Seat belts: the law",
+   "difficulty": "medium",
+   "tags": [
+    "vehicle safety",
+    "seat belts",
+    "child seats",
+    "airbags"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_02_q06",
+   "lesson_id": "gb_veh_02",
+   "category": "Safety and your vehicle",
+   "text": "Why should you adjust your head restraint before driving?",
+   "options": [
+    "To make the car more comfortable on long journeys",
+    "To stop you falling asleep",
+    "To meet MOT requirements only",
+    "To protect your head and neck in a collision"
+   ],
+   "correct_index": 3,
+   "explanation": "A correctly positioned head restraint reduces whiplash injuries in a collision.",
+   "rule": "Before setting off, adjust the seat, head restraint and mirrors properly.",
+   "option_notes": [
+    "Comfort is not its main purpose; it is a safety device.",
+    "A head restraint does not prevent tiredness.",
+    "The purpose is crash protection, not passing a test.",
+    "Correct: rule 97 says adjust head restraints, which protect against neck injury."
+   ],
+   "tip": "Restraint level with your head.",
+   "source": "Highway Code rule 97",
+   "difficulty": "hard",
+   "tags": [
+    "vehicle safety",
+    "seat belts",
+    "child seats",
+    "airbags"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_02_q07",
+   "lesson_id": "gb_veh_02",
+   "category": "Safety and your vehicle",
+   "text": "Which door should children use to get into and out of a car parked at the roadside?",
+   "options": [
+    "The door on the kerb side",
+    "The door nearest the traffic",
+    "Any door, if an adult is present",
+    "The boot of an estate car"
+   ],
+   "correct_index": 0,
+   "explanation": "Using the kerbside door keeps children away from moving traffic.",
+   "rule": "Children should get into the vehicle through the door nearest the kerb.",
+   "option_notes": [
+    "Correct: rule 102 says children should get into the vehicle through the door nearest the kerb.",
+    "This puts the child into the path of passing vehicles.",
+    "Rule 102 still advises the kerbside door.",
+    "Children should not sit or travel in the luggage area unless a special seat is fitted."
+   ],
+   "tip": "Kerb side for kids.",
+   "source": "Highway Code rule 102",
+   "difficulty": "medium",
+   "tags": [
+    "vehicle safety",
+    "seat belts",
+    "child seats",
+    "airbags"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_02_q08",
+   "lesson_id": "gb_veh_02",
+   "category": "Safety and your vehicle",
+   "text": "A child aged 13 who is 140 cm tall travels in your car. What must they use?",
+   "options": [
+    "A booster seat, because they are under 14",
+    "An adult seat belt, which you as driver must ensure they wear",
+    "No restraint is required in the rear",
+    "A rear-facing child seat"
+   ],
+   "correct_index": 1,
+   "explanation": "The child has outgrown the child seat rules but is under 14, so they must wear a belt and the driver is responsible.",
+   "rule": "Children aged 12 or 13, or younger but over 135 cm, must wear a seat belt; drivers are responsible for under-14s.",
+   "option_notes": [
+    "Children over 135 cm or aged 12 or more use an adult seat belt.",
+    "Correct: they are over 12 and 135 cm, so a belt is required, and you are responsible as they are under 14.",
+    "Seat belts must be worn in the rear if fitted.",
+    "Rear-facing seats are for babies, not teenagers."
+   ],
+   "tip": "Outgrew the seat? Belt on – still your responsibility.",
+   "source": "GOV.UK – Seat belts: the law; Highway Code rule 100",
+   "difficulty": "hard",
+   "tags": [
+    "vehicle safety",
+    "seat belts",
+    "child seats",
+    "airbags"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_03_q01",
+   "lesson_id": "gb_veh_03",
+   "category": "Safety and your vehicle",
+   "text": "You are leaving your car for just a few minutes to post a letter. What should you do?",
+   "options": [
+    "Leave the engine running so it is ready to go",
+    "Leave the key in so you can return quickly",
+    "Remove the key, engage the steering lock and lock it",
+    "Lock it but leave the windows open for air"
+   ],
+   "correct_index": 2,
+   "explanation": "Even a brief absence is enough for a thief, so secure the car fully.",
+   "rule": "When leaving your vehicle, remove the ignition key, engage the steering lock and lock the car, even for a few minutes.",
+   "option_notes": [
+    "Rule 123 says don't leave a parked vehicle unattended with the engine running.",
+    "An unlocked car with the key inside is easy to steal.",
+    "Correct: annex 6 says lock the car even if you only leave it for a few minutes.",
+    "Open windows make the car easy to enter."
+   ],
+   "tip": "Key out, lock on – every time.",
+   "source": "Highway Code annex 6",
+   "difficulty": "easy",
+   "tags": [
+    "vehicle safety",
+    "security",
+    "loading",
+    "environment"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_03_q02",
+   "lesson_id": "gb_veh_03",
+   "category": "Safety and your vehicle",
+   "text": "Why must you not use a mobile phone on a petrol station forecourt?",
+   "options": [
+    "It might interfere with the price display",
+    "It is a major fire risk",
+    "It is illegal to make calls on private land",
+    "It makes the fuel pump run more slowly"
+   ],
+   "correct_index": 1,
+   "explanation": "The Highway Code names phones and smoking on forecourts as major fire risks.",
+   "rule": "Never smoke, or use a mobile phone, on the forecourt of petrol stations as these are major fire risks.",
+   "option_notes": [
+    "The concern is fire risk, not interference with displays.",
+    "Correct: annex 6 says smoking or using a phone on the forecourt are major fire risks.",
+    "There is no such general law; the issue is safety.",
+    "Phones do not affect the pump speed."
+   ],
+   "tip": "Forecourt = phone away.",
+   "source": "Highway Code annex 6",
+   "difficulty": "easy",
+   "tags": [
+    "vehicle safety",
+    "security",
+    "loading",
+    "environment"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_03_q03",
+   "lesson_id": "gb_veh_03",
+   "category": "Safety and your vehicle",
+   "text": "You expect to wait at a level crossing for several minutes. What should you do with the engine?",
+   "options": [
+    "Keep it running so you can move off quickly",
+    "Rev it occasionally to keep the battery charged",
+    "Switch it off and leave the car to look at the line",
+    "Apply the parking brake and switch off the engine"
+   ],
+   "correct_index": 3,
+   "explanation": "When you expect to be stationary for more than a couple of minutes, switch off to cut pollution.",
+   "rule": "If your vehicle is stationary and likely to remain so for more than a couple of minutes, apply the parking brake and switch off the engine.",
+   "option_notes": [
+    "Idling unnecessarily wastes fuel and creates pollution.",
+    "Revving adds pollution and noise without benefit.",
+    "You should stay with your vehicle.",
+    "Correct: rule 123 advises switching off if stationary for more than a couple of minutes."
+   ],
+   "tip": "Long wait? Engine off.",
+   "source": "Highway Code rule 123",
+   "difficulty": "medium",
+   "tags": [
+    "vehicle safety",
+    "security",
+    "loading",
+    "environment"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_03_q04",
+   "lesson_id": "gb_veh_03",
+   "category": "Safety and your vehicle",
+   "text": "Why is it important not to overfill your fuel tank?",
+   "options": [
+    "Spilt fuel makes the road slippery for others",
+    "A full tank damages the engine",
+    "It makes the fuel gauge inaccurate",
+    "You will be fined at the pump"
+   ],
+   "correct_index": 0,
+   "explanation": "Overfilling can cause fuel to spill, especially on bends, creating a slippery road surface.",
+   "rule": "Do not overfill your fuel tank and make sure the filler cap is secure.",
+   "option_notes": [
+    "Correct: annex 6 warns against overfilling, and spilt diesel creates a slippery hazard.",
+    "A full tank is not harmful to the engine.",
+    "Overfilling does not affect gauge accuracy in a meaningful way.",
+    "There is no such fine."
+   ],
+   "tip": "Stop at the click.",
+   "source": "Highway Code annex 6",
+   "difficulty": "medium",
+   "tags": [
+    "vehicle safety",
+    "security",
+    "loading",
+    "environment"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_03_q05",
+   "lesson_id": "gb_veh_03",
+   "category": "Safety and your vehicle",
+   "text": "Which of these does rule 98 require when you tow a trailer?",
+   "options": [
+    "A flashing amber beacon",
+    "A secondary coupling such as a safety chain",
+    "An L plate on the trailer",
+    "Hazard warning lights on at all times"
+   ],
+   "correct_index": 1,
+   "explanation": "A secondary coupling keeps the trailer attached or stops it if the main coupling fails.",
+   "rule": "Trailers must have a secondary coupling device, such as a safety chain or breakaway cable.",
+   "option_notes": [
+    "Amber beacons are for slow vehicles on dual carriageways, not ordinary trailers.",
+    "Correct: rule 98 says trailers must have a secondary coupling device.",
+    "L plates relate to learner drivers, not trailers.",
+    "Hazard lights are not to be used while driving except in specific motorway cases."
+   ],
+   "tip": "Trailer = backup link.",
+   "source": "Highway Code rule 98",
+   "difficulty": "medium",
+   "tags": [
+    "vehicle safety",
+    "security",
+    "loading",
+    "environment"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_03_q06",
+   "lesson_id": "gb_veh_03",
+   "category": "Safety and your vehicle",
+   "text": "When must you fit towing mirrors?",
+   "options": [
+    "Whenever you tow anything, however small",
+    "Only on motorways",
+    "Only at night",
+    "When the trailer or load blocks your view behind"
+   ],
+   "correct_index": 3,
+   "explanation": "Towing mirrors are required where the towed vehicle or load prevents a proper view to the rear.",
+   "rule": "Fit suitable towing mirrors if your trailer or load blocks your view to the rear.",
+   "option_notes": [
+    "The trigger in rule 98 is a blocked rearward view, not towing itself.",
+    "Mirrors are needed wherever your view is blocked.",
+    "The need depends on the width of the trailer, not the time of day.",
+    "Correct: rule 98 says fit towing mirrors if the trailer or load blocks your view."
+   ],
+   "tip": "Can't see past it? Extend the mirrors.",
+   "source": "Highway Code rule 98",
+   "difficulty": "hard",
+   "tags": [
+    "vehicle safety",
+    "security",
+    "loading",
+    "environment"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_03_q07",
+   "lesson_id": "gb_veh_03",
+   "category": "Safety and your vehicle",
+   "text": "What does rule 97 say about your clothing and footwear when driving?",
+   "options": [
+    "Driving barefoot is always illegal",
+    "You must wear high-visibility clothing in the car",
+    "They must not prevent you using the controls properly",
+    "Only motorcyclists have clothing rules"
+   ],
+   "correct_index": 2,
+   "explanation": "Footwear such as loose sandals or very thick soles can slip off pedals or stop you feeling them, so choose what lets you control the car.",
+   "rule": "Ensure clothing and footwear do not prevent you using the controls in the correct manner.",
+   "option_notes": [
+    "The Code does not ban particular footwear; it requires that you can use the controls properly.",
+    "High-visibility clothing is recommended to carry for breakdowns, not to wear while driving.",
+    "Correct: rule 97 says clothing and footwear must not prevent correct use of the controls.",
+    "Rule 97 applies to drivers as well."
+   ],
+   "tip": "Feel the pedals, control the car.",
+   "source": "Highway Code rule 97",
+   "difficulty": "medium",
+   "tags": [
+    "vehicle safety",
+    "security",
+    "loading",
+    "environment"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_veh_03_q08",
+   "lesson_id": "gb_veh_03",
+   "category": "Safety and your vehicle",
+   "text": "Who sets the maximum weight you may tow?",
+   "options": [
+    "Only the trailer manufacturer",
+    "The police at the start of each journey",
+    "Your licence and the vehicle manufacturer",
+    "The insurer only"
+   ],
+   "correct_index": 2,
+   "explanation": "Rule 98 links towing limits to both your licence entitlement and the manufacturer's maximum.",
+   "rule": "Do not tow a weight greater than that permitted by your licence or recommended by the vehicle manufacturer.",
+   "option_notes": [
+    "The trailer's rating matters, but so do the car and your licence.",
+    "There is no per-journey police check.",
+    "Correct: rule 98 says don't tow more than your licence permits or the manufacturer recommends.",
+    "Insurance cover matters, but the legal limits come from licence and manufacturer."
+   ],
+   "tip": "Licence and handbook decide.",
+   "source": "Highway Code rule 98",
+   "difficulty": "easy",
+   "tags": [
+    "vehicle safety",
+    "security",
+    "loading",
+    "environment"
+   ],
+   "visual_key": null
+  }
+ ]
+}
