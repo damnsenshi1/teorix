@@ -840,5 +840,144 @@
   "sources": [
    "Highway Code rules 163, 178, 212, 213, 214, 215, 239"
   ]
+ },
+ {
+  "id": "gb_otv_01",
+  "category": "Other types of vehicle",
+  "module": "Large vehicles",
+  "order": 19,
+  "title": "Lorries and other large vehicles",
+  "minutes": 9,
+  "summary": "Why long and high-sided vehicles need extra room, how to overtake them safely and how their blind spots and speed limiters affect you.",
+  "sections": [
+   {
+    "heading": "Turning and blind spots",
+    "body": "Large vehicles may need to take a different course to turn, for example swinging out to the right before turning left, or using the whole road at a junction or roundabout (rule 221). Watch out for their signals and be prepared to stop and wait. Do not try to squeeze past on the inside of a long vehicle that is turning. Drivers of large vehicles may not be able to see you in their mirrors; if you cannot see the driver's mirrors, the driver cannot see you (rule 222).",
+    "bullets": [
+     "Long vehicles may straddle lanes at roundabouts (rule 187).",
+     "Never overtake on the inside of a turning lorry."
+    ]
+   },
+   {
+    "heading": "Following and overtaking",
+    "body": "Large vehicles can block your view of the road ahead, so drop back to increase your following distance and see further (rule 222). Many large vehicles have speed limiters set at 56 mph, even on motorways, so overtaking one can take a long time. Before overtaking, make sure you have enough room to complete the manoeuvre, and do not assume that you can follow a vehicle ahead that is overtaking a long vehicle (rule 164). In windy weather, high-sided vehicles are most affected and turbulence behind them can affect other road users (rules 232 and 233).",
+    "bullets": [
+     "Speed limiters: often 56 mph.",
+     "Spray from large vehicles reduces visibility in wet weather."
+    ]
+   }
+  ],
+  "key_points": [
+   "Large vehicles may swing out before turning (rule 221).",
+   "Can't see the driver's mirrors? They can't see you (rule 222).",
+   "Many lorries are limited to 56 mph.",
+   "Drop back to see past large vehicles before overtaking (rule 164)."
+  ],
+  "exam_tips": [
+   "Questions with a lorry signalling left but moving right: wait, it needs room to turn.",
+   "Overtaking long vehicles takes more time and space than you expect."
+  ],
+  "tags": [
+   "other vehicles",
+   "lorries",
+   "large vehicles",
+   "blind spots"
+  ],
+  "sources": [
+   "Highway Code rules 164, 187, 221, 222, 232, 233"
+  ]
+ },
+ {
+  "id": "gb_otv_02",
+  "category": "Other types of vehicle",
+  "module": "Buses and trams",
+  "order": 20,
+  "title": "Buses, trams and their lanes",
+  "minutes": 9,
+  "summary": "Giving priority to buses and trams, using and crossing bus lanes, and the special hazards of tramways.",
+  "sections": [
+   {
+    "heading": "Buses and bus lanes",
+    "body": "Give priority to buses and coaches signalling to pull away from stops if you can do so safely, and watch for people getting off a bus or tram and crossing the road (rule 223). Do not drive or park in a bus lane during its period of operation unless signs indicate otherwise (rule 141). You may enter a bus lane to stop, load or unload where this is not prohibited. When turning left, give way to any vehicles using a bus lane, cycle lane or tramway from either direction (rule 183).",
+    "bullets": [
+     "Bus lane times are shown on the blue sign.",
+     "Outside those times, the lane is open to other traffic."
+    ]
+   },
+   {
+    "heading": "Trams",
+    "body": "Trams cannot steer to avoid you, and they move quickly and quietly (rule 224). You must not enter a road, lane or other route reserved for trams. Take extra care where the track crosses from one side of the road to the other, and where the road narrows and the tracks come close to the kerb (rule 301). Always give way to trams and do not try to race them or pass them on the inside, unless they are at tram stops or stopped by tram signals and there is a designated tram lane for you to pass. Cyclists and motorcyclists should cross tram rails at right angles because the rails are slippery when wet (rule 306).",
+    "bullets": [
+     "Tram overhead wires are normally 5.8 metres above the road (rule 307).",
+     "Never stop on tram tracks."
+    ]
+   }
+  ],
+  "key_points": [
+   "Give priority to buses pulling out, if safe (rule 223).",
+   "Don't use bus lanes in their hours of operation (rule 141).",
+   "Trams cannot steer – always give way to them (rules 224, 301).",
+   "Cross tram rails at right angles if on two wheels (rule 306)."
+  ],
+  "exam_tips": [
+   "The bus-lane sign shows the times – the trap is assuming bus lanes are always closed.",
+   "Tram questions: quiet, can't swerve, long stopping distance."
+  ],
+  "tags": [
+   "other vehicles",
+   "buses",
+   "trams",
+   "bus lanes"
+  ],
+  "sources": [
+   "Highway Code rules 141, 183, 223, 224, 301, 306, 307"
+  ]
+ },
+ {
+  "id": "gb_otv_03",
+  "category": "Other types of vehicle",
+  "module": "Slow and special vehicles",
+  "order": 21,
+  "title": "Motorcycles, slow vehicles and towing",
+  "minutes": 9,
+  "summary": "How to deal with motorcycles, slow vehicles with amber beacons, tractors, mobility vehicles and cars towing trailers, including the speed limits for towing.",
+  "sections": [
+   {
+    "heading": "Slow vehicles and beacons",
+    "body": "Flashing amber beacons warn of a slow-moving or stationary vehicle such as a gritter, recovery vehicle or road maintenance vehicle, or of an abnormally large vehicle (rule 225). On an unrestricted dual carriageway, motor vehicles with a maximum speed of 25 mph or less, such as tractors, must use a flashing amber beacon. Approach with caution and be patient: slow vehicles may need to turn into gateways or fields. Powered wheelchairs and mobility scooters travel at up to 8 mph and must use a flashing amber beacon on a dual carriageway with a speed limit above 50 mph (rule 220).",
+    "bullets": [
+     "Amber beacon: slow or stationary vehicle ahead.",
+     "Tractors may pull into fields with little warning."
+    ]
+   },
+   {
+    "heading": "Motorcycles and towing",
+    "body": "Motorcyclists are hard to see and can approach quickly; check carefully for them at junctions and when changing lanes (rule 211). They may move around in their lane to avoid surface hazards such as potholes or drain covers. Cars towing a caravan or trailer have lower national speed limits: 50 mph on single carriageways and 60 mph on dual carriageways and motorways. They must not use the right-hand lane of a motorway with three or more lanes, except in limited circumstances (rule 265).",
+    "bullets": [
+     "Towing limits: 50 / 60 / 60 mph.",
+     "Expect towing vehicles to be slower and longer to overtake."
+    ]
+   }
+  ],
+  "key_points": [
+   "Amber beacon = slow-moving or stationary vehicle (rule 225).",
+   "Tractors with a max 25 mph must use a beacon on unrestricted dual carriageways.",
+   "Towing: 50 mph single carriageway, 60 mph dual carriageway and motorway.",
+   "Towing vehicles must not use the right lane of a 3+ lane motorway (rule 265)."
+  ],
+  "exam_tips": [
+   "Towing questions often confuse 50 and 60 – single is 50, dual/motorway 60.",
+   "Amber beacons mean slow, not emergency."
+  ],
+  "tags": [
+   "other vehicles",
+   "slow vehicles",
+   "motorcycles",
+   "towing"
+  ],
+  "sources": [
+   "Highway Code rules 211, 220, 225, 265",
+   "GOV.UK – Speed limits"
+  ]
  }
 ]
