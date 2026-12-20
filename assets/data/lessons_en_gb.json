@@ -1254,5 +1254,280 @@
   "sources": [
    "Highway Code rules 271, 272, 275, 276, 277, 278"
   ]
+ },
+ {
+  "id": "gb_rotr_01",
+  "category": "Rules of the road",
+  "module": "Speed limits",
+  "order": 28,
+  "title": "National speed limits",
+  "minutes": 9,
+  "summary": "The national speed limits for cars and other vehicles on built-up roads, single carriageways, dual carriageways and motorways, including the 20 mph default in Wales.",
+  "sections": [
+   {
+    "heading": "Limits for cars",
+    "body": "You must not exceed the maximum speed limits for the road and for your vehicle (rule 124). For cars, motorcycles and car-derived vans the national limits are 30 mph in built-up areas in England, Scotland and Northern Ireland, 60 mph on single carriageways and 70 mph on dual carriageways and motorways. In Wales the default limit in built-up areas is 20 mph. The 30 mph limit (20 mph in Wales) usually applies to all roads with street lighting unless signs show otherwise. The national speed limit sign is a white circle with a black diagonal stripe.",
+    "bullets": [
+     "Built-up: 30 mph (Wales 20 mph).",
+     "Single carriageway: 60 mph. Dual carriageway and motorway: 70 mph."
+    ]
+   },
+   {
+    "heading": "Limits for other vehicles",
+    "body": "Larger and towing vehicles have lower limits. Cars towing caravans or trailers are limited to 50 mph on single carriageways and 60 mph on dual carriageways and motorways. Buses and coaches not more than 12 metres long have limits of 50, 60 and 70 mph; goods vehicles over 7.5 tonnes in England and Wales are limited to 50 mph on single carriageways and 60 mph on dual carriageways and motorways. Knowing these limits helps you predict how fast other vehicles may be travelling.",
+    "bullets": [
+     "Goods vehicles over 7.5 t in Scotland: 40 mph single and 50 mph dual carriageway.",
+     "Speed limits are maximums, not targets (rule 125)."
+    ]
+   }
+  ],
+  "key_points": [
+   "Car limits: 30 / 60 / 70 / 70 mph.",
+   "Wales built-up default: 20 mph.",
+   "Street lights usually mean 30 mph (20 mph in Wales) unless signed.",
+   "National speed limit sign: white circle, black diagonal stripe."
+  ],
+  "exam_tips": [
+   "Learn the table for cars first, then towing (50/60/60).",
+   "A dual carriageway is defined by the central reservation, not the number of lanes."
+  ],
+  "tags": [
+   "rules of the road",
+   "speed limits",
+   "national speed limit"
+  ],
+  "sources": [
+   "Highway Code rule 124",
+   "GOV.UK – Speed limits"
+  ]
+ },
+ {
+  "id": "gb_rotr_02",
+  "category": "Rules of the road",
+  "module": "Junctions",
+  "order": 29,
+  "title": "Junctions and turning",
+  "minutes": 10,
+  "summary": "Stop and give-way junctions, turning right and left, crossing dual carriageways and box junctions.",
+  "sections": [
+   {
+    "heading": "Stop and give-way lines",
+    "body": "At a junction with a 'Stop' sign and a solid white line across the road, you must stop behind the line and wait for a safe gap (rule 171). At a junction with double broken white lines, you must give way to traffic on the main road (rule 172). When crossing or turning right onto a dual carriageway, wait in the central reservation only if it is deep enough to protect the full length of your vehicle; otherwise wait until you can cross both carriageways in one go (rule 173). You must not enter a box junction unless your exit road or lane is clear, but you may enter and wait when you want to turn right and are only stopped by oncoming traffic or other vehicles waiting to turn right (rule 174).",
+    "bullets": [
+     "Stop line: solid; give way: double broken.",
+     "Box junction: yellow criss-cross lines."
+    ]
+   },
+   {
+    "heading": "Turning right and left",
+    "body": "Well before you turn right, use your mirrors, give a right-turn signal, and take up a position just left of the middle of the road or in the space marked for right-turning traffic (rule 179). Wait until there is a safe gap, check for cyclists or motorcyclists overtaking, and do not cut the corner (rule 180). When turning right at a crossroads where an oncoming vehicle is also turning right, passing offside to offside is generally safer, as you can see oncoming traffic (rule 181). When turning left, keep as close to the left as is safe, do not overtake just before you turn, and watch for cyclists, motorcyclists and pedestrians on your left (rules 182–183).",
+    "bullets": [
+     "Green filter arrow: you may go in that direction only (rule 177).",
+     "Give way to pedestrians crossing a road you are turning into (rule 170, H2)."
+    ]
+   }
+  ],
+  "key_points": [
+   "Stop sign: stop behind the line (rule 171).",
+   "Broken give-way lines: give way to main-road traffic (rule 172).",
+   "Box junction: don't enter unless exit is clear, except when turning right (rule 174).",
+   "Turning right: position just left of the middle of the road (rule 179)."
+  ],
+  "exam_tips": [
+   "Box junction trick: turning right and waiting only for oncoming traffic is allowed.",
+   "Offside to offside is the preferred way to turn right with an oncoming right-turner."
+  ],
+  "tags": [
+   "rules of the road",
+   "junctions",
+   "turning",
+   "box junctions"
+  ],
+  "sources": [
+   "Highway Code rules 170, 171, 172, 173, 174, 177, 179, 180, 181, 182, 183"
+  ]
+ },
+ {
+  "id": "gb_rotr_03",
+  "category": "Rules of the road",
+  "module": "Roundabouts",
+  "order": 30,
+  "title": "Roundabouts and mini-roundabouts",
+  "minutes": 9,
+  "summary": "Priority on roundabouts, lane choice and signalling for left, straight-ahead and right exits, and how mini-roundabouts differ.",
+  "sections": [
+   {
+    "heading": "Priority, lanes and signals",
+    "body": "On approaching a roundabout, take notice of signs and markings, decide your exit early, get into the correct lane and adjust your speed (rule 184). Give priority to traffic approaching from your right, unless signs or road markings indicate otherwise (rule 185). When taking the first exit, signal left and approach in the left-hand lane unless signs show otherwise, and keep left on the roundabout. When taking an exit to the right or going full circle, signal right and approach in the right-hand lane, keep to the right on the roundabout until you need to change lanes, then signal left after you have passed the exit before the one you want (rule 186).",
+    "bullets": [
+     "First exit: signal left, left lane.",
+     "Right exit: signal right, right lane, then left after the previous exit.",
+     "Straight ahead: usually left lane, no signal on approach, signal left after passing the exit before yours."
+    ]
+   },
+   {
+    "heading": "Others on the roundabout and mini-roundabouts",
+    "body": "Give plenty of room to pedestrians, cyclists and horse riders, who may stay in the left-hand lane while signalling right, to long vehicles that may straddle lanes, and to vehicles that may be in the wrong lane (rule 187). Mini-roundabouts are approached in the same way: give priority to traffic from the right, and all vehicles must pass around the central markings except large vehicles that are physically incapable of doing so. Avoid making a U-turn at mini-roundabouts (rule 188). At double mini-roundabouts treat each roundabout separately (rule 189).",
+    "bullets": [
+     "Cyclists may keep left even when going right – give them room."
+    ]
+   }
+  ],
+  "key_points": [
+   "Give priority to traffic from the right (rule 185).",
+   "Left exit: signal left; right exit: signal right, then left after the previous exit (rule 186).",
+   "Mini-roundabouts: go round the central marking; avoid U-turns (rule 188).",
+   "Treat double mini-roundabouts separately (rule 189)."
+  ],
+  "exam_tips": [
+   "The signal-left moment is 'after passing the exit before the one you want'.",
+   "A cyclist in the left lane signalling right is legitimate – don't cut across them."
+  ],
+  "tags": [
+   "rules of the road",
+   "roundabouts",
+   "mini-roundabouts"
+  ],
+  "sources": [
+   "Highway Code rules 184, 185, 186, 187, 188, 189"
+  ]
+ },
+ {
+  "id": "gb_rotr_04",
+  "category": "Rules of the road",
+  "module": "Pedestrian crossings",
+  "order": 31,
+  "title": "Zebra, pelican, puffin, toucan and equestrian crossings",
+  "minutes": 10,
+  "summary": "The different UK crossings, what flashing amber means at a pelican crossing, the zig-zag rules and how to give pedestrians priority.",
+  "sections": [
+   {
+    "heading": "Crossing types",
+    "body": "Zebra crossings have black and white stripes, flashing amber beacons and zig-zag lines; you must give way when someone has moved onto the crossing (rule 195). Parallel crossings add a cycle route alongside the zebra. Pelican crossings are light-controlled and have a flashing amber phase after the red: you must give way to pedestrians on the crossing, but if it is clear you may go on with caution (rule 196). A pelican crossing that goes straight across the road is one crossing even if there is a central island (rule 197). Puffin, toucan and equestrian crossings have no flashing amber phase; the light sequence is the same as ordinary traffic lights (rule 199). Toucan crossings are shared by pedestrians and cyclists; equestrian crossings are for horse riders.",
+    "bullets": [
+     "Flashing amber only at pelican crossings.",
+     "Toucan = two can cross (pedestrians and cyclists)."
+    ]
+   },
+   {
+    "heading": "Zig-zags and courtesy",
+    "body": "You must not park on a crossing or in the area covered by the zig-zag lines, and you must not overtake the moving vehicle nearest the crossing or the leading vehicle that has stopped to give way to pedestrians (rule 191). In queuing traffic, keep the crossing clear (rule 192). Take extra care where your view is blocked by queuing or parked vehicles (rule 193). Always give way to anyone still crossing after the signal for vehicles has changed to green (rule 198).",
+    "bullets": [
+     "Zig-zags: no parking, no overtaking.",
+     "Don't wave pedestrians across (rule 195)."
+    ]
+   }
+  ],
+  "key_points": [
+   "Zebra: give way once someone has stepped onto the crossing (rule 195).",
+   "Pelican flashing amber: give way to pedestrians on the crossing (rule 196).",
+   "Puffin, toucan and equestrian: no flashing amber (rule 199).",
+   "No parking or overtaking on zig-zags (rule 191)."
+  ],
+  "exam_tips": [
+   "Know which crossing has flashing amber – only the pelican.",
+   "A straight pelican crossing with an island is still one crossing."
+  ],
+  "tags": [
+   "rules of the road",
+   "pedestrian crossings",
+   "zebra",
+   "pelican",
+   "toucan"
+  ],
+  "sources": [
+   "Highway Code rules 191, 192, 193, 195, 196, 197, 198, 199"
+  ]
+ },
+ {
+  "id": "gb_rotr_05",
+  "category": "Rules of the road",
+  "module": "Waiting and parking",
+  "order": 32,
+  "title": "Where you may not stop or park",
+  "minutes": 9,
+  "summary": "Yellow lines, red routes, the 10-metre junction rule, parking against the traffic at night and other places where parking is dangerous or illegal.",
+  "sections": [
+   {
+    "heading": "Lines and restrictions",
+    "body": "Double yellow lines mean no waiting at any time; single yellow lines mean no waiting during the times shown on nearby signs (rule 238). You must not stop on school entrance markings ('School Keep Clear') where upright signs show a mandatory prohibition. You must not stop or park on the carriageway or hard shoulder of a motorway except in an emergency, on a pedestrian crossing including its zig-zags, on a clearway, in a taxi bay, in a road marked with double white lines except to pick up or set down passengers, in a tram, cycle or bus lane during its hours, or on a red route (rule 240). Do not park in spaces reserved for Blue Badge holders, residents or other users unless entitled to (rule 241).",
+    "bullets": [
+     "Double yellow: no waiting at any time.",
+     "Red route: no stopping, except in marked bays."
+    ]
+   },
+   {
+    "heading": "Dangerous places to park",
+    "body": "Do not stop or park near a school entrance, anywhere you would prevent access for emergency services, at or near a bus or tram stop or taxi rank, on the approach to a level crossing, opposite or within 10 metres of a junction except in an authorised parking space, near the brow of a hill or hump bridge, opposite a traffic island, on a bend, or where you would force traffic into a tram lane (rule 243). You must not park on the pavement in London or Scotland (rule 244). You must not park on a road at night facing against the direction of the traffic flow unless in a recognised parking space (rule 248).",
+    "bullets": [
+     "10 metres = about 32 feet from a junction.",
+     "Facing traffic at night means your reflectors are hidden."
+    ]
+   }
+  ],
+  "key_points": [
+   "Double yellow lines = no waiting at any time (rule 238).",
+   "No parking within 10 m of a junction (rule 243).",
+   "No parking facing against traffic at night (rule 248).",
+   "No pavement parking in London or Scotland (rule 244)."
+  ],
+  "exam_tips": [
+   "Questions combine 'must' places (zig-zags, clearways) with 'should not' places (bends, hill brows).",
+   "Know 10 metres for junctions."
+  ],
+  "tags": [
+   "rules of the road",
+   "parking",
+   "waiting",
+   "yellow lines"
+  ],
+  "sources": [
+   "Highway Code rules 238, 240, 241, 243, 244, 248"
+  ]
+ },
+ {
+  "id": "gb_rotr_06",
+  "category": "Rules of the road",
+  "module": "Lanes, lines and overtaking",
+  "order": 33,
+  "title": "Road lines, lane use and safe overtaking",
+  "minutes": 10,
+  "summary": "Centre lines and double white lines, using lanes on dual carriageways and one-way streets, and the checks needed before overtaking.",
+  "sections": [
+   {
+    "heading": "White lines and lanes",
+    "body": "A broken white centre line should not be crossed unless you can see the road is clear and wish to overtake or turn off (rule 127). Where double white lines have a broken line nearest you, you may cross to overtake if it is safe and you can complete the manoeuvre before reaching a solid line on your side (rule 128). Where the line nearest you is solid, you must not cross or straddle it unless it is safe and you need to enter adjoining premises or a side road, or to pass a stationary vehicle, cyclist, horse or road maintenance vehicle travelling at 10 mph or less (rule 129). Hatched areas bordered by solid white lines must not be entered except in an emergency (rule 130).",
+    "bullets": [
+     "Solid line nearest you: no crossing to overtake.",
+     "On a two-lane dual carriageway, stay in the left lane; use the right lane to overtake or turn right (rule 137)."
+    ]
+   },
+   {
+    "heading": "Overtaking safely",
+    "body": "Before overtaking, make sure the road is sufficiently clear ahead, that road users are not beginning to overtake you, and that there is a suitable gap in front of the road user you plan to overtake (rule 162). Overtake only when it is safe and legal: use your mirrors, signal when it is safe to do so, move out quickly and return to the left as soon as you can without cutting in (rule 163). You must not overtake after a 'No Overtaking' sign until you pass a sign cancelling the restriction, or where you would have to cross double white lines with a solid line nearest you (rule 165). In one-way streets choose your lane early: left lane to go left, right lane to go right (rule 143).",
+    "bullets": [
+     "Three-lane single carriageway: the middle lane is for overtaking or turning right only (rule 135)."
+    ]
+   }
+  ],
+  "key_points": [
+   "Solid white line nearest you: must not cross except for listed reasons (rule 129).",
+   "Solid-edged hatching: emergencies only (rule 130).",
+   "Before overtaking: road clear ahead, no one overtaking you, gap to return (rule 162).",
+   "One-way street: left lane for left, right lane for right (rule 143)."
+  ],
+  "exam_tips": [
+   "The '10 mph or less' exception for passing slow vehicles over a solid line is a favourite.",
+   "The middle lane of a three-lane single carriageway is shared with oncoming traffic."
+  ],
+  "tags": [
+   "rules of the road",
+   "overtaking",
+   "road markings",
+   "lanes"
+  ],
+  "sources": [
+   "Highway Code rules 127, 128, 129, 130, 135, 137, 143, 162, 163, 165"
+  ]
  }
 ]
