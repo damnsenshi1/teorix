@@ -700,5 +700,145 @@
   "sources": [
    "Highway Code rules 153, 166, 167, 288, 291, 293, 299"
   ]
+ },
+ {
+  "id": "gb_vru_01",
+  "category": "Vulnerable road users",
+  "module": "Hierarchy of road users",
+  "order": 16,
+  "title": "The hierarchy of road users (rules H1–H3)",
+  "minutes": 10,
+  "summary": "The 2022 Highway Code hierarchy: who is most at risk, who carries the most responsibility, and the H2 and H3 rules at junctions.",
+  "sections": [
+   {
+    "heading": "Who is at the top of the hierarchy",
+    "body": "The hierarchy of road users places those most at risk in the event of a collision at the top: pedestrians, followed by cyclists, horse riders and motorcyclists. Children, older adults and disabled people are particularly at risk. Rule H1 says that those in charge of vehicles that can cause the greatest harm bear the greatest responsibility to take care and reduce the danger they pose to others. This does not remove the need for everyone, including pedestrians and cyclists, to behave responsibly.",
+    "bullets": [
+     "Pedestrians are most at risk, then cyclists, horse riders, motorcyclists.",
+     "Bigger, faster vehicles carry the greater responsibility."
+    ]
+   },
+   {
+    "heading": "Rules H2 and H3 at junctions",
+    "body": "Rule H2: at a junction you should give way to pedestrians crossing or waiting to cross a road that you are turning into or from. You must give way to pedestrians on a zebra crossing, and to pedestrians and cyclists on a parallel crossing, and you should give way to pedestrians waiting to cross a zebra. Rule H3: you should not cut across cyclists, horse riders or horse-drawn vehicles going ahead when you are turning into or out of a junction or changing direction or lane. Do not turn if it would cause them to stop or swerve; wait for a safe gap, including when they are approaching, passing or leaving a junction or going round a roundabout.",
+    "bullets": [
+     "Turning left across a cyclist going straight on is exactly what H3 forbids.",
+     "Pedestrians have priority at light-controlled crossings when they have a green signal."
+    ]
+   }
+  ],
+  "key_points": [
+   "Pedestrians are at the top of the hierarchy.",
+   "Greatest responsibility lies with those who can cause the greatest harm (H1).",
+   "Give way to pedestrians crossing or waiting to cross at junctions (H2).",
+   "Don't cut across cyclists or horse riders going ahead (H3)."
+  ],
+  "exam_tips": [
+   "'Must' rules are legal requirements; 'should' rules are advice but can be used in court.",
+   "In H2 questions, the pedestrian waiting at the side road you are turning into has priority."
+  ],
+  "tags": [
+   "vulnerable road users",
+   "hierarchy",
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "sources": [
+   "Highway Code introduction – rules H1, H2, H3",
+   "Highway Code rule 204"
+  ]
+ },
+ {
+  "id": "gb_vru_02",
+  "category": "Vulnerable road users",
+  "module": "Pedestrians",
+  "order": 17,
+  "title": "Children, older and disabled pedestrians",
+  "minutes": 9,
+  "summary": "How to recognise and protect vulnerable pedestrians, including people who are blind, deafblind or using mobility aids, and how to behave in Home Zones and shared spaces.",
+  "sections": [
+   {
+    "heading": "Recognising vulnerable pedestrians",
+    "body": "Rule 207 lists vulnerable pedestrians: children and older people, who may not judge your speed well and could step into the road; older pedestrians, who may need more time to cross; people with disabilities; and blind or partially sighted people, who may be carrying a white cane or using a guide dog. A white cane with a red band, or a guide dog with a red and white harness, may show that the person is deafblind and may not hear or see you. Children may be difficult to see because of their size.",
+    "bullets": [
+     "Give older people extra time; don't hurry them.",
+     "A red band on a white cane: the person may be deafblind."
+    ]
+   },
+   {
+    "heading": "Low-speed areas and shared space",
+    "body": "Rule 218 covers Home Zones and Quiet Lanes, where people may be using the whole road for a range of activities: drive slowly and carefully, and be prepared to stop to allow people extra time to make space. Mobility scooters and powered wheelchairs travel at a maximum of 8 mph and may use the road (rule 220). Rule 206 asks you to drive slowly in busy shopping streets, near bus stops and in residential areas.",
+    "bullets": [
+     "Home Zone: expect people in the road.",
+     "Mobility scooters may appear on the road at low speed."
+    ]
+   }
+  ],
+  "key_points": [
+   "White cane with red band = may be deafblind (rule 207).",
+   "Older pedestrians may misjudge your speed and need more time.",
+   "Home Zones and Quiet Lanes: drive slowly, be ready to stop (rule 218).",
+   "Powered wheelchairs and scooters: maximum 8 mph (rule 220)."
+  ],
+  "exam_tips": [
+   "Cane colour questions are common – white with red bands means deafblind.",
+   "Answers that give vulnerable people more time and space are usually right."
+  ],
+  "tags": [
+   "vulnerable road users",
+   "pedestrians",
+   "disability",
+   "children"
+  ],
+  "sources": [
+   "Highway Code rules 206, 207, 218, 220"
+  ]
+ },
+ {
+  "id": "gb_vru_03",
+  "category": "Vulnerable road users",
+  "module": "Cyclists, riders and animals",
+  "order": 18,
+  "title": "Passing cyclists, motorcyclists, horses and animals",
+  "minutes": 10,
+  "summary": "Passing distances for cyclists and horse riders, cyclists' road positioning, opening car doors safely and how to pass animals.",
+  "sections": [
+   {
+    "heading": "Cyclists and motorcyclists",
+    "body": "When overtaking, leave at least 1.5 metres when passing cyclists at speeds of up to 30 mph, and more at higher speeds (rule 163). Give motorcyclists, cyclists, horse riders and pedestrians in the road at least as much room as you would give a car, and more in bad weather or at night (rule 212). Cyclists may ride in the centre of the lane on quiet roads, in slower traffic and at the approach to junctions, and may ride two abreast; they should ride about 1 metre (a door's width) from parked cars (rule 213). When opening a car door, use the hand on the opposite side to the door, so that you turn your head and look over your shoulder (rule 239).",
+    "bullets": [
+     "At advanced stop lines, stop at the first white line when the lights are amber or red (rule 178).",
+     "A rider looking over their shoulder may be about to pull out or turn right (rule 212)."
+    ]
+   },
+   {
+    "heading": "Horses and other animals",
+    "body": "When you see a horse on the road, slow down to a maximum of 10 mph, be patient, do not sound your horn or rev your engine, and pass wide and slow, at least 2 metres away if possible (rule 215). Look out for horse riders' signals and give them plenty of time. When passing animals, drive slowly and give them plenty of room. If a herd of animals is on the road, stop and switch off your engine until they have left the road (rule 214).",
+    "bullets": [
+     "Horses: under 10 mph, at least 2 metres.",
+     "Never use your horn near animals."
+    ]
+   }
+  ],
+  "key_points": [
+   "Cyclists: at least 1.5 m when passing at up to 30 mph (rule 163).",
+   "Horse riders: maximum 10 mph and at least 2 m (rule 215).",
+   "Cyclists may ride in the centre of the lane (rule 213).",
+   "Open car doors with the far hand to look behind (rule 239)."
+  ],
+  "exam_tips": [
+   "Know which distance goes with which road user: 1.5 m cyclists, 2 m horses and pedestrians.",
+   "Herd of animals blocking the road: stop and switch off the engine."
+  ],
+  "tags": [
+   "vulnerable road users",
+   "cyclists",
+   "horses",
+   "motorcyclists"
+  ],
+  "sources": [
+   "Highway Code rules 163, 178, 212, 213, 214, 215, 239"
+  ]
  }
 ]

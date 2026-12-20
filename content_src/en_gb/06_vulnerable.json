@@ -1,0 +1,929 @@
+{
+ "lessons": [
+  {
+   "id": "gb_vru_01",
+   "category": "Vulnerable road users",
+   "module": "Hierarchy of road users",
+   "order": 0,
+   "title": "The hierarchy of road users (rules H1–H3)",
+   "minutes": 10,
+   "summary": "The 2022 Highway Code hierarchy: who is most at risk, who carries the most responsibility, and the H2 and H3 rules at junctions.",
+   "sections": [
+    {
+     "heading": "Who is at the top of the hierarchy",
+     "body": "The hierarchy of road users places those most at risk in the event of a collision at the top: pedestrians, followed by cyclists, horse riders and motorcyclists. Children, older adults and disabled people are particularly at risk. Rule H1 says that those in charge of vehicles that can cause the greatest harm bear the greatest responsibility to take care and reduce the danger they pose to others. This does not remove the need for everyone, including pedestrians and cyclists, to behave responsibly.",
+     "bullets": [
+      "Pedestrians are most at risk, then cyclists, horse riders, motorcyclists.",
+      "Bigger, faster vehicles carry the greater responsibility."
+     ]
+    },
+    {
+     "heading": "Rules H2 and H3 at junctions",
+     "body": "Rule H2: at a junction you should give way to pedestrians crossing or waiting to cross a road that you are turning into or from. You must give way to pedestrians on a zebra crossing, and to pedestrians and cyclists on a parallel crossing, and you should give way to pedestrians waiting to cross a zebra. Rule H3: you should not cut across cyclists, horse riders or horse-drawn vehicles going ahead when you are turning into or out of a junction or changing direction or lane. Do not turn if it would cause them to stop or swerve; wait for a safe gap, including when they are approaching, passing or leaving a junction or going round a roundabout.",
+     "bullets": [
+      "Turning left across a cyclist going straight on is exactly what H3 forbids.",
+      "Pedestrians have priority at light-controlled crossings when they have a green signal."
+     ]
+    }
+   ],
+   "key_points": [
+    "Pedestrians are at the top of the hierarchy.",
+    "Greatest responsibility lies with those who can cause the greatest harm (H1).",
+    "Give way to pedestrians crossing or waiting to cross at junctions (H2).",
+    "Don't cut across cyclists or horse riders going ahead (H3)."
+   ],
+   "exam_tips": [
+    "'Must' rules are legal requirements; 'should' rules are advice but can be used in court.",
+    "In H2 questions, the pedestrian waiting at the side road you are turning into has priority."
+   ],
+   "tags": [
+    "vulnerable road users",
+    "hierarchy",
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "sources": [
+    "Highway Code introduction – rules H1, H2, H3",
+    "Highway Code rule 204"
+   ]
+  },
+  {
+   "id": "gb_vru_02",
+   "category": "Vulnerable road users",
+   "module": "Pedestrians",
+   "order": 0,
+   "title": "Children, older and disabled pedestrians",
+   "minutes": 9,
+   "summary": "How to recognise and protect vulnerable pedestrians, including people who are blind, deafblind or using mobility aids, and how to behave in Home Zones and shared spaces.",
+   "sections": [
+    {
+     "heading": "Recognising vulnerable pedestrians",
+     "body": "Rule 207 lists vulnerable pedestrians: children and older people, who may not judge your speed well and could step into the road; older pedestrians, who may need more time to cross; people with disabilities; and blind or partially sighted people, who may be carrying a white cane or using a guide dog. A white cane with a red band, or a guide dog with a red and white harness, may show that the person is deafblind and may not hear or see you. Children may be difficult to see because of their size.",
+     "bullets": [
+      "Give older people extra time; don't hurry them.",
+      "A red band on a white cane: the person may be deafblind."
+     ]
+    },
+    {
+     "heading": "Low-speed areas and shared space",
+     "body": "Rule 218 covers Home Zones and Quiet Lanes, where people may be using the whole road for a range of activities: drive slowly and carefully, and be prepared to stop to allow people extra time to make space. Mobility scooters and powered wheelchairs travel at a maximum of 8 mph and may use the road (rule 220). Rule 206 asks you to drive slowly in busy shopping streets, near bus stops and in residential areas.",
+     "bullets": [
+      "Home Zone: expect people in the road.",
+      "Mobility scooters may appear on the road at low speed."
+     ]
+    }
+   ],
+   "key_points": [
+    "White cane with red band = may be deafblind (rule 207).",
+    "Older pedestrians may misjudge your speed and need more time.",
+    "Home Zones and Quiet Lanes: drive slowly, be ready to stop (rule 218).",
+    "Powered wheelchairs and scooters: maximum 8 mph (rule 220)."
+   ],
+   "exam_tips": [
+    "Cane colour questions are common – white with red bands means deafblind.",
+    "Answers that give vulnerable people more time and space are usually right."
+   ],
+   "tags": [
+    "vulnerable road users",
+    "pedestrians",
+    "disability",
+    "children"
+   ],
+   "sources": [
+    "Highway Code rules 206, 207, 218, 220"
+   ]
+  },
+  {
+   "id": "gb_vru_03",
+   "category": "Vulnerable road users",
+   "module": "Cyclists, riders and animals",
+   "order": 0,
+   "title": "Passing cyclists, motorcyclists, horses and animals",
+   "minutes": 10,
+   "summary": "Passing distances for cyclists and horse riders, cyclists' road positioning, opening car doors safely and how to pass animals.",
+   "sections": [
+    {
+     "heading": "Cyclists and motorcyclists",
+     "body": "When overtaking, leave at least 1.5 metres when passing cyclists at speeds of up to 30 mph, and more at higher speeds (rule 163). Give motorcyclists, cyclists, horse riders and pedestrians in the road at least as much room as you would give a car, and more in bad weather or at night (rule 212). Cyclists may ride in the centre of the lane on quiet roads, in slower traffic and at the approach to junctions, and may ride two abreast; they should ride about 1 metre (a door's width) from parked cars (rule 213). When opening a car door, use the hand on the opposite side to the door, so that you turn your head and look over your shoulder (rule 239).",
+     "bullets": [
+      "At advanced stop lines, stop at the first white line when the lights are amber or red (rule 178).",
+      "A rider looking over their shoulder may be about to pull out or turn right (rule 212)."
+     ]
+    },
+    {
+     "heading": "Horses and other animals",
+     "body": "When you see a horse on the road, slow down to a maximum of 10 mph, be patient, do not sound your horn or rev your engine, and pass wide and slow, at least 2 metres away if possible (rule 215). Look out for horse riders' signals and give them plenty of time. When passing animals, drive slowly and give them plenty of room. If a herd of animals is on the road, stop and switch off your engine until they have left the road (rule 214).",
+     "bullets": [
+      "Horses: under 10 mph, at least 2 metres.",
+      "Never use your horn near animals."
+     ]
+    }
+   ],
+   "key_points": [
+    "Cyclists: at least 1.5 m when passing at up to 30 mph (rule 163).",
+    "Horse riders: maximum 10 mph and at least 2 m (rule 215).",
+    "Cyclists may ride in the centre of the lane (rule 213).",
+    "Open car doors with the far hand to look behind (rule 239)."
+   ],
+   "exam_tips": [
+    "Know which distance goes with which road user: 1.5 m cyclists, 2 m horses and pedestrians.",
+    "Herd of animals blocking the road: stop and switch off the engine."
+   ],
+   "tags": [
+    "vulnerable road users",
+    "cyclists",
+    "horses",
+    "motorcyclists"
+   ],
+   "sources": [
+    "Highway Code rules 163, 178, 212, 213, 214, 215, 239"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "gb_vru_01_q01",
+   "lesson_id": "gb_vru_01",
+   "category": "Vulnerable road users",
+   "text": "Which road users are at the top of the hierarchy of road users?",
+   "options": [
+    "Pedestrians",
+    "Cyclists",
+    "Bus drivers",
+    "Motorcyclists"
+   ],
+   "correct_index": 0,
+   "explanation": "Pedestrians are the most at risk in a collision, so they sit at the top of the hierarchy.",
+   "rule": "The hierarchy places road users most at risk in the event of a collision at the top, with pedestrians first.",
+   "option_notes": [
+    "Correct: the hierarchy places pedestrians, as the most at risk, at the top.",
+    "Cyclists are high in the hierarchy, but below pedestrians.",
+    "Large vehicles carry the most responsibility but are lowest in vulnerability.",
+    "Motorcyclists are vulnerable but below pedestrians, cyclists and horse riders."
+   ],
+   "tip": "Feet first.",
+   "source": "Highway Code rule H1",
+   "difficulty": "easy",
+   "tags": [
+    "vulnerable road users",
+    "hierarchy",
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_01_q02",
+   "lesson_id": "gb_vru_01",
+   "category": "Vulnerable road users",
+   "text": "Under rule H1, who bears the greatest responsibility to reduce danger?",
+   "options": [
+    "Pedestrians, because they are the most vulnerable",
+    "Whoever arrived at the junction first",
+    "Those driving vehicles that can cause the greatest harm",
+    "Only professional drivers such as HGV drivers"
+   ],
+   "correct_index": 2,
+   "explanation": "The more harm your vehicle could do in a collision, the greater your responsibility to take care.",
+   "rule": "Those in charge of vehicles that can cause the greatest harm bear the greatest responsibility to take care and reduce the danger they pose.",
+   "option_notes": [
+    "Vulnerability does not give pedestrians the greatest responsibility.",
+    "H1 is about potential harm, not who arrived first.",
+    "Correct: rule H1 places the greatest responsibility on them.",
+    "H1 applies to all drivers in proportion to the harm their vehicle can cause."
+   ],
+   "tip": "More mass, more responsibility.",
+   "source": "Highway Code rule H1",
+   "difficulty": "medium",
+   "tags": [
+    "vulnerable road users",
+    "hierarchy",
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_01_q03",
+   "lesson_id": "gb_vru_01",
+   "category": "Vulnerable road users",
+   "text": "You are turning left into a side road. A pedestrian is waiting to cross that side road. What should you do?",
+   "options": [
+    "Continue – the pedestrian must wait for a gap",
+    "Give way to the pedestrian",
+    "Sound your horn and turn",
+    "Flash your headlights to wave them across"
+   ],
+   "correct_index": 1,
+   "explanation": "Since 2022, drivers turning into a road should give way to pedestrians waiting to cross it.",
+   "rule": "At a junction you should give way to pedestrians crossing or waiting to cross a road into which or from which you are turning.",
+   "option_notes": [
+    "Rule H2 changed this: you should give way to pedestrians waiting to cross.",
+    "Correct: H2 says give way to pedestrians crossing or waiting to cross a road you are turning into.",
+    "Using the horn to claim the road is not allowed and is intimidating.",
+    "Headlight flashes should only mean 'I am here'."
+   ],
+   "tip": "Turning in? People first.",
+   "source": "Highway Code rule H2",
+   "difficulty": "easy",
+   "tags": [
+    "vulnerable road users",
+    "hierarchy",
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_01_q04",
+   "lesson_id": "gb_vru_01",
+   "category": "Vulnerable road users",
+   "text": "You are turning left at a junction. A cyclist is riding straight ahead on your left. What does rule H3 say?",
+   "options": [
+    "Overtake the cyclist and turn in front of them",
+    "Sound your horn to make them slow down",
+    "Turn if they are more than one car length behind the junction",
+    "Wait until the cyclist has passed the junction"
+   ],
+   "correct_index": 3,
+   "explanation": "A cyclist going straight ahead should not have to stop or swerve because you are turning.",
+   "rule": "You should not cut across cyclists, horse riders or horse-drawn vehicles going ahead when turning into or out of a junction.",
+   "option_notes": [
+    "Cutting across the cyclist's path is exactly what H3 forbids.",
+    "The cyclist has priority going ahead; the horn does not change this.",
+    "If they would have to stop or swerve, you must not turn.",
+    "Correct: H3 says do not cut across them; wait for a safe gap."
+   ],
+   "tip": "Straight-on cyclist goes first.",
+   "source": "Highway Code rule H3",
+   "difficulty": "medium",
+   "tags": [
+    "vulnerable road users",
+    "hierarchy",
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_01_q05",
+   "lesson_id": "gb_vru_01",
+   "category": "Vulnerable road users",
+   "text": "At a parallel crossing, who must you give way to?",
+   "options": [
+    "Pedestrians only",
+    "Pedestrians and cyclists on the crossing",
+    "Cyclists only",
+    "Nobody – it works like traffic lights"
+   ],
+   "correct_index": 1,
+   "explanation": "A parallel crossing combines a zebra crossing with a cycle crossing, so you give way to both.",
+   "rule": "You must give way to pedestrians on a zebra crossing and to pedestrians and cyclists on a parallel crossing.",
+   "option_notes": [
+    "A parallel crossing has a cycle crossing alongside the zebra.",
+    "Correct: H2 says you must give way to pedestrians and cyclists on a parallel crossing.",
+    "Pedestrians on the zebra part also have priority.",
+    "Parallel crossings are not light-controlled; they work like a zebra."
+   ],
+   "tip": "Parallel = zebra plus bikes.",
+   "source": "Highway Code rule H2",
+   "difficulty": "medium",
+   "tags": [
+    "vulnerable road users",
+    "hierarchy",
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_01_q06",
+   "lesson_id": "gb_vru_01",
+   "category": "Vulnerable road users",
+   "text": "What is the legal status of Highway Code rules that use the word 'should'?",
+   "options": [
+    "They are criminal offences if broken",
+    "They do not matter in any court case",
+    "They are advice that can be used as evidence in court",
+    "They only apply to learner drivers"
+   ],
+   "correct_index": 2,
+   "explanation": "'Should' rules are not offences by themselves, but ignoring them can be used to establish liability.",
+   "rule": "Advisory rules will not by themselves cause prosecution, but the Code may be used in evidence to establish liability.",
+   "option_notes": [
+    "Only 'MUST' and 'MUST NOT' rules are legal requirements.",
+    "Breaking them can be used as evidence to establish liability.",
+    "Correct: the introduction says failure to follow them can be used in court to establish liability.",
+    "'Should' rules apply to all road users."
+   ],
+   "tip": "MUST = law; SHOULD = advice with weight.",
+   "source": "Highway Code introduction",
+   "difficulty": "hard",
+   "tags": [
+    "vulnerable road users",
+    "hierarchy",
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_01_q07",
+   "lesson_id": "gb_vru_01",
+   "category": "Vulnerable road users",
+   "text": "A cyclist is going round a roundabout as you approach the next exit, where you plan to leave. What should you do?",
+   "options": [
+    "Let the cyclist continue and do not cut across them",
+    "Overtake and leave before them",
+    "Sound your horn to warn them you are leaving",
+    "Accelerate to clear the roundabout quickly"
+   ],
+   "correct_index": 0,
+   "explanation": "Cyclists going round a roundabout keep priority, so wait rather than cut across their path.",
+   "rule": "Stop and wait for a safe gap when cyclists are approaching, passing or moving off from a junction or going round a roundabout.",
+   "option_notes": [
+    "Correct: H3 includes cyclists going round a roundabout.",
+    "Overtaking and turning across them is a common cause of collisions.",
+    "The horn cannot be used to claim priority.",
+    "Speed does not remove the conflict with the cyclist."
+   ],
+   "tip": "Bike on the roundabout? Hold back.",
+   "source": "Highway Code rules H3 and 187",
+   "difficulty": "hard",
+   "tags": [
+    "vulnerable road users",
+    "hierarchy",
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_01_q08",
+   "lesson_id": "gb_vru_01",
+   "category": "Vulnerable road users",
+   "text": "How does a pedestrian's risk of being killed change at 20 mph compared with 40 mph?",
+   "options": [
+    "It is the same at both speeds",
+    "It is higher at 20 mph because drivers relax",
+    "It halves",
+    "At 20 mph there is about a 1 in 20 chance; at 40 mph death is probable"
+   ],
+   "correct_index": 3,
+   "explanation": "Rule 207 says at 40 mph a pedestrian hit will probably be killed; at 20 mph the chance is about 1 in 20.",
+   "rule": "At 40 mph your vehicle will probably kill any pedestrian it hits; at 20 mph there is only about a 1 in 20 chance.",
+   "option_notes": [
+    "Impact speed greatly affects the outcome.",
+    "Lower speed reduces the risk of death.",
+    "The reduction is much greater than half.",
+    "Correct: rule 207 gives these figures."
+   ],
+   "tip": "20 mph saves lives.",
+   "source": "Highway Code rule 207",
+   "difficulty": "medium",
+   "tags": [
+    "vulnerable road users",
+    "hierarchy",
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_02_q01",
+   "lesson_id": "gb_vru_02",
+   "category": "Vulnerable road users",
+   "text": "A pedestrian is carrying a white cane with a red band. What does this tell you?",
+   "options": [
+    "The person is a school crossing patrol",
+    "The person is partially sighted only",
+    "The person may be deaf as well as blind",
+    "The person is waiting for a bus"
+   ],
+   "correct_index": 2,
+   "explanation": "Red bands on a white cane indicate that the person may be both deaf and blind.",
+   "rule": "A white cane with a red band, or a dog with a red and white harness, may indicate that the person is deafblind.",
+   "option_notes": [
+    "School crossing patrols carry a 'Stop for children' sign.",
+    "A plain white cane suggests a blind or partially sighted person; the red band means more.",
+    "Correct: rule 207 says a white cane with a red band may mean the person is deafblind.",
+    "The cane gives no information about bus travel."
+   ],
+   "tip": "Red band = can't see or hear you.",
+   "source": "Highway Code rule 207",
+   "difficulty": "easy",
+   "tags": [
+    "vulnerable road users",
+    "pedestrians",
+    "disability",
+    "children"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_02_q02",
+   "lesson_id": "gb_vru_02",
+   "category": "Vulnerable road users",
+   "text": "Why should you be especially careful near older pedestrians?",
+   "options": [
+    "They may misjudge your speed and need more time to cross",
+    "They always cross at pedestrian crossings",
+    "They are required to wear high-visibility clothing",
+    "They always see and hear traffic early"
+   ],
+   "correct_index": 0,
+   "explanation": "Older people may move slowly and may not judge traffic speed accurately.",
+   "rule": "Older pedestrians may need more time to cross the road; be patient and allow them to cross in their own time.",
+   "option_notes": [
+    "Correct: rule 207 says older pedestrians may need more time and may not judge speed well.",
+    "Older pedestrians may cross anywhere, like any pedestrian.",
+    "There is no such requirement.",
+    "Eyesight and hearing can decline with age."
+   ],
+   "tip": "Patience with older pedestrians.",
+   "source": "Highway Code rule 207",
+   "difficulty": "medium",
+   "tags": [
+    "vulnerable road users",
+    "pedestrians",
+    "disability",
+    "children"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_02_q03",
+   "lesson_id": "gb_vru_02",
+   "category": "Vulnerable road users",
+   "text": "You are driving through a Home Zone. What should you expect?",
+   "options": [
+    "Traffic lights at every junction",
+    "A 40 mph speed limit",
+    "Pedestrians must keep to the pavement",
+    "People, including children, using the whole street"
+   ],
+   "correct_index": 3,
+   "explanation": "In a Home Zone the street is shared space, so expect people in the road and drive very slowly.",
+   "rule": "In Home Zones and Quiet Lanes, drive slowly and carefully and be prepared to stop to allow people extra time.",
+   "option_notes": [
+    "Home Zones are low-speed residential areas, not signal-controlled roads.",
+    "Home Zones are designed for very low speeds.",
+    "In Home Zones people may use the whole street.",
+    "Correct: rule 218 says people may use the whole road."
+   ],
+   "tip": "Home Zone = shared street.",
+   "source": "Highway Code rule 218",
+   "difficulty": "easy",
+   "tags": [
+    "vulnerable road users",
+    "pedestrians",
+    "disability",
+    "children"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_02_q04",
+   "lesson_id": "gb_vru_02",
+   "category": "Vulnerable road users",
+   "text": "What is the maximum speed of powered wheelchairs and mobility scooters on the road?",
+   "options": [
+    "4 mph",
+    "8 mph",
+    "12 mph",
+    "15 mph"
+   ],
+   "correct_index": 1,
+   "explanation": "These vehicles travel at a maximum of 8 mph, so you may come up behind them quickly.",
+   "rule": "Powered vehicles used by disabled people have a maximum speed of 8 mph (12 km/h) on the road.",
+   "option_notes": [
+    "4 mph is the pavement speed for these vehicles, not the road maximum.",
+    "Correct: rule 220 gives a maximum of 8 mph.",
+    "12 mph is too high; 12 km/h is the metric equivalent of 8 mph.",
+    "Mobility vehicles are much slower than this."
+   ],
+   "tip": "Mobility scooter: max 8 mph.",
+   "source": "Highway Code rule 220",
+   "difficulty": "medium",
+   "tags": [
+    "vulnerable road users",
+    "pedestrians",
+    "disability",
+    "children"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_02_q05",
+   "lesson_id": "gb_vru_02",
+   "category": "Vulnerable road users",
+   "text": "Why may children be at greater risk near the road than adults?",
+   "options": [
+    "They always cross at crossings",
+    "They walk more slowly than adults",
+    "They are small and may run out without looking",
+    "They are required to walk facing traffic"
+   ],
+   "correct_index": 2,
+   "explanation": "Children are small, may not be seen behind cars and may not judge danger well.",
+   "rule": "Children may not be able to judge how fast you are going and may step into the road; they are also hard to see.",
+   "option_notes": [
+    "Children often do not use crossings.",
+    "Children often move quickly and unpredictably.",
+    "Correct: rule 207 notes they may be hard to see and may step out.",
+    "This is advice for pedestrians where there is no pavement, not why children are at risk."
+   ],
+   "tip": "Small and sudden – expect it.",
+   "source": "Highway Code rules 205 and 207",
+   "difficulty": "medium",
+   "tags": [
+    "vulnerable road users",
+    "pedestrians",
+    "disability",
+    "children"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_02_q06",
+   "lesson_id": "gb_vru_02",
+   "category": "Vulnerable road users",
+   "text": "You are turning left into a side road where a person with a guide dog is about to cross. What should you do?",
+   "options": [
+    "Edge forward so they know you are waiting",
+    "Sound your horn so they hear you coming",
+    "Turn quickly before they step off",
+    "Stop and let them cross"
+   ],
+   "correct_index": 3,
+   "explanation": "Give way to the pedestrian and give them time; they may not see you at all.",
+   "rule": "Give way to pedestrians waiting to cross the road you are turning into; take extra care with blind or partially sighted people.",
+   "option_notes": [
+    "Edging forward can frighten and endanger them.",
+    "The horn may confuse the dog and the pedestrian.",
+    "H2 gives them priority; rushing past is dangerous.",
+    "Correct: rules H2 and 207 mean you should give way and allow them time."
+   ],
+   "tip": "Guide dog at the kerb – full stop.",
+   "source": "Highway Code rules H2 and 207",
+   "difficulty": "hard",
+   "tags": [
+    "vulnerable road users",
+    "pedestrians",
+    "disability",
+    "children"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_02_q07",
+   "lesson_id": "gb_vru_02",
+   "category": "Vulnerable road users",
+   "text": "You are driving along a busy shopping street. What does rule 206 advise?",
+   "options": [
+    "Drive slowly and carefully",
+    "Keep to the limit and rely on crossings",
+    "Use the horn to clear the road",
+    "Drive close to the kerb to give oncoming traffic room"
+   ],
+   "correct_index": 0,
+   "explanation": "Pedestrians in busy streets can step out unexpectedly, so slow down.",
+   "rule": "Drive carefully and slowly when in crowded shopping streets, Home Zones and Quiet Lanes, or residential areas.",
+   "option_notes": [
+    "Correct: rule 206 says drive carefully and slowly in busy shopping areas.",
+    "Pedestrians in busy streets often cross away from crossings.",
+    "The horn is not for clearing pedestrians out of the way.",
+    "Pedestrians may step out right next to the kerb."
+   ],
+   "tip": "Shops and people = slow.",
+   "source": "Highway Code rule 206",
+   "difficulty": "medium",
+   "tags": [
+    "vulnerable road users",
+    "pedestrians",
+    "disability",
+    "children"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_02_q08",
+   "lesson_id": "gb_vru_02",
+   "category": "Vulnerable road users",
+   "text": "A pedestrian is walking in the road on a country lane with no pavement. How much room should you leave when passing?",
+   "options": [
+    "At least 1 metre",
+    "At least 1.5 metres",
+    "At least 2 metres, at low speed",
+    "It does not matter if you sound your horn"
+   ],
+   "correct_index": 2,
+   "explanation": "Pass pedestrians walking in the road wide and slow – at least 2 metres.",
+   "rule": "Allow at least 2 metres and keep to a low speed when passing a pedestrian who is walking in the road.",
+   "option_notes": [
+    "1 metre is not enough for passing a pedestrian in the road.",
+    "1.5 metres is the figure for cyclists at up to 30 mph.",
+    "Correct: rule 163 says leave at least 2 metres and keep to a low speed.",
+    "The horn does not replace a safe passing distance."
+   ],
+   "tip": "Walker in the lane – two metres, slow.",
+   "source": "Highway Code rule 163",
+   "difficulty": "hard",
+   "tags": [
+    "vulnerable road users",
+    "pedestrians",
+    "disability",
+    "children"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_03_q01",
+   "lesson_id": "gb_vru_03",
+   "category": "Vulnerable road users",
+   "text": "What is the minimum distance to leave when overtaking a cyclist at up to 30 mph?",
+   "options": [
+    "0.5 metres",
+    "1 metre",
+    "1.5 metres",
+    "2 metres"
+   ],
+   "correct_index": 2,
+   "explanation": "Rule 163 sets at least 1.5 metres when passing cyclists at up to 30 mph, and more at higher speeds.",
+   "rule": "Leave at least 1.5 metres when overtaking people cycling at speeds of up to 30 mph, and give them more space at higher speeds.",
+   "option_notes": [
+    "Half a metre is dangerously close.",
+    "1 metre is the distance cyclists should keep from parked cars.",
+    "Correct: rule 163 says at least 1.5 metres at speeds up to 30 mph.",
+    "2 metres is the figure for horse riders and pedestrians in the road."
+   ],
+   "tip": "Bike: 1.5 m minimum.",
+   "source": "Highway Code rule 163",
+   "difficulty": "easy",
+   "tags": [
+    "vulnerable road users",
+    "cyclists",
+    "horses",
+    "motorcyclists"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_03_q02",
+   "lesson_id": "gb_vru_03",
+   "category": "Vulnerable road users",
+   "text": "You need to overtake a horse and rider. What is the maximum speed you should pass at?",
+   "options": [
+    "10 mph",
+    "15 mph",
+    "20 mph",
+    "5 mph"
+   ],
+   "correct_index": 0,
+   "explanation": "Pass horses at 10 mph or less, giving them plenty of room.",
+   "rule": "When you see a horse on the road, slow down to a maximum of 10 mph and pass wide and slow.",
+   "option_notes": [
+    "Correct: rule 215 says slow down to a maximum of 10 mph.",
+    "15 mph is faster than the Code recommends.",
+    "20 mph is too fast to pass a horse safely.",
+    "5 mph is slower than needed; the guidance is a maximum of 10 mph."
+   ],
+   "tip": "Horse: 10 mph, 2 metres.",
+   "source": "Highway Code rule 215",
+   "difficulty": "easy",
+   "tags": [
+    "vulnerable road users",
+    "cyclists",
+    "horses",
+    "motorcyclists"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_03_q03",
+   "lesson_id": "gb_vru_03",
+   "category": "Vulnerable road users",
+   "text": "How much room should you give a horse rider when passing?",
+   "options": [
+    "At least 1 metre",
+    "At least 1.5 metres",
+    "At least 2 metres",
+    "At least 5 metres"
+   ],
+   "correct_index": 2,
+   "explanation": "Horses can be unpredictable, so give at least 2 metres when passing.",
+   "rule": "Pass horses wide and slow, allowing at least 2 metres of space if possible.",
+   "option_notes": [
+    "1 metre is far too close for a horse that may be startled.",
+    "1.5 metres is the minimum for cyclists, not horses.",
+    "Correct: rule 215 says allow at least 2 metres space.",
+    "5 metres is the gap to leave in a tunnel, not the horse figure."
+   ],
+   "tip": "Two metres for hooves.",
+   "source": "Highway Code rules 163 and 215",
+   "difficulty": "medium",
+   "tags": [
+    "vulnerable road users",
+    "cyclists",
+    "horses",
+    "motorcyclists"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_03_q04",
+   "lesson_id": "gb_vru_03",
+   "category": "Vulnerable road users",
+   "text": "A cyclist is riding in the centre of the lane on a narrow road ahead of you. Why might they be doing this?",
+   "options": [
+    "They are breaking the Highway Code",
+    "To make themselves clearly visible and prevent unsafe overtaking",
+    "To show they are about to stop",
+    "Because cyclists must always ride in the centre"
+   ],
+   "correct_index": 1,
+   "explanation": "Taking the centre of the lane makes cyclists more visible and discourages unsafe passing on narrow roads.",
+   "rule": "People cycling may ride in the centre of the lane on quiet roads, in slower-moving traffic and at the approach to junctions.",
+   "option_notes": [
+    "Rule 213 says cyclists may ride in the centre of the lane.",
+    "Correct: rule 213 explains cyclists may take the centre of the lane in these situations.",
+    "Riding position is not a stopping signal.",
+    "Cyclists may choose; it is not compulsory at all times."
+   ],
+   "tip": "Centre lane rider: wait for a proper gap.",
+   "source": "Highway Code rule 213",
+   "difficulty": "medium",
+   "tags": [
+    "vulnerable road users",
+    "cyclists",
+    "horses",
+    "motorcyclists"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_03_q05",
+   "lesson_id": "gb_vru_03",
+   "category": "Vulnerable road users",
+   "text": "How should you open your car door after parking at the roadside?",
+   "options": [
+    "Quickly, to spend less time in the road",
+    "With the hand on the opposite side to the door",
+    "With the hand nearest the door",
+    "After switching on hazard lights only"
+   ],
+   "correct_index": 1,
+   "explanation": "Using the far hand turns your body so you naturally look over your shoulder for cyclists.",
+   "rule": "Where you are able to, open the door using your hand on the opposite side to the door, to make you turn your head and look over your shoulder.",
+   "option_notes": [
+    "Opening quickly gives cyclists no chance to react.",
+    "Correct: rule 239 recommends this so you turn and look behind.",
+    "Using the near hand doesn't make you turn your body to look back.",
+    "Hazard lights don't replace looking for cyclists."
+   ],
+   "tip": "Far hand, look back.",
+   "source": "Highway Code rule 239",
+   "difficulty": "medium",
+   "tags": [
+    "vulnerable road users",
+    "cyclists",
+    "horses",
+    "motorcyclists"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_03_q06",
+   "lesson_id": "gb_vru_03",
+   "category": "Vulnerable road users",
+   "text": "A herd of cows is being moved along the road in front of you. What should you do?",
+   "options": [
+    "Sound your horn gently to move them along",
+    "Drive slowly through the middle of the herd",
+    "Rev your engine so they know you are there",
+    "Stop and switch off your engine until they have passed"
+   ],
+   "correct_index": 3,
+   "explanation": "Wait with the engine off until the animals have left the road.",
+   "rule": "If a herd of animals is approaching or blocking the road, stop and switch off your engine until they have left the road.",
+   "option_notes": [
+    "Rule 214 says do not use your horn near animals.",
+    "Animals may panic; wait for them to leave the road.",
+    "Revving frightens animals and is advised against.",
+    "Correct: rule 214 advises this."
+   ],
+   "tip": "Herd ahead – engine off.",
+   "source": "Highway Code rule 214",
+   "difficulty": "medium",
+   "tags": [
+    "vulnerable road users",
+    "cyclists",
+    "horses",
+    "motorcyclists"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_03_q07",
+   "lesson_id": "gb_vru_03",
+   "category": "Vulnerable road users",
+   "text": "You are waiting at a red light with an advanced stop line. The light turned red just as you crossed the first white line. What should you do?",
+   "options": [
+    "Reverse back behind the first line",
+    "Continue through the red light",
+    "Stop anywhere in the cycle box",
+    "Stop at the second white line"
+   ],
+   "correct_index": 3,
+   "explanation": "If you are already past the first line when the light turns red, stop at the second line and leave cyclists room.",
+   "rule": "Motorists must stop at the first white line at an advanced stop line when the signal is amber or red; if you have crossed it as the signal changes, stop at the second line.",
+   "option_notes": [
+    "Reversing at a junction is dangerous and not required.",
+    "You must not pass the second line on red.",
+    "You should not move further into the box than needed.",
+    "Correct: rule 178 says stop at the second line if you crossed the first when the light turned red."
+   ],
+   "tip": "Crossed the first line? Stop at the second.",
+   "source": "Highway Code rule 178",
+   "difficulty": "hard",
+   "tags": [
+    "vulnerable road users",
+    "cyclists",
+    "horses",
+    "motorcyclists"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_03_q08",
+   "lesson_id": "gb_vru_03",
+   "category": "Vulnerable road users",
+   "text": "A motorcyclist ahead looks over their right shoulder. What might they be about to do?",
+   "options": [
+    "Stop at the kerb on their left",
+    "Signal that you may overtake",
+    "Turn right or change position to the right",
+    "Check that their helmet is secure"
+   ],
+   "correct_index": 2,
+   "explanation": "A rear observation often comes just before a rider moves out or turns right.",
+   "rule": "Riders looking over their shoulder may be about to pull out, turn right or change direction; give them time and space.",
+   "option_notes": [
+    "Looking right suggests movement to the right, not stopping left.",
+    "A shoulder check is not a signal to you.",
+    "Correct: rule 212 says a rider looking over their shoulder may be about to pull out or turn right.",
+    "Riders look back to check traffic, not equipment."
+   ],
+   "tip": "Rider looks back – expect a move.",
+   "source": "Highway Code rule 212",
+   "difficulty": "hard",
+   "tags": [
+    "vulnerable road users",
+    "cyclists",
+    "horses",
+    "motorcyclists"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_vru_03_q09",
+   "lesson_id": "gb_vru_03",
+   "category": "Vulnerable road users",
+   "text": "How much room should you give a motorcyclist when overtaking compared with a car?",
+   "options": [
+    "Less, as motorcycles are narrower",
+    "At least as much as you would give a car",
+    "Only half a car width",
+    "None, if they are in a bus lane"
+   ],
+   "correct_index": 1,
+   "explanation": "Motorcyclists need at least the same space as a car, and more in poor conditions.",
+   "rule": "Give motorcyclists, cyclists, horse riders and pedestrians in the road at least as much room as you would when overtaking a car.",
+   "option_notes": [
+    "Rule 212 says give them at least as much room as a car.",
+    "Correct: rule 212 says at least as much as a car, and more in bad weather.",
+    "This is far too close and dangerous.",
+    "A bus lane does not remove the need for a safe passing gap."
+   ],
+   "tip": "Two wheels, full car's room.",
+   "source": "Highway Code rule 212",
+   "difficulty": "easy",
+   "tags": [
+    "vulnerable road users",
+    "cyclists",
+    "horses",
+    "motorcyclists"
+   ],
+   "visual_key": null
+  }
+ ]
+}
