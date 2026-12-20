@@ -53,9 +53,13 @@ if errorlevel 1 goto :fail
 
 echo.
 echo [+] Google Play AAB (play kanal, guncelleyicisiz) olusturuluyor...
+set AAB=%~dp0build\app\outputs\bundle\playRelease\app-play-release.aab
+if exist "!AAB!" del /q "!AAB!"
 call flutter build appbundle --release --flavor play
-if errorlevel 1 goto :fail
-copy /Y "%~dp0build\app\outputs\bundle\playRelease\app-play-release.aab" "!OUTDIR!\TeoriX-!VERSION!-Play.aab" >nul
+rem Flutter can report "failed to strip debug symbols" when Android SDK
+rem cmdline-tools are missing even though Gradle produced a valid AAB.
+if not exist "!AAB!" goto :fail
+copy /Y "!AAB!" "!OUTDIR!\TeoriX-!VERSION!-Play.aab" >nul
 if errorlevel 1 goto :fail
 
 echo.
