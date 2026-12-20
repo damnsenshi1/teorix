@@ -1529,5 +1529,192 @@
   "sources": [
    "Highway Code rules 127, 128, 129, 130, 135, 137, 143, 162, 163, 165"
   ]
+ },
+ {
+  "id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "module": "Sign shapes and colours",
+  "order": 34,
+  "title": "Orders, warnings and information: sign shapes",
+  "minutes": 10,
+  "summary": "How the shape and colour of a UK traffic sign tell you whether it gives an order, a warning or information, and the key order signs you must recognise.",
+  "sections": [
+   {
+    "heading": "The shape tells you the job",
+    "body": "Signs giving orders are mostly circular: those with a red ring or red circle are mostly prohibitive (telling you what you must not do), while blue circles without a red border mostly give positive instructions (telling you what you must do), such as 'turn left' or 'minimum speed'. Warning signs are mostly triangular, with a red border and the point at the top. Information signs are all rectangular, and direction signs are mostly rectangular. Plates below a sign qualify its message, for example by giving times or distances.",
+    "bullets": [
+     "Circle = order (red ring: must not; blue: must).",
+     "Triangle = warning.",
+     "Rectangle = information or direction."
+    ]
+   },
+   {
+    "heading": "Two special shapes and common orders",
+    "body": "Two order signs are exceptions to the shape rule and have shapes of their own: the octagonal 'STOP' sign and the inverted triangle 'GIVE WAY' sign. A red circle with a white horizontal bar means 'No entry for vehicular traffic'. A red ring with a number shows a maximum speed limit, while a blue circle with a number shows a minimum speed. 'No waiting' is a blue disc with a red ring and one red diagonal; 'No stopping' (clearway) is a blue disc with a red ring and a red cross. A red-ringed sign with a black arrow and a red arrow tells you to give priority to vehicles from the opposite direction.",
+    "bullets": [
+     "Octagon = STOP; inverted triangle = GIVE WAY.",
+     "Blue number in a circle = minimum speed."
+    ]
+   }
+  ],
+  "key_points": [
+   "Red circle = prohibition; blue circle = mandatory instruction.",
+   "Triangles warn; rectangles inform.",
+   "STOP is the only octagonal sign; GIVE WAY is an inverted triangle.",
+   "White bar on red = no entry."
+  ],
+  "exam_tips": [
+   "Questions often show a blue circle and ask 'what must you do' – it is a positive instruction.",
+   "Don't confuse 'No waiting' (one diagonal) with 'No stopping' (cross)."
+  ],
+  "tags": [
+   "road signs",
+   "sign shapes",
+   "order signs",
+   "warning signs"
+  ],
+  "sources": [
+   "Highway Code – Traffic signs",
+   "DfT – Know Your Traffic Signs"
+  ]
+ },
+ {
+  "id": "gb_sign_02",
+  "category": "Road and traffic signs",
+  "module": "Direction and information signs",
+  "order": 35,
+  "title": "Direction signs, route colours and countdown markers",
+  "minutes": 8,
+  "summary": "How to tell motorway, primary and local route signs apart by colour, what brown signs show and how exit countdown markers work.",
+  "sections": [
+   {
+    "heading": "Route colours",
+    "body": "Direction signs are mostly rectangular, and their colour shows the type of route. Signs on motorways have blue backgrounds. Signs on primary routes – the main roads linking important places – have green backgrounds. Signs on non-primary and local routes have white backgrounds with black borders, and white panels on a primary or motorway sign show local or non-primary routes leading from the junction ahead. Brown signs or panels show the route to tourist attractions. Learning these colours helps you plan lane changes early.",
+    "bullets": [
+     "Blue = motorway. Green = primary route. White with black border = non-primary/local.",
+     "Brown = tourist destination."
+    ]
+   },
+   {
+    "heading": "Countdown markers",
+    "body": "Countdown markers appear before exits. On motorways they are blue; each bar represents 100 yards to the exit, so three bars mean about 300 yards. Green-backed markers are used on primary routes and white-backed markers with black bars on other routes. On the approach to a concealed level crossing, white-backed markers with red bars may be used, but these bars do not represent 100-yard intervals.",
+    "bullets": [
+     "Three bars ≈ 300 yards, two ≈ 200 yards, one ≈ 100 yards."
+    ]
+   }
+  ],
+  "key_points": [
+   "Motorway signs blue; primary green; non-primary white with black border.",
+   "Brown = tourist attraction.",
+   "Each countdown bar = 100 yards.",
+   "Red-barred markers before a concealed level crossing are not 100-yard intervals."
+  ],
+  "exam_tips": [
+   "A blue panel on a green sign usually shows a motorway route from the junction.",
+   "Countdown questions: count the bars and multiply by 100 yards."
+  ],
+  "tags": [
+   "road signs",
+   "direction signs",
+   "countdown markers"
+  ],
+  "sources": [
+   "Highway Code – Traffic signs (direction signs)",
+   "DfT – Know Your Traffic Signs"
+  ]
+ },
+ {
+  "id": "gb_sign_03",
+  "category": "Road and traffic signs",
+  "module": "Road markings",
+  "order": 36,
+  "title": "Lines across and along the road",
+  "minutes": 9,
+  "summary": "The meaning of stop and give-way lines, centre lines, yellow lines, red routes, zig-zags, box junctions and 'Keep Clear' markings.",
+  "sections": [
+   {
+    "heading": "Lines across and along the road",
+    "body": "A solid white line across the road with a 'STOP' sign means stop at the line; double broken lines with a painted triangle mean give way. Centre lines that are short dashes with long gaps divide traffic; longer dashes with short gaps form a hazard warning line, which tells you there is a hazard ahead such as a bend or junction (rule 127). Double white lines restrict overtaking where the line nearest you is solid (rules 128–129). White zig-zag lines at pedestrian crossings mean no parking and no overtaking (rule 191). A yellow criss-cross box marks a box junction (rule 174).",
+    "bullets": [
+     "Give-way triangle painted on the road warns of a give-way line ahead.",
+     "'Keep Clear' markings: do not block that part of the carriageway."
+    ]
+   },
+   {
+    "heading": "Yellow and red lines",
+    "body": "Yellow lines along the edge of the road control waiting: double yellow lines mean no waiting at any time, single yellow lines mean no waiting during the times shown on nearby plates (rule 238). Yellow marks on the kerb or at the edge of the carriageway show that loading or unloading is prohibited at the times shown on nearby plates. On red routes, a double red line always means no stopping at any time, and single red lines mean no stopping during the times shown; stopping is prohibited for parking, loading and boarding or alighting, except for licensed taxis and Blue Badge holders where permitted.",
+    "bullets": [
+     "Double red = no stopping at any time.",
+     "Yellow kerb marks = loading restrictions."
+    ]
+   }
+  ],
+  "key_points": [
+   "Double yellow: no waiting at any time.",
+   "Double red: no stopping at any time.",
+   "Yellow kerb marks: loading restrictions.",
+   "Hazard warning line: long dashes, short gaps."
+  ],
+  "exam_tips": [
+   "Waiting vs stopping: yellow lines control waiting; red lines control stopping.",
+   "Long-dash centre line = hazard ahead, don't overtake unless sure."
+  ],
+  "tags": [
+   "road markings",
+   "yellow lines",
+   "red routes",
+   "box junction"
+  ],
+  "sources": [
+   "Highway Code – Road markings",
+   "Highway Code rules 127, 128, 129, 174, 191, 238"
+  ]
+ },
+ {
+  "id": "gb_sign_04",
+  "category": "Road and traffic signs",
+  "module": "Light signals",
+  "order": 37,
+  "title": "Traffic lights and other light signals",
+  "minutes": 9,
+  "summary": "The UK traffic light sequence, what red-and-amber means, flashing red lights at level crossings and fire stations, and lane control signals.",
+  "sections": [
+   {
+    "heading": "The traffic light sequence",
+    "body": "UK traffic lights run red, red and amber together, green, amber, then red again. Red means stop and wait behind the stop line. Red and amber also means stop: do not pass through or start until green shows. Green means you may go on if the way is clear; take special care if turning left or right and give way to pedestrians who are crossing. Amber means stop at the stop line; you may go on only if the amber appears after you have crossed the stop line or are so close to it that to pull up might cause a collision (rule 175). A green arrow lets you go in the direction of the arrow whatever other lights are showing.",
+    "bullets": [
+     "Red and amber still means stop.",
+     "Amber: stop unless it is unsafe to do so."
+    ]
+   },
+   {
+    "heading": "Flashing red lights and lane signals",
+    "body": "Alternately flashing red lights mean you must stop. They are used at level crossings, lifting bridges, airfields, fire stations and similar places. On some roads lane control signals are used above lanes: a green arrow means the lane is available to traffic facing the sign, a red cross means the lane is closed to traffic facing the sign, and a white diagonal arrow means change lanes in the direction shown. When traffic lights are not working, treat the junction as an unmarked junction and proceed with great care (rule 176).",
+    "bullets": [
+     "Failed lights = unmarked junction.",
+     "Flashing red = stop, always."
+    ]
+   }
+  ],
+  "key_points": [
+   "Sequence: red → red+amber → green → amber → red.",
+   "Red and amber means stop.",
+   "Alternately flashing red lights: you must stop.",
+   "Lights out of order: treat as an unmarked junction (rule 176)."
+  ],
+  "exam_tips": [
+   "The red-and-amber phase is a common trick question – you must still wait.",
+   "Lane control: green arrow open, red cross closed, white diagonal arrow move over."
+  ],
+  "tags": [
+   "road signs",
+   "traffic lights",
+   "light signals",
+   "lane control"
+  ],
+  "sources": [
+   "Highway Code – Light signals controlling traffic",
+   "Highway Code rules 175, 176"
+  ]
  }
 ]
