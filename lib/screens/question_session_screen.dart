@@ -172,8 +172,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
     }
     final used = await progress.teacherUsesToday();
     final bonus = await progress.teacherBonusToday();
-    final limit = AppConfig.freeDailyTeacherLimit +
-        (plus ? AppConfig.maxRewardedTeacherBonusesPerDay : bonus);
+    final limit = (plus ? AppConfig.plusDailyTeacherLimit : AppConfig.freeDailyTeacherLimit) + bonus;
     if (used < limit) {
       await progress.consumeTeacherUse();
       if (mounted) _showTeacherSheet(q, pro: false);
@@ -185,11 +184,11 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
       builder: (_) => AlertDialog(
         title: Text(_t('Akıllı Öğretmen Limiti','Limiet Slimme Leraar','Limit Smarter Lehrer','Smart Teacher Limit')),
         content: Text(plus
-            ? _t('Plus ile reklamsız günlük $limit Akıllı Öğretmen hakkını kullandın. Sınırsız gelişmiş kullanım için Pro’ya geçebilirsin.','Je hebt je $limit advertentievrije Slimme-Leraar-gebruiken van vandaag met Plus gebruikt. Ga naar Pro voor onbeperkt uitgebreid gebruik.','Du hast deine $limit werbefreien Smarter-Lehrer-Nutzungen mit Plus heute verwendet. Für unbegrenzte erweiterte Nutzung kannst du Pro wählen.','You used today’s $limit ad-free Smart Teacher uses with Plus. Upgrade to Pro for unlimited advanced use.')
+            ? _t('Plus ile bugünkü $limit Akıllı Öğretmen hakkını kullandın. İstersen reklam izleyerek +1 hak açabilir veya sınırsız kullanım için Pro’ya geçebilirsin.','Je hebt vandaag je $limit Slimme-Leraar-gebruiken met Plus gebruikt. Bekijk een advertentie voor +1 of ga naar Pro voor onbeperkt gebruik.','Du hast heute deine $limit Smarter-Lehrer-Nutzungen mit Plus verwendet. Sieh dir Werbung an für +1 oder wechsle zu Pro für unbegrenzte Nutzung.','You used today’s $limit Smart Teacher uses with Plus. Watch an ad for +1 or upgrade to Pro for unlimited use.')
             : _t('Bugünkü ${AppConfig.freeDailyTeacherLimit} ücretsiz akıllı açıklamanı kullandın. İstersen reklam izleyerek +1 hak açabilir veya Pro ile gelişmiş kullanıma geçebilirsin.','Je hebt vandaag ${AppConfig.freeDailyTeacherLimit} gratis slimme uitleg gebruikt. Bekijk een advertentie voor +1 of ga naar Pro.','Du hast heute ${AppConfig.freeDailyTeacherLimit} kostenlose smarte Erklärungen genutzt. Werbung ansehen für +1 oder zu Pro wechseln.','You used today’s ${AppConfig.freeDailyTeacherLimit} free smart explanations. Watch an ad for +1 or upgrade to Pro.')), 
         actions: [
           TextButton(onPressed: () => Navigator.pop(context), child: Text(_t('Kapat','Sluiten','Schließen','Close'))),
-          if (!plus && bonus < AppConfig.maxRewardedTeacherBonusesPerDay) TextButton(onPressed: () => Navigator.pop(context, 'ad'), child: Text(_t('Reklam İzle • +1','Bekijk advertentie • +1','Werbung ansehen • +1','Watch Ad • +1'))),
+          if (bonus < AppConfig.maxRewardedTeacherBonusesPerDay) TextButton(onPressed: () => Navigator.pop(context, 'ad'), child: Text(_t('Reklam İzle • +1','Bekijk advertentie • +1','Werbung ansehen • +1','Watch Ad • +1'))),
           FilledButton(onPressed: () => Navigator.pop(context, 'pro'), child: Text(_t('Pro’ya Geç','Naar Pro','Zu Pro','Go Pro'))),
         ],
       ),

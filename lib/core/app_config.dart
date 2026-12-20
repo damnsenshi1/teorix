@@ -58,8 +58,14 @@ class AppConfig {
     defaultValue: kReleaseMode ? _realRewardedId : _testRewardedId,
   );
 
+  // Plan limits (see store screen):
+  //   Free: 3 full tests + up to 3 via optional rewarded ads; banners/interstitials.
+  //   Plus: no banners/interstitials; 6 full tests + optional rewarded extras.
+  //   Pro:  no ads at all; unlimited.
   static const freeDailyExamLimit = 3;
+  static const plusDailyExamLimit = 6;
   static const freeDailyTeacherLimit = 3;
+  static const plusDailyTeacherLimit = 8;
   static const proDailyTeacherFairUse = 40;
   static const maxRewardedExamBonusesPerDay = 3;
   static const maxRewardedTeacherBonusesPerDay = 5;

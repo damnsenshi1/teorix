@@ -50,10 +50,10 @@ class _ExamGateScreenState extends State<ExamGateScreen> {
     if (mounted) setState(() => loading = false);
   }
 
-  int get freeFullExamAllowance => AppConfig.freeDailyExamLimit +
-      (plus ? AppConfig.maxRewardedExamBonusesPerDay : rewardedBonus);
+  int get freeFullExamAllowance =>
+      (plus ? AppConfig.plusDailyExamLimit : AppConfig.freeDailyExamLimit) + rewardedBonus;
   bool get fullExamAllowed => pro || fullExamCount < freeFullExamAllowance;
-  bool get canEarnRewardedBonus => !pro && !plus && rewardedBonus < AppConfig.maxRewardedExamBonusesPerDay;
+  bool get canEarnRewardedBonus => !pro && rewardedBonus < AppConfig.maxRewardedExamBonusesPerDay;
 
   Future<void> _watch() async {
     if (!canEarnRewardedBonus) return;
@@ -206,7 +206,7 @@ class _ExamGateScreenState extends State<ExamGateScreen> {
                       pro
                           ? _t('Pro üyelik: tam denemeler sınırsız.','Pro: onbeperkte volledige examens.','Pro: unbegrenzte vollständige Prüfungen.','Pro: unlimited full tests.')
                           : plus
-                              ? _t('Plus: reklamsız kullanım ve günde $freeFullExamAllowance tam deneme. Hızlı 5/10 sınırsız.','Plus: advertentievrij en $freeFullExamAllowance volledige examens per dag. Snel 5/10 onbeperkt.','Plus: werbefrei und $freeFullExamAllowance vollständige Prüfungen pro Tag. Schnell 5/10 unbegrenzt.','Plus: ad-free with $freeFullExamAllowance full tests per day. Quick 5/10 is unlimited.')
+                              ? _t('Plus: zorunlu reklam yok, günde $freeFullExamAllowance tam deneme. Hızlı 5/10 sınırsız.','Plus: advertentievrij en $freeFullExamAllowance volledige examens per dag. Snel 5/10 onbeperkt.','Plus: werbefrei und $freeFullExamAllowance vollständige Prüfungen pro Tag. Schnell 5/10 unbegrenzt.','Plus: ad-free with $freeFullExamAllowance full tests per day. Quick 5/10 is unlimited.')
                               : _t('Dersler ve Hızlı 5/10 sınırsız. Günde ${AppConfig.freeDailyExamLimit} tam deneme ücretsiz${rewardedBonus > 0 ? ' + $rewardedBonus reklam bonusu' : ''}.','Lessen en Snel 5/10 zijn onbeperkt. ${AppConfig.freeDailyExamLimit} volledige examens per dag zijn gratis${rewardedBonus > 0 ? ' + $rewardedBonus advertentiebonus' : ''}.','Lektionen und Schnell 5/10 sind unbegrenzt. ${AppConfig.freeDailyExamLimit} vollständige Prüfungen pro Tag sind gratis${rewardedBonus > 0 ? ' + $rewardedBonus Werbebonus' : ''}.','Lessons and Quick 5/10 are unlimited. ${AppConfig.freeDailyExamLimit} full tests per day are free${rewardedBonus > 0 ? ' + $rewardedBonus ad bonus' : ''}.'),
                       style: const TextStyle(color: TxColors.muted, fontSize: 12, height: 1.4),
                     ),
