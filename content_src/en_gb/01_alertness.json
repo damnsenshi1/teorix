@@ -1,0 +1,922 @@
+{
+ "lessons": [
+  {
+   "id": "gb_alert_01",
+   "category": "Alertness",
+   "module": "Observation",
+   "order": 0,
+   "title": "Mirrors, blind spots and the MSM routine",
+   "minutes": 9,
+   "summary": "How to use mirrors, shoulder checks and the Mirrors–Signal–Manoeuvre routine so that you see other road users before you move off, change lane or turn.",
+   "sections": [
+    {
+     "heading": "Mirrors–Signal–Manoeuvre",
+     "body": "The Highway Code reminder for every change of speed or direction is Mirrors, Signal, Manoeuvre (rule 161). Check your mirrors first so you know what is behind and beside you, signal only if it would help another road user, and then make the manoeuvre. Mirrors must be used frequently and in good time, not as a last-second glance when the manoeuvre has already started.",
+     "bullets": [
+      "Mirrors before signalling, signal before manoeuvring.",
+      "A signal warns others of your intention; it never gives you priority (rule 103).",
+      "Do not rely on signals from others: an indicator may have been left on by mistake (rule 104)."
+     ]
+    },
+    {
+     "heading": "Blind spots and moving off",
+     "body": "Mirrors leave areas that they cannot show, called blind spots. Before moving off you should use all mirrors, look round over your shoulder to cover the blind spot, signal if necessary and move off only when it is safe (rule 159). Before changing lane, check mirrors and take a sideways glance so that nobody has to change speed or course because of you (rule 133).",
+     "bullets": [
+      "Cyclists and motorcyclists are easy to hide in a blind spot or behind a roof pillar (rule 211).",
+      "At junctions, take a second, longer look for two-wheelers before you emerge."
+     ]
+    }
+   ],
+   "key_points": [
+    "Routine: Mirrors – Signal – Manoeuvre (rule 161).",
+    "Look over your shoulder for the blind spot before moving off (rule 159).",
+    "A signal does not give you priority (rule 103).",
+    "A sideways glance is needed before changing lane (rule 133)."
+   ],
+   "exam_tips": [
+    "Questions often ask what you should do FIRST – the answer is almost always to check your mirrors.",
+    "Watch for options that suggest signalling gives you the right to move; it never does."
+   ],
+   "tags": [
+    "alertness",
+    "mirrors",
+    "blind spot",
+    "MSM"
+   ],
+   "sources": [
+    "Highway Code rules 103, 104, 133, 159, 161, 211"
+   ]
+  },
+  {
+   "id": "gb_alert_02",
+   "category": "Alertness",
+   "module": "Distractions",
+   "order": 0,
+   "title": "Phones, sat navs and in-car distractions",
+   "minutes": 9,
+   "summary": "The mobile phone law, what counts as a distraction and why driver-assistance systems never take away your responsibility.",
+   "sections": [
+    {
+     "heading": "The hand-held device law",
+     "body": "You must not use a hand-held mobile phone or similar device while driving, and this includes when stopped in traffic, queuing at lights or supervising a learner (rule 149). The only exceptions are calling 999 or 112 in a genuine emergency when it is unsafe or impractical to stop, making a contactless payment in a vehicle that is not moving (for example at a drive-through), or using the device to park remotely. The penalty is 6 penalty points and a £200 fine; a driver within 2 years of passing the test will lose their licence.",
+     "bullets": [
+      "Hand-held use is illegal even with the engine idling at red lights.",
+      "Hands-free is not banned, but you can still be prosecuted if you are not in proper control."
+     ]
+    },
+    {
+     "heading": "Other distractions",
+     "body": "Hands-free equipment, sat navs, music and passengers all draw attention away from the road. Rule 148 lists loud music, reading maps, inserting or adjusting audio, arguing with passengers, eating, drinking and smoking as distractions to avoid. Rule 150 says driver-assistance systems such as cruise control or lane-keeping help, but you remain responsible for the vehicle at all times. Set your route before you set off and stop somewhere safe if you need to change it.",
+     "bullets": [
+      "Find a safe place to stop before using a phone or reprogramming a sat nav.",
+      "Let calls go to voicemail and listen later."
+     ]
+    }
+   ],
+   "key_points": [
+    "Hand-held phone while driving: 6 points and £200 fine.",
+    "New drivers (within 2 years of passing) lose their licence for 6 points.",
+    "Exception: 999/112 emergency when unsafe or impractical to stop.",
+    "Driver assistance systems do not remove driver responsibility (rule 150)."
+   ],
+   "exam_tips": [
+    "'Stationary in traffic' is still 'driving' for the phone rule.",
+    "Hands-free is legal but still a distraction – look for the option about stopping safely."
+   ],
+   "tags": [
+    "alertness",
+    "mobile phone",
+    "distraction",
+    "sat nav"
+   ],
+   "sources": [
+    "Highway Code rules 148, 149, 150",
+    "GOV.UK – Using mobile phones when driving: the law"
+   ]
+  },
+  {
+   "id": "gb_alert_03",
+   "category": "Alertness",
+   "module": "Fatigue and visibility",
+   "order": 0,
+   "title": "Tiredness, dazzle and staying focused",
+   "minutes": 8,
+   "summary": "How tiredness, bright sunlight and dazzle reduce your alertness, and the Highway Code advice on breaks and on seeing clearly.",
+   "sections": [
+    {
+     "heading": "Tiredness",
+     "body": "Tiredness is a major cause of serious collisions, especially on long, monotonous roads such as motorways. Rule 91 says you should not begin a journey if you are tired, should avoid driving between midnight and 6 am when you would normally be asleep, and should take a break of at least 15 minutes every two hours. If you feel sleepy, stop in a safe place – not the hard shoulder of a motorway. Opening a window or turning up the radio only helps for a short time.",
+     "bullets": [
+      "Plan breaks into long journeys before setting off.",
+      "The most effective remedies are a caffeine drink followed by a short nap (rule 91).",
+      "On motorways, leave at the next exit or service area (rule 262)."
+     ]
+    },
+    {
+     "heading": "Dazzle and seeing clearly",
+     "body": "Bright low sun and oncoming headlights can make you briefly blind. Rule 93 says slow down, and if necessary stop, if you are dazzled by bright sunlight. Rule 115 says that if you are dazzled by oncoming headlights you should slow down and if necessary stop. Do not wear tinted glasses, lenses or visors at night or in poor visibility (rule 94), and keep windows and mirrors clean.",
+     "bullets": [
+      "Never retaliate by switching to main beam.",
+      "Keep the windscreen clean inside and out to reduce glare."
+     ]
+    }
+   ],
+   "key_points": [
+    "Break of at least 15 minutes every 2 hours (rule 91).",
+    "Avoid driving between midnight and 6 am if you would normally be asleep.",
+    "Dazzled by sun or headlights: slow down, stop if necessary (rules 93, 115).",
+    "No tinted glasses at night (rule 94)."
+   ],
+   "exam_tips": [
+    "Opening a window and loud music are only temporary measures – the right answer is to stop and rest.",
+    "Remember: you must not stop on the motorway hard shoulder just because you are tired."
+   ],
+   "tags": [
+    "alertness",
+    "tiredness",
+    "fatigue",
+    "dazzle"
+   ],
+   "sources": [
+    "Highway Code rules 91, 93, 94, 115, 262"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "gb_alert_01_q01",
+   "lesson_id": "gb_alert_01",
+   "category": "Alertness",
+   "text": "You want to pull out from behind a parked car. What should you do before signalling?",
+   "options": [
+    "Move forward slowly so other drivers notice you",
+    "Check all your mirrors and the blind spot",
+    "Sound the horn to warn drivers behind",
+    "Switch on dipped headlights"
+   ],
+   "correct_index": 1,
+   "explanation": "Observation comes first: mirrors and a look over your shoulder, then a signal if needed, then move off when it is safe.",
+   "rule": "Before moving off use all mirrors, look round for the blind spot, signal if necessary and move off only when safe.",
+   "option_notes": [
+    "Edging out before you have looked puts you into the path of traffic you have not yet seen.",
+    "Correct: rule 159 says use all mirrors and look round for the blind spot before signalling and moving off.",
+    "The horn is only to warn others of your presence when there is danger, not a substitute for observation.",
+    "Lights may help you be seen but do nothing to show you what is coming from behind."
+   ],
+   "tip": "Mirrors always come before the signal.",
+   "source": "Highway Code rule 159",
+   "difficulty": "easy",
+   "tags": [
+    "alertness",
+    "mirrors",
+    "blind spot",
+    "MSM"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_01_q02",
+   "lesson_id": "gb_alert_01",
+   "category": "Alertness",
+   "text": "What does the routine 'MSM' stand for in the Highway Code?",
+   "options": [
+    "Move, Steer, Mirror",
+    "Mirror, Speed, Manoeuvre",
+    "Mirrors, Signal, Manoeuvre",
+    "Monitor, Slow, Move"
+   ],
+   "correct_index": 2,
+   "explanation": "The routine is Mirrors–Signal–Manoeuvre: look, tell others if it helps them, then act.",
+   "rule": "Use mirrors frequently and always before signalling or changing speed or direction; remember Mirrors–Signal–Manoeuvre.",
+   "option_notes": [
+    "The order is wrong and 'move' before looking is exactly what the routine is designed to prevent.",
+    "Speed is adjusted as part of the manoeuvre, but the middle step of the routine is the signal.",
+    "Correct: rule 161 gives Mirrors–Signal–Manoeuvre as the basic routine.",
+    "This is not a Highway Code routine; it misses both the mirror check and the signal."
+   ],
+   "tip": "Look, tell, turn.",
+   "source": "Highway Code rule 161",
+   "difficulty": "easy",
+   "tags": [
+    "alertness",
+    "mirrors",
+    "blind spot",
+    "MSM"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_01_q03",
+   "lesson_id": "gb_alert_01",
+   "category": "Alertness",
+   "text": "Why should you take a quick look over your shoulder before changing lane, even after checking the mirrors?",
+   "options": [
+    "To make eye contact with the driver behind",
+    "Because the law requires you to signal with your head",
+    "Mirrors do not show every area beside the car",
+    "So you can see the vehicle directly in front"
+   ],
+   "correct_index": 2,
+   "explanation": "The blind spot beside and slightly behind the car is not covered by the mirrors, so a sideways look is needed.",
+   "rule": "Before changing lane, use mirrors and, if necessary, take a quick sideways glance to check the blind spot.",
+   "option_notes": [
+    "Eye contact is not the purpose; the driver behind may be in a position your look would not even reach.",
+    "There is no such head-signal requirement; the glance is for your own observation.",
+    "Correct: mirrors leave blind spots, so rule 133 and rule 161 advise a sideways glance.",
+    "The vehicle in front is seen through the windscreen, not over your shoulder."
+   ],
+   "tip": "Mirrors show most, not all.",
+   "source": "Highway Code rules 133 and 161",
+   "difficulty": "medium",
+   "tags": [
+    "alertness",
+    "mirrors",
+    "blind spot",
+    "MSM"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_01_q04",
+   "lesson_id": "gb_alert_01",
+   "category": "Alertness",
+   "text": "Another car ahead has its left indicator flashing as it approaches a side road on the left. What is the safest assumption?",
+   "options": [
+    "It will definitely turn left, so you can pull out of that side road now",
+    "It may not turn; wait until it is clearly turning before you act",
+    "It is signalling to let you out of the side road",
+    "It intends to stop, so you can overtake it immediately"
+   ],
+   "correct_index": 1,
+   "explanation": "Wait for the vehicle's actual movement to confirm the signal; indicators are sometimes left on.",
+   "rule": "Be aware that another road user's indicator might not have been cancelled.",
+   "option_notes": [
+    "Rule 104 warns that an indicator may not have been cancelled; pulling out on that basis is a classic crash cause.",
+    "Correct: be aware that a signal may have been left on by mistake (rule 104).",
+    "A direction indicator signals the driver's own intention, never permission for you.",
+    "An indicator does not mean the car is stopping, and overtaking near a junction is advised against (rule 167)."
+   ],
+   "tip": "Trust movement, not lights.",
+   "source": "Highway Code rule 104",
+   "difficulty": "medium",
+   "tags": [
+    "alertness",
+    "mirrors",
+    "blind spot",
+    "MSM"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_01_q05",
+   "lesson_id": "gb_alert_01",
+   "category": "Alertness",
+   "text": "Which road users are particularly easy to miss when you emerge from a junction?",
+   "options": [
+    "Motorcyclists and cyclists",
+    "Buses and coaches",
+    "Lorries with flashing amber beacons",
+    "Vehicles with headlights on"
+   ],
+   "correct_index": 0,
+   "explanation": "Two-wheelers are narrow and can be hidden by window pillars, parked vehicles and other traffic.",
+   "rule": "Look out for motorcyclists and cyclists at junctions; they may be approaching faster than you think.",
+   "option_notes": [
+    "Correct: rule 211 says they are often difficult to see, especially at junctions.",
+    "Large vehicles are hard to miss; the danger with them is more about their size and blind spots.",
+    "Amber beacons are designed to make slow vehicles more noticeable, not less.",
+    "Lit vehicles are generally more visible, so they are not the main group you miss."
+   ],
+   "tip": "Think bike: look twice.",
+   "source": "Highway Code rule 211",
+   "difficulty": "easy",
+   "tags": [
+    "alertness",
+    "mirrors",
+    "blind spot",
+    "MSM"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_01_q06",
+   "lesson_id": "gb_alert_01",
+   "category": "Alertness",
+   "text": "A car pillar is blocking part of your view to the right at a T-junction. What should you do?",
+   "options": [
+    "Rely on your right-hand door mirror instead",
+    "Pull out briskly so you spend less time in the junction",
+    "Move your head to look around the pillar before emerging",
+    "Wait for the driver behind to sound the horn when it is clear"
+   ],
+   "correct_index": 2,
+   "explanation": "Moving your head changes the angle so a cyclist or motorcyclist hidden behind the pillar comes into view.",
+   "rule": "Look carefully for motorcyclists and cyclists at junctions; they may be hidden from view.",
+   "option_notes": [
+    "Door mirrors look behind, not along the road you are joining.",
+    "Speed does not fix poor observation and can bring you into the path of a hidden rider.",
+    "Correct: a hidden two-wheeler is the risk rule 211 describes, so change your viewing angle before you go.",
+    "Responsibility for observation is yours; other drivers cannot see the road for you."
+   ],
+   "tip": "Lean, look, then go.",
+   "source": "Highway Code rule 211",
+   "difficulty": "medium",
+   "tags": [
+    "alertness",
+    "mirrors",
+    "blind spot",
+    "MSM"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_01_q07",
+   "lesson_id": "gb_alert_01",
+   "category": "Alertness",
+   "text": "You signalled right to change lane on a dual carriageway, but a car is now alongside in that lane. What is the correct action?",
+   "options": [
+    "Continue the lane change because you signalled first",
+    "Brake hard to drop behind the car",
+    "Stay in your lane and wait until it is safe",
+    "Sound your horn so the other driver moves over"
+   ],
+   "correct_index": 2,
+   "explanation": "The lane change can only happen when it causes nobody to change course; your earlier signal changes nothing.",
+   "rule": "Signal before changing lane, but move only when it is safe and will not cause others to alter speed or course.",
+   "option_notes": [
+    "A signal gives no priority (rule 103); moving across would force the other driver to brake or swerve.",
+    "Harsh braking without checking behind creates a new danger for following traffic.",
+    "Correct: rule 133 says change lane only when nobody will have to alter speed or direction.",
+    "The horn is not a way of claiming space; the other driver has every right to stay in their lane."
+   ],
+   "tip": "A signal is a request, not a right.",
+   "source": "Highway Code rules 103 and 133",
+   "difficulty": "hard",
+   "tags": [
+    "alertness",
+    "mirrors",
+    "blind spot",
+    "MSM"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_01_q08",
+   "lesson_id": "gb_alert_01",
+   "category": "Alertness",
+   "text": "When should you check your mirrors as you approach a hazard such as a parked lorry?",
+   "options": [
+    "Only once you are alongside the lorry",
+    "Only if you intend to signal",
+    "Only on roads with more than one lane",
+    "Early, before changing speed or position"
+   ],
+   "correct_index": 3,
+   "explanation": "Mirror checks must come in good time so you know what is behind before you slow or move out.",
+   "rule": "Use your mirrors frequently so you always know what is behind and to each side, and in good time before changing speed or direction.",
+   "option_notes": [
+    "By then it is too late to plan; you may already be in someone's path.",
+    "Rule 161 says mirrors are needed before changing speed or direction, not just before signalling.",
+    "Traffic, including cyclists, can be behind you on any road.",
+    "Correct: use mirrors in good time, before any change of speed or direction (rule 161)."
+   ],
+   "tip": "Early mirrors, early plan.",
+   "source": "Highway Code rule 161",
+   "difficulty": "medium",
+   "tags": [
+    "alertness",
+    "mirrors",
+    "blind spot",
+    "MSM"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_02_q01",
+   "lesson_id": "gb_alert_02",
+   "category": "Alertness",
+   "text": "You are stopped at red traffic lights and your phone rings. What does the law say?",
+   "options": [
+    "You may answer it because the car is not moving",
+    "You may answer it if the handbrake is on",
+    "You must not pick it up while you are driving, even at the lights",
+    "You may answer it if you keep the call under a minute"
+   ],
+   "correct_index": 2,
+   "explanation": "Waiting at lights still counts as driving, so hand-held use is not allowed.",
+   "rule": "You must not use a hand-held phone or similar device while driving, including when stopped at lights or queuing in traffic.",
+   "option_notes": [
+    "Rule 149 states that the ban also applies when stopped at traffic lights or queuing in traffic.",
+    "The handbrake makes no difference; you are still in charge of a vehicle on the road with the engine running.",
+    "Correct: hand-held use is banned while stopped in traffic as well as while moving.",
+    "There is no time allowance; any hand-held use while driving is an offence."
+   ],
+   "tip": "Engine on, phone off.",
+   "source": "Highway Code rule 149",
+   "difficulty": "easy",
+   "tags": [
+    "alertness",
+    "mobile phone",
+    "distraction",
+    "sat nav"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_02_q02",
+   "lesson_id": "gb_alert_02",
+   "category": "Alertness",
+   "text": "What is the fixed penalty for using a hand-held phone while driving?",
+   "options": [
+    "3 penalty points and a £100 fine",
+    "6 penalty points and a £100 fine",
+    "3 penalty points and a £200 fine",
+    "6 penalty points and a £200 fine"
+   ],
+   "correct_index": 3,
+   "explanation": "The fixed penalty for hand-held use is six points on your licence plus a two-hundred-pound fine.",
+   "rule": "Using a hand-held device while driving is punishable by 6 penalty points and a £200 fine.",
+   "option_notes": [
+    "That is the minimum penalty for speeding, not for phone use.",
+    "The points are right but the fine was raised to £200.",
+    "The fine is right but the offence carries 6 points.",
+    "Correct: GOV.UK states 6 points and a £200 fine."
+   ],
+   "tip": "Six and two hundred.",
+   "source": "GOV.UK – Using mobile phones when driving: the law",
+   "difficulty": "easy",
+   "tags": [
+    "alertness",
+    "mobile phone",
+    "distraction",
+    "sat nav"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_02_q03",
+   "lesson_id": "gb_alert_02",
+   "category": "Alertness",
+   "text": "You passed your test 14 months ago. What happens if you are caught using a hand-held phone while driving?",
+   "options": [
+    "You get a warning letter because you are a new driver",
+    "Your licence is revoked and you must retake both tests",
+    "You must attend a speed awareness course",
+    "You get 3 points and keep your licence"
+   ],
+   "correct_index": 1,
+   "explanation": "The phone offence carries 6 points, the exact threshold that revokes a licence within 2 years of passing.",
+   "rule": "A new driver's licence is revoked if they get 6 or more points within 2 years of passing their test.",
+   "option_notes": [
+    "There is no warning scheme; new drivers face stricter, not softer, rules.",
+    "Correct: 6 points within 2 years of passing means revocation, and the phone offence alone carries 6 points.",
+    "Speed awareness courses relate to speeding, not phone offences.",
+    "The phone offence carries 6 points, which is enough to revoke a new driver's licence."
+   ],
+   "tip": "New driver + phone = back to L plates.",
+   "source": "GOV.UK – Penalty points: new drivers; Using mobile phones when driving",
+   "difficulty": "medium",
+   "tags": [
+    "alertness",
+    "mobile phone",
+    "distraction",
+    "sat nav"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_02_q04",
+   "lesson_id": "gb_alert_02",
+   "category": "Alertness",
+   "text": "In which situation may you hold your phone to make a call while driving?",
+   "options": [
+    "To tell someone you are running late",
+    "When the road is clear and traffic is light",
+    "When you are driving below 20 mph",
+    "To call 999 in an emergency when it is unsafe to stop"
+   ],
+   "correct_index": 3,
+   "explanation": "The only call exception is an emergency call to 999 or 112 when stopping would be unsafe or impractical.",
+   "rule": "You may use a hand-held device to call 999 or 112 in a genuine emergency when it is unsafe or impractical to stop.",
+   "option_notes": [
+    "This is not an emergency, so you must stop safely and park before making the call.",
+    "Road conditions do not create an exception to the hand-held ban.",
+    "There is no speed-based exception to the law.",
+    "Correct: calling 999 or 112 in an emergency when it is unsafe or impractical to stop is the exception."
+   ],
+   "tip": "Emergency only, and only if you cannot stop.",
+   "source": "Highway Code rule 149",
+   "difficulty": "medium",
+   "tags": [
+    "alertness",
+    "mobile phone",
+    "distraction",
+    "sat nav"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_02_q05",
+   "lesson_id": "gb_alert_02",
+   "category": "Alertness",
+   "text": "You need to change the destination on your sat nav during a journey. What should you do?",
+   "options": [
+    "Change it while driving slowly in the left lane",
+    "Ask the passenger to hold the device in front of you",
+    "Stop in a safe place before changing it",
+    "Change it at the next red traffic light"
+   ],
+   "correct_index": 2,
+   "explanation": "Programming a sat nav needs your attention, so do it only when you are safely parked.",
+   "rule": "Avoid distractions such as reading maps or adjusting devices while driving; you must have full control of your vehicle.",
+   "option_notes": [
+    "Reprogramming while moving takes your eyes and attention off the road.",
+    "A device held in front of you blocks your view and still distracts you.",
+    "Correct: set the route before the journey and only adjust it when safely stopped.",
+    "Stopped at lights still counts as driving, and the lights may change while you are looking down."
+   ],
+   "tip": "Plan the route at the kerb, not on the move.",
+   "source": "Highway Code rules 148 and 149",
+   "difficulty": "medium",
+   "tags": [
+    "alertness",
+    "mobile phone",
+    "distraction",
+    "sat nav"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_02_q06",
+   "lesson_id": "gb_alert_02",
+   "category": "Alertness",
+   "text": "Your car has adaptive cruise control and lane-keeping assistance. On the motorway, what is your responsibility?",
+   "options": [
+    "The system is in charge, so you only need to monitor warnings",
+    "You remain responsible for the car and must stay alert",
+    "You may use a hand-held phone because the car is steering",
+    "You can rest your eyes briefly while the system tracks the lane"
+   ],
+   "correct_index": 1,
+   "explanation": "Assistance features help, but the driver stays fully responsible and must be ready to take over at any moment.",
+   "rule": "You remain responsible for your vehicle at all times when using driver-assistance systems.",
+   "option_notes": [
+    "Driver-assistance systems are aids; the law treats you as in control.",
+    "Correct: rule 150 says you must not rely on driver-assistance systems and you remain responsible.",
+    "Hand-held use is still illegal; lane-keeping does not change rule 149.",
+    "Any loss of attention makes you unable to react when the system fails or disengages."
+   ],
+   "tip": "Assist, not autopilot.",
+   "source": "Highway Code rule 150",
+   "difficulty": "hard",
+   "tags": [
+    "alertness",
+    "mobile phone",
+    "distraction",
+    "sat nav"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_02_q07",
+   "lesson_id": "gb_alert_02",
+   "category": "Alertness",
+   "text": "Which of these is listed in the Highway Code as a distraction you should avoid while driving?",
+   "options": [
+    "Checking your mirrors regularly",
+    "Arguing with your passengers",
+    "Looking well ahead for hazards",
+    "Using dipped headlights in dull weather"
+   ],
+   "correct_index": 1,
+   "explanation": "Emotional conversations take attention away from the road, which is why rule 148 lists them.",
+   "rule": "Avoid distractions such as loud music, reading maps, adjusting audio, arguing, eating, drinking and smoking.",
+   "option_notes": [
+    "Mirror checks are an essential part of observation, not a distraction (rule 161).",
+    "Correct: rule 148 includes arguing with passengers or other road users among distractions.",
+    "Scanning ahead is exactly what good observation needs.",
+    "Rule 115 recommends dipped headlights in dull daytime weather; it is not a distraction."
+   ],
+   "tip": "Calm car, clear head.",
+   "source": "Highway Code rule 148",
+   "difficulty": "medium",
+   "tags": [
+    "alertness",
+    "mobile phone",
+    "distraction",
+    "sat nav"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_02_q08",
+   "lesson_id": "gb_alert_02",
+   "category": "Alertness",
+   "text": "You are using a hands-free phone kit and the conversation becomes complicated. What should you do?",
+   "options": [
+    "Carry on; hands-free calls can never lead to prosecution",
+    "Hold the phone closer to hear better",
+    "Speed up so you reach your destination sooner",
+    "End the call or stop safely to continue it"
+   ],
+   "correct_index": 3,
+   "explanation": "Hands-free is legal but distracting; if it affects your attention, end the call or stop safely.",
+   "rule": "Hands-free use is legal, but you could be prosecuted if it distracts you and you are not in proper control.",
+   "option_notes": [
+    "Rule 149 warns that you can still be prosecuted if a hands-free call means you are not in proper control.",
+    "Holding the phone turns it into the hand-held offence.",
+    "Higher speed with divided attention increases the danger.",
+    "Correct: hands-free calls still distract, so find a safe place to stop if you need to talk."
+   ],
+   "tip": "If the call needs thought, it needs a stop.",
+   "source": "Highway Code rule 149",
+   "difficulty": "hard",
+   "tags": [
+    "alertness",
+    "mobile phone",
+    "distraction",
+    "sat nav"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_02_q09",
+   "lesson_id": "gb_alert_02",
+   "category": "Alertness",
+   "text": "When can you legally hold your phone to pay contactlessly in your car?",
+   "options": [
+    "When the vehicle is not moving, for example at a drive-through",
+    "At any time, if the payment is under £100",
+    "While moving slowly in a queue for a car park",
+    "Only when the engine is switched off on a motorway"
+   ],
+   "correct_index": 0,
+   "explanation": "The contactless payment exception only applies when the vehicle is stationary, such as at a drive-through window.",
+   "rule": "You can use a device for contactless payment in a vehicle that is not moving.",
+   "option_notes": [
+    "Correct: GOV.UK allows contactless payment in a vehicle that is not moving.",
+    "The exception depends on the car not moving, not the amount.",
+    "A moving vehicle does not qualify for the contactless exception.",
+    "Stopping on a motorway is only for emergencies, and this is not the rule's condition."
+   ],
+   "tip": "Pay when parked, not when rolling.",
+   "source": "GOV.UK – Using mobile phones when driving: the law",
+   "difficulty": "medium",
+   "tags": [
+    "alertness",
+    "mobile phone",
+    "distraction",
+    "sat nav"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_03_q01",
+   "lesson_id": "gb_alert_03",
+   "category": "Alertness",
+   "text": "On a long journey, how often does the Highway Code recommend taking a break?",
+   "options": [
+    "At least 15 minutes every hour",
+    "At least 15 minutes every two hours",
+    "At least 30 minutes every four hours",
+    "At least 5 minutes every three hours"
+   ],
+   "correct_index": 1,
+   "explanation": "Rule 91 recommends a minimum 15-minute break every two hours of driving.",
+   "rule": "Take a break of at least 15 minutes every two hours on long journeys.",
+   "option_notes": [
+    "This is more frequent than the Code requires; the guideline is every two hours.",
+    "Correct: rule 91 recommends a break of at least 15 minutes every two hours.",
+    "Four hours is far too long; tiredness builds up well before then.",
+    "Both the interval and the length of the break are wrong."
+   ],
+   "tip": "Two hours, fifteen minutes.",
+   "source": "Highway Code rule 91",
+   "difficulty": "easy",
+   "tags": [
+    "alertness",
+    "tiredness",
+    "fatigue",
+    "dazzle"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_03_q02",
+   "lesson_id": "gb_alert_03",
+   "category": "Alertness",
+   "text": "You start to feel sleepy while driving on a motorway. What should you do?",
+   "options": [
+    "Stop on the hard shoulder and take a short nap",
+    "Open the window and keep driving to your destination",
+    "Drive faster to finish the journey sooner",
+    "Leave at the next exit or service area and rest"
+   ],
+   "correct_index": 3,
+   "explanation": "Get off the motorway at the next exit or service area and take a proper break.",
+   "rule": "If you feel tired, leave the motorway at the next exit or services and stop until you are refreshed.",
+   "option_notes": [
+    "The hard shoulder is for emergencies only; tiredness is not an emergency reason to stop there (rule 271).",
+    "Fresh air only helps for a short time and does not cure tiredness.",
+    "Higher speed with reduced alertness greatly increases the risk.",
+    "Correct: rule 262 advises leaving the motorway at the next exit or services to rest."
+   ],
+   "tip": "Sleepy? Next exit, not hard shoulder.",
+   "source": "Highway Code rules 91 and 262",
+   "difficulty": "medium",
+   "tags": [
+    "alertness",
+    "tiredness",
+    "fatigue",
+    "dazzle"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_03_q03",
+   "lesson_id": "gb_alert_03",
+   "category": "Alertness",
+   "text": "During which hours does the Highway Code advise you to avoid driving if you would normally be asleep?",
+   "options": [
+    "Between 10 pm and 4 am",
+    "Between midnight and 6 am",
+    "Between 2 am and 8 am",
+    "Between 9 pm and midnight"
+   ],
+   "correct_index": 1,
+   "explanation": "The body's natural low point is in the early hours, so rule 91 names midnight to 6 am.",
+   "rule": "Avoid undertaking long journeys between midnight and 6 am, when natural alertness is at a minimum.",
+   "option_notes": [
+    "Close, but the Code gives a different time window.",
+    "Correct: rule 91 says avoid undertaking long journeys between midnight and 6 am.",
+    "This includes normal waking hours for many drivers and is not the Code's window.",
+    "Many people are still awake then; the Code names the early hours."
+   ],
+   "tip": "Midnight to six = risky hours.",
+   "source": "Highway Code rule 91",
+   "difficulty": "medium",
+   "tags": [
+    "alertness",
+    "tiredness",
+    "fatigue",
+    "dazzle"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_03_q04",
+   "lesson_id": "gb_alert_03",
+   "category": "Alertness",
+   "text": "According to the Highway Code, what is the most effective short-term action when you feel sleepy on a journey?",
+   "options": [
+    "Turn up the radio and open a window",
+    "Eat a large meal and continue",
+    "Drink two cups of strong coffee and take a 15-minute nap",
+    "Chew gum and drive with the air conditioning cold"
+   ],
+   "correct_index": 2,
+   "explanation": "Rule 91 names a caffeine drink combined with a short nap of at least 15 minutes as the most effective counter-measure.",
+   "rule": "If you feel sleepy, stop in a safe place; the most effective remedies are a caffeine drink and a short nap.",
+   "option_notes": [
+    "These only help for a short time and do not reduce the underlying tiredness.",
+    "A heavy meal can make drowsiness worse.",
+    "Correct: rule 91 says the most effective ways to counter sleepiness are a caffeine drink and a short nap.",
+    "Like the radio, this may keep you going briefly but is not effective."
+   ],
+   "tip": "Caffeine plus nap, then decide.",
+   "source": "Highway Code rule 91",
+   "difficulty": "hard",
+   "tags": [
+    "alertness",
+    "tiredness",
+    "fatigue",
+    "dazzle"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_03_q05",
+   "lesson_id": "gb_alert_03",
+   "category": "Alertness",
+   "text": "You are driving into low, bright sunshine and can hardly see the road. What should you do?",
+   "options": [
+    "Keep your speed and follow the car in front closely",
+    "Switch on your rear fog lights",
+    "Slow down and stop if necessary",
+    "Look at the kerb and speed up to get past the glare"
+   ],
+   "correct_index": 2,
+   "explanation": "Reduce speed so that you can stop within the distance you can see, stopping if needed.",
+   "rule": "Slow down, and if necessary stop, if you are dazzled by bright sunlight.",
+   "option_notes": [
+    "Following closely leaves no time to react when you cannot see properly.",
+    "Rear fog lights do not help you see and can dazzle drivers behind.",
+    "Correct: rule 93 says slow down, or stop if necessary, if dazzled by bright sunlight.",
+    "You still cannot see hazards ahead; speeding up increases the risk."
+   ],
+   "tip": "Can't see? Slow down.",
+   "source": "Highway Code rule 93",
+   "difficulty": "easy",
+   "tags": [
+    "alertness",
+    "tiredness",
+    "fatigue",
+    "dazzle"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_03_q06",
+   "lesson_id": "gb_alert_03",
+   "category": "Alertness",
+   "text": "You are dazzled at night by the headlights of an oncoming vehicle. What should you do?",
+   "options": [
+    "Switch to main beam to warn the other driver",
+    "Slow down and stop if necessary",
+    "Close one eye until the vehicle has passed",
+    "Steer towards the kerb and accelerate"
+   ],
+   "correct_index": 1,
+   "explanation": "When temporarily blinded, the safe response is to reduce speed and stop if you cannot see.",
+   "rule": "If you are dazzled by oncoming headlights, slow down and if necessary stop.",
+   "option_notes": [
+    "Retaliating makes both drivers dazzled and increases danger.",
+    "Correct: rule 115 says if you are dazzled by oncoming headlights, slow down and if necessary stop.",
+    "This reduces your field of view and depth perception.",
+    "Accelerating while partially blinded leaves you less time to react."
+   ],
+   "tip": "Dazzled? Don't retaliate – slow down.",
+   "source": "Highway Code rule 115",
+   "difficulty": "medium",
+   "tags": [
+    "alertness",
+    "tiredness",
+    "fatigue",
+    "dazzle"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_03_q07",
+   "lesson_id": "gb_alert_03",
+   "category": "Alertness",
+   "text": "When should you not wear tinted glasses while driving?",
+   "options": [
+    "In bright midday sun",
+    "On motorways only",
+    "When the car has tinted windows",
+    "At night or when visibility is poor"
+   ],
+   "correct_index": 3,
+   "explanation": "Tinted lenses reduce the light reaching your eyes, which is dangerous in the dark or in poor visibility.",
+   "rule": "At night or in poor visibility, do not use tinted glasses, lenses or visors if they restrict your vision.",
+   "option_notes": [
+    "Tinted glasses are designed for bright conditions and can help.",
+    "The rule is about light levels, not road type.",
+    "Window tint is a separate issue; the rule concerns low light.",
+    "Correct: rule 94 says don't use tinted glasses, lenses or visors at night or in poor visibility if they restrict vision."
+   ],
+   "tip": "Shades are for sun, not for night.",
+   "source": "Highway Code rule 94",
+   "difficulty": "medium",
+   "tags": [
+    "alertness",
+    "tiredness",
+    "fatigue",
+    "dazzle"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_alert_03_q08",
+   "lesson_id": "gb_alert_03",
+   "category": "Alertness",
+   "text": "Your windscreen is dirty on the inside and the low sun is causing heavy glare. What is the best long-term solution?",
+   "options": [
+    "Wear sunglasses at all times, including at night",
+    "Use the wipers and screen wash only",
+    "Lower the sun visor and lean forward",
+    "Keep the windscreen clean inside and out"
+   ],
+   "correct_index": 3,
+   "explanation": "A film on the inside of the windscreen scatters light into glare; cleaning both sides is the lasting fix.",
+   "rule": "Keep windows clean and clear so that you can see properly; slow down or stop if dazzled.",
+   "option_notes": [
+    "Rule 94 warns against tinted lenses at night or in poor visibility.",
+    "Screen wash cleans the outside, not the film on the inside of the glass.",
+    "This may help briefly but does not remove the glare caused by the dirty glass.",
+    "Correct: clean glass reduces scattered light and helps you see; rule 229 also stresses clean windows."
+   ],
+   "tip": "Clean glass, less glare.",
+   "source": "Highway Code rules 93 and 229",
+   "difficulty": "hard",
+   "tags": [
+    "alertness",
+    "tiredness",
+    "fatigue",
+    "dazzle"
+   ],
+   "visual_key": null
+  }
+ ]
+}
