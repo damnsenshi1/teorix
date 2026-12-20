@@ -164,5 +164,165 @@
    "§ 5 Abs. 4 StVO",
    "§ 2 Abs. 5 StVO"
   ]
+ },
+ {
+  "id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "module": "Fahrbahn und Fahrstreifen",
+  "order": 4,
+  "title": "Rechtsfahrgebot, Fahrstreifen und Abbiegen",
+  "minutes": 10,
+  "summary": "Wo auf der Fahrbahn gefahren wird, wann Fahrstreifen frei gewählt werden dürfen, wie das Reißverschlussverfahren funktioniert und was beim Abbiegen und Einfahren gilt.",
+  "sections": [
+   {
+    "heading": "Rechtsfahrgebot und Fahrstreifen",
+    "body": "Fahrzeuge müssen die Fahrbahn benutzen, bei zwei Fahrbahnen die rechte, und möglichst weit rechts fahren – nicht nur bei Gegenverkehr, sondern auch an Kuppen, in Kurven und beim Überholtwerden (§ 2 StVO). Innerorts dürfen Pkw und andere Kraftfahrzeuge bis 3,5 t auf Fahrbahnen mit mehreren markierten Fahrstreifen für eine Richtung den Fahrstreifen frei wählen; dort darf rechts schneller gefahren werden als links (§ 7 Abs. 3 StVO).",
+    "bullets": [
+     "Seitenstreifen gehören nicht zur Fahrbahn",
+     "Fahrstreifenwechsel nur, wenn eine Gefährdung ausgeschlossen ist (§ 7 Abs. 5 StVO)"
+    ]
+   },
+   {
+    "heading": "Reißverschlussverfahren",
+    "body": "Endet ein Fahrstreifen oder ist er blockiert, müssen die Fahrzeuge auf dem durchgehenden Fahrstreifen den Fahrzeugen auf dem endenden Streifen den Übergang im Wechsel ermöglichen – und zwar unmittelbar vor Beginn der Verengung (§ 7 Abs. 4 StVO). Frühes Einordnen weit vor der Engstelle verschenkt Platz und verursacht längere Staus.",
+    "bullets": [
+     "Einfädeln erst direkt an der Engstelle",
+     "Abwechselnd je ein Fahrzeug"
+    ]
+   },
+   {
+    "heading": "Abbiegen, Wenden und Einfahren",
+    "body": "Wer abbiegen will, muss das rechtzeitig und deutlich ankündigen und sich einordnen: rechts möglichst weit rechts, links bis zur Mitte, in Einbahnstraßen möglichst weit links (§ 9 Abs. 1 StVO). Linksabbieger lassen entgegenkommende Fahrzeuge durchfahren, auch Rechtsabbieger. Einander entgegenkommende Linksabbieger biegen voreinander ab, wenn die Verkehrslage oder Markierungen nichts anderes verlangen. Wer aus einem Grundstück, einem Parkplatz oder vom Fahrbahnrand anfährt, muss eine Gefährdung anderer ausschließen (§ 10 StVO).",
+    "bullets": [
+     "Doppelter Schulterblick vor dem Abbiegen",
+     "Beim Wenden und Rückwärtsfahren notfalls einweisen lassen"
+    ]
+   }
+  ],
+  "key_points": [
+   "Innerorts freie Fahrstreifenwahl für Kfz bis 3,5 t bei mehreren markierten Streifen.",
+   "Reißverschluss: unmittelbar vor der Engstelle, abwechselnd.",
+   "Gegenüberliegende Linksabbieger: voreinander (tangential) abbiegen."
+  ],
+  "exam_tips": [
+   "Achten Sie bei Fahrstreifen-Fragen auf „innerorts“ oder „außerorts“ – die Regeln unterscheiden sich.",
+   "Beim Anfahren vom Fahrbahnrand ist die höchste Sorgfaltsstufe verlangt: Gefährdung ausschließen."
+  ],
+  "tags": [
+   "Fahrstreifen",
+   "Abbiegen",
+   "Reißverschluss",
+   "Rechtsfahrgebot"
+  ],
+  "sources": [
+   "§ 2 StVO",
+   "§ 7 StVO",
+   "§ 9 StVO",
+   "§ 10 StVO"
+  ]
+ },
+ {
+  "id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "module": "Überholen",
+  "order": 5,
+  "title": "Überholen und Überholverbote",
+  "minutes": 9,
+  "summary": "Voraussetzungen für sicheres Überholen, wichtige Überholverbote und das Verhalten als Überholter.",
+  "sections": [
+   {
+    "heading": "Wann überholt werden darf",
+    "body": "Überholt wird links (§ 5 Abs. 1 StVO). Erlaubt ist das nur, wenn während des ganzen Vorgangs eine Behinderung des Gegenverkehrs ausgeschlossen ist und man mit wesentlich höherer Geschwindigkeit als der Überholte fährt. Bei unklarer Verkehrslage und wo Zeichen 276 oder 277 es verbieten, ist Überholen unzulässig. Außerorts darf das Überholen durch kurze Schall- oder Leuchtzeichen angekündigt werden.",
+    "bullets": [
+     "Ausscheren und Einordnen mit Fahrtrichtungsanzeiger",
+     "Nach dem Überholen sobald wie möglich wieder rechts einordnen"
+    ]
+   },
+   {
+    "heading": "Besondere Fälle",
+    "body": "Fahrzeuge, die sich zum Linksabbiegen eingeordnet haben, werden rechts überholt. Schienenfahrzeuge werden grundsätzlich rechts überholt. An Fußgängerüberwegen darf nicht überholt werden (§ 26 Abs. 3 StVO), ebenso nicht vor Bahnübergängen ab den Warnzeichen 151 oder 156 bis einschließlich des Kreuzungsbereichs (§ 19 Abs. 1 StVO). Lkw über 7,5 t dürfen bei Sichtweite unter 50 m nicht überholen.",
+    "bullets": [
+     "Zeichen 276: Kraftfahrzeuge dürfen keine mehrspurigen Kfz und Krafträder mit Beiwagen überholen",
+     "Zeichen 277: Verbot nur für Kfz über 3,5 t (außer Pkw und Bussen)"
+    ]
+   },
+   {
+    "heading": "Pflichten des Überholten",
+    "body": "Wer überholt wird, darf seine Geschwindigkeit nicht erhöhen (§ 5 Abs. 6 StVO). Langsamere Fahrzeuge sollen an geeigneter Stelle die Geschwindigkeit verringern und notfalls warten, damit eine Kolonne vorbeikommt. Wer zu langsam fährt und dadurch andere ohne triftigen Grund behindert, verstößt gegen § 3 Abs. 2 StVO.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Überholen nur mit wesentlich höherer Geschwindigkeit und ohne Behinderung des Gegenverkehrs.",
+   "Kein Überholen an Fußgängerüberwegen und vor Bahnübergängen ab Zeichen 151/156.",
+   "Der Überholte darf nicht beschleunigen."
+  ],
+  "exam_tips": [
+   "Zeichen 277 betrifft Pkw nicht – häufige Verwechslung mit Zeichen 276.",
+   "„Unklare Verkehrslage“ heißt: Sie können nicht sicher beurteilen, was die anderen tun – dann nicht überholen."
+  ],
+  "tags": [
+   "Überholen",
+   "Überholverbot",
+   "Zeichen 276"
+  ],
+  "sources": [
+   "§ 5 StVO",
+   "§ 26 Abs. 3 StVO",
+   "§ 19 Abs. 1 StVO",
+   "Anlage 2 StVO, Zeichen 276 und 277"
+  ]
+ },
+ {
+  "id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "module": "Ruhender Verkehr",
+  "order": 6,
+  "title": "Halten und Parken",
+  "minutes": 10,
+  "summary": "Unterschied zwischen Halten und Parken, Halt- und Parkverbote mit ihren Abständen sowie Parkscheibe und Parkregeln.",
+  "sections": [
+   {
+    "heading": "Halten oder Parken?",
+    "body": "Wer sein Fahrzeug verlässt oder länger als drei Minuten hält, der parkt (§ 12 Abs. 2 StVO). Das Halten ist unzulässig an engen und unübersichtlichen Straßenstellen, im Bereich scharfer Kurven, auf Einfädelungs- und Ausfädelungsstreifen, auf Bahnübergängen und vor und in amtlich gekennzeichneten Feuerwehrzufahrten. Auf und bis zu 5 m vor einem Fußgängerüberweg darf ebenfalls nicht gehalten werden (Zeichen 293).",
+    "bullets": [
+     "Zeichen 283: absolutes Haltverbot",
+     "Zeichen 286: eingeschränktes Haltverbot – Halten bis 3 Minuten, Ein- und Aussteigen, Be- und Entladen"
+    ]
+   },
+   {
+    "heading": "Parkverbote und Abstände",
+    "body": "Das Parken ist unzulässig vor und hinter Kreuzungen und Einmündungen bis zu je 5 m von den Schnittpunkten der Fahrbahnkanten; ist rechts ein Radweg baulich angelegt, beträgt der Abstand vor der Kreuzung 8 m (§ 12 Abs. 3 StVO). Außerdem gilt ein Parkverbot vor Grundstücksein- und -ausfahrten, vor Bordsteinabsenkungen, bis je 15 m vor und hinter Haltestellenschildern (Zeichen 224) und vor dem Andreaskreuz innerorts bis 5 m, außerorts bis 50 m. Vor Ampeln und den Zeichen 205 und 206 darf bis 10 m nicht gehalten werden, wenn sie dadurch verdeckt werden.",
+    "bullets": [
+     "Neben einer Fahrstreifenbegrenzung (Zeichen 295) nur parken, wenn mindestens 3 m Fahrstreifen frei bleiben"
+    ]
+   },
+   {
+    "heading": "Wie und wo geparkt wird",
+    "body": "Zum Parken ist der rechte Seitenstreifen zu benutzen, wenn er ausreichend befestigt ist, sonst der rechte Fahrbahnrand. Links darf nur in Einbahnstraßen oder bei Schienen auf der rechten Seite geparkt werden. Wo eine Parkscheibe vorgeschrieben ist, stellt man die Ankunftszeit auf den Strich der halben Stunde ein, die dem Zeitpunkt des Anhaltens folgt (§ 13 Abs. 2 StVO).",
+    "bullets": [
+     "Parken auf Gehwegen nur, wenn Zeichen 315 oder Markierungen es erlauben"
+    ]
+   }
+  ],
+  "key_points": [
+   "Parken = Fahrzeug verlassen oder länger als 3 Minuten halten.",
+   "Kreuzung: 5 m; mit baulichem Radweg rechts 8 m vor der Kreuzung.",
+   "Haltestelle 15 m, Fußgängerüberweg 5 m Haltverbot, Andreaskreuz 5 m innerorts / 50 m außerorts."
+  ],
+  "exam_tips": [
+   "Unterscheiden Sie in der Prüfung genau zwischen Halt- und Parkverbot – das ändert die richtige Antwort.",
+   "Parkscheibe: immer auf die nächste halbe Stunde nach der Ankunft."
+  ],
+  "tags": [
+   "Halten",
+   "Parken",
+   "Parkscheibe"
+  ],
+  "sources": [
+   "§ 12 StVO",
+   "§ 13 StVO",
+   "Anlage 2 StVO, Zeichen 201, 224, 283, 286, 293, 295"
+  ]
  }
 ]

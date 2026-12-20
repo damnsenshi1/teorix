@@ -784,5 +784,754 @@
   ],
   "visual_key": null,
   "penalty_points": 4
+ },
+ {
+  "id": "de_ver_01_q01",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Auf einer zweispurigen Straße endet der rechte Fahrstreifen wegen einer Baustelle. Wann sollen die Fahrzeuge vom rechten Streifen nach links wechseln?",
+  "options": [
+   "So früh wie möglich, sobald das erste Hinweisschild zu sehen ist",
+   "Unmittelbar vor Beginn der Verengung, abwechselnd im Reißverschluss",
+   "Erst wenn auf dem linken Streifen eine Lücke von mindestens 50 m entsteht"
+  ],
+  "correct_index": 1,
+  "explanation": "Das Reißverschlussverfahren findet direkt an der Engstelle statt, im Wechsel je ein Fahrzeug.",
+  "rule": "Ist auf Straßen mit mehreren Fahrstreifen ein Fahrstreifen nicht durchgehend befahrbar, ist den Fahrzeugen auf dem endenden Streifen unmittelbar vor der Verengung der Übergang im Wechsel zu ermöglichen (§ 7 Abs. 4 StVO).",
+  "option_notes": [
+   "Falsch. Frühes Wechseln verkürzt die nutzbare Strecke und verlängert den Stau.",
+   "Richtig. So schreibt es § 7 Abs. 4 StVO vor.",
+   "Falsch. Eine solche Lückenvorgabe gibt es nicht; es wird abwechselnd eingefädelt."
+  ],
+  "tip": "Reißverschluss = erst am Ende, dann abwechselnd.",
+  "source": "§ 7 Abs. 4 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Reißverschluss"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_01_q02",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Innerorts hat Ihre Fahrtrichtung drei markierte Fahrstreifen. Sie fahren mit dem Pkw auf dem rechten Streifen etwas schneller als die Autos links neben Ihnen. Ist das erlaubt?",
+  "options": [
+   "Nein, rechts überholen ist immer verboten",
+   "Nur wenn der linke Fahrstreifen durch Pfeile ausdrücklich für Linksabbieger markiert ist",
+   "Ja, innerorts gilt dort freie Fahrstreifenwahl",
+   "Nur Lkw dürfen rechts schneller fahren, Pkw nicht"
+  ],
+  "correct_index": 2,
+  "explanation": "Innerorts dürfen Kraftfahrzeuge bis 3,5 t bei mehreren markierten Fahrstreifen frei wählen; dann darf rechts schneller als links gefahren werden.",
+  "rule": "Innerhalb geschlossener Ortschaften dürfen Kfz bis 3,5 t zulässiger Gesamtmasse auf Fahrbahnen mit mehreren markierten Fahrstreifen für eine Richtung den Fahrstreifen frei wählen (§ 7 Abs. 3 StVO).",
+  "option_notes": [
+   "Falsch. Innerorts gilt bei mehreren markierten Fahrstreifen ausdrücklich eine Ausnahme vom Rechtsüberholverbot.",
+   "Falsch. Die freie Fahrstreifenwahl hängt nicht von Abbiegepfeilen ab.",
+   "Richtig. § 7 Abs. 3 StVO erlaubt das für Kfz bis 3,5 t.",
+   "Falsch. Es ist genau umgekehrt: Die Regel gilt für Kfz bis 3,5 t."
+  ],
+  "tip": "Innerorts + mehrere markierte Streifen = freie Wahl.",
+  "source": "§ 7 Abs. 3 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Fahrstreifen",
+   "Innerorts"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_ver_01_q03",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wo müssen Sie auf einer Landstraße ohne Fahrstreifenmarkierung grundsätzlich fahren?",
+  "options": [
+   "In der Mitte der Fahrbahn, damit Sie Abstand zum Rand haben",
+   "Auf dem befestigten Seitenstreifen, um Platz für Überholer zu machen",
+   "Möglichst weit rechts, besonders in Kurven und an Kuppen"
+  ],
+  "correct_index": 2,
+  "explanation": "Das Rechtsfahrgebot gilt ständig, besonders bei Gegenverkehr, an Kuppen und in Kurven.",
+  "rule": "Es ist möglichst weit rechts zu fahren, nicht nur bei Gegenverkehr, beim Überholtwerden, an Kuppen, in Kurven oder bei Unübersichtlichkeit (§ 2 Abs. 2 StVO).",
+  "option_notes": [
+   "Falsch. Mittig fahren verstößt gegen das Rechtsfahrgebot und gefährdet den Gegenverkehr.",
+   "Falsch. Der Seitenstreifen gehört nicht zur Fahrbahn und ist kein normaler Fahrweg.",
+   "Richtig. Das ist das Rechtsfahrgebot des § 2 Abs. 2 StVO."
+  ],
+  "tip": "Kurve oder Kuppe = ganz nach rechts.",
+  "source": "§ 2 Abs. 2 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Rechtsfahrgebot"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_ver_01_q04",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Sie wollen an einer Kreuzung ohne Ampel links abbiegen. Ein entgegenkommendes Fahrzeug will rechts abbiegen. Wer fährt zuerst?",
+  "options": [
+   "Der entgegenkommende Rechtsabbieger",
+   "Sie, weil Sie zuerst an der Kreuzung waren",
+   "Sie, weil der Rechtsabbieger ebenfalls abbiegt und deshalb warten muss"
+  ],
+  "correct_index": 0,
+  "explanation": "Wer links abbiegt, muss entgegenkommende Fahrzeuge durchfahren lassen – einschließlich der Rechtsabbieger.",
+  "rule": "Wer links abbiegen will, muss entgegenkommende Fahrzeuge, die ihrerseits rechts abbiegen wollen, durchfahren lassen (§ 9 Abs. 4 StVO).",
+  "option_notes": [
+   "Richtig. Zum Gegenverkehr zählen auch die Rechtsabbieger.",
+   "Falsch. Die Ankunftsreihenfolge spielt beim Abbiegen keine Rolle.",
+   "Falsch. Auch entgegenkommende Rechtsabbieger haben Vorrang vor Linksabbiegern."
+  ],
+  "tip": "Links abbiegen = immer warten auf den Gegenverkehr.",
+  "source": "§ 9 Abs. 4 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Abbiegen",
+   "Linksabbiegen"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_ver_01_q05",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Zwei Fahrzeuge kommen sich an einer Kreuzung entgegen; beide wollen links abbiegen. Es gibt keine Markierungen. Wie biegen sie ab?",
+  "options": [
+   "Voreinander abbiegen, sodass sich die Fahrzeuge links liegen lassen",
+   "Hintereinander abbiegen: Sie fahren hinter dem anderen Fahrzeug herum",
+   "Wer zuerst blinkt, darf zuerst abbiegen, der andere wartet",
+   "Beide müssen warten, bis ein Polizeibeamter das Zeichen gibt"
+  ],
+  "correct_index": 0,
+  "explanation": "Einander entgegenkommende Linksabbieger biegen voreinander ab, wenn nichts anderes markiert ist.",
+  "rule": "Einander entgegenkommende Linksabbieger müssen voreinander abbiegen, es sei denn, die Verkehrslage oder die Gestaltung der Kreuzung erfordern es anders (§ 9 Abs. 4 StVO).",
+  "option_notes": [
+   "Richtig. Das ist die Grundregel nach § 9 Abs. 4 StVO.",
+   "Falsch. Das „Hintereinander-Abbiegen“ ist nur nötig, wenn die Verkehrslage oder Markierungen es verlangen.",
+   "Falsch. Blinken regelt keine Reihenfolge; beide können gleichzeitig voreinander abbiegen.",
+   "Falsch. Für diese Situation gibt es eine klare StVO-Regel ohne Polizei."
+  ],
+  "tip": "Linksabbieger begegnen sich = voreinander (tangential).",
+  "source": "§ 9 Abs. 4 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Abbiegen",
+   "Linksabbiegen"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_01_q06",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie ordnen Sie sich ein, wenn Sie in einer Einbahnstraße links abbiegen wollen?",
+  "options": [
+   "In der Mitte der Fahrbahn wie auf einer normalen Straße",
+   "Möglichst weit links",
+   "Möglichst weit rechts, damit nachfolgende Fahrzeuge links vorbeikönnen"
+  ],
+  "correct_index": 1,
+  "explanation": "Da es in Einbahnstraßen keinen Gegenverkehr gibt, ordnet man sich zum Linksabbiegen ganz links ein.",
+  "rule": "Wer links abbiegen will, muss sich bis zur Mitte, auf Fahrbahnen für eine Richtung möglichst weit links einordnen (§ 9 Abs. 1 StVO).",
+  "option_notes": [
+   "Falsch. Die Einordnung zur Mitte gilt für Straßen mit Gegenverkehr.",
+   "Richtig. In Einbahnstraßen ordnet man sich zum Linksabbiegen möglichst weit links ein.",
+   "Falsch. Rechts einordnen ist für das Rechtsabbiegen vorgesehen."
+  ],
+  "tip": "Einbahnstraße links ab = ganz links.",
+  "source": "§ 9 Abs. 1 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Abbiegen",
+   "Einbahnstraße"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_01_q07",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Sie fahren aus einer Grundstücksausfahrt auf eine Straße. Welche Pflicht haben Sie?",
+  "options": [
+   "Sie haben Vorfahrt gegenüber Fahrzeugen von links (rechts vor links)",
+   "Sie müssen nur Fußgänger durchlassen, Fahrzeuge warten auf Sie",
+   "Sie müssen jede Gefährdung anderer ausschließen"
+  ],
+  "correct_index": 2,
+  "explanation": "Wer aus einem Grundstück einfährt, hat keinen Vorrang und muss jede Gefährdung ausschließen.",
+  "rule": "Wer aus einem Grundstück, einem Fußgängerbereich oder über abgesenkte Bordsteine auf die Fahrbahn einfahren will, muss eine Gefährdung anderer ausschließen (§ 10 StVO).",
+  "option_notes": [
+   "Falsch. Rechts vor links gilt nicht für Ausfahrten aus Grundstücken.",
+   "Falsch. Auch der Fahrzeugverkehr auf der Straße hat Vorrang.",
+   "Richtig. Beim Einfahren aus Grundstücken gilt die höchste Sorgfaltsstufe."
+  ],
+  "tip": "Grundstücksausfahrt = alle anderen zuerst.",
+  "source": "§ 10 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Anfahren",
+   "Einfahren"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_01_q08",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Sie wollen in einer unübersichtlichen Hofeinfahrt rückwärts auf die Straße fahren. Was ist richtig?",
+  "options": [
+   "Mit eingeschaltetem Warnblinklicht zügig rückwärts fahren",
+   "Langsam rückwärts fahren und sich auf die Rückfahrkamera verlassen",
+   "Hupen und dann rückwärts hinausfahren",
+   "Sich notfalls von einer anderen Person einweisen lassen"
+  ],
+  "correct_index": 3,
+  "explanation": "Wer rückwärts fährt oder wendet, muss jede Gefährdung ausschließen und sich notfalls einweisen lassen.",
+  "rule": "Beim Wenden und Rückwärtsfahren muss sich der Fahrzeugführer so verhalten, dass eine Gefährdung anderer ausgeschlossen ist; erforderlichenfalls muss er sich einweisen lassen (§ 9 Abs. 5 StVO).",
+  "option_notes": [
+   "Falsch. Warnblinklicht gibt kein Recht zum Rückwärtsfahren und ersetzt keine Sicht.",
+   "Falsch. Die Kamera zeigt nicht den seitlichen Verkehr und befreit nicht von der Sorgfaltspflicht.",
+   "Falsch. Ein Schallzeichen schließt eine Gefährdung nicht aus.",
+   "Richtig. Beim Rückwärtsfahren muss eine Gefährdung ausgeschlossen sein; notfalls hilft ein Einweiser."
+  ],
+  "tip": "Unübersichtlich rückwärts = Einweiser holen.",
+  "source": "§ 9 Abs. 5 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Rückwärtsfahren",
+   "Wenden"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_01_q09",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Auf Ihrer Fahrbahnseite parkt ein Lieferwagen, die Gegenfahrbahn ist schmal und es kommt Gegenverkehr. Wer darf zuerst fahren?",
+  "options": [
+   "Der Gegenverkehr, denn das Hindernis liegt auf Ihrer Seite",
+   "Sie, weil Sie zuerst an dem Hindernis angekommen sind",
+   "Wer das größere, schwerer zu rangierende Fahrzeug fährt"
+  ],
+  "correct_index": 0,
+  "explanation": "Wer links an einem Hindernis auf der eigenen Seite vorbei will, lässt den Gegenverkehr zuerst passieren.",
+  "rule": "Wer an einer Fahrbahnverengung, einem Hindernis oder einem haltenden Fahrzeug links vorbeifahren will, muss entgegenkommende Fahrzeuge durchfahren lassen (§ 6 StVO).",
+  "option_notes": [
+   "Richtig. Wer an einem Hindernis auf seiner Seite vorbeifahren will, muss den Gegenverkehr durchfahren lassen.",
+   "Falsch. Nicht die Reihenfolge der Ankunft, sondern die Lage des Hindernisses entscheidet.",
+   "Falsch. Die Fahrzeuggröße spielt bei dieser Regel keine Rolle."
+  ],
+  "tip": "Hindernis auf meiner Seite = ich warte.",
+  "source": "§ 6 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Hindernis",
+   "Vorbeifahren"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_ver_02_q01",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Vor einem Fußgängerüberweg (Zebrastreifen) fährt ein langsamer Traktor. Dürfen Sie ihn dort überholen?",
+  "options": [
+   "Ja, wenn kein Fußgänger zu sehen ist",
+   "Nein, an Fußgängerüberwegen darf nicht überholt werden",
+   "Ja, wenn der Traktor weniger als 25 km/h fährt"
+  ],
+  "correct_index": 1,
+  "explanation": "Am Zebrastreifen gilt ein generelles Überholverbot, weil der Traktor Fußgänger verdecken kann.",
+  "rule": "An Fußgängerüberwegen darf nicht überholt werden (§ 26 Abs. 3 StVO).",
+  "option_notes": [
+   "Falsch. Das Überholverbot gilt unabhängig davon, ob gerade Fußgänger sichtbar sind.",
+   "Richtig. § 26 Abs. 3 StVO verbietet das Überholen an Fußgängerüberwegen.",
+   "Falsch. Die Geschwindigkeit des Traktors ändert nichts am Überholverbot."
+  ],
+  "tip": "Zebrastreifen = nie überholen.",
+  "source": "§ 26 Abs. 3 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Überholen",
+   "Fußgängerüberweg"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_ver_02_q02",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Ein Verkehrszeichen zeigt einen roten Lkw neben einem schwarzen Pkw (Zeichen 277). Sie fahren einen Pkw. Was gilt für Sie?",
+  "options": [
+   "Sie dürfen keine Lkw überholen",
+   "Für Sie gilt kein Überholverbot",
+   "Sie dürfen nur Lkw überholen, keine Pkw",
+   "Sie dürfen nur mit höchstens 80 km/h überholen"
+  ],
+  "correct_index": 1,
+  "explanation": "Zeichen 277 richtet sich an Kraftfahrzeuge über 3,5 t und Zugmaschinen; Pkw dürfen überholen.",
+  "rule": "Zeichen 277: Kraftfahrzeugen mit einer zulässigen Gesamtmasse über 3,5 t, einschließlich Anhänger, und Zugmaschinen ist das Überholen mehrspuriger Kfz verboten; ausgenommen sind Pkw und Kraftomnibusse (Anlage 2 StVO).",
+  "option_notes": [
+   "Falsch. Das Zeichen verbietet den Lkw das Überholen, nicht dem Pkw das Überholen von Lkw.",
+   "Richtig. Zeichen 277 gilt nur für Kraftfahrzeuge über 3,5 t; Pkw und Busse sind ausgenommen.",
+   "Falsch. Das wäre eine erfundene Beschränkung; für Pkw gilt das Zeichen gar nicht.",
+   "Falsch. Das Zeichen enthält keine Geschwindigkeitsbegrenzung."
+  ],
+  "tip": "Roter Lkw = Verbot für den Lkw.",
+  "source": "Anlage 2 StVO, Zeichen 277",
+  "difficulty": "medium",
+  "tags": [
+   "Überholverbot",
+   "Zeichen 277"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_02_q03",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Hinter Zeichen 276 (roter und schwarzer Pkw nebeneinander) fährt vor Ihnen ein Radfahrer. Dürfen Sie ihn überholen?",
+  "options": [
+   "Nein, das Zeichen verbietet jedes Überholen",
+   "Ja, aber nur mit Schrittgeschwindigkeit",
+   "Ja, Radfahrer fallen nicht unter dieses Verbot"
+  ],
+  "correct_index": 2,
+  "explanation": "Zeichen 276 untersagt das Überholen von mehrspurigen Kraftfahrzeugen und Krafträdern mit Beiwagen; Radfahrer sind nicht erfasst.",
+  "rule": "Zeichen 276: Kraftfahrzeugen ist das Überholen von mehrspurigen Kraftfahrzeugen und Krafträdern mit Beiwagen untersagt (Anlage 2 StVO); Seitenabstand nach § 5 Abs. 4 StVO.",
+  "option_notes": [
+   "Falsch. Zeichen 276 verbietet nur das Überholen mehrspuriger Kfz und von Krafträdern mit Beiwagen.",
+   "Falsch. Eine Schrittgeschwindigkeit ist hier nicht vorgeschrieben, wohl aber der Mindestseitenabstand.",
+   "Richtig. Einspurige Fahrzeuge wie Fahrräder dürfen überholt werden."
+  ],
+  "tip": "276 = keine Autos überholen; Fahrrad ist kein Auto.",
+  "source": "Anlage 2 StVO, Zeichen 276; § 5 Abs. 4 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Überholverbot",
+   "Zeichen 276"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_02_q04",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Ein Fahrzeug setzt zum Überholen an und schert neben Ihnen aus. Wie verhalten Sie sich?",
+  "options": [
+   "Leicht beschleunigen, damit der Überholvorgang schneller endet",
+   "Abbremsen bis zum Stillstand, damit genug Platz entsteht",
+   "Die Geschwindigkeit nicht erhöhen und rechts bleiben",
+   "Mit Lichthupe signalisieren, dass Überholen hier verboten ist"
+  ],
+  "correct_index": 2,
+  "explanation": "Wer überholt wird, muss seine Geschwindigkeit beibehalten oder verringern, darf sie aber nicht erhöhen.",
+  "rule": "Wer überholt wird, darf seine Geschwindigkeit nicht erhöhen (§ 5 Abs. 6 StVO).",
+  "option_notes": [
+   "Falsch. Beschleunigen verlängert den Überholweg und ist ausdrücklich verboten.",
+   "Falsch. Plötzliches starkes Bremsen ohne Grund gefährdet den nachfolgenden Verkehr.",
+   "Richtig. Der Überholte darf nicht beschleunigen.",
+   "Falsch. Belehrende Lichtzeichen sind unzulässig und lenken ab."
+  ],
+  "tip": "Überholt werden = nicht Gas geben.",
+  "source": "§ 5 Abs. 6 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Überholter",
+   "Beschleunigen"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_02_q05",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Ein Pkw vor Ihnen hat links geblinkt und sich zur Fahrbahnmitte eingeordnet. Wie fahren Sie an ihm vorbei?",
+  "options": [
+   "Rechts, sofern genug Platz ist",
+   "Links, denn überholt wird immer links",
+   "Gar nicht, Sie müssen warten, bis er abgebogen ist"
+  ],
+  "correct_index": 0,
+  "explanation": "Wer links abbiegen will und sich eingeordnet hat, wird rechts überholt.",
+  "rule": "Wer seine Absicht, nach links abzubiegen, ankündigt und sich eingeordnet hat, ist rechts zu überholen (§ 5 Abs. 7 StVO).",
+  "option_notes": [
+   "Richtig. Eingeordnete Linksabbieger werden rechts überholt.",
+   "Falsch. Fahrzeuge, die sich zum Linksabbiegen eingeordnet haben, sind eine Ausnahme.",
+   "Falsch. Warten ist nur nötig, wenn rechts kein Platz ist."
+  ],
+  "tip": "Eingeordneter Linksabbieger = rechts vorbei.",
+  "source": "§ 5 Abs. 7 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Überholen",
+   "Linksabbieger"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_02_q06",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Unter welcher Voraussetzung dürfen Sie auf einer Landstraße überholen?",
+  "options": [
+   "Wenn Sie mit etwas höherer Geschwindigkeit fahren und der Gegenverkehr notfalls bremsen kann",
+   "Wenn eine Behinderung des Gegenverkehrs ausgeschlossen ist und Sie wesentlich schneller sind",
+   "Wenn der Vorausfahrende langsamer als die zulässige Höchstgeschwindigkeit fährt"
+  ],
+  "correct_index": 1,
+  "explanation": "Überholen setzt voraus, dass der Gegenverkehr nicht behindert wird und ein deutlicher Geschwindigkeitsunterschied besteht.",
+  "rule": "Überholen darf nur, wer übersehen kann, dass während des ganzen Überholvorgangs jede Behinderung des Gegenverkehrs ausgeschlossen ist, und mit wesentlich höherer Geschwindigkeit als der zu Überholende fährt (§ 5 Abs. 2 StVO).",
+  "option_notes": [
+   "Falsch. Der Gegenverkehr darf während des Überholens gar nicht behindert werden.",
+   "Richtig. Beide Bedingungen nennt § 5 Abs. 2 StVO.",
+   "Falsch. Das allein reicht nicht; Sicht, Gegenverkehr und Geschwindigkeitsunterschied müssen passen."
+  ],
+  "tip": "Freie Sicht + deutlich schneller = erst dann überholen.",
+  "source": "§ 5 Abs. 2 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Überholen",
+   "Gegenverkehr"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_ver_02_q07",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Ab wo dürfen Kraftfahrzeuge vor einem Bahnübergang nicht mehr überholen?",
+  "options": [
+   "Ab den Warnzeichen 151 oder 156 bis einschließlich des Kreuzungsbereichs",
+   "Erst ab dem Andreaskreuz",
+   "Nur wenn sich die Schranken bereits schließen",
+   "Nur innerorts, außerorts gibt es kein Überholverbot"
+  ],
+  "correct_index": 0,
+  "explanation": "Das Überholverbot beginnt bei den Warnzeichen vor dem Bahnübergang und endet nach dem Kreuzungsbereich.",
+  "rule": "Kraftfahrzeuge dürfen an Bahnübergängen vom Zeichen 151, 156 bis einschließlich des Kreuzungsbereichs Schiene/Straße Kraftfahrzeuge nicht überholen (§ 19 Abs. 1 StVO).",
+  "option_notes": [
+   "Richtig. So legt es § 19 Abs. 1 StVO fest.",
+   "Falsch. Das Überholverbot beginnt schon deutlich vorher bei den Warnzeichen.",
+   "Falsch. Das Verbot gilt unabhängig vom Zustand der Schranken.",
+   "Falsch. Das Verbot gilt innerorts und außerorts."
+  ],
+  "tip": "Warnzeichen Bahnübergang = ab hier kein Überholen.",
+  "source": "§ 19 Abs. 1 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Bahnübergang",
+   "Überholverbot"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_ver_02_q08",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie dürfen Sie außerorts einen Überholvorgang zusätzlich ankündigen?",
+  "options": [
+   "Mit eingeschaltetem Warnblinklicht",
+   "Mit eingeschaltetem Fernlicht während des gesamten Überholvorgangs",
+   "Mit kurzen Schall- oder Leuchtzeichen"
+  ],
+  "correct_index": 2,
+  "explanation": "Außerhalb geschlossener Ortschaften dürfen kurze Hup- oder Lichtzeichen das Überholen ankündigen.",
+  "rule": "Außerhalb geschlossener Ortschaften darf das Überholen durch kurze Schall- oder Leuchtzeichen angekündigt werden (§ 5 Abs. 5 StVO).",
+  "option_notes": [
+   "Falsch. Warnblinklicht ist für Gefahrensituationen vorgesehen, nicht für Überholvorgänge.",
+   "Falsch. Dauerndes Fernlicht blendet und ist keine zulässige Ankündigung.",
+   "Richtig. Außerorts ist das erlaubt (§ 5 Abs. 5 StVO)."
+  ],
+  "tip": "Außerorts: kurz hupen oder kurz blinken mit Licht ist erlaubt.",
+  "source": "§ 5 Abs. 5 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Überholen",
+   "Ankündigen"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_ver_03_q01",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Sie sehen dieses Zeichen (absolutes Haltverbot). Dürfen Sie kurz anhalten, um einen Fahrgast aussteigen zu lassen?",
+  "options": [
+   "Nein, auf der Fahrbahn ist jedes Halten verboten",
+   "Ja, für höchstens drei Minuten",
+   "Ja, wenn Sie das Warnblinklicht einschalten"
+  ],
+  "correct_index": 0,
+  "explanation": "Beim absoluten Haltverbot ist auch kurzes Halten zum Aussteigenlassen untersagt.",
+  "rule": "Zeichen 283 (Absolutes Haltverbot): Das Halten auf der Fahrbahn ist verboten (Anlage 2 StVO).",
+  "option_notes": [
+   "Richtig. Zeichen 283 verbietet jedes Halten auf der Fahrbahn.",
+   "Falsch. Drei Minuten Halten sind beim eingeschränkten Haltverbot erlaubt, nicht beim absoluten.",
+   "Falsch. Warnblinklicht hebt kein Haltverbot auf."
+  ],
+  "tip": "Rotes Kreuz auf blauem Grund = gar nicht halten.",
+  "source": "Anlage 2 StVO, Zeichen 283",
+  "difficulty": "easy",
+  "tags": [
+   "Halten",
+   "Zeichen 283"
+  ],
+  "visual_key": "no_stop",
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_03_q02",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was ist im Bereich dieses Zeichens (eingeschränktes Haltverbot) erlaubt?",
+  "options": [
+   "Parken, solange die Parkscheibe ausgelegt ist",
+   "Nur das Halten von Taxis und Linienbussen, alle anderen dürfen nicht halten",
+   "Halten bis zu zehn Minuten",
+   "Halten bis zu drei Minuten oder zum Be- und Entladen"
+  ],
+  "correct_index": 3,
+  "explanation": "Beim eingeschränkten Haltverbot darf man kurz halten, ein- und aussteigen lassen oder zügig laden.",
+  "rule": "Zeichen 286: Das Halten auf der Fahrbahn über drei Minuten ist verboten, ausgenommen zum Ein- oder Aussteigen oder zum Be- oder Entladen (Anlage 2 StVO).",
+  "option_notes": [
+   "Falsch. Parken ist hier gar nicht erlaubt, auch nicht mit Parkscheibe.",
+   "Falsch. Das Zeichen gilt für alle; Ausnahmen für Taxis betreffen andere Zeichen.",
+   "Falsch. Die Grenze liegt bei drei Minuten.",
+   "Richtig. Länger als drei Minuten darf nur zum Ein- und Aussteigen oder Laden gehalten werden."
+  ],
+  "tip": "Ein Balken = eingeschränkt = 3 Minuten.",
+  "source": "Anlage 2 StVO, Zeichen 286",
+  "difficulty": "easy",
+  "tags": [
+   "Halten",
+   "Zeichen 286"
+  ],
+  "visual_key": "no_parking",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_ver_03_q03",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wann parken Sie im Sinne der StVO?",
+  "options": [
+   "Erst wenn Sie länger als zehn Minuten stehen",
+   "Wenn Sie aussteigen oder länger als 3 Minuten halten",
+   "Nur wenn Sie den Motor abstellen und die Feststellbremse anziehen",
+   "Nur wenn Sie auf einer gekennzeichneten Parkfläche stehen"
+  ],
+  "correct_index": 1,
+  "explanation": "Parken beginnt, sobald man das Fahrzeug verlässt oder länger als drei Minuten hält.",
+  "rule": "Wer sein Fahrzeug verlässt oder länger als drei Minuten hält, der parkt (§ 12 Abs. 2 StVO).",
+  "option_notes": [
+   "Falsch. Die Grenze liegt nicht bei zehn, sondern bei drei Minuten.",
+   "Richtig. So definiert § 12 Abs. 2 StVO das Parken.",
+   "Falsch. Der Motor spielt für die Abgrenzung keine Rolle.",
+   "Falsch. Parken ist an jeder Stelle möglich, nicht nur auf Parkflächen."
+  ],
+  "tip": "Aussteigen oder 3 Minuten = Parken.",
+  "source": "§ 12 Abs. 2 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Parken",
+   "Definition"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_ver_03_q04",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie weit vor einer Kreuzung ist das Parken verboten, wenn rechts neben der Fahrbahn kein Radweg baulich angelegt ist?",
+  "options": [
+   "Bis zu 8 m",
+   "Bis zu 10 m",
+   "Bis zu 5 m von den Schnittpunkten der Fahrbahnkanten",
+   "Bis zu 15 m"
+  ],
+  "correct_index": 2,
+  "explanation": "Ohne baulichen Radweg rechts gilt vor und hinter Kreuzungen ein Parkverbot von 5 m.",
+  "rule": "Parken ist unzulässig vor und hinter Kreuzungen und Einmündungen bis zu je 5 m von den Schnittpunkten der Fahrbahnkanten; mit baulich angelegtem Radweg rechts vor der Kreuzung bis zu 8 m (§ 12 Abs. 3 Nr. 1 StVO).",
+  "option_notes": [
+   "Falsch. 8 m gelten vor Kreuzungen, wenn rechts ein Radweg baulich angelegt ist.",
+   "Falsch. 10 m betreffen Ampeln und Vorfahrtzeichen, wenn sie verdeckt würden.",
+   "Richtig. Das ist der Grundabstand nach § 12 Abs. 3 Nr. 1 StVO.",
+   "Falsch. 15 m gelten an Haltestellen."
+  ],
+  "tip": "5 m Regel – mit Radweg 8 m davor.",
+  "source": "§ 12 Abs. 3 Nr. 1 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Parken",
+   "Kreuzung"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_03_q05",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie viel Abstand müssen Sie beim Parken zum Haltestellenschild eines Linienbusses einhalten?",
+  "options": [
+   "Je 5 m davor und dahinter",
+   "Je 15 m davor und dahinter",
+   "Je 10 m davor und dahinter"
+  ],
+  "correct_index": 1,
+  "explanation": "Rund um das Haltestellenschild darf je 15 m nicht geparkt werden, damit der Bus anfahren kann.",
+  "rule": "Zeichen 224 (Haltestelle): Parken bis zu je 15 m vor und hinter dem Zeichen ist unzulässig (Anlage 2 StVO).",
+  "option_notes": [
+   "Falsch. 5 m gelten an Kreuzungen und Fußgängerüberwegen, nicht an Haltestellen.",
+   "Richtig. Zeichen 224 verbietet das Parken bis zu je 15 m vor und hinter dem Schild.",
+   "Falsch. 10 m betreffen verdeckte Ampeln und Vorfahrtzeichen."
+  ],
+  "tip": "Bus = 15 m.",
+  "source": "Anlage 2 StVO, Zeichen 224",
+  "difficulty": "medium",
+  "tags": [
+   "Parken",
+   "Haltestelle"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_03_q06",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Bis zu welchem Abstand vor einem Fußgängerüberweg ist das Halten verboten?",
+  "options": [
+   "5 m",
+   "3 m",
+   "10 m",
+   "15 m"
+  ],
+  "correct_index": 0,
+  "explanation": "Ein haltendes Auto direkt vor dem Zebrastreifen würde Fußgänger verdecken, deshalb gilt 5 m Haltverbot.",
+  "rule": "Zeichen 293: Auf Fußgängerüberwegen sowie bis zu 5 m davor ist das Halten verboten (Anlage 2 StVO).",
+  "option_notes": [
+   "Richtig. Auf dem Überweg und bis zu 5 m davor darf nicht gehalten werden.",
+   "Falsch. 3 m ist die Mindestbreite des Fahrstreifens neben einer Fahrstreifenbegrenzung beim Parken.",
+   "Falsch. 10 m gelten vor Ampeln und Vorfahrtzeichen, wenn sie verdeckt würden.",
+   "Falsch. 15 m gelten beim Parken an Haltestellen."
+  ],
+  "tip": "Zebrastreifen: 5 m – nicht einmal halten.",
+  "source": "Anlage 2 StVO, Zeichen 293",
+  "difficulty": "medium",
+  "tags": [
+   "Halten",
+   "Fußgängerüberweg"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_03_q07",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Bis zu welchem Abstand vor einem Andreaskreuz ist das Parken außerorts verboten?",
+  "options": [
+   "5 m",
+   "15 m",
+   "100 m",
+   "50 m"
+  ],
+  "correct_index": 3,
+  "explanation": "Außerorts gilt vor dem Andreaskreuz ein Parkverbot von 50 m, innerorts von 5 m.",
+  "rule": "Zeichen 201: Parken ist innerhalb geschlossener Ortschaften bis zu je 5 m, außerhalb bis zu je 50 m vor und hinter dem Andreaskreuz unzulässig (Anlage 2 StVO).",
+  "option_notes": [
+   "Falsch. 5 m gelten innerhalb geschlossener Ortschaften.",
+   "Falsch. 15 m sind der Abstand an Bushaltestellen.",
+   "Falsch. Eine 100-m-Grenze gibt es beim Andreaskreuz nicht.",
+   "Richtig. Außerorts ist das Parken bis zu 50 m vor dem Andreaskreuz verboten."
+  ],
+  "tip": "Andreaskreuz: innen 5, außen 50.",
+  "source": "Anlage 2 StVO, Zeichen 201",
+  "difficulty": "hard",
+  "tags": [
+   "Parken",
+   "Bahnübergang"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_03_q08",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Sie kommen um 10:10 Uhr auf einem Parkplatz an, auf dem die Parkscheibe vorgeschrieben ist. Welche Zeit stellen Sie ein?",
+  "options": [
+   "10:00 Uhr",
+   "10:30 Uhr",
+   "10:10 Uhr",
+   "11:00 Uhr"
+  ],
+  "correct_index": 1,
+  "explanation": "Bei Ankunft um 10:10 Uhr ist der nächste Halbstundenstrich 10:30 Uhr.",
+  "rule": "Die Parkscheibe ist auf den Strich der halben Stunde einzustellen, die dem Zeitpunkt des Anhaltens folgt (§ 13 Abs. 2 StVO).",
+  "option_notes": [
+   "Falsch. Zurückstellen auf die vorige volle Stunde ist nicht erlaubt.",
+   "Richtig. Einzustellen ist der Strich der halben Stunde, die auf die Ankunft folgt.",
+   "Falsch. Die genaue Minute wird nicht eingestellt; die Parkscheibe hat Halbstundenstriche.",
+   "Falsch. Die nächste volle Stunde wäre zu spät; es zählt die nächste halbe Stunde."
+  ],
+  "tip": "Immer zur nächsten halben Stunde aufrunden.",
+  "source": "§ 13 Abs. 2 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Parkscheibe"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_ver_03_q09",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wann dürfen Sie mit dem Pkw auf der linken Fahrbahnseite parken?",
+  "options": [
+   "Immer dann, wenn auf der rechten Straßenseite kein Parkplatz mehr frei ist",
+   "Nur nachts zwischen 22 und 6 Uhr",
+   "In Einbahnstraßen und wenn rechts Schienen liegen"
+  ],
+  "correct_index": 2,
+  "explanation": "Grundsätzlich wird rechts geparkt; links nur in Einbahnstraßen oder wenn rechts Schienen liegen.",
+  "rule": "Zum Parken ist der rechte Seitenstreifen bzw. der rechte Fahrbahnrand zu benutzen; in Einbahnstraßen und bei Schienen auf der rechten Seite darf links gehalten und geparkt werden (§ 12 Abs. 4 StVO).",
+  "option_notes": [
+   "Falsch. Platzmangel rechts erlaubt kein Linksparken.",
+   "Falsch. Für das Linksparken gibt es keine Uhrzeitregel.",
+   "Richtig. Nur in diesen Fällen darf links geparkt werden."
+  ],
+  "tip": "Links parken: Einbahnstraße oder Schienen rechts.",
+  "source": "§ 12 Abs. 4 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Parken",
+   "Linksparken"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
  }
 ]
