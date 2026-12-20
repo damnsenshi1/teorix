@@ -62,6 +62,10 @@ android {
 
     buildTypes {
         release {
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+            )
             // Without android/key.properties the build is signed with the debug
             // key and must never be uploaded to Google Play.
             signingConfig = if (hasReleaseKeystore) {

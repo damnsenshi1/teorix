@@ -15,7 +15,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
 
@@ -71,6 +71,37 @@ jobs:
             grep -q REQUEST_INSTALL_PACKAGES "$D" && echo "OK: direct build has install permission"
           } 2>&1 | tail -200 | tee apk.log
 
+      - name: build direct release APK (R8, same as phones)
+        id: relapk
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          for n in 1 2 3; do
+            flutter build apk --release --flavor direct 2>&1 | tail -40 | tee relapk.log && exit 0
+            echo "::warning::release APK attempt $n failed, retrying in 90s"; sleep 90
+          done
+          exit 1
+
+      - name: Enable KVM
+        if: steps.relapk.outcome == 'success'
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Smoke test on emulator (launch must not crash)
+        id: smoke
+        if: steps.relapk.outcome == 'success'
+        continue-on-error: true
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          script: bash tools/ci_smoke.sh build/app/outputs/flutter-apk/app-direct-release.apk
+
       - name: Publish results to ci-sonuc branch
         if: always()
         env:
@@ -80,6 +111,7 @@ jobs:
           mkdir -p /tmp/out
           cp *.log /tmp/out/ 2>/dev/null || true
           cp pubspec.lock /tmp/out/ 2>/dev/null || true
+          cp smoke_*.png smoke.log /tmp/out/ 2>/dev/null || true
           {
             echo "sha=$SHA"
             echo "ref=$REF"
@@ -87,6 +119,8 @@ jobs:
             echo "analyze=${{ steps.analyze.outcome }}"
             echo "test=${{ steps.test.outcome }}"
             echo "apk=${{ steps.apk.outcome }}"
+            echo "release_apk=${{ steps.relapk.outcome }}"
+            echo "smoke=${{ steps.smoke.outcome }}"
           } > /tmp/out/SUMMARY.txt
           cd /tmp/out
           git init -q -b ci-sonuc
@@ -97,5 +131,5 @@ jobs:
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci-sonuc
 
       - name: Fail if any step failed
-        if: steps.pubget.outcome != 'success' || steps.analyze.outcome != 'success' || steps.test.outcome != 'success' || steps.apk.outcome != 'success'
+        if: steps.pubget.outcome != 'success' || steps.analyze.outcome != 'success' || steps.test.outcome != 'success' || steps.apk.outcome != 'success' || steps.relapk.outcome != 'success' || steps.smoke.outcome != 'success'
         run: exit 1
