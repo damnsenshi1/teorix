@@ -383,5 +383,191 @@
    "Trafik İşaretleri Hakkında Yönetmelik md. 10",
    "Karayolları Trafik Yönetmeliği md. 95 ve 96"
   ]
+ },
+ {
+  "id": "tr_kavsak_01",
+  "category": "Trafik ve Cevre",
+  "module": "Kavşaklar ve Geçiş Hakkı",
+  "order": 9,
+  "title": "Kavşaklarda geçiş hakkı sırası",
+  "minutes": 10,
+  "summary": "Görevli, ışık veya levha bulunmayan kavşaklarda kimin önce geçeceğini yönetmelikteki sıraya göre öğretir.",
+  "sections": [
+   {
+    "heading": "Kavşağa yaklaşırken",
+    "body": "Kavşağa yaklaşan her sürücü hızını azaltır, dikkatli olur ve geçiş hakkı olan araçları önce geçirir. Kavşak; iki veya daha fazla karayolunun kesiştiği ya da birleştiği ortak alandır. Trafik zabıtası, ışıklı işaret veya levha bulunmayan kavşaklarda geçiş hakkı yönetmelikte sayılan sıraya göre kullanılır; bu sıra ezberlenmesi gereken en önemli kavşak bilgisidir.",
+    "bullets": [
+     "Kavşağa yaklaşırken yavaşla.",
+     "Görevli > ışık > levha; hiçbiri yoksa yönetmelikteki sıra."
+    ]
+   },
+   {
+    "heading": "Yönetmelikteki sıra",
+    "body": "Kontrolsüz kavşakta sürücüler sırasıyla şu araçlara geçiş hakkı verir: geçiş üstünlüğüne sahip araçlara; doğru geçmekte olan tramvaylara; doğru geçen tramvay hattı bulunan yoldan gelen araçlara; bölünmüş yoldan geçen araçlara. Ayrıca tali yoldan ana yola çıkanlar ana yoldaki araçlara, dönel kavşağa girenler kavşak içindeki araçlara, bir iz veya mülkten çıkanlar karayolundaki araçlara, dönüş yapanlar ise doğru geçen araçlara yol verir.",
+    "bullets": [
+     "Tali → ana yola yol verir.",
+     "Dönel kavşağa giren → içerdekine yol verir.",
+     "Mülkten/izden çıkan → yoldakine yol verir.",
+     "Dönen → düz gidene yol verir."
+    ]
+   }
+  ],
+  "key_points": [
+   "Geçiş üstünlüğü olan araç her kavşakta önce geçer.",
+   "Bölünmüş yoldan gelen araca yol verilir.",
+   "Mülkten veya topraktan yola çıkan araç yol verir.",
+   "Dönüş yapan, düz gidene yol verir."
+  ],
+  "exam_tips": [
+   "Soru 'kim önce geçer' diyorsa önce geçiş üstünlüğü ve tramvayı ara.",
+   "Tali yol ve iz yolu gibi ifadeler 'yol veren' tarafı işaret eder."
+  ],
+  "tags": [
+   "kavşak",
+   "geçiş hakkı"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 109",
+   "2918 sayılı KTK md. 57"
+  ]
+ },
+ {
+  "id": "tr_kavsak_02",
+  "category": "Trafik ve Cevre",
+  "module": "Kavşaklar ve Geçiş Hakkı",
+  "order": 10,
+  "title": "Eşit yollar, sağdan gelen ve yayalar",
+  "minutes": 9,
+  "summary": "Eşit nitelikteki yolların kesiştiği kavşaklarda sağdan gelen kuralını, motorsuz araç ve traktörlerin durumunu ve kavşaktaki yaya önceliğini açıklar.",
+  "sections": [
+   {
+    "heading": "Sağdan gelen kuralı",
+    "body": "Kavşak kolları arasında trafik yoğunluğu bakımından fark işaretlenmemişse, motorlu araç sürücüleri sağdan gelen araca geçiş hakkı verir; yani soldaki sürücü bekler. Aynı durumda motorsuz araçlar motorlu araçlara, lastik tekerlekli traktör ve iş makineleri de diğer motorlu araçlara yol verir. Bu kurallar, yukarıdaki genel sıra (geçiş üstünlüğü, tramvay, bölünmüş yol, ana yol, dönel kavşak, mülkten çıkış, dönüş) uygulanamıyorsa devreye girer.",
+    "bullets": [
+     "Eşit yolda: soldaki, sağdakine yol verir.",
+     "Motorsuz → motorluya yol verir.",
+     "Traktör/iş makinesi → diğer motorlulara yol verir."
+    ]
+   },
+   {
+    "heading": "Yayalar ve bisikletliler",
+    "body": "Dönüş yapan sürücüler, kurallara uygun geçen yayalara ve varsa bisikletlilere yol vermek zorundadır. Kavşak giriş ve çıkışlarında kurallara uygun geçen veya geçmek üzere olan yayalara da geçiş hakkı verilir. Sağa dönüşte sağ şeritten dönülür, hız azaltılır ve yayalar ile bisikletlilere öncelik tanınır.",
+    "bullets": [
+     "Dönerken yaya ve bisikletliye yol ver.",
+     "Kavşak girişi ve çıkışındaki yayaya yol ver."
+    ]
+   }
+  ],
+  "key_points": [
+   "Eşit yollarda sağdan gelen önce geçer.",
+   "Bisiklet (motorsuz) motorlu araca yol verir.",
+   "Traktör, otomobile yol verir.",
+   "Dönen sürücü yayaya yol verir."
+  ],
+  "exam_tips": [
+   "Sağdan gelen kuralı ancak diğer öncelik kuralları uygulanamıyorsa kullanılır.",
+   "Bisikletli soruları: kavşakta motorsuz olan yol verir, ama dönüşte sürücü bisikletliye yol verir."
+  ],
+  "tags": [
+   "kavşak",
+   "sağdan gelen",
+   "yaya"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 109",
+   "Karayolları Trafik Yönetmeliği md. 102"
+  ]
+ },
+ {
+  "id": "tr_kavsak_03",
+  "category": "Trafik ve Cevre",
+  "module": "Kavşaklar ve Geçiş Hakkı",
+  "order": 11,
+  "title": "Dönel kavşaklar ve dönüş kuralları",
+  "minutes": 9,
+  "summary": "Dönel kavşağa giriş-çıkış, sağa ve sola dönüşte şerit seçimi ile kavşağa yaklaşırken şerit değiştirme yasağının mesafelerini öğretir.",
+  "sections": [
+   {
+    "heading": "Dönel kavşak",
+    "body": "Dönel kavşağa gelen sürücüler, kavşak içindeki araçlara geçiş hakkı verir. Kavşak içinde, ada etrafında okların gösterdiği yönde, yani sağdan akan trafikte saat yönünün tersine dönülür. Girişte ve çıkışta dönüş ışığı kullanılarak niyet bildirilir; kavşak içinde gereksiz şerit değiştirilmez. Dönel kavşak yaklaşımı üçgen bir uyarı levhasıyla, ada etrafında dönme zorunluluğu ise mavi daire mecburiyet levhasıyla gösterilir.",
+    "bullets": [
+     "Giren, içeridekine yol verir.",
+     "Ada etrafında saat yönünün tersine dönülür."
+    ]
+   },
+   {
+    "heading": "Sağa ve sola dönüş",
+    "body": "Sağa dönecek sürücü dönüş işareti verir, sağ şeride girer, hızını azaltır ve yayalar ile bisikletlilere geçiş hakkı tanır. Sola dönecek sürücü işaret verir; çok şeritli yolda soldaki gidiş şeridini kullanır, iki şeritli iki yönlü yolda ise kendi şeridinin soluna (yol ortasına yakın) yanaşır ve karşıdan gelen araçlara ilk geçiş hakkını verir. Kavşaklara yaklaşırken yerleşim yerlerinde 30 metre, yerleşim yeri dışında 150 metre kala ve kavşak içinde şerit değiştirmek yasaktır; bu yüzden dönüş şeridine erken girilmelidir.",
+    "bullets": [
+     "Şerit değiştirme yasağı: yerleşim içi 30 m, dışı 150 m.",
+     "Sola dönüşte karşıdan gelene yol ver."
+    ]
+   }
+  ],
+  "key_points": [
+   "Dönel kavşakta içerideki araç önceliklidir.",
+   "Kavşağa 30 m (şehir içi) / 150 m (şehir dışı) kala şerit değiştirilmez.",
+   "Sola dönüşte karşıdan düz gelene ilk geçiş hakkı verilir."
+  ],
+  "exam_tips": [
+   "30/150 metre değerleri sık sorulur; 5/100 metre (duraklama) değerleriyle karıştırma.",
+   "Dönel kavşak sorularında 'kavşağa giren' ile 'kavşak içindeki' ifadesine dikkat et."
+  ],
+  "tags": [
+   "dönel kavşak",
+   "dönüş",
+   "şerit"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 109",
+   "Karayolları Trafik Yönetmeliği md. 102 ve 94"
+  ]
+ },
+ {
+  "id": "tr_kavsak_04",
+  "category": "Trafik ve Cevre",
+  "module": "Kavşaklar ve Geçiş Hakkı",
+  "order": 12,
+  "title": "Geçiş üstünlüğü, yaya ve okul taşıtları",
+  "minutes": 9,
+  "summary": "Geçiş üstünlüğü olan araçlara nasıl yol verileceğini, yaya geçitlerindeki önceliği, görme engelli yayalara davranışı ve okul taşıtının DUR ışığı kuralını açıklar.",
+  "sections": [
+   {
+    "heading": "Geçiş üstünlüğü olan araca yol açmak",
+    "body": "Ambulans, itfaiye ve polis gibi araçlar görev sırasında ışıklı ve sesli işaret vererek geçiş üstünlüğünü kullanır. Böyle bir aracın işaretini alan sürücü yol açar; gerekirse sağa yanaşarak durur. Geçiş üstünlüğü olan araçlara yol vermemek 2026 yılında yapılan değişiklikle ağır idari yaptırımlara bağlanmıştır. Sürücü bu sırada kırmızı ışıkta kavşağa girmek gibi tehlikeli bir manevra yapmaz; kontrollü biçimde yol açar.",
+    "bullets": [
+     "Siren + tepe lambası: yol aç, gerekirse dur.",
+     "Yol açarken başka bir tehlike yaratma."
+    ]
+   },
+   {
+    "heading": "Yaya geçidi, görme engelliler ve okul taşıtı",
+    "body": "Işıklı işaret veya görevli bulunmayan ama levha ve çizgilerle belirlenmiş yaya ve okul geçitlerinde sürücüler yavaşlar ve yayalara ilk geçiş hakkını verir. Beyaz baston taşıyan, kolunda üç siyah yuvarlaklı sarı bant bulunan ya da rehber köpekle yürüyen görme engelli bir yaya taşıt yolundaysa sürücü yavaşlar, gerekirse durur. Okul taşıtı öğrenci indirip bindirirken DUR ışığını yakar; bu ışık yanarken arkadan gelen bütün araçlar durur.",
+    "bullets": [
+     "Yaya geçidinde ilk geçiş hakkı yayanındır.",
+     "Beyaz baston / sarı bant: yavaşla, gerekirse dur.",
+     "Okul taşıtı DUR ışığı: arkadakiler durur."
+    ]
+   }
+  ],
+  "key_points": [
+   "Geçiş üstünlüğü olan araca yol aç, gerekirse dur.",
+   "Işıksız yaya geçidinde ilk geçiş hakkı yayanındır.",
+   "Okul taşıtının DUR ışığı yanarken arkadaki araçlar geçmez, durur."
+  ],
+  "exam_tips": [
+   "Görme engelli yaya sorularında 'beyaz baston' ve 'üç siyah yuvarlaklı sarı bant' ifadeleri anahtardır.",
+   "Okul taşıtı DUR ışığı fren lambasıyla aynı değildir."
+  ],
+  "tags": [
+   "geçiş üstünlüğü",
+   "yaya",
+   "okul taşıtı"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 105, 146, 147",
+   "2918 sayılı KTK md. 74",
+   "7574 sayılı Kanun (2026)"
+  ]
  }
 ]

@@ -1,0 +1,1025 @@
+{
+ "lessons": [
+  {
+   "id": "tr_kavsak_01",
+   "category": "Trafik ve Cevre",
+   "module": "Kavşaklar ve Geçiş Hakkı",
+   "order": 0,
+   "title": "Kavşaklarda geçiş hakkı sırası",
+   "minutes": 10,
+   "summary": "Görevli, ışık veya levha bulunmayan kavşaklarda kimin önce geçeceğini yönetmelikteki sıraya göre öğretir.",
+   "sections": [
+    {
+     "heading": "Kavşağa yaklaşırken",
+     "body": "Kavşağa yaklaşan her sürücü hızını azaltır, dikkatli olur ve geçiş hakkı olan araçları önce geçirir. Kavşak; iki veya daha fazla karayolunun kesiştiği ya da birleştiği ortak alandır. Trafik zabıtası, ışıklı işaret veya levha bulunmayan kavşaklarda geçiş hakkı yönetmelikte sayılan sıraya göre kullanılır; bu sıra ezberlenmesi gereken en önemli kavşak bilgisidir.",
+     "bullets": [
+      "Kavşağa yaklaşırken yavaşla.",
+      "Görevli > ışık > levha; hiçbiri yoksa yönetmelikteki sıra."
+     ]
+    },
+    {
+     "heading": "Yönetmelikteki sıra",
+     "body": "Kontrolsüz kavşakta sürücüler sırasıyla şu araçlara geçiş hakkı verir: geçiş üstünlüğüne sahip araçlara; doğru geçmekte olan tramvaylara; doğru geçen tramvay hattı bulunan yoldan gelen araçlara; bölünmüş yoldan geçen araçlara. Ayrıca tali yoldan ana yola çıkanlar ana yoldaki araçlara, dönel kavşağa girenler kavşak içindeki araçlara, bir iz veya mülkten çıkanlar karayolundaki araçlara, dönüş yapanlar ise doğru geçen araçlara yol verir.",
+     "bullets": [
+      "Tali → ana yola yol verir.",
+      "Dönel kavşağa giren → içerdekine yol verir.",
+      "Mülkten/izden çıkan → yoldakine yol verir.",
+      "Dönen → düz gidene yol verir."
+     ]
+    }
+   ],
+   "key_points": [
+    "Geçiş üstünlüğü olan araç her kavşakta önce geçer.",
+    "Bölünmüş yoldan gelen araca yol verilir.",
+    "Mülkten veya topraktan yola çıkan araç yol verir.",
+    "Dönüş yapan, düz gidene yol verir."
+   ],
+   "exam_tips": [
+    "Soru 'kim önce geçer' diyorsa önce geçiş üstünlüğü ve tramvayı ara.",
+    "Tali yol ve iz yolu gibi ifadeler 'yol veren' tarafı işaret eder."
+   ],
+   "tags": [
+    "kavşak",
+    "geçiş hakkı"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 109",
+    "2918 sayılı KTK md. 57"
+   ]
+  },
+  {
+   "id": "tr_kavsak_02",
+   "category": "Trafik ve Cevre",
+   "module": "Kavşaklar ve Geçiş Hakkı",
+   "order": 0,
+   "title": "Eşit yollar, sağdan gelen ve yayalar",
+   "minutes": 9,
+   "summary": "Eşit nitelikteki yolların kesiştiği kavşaklarda sağdan gelen kuralını, motorsuz araç ve traktörlerin durumunu ve kavşaktaki yaya önceliğini açıklar.",
+   "sections": [
+    {
+     "heading": "Sağdan gelen kuralı",
+     "body": "Kavşak kolları arasında trafik yoğunluğu bakımından fark işaretlenmemişse, motorlu araç sürücüleri sağdan gelen araca geçiş hakkı verir; yani soldaki sürücü bekler. Aynı durumda motorsuz araçlar motorlu araçlara, lastik tekerlekli traktör ve iş makineleri de diğer motorlu araçlara yol verir. Bu kurallar, yukarıdaki genel sıra (geçiş üstünlüğü, tramvay, bölünmüş yol, ana yol, dönel kavşak, mülkten çıkış, dönüş) uygulanamıyorsa devreye girer.",
+     "bullets": [
+      "Eşit yolda: soldaki, sağdakine yol verir.",
+      "Motorsuz → motorluya yol verir.",
+      "Traktör/iş makinesi → diğer motorlulara yol verir."
+     ]
+    },
+    {
+     "heading": "Yayalar ve bisikletliler",
+     "body": "Dönüş yapan sürücüler, kurallara uygun geçen yayalara ve varsa bisikletlilere yol vermek zorundadır. Kavşak giriş ve çıkışlarında kurallara uygun geçen veya geçmek üzere olan yayalara da geçiş hakkı verilir. Sağa dönüşte sağ şeritten dönülür, hız azaltılır ve yayalar ile bisikletlilere öncelik tanınır.",
+     "bullets": [
+      "Dönerken yaya ve bisikletliye yol ver.",
+      "Kavşak girişi ve çıkışındaki yayaya yol ver."
+     ]
+    }
+   ],
+   "key_points": [
+    "Eşit yollarda sağdan gelen önce geçer.",
+    "Bisiklet (motorsuz) motorlu araca yol verir.",
+    "Traktör, otomobile yol verir.",
+    "Dönen sürücü yayaya yol verir."
+   ],
+   "exam_tips": [
+    "Sağdan gelen kuralı ancak diğer öncelik kuralları uygulanamıyorsa kullanılır.",
+    "Bisikletli soruları: kavşakta motorsuz olan yol verir, ama dönüşte sürücü bisikletliye yol verir."
+   ],
+   "tags": [
+    "kavşak",
+    "sağdan gelen",
+    "yaya"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 109",
+    "Karayolları Trafik Yönetmeliği md. 102"
+   ]
+  },
+  {
+   "id": "tr_kavsak_03",
+   "category": "Trafik ve Cevre",
+   "module": "Kavşaklar ve Geçiş Hakkı",
+   "order": 0,
+   "title": "Dönel kavşaklar ve dönüş kuralları",
+   "minutes": 9,
+   "summary": "Dönel kavşağa giriş-çıkış, sağa ve sola dönüşte şerit seçimi ile kavşağa yaklaşırken şerit değiştirme yasağının mesafelerini öğretir.",
+   "sections": [
+    {
+     "heading": "Dönel kavşak",
+     "body": "Dönel kavşağa gelen sürücüler, kavşak içindeki araçlara geçiş hakkı verir. Kavşak içinde, ada etrafında okların gösterdiği yönde, yani sağdan akan trafikte saat yönünün tersine dönülür. Girişte ve çıkışta dönüş ışığı kullanılarak niyet bildirilir; kavşak içinde gereksiz şerit değiştirilmez. Dönel kavşak yaklaşımı üçgen bir uyarı levhasıyla, ada etrafında dönme zorunluluğu ise mavi daire mecburiyet levhasıyla gösterilir.",
+     "bullets": [
+      "Giren, içeridekine yol verir.",
+      "Ada etrafında saat yönünün tersine dönülür."
+     ]
+    },
+    {
+     "heading": "Sağa ve sola dönüş",
+     "body": "Sağa dönecek sürücü dönüş işareti verir, sağ şeride girer, hızını azaltır ve yayalar ile bisikletlilere geçiş hakkı tanır. Sola dönecek sürücü işaret verir; çok şeritli yolda soldaki gidiş şeridini kullanır, iki şeritli iki yönlü yolda ise kendi şeridinin soluna (yol ortasına yakın) yanaşır ve karşıdan gelen araçlara ilk geçiş hakkını verir. Kavşaklara yaklaşırken yerleşim yerlerinde 30 metre, yerleşim yeri dışında 150 metre kala ve kavşak içinde şerit değiştirmek yasaktır; bu yüzden dönüş şeridine erken girilmelidir.",
+     "bullets": [
+      "Şerit değiştirme yasağı: yerleşim içi 30 m, dışı 150 m.",
+      "Sola dönüşte karşıdan gelene yol ver."
+     ]
+    }
+   ],
+   "key_points": [
+    "Dönel kavşakta içerideki araç önceliklidir.",
+    "Kavşağa 30 m (şehir içi) / 150 m (şehir dışı) kala şerit değiştirilmez.",
+    "Sola dönüşte karşıdan düz gelene ilk geçiş hakkı verilir."
+   ],
+   "exam_tips": [
+    "30/150 metre değerleri sık sorulur; 5/100 metre (duraklama) değerleriyle karıştırma.",
+    "Dönel kavşak sorularında 'kavşağa giren' ile 'kavşak içindeki' ifadesine dikkat et."
+   ],
+   "tags": [
+    "dönel kavşak",
+    "dönüş",
+    "şerit"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 109",
+    "Karayolları Trafik Yönetmeliği md. 102 ve 94"
+   ]
+  },
+  {
+   "id": "tr_kavsak_04",
+   "category": "Trafik ve Cevre",
+   "module": "Kavşaklar ve Geçiş Hakkı",
+   "order": 0,
+   "title": "Geçiş üstünlüğü, yaya ve okul taşıtları",
+   "minutes": 9,
+   "summary": "Geçiş üstünlüğü olan araçlara nasıl yol verileceğini, yaya geçitlerindeki önceliği, görme engelli yayalara davranışı ve okul taşıtının DUR ışığı kuralını açıklar.",
+   "sections": [
+    {
+     "heading": "Geçiş üstünlüğü olan araca yol açmak",
+     "body": "Ambulans, itfaiye ve polis gibi araçlar görev sırasında ışıklı ve sesli işaret vererek geçiş üstünlüğünü kullanır. Böyle bir aracın işaretini alan sürücü yol açar; gerekirse sağa yanaşarak durur. Geçiş üstünlüğü olan araçlara yol vermemek 2026 yılında yapılan değişiklikle ağır idari yaptırımlara bağlanmıştır. Sürücü bu sırada kırmızı ışıkta kavşağa girmek gibi tehlikeli bir manevra yapmaz; kontrollü biçimde yol açar.",
+     "bullets": [
+      "Siren + tepe lambası: yol aç, gerekirse dur.",
+      "Yol açarken başka bir tehlike yaratma."
+     ]
+    },
+    {
+     "heading": "Yaya geçidi, görme engelliler ve okul taşıtı",
+     "body": "Işıklı işaret veya görevli bulunmayan ama levha ve çizgilerle belirlenmiş yaya ve okul geçitlerinde sürücüler yavaşlar ve yayalara ilk geçiş hakkını verir. Beyaz baston taşıyan, kolunda üç siyah yuvarlaklı sarı bant bulunan ya da rehber köpekle yürüyen görme engelli bir yaya taşıt yolundaysa sürücü yavaşlar, gerekirse durur. Okul taşıtı öğrenci indirip bindirirken DUR ışığını yakar; bu ışık yanarken arkadan gelen bütün araçlar durur.",
+     "bullets": [
+      "Yaya geçidinde ilk geçiş hakkı yayanındır.",
+      "Beyaz baston / sarı bant: yavaşla, gerekirse dur.",
+      "Okul taşıtı DUR ışığı: arkadakiler durur."
+     ]
+    }
+   ],
+   "key_points": [
+    "Geçiş üstünlüğü olan araca yol aç, gerekirse dur.",
+    "Işıksız yaya geçidinde ilk geçiş hakkı yayanındır.",
+    "Okul taşıtının DUR ışığı yanarken arkadaki araçlar geçmez, durur."
+   ],
+   "exam_tips": [
+    "Görme engelli yaya sorularında 'beyaz baston' ve 'üç siyah yuvarlaklı sarı bant' ifadeleri anahtardır.",
+    "Okul taşıtı DUR ışığı fren lambasıyla aynı değildir."
+   ],
+   "tags": [
+    "geçiş üstünlüğü",
+    "yaya",
+    "okul taşıtı"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 105, 146, 147",
+    "2918 sayılı KTK md. 74",
+    "7574 sayılı Kanun (2026)"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "tr_kavsak_01_q01",
+   "lesson_id": "tr_kavsak_01",
+   "category": "Trafik ve Cevre",
+   "text": "Kontrolsüz bir kavşakta ışıklı ve sesli işaret vererek görev yapan itfaiye aracı ile karşılaşan sürücü ne yapmalıdır?",
+   "options": [
+    "Kavşağa ilk geldiyse önce kendisi geçmelidir",
+    "Sağdan geliyorsa itfaiyeden önce geçebilir",
+    "İtfaiye aracına geçiş hakkı vermelidir",
+    "Ana yolda ise itfaiye aracını beklemeden geçebilir"
+   ],
+   "correct_index": 2,
+   "explanation": "Görevdeki itfaiye, ambulans ve polis aracı kavşaklarda ilk geçiş hakkına sahiptir.",
+   "rule": "Kontrolsüz kavşaklarda sürücüler öncelikle geçiş üstünlüğüne sahip araçlara geçiş hakkı verir.",
+   "option_notes": [
+    "Kavşağa ilk gelmek geçiş üstünlüğünün önüne geçmez.",
+    "Sağdan gelme kuralı, geçiş üstünlüğü olan araç karşısında uygulanmaz.",
+    "Doğru. Geçiş üstünlüğü olan araçlar kavşak sırasının en başındadır.",
+    "Ana yol önceliği, görevdeki geçiş üstünlüğü olan araca karşı geçerli değildir."
+   ],
+   "tip": "Siren duyulduğunda kavşak kuralı tek satıra iner: önce o.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (b-1)",
+   "difficulty": "easy",
+   "tags": [
+    "geçiş üstünlüğü",
+    "kavşak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_01_q02",
+   "lesson_id": "tr_kavsak_01",
+   "category": "Trafik ve Cevre",
+   "text": "Toprak bir tarla yolundan asfalt karayoluna çıkmak isteyen sürücü ne yapmalıdır?",
+   "options": [
+    "Karayolundaki araçlara geçiş hakkı vermelidir",
+    "Sağdan geldiği için önce çıkmalıdır",
+    "Korna çalarak karayoluna girmelidir",
+    "Karayolundaki araçların durmasını beklemeden çıkmalıdır"
+   ],
+   "correct_index": 0,
+   "explanation": "Tarla yolu, otopark, site girişi gibi yerlerden çıkan araç karayolundakilere yol verir.",
+   "rule": "Bir iz veya mülkten çıkan sürücüler, karayolundan gelen araçlara geçiş hakkı verir.",
+   "option_notes": [
+    "Doğru. Bir iz veya mülkten çıkanlar karayolundaki araçlara yol verir.",
+    "Sağdan gelen kuralı eşit yollar içindir; iz yolundan çıkan her zaman yol verir.",
+    "Korna geçiş hakkı yaratmaz; yalnız tehlike uyarısında kullanılır.",
+    "Bu davranış kavşakta geçiş hakkı ihlalidir."
+   ],
+   "tip": "Topraktan asfalta çıkan bekler.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (b-7)",
+   "difficulty": "medium",
+   "tags": [
+    "kavşak",
+    "mülkten çıkış"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_01_q03",
+   "lesson_id": "tr_kavsak_01",
+   "category": "Trafik ve Cevre",
+   "text": "Tali yoldan ana yola çıkan sürücü ile ana yolda ilerleyen sürücü karşılaşırsa geçiş hakkı kimdedir?",
+   "options": [
+    "Tali yoldaki sürücü sağdan geliyorsa onda",
+    "Ana yoldaki sürücüde",
+    "Kavşağa önce varan sürücüde",
+    "Daha büyük olan araçta"
+   ],
+   "correct_index": 1,
+   "explanation": "Ana yol önceliği, levhayla veya yolun niteliğiyle belirlenir.",
+   "rule": "Tali yoldan ana yola çıkan sürücüler ana yoldan gelen araçlara geçiş hakkı verir.",
+   "option_notes": [
+    "Ana yol-tali yol ilişkisinde sağdan gelen kuralı uygulanmaz.",
+    "Doğru. Tali yoldan ana yola çıkanlar ana yoldaki araçlara yol verir.",
+    "Kavşağa varış sırası mevzuatta geçiş hakkı ölçütü değildir.",
+    "Araç büyüklüğü geçiş hakkı belirlemez."
+   ],
+   "tip": "Küçük yol büyük yola boyun eğer.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (b-5)",
+   "difficulty": "medium",
+   "tags": [
+    "kavşak",
+    "ana yol"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_01_q04",
+   "lesson_id": "tr_kavsak_01",
+   "category": "Trafik ve Cevre",
+   "text": "Işık ve levha bulunmayan bir kavşakta bölünmüş yoldan geçen araç ile bölünmemiş yoldan gelen araç karşılaşıyor. Hangisi önce geçer?",
+   "options": [
+    "Sağdan gelen araç, yolu ne olursa olsun",
+    "Bölünmüş yoldan geçen araç",
+    "Bölünmemiş yoldan gelen araç",
+    "Hızı daha yüksek olan araç"
+   ],
+   "correct_index": 1,
+   "explanation": "Yönetmelik sırasında bölünmüş yol, tali-ana yol ayrımından da önce sayılır.",
+   "rule": "Kontrolsüz kavşaklarda bölünmüş yoldan geçen araçlara geçiş hakkı verilir.",
+   "option_notes": [
+    "Sağdan gelen kuralı yalnız eşit nitelikteki yollarda uygulanır.",
+    "Doğru. Bölünmüş yoldan geçen araçlara geçiş hakkı verilir.",
+    "Yönetmelik önceliği bölünmüş yoldaki araca verir.",
+    "Hız geçiş hakkı ölçütü değildir."
+   ],
+   "tip": "Ortasında ayırıcı olan yol 'büyük yol' sayılır.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (b-4)",
+   "difficulty": "hard",
+   "tags": [
+    "kavşak",
+    "bölünmüş yol"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_01_q05",
+   "lesson_id": "tr_kavsak_01",
+   "category": "Trafik ve Cevre",
+   "text": "Kontrolsüz bir kavşakta sola dönecek sürücü ile karşı yönden düz gelen sürücü karşılaşıyor. Kim önce geçer?",
+   "options": [
+    "Sola dönen sürücü, çünkü işaret vermiştir",
+    "Kavşağa önce giren sürücü",
+    "Hangisi daha hızlıysa",
+    "Karşıdan düz gelen sürücü"
+   ],
+   "correct_index": 3,
+   "explanation": "Dönüş manevrası düz giden trafiği kesmemelidir.",
+   "rule": "Kontrolsüz kavşaklarda dönüş yapan sürücüler doğru geçen araçlara geçiş hakkı verir.",
+   "option_notes": [
+    "Dönüş işareti vermek geçiş hakkı kazandırmaz.",
+    "Varış sırası değil hareket türü belirleyicidir.",
+    "Hıza göre öncelik verilmez; bu kaza riskini artırır.",
+    "Doğru. Dönüş yapanlar doğru geçen araçlara yol verir."
+   ],
+   "tip": "Direksiyonu çeviren bekler, dümdüz giden geçer.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (b-8); md. 102",
+   "difficulty": "medium",
+   "tags": [
+    "kavşak",
+    "dönüş"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_01_q06",
+   "lesson_id": "tr_kavsak_01",
+   "category": "Trafik ve Cevre",
+   "text": "Işık yeşil olmasına rağmen kavşağın çıkışında trafik sıkışmışsa ve kavşağa girerseniz içinde kalacaksanız ne yapmalısınız?",
+   "options": [
+    "Kavşağa girmeyip beklemeliyim",
+    "Yeşil yandığı için kavşağa girmeliyim",
+    "Korna çalarak öndekileri ilerletmeliyim",
+    "Kavşağın ortasına kadar ilerleyip orada beklemeliyim"
+   ],
+   "correct_index": 0,
+   "explanation": "Kavşakta mahsur kalan araç, diğer yönlerin geçişini engeller.",
+   "rule": "Trafik akımı sürücüyü kavşakta durmaya zorlayacaksa, ışıklı işaret izin verse bile kavşağa girilmez.",
+   "option_notes": [
+    "Doğru. Trafik kavşakta durmaya zorlayacaksa ışık izin verse bile kavşağa girilmez.",
+    "Yeşil ışık, kavşağı kilitleme hakkı vermez.",
+    "Korna sıkışmayı çözmez ve gereksiz kullanımı yasaktır.",
+    "Kavşak ortasında beklemek diğer yönlerin trafiğini kilitler."
+   ],
+   "tip": "Çıkışı göremiyorsan girişi kullanma.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (e)",
+   "difficulty": "easy",
+   "tags": [
+    "kavşak",
+    "sıkışıklık"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_01_q07",
+   "lesson_id": "tr_kavsak_01",
+   "category": "Trafik ve Cevre",
+   "text": "Görevli veya ışıklı işaretle yönetilen bir kavşakta aşağıdakilerden hangisi yasaktır?",
+   "options": [
+    "Kavşak içinde kısa süre durup yolcu indirmek",
+    "Kavşağı en kısa sürede geçmek",
+    "Dönüş için önceden şeride girmek",
+    "Yeşil ışıkta kavşağa girmek"
+   ],
+   "correct_index": 0,
+   "explanation": "Kavşakta gereksiz yavaşlama, durma ve yolcu indirme-bindirme trafiği aksatır.",
+   "rule": "Görevli veya ışıklı kavşaklarda kavşak en kısa sürede geçilir; gereksiz yavaşlama, durma ve yolcu indirip bindirme yasaktır.",
+   "option_notes": [
+    "Doğru. Kavşak en kısa sürede geçilir; yolcu indirip bindirmek yasaktır.",
+    "Yönetmelik kavşağın en kısa sürede geçilmesini ister; bu yasak değildir.",
+    "Dönüşe uygun şeride önceden girmek kurala uygundur.",
+    "Çıkış açık olduğu sürece yeşilde kavşağa girmek serbesttir."
+   ],
+   "tip": "Kavşak durak değildir.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (f)",
+   "difficulty": "medium",
+   "tags": [
+    "kavşak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_01_q08",
+   "lesson_id": "tr_kavsak_01",
+   "category": "Trafik ve Cevre",
+   "text": "Aksine bir işaret yoksa kavşakta raylı taşıtlarla (tramvay gibi) karşılaşan sürücü ne yapar?",
+   "options": [
+    "Sağdan geliyorsa tramvaydan önce geçer",
+    "Tramvayın durmasını bekleyip yanından geçer",
+    "Korna çalarak tramvayı durdurur",
+    "Raylı taşıta geçiş hakkı verir"
+   ],
+   "correct_index": 3,
+   "explanation": "Raylı taşıtlar hızla duramadıkları için önceliklidir.",
+   "rule": "Aksine bir işaret yoksa sürücüler raylı taşıtlara geçiş hakkı vermek zorundadır.",
+   "option_notes": [
+    "Raylı taşıtlar sağdan gelen kuralının önündedir.",
+    "Tramvayın geçişi beklenir; yanından geçmeye zorlamak tehlikelidir.",
+    "Tramvay ani duramaz; korna ile durdurulması beklenemez.",
+    "Doğru. Aksine işaret yoksa raylı taşıtlara geçiş hakkı verilir."
+   ],
+   "tip": "Ray üstündeki duramaz; sen dur.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (b-2, g)",
+   "difficulty": "hard",
+   "tags": [
+    "kavşak",
+    "tramvay"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_02_q01",
+   "lesson_id": "tr_kavsak_02",
+   "category": "Trafik ve Cevre",
+   "text": "Işık, levha ve görevli bulunmayan, eşit nitelikteki iki yolun kesiştiği kavşakta iki otomobil aynı anda geliyor. Hangisi önce geçer?",
+   "options": [
+    "Soldan gelen otomobil",
+    "Daha hızlı olan otomobil",
+    "Sağdan gelen otomobil",
+    "Önce selektör yapan otomobil"
+   ],
+   "correct_index": 2,
+   "explanation": "Eşit yollarda kural basittir: sağındaki araca yol ver.",
+   "rule": "Kol trafik yoğunluğu farklı işaretlenmemişse, motorlu araçlarda soldaki sürücü sağdan gelen araca geçiş hakkı verir.",
+   "option_notes": [
+    "Soldan gelen sürücü yol vermekle yükümlüdür.",
+    "Hız, geçiş hakkını belirlemez.",
+    "Doğru. Motorlu araçlarda soldaki sürücü sağdan gelene yol verir.",
+    "Selektör geçiş hakkı yaratmaz."
+   ],
+   "tip": "Sağın hakkı vardır.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (c-3)",
+   "difficulty": "easy",
+   "tags": [
+    "sağdan gelen",
+    "kavşak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_02_q02",
+   "lesson_id": "tr_kavsak_02",
+   "category": "Trafik ve Cevre",
+   "text": "Kontrolsüz eşit bir kavşakta sağınızdan bir bisikletli, solunuzdan hiçbir araç gelmiyor. Siz otomobil sürücüsü olarak düz geçecekseniz kural nedir?",
+   "options": [
+    "Motorsuz araç olduğu için bisikletli otomobile geçiş hakkı verir",
+    "Sağdan geldiği için bisikletli her durumda önce geçer",
+    "Otomobil tam durup bisikletliyi beklemek zorundadır",
+    "Kavşağa önce kim girerse o geçer"
+   ],
+   "correct_index": 0,
+   "explanation": "Motorsuz-motorlu karşılaşmasında yönetmelik önceliği motorlu araca verir; bu kural kaza riskini göze almak anlamına gelmez.",
+   "rule": "Kol trafik yoğunluğu farklı işaretlenmemişse motorsuz araçlar motorlu araçlara geçiş hakkı verir.",
+   "option_notes": [
+    "Doğru. Motorsuz araçlar motorlu araçlara yol verir; ancak sürücü yine dikkatli olmalıdır.",
+    "Sağdan gelen kuralı motorlu araçlar arasında uygulanır; motorsuz araç motorluya yol verir.",
+    "Kural bisikletliye yol verme yükümlülüğü getirir; yine de güvenli davranmak gerekir.",
+    "Varış sırası kuralda yer almaz."
+   ],
+   "tip": "Önce motor türüne bak, sonra sağa-sola.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (c-1)",
+   "difficulty": "medium",
+   "tags": [
+    "bisiklet",
+    "kavşak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_02_q03",
+   "lesson_id": "tr_kavsak_02",
+   "category": "Trafik ve Cevre",
+   "text": "Eşit nitelikteki yolların kavşağında lastik tekerlekli traktör ile otomobil karşılaşıyor. Geçiş hakkı kimdedir?",
+   "options": [
+    "Otomobilde",
+    "Traktörde, çünkü yavaştır",
+    "Sağdan gelende, araç türü önemsizdir",
+    "Büyük olan traktörde"
+   ],
+   "correct_index": 0,
+   "explanation": "Yönetmelikte traktör ve iş makineleri ayrı bir yol verme kuralına tabidir.",
+   "rule": "Lastik tekerlekli traktör ve iş makineleri, diğer motorlu araçlara geçiş hakkı verir.",
+   "option_notes": [
+    "Doğru. Traktör ve iş makineleri diğer motorlu araçlara yol verir.",
+    "Yavaş olmak öncelik sağlamaz; yönetmelik traktöre yol verme yükümlülüğü getirir.",
+    "Araç türü kuralı sağdan gelen kuralından önce uygulanır.",
+    "Araç büyüklüğü geçiş hakkı ölçütü değildir."
+   ],
+   "tip": "Traktör tarlanın kralı, kavşağın değil.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (c-2)",
+   "difficulty": "medium",
+   "tags": [
+    "traktör",
+    "kavşak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_02_q04",
+   "lesson_id": "tr_kavsak_02",
+   "category": "Trafik ve Cevre",
+   "text": "Kavşakta sağa dönerken dönüş yaptığınız yolda kurallara uygun karşıya geçen yayalar varsa ne yapmalısınız?",
+   "options": [
+    "Korna çalıp yayaların hızlanmasını sağlamalıyım",
+    "Yayalara geçiş hakkı vermeliyim",
+    "Yayaların arasından yavaşça geçmeliyim",
+    "Işık yeşilse yayaları beklemeden dönmeliyim"
+   ],
+   "correct_index": 1,
+   "explanation": "Sağa dönüşte yaya ve bisikletlilere öncelik verilir.",
+   "rule": "Dönüş yapan sürücüler kurallara uygun geçen yayalara ve varsa bisikletlilere geçiş hakkı verir.",
+   "option_notes": [
+    "Korna yayayı korkutur; yaya önceliği değişmez.",
+    "Doğru. Dönüş yapanlar kurallara uygun geçen yayalara yol verir.",
+    "Yayaların arasından geçmek yaya önceliğini çiğner.",
+    "Yeşil ışık, dönüşte yayaya yol verme yükümlülüğünü kaldırmaz."
+   ],
+   "tip": "Döndüğün yolun yayası senden önce gelir.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (c-4); md. 102",
+   "difficulty": "easy",
+   "tags": [
+    "yaya",
+    "dönüş"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_02_q05",
+   "lesson_id": "tr_kavsak_02",
+   "category": "Trafik ve Cevre",
+   "text": "Eşit yolların kesiştiği bir kavşakta sağınızda bir otomobil, solunuzda bir kamyonet var ve üçünüz de düz geçecek. Doğru geçiş sırası hangisidir?",
+   "options": [
+    "Önce siz, sonra sağdaki, en son soldaki",
+    "Önce soldaki kamyonet, sonra siz, en son sağdaki otomobil",
+    "Kamyonet ağır taşıt olduğu için önce o, sonra sağdaki",
+    "Önce sağınızdaki otomobil, sonra siz, en son solunuzdaki kamyonet"
+   ],
+   "correct_index": 3,
+   "explanation": "Zincir mantığı: herkes sağındakini bekler, sağında kimse olmayan ilk geçer.",
+   "rule": "Motorlu araçlarda soldaki sürücü sağdan gelen araca geçiş hakkı verir.",
+   "option_notes": [
+    "Sağınızda araç varken önce geçemezsiniz.",
+    "Bu sıra sağdan gelen kuralının tersidir.",
+    "Kamyonet de otomobil gibi motorlu araçtır; ağırlık öncelik vermez.",
+    "Doğru. Her sürücü sağındakine yol verir; en sağdaki önce geçer."
+   ],
+   "tip": "Sağında boşluk olan ilk çıkar.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (c-3)",
+   "difficulty": "hard",
+   "tags": [
+    "sağdan gelen",
+    "kavşak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_02_q06",
+   "lesson_id": "tr_kavsak_02",
+   "category": "Trafik ve Cevre",
+   "text": "Kavşağın çıkışında, yaya geçidinde karşıya geçmek üzere bekleyen yaya varken sürücü ne yapmalıdır?",
+   "options": [
+    "Yaya henüz yola adım atmadığı için hızla geçmelidir",
+    "Selektör yaparak yayayı durdurmalıdır",
+    "Yalnız ışık varsa yayaya yol vermelidir",
+    "Yavaşlayıp gerekirse durarak yayaya geçiş hakkı vermelidir"
+   ],
+   "correct_index": 3,
+   "explanation": "Yönetmelik yalnız geçen yayayı değil geçmek üzere olan yayayı da korur.",
+   "rule": "Kavşak giriş ve çıkışlarında kurallara uygun geçen veya geçmek üzere olan yayalara geçiş hakkı verilir.",
+   "option_notes": [
+    "'Geçmek üzere olan' yaya da korunur; adım atmasını beklemek gerekmez.",
+    "Selektör ile yayaya geçiş hakkından vazgeçirtmek kural dışıdır.",
+    "Işık olmasa da işaretli yaya geçidinde yaya önceliklidir.",
+    "Doğru. Kavşak çıkışında geçmek üzere olan yayaya da yol verilir."
+   ],
+   "tip": "Kaldırım kenarındaki yaya = yoldaki yaya.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (d); md. 146",
+   "difficulty": "medium",
+   "tags": [
+    "yaya",
+    "kavşak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_02_q07",
+   "lesson_id": "tr_kavsak_02",
+   "category": "Trafik ve Cevre",
+   "text": "Ana yol levhası bulunan bir yolda ilerlerken sağdaki tali yoldan bir otomobil geliyor. Doğru davranış hangisidir?",
+   "options": [
+    "Sağdan geldiği için dururum",
+    "Öncelik bende olsa da hızımı ayarlayıp tali yoldan gelenin hareketine dikkat ederek geçerim",
+    "Önceliğim olduğu için hızlanarak kavşağı geçerim",
+    "Korna çalarak tali yoldakini durdururum"
+   ],
+   "correct_index": 1,
+   "explanation": "Öncelik hakkı, kavşağa yaklaşırken dikkatli olma yükümlülüğünü ortadan kaldırmaz.",
+   "rule": "Kavşağa yaklaşan sürücüler yavaşlar, dikkatli olur; tali yoldan ana yola çıkanlar ana yoldaki araçlara yol verir.",
+   "option_notes": [
+    "Ana yol varken sağdan gelen kuralı uygulanmaz.",
+    "Doğru. Ana yoldaki sürücü önceliklidir ama kavşağa yaklaşırken yine dikkatli olmalıdır.",
+    "Kavşağa yaklaşırken hız azaltılır; öncelik hızlanma izni değildir.",
+    "Korna öncelik sağlamaz; gereksiz kullanılamaz."
+   ],
+   "tip": "Hakkın var ama frenin de var.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (a, b-5)",
+   "difficulty": "hard",
+   "tags": [
+    "ana yol",
+    "kavşak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_03_q01",
+   "lesson_id": "tr_kavsak_03",
+   "category": "Trafik ve Cevre",
+   "text": "Dönel kavşağa girmek üzere olan sürücü, kavşak içinde dönen bir araçla karşılaşırsa ne yapmalıdır?",
+   "options": [
+    "Sağdan geldiği için önce girmelidir",
+    "Korna çalarak kavşaktaki aracı yavaşlatmalıdır",
+    "Kavşak içindeki araca geçiş hakkı vermelidir",
+    "Kavşaktaki aracın arkasından sıkıştırarak girmelidir"
+   ],
+   "correct_index": 2,
+   "explanation": "Dönel kavşakta akan trafiği durdurmamak için içerideki araç önceliklidir.",
+   "rule": "Dönel kavşağa gelen sürücüler kavşak içindeki araçlara geçiş hakkı verir.",
+   "option_notes": [
+    "Dönel kavşakta sağdan gelen kuralı değil, 'içerideki önceliklidir' kuralı uygulanır.",
+    "Korna geçiş hakkı yaratmaz.",
+    "Doğru. Dönel kavşağa gelenler kavşak içindeki araçlara yol verir.",
+    "Sıkıştırarak girmek geçiş hakkını ihlal eder ve kazaya yol açar."
+   ],
+   "tip": "Döner kapı gibi: içerideki çıkmadan sen girme.",
+   "source": "Karayolları Trafik Yönetmeliği md. 109 (b-6)",
+   "difficulty": "easy",
+   "tags": [
+    "dönel kavşak"
+   ],
+   "visual_key": "roundabout_ahead"
+  },
+  {
+   "id": "tr_kavsak_03_q02",
+   "lesson_id": "tr_kavsak_03",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levha bulunan dönel kavşakta araçlar adanın etrafında hangi yönde döner?",
+   "options": [
+    "Saat yönünde, ada sağda kalacak biçimde",
+    "Okların gösterdiği yönde, saat yönünün tersine",
+    "Sürücünün çıkacağı yöne en kısa olan tarafa",
+    "Trafik yoğunluğuna göre iki yönde de"
+   ],
+   "correct_index": 1,
+   "explanation": "Ada etrafında dönünüz levhası dönüş yönünü zorunlu kılar.",
+   "rule": "Ada etrafında dönünüz levhası, dönel kavşakta okun gösterdiği yönde hareket edilmesi gerektiğini bildirir.",
+   "option_notes": [
+    "Saat yönünde dönmek karşı yöne girmek demektir.",
+    "Doğru. Sağdan akan trafikte ada sola alınarak saat yönünün tersine dönülür.",
+    "Kısa yol seçmek için ters yöne girilemez.",
+    "Dönel kavşakta tek dönüş yönü vardır."
+   ],
+   "tip": "Ada hep solunda kalsın.",
+   "source": "KGM Trafik İşaretleri El Kitabı (Ada etrafında dönünüz)",
+   "difficulty": "medium",
+   "tags": [
+    "dönel kavşak"
+   ],
+   "visual_key": "roundabout"
+  },
+  {
+   "id": "tr_kavsak_03_q03",
+   "lesson_id": "tr_kavsak_03",
+   "category": "Trafik ve Cevre",
+   "text": "Yerleşim yeri içinde bir kavşağa yaklaşırken kavşağa kaç metre kala şerit değiştirmek yasaktır?",
+   "options": [
+    "15 metre",
+    "30 metre",
+    "50 metre",
+    "150 metre"
+   ],
+   "correct_index": 1,
+   "explanation": "Şerit seçimi kavşağa yaklaşmadan önce yapılmalıdır.",
+   "rule": "Kavşaklara yaklaşırken yerleşim yerlerinde 30 metre, yerleşim yerleri dışında 150 metre kala ve kavşaklarda şerit değiştirmek yasaktır.",
+   "option_notes": [
+    "15 metre, park yasağıyla ilgili bazı mesafelerdir; şerit değiştirme yasağı değildir.",
+    "Doğru. Yerleşim yerlerinde kavşağa 30 metre kala şerit değiştirmek yasaktır.",
+    "50 metre, tehlikeli madde taşıyan araçların takip mesafesidir.",
+    "150 metre, yerleşim yeri dışındaki mesafedir."
+   ],
+   "tip": "Şehirde 30, şehir dışında 150.",
+   "source": "Karayolları Trafik Yönetmeliği md. 94",
+   "difficulty": "medium",
+   "tags": [
+    "şerit",
+    "kavşak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_03_q04",
+   "lesson_id": "tr_kavsak_03",
+   "category": "Trafik ve Cevre",
+   "text": "Yerleşim yeri dışında bir kavşağa yaklaşırken kavşağa kaç metre kala şerit değiştirmek yasaklanmıştır?",
+   "options": [
+    "30 metre",
+    "100 metre",
+    "150 metre",
+    "200 metre"
+   ],
+   "correct_index": 2,
+   "explanation": "Şehir dışında hızlar yüksek olduğundan mesafe beş kat uzundur.",
+   "rule": "Kavşaklara yaklaşırken yerleşim yerleri dışında 150 metre kala şerit değiştirmek yasaktır.",
+   "option_notes": [
+    "30 metre yerleşim yeri içindeki mesafedir.",
+    "100 metre, yerleşim dışında kavşak çevresindeki duraklama yasağı mesafesidir.",
+    "Doğru. Yerleşim yeri dışında kavşağa 150 metre kala şerit değiştirilmez.",
+    "Yönetmelikte 200 metrelik bir şerit değiştirme yasağı yoktur."
+   ],
+   "tip": "Şehir dışı: 150 metre, uyarı levhası mesafesi gibi.",
+   "source": "Karayolları Trafik Yönetmeliği md. 94",
+   "difficulty": "medium",
+   "tags": [
+    "şerit",
+    "kavşak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_03_q05",
+   "lesson_id": "tr_kavsak_03",
+   "category": "Trafik ve Cevre",
+   "text": "İki yönlü, her yönde bir şeridi olan yolda sola dönecek sürücü dönüşten önce aracını nereye yanaştırmalıdır?",
+   "options": [
+    "Yolun en sağına, kaldırım kenarına yakın",
+    "Kendi şeridinin soluna, yol ortasına yakın",
+    "Karşı yönün şeridine",
+    "Banket üzerine"
+   ],
+   "correct_index": 1,
+   "explanation": "Sola dönüşte araç yol ortasına yaklaşarak arkadaki trafiğin sağdan devam etmesine imkân verir.",
+   "rule": "Sola dönüşte iki şeritli iki yönlü yolda sağ şeridin soluna yanaşılır ve karşıdan gelen araçlara ilk geçiş hakkı verilir.",
+   "option_notes": [
+    "Sağa yanaşmak arkadaki trafiği yanıltır; sağa dönüş pozisyonudur.",
+    "Doğru. İki şeritli iki yönlü yolda sağ şeridin soluna yanaşılır.",
+    "Karşı şeride girmek çarpışma riski doğurur ve yasaktır.",
+    "Banket dönüş için kullanılmaz."
+   ],
+   "tip": "Sola dönecek araç sola yaslanır.",
+   "source": "Karayolları Trafik Yönetmeliği md. 102",
+   "difficulty": "medium",
+   "tags": [
+    "dönüş",
+    "sola dönüş"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_03_q06",
+   "lesson_id": "tr_kavsak_03",
+   "category": "Trafik ve Cevre",
+   "text": "Çok şeritli bir yolda sağa dönecek sürücü hangi şeritten dönüş yapmalıdır?",
+   "options": [
+    "Orta şeritten",
+    "En sol şeritten",
+    "En sağ şeritten",
+    "Hangi şerit boşsa ondan"
+   ],
+   "correct_index": 2,
+   "explanation": "Sağa dönüşte sağ şerit, hız azaltma ve yaya önceliği birlikte uygulanır.",
+   "rule": "Sağa dönüşte dönüş işareti verilir, sağ şeride girilir, hız azaltılır, yaya ve bisikletlilere geçiş hakkı tanınır.",
+   "option_notes": [
+    "Orta şeritten sağa dönmek sağ şeritteki araçların önünü keser.",
+    "Sol şerit sola dönüş veya geçme içindir.",
+    "Doğru. Sağa dönüş sağ şeritten yapılır.",
+    "Şerit seçimi dönüş yönüne göre yapılır, boşluğa göre değil."
+   ],
+   "tip": "Sağa dönen sağda bekler.",
+   "source": "Karayolları Trafik Yönetmeliği md. 102",
+   "difficulty": "easy",
+   "tags": [
+    "dönüş",
+    "sağa dönüş"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_03_q07",
+   "lesson_id": "tr_kavsak_03",
+   "category": "Trafik ve Cevre",
+   "text": "Kavşakta sola dönerken karşı yönden düz gelen araç ve aynı anda karşı yönden sağa dönen araç varsa sola dönen sürücü ne yapmalıdır?",
+   "options": [
+    "Düz gelene yol verip sağa dönen araçtan önce dönmelidir",
+    "İşaret verdiği için önce dönmelidir",
+    "Karşı yön araçları durana kadar korna çalmalıdır",
+    "Her iki araca da geçiş hakkı verip yol açıldıktan sonra dönmelidir"
+   ],
+   "correct_index": 3,
+   "explanation": "Sola dönüş, karşı yönün trafiğini kestiği için en çok beklemeyi gerektiren manevradır.",
+   "rule": "Sola dönüşte karşıdan gelen sağdaki araçlara ilk geçiş hakkı verilir.",
+   "option_notes": [
+    "Karşıdan sağa dönen araç da sola dönenin rotasını keser; ona da yol verilir.",
+    "İşaret vermek geçiş hakkı kazandırmaz.",
+    "Korna geçiş önceliği yaratmaz, yalnız uyarıdır.",
+    "Doğru. Sola dönen, karşıdan gelen araçlara ilk geçiş hakkını verir."
+   ],
+   "tip": "Sola dönen sona kalır.",
+   "source": "Karayolları Trafik Yönetmeliği md. 102",
+   "difficulty": "hard",
+   "tags": [
+    "sola dönüş",
+    "kavşak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_04_q01",
+   "lesson_id": "tr_kavsak_04",
+   "category": "Trafik ve Cevre",
+   "text": "Arkanızdan ışıklı ve sesli işaret vererek gelen bir ambulans yaklaşırken ne yapmalısınız?",
+   "options": [
+    "Hızımı artırarak ambulansın önünden gitmeliyim",
+    "Olduğum şeritte aynı hızla devam etmeliyim",
+    "Güvenli biçimde sağa yanaşıp gerekirse durarak yol açmalıyım",
+    "Ambulansın arkasına geçip onu yakından takip ederek ilerlemeliyim"
+   ],
+   "correct_index": 2,
+   "explanation": "Geçiş üstünlüğü olan araca yol açmak hem yasal yükümlülük hem de hayat kurtarmaktır.",
+   "rule": "Geçiş üstünlüğüne sahip araçların ışıklı ve sesli uyarısında sürücüler yol açar ve gerekirse durur.",
+   "option_notes": [
+    "Önden hızla gitmek ambulansın geçişini engeller ve kaza riski yaratır.",
+    "Ambulansa yol açmamak kurala aykırıdır.",
+    "Doğru. Geçiş üstünlüğü olan aracın işaretinde yol açılır, gerekirse durulur.",
+    "Ambulansı takip ederek trafikten hızlı çıkmaya çalışmak tehlikelidir ve yasaktır."
+   ],
+   "tip": "Siren = sağa yanaş.",
+   "source": "Karayolları Trafik Yönetmeliği md. 105",
+   "difficulty": "easy",
+   "tags": [
+    "geçiş üstünlüğü",
+    "ambulans"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_04_q02",
+   "lesson_id": "tr_kavsak_04",
+   "category": "Trafik ve Cevre",
+   "text": "Işıklı işaret veya görevli bulunmayan, levha ve çizgilerle belirlenmiş bir yaya geçidinde karşıya geçen yaya varken sürücü ne yapar?",
+   "options": [
+    "Yayanın durmasını bekleyerek geçişini sürdürür",
+    "Yaya geçidinin önünde korna çalar",
+    "Yalnız yaya şeridin ortasına geldiyse durur",
+    "Yavaşlar ve yayaya ilk geçiş hakkını verir"
+   ],
+   "correct_index": 3,
+   "explanation": "Işıksız yaya geçitleri sürücüden en fazla özeni ister.",
+   "rule": "Görevli veya ışıklı işaret bulunmayan, trafik işaretiyle belirlenmiş yaya ve okul geçitlerinde sürücüler yavaşlar ve yayalara ilk geçiş hakkını verir.",
+   "option_notes": [
+    "Yayayı durdurmaya çalışmak geçiş hakkını ihlal eder.",
+    "Korna yayayı korkutur ve önceliği değiştirmez.",
+    "Yaya geçide adım attığı andan itibaren önceliklidir.",
+    "Doğru. Bu tür geçitlerde ilk geçiş hakkı yayalarındır."
+   ],
+   "tip": "Zebra çizgisi = yayanın kırmızı halısı.",
+   "source": "Karayolları Trafik Yönetmeliği md. 146; KTK md. 74",
+   "difficulty": "medium",
+   "tags": [
+    "yaya geçidi"
+   ],
+   "visual_key": "pedestrian_crossing_info"
+  },
+  {
+   "id": "tr_kavsak_04_q03",
+   "lesson_id": "tr_kavsak_04",
+   "category": "Trafik ve Cevre",
+   "text": "Kolunda üç siyah yuvarlaklı sarı bant bulunan bir yaya taşıt yolunda yürüyorsa sürücü bu yayanın hangi durumda olduğunu anlamalıdır?",
+   "options": [
+    "Görme engelli olduğunu",
+    "İşitme engelli olduğunu",
+    "Trafik görevlisi olduğunu",
+    "Okul geçidi görevlisi olduğunu"
+   ],
+   "correct_index": 0,
+   "explanation": "Görme engelli yayayı gören sürücü yavaşlar, gerekirse durur ve yardımcı olur.",
+   "rule": "Beyaz baston taşıyan, kolunda üç siyah yuvarlaklı sarı bant bulunan veya rehber köpekle yürüyen görme engellilerin taşıt yolunda bulunması hâlinde sürücüler yavaşlar, gerekirse durur.",
+   "option_notes": [
+    "Doğru. Üç siyah yuvarlaklı sarı bant görme engelliliği gösterir.",
+    "Mevzuattaki sarı bant işareti görme engelliler için tanımlanmıştır.",
+    "Trafik görevlisi üniforma ve yetkili işaretleriyle tanınır.",
+    "Okul geçidi görevlisi elinde DUR levhası taşır."
+   ],
+   "tip": "Sarı bant + üç nokta = beni göremiyor, sen beni gör.",
+   "source": "Karayolları Trafik Yönetmeliği md. 146",
+   "difficulty": "medium",
+   "tags": [
+    "yaya",
+    "görme engelli"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_04_q04",
+   "lesson_id": "tr_kavsak_04",
+   "category": "Trafik ve Cevre",
+   "text": "Önünüzdeki okul taşıtı durmuş ve DUR ışığını yakmışsa ne yapmalısınız?",
+   "options": [
+    "Okul taşıtının solundan yavaşça ve dikkatle geçmeliyim",
+    "Korna çalıp okul taşıtının yoldan çekilmesini istemeliyim",
+    "Durmalı ve öğrenci indirme-bindirme bitene kadar beklemeliyim",
+    "Sağındaki banketten geçmeliyim"
+   ],
+   "correct_index": 2,
+   "explanation": "Okul taşıtının DUR ışığı, çocukların yola çıkabileceğini gösterir.",
+   "rule": "Okul taşıtında öğrenci inip binerken DUR ışığı yakılır ve arkadan gelen bütün araçlar durur.",
+   "option_notes": [
+    "DUR ışığı yanan okul taşıtını geçmek çocukları tehlikeye atar.",
+    "Korna ile acele ettirmek kurala aykırı ve tehlikelidir.",
+    "Doğru. DUR ışığı yanarken arkadan gelen bütün araçlar durur.",
+    "Banketten geçmek, inen öğrencilere çarpma riskini artırır."
+   ],
+   "tip": "Okul servisi DUR derse herkes durur.",
+   "source": "Karayolları Trafik Yönetmeliği md. 147",
+   "difficulty": "easy",
+   "tags": [
+    "okul taşıtı"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_04_q05",
+   "lesson_id": "tr_kavsak_04",
+   "category": "Trafik ve Cevre",
+   "text": "Okul taşıtlarındaki DUR ışığının bağlantısıyla ilgili kural hangisidir?",
+   "options": [
+    "Fren pedalına basıldığında otomatik olarak yanar",
+    "Yalnız gece kullanılır",
+    "Dörtlü ikaz lambalarıyla aynı devreye bağlanır",
+    "Frenle birlikte yanmayacak şekilde bağlanır ve yalnız öğrenci indirme-bindirmede kullanılır"
+   ],
+   "correct_index": 3,
+   "explanation": "DUR ışığının anlamlı kalması için yalnız indirme-bindirme anında yanması gerekir.",
+   "rule": "Okul taşıtlarında DUR ışığı frenle birlikte yanmayacak şekilde bağlanır ve yalnız öğrenci indirme-bindirme sırasında kullanılır.",
+   "option_notes": [
+    "Bu durumda her frende yanar ve anlamını yitirir; yönetmelik bunu yasaklar.",
+    "DUR ışığı gece-gündüz, indirme-bindirme sırasında kullanılır.",
+    "DUR ışığı ayrı bir uyarıdır; dörtlülerle aynı işlevde değildir.",
+    "Doğru. DUR ışığı fren lambası işlevi görmez."
+   ],
+   "tip": "Fren lambası her frende, DUR ışığı yalnız çocukta.",
+   "source": "Karayolları Trafik Yönetmeliği md. 147",
+   "difficulty": "hard",
+   "tags": [
+    "okul taşıtı"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_04_q06",
+   "lesson_id": "tr_kavsak_04",
+   "category": "Trafik ve Cevre",
+   "text": "Geçiş üstünlüğü olan araç arkadan yaklaşırken kırmızı ışıkta bekliyorsunuz. Doğru davranış hangisidir?",
+   "options": [
+    "Kırmızı ışıkta hızla kavşağa girip yolu boşaltmak",
+    "Hiç kıpırdamadan ve hiçbir şey yapmadan ışığın yeşil olmasını beklemek",
+    "Kavşağa girmeden, güvenli bir şekilde mümkünse yanaşarak yol açmaya çalışmak",
+    "Geri vites ile arkaya yanaşmak"
+   ],
+   "correct_index": 2,
+   "explanation": "Yol açmak, başka bir tehlike yaratmadan yapılmalıdır.",
+   "rule": "Sürücü, geçiş üstünlüğü olan aracın işaretinde yol açar ve gerekirse durur; bu sırada can ve mal güvenliğini tehlikeye atmaz.",
+   "option_notes": [
+    "Kırmızıda kavşağa dalmak çapraz trafikle çarpışma riski doğurur.",
+    "Mümkünse güvenli biçimde yol açmak gerekir.",
+    "Doğru. Yol açarken kendi güvenliğini ve diğerlerini tehlikeye atmamak gerekir.",
+    "Geri gitmek arkadaki ambulansa ve araçlara çarpma riskidir."
+   ],
+   "tip": "Önce güvenlik, sonra yol açma.",
+   "source": "Karayolları Trafik Yönetmeliği md. 105",
+   "difficulty": "medium",
+   "tags": [
+    "geçiş üstünlüğü"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kavsak_04_q07",
+   "lesson_id": "tr_kavsak_04",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki uyarı levhasını gördükten sonra sürücü ne yapmalıdır?",
+   "options": [
+    "Hemen durup yaya beklemelidir",
+    "Yayaların giremeyeceği bir kesime girildiğini bilmelidir",
+    "Hızını azaltıp ileride karşıya geçebilecek yayalara hazırlıklı olmalıdır",
+    "Geçme yasağının başladığını bilmelidir"
+   ],
+   "correct_index": 2,
+   "explanation": "Üçgen yaya levhası, geçitten önce yayalar için hazırlıklı olmayı ister.",
+   "rule": "Yaya geçidi yaklaşım levhası, ileride yaya geçidi veya yoğun yaya hareketi bulunduğunu bildirir.",
+   "option_notes": [
+    "Uyarı levhası durma zorunluluğu getirmez; dikkat ve yavaşlama ister.",
+    "Yaya giremez levhası kırmızı çerçeveli yasak levhasıdır.",
+    "Doğru. Bu levha yaya geçidi yaklaşımını bildirir.",
+    "Geçme yasağı ayrı levhayla bildirilir; ancak yaya geçidine yaklaşırken zaten geçme yapılmaz."
+   ],
+   "tip": "Üçgende yaya = önü açık bir geçit geliyor.",
+   "source": "KGM Trafik İşaretleri El Kitabı; Karayolları Trafik Yönetmeliği md. 104",
+   "difficulty": "medium",
+   "tags": [
+    "yaya geçidi"
+   ],
+   "visual_key": "pedestrian_crossing_warn"
+  }
+ ]
+}
