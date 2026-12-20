@@ -1,0 +1,889 @@
+{
+ "lessons": [
+  {
+   "id": "gb_haz_01",
+   "category": "Hazard awareness",
+   "module": "Anticipation",
+   "order": 0,
+   "title": "Reading the road and anticipating hazards",
+   "minutes": 10,
+   "summary": "How to spot developing hazards early – in towns, near schools and on country roads – and adjust your speed before you need to brake hard.",
+   "sections": [
+    {
+     "heading": "Speed limits are not targets",
+     "body": "The speed limit is the absolute maximum and does not mean it is safe to drive at that speed in all conditions (rule 125). Rule 146 asks you to adapt your driving to the type of road and conditions: be prepared for unexpected or difficult situations, such as a road blocked beyond a blind bend, and be ready to adjust speed as a precaution where there are junctions. In residential streets drive slowly and carefully, as a 20 mph limit may be in force and pedestrians, cyclists and children may be present (rule 152).",
+     "bullets": [
+      "Look for clues: parked cars, bus stops, shop fronts, ice-cream vans, schools.",
+      "Junctions, bends and hill crests hide hazards beyond them."
+     ]
+    },
+    {
+     "heading": "Children and schools",
+     "body": "Rule 205 says watch out for children who may run out between parked cars. Drive slowly and carefully near schools and be prepared to stop; a flashing amber light below a 'School' sign warns that children may be crossing the road on their way to or from school (rule 208). Drive carefully and slowly when passing a stationary bus showing a 'School Bus' sign, as children may be getting on or off (rule 209). You must stop when a school crossing patrol shows a 'Stop for children' sign (rule 210). On country roads, watch for pedestrians, cyclists, horse riders and farm animals beyond bends (rule 154).",
+     "bullets": [
+      "An ice-cream van means children may run into the road (rule 206).",
+      "A ball rolling into the road often means a child will follow."
+     ]
+    }
+   ],
+   "key_points": [
+    "The speed limit is a maximum, not a target (rule 125).",
+    "Flashing amber lights under a School sign: children may be crossing (rule 208).",
+    "You must stop for a school crossing patrol's 'Stop' sign (rule 210).",
+    "Slow down past a stopped school bus (rule 209)."
+   ],
+   "exam_tips": [
+    "Hazard questions usually expect you to slow down early and be ready to stop.",
+    "Look for the clue in the question – parked ice-cream van, ball, bus stop, school."
+   ],
+   "tags": [
+    "hazard awareness",
+    "anticipation",
+    "children",
+    "schools"
+   ],
+   "sources": [
+    "Highway Code rules 125, 146, 152, 154, 205, 206, 208, 209, 210"
+   ]
+  },
+  {
+   "id": "gb_haz_02",
+   "category": "Hazard awareness",
+   "module": "Fitness to drive",
+   "order": 0,
+   "title": "Alcohol, drugs, eyesight and health",
+   "minutes": 10,
+   "summary": "The legal drink-drive limits in each part of the UK, the rules on drugs and medicines, the eyesight standard and reporting medical conditions.",
+   "sections": [
+    {
+     "heading": "Alcohol and drugs",
+     "body": "The legal alcohol limits in England, Wales and Northern Ireland are 35 micrograms of alcohol per 100 millilitres of breath, 80 milligrams per 100 millilitres of blood or 107 milligrams per 100 millilitres of urine. In Scotland they are lower: 22 micrograms in breath, 50 milligrams in blood and 67 milligrams in urine. Rule 95 says the safest option is not to drink at all if you plan to drive, because any amount reduces your ability. You must not drive under the influence of drugs or medicine (rule 96); check the label and ask your doctor or pharmacist if you are unsure.",
+     "bullets": [
+      "Alcohol can still be in your system the morning after drinking.",
+      "Some legal medicines cause drowsiness and impair driving."
+     ]
+    },
+    {
+     "heading": "Eyesight and health",
+     "body": "You must be able to read a vehicle number plate in good daylight from a distance of 20 metres, or 20.5 metres for an old-style plate (rule 92). If you need glasses or contact lenses to do this, you must wear them whenever you drive. You must report to the DVLA any health condition likely to affect your driving (rule 90). Rule 91 says do not start a journey if you feel tired.",
+     "bullets": [
+      "Eyesight test distance: 20 metres (new-style plate).",
+      "Report notifiable medical conditions to the DVLA."
+     ]
+    }
+   ],
+   "key_points": [
+    "England/Wales/NI breath limit: 35 µg per 100 ml.",
+    "Scotland breath limit: 22 µg per 100 ml.",
+    "Blood limits: 80 mg (E/W/NI) and 50 mg (Scotland) per 100 ml.",
+    "Number plate from 20 metres in good daylight."
+   ],
+   "exam_tips": [
+    "Know which figures belong to Scotland – the lower ones.",
+    "'Coffee or a cold shower' never sobers you up – only time does."
+   ],
+   "tags": [
+    "hazard awareness",
+    "drink driving",
+    "drugs",
+    "eyesight"
+   ],
+   "sources": [
+    "Highway Code rules 90, 91, 92, 95, 96",
+    "GOV.UK – The drink drive limit"
+   ]
+  },
+  {
+   "id": "gb_haz_03",
+   "category": "Hazard awareness",
+   "module": "Road features",
+   "order": 0,
+   "title": "Traffic calming, overtaking hazards, roadworks and level crossings",
+   "minutes": 10,
+   "summary": "Spotting road layouts that create hazards: traffic calming, places where you should not overtake, roadworks and railway level crossings.",
+   "sections": [
+    {
+     "heading": "Traffic calming and overtaking hazards",
+     "body": "On roads with traffic-calming features such as road humps, chicanes and narrowings, slow down, allow cyclists and motorcyclists room to pass through, and do not overtake other moving road users while in these areas (rule 153). Do not overtake if you are in any doubt, or where you cannot see far enough ahead – for example approaching a bend, a hump bridge or the brow of a hill (rule 166). Rule 167 adds places where you could come into conflict with other road users, such as junctions, road narrowings, school crossing patrols, pedestrian crossings and stationary queues.",
+     "bullets": [
+      "Humps and chicanes: keep a reduced speed throughout.",
+      "If in doubt, don't overtake."
+     ]
+    },
+    {
+     "heading": "Roadworks and level crossings",
+     "body": "At roadworks, obey all signs and temporary speed limits, keep a safe distance and do not switch lanes to overtake queuing traffic (rule 288). At a level crossing, a steady amber light followed by twin flashing red lights means a train is approaching: you must stop behind the white line and wait – keep waiting if the lights continue to flash after a train passes, because another may be coming (rule 293). If your vehicle breaks down on a level crossing, get everyone out and clear of the crossing immediately and phone the signal operator if there is a railway telephone (rule 299).",
+     "bullets": [
+      "Never zigzag around half-barriers.",
+      "Never stop on a crossing or enter it unless the exit is clear (rule 291)."
+     ]
+    }
+   ],
+   "key_points": [
+    "Don't overtake in traffic-calmed areas (rule 153).",
+    "No overtaking near bends, hump bridges or hill brows (rule 166).",
+    "Roadworks: obey temporary limits, don't switch lanes to jump queues (rule 288).",
+    "Level crossing red lights: stop and wait; more trains may come (rule 293)."
+   ],
+   "exam_tips": [
+    "Level-crossing breakdown questions: people out first, then phone.",
+    "'Overtaking' questions usually have a hidden hazard such as a junction or bend."
+   ],
+   "tags": [
+    "hazard awareness",
+    "traffic calming",
+    "roadworks",
+    "level crossings"
+   ],
+   "sources": [
+    "Highway Code rules 153, 166, 167, 288, 291, 293, 299"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "gb_haz_01_q01",
+   "lesson_id": "gb_haz_01",
+   "category": "Hazard awareness",
+   "text": "What does a speed limit sign show?",
+   "options": [
+    "The maximum speed, which may not be safe in some conditions",
+    "The speed you should aim to drive at",
+    "The minimum speed for all traffic",
+    "The average speed of traffic on that road"
+   ],
+   "correct_index": 0,
+   "explanation": "A limit is the most you may legally drive, not a recommended speed.",
+   "rule": "The speed limit is the absolute maximum and does not mean it is safe to drive at that speed irrespective of conditions.",
+   "option_notes": [
+    "Correct: rule 125 says the limit is the absolute maximum, not a safe speed in all conditions.",
+    "Treating the limit as a target is exactly what rule 125 warns against.",
+    "Minimum speeds are shown by blue circular signs, not red-ringed limits.",
+    "Limits are legal maximums, not averages."
+   ],
+   "tip": "Limit = ceiling, not target.",
+   "source": "Highway Code rule 125",
+   "difficulty": "easy",
+   "tags": [
+    "hazard awareness",
+    "anticipation",
+    "children",
+    "schools"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_01_q02",
+   "lesson_id": "gb_haz_01",
+   "category": "Hazard awareness",
+   "text": "You see an ice-cream van parked on the side of a residential road. What hazard should you expect?",
+   "options": [
+    "Children running into the road",
+    "The van suddenly reversing at speed",
+    "Loose gravel on the road surface",
+    "Oncoming traffic speeding up"
+   ],
+   "correct_index": 0,
+   "explanation": "Children are often excited and focused on the van, so they may run out without looking.",
+   "rule": "Drive carefully and slowly when passing ice-cream vans; children are more interested in ice cream than traffic.",
+   "option_notes": [
+    "Correct: rule 206 lists ice-cream vans as a place to drive slowly because children may run out.",
+    "Possible but not the main hazard the Code highlights.",
+    "There is no link between ice-cream vans and gravel.",
+    "Nothing about the van suggests faster oncoming traffic."
+   ],
+   "tip": "Ice-cream van = child alert.",
+   "source": "Highway Code rule 206",
+   "difficulty": "easy",
+   "tags": [
+    "hazard awareness",
+    "anticipation",
+    "children",
+    "schools"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_01_q03",
+   "lesson_id": "gb_haz_01",
+   "category": "Hazard awareness",
+   "text": "Amber lights are flashing below a 'School' warning sign. What do they mean?",
+   "options": [
+    "The school is closed for the day",
+    "Children may be crossing on their way to or from school",
+    "You must stop until the lights go out",
+    "A 20 mph speed camera is operating"
+   ],
+   "correct_index": 1,
+   "explanation": "The flashing lights mean children are likely to be crossing, so slow down and be ready to stop.",
+   "rule": "Flashing amber lights under a 'School' warning sign show that children may be crossing the road.",
+   "option_notes": [
+    "Closed schools would not switch the warning lights on.",
+    "Correct: rule 208 explains the flashing amber lights.",
+    "The lights warn; they do not order you to stop.",
+    "The lights are a warning to children crossing, not a camera indicator."
+   ],
+   "tip": "Flashing school sign = slow right down.",
+   "source": "Highway Code rule 208",
+   "difficulty": "medium",
+   "tags": [
+    "hazard awareness",
+    "anticipation",
+    "children",
+    "schools"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_01_q04",
+   "lesson_id": "gb_haz_01",
+   "category": "Hazard awareness",
+   "text": "A school crossing patrol shows a 'Stop for children' sign. What must you do?",
+   "options": [
+    "Slow down and continue if the children are not yet on the road",
+    "Sound your horn to warn the children",
+    "Stop only if children are already crossing",
+    "Stop"
+   ],
+   "correct_index": 3,
+   "explanation": "A school crossing patrol's sign is a legal order to stop.",
+   "rule": "You must stop when a school crossing patrol shows a 'Stop for children' sign.",
+   "option_notes": [
+    "The sign is a legal order to stop, not a warning to slow.",
+    "The horn would frighten children and is not permitted for this.",
+    "You must stop when the sign is shown, whether or not children are already in the road.",
+    "Correct: rule 210 says you must stop."
+   ],
+   "tip": "Lollipop up, car stops.",
+   "source": "Highway Code rule 210",
+   "difficulty": "easy",
+   "tags": [
+    "hazard awareness",
+    "anticipation",
+    "children",
+    "schools"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_01_q05",
+   "lesson_id": "gb_haz_01",
+   "category": "Hazard awareness",
+   "text": "You are approaching a stationary bus displaying a 'School Bus' sign. What should you do?",
+   "options": [
+    "Overtake quickly before the children get off",
+    "Drive slowly and carefully past it",
+    "Flash your headlights to warn the children",
+    "Stop and wait until the bus drives off"
+   ],
+   "correct_index": 1,
+   "explanation": "Children getting on or off may cross the road unexpectedly, so pass very slowly.",
+   "rule": "Drive carefully and slowly when passing a stationary bus showing a 'School Bus' sign, as children may be getting on or off.",
+   "option_notes": [
+    "Children may step out from in front of or behind the bus.",
+    "Correct: rule 209 advises driving carefully and slowly.",
+    "Flashing headlights means only 'I am here' and could confuse children.",
+    "You may pass, slowly and carefully, if it is safe."
+   ],
+   "tip": "School bus stopped – crawl past.",
+   "source": "Highway Code rule 209",
+   "difficulty": "medium",
+   "tags": [
+    "hazard awareness",
+    "anticipation",
+    "children",
+    "schools"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_01_q06",
+   "lesson_id": "gb_haz_01",
+   "category": "Hazard awareness",
+   "text": "A football bounces into the road from between parked cars ahead. What is the most likely hazard?",
+   "options": [
+    "A loose dog chasing the ball",
+    "A cyclist coming out of a driveway",
+    "A child running out after it",
+    "A car pulling out of a parking space"
+   ],
+   "correct_index": 2,
+   "explanation": "Anticipate that a child will chase the ball into the road; slow down and be ready to stop.",
+   "rule": "Watch out for children; they may run out into the road from between parked cars.",
+   "option_notes": [
+    "Possible, but the classic hazard is a child.",
+    "Nothing about the ball suggests a cyclist.",
+    "Correct: rule 205 warns that children may run out between parked cars.",
+    "A ball gives no clue that a car is about to move."
+   ],
+   "tip": "Ball first, child next.",
+   "source": "Highway Code rule 205",
+   "difficulty": "medium",
+   "tags": [
+    "hazard awareness",
+    "anticipation",
+    "children",
+    "schools"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_01_q07",
+   "lesson_id": "gb_haz_01",
+   "category": "Hazard awareness",
+   "text": "You are driving on a narrow country road with high hedges and a sharp bend ahead. Which hazard should you be prepared for?",
+   "options": [
+    "A motorway exit sign",
+    "Street lights going out",
+    "Horse riders, pedestrians or animals beyond the bend",
+    "A box junction"
+   ],
+   "correct_index": 2,
+   "explanation": "On country lanes you may meet slow or vulnerable road users just around a bend.",
+   "rule": "Take extra care on country roads and be ready for pedestrians, horse riders, cyclists, slow farm vehicles and animals.",
+   "option_notes": [
+    "Motorway signs are not found on narrow country lanes.",
+    "Country lanes often have no street lights at all.",
+    "Correct: rule 154 says be prepared for these on country roads.",
+    "Box junctions are found at busy junctions, typically in towns."
+   ],
+   "tip": "Can't see round it? Slow before it.",
+   "source": "Highway Code rule 154",
+   "difficulty": "hard",
+   "tags": [
+    "hazard awareness",
+    "anticipation",
+    "children",
+    "schools"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_01_q08",
+   "lesson_id": "gb_haz_01",
+   "category": "Hazard awareness",
+   "text": "In a residential street with parked cars on both sides, how should you drive?",
+   "options": [
+    "Slowly and ready to stop, as a 20 mph limit may apply",
+    "At the 30 mph limit, as long as the road is clear ahead",
+    "Close to the parked cars to give oncoming traffic room",
+    "On the pavement where the road is very narrow"
+   ],
+   "correct_index": 0,
+   "explanation": "Residential streets have many hidden hazards, so drive slowly and leave room.",
+   "rule": "Drive slowly and carefully on streets where there are likely to be pedestrians, cyclists and parked cars; a 20 mph limit may apply.",
+   "option_notes": [
+    "Correct: rule 152 says drive slowly in residential streets.",
+    "Parked cars hide children and pedestrians; the limit may not be safe.",
+    "Staying close to parked cars leaves no time if a door opens or a child steps out.",
+    "Driving on the pavement is not allowed (rule 145)."
+   ],
+   "tip": "Houses and parked cars = slow.",
+   "source": "Highway Code rule 152",
+   "difficulty": "hard",
+   "tags": [
+    "hazard awareness",
+    "anticipation",
+    "children",
+    "schools"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_02_q01",
+   "lesson_id": "gb_haz_02",
+   "category": "Hazard awareness",
+   "text": "What is the legal breath alcohol limit for drivers in England and Wales?",
+   "options": [
+    "22 micrograms per 100 ml of breath",
+    "35 micrograms per 100 ml of breath",
+    "50 micrograms per 100 ml of breath",
+    "80 micrograms per 100 ml of breath"
+   ],
+   "correct_index": 1,
+   "explanation": "The breath limit in England, Wales and Northern Ireland is 35 micrograms per 100 ml.",
+   "rule": "England, Wales and Northern Ireland: 35 µg alcohol per 100 ml breath; Scotland: 22 µg.",
+   "option_notes": [
+    "22 micrograms is the lower Scottish limit.",
+    "Correct: GOV.UK gives 35 µg per 100 ml for England, Wales and Northern Ireland.",
+    "50 is the Scottish blood figure in milligrams, not a breath limit.",
+    "80 is the blood limit in milligrams for England and Wales."
+   ],
+   "tip": "Breath: 35 south of the border, 22 in Scotland.",
+   "source": "GOV.UK – The drink drive limit; Highway Code rule 95",
+   "difficulty": "easy",
+   "tags": [
+    "hazard awareness",
+    "drink driving",
+    "drugs",
+    "eyesight"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_02_q02",
+   "lesson_id": "gb_haz_02",
+   "category": "Hazard awareness",
+   "text": "What is the legal blood alcohol limit for drivers in Scotland?",
+   "options": [
+    "50 milligrams per 100 ml of blood",
+    "80 milligrams per 100 ml of blood",
+    "35 milligrams per 100 ml of blood",
+    "67 milligrams per 100 ml of blood"
+   ],
+   "correct_index": 0,
+   "explanation": "Scotland's blood alcohol limit is 50 mg per 100 ml, lower than the rest of the UK.",
+   "rule": "The blood alcohol limit is 80 mg per 100 ml in England, Wales and Northern Ireland and 50 mg in Scotland.",
+   "option_notes": [
+    "Correct: Scotland's blood limit is 50 mg per 100 ml.",
+    "80 mg is the limit in England, Wales and Northern Ireland.",
+    "35 is the breath limit in micrograms for England and Wales.",
+    "67 mg is the Scottish urine limit."
+   ],
+   "tip": "Scotland: 22 breath, 50 blood, 67 urine.",
+   "source": "GOV.UK – The drink drive limit",
+   "difficulty": "medium",
+   "tags": [
+    "hazard awareness",
+    "drink driving",
+    "drugs",
+    "eyesight"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_02_q03",
+   "lesson_id": "gb_haz_02",
+   "category": "Hazard awareness",
+   "text": "What is the legal urine alcohol limit in England, Wales and Northern Ireland?",
+   "options": [
+    "67 milligrams per 100 ml",
+    "80 milligrams per 100 ml",
+    "50 milligrams per 100 ml",
+    "107 milligrams per 100 ml"
+   ],
+   "correct_index": 3,
+   "explanation": "The urine limit outside Scotland is 107 mg per 100 ml.",
+   "rule": "England, Wales and Northern Ireland: 107 mg alcohol per 100 ml urine; Scotland: 67 mg.",
+   "option_notes": [
+    "67 mg is the Scottish urine limit.",
+    "80 mg is the blood limit, not the urine limit.",
+    "50 mg is the Scottish blood limit.",
+    "Correct: GOV.UK gives 107 mg per 100 ml of urine."
+   ],
+   "tip": "Urine: 107 or 67.",
+   "source": "GOV.UK – The drink drive limit",
+   "difficulty": "medium",
+   "tags": [
+    "hazard awareness",
+    "drink driving",
+    "drugs",
+    "eyesight"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_02_q04",
+   "lesson_id": "gb_haz_02",
+   "category": "Hazard awareness",
+   "text": "You had several drinks late last night. What should you remember before driving this morning?",
+   "options": [
+    "Alcohol may still be in your body",
+    "A good breakfast removes alcohol from the blood",
+    "Strong coffee makes you safe to drive",
+    "A shower will bring the level down quickly"
+   ],
+   "correct_index": 0,
+   "explanation": "The body removes alcohol slowly, so you could still be over the limit the morning after.",
+   "rule": "Alcohol reduces your ability to drive safely; the safest option is not to drink if you plan to drive.",
+   "option_notes": [
+    "Correct: alcohol can remain in your system for many hours, and rule 95 advises not to drink and drive.",
+    "Food does not speed up the removal of alcohol.",
+    "Coffee may make you feel awake but does not lower your alcohol level.",
+    "Only time reduces alcohol in the body."
+   ],
+   "tip": "Only time sobers you.",
+   "source": "Highway Code rule 95",
+   "difficulty": "easy",
+   "tags": [
+    "hazard awareness",
+    "drink driving",
+    "drugs",
+    "eyesight"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_02_q05",
+   "lesson_id": "gb_haz_02",
+   "category": "Hazard awareness",
+   "text": "Your doctor has prescribed a new medicine. You are not sure whether it affects driving. What should you do?",
+   "options": [
+    "Drive as normal; prescribed medicines are always safe",
+    "Drive only on short journeys",
+    "Check with your doctor or pharmacist before driving",
+    "Take half the dose so you can drive"
+   ],
+   "correct_index": 2,
+   "explanation": "If you are not sure whether a medicine affects your driving, ask a doctor or pharmacist first.",
+   "rule": "You must not drive under the influence of drugs or medicine; check with your doctor or pharmacist if unsure.",
+   "option_notes": [
+    "Some prescribed medicines can cause drowsiness or impair driving.",
+    "Short journeys are not safe if your ability is impaired.",
+    "Correct: rule 96 advises checking if you are unsure.",
+    "Changing your dose without advice is not a safe answer."
+   ],
+   "tip": "Unsure about a pill? Ask before you drive.",
+   "source": "Highway Code rule 96",
+   "difficulty": "medium",
+   "tags": [
+    "hazard awareness",
+    "drink driving",
+    "drugs",
+    "eyesight"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_02_q06",
+   "lesson_id": "gb_haz_02",
+   "category": "Hazard awareness",
+   "text": "From what distance must you be able to read a new-style number plate in good daylight?",
+   "options": [
+    "10 metres",
+    "20 metres",
+    "25 metres",
+    "30 metres"
+   ],
+   "correct_index": 1,
+   "explanation": "The eyesight standard requires reading a number plate from 20 metres in good daylight.",
+   "rule": "You must be able to read a vehicle number plate, in good daylight, from a distance of 20 metres (20.5 metres for old-style plates).",
+   "option_notes": [
+    "This is too short; the legal standard is 20 metres.",
+    "Correct: rule 92 sets 20 metres for new-style plates.",
+    "25 metres is not the legal distance.",
+    "30 metres is not the legal distance."
+   ],
+   "tip": "Twenty metres – about five car lengths.",
+   "source": "Highway Code rule 92",
+   "difficulty": "easy",
+   "tags": [
+    "hazard awareness",
+    "drink driving",
+    "drugs",
+    "eyesight"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_02_q07",
+   "lesson_id": "gb_haz_02",
+   "category": "Hazard awareness",
+   "text": "You develop a medical condition that could affect your driving. What must you do?",
+   "options": [
+    "Tell your insurer only",
+    "Wait until your licence is due for renewal",
+    "Report it to the DVLA",
+    "Drive only in daylight until it improves"
+   ],
+   "correct_index": 2,
+   "explanation": "Health conditions likely to affect driving must be reported to the DVLA.",
+   "rule": "You must report to the DVLA any health condition likely to affect your driving.",
+   "option_notes": [
+    "The legal duty is to inform the DVLA; your insurer may also need to know.",
+    "You must report it when the condition develops.",
+    "Correct: rule 90 says you must report such conditions to the DVLA.",
+    "Restricting your own driving does not replace the legal duty to report."
+   ],
+   "tip": "Health changes? Tell DVLA.",
+   "source": "Highway Code rule 90",
+   "difficulty": "hard",
+   "tags": [
+    "hazard awareness",
+    "drink driving",
+    "drugs",
+    "eyesight"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_02_q08",
+   "lesson_id": "gb_haz_02",
+   "category": "Hazard awareness",
+   "text": "You need glasses to meet the eyesight standard. When must you wear them?",
+   "options": [
+    "Only at night",
+    "Only on motorways",
+    "Only for long journeys",
+    "Every time you drive"
+   ],
+   "correct_index": 3,
+   "explanation": "If correction is needed to read a plate at 20 metres, it must be worn whenever you drive.",
+   "rule": "If you need to wear glasses or contact lenses to meet the eyesight standard, you must wear them whenever you are driving.",
+   "option_notes": [
+    "The eyesight rule applies whenever you drive.",
+    "There is no road-type exception.",
+    "Short journeys need the same standard of vision.",
+    "Correct: rule 92 says if you need glasses or lenses to meet the standard, you must wear them."
+   ],
+   "tip": "Need them to pass? Need them to drive.",
+   "source": "Highway Code rule 92",
+   "difficulty": "hard",
+   "tags": [
+    "hazard awareness",
+    "drink driving",
+    "drugs",
+    "eyesight"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_03_q01",
+   "lesson_id": "gb_haz_03",
+   "category": "Hazard awareness",
+   "text": "You are driving through a series of road humps and chicanes. What should you do?",
+   "options": [
+    "Keep a reduced speed and do not overtake",
+    "Speed up between the humps",
+    "Overtake cyclists between the humps",
+    "Drive in the middle of the road to avoid the humps"
+   ],
+   "correct_index": 0,
+   "explanation": "Traffic-calming features are designed to keep speeds low throughout the area.",
+   "rule": "Slow down at traffic-calming features and keep a reduced speed; do not overtake moving road users in these areas.",
+   "option_notes": [
+    "Correct: rule 153 says slow down and do not overtake in these areas.",
+    "Speeding up between humps defeats their purpose and is dangerous.",
+    "Rule 153 says not to overtake other moving road users in these areas.",
+    "Avoiding the features by changing position puts you in conflict with others."
+   ],
+   "tip": "Humps mean slow – all the way through.",
+   "source": "Highway Code rule 153",
+   "difficulty": "easy",
+   "tags": [
+    "hazard awareness",
+    "traffic calming",
+    "roadworks",
+    "level crossings"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_03_q02",
+   "lesson_id": "gb_haz_03",
+   "category": "Hazard awareness",
+   "text": "Where should you not overtake according to the Highway Code?",
+   "options": [
+    "On a straight road with a clear view",
+    "On a dual carriageway in the right-hand lane",
+    "On the approach to a hump bridge",
+    "After an 'End of no overtaking' sign"
+   ],
+   "correct_index": 2,
+   "explanation": "A hump bridge hides oncoming traffic, so you cannot judge whether overtaking is safe.",
+   "rule": "Do not overtake where you cannot see far enough ahead, such as approaching a bend, hump bridge or brow of a hill.",
+   "option_notes": [
+    "A clear straight is the type of place where overtaking can be safe.",
+    "Overtaking on the right on a dual carriageway is normal.",
+    "Correct: rule 166 lists hump bridges among places you cannot see far enough ahead.",
+    "That sign tells you that the restriction has ended."
+   ],
+   "tip": "Can't see over it? Don't pass it.",
+   "source": "Highway Code rule 166",
+   "difficulty": "medium",
+   "tags": [
+    "hazard awareness",
+    "traffic calming",
+    "roadworks",
+    "level crossings"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_03_q03",
+   "lesson_id": "gb_haz_03",
+   "category": "Hazard awareness",
+   "text": "You are in a queue of traffic approaching roadworks where one lane is closed. What should you do?",
+   "options": [
+    "Use the closed lane to get to the front faster",
+    "Keep a safe distance and obey the temporary speed limit",
+    "Drive close to the car in front so others cannot cut in",
+    "Ignore the temporary limit if no workers are visible"
+   ],
+   "correct_index": 1,
+   "explanation": "Roadworks bring narrow lanes and workers nearby; follow signs and keep a safe gap.",
+   "rule": "At roadworks, obey all signs and temporary speed limits, keep a safe distance and do not switch lanes to overtake queuing traffic.",
+   "option_notes": [
+    "Rule 288 says don't switch lanes to overtake queuing traffic.",
+    "Correct: rule 288 asks you to keep a safe distance and obey temporary limits.",
+    "Closing up leaves no safety margin.",
+    "Temporary speed limits apply at all times while in force."
+   ],
+   "tip": "Cones = calm, patience and the posted limit.",
+   "source": "Highway Code rule 288",
+   "difficulty": "medium",
+   "tags": [
+    "hazard awareness",
+    "traffic calming",
+    "roadworks",
+    "level crossings"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_03_q04",
+   "lesson_id": "gb_haz_03",
+   "category": "Hazard awareness",
+   "text": "The red lights flash at a level crossing just as you approach. What must you do?",
+   "options": [
+    "Speed up to cross before the barriers come down",
+    "Drive round the half-barriers if no train is in sight",
+    "Stop on the crossing and wait",
+    "Stop behind the white line"
+   ],
+   "correct_index": 3,
+   "explanation": "Flashing red lights at a level crossing mean you must stop and wait behind the white line.",
+   "rule": "You must always obey the flashing red stop lights at a level crossing and stop behind the white line across the road.",
+   "option_notes": [
+    "You must not cross once the lights are flashing.",
+    "Zigzagging round barriers is extremely dangerous and illegal.",
+    "You must never stop on the crossing itself.",
+    "Correct: rule 293 says you must stop behind the white line."
+   ],
+   "tip": "Red flash, stop at the line.",
+   "source": "Highway Code rule 293",
+   "difficulty": "easy",
+   "tags": [
+    "hazard awareness",
+    "traffic calming",
+    "roadworks",
+    "level crossings"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_03_q05",
+   "lesson_id": "gb_haz_03",
+   "category": "Hazard awareness",
+   "text": "A train has passed a level crossing but the red lights continue to flash. What should you do?",
+   "options": [
+    "Keep waiting – another train may be coming",
+    "Cross carefully, as the train has gone",
+    "Sound your horn and cross",
+    "Phone the signal operator for permission to cross"
+   ],
+   "correct_index": 0,
+   "explanation": "While the red lights keep flashing you must wait, as a second train may be coming.",
+   "rule": "If the lights continue to flash after a train has passed, wait as another train may be approaching.",
+   "option_notes": [
+    "Correct: rule 293 warns that if lights continue to flash, another train may be approaching.",
+    "The lights continuing to flash is a warning of another train.",
+    "The horn does nothing to warn a train.",
+    "You must wait while the lights flash; the phone is used at different types of crossing."
+   ],
+   "tip": "Lights still flashing = train still coming.",
+   "source": "Highway Code rule 293",
+   "difficulty": "medium",
+   "tags": [
+    "hazard awareness",
+    "traffic calming",
+    "roadworks",
+    "level crossings"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_03_q06",
+   "lesson_id": "gb_haz_03",
+   "category": "Hazard awareness",
+   "text": "Your car breaks down on a level crossing. What should you do first?",
+   "options": [
+    "Phone the signal operator from inside the car",
+    "Try to restart the engine a few more times",
+    "Get everyone out and clear of the crossing",
+    "Put a warning triangle on the railway line"
+   ],
+   "correct_index": 2,
+   "explanation": "The priority is people: get everyone out of the vehicle and off the crossing before anything else.",
+   "rule": "If your vehicle breaks down on a level crossing, get everyone out and clear of the crossing immediately, then use a railway telephone if available.",
+   "option_notes": [
+    "Getting everyone out comes first; the car is in the danger area.",
+    "Time spent restarting could be fatal if a train is coming.",
+    "Correct: rule 299 says get everyone out and clear immediately.",
+    "Triangles do not warn trains and you should not stand on the line."
+   ],
+   "tip": "People out first, phone second.",
+   "source": "Highway Code rule 299",
+   "difficulty": "hard",
+   "tags": [
+    "hazard awareness",
+    "traffic calming",
+    "roadworks",
+    "level crossings"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_03_q07",
+   "lesson_id": "gb_haz_03",
+   "category": "Hazard awareness",
+   "text": "Why should you not overtake on the approach to a pedestrian crossing?",
+   "options": [
+    "Crossings always have speed cameras",
+    "A vehicle you pass may be stopping for pedestrians you cannot see",
+    "Overtaking is allowed if the lights are green",
+    "It is only illegal at zebra crossings"
+   ],
+   "correct_index": 1,
+   "explanation": "The vehicle in front may hide someone stepping onto the crossing.",
+   "rule": "You must not overtake the moving vehicle nearest the crossing or a vehicle that has stopped to give way to pedestrians.",
+   "option_notes": [
+    "Cameras are not the reason; overtaking can hide pedestrians.",
+    "Correct: rules 165 and 191 forbid overtaking at crossings for this reason.",
+    "Overtaking within the zig-zag area is prohibited whatever the lights show.",
+    "The rule applies to all controlled crossings and zebras."
+   ],
+   "tip": "Zig-zags: no overtaking.",
+   "source": "Highway Code rules 165 and 191",
+   "difficulty": "medium",
+   "tags": [
+    "hazard awareness",
+    "traffic calming",
+    "roadworks",
+    "level crossings"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_haz_03_q08",
+   "lesson_id": "gb_haz_03",
+   "category": "Hazard awareness",
+   "text": "You approach a junction on the left while thinking of overtaking a slow car. What does the Highway Code say?",
+   "options": [
+    "Overtake quickly before the junction",
+    "Overtake only if you sound your horn",
+    "Overtake on the left of the slow car",
+    "Do not overtake at or near the junction"
+   ],
+   "correct_index": 3,
+   "explanation": "Vehicles emerging or turning at a junction could conflict with you, so wait until you are past it.",
+   "rule": "Do not overtake where you might come into conflict with other road users, for example approaching or at a road junction.",
+   "option_notes": [
+    "A vehicle may emerge from the junction into your path.",
+    "The horn does not make overtaking at a junction safe.",
+    "Overtaking on the left is not the answer and remains dangerous.",
+    "Correct: rule 167 lists junctions as places where you could come into conflict."
+   ],
+   "tip": "Junction ahead = hold back.",
+   "source": "Highway Code rule 167",
+   "difficulty": "hard",
+   "tags": [
+    "hazard awareness",
+    "traffic calming",
+    "roadworks",
+    "level crossings"
+   ],
+   "visual_key": null
+  }
+ ]
+}

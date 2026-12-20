@@ -561,5 +561,144 @@
   "sources": [
    "Highway Code rules 117, 118, 119, 120, 121, 122"
   ]
+ },
+ {
+  "id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "module": "Anticipation",
+  "order": 13,
+  "title": "Reading the road and anticipating hazards",
+  "minutes": 10,
+  "summary": "How to spot developing hazards early – in towns, near schools and on country roads – and adjust your speed before you need to brake hard.",
+  "sections": [
+   {
+    "heading": "Speed limits are not targets",
+    "body": "The speed limit is the absolute maximum and does not mean it is safe to drive at that speed in all conditions (rule 125). Rule 146 asks you to adapt your driving to the type of road and conditions: be prepared for unexpected or difficult situations, such as a road blocked beyond a blind bend, and be ready to adjust speed as a precaution where there are junctions. In residential streets drive slowly and carefully, as a 20 mph limit may be in force and pedestrians, cyclists and children may be present (rule 152).",
+    "bullets": [
+     "Look for clues: parked cars, bus stops, shop fronts, ice-cream vans, schools.",
+     "Junctions, bends and hill crests hide hazards beyond them."
+    ]
+   },
+   {
+    "heading": "Children and schools",
+    "body": "Rule 205 says watch out for children who may run out between parked cars. Drive slowly and carefully near schools and be prepared to stop; a flashing amber light below a 'School' sign warns that children may be crossing the road on their way to or from school (rule 208). Drive carefully and slowly when passing a stationary bus showing a 'School Bus' sign, as children may be getting on or off (rule 209). You must stop when a school crossing patrol shows a 'Stop for children' sign (rule 210). On country roads, watch for pedestrians, cyclists, horse riders and farm animals beyond bends (rule 154).",
+    "bullets": [
+     "An ice-cream van means children may run into the road (rule 206).",
+     "A ball rolling into the road often means a child will follow."
+    ]
+   }
+  ],
+  "key_points": [
+   "The speed limit is a maximum, not a target (rule 125).",
+   "Flashing amber lights under a School sign: children may be crossing (rule 208).",
+   "You must stop for a school crossing patrol's 'Stop' sign (rule 210).",
+   "Slow down past a stopped school bus (rule 209)."
+  ],
+  "exam_tips": [
+   "Hazard questions usually expect you to slow down early and be ready to stop.",
+   "Look for the clue in the question – parked ice-cream van, ball, bus stop, school."
+  ],
+  "tags": [
+   "hazard awareness",
+   "anticipation",
+   "children",
+   "schools"
+  ],
+  "sources": [
+   "Highway Code rules 125, 146, 152, 154, 205, 206, 208, 209, 210"
+  ]
+ },
+ {
+  "id": "gb_haz_02",
+  "category": "Hazard awareness",
+  "module": "Fitness to drive",
+  "order": 14,
+  "title": "Alcohol, drugs, eyesight and health",
+  "minutes": 10,
+  "summary": "The legal drink-drive limits in each part of the UK, the rules on drugs and medicines, the eyesight standard and reporting medical conditions.",
+  "sections": [
+   {
+    "heading": "Alcohol and drugs",
+    "body": "The legal alcohol limits in England, Wales and Northern Ireland are 35 micrograms of alcohol per 100 millilitres of breath, 80 milligrams per 100 millilitres of blood or 107 milligrams per 100 millilitres of urine. In Scotland they are lower: 22 micrograms in breath, 50 milligrams in blood and 67 milligrams in urine. Rule 95 says the safest option is not to drink at all if you plan to drive, because any amount reduces your ability. You must not drive under the influence of drugs or medicine (rule 96); check the label and ask your doctor or pharmacist if you are unsure.",
+    "bullets": [
+     "Alcohol can still be in your system the morning after drinking.",
+     "Some legal medicines cause drowsiness and impair driving."
+    ]
+   },
+   {
+    "heading": "Eyesight and health",
+    "body": "You must be able to read a vehicle number plate in good daylight from a distance of 20 metres, or 20.5 metres for an old-style plate (rule 92). If you need glasses or contact lenses to do this, you must wear them whenever you drive. You must report to the DVLA any health condition likely to affect your driving (rule 90). Rule 91 says do not start a journey if you feel tired.",
+    "bullets": [
+     "Eyesight test distance: 20 metres (new-style plate).",
+     "Report notifiable medical conditions to the DVLA."
+    ]
+   }
+  ],
+  "key_points": [
+   "England/Wales/NI breath limit: 35 µg per 100 ml.",
+   "Scotland breath limit: 22 µg per 100 ml.",
+   "Blood limits: 80 mg (E/W/NI) and 50 mg (Scotland) per 100 ml.",
+   "Number plate from 20 metres in good daylight."
+  ],
+  "exam_tips": [
+   "Know which figures belong to Scotland – the lower ones.",
+   "'Coffee or a cold shower' never sobers you up – only time does."
+  ],
+  "tags": [
+   "hazard awareness",
+   "drink driving",
+   "drugs",
+   "eyesight"
+  ],
+  "sources": [
+   "Highway Code rules 90, 91, 92, 95, 96",
+   "GOV.UK – The drink drive limit"
+  ]
+ },
+ {
+  "id": "gb_haz_03",
+  "category": "Hazard awareness",
+  "module": "Road features",
+  "order": 15,
+  "title": "Traffic calming, overtaking hazards, roadworks and level crossings",
+  "minutes": 10,
+  "summary": "Spotting road layouts that create hazards: traffic calming, places where you should not overtake, roadworks and railway level crossings.",
+  "sections": [
+   {
+    "heading": "Traffic calming and overtaking hazards",
+    "body": "On roads with traffic-calming features such as road humps, chicanes and narrowings, slow down, allow cyclists and motorcyclists room to pass through, and do not overtake other moving road users while in these areas (rule 153). Do not overtake if you are in any doubt, or where you cannot see far enough ahead – for example approaching a bend, a hump bridge or the brow of a hill (rule 166). Rule 167 adds places where you could come into conflict with other road users, such as junctions, road narrowings, school crossing patrols, pedestrian crossings and stationary queues.",
+    "bullets": [
+     "Humps and chicanes: keep a reduced speed throughout.",
+     "If in doubt, don't overtake."
+    ]
+   },
+   {
+    "heading": "Roadworks and level crossings",
+    "body": "At roadworks, obey all signs and temporary speed limits, keep a safe distance and do not switch lanes to overtake queuing traffic (rule 288). At a level crossing, a steady amber light followed by twin flashing red lights means a train is approaching: you must stop behind the white line and wait – keep waiting if the lights continue to flash after a train passes, because another may be coming (rule 293). If your vehicle breaks down on a level crossing, get everyone out and clear of the crossing immediately and phone the signal operator if there is a railway telephone (rule 299).",
+    "bullets": [
+     "Never zigzag around half-barriers.",
+     "Never stop on a crossing or enter it unless the exit is clear (rule 291)."
+    ]
+   }
+  ],
+  "key_points": [
+   "Don't overtake in traffic-calmed areas (rule 153).",
+   "No overtaking near bends, hump bridges or hill brows (rule 166).",
+   "Roadworks: obey temporary limits, don't switch lanes to jump queues (rule 288).",
+   "Level crossing red lights: stop and wait; more trains may come (rule 293)."
+  ],
+  "exam_tips": [
+   "Level-crossing breakdown questions: people out first, then phone.",
+   "'Overtaking' questions usually have a hidden hazard such as a junction or bend."
+  ],
+  "tags": [
+   "hazard awareness",
+   "traffic calming",
+   "roadworks",
+   "level crossings"
+  ],
+  "sources": [
+   "Highway Code rules 153, 166, 167, 288, 291, 293, 299"
+  ]
  }
 ]
