@@ -3543,5 +3543,1031 @@
   ],
   "visual_key": null,
   "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_01_q01",
+  "lesson_id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "text": "A pedestrian is crossing at a corner with no painted crosswalk lines. Must you yield?",
+  "options": [
+   "Yes, it is an unmarked crosswalk",
+   "No, only painted crosswalks give pedestrians the right-of-way",
+   "Only if a pedestrian signal is present"
+  ],
+  "correct_index": 0,
+  "explanation": "Most intersections have unmarked crosswalks, and pedestrians in them have the right-of-way.",
+  "rule": "Drivers must yield to pedestrians in marked or unmarked crosswalks.",
+  "option_notes": [
+   "Correct: yield to the pedestrian in the unmarked crosswalk.",
+   "Wrong: unmarked crosswalks are legal crosswalks.",
+   "Wrong: the duty to yield does not depend on a signal."
+  ],
+  "tip": "No paint does not mean no crosswalk.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Pedestrians; CVC §21950",
+  "difficulty": "easy",
+  "tags": [
+   "pedestrians",
+   "crosswalks"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_01_q02",
+  "lesson_id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "text": "The car in the lane next to you has stopped at a crosswalk. What should you do?",
+  "options": [
+   "Pass it carefully at low speed while watching the crosswalk",
+   "Honk to find out why it stopped",
+   "Stop as well; it may be stopping for a pedestrian you cannot see"
+  ],
+  "correct_index": 2,
+  "explanation": "A stopped car can hide a pedestrian who is crossing.",
+  "rule": "Do not pass a vehicle that is stopped at a crosswalk; a pedestrian you cannot see may be crossing.",
+  "option_notes": [
+   "Wrong: passing a car stopped at a crosswalk is illegal and dangerous.",
+   "Wrong: honking does not show you a hidden pedestrian.",
+   "Correct: stop and check for pedestrians."
+  ],
+  "tip": "Car stopped at a crosswalk? You stop too.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Pedestrians; CVC §21951",
+  "difficulty": "medium",
+  "tags": [
+   "pedestrians",
+   "crosswalks"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_01_q03",
+  "lesson_id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "text": "A pedestrian with a white cane is waiting to cross. Who has the right-of-way?",
+  "options": [
+   "You, if your light is green",
+   "The pedestrian, only in a marked crosswalk",
+   "The pedestrian, at all times"
+  ],
+  "correct_index": 2,
+  "explanation": "Blind pedestrians using a white cane or guide dog always have the right-of-way.",
+  "rule": "Pedestrians using guide dogs or white canes have the right-of-way at all times.",
+  "option_notes": [
+   "Wrong: a green light does not change this rule.",
+   "Wrong: the rule is not limited to marked crosswalks.",
+   "Correct: always yield to them."
+  ],
+  "tip": "White cane or guide dog = always yield.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Blind Pedestrians; CVC §21963",
+  "difficulty": "easy",
+  "tags": [
+   "pedestrians",
+   "crosswalks"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_01_q04",
+  "lesson_id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "text": "A blind pedestrian at the curb pulls in the cane and steps back. What does this usually mean?",
+  "options": [
+   "You may proceed",
+   "They want you to honk to guide them",
+   "They are about to cross"
+  ],
+  "correct_index": 0,
+  "explanation": "Pulling in the cane and stepping back signals that the driver may go.",
+  "rule": "If a blind pedestrian pulls in the white cane and steps away from the intersection, this usually means you may go.",
+  "option_notes": [
+   "Correct: it usually means go ahead.",
+   "Wrong: you should not honk at a blind pedestrian.",
+   "Wrong: stepping back shows they are not crossing now."
+  ],
+  "tip": "Cane in, step back = your turn.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Blind Pedestrians",
+  "difficulty": "medium",
+  "tags": [
+   "pedestrians",
+   "crosswalks"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_01_q05",
+  "lesson_id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "text": "Why should you be especially careful turning or backing near a blind pedestrian in a hybrid or electric vehicle?",
+  "options": [
+   "These vehicles have larger blind spots to the rear and sides than other cars",
+   "These vehicles are quiet and blind pedestrians rely on sound",
+   "These vehicles cannot stop quickly"
+  ],
+  "correct_index": 1,
+  "explanation": "Quiet vehicles are hard for blind pedestrians to hear.",
+  "rule": "Blind pedestrians rely on traffic sounds, so take extra care when turning or backing up, especially in hybrid or electric vehicles.",
+  "option_notes": [
+   "Wrong: blind spots are not the specific concern here.",
+   "Correct: a quiet vehicle may not be heard.",
+   "Wrong: hybrids and EVs brake normally."
+  ],
+  "tip": "Quiet car = invisible to the ears.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Blind Pedestrians",
+  "difficulty": "hard",
+  "tags": [
+   "pedestrians",
+   "crosswalks"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_01_q06",
+  "lesson_id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "text": "You are stopped at a crosswalk for a pedestrian. Where should your vehicle be?",
+  "options": [
+   "Partly in the crosswalk so drivers behind see you stop",
+   "Right at the curb edge of the intersection",
+   "Behind the limit line"
+  ],
+  "correct_index": 2,
+  "explanation": "Stopping behind the limit line keeps the crosswalk clear.",
+  "rule": "Stop at the limit line before the crosswalk, and do not stop in the crosswalk.",
+  "option_notes": [
+   "Wrong: stopping in the crosswalk blocks pedestrians.",
+   "Wrong: that position is past the crosswalk.",
+   "Correct: stop behind the limit line."
+  ],
+  "tip": "Crosswalk stays empty of cars.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Crosswalks",
+  "difficulty": "medium",
+  "tags": [
+   "pedestrians",
+   "crosswalks"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_01_q07",
+  "lesson_id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "text": "A pedestrian standing at the curb makes eye contact with you. What should you assume?",
+  "options": [
+   "They are ready to cross, so you should yield",
+   "They are waiting for you and other traffic to pass first",
+   "They want you to honk before you go"
+  ],
+  "correct_index": 0,
+  "explanation": "Eye contact usually means the pedestrian intends to cross.",
+  "rule": "If a pedestrian makes eye contact with you, they are ready to cross the street; yield to them.",
+  "option_notes": [
+   "Correct: yield to the pedestrian.",
+   "Wrong: do not assume they will wait.",
+   "Wrong: honking is not an appropriate signal to a pedestrian."
+  ],
+  "tip": "Eye contact = about to cross.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Pedestrians",
+  "difficulty": "easy",
+  "tags": [
+   "pedestrians",
+   "crosswalks"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_01_q08",
+  "lesson_id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "text": "Which of these road users does the handbook describe as vulnerable road users?",
+  "options": [
+   "Only pedestrians walking inside marked or unmarked crosswalks",
+   "People on skateboards and people using wheelchairs",
+   "Drivers of small cars"
+  ],
+  "correct_index": 1,
+  "explanation": "Vulnerable road users include walkers, skaters and skateboarders, and people with disabilities using wheelchairs and similar devices.",
+  "rule": "Vulnerable road users include pedestrians, people on skates or skateboards, and people with disabilities using tricycles, quadricycles or wheelchairs.",
+  "option_notes": [
+   "Wrong: the group is broader than pedestrians in crosswalks.",
+   "Correct: skateboarders and wheelchair users are included.",
+   "Wrong: car occupants are protected by the vehicle and are not in this group."
+  ],
+  "tip": "Unprotected by a vehicle = vulnerable.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Pedestrians",
+  "difficulty": "hard",
+  "tags": [
+   "pedestrians",
+   "crosswalks"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_01_q09",
+  "lesson_id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "text": "Which drivers must look out for a person with a guide dog crossing the street?",
+  "options": [
+   "Only drivers turning right",
+   "Only drivers without a green light",
+   "All drivers, and they must not stop in the crosswalk or honk"
+  ],
+  "correct_index": 2,
+  "explanation": "Every driver must yield to a blind pedestrian and avoid confusing them.",
+  "rule": "Do not stop in the crosswalk or honk at a blind pedestrian; yield at all times.",
+  "option_notes": [
+   "Wrong: the rule is not limited to right-turning drivers.",
+   "Wrong: even drivers with a green light must yield.",
+   "Correct: every driver yields and avoids honking."
+  ],
+  "tip": "Guide dog in the street: everyone waits quietly.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Blind Pedestrians; CVC §21963",
+  "difficulty": "medium",
+  "tags": [
+   "pedestrians",
+   "crosswalks"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_02_q01",
+  "lesson_id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "text": "What is the minimum space you must give a bicyclist when passing in the same lane?",
+  "options": [
+   "1 foot",
+   "3 feet",
+   "6 feet"
+  ],
+  "correct_index": 1,
+  "explanation": "California's Three Feet for Safety Act requires at least three feet.",
+  "rule": "When passing a bicyclist in the same direction, allow at least three feet between your vehicle and the bicyclist.",
+  "option_notes": [
+   "Wrong: one foot is dangerously close.",
+   "Correct: three feet is the legal minimum.",
+   "Wrong: six feet is more than the legal minimum."
+  ],
+  "tip": "Three feet for safety.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Bicycles; CVC §21760",
+  "difficulty": "easy",
+  "tags": [
+   "bicycles",
+   "motorcycles"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_02_q02",
+  "lesson_id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "text": "You cannot give a bicyclist three feet of space because of oncoming traffic. What should you do?",
+  "options": [
+   "Wait behind the bicyclist until you can pass safely",
+   "Pass slowly with less space, since low speed makes up for it",
+   "Honk and pass"
+  ],
+  "correct_index": 0,
+  "explanation": "If three feet is not possible, you must not pass until it is.",
+  "rule": "If you cannot give a bicyclist three feet when passing, wait until it is safe to pass.",
+  "option_notes": [
+   "Correct: wait for a safe chance to pass.",
+   "Wrong: passing closer than three feet is not allowed even at low speed.",
+   "Wrong: honking can startle the rider into a fall."
+  ],
+  "tip": "No room? No pass.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Bicycles; CVC §21760",
+  "difficulty": "medium",
+  "tags": [
+   "bicycles",
+   "motorcycles"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_02_q03",
+  "lesson_id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "text": "In which direction must bicyclists ride on the road?",
+  "options": [
+   "Facing oncoming traffic, so they can see approaching cars",
+   "Either direction",
+   "In the same direction as traffic"
+  ],
+  "correct_index": 2,
+  "explanation": "Bicyclists ride with traffic, like other vehicles.",
+  "rule": "Bicyclists must ride in the same direction as traffic.",
+  "option_notes": [
+   "Wrong: riding against traffic is illegal and dangerous.",
+   "Wrong: riding against traffic is not an option for bicycles.",
+   "Correct: with the flow of traffic."
+  ],
+  "tip": "Bikes go with the flow.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Bicycles; CVC §21650.1",
+  "difficulty": "medium",
+  "tags": [
+   "bicycles",
+   "motorcycles"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_02_q04",
+  "lesson_id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "text": "What equipment must a bicycle have when ridden at night?",
+  "options": [
+   "A white front light visible from 300 feet and a red rear reflector visible from 500 feet",
+   "A red front light and a white rear reflector",
+   "Only reflective clothing on the rider and reflectors on the pedals"
+  ],
+  "correct_index": 0,
+  "explanation": "Night riding requires a front white light and rear red reflector or light, plus pedal and side reflectors.",
+  "rule": "At night a bicycle needs a white front lamp visible from 300 feet, a red rear reflector or light visible from 500 feet, and pedal and wheel reflectors.",
+  "option_notes": [
+   "Correct: front white light and rear red reflector.",
+   "Wrong: the colors are reversed.",
+   "Wrong: clothing alone does not meet the equipment law."
+  ],
+  "tip": "White in front, red in back – like a car.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Bicycles; CVC §21201",
+  "difficulty": "hard",
+  "tags": [
+   "bicycles",
+   "motorcycles"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_02_q05",
+  "lesson_id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "text": "Who must wear a helmet when riding a bicycle in California?",
+  "options": [
+   "Every rider",
+   "Riders under 18",
+   "Riders under 12"
+  ],
+  "correct_index": 1,
+  "explanation": "Bicycle helmets are required for riders under 18.",
+  "rule": "Bicyclists under 18 years old must wear a helmet.",
+  "option_notes": [
+   "Wrong: adults are not required by state law to wear bicycle helmets.",
+   "Correct: under 18 must wear one.",
+   "Wrong: the age limit is 18, not 12."
+  ],
+  "tip": "Bike helmet law: under 18.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Bicycles; CVC §21212",
+  "difficulty": "easy",
+  "tags": [
+   "bicycles",
+   "motorcycles"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_02_q06",
+  "lesson_id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "text": "What is the minimum following distance behind a motorcycle?",
+  "options": [
+   "One second",
+   "Two seconds",
+   "Three seconds"
+  ],
+  "correct_index": 2,
+  "explanation": "Motorcycles can stop quickly, so keep at least three seconds behind them.",
+  "rule": "Allow a three-second following distance behind a motorcycle.",
+  "option_notes": [
+   "Wrong: one second gives no time to react.",
+   "Wrong: two seconds is less than the handbook minimum.",
+   "Correct: three seconds is the minimum behind a motorcycle."
+  ],
+  "tip": "Motorcycle ahead: 3+ seconds.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Motorcycles",
+  "difficulty": "easy",
+  "tags": [
+   "bicycles",
+   "motorcycles"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_02_q07",
+  "lesson_id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "text": "A motorcycle is riding between lanes of slow traffic next to you. Is this legal in California?",
+  "options": [
+   "Yes, lane splitting is legal in California",
+   "No, it is always illegal",
+   "Only on freeways where a sign specifically allows lane sharing"
+  ],
+  "correct_index": 0,
+  "explanation": "California law recognizes lane splitting by motorcycles.",
+  "rule": "It is legal for motorcycles to share lanes (lane splitting); do not block or swerve toward them.",
+  "option_notes": [
+   "Correct: lane splitting is legal.",
+   "Wrong: California does not prohibit lane splitting.",
+   "Wrong: no special sign is required."
+  ],
+  "tip": "California allows lane splitting – check mirrors for bikes.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Motorcycles; CVC §21658.1",
+  "difficulty": "medium",
+  "tags": [
+   "bicycles",
+   "motorcycles"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_02_q08",
+  "lesson_id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "text": "A motorcyclist is riding near the left side of your lane. May you pass in the same lane?",
+  "options": [
+   "Yes, if there is enough room",
+   "No, give the motorcycle the full lane",
+   "Yes, if the motorcyclist waves you on"
+  ],
+  "correct_index": 1,
+  "explanation": "Motorcycles are entitled to the full width of a lane.",
+  "rule": "Whenever possible, give a motorcycle the full lane, and never pass a motorcycle in the same lane.",
+  "option_notes": [
+   "Wrong: the motorcycle can move across the lane to avoid hazards.",
+   "Correct: use another lane to pass.",
+   "Wrong: a wave does not make sharing the lane legal."
+  ],
+  "tip": "One lane, one motorcycle.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Motorcycles",
+  "difficulty": "medium",
+  "tags": [
+   "bicycles",
+   "motorcycles"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_02_q09",
+  "lesson_id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "text": "You are about to turn right and there is a bike lane next to the curb. What must you do?",
+  "options": [
+   "Turn from your lane without entering the bike lane",
+   "Speed up so that you complete the turn ahead of any approaching bicyclist",
+   "Check for bicyclists, merge into the bike lane within 200 feet of the turn, then turn"
+  ],
+  "correct_index": 2,
+  "explanation": "Merging into the bike lane before the turn prevents right-hook crashes.",
+  "rule": "Enter the bike lane no more than 200 feet before the turn, after checking for bicyclists, and yield to them.",
+  "option_notes": [
+   "Wrong: turning across a bike lane from your lane causes right-hook crashes.",
+   "Wrong: racing a bicyclist to the corner is dangerous.",
+   "Correct: check, merge within 200 feet, then turn."
+  ],
+  "tip": "Merge right before turning right.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Bicycles; CVC §21717",
+  "difficulty": "hard",
+  "tags": [
+   "bicycles",
+   "motorcycles"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_03_q01",
+  "lesson_id": "ca_sh_03",
+  "category": "Sharing the Road",
+  "text": "You are driving next to a large truck and cannot see its side mirrors. What does this mean?",
+  "options": [
+   "The truck driver probably cannot see you",
+   "The truck driver can see you",
+   "The truck is about to change lanes into your lane"
+  ],
+  "correct_index": 0,
+  "explanation": "If you cannot see the truck's mirrors, the driver cannot see you.",
+  "rule": "Large vehicles have large blind spots; if you cannot see the truck's side mirrors, the truck driver cannot see you.",
+  "option_notes": [
+   "Correct: move out of the blind spot.",
+   "Wrong: you are likely in the truck's No Zone.",
+   "Wrong: this rule is about visibility, not intent."
+  ],
+  "tip": "No mirrors visible = you're invisible.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Large Vehicles",
+  "difficulty": "easy",
+  "tags": [
+   "trucks",
+   "buses",
+   "school buses"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_03_q02",
+  "lesson_id": "ca_sh_03",
+  "category": "Sharing the Road",
+  "text": "About how far does a large truck need to stop from 55 mph, compared with about 300 feet for a passenger car?",
+  "options": [
+   "About 200 feet",
+   "About 400 feet",
+   "About 1,000 feet"
+  ],
+  "correct_index": 1,
+  "explanation": "Large vehicles need considerably more distance to stop.",
+  "rule": "A passenger vehicle at 55 mph can stop in about 300 feet; a large vehicle at the same speed can need about 400 feet.",
+  "option_notes": [
+   "Wrong: trucks need more distance than cars, not less.",
+   "Correct: about 400 feet, a third more than a car.",
+   "Wrong: 1,000 feet overstates the handbook figure."
+  ],
+  "tip": "Car 300, truck 400.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Large Vehicles",
+  "difficulty": "medium",
+  "tags": [
+   "trucks",
+   "buses",
+   "school buses"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_03_q03",
+  "lesson_id": "ca_sh_03",
+  "category": "Sharing the Road",
+  "text": "On which side should you pass a large truck?",
+  "options": [
+   "The right side",
+   "Either side, whichever is faster",
+   "The left side"
+  ],
+  "correct_index": 2,
+  "explanation": "Trucks have a larger blind spot on the right.",
+  "rule": "Always pass a large vehicle on the left side and do not stay alongside it longer than necessary.",
+  "option_notes": [
+   "Wrong: the right side has the biggest blind spot.",
+   "Wrong: the side matters for visibility.",
+   "Correct: pass on the left."
+  ],
+  "tip": "Trucks: pass left, pass quickly.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Large Vehicles",
+  "difficulty": "medium",
+  "tags": [
+   "trucks",
+   "buses",
+   "school buses"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_03_q04",
+  "lesson_id": "ca_sh_03",
+  "category": "Sharing the Road",
+  "text": "A truck ahead is signaling a right turn and has swung left, leaving space on its right. What should you do?",
+  "options": [
+   "Stay back and wait until it completes the turn",
+   "Pass on the right quickly using the open space next to the curb",
+   "Honk and pass on the left"
+  ],
+  "correct_index": 0,
+  "explanation": "Trucks swing wide to turn, and the space on the right will close.",
+  "rule": "Large vehicles often swing wide to turn; do not squeeze in between a turning truck and the curb.",
+  "option_notes": [
+   "Correct: wait behind until the turn is done.",
+   "Wrong: the truck will cut back into that space.",
+   "Wrong: honking does not help, and passing a turning truck is unsafe."
+  ],
+  "tip": "Wide-turning truck: don't fill the gap.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Large Vehicles",
+  "difficulty": "hard",
+  "tags": [
+   "trucks",
+   "buses",
+   "school buses"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_03_q05",
+  "lesson_id": "ca_sh_03",
+  "category": "Sharing the Road",
+  "text": "A school bus ahead of you is flashing yellow lights. What should you do?",
+  "options": [
+   "Pass it quickly before it stops",
+   "Slow down and prepare to stop",
+   "Stop and stay stopped until it leaves"
+  ],
+  "correct_index": 1,
+  "explanation": "Flashing yellow lights warn that the bus is about to stop.",
+  "rule": "When a school bus flashes yellow lights, slow down and prepare to stop.",
+  "option_notes": [
+   "Wrong: the bus is about to stop for children.",
+   "Correct: slow down and be ready to stop.",
+   "Wrong: a full stop is required when the red lights flash."
+  ],
+  "tip": "Yellow = get ready; red = stop.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – School Buses",
+  "difficulty": "easy",
+  "tags": [
+   "trucks",
+   "buses",
+   "school buses"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_03_q06",
+  "lesson_id": "ca_sh_03",
+  "category": "Sharing the Road",
+  "text": "A school bus is stopped with red lights flashing on a two-lane road, and you are coming from the opposite direction. What must you do?",
+  "options": [
+   "Slow to 10 mph and pass carefully, watching for children near the bus",
+   "Continue, because only vehicles behind the bus must stop",
+   "Stop until the children have crossed and the lights stop flashing"
+  ],
+  "correct_index": 2,
+  "explanation": "On an undivided road, traffic in both directions must stop for flashing red school bus lights.",
+  "rule": "When a school bus flashes red lights, stop from either direction until the children are across and the lights stop flashing.",
+  "option_notes": [
+   "Wrong: the 10 mph rule applies to buses at safety zones, not school buses.",
+   "Wrong: both directions must stop on an undivided road.",
+   "Correct: stop until the red lights stop."
+  ],
+  "tip": "Red lights on a school bus: everyone stops.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – School Buses; CVC §22454",
+  "difficulty": "medium",
+  "tags": [
+   "trucks",
+   "buses",
+   "school buses"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_03_q07",
+  "lesson_id": "ca_sh_03",
+  "category": "Sharing the Road",
+  "text": "When are you NOT required to stop for a school bus with flashing red lights?",
+  "options": [
+   "When the bus is on the other side of a divided highway",
+   "When no children are visible",
+   "When you are on a two-lane road going the opposite direction"
+  ],
+  "correct_index": 0,
+  "explanation": "On a divided or multilane highway, opposite-direction traffic does not have to stop.",
+  "rule": "You need not stop if the school bus is on the other side of a divided highway or a multilane highway with two or more lanes in each direction.",
+  "option_notes": [
+   "Correct: the divider separates you from the loading area.",
+   "Wrong: children may be hidden by the bus.",
+   "Wrong: on a two-lane road both directions must stop."
+  ],
+  "tip": "Only a divider or a big multilane road excuses you.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – School Buses; CVC §22454",
+  "difficulty": "hard",
+  "tags": [
+   "trucks",
+   "buses",
+   "school buses"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_03_q08",
+  "lesson_id": "ca_sh_03",
+  "category": "Sharing the Road",
+  "text": "What is the penalty for failing to stop for a school bus with flashing red lights?",
+  "options": [
+   "A written warning on the first offense, then a fine on the second offense",
+   "A fine of up to $1,000 and possible one-year suspension",
+   "A $100 fine only"
+  ],
+  "correct_index": 1,
+  "explanation": "The handbook lists a fine up to $1,000 and suspension for up to one year.",
+  "rule": "If you fail to stop for a school bus with flashing red lights, you may be fined up to $1,000 and your driving privilege may be suspended for one year.",
+  "option_notes": [
+   "Wrong: there is no warning-only rule.",
+   "Correct: up to $1,000 and one-year suspension.",
+   "Wrong: the penalty is far greater than $100."
+  ],
+  "tip": "School bus = $1,000 and a year.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – School Buses",
+  "difficulty": "medium",
+  "tags": [
+   "trucks",
+   "buses",
+   "school buses"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_03_q09",
+  "lesson_id": "ca_sh_03",
+  "category": "Sharing the Road",
+  "text": "A bus is stopped at a safety zone and passengers are boarding. How fast may you pass it?",
+  "options": [
+   "No more than 15 mph",
+   "No more than 25 mph",
+   "No more than 10 mph"
+  ],
+  "correct_index": 2,
+  "explanation": "Passing a stopped bus, streetcar or trolley at a safety zone is limited to 10 mph.",
+  "rule": "You may pass a bus, streetcar or trolley stopped at a safety zone or traffic light at no more than 10 mph, and never drive through the safety zone.",
+  "option_notes": [
+   "Wrong: 15 mph is the limit for alleys and blind intersections.",
+   "Wrong: 25 mph is the residential limit.",
+   "Correct: 10 mph is the maximum passing speed there."
+  ],
+  "tip": "Stopped bus at a safety zone: 10 mph.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Buses, Streetcars and Trolleys; CVC §21756",
+  "difficulty": "medium",
+  "tags": [
+   "trucks",
+   "buses",
+   "school buses"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_04_q01",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "An ambulance with siren and red lights is approaching from behind. What should you do?",
+  "options": [
+   "Drive to the right edge of the road and stop",
+   "Speed up and get well ahead of it so it does not have to slow down",
+   "Stop immediately where you are"
+  ],
+  "correct_index": 0,
+  "explanation": "Yield by pulling to the right edge and stopping until it passes.",
+  "rule": "Yield to emergency vehicles using a siren and red lights: drive to the right edge of the road and stop until they have passed.",
+  "option_notes": [
+   "Correct: pull right and stop.",
+   "Wrong: speeding up is dangerous and does not clear the way.",
+   "Wrong: stopping in your lane can block the emergency vehicle."
+  ],
+  "tip": "Siren behind: pull right, stop.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Emergency Vehicles; CVC §21806",
+  "difficulty": "easy",
+  "tags": [
+   "emergency vehicles",
+   "work zones",
+   "move over"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_04_q02",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "You are in the middle of an intersection when you hear a fire engine's siren behind you. What should you do?",
+  "options": [
+   "Stop in the intersection",
+   "Continue through the intersection, then pull to the right and stop",
+   "Stop right away, or back up out of the intersection if there is room"
+  ],
+  "correct_index": 1,
+  "explanation": "Stopping in the intersection blocks the emergency vehicle.",
+  "rule": "If you are in an intersection when an emergency vehicle approaches, continue through it and then pull to the right as soon as it is safe.",
+  "option_notes": [
+   "Wrong: stopping there blocks the fire engine's path.",
+   "Correct: clear the intersection, then pull right.",
+   "Wrong: stopping or backing up blocks the emergency vehicle and is dangerous."
+  ],
+  "tip": "In the intersection? Clear it, then pull over.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Emergency Vehicles",
+  "difficulty": "medium",
+  "tags": [
+   "emergency vehicles",
+   "work zones",
+   "move over"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_04_q03",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "How close may you legally follow a fire engine that is responding with its siren on?",
+  "options": [
+   "No closer than 100 feet",
+   "No closer than 500 feet",
+   "No closer than 300 feet"
+  ],
+  "correct_index": 2,
+  "explanation": "Following an emergency vehicle within 300 feet is illegal.",
+  "rule": "It is illegal to follow within 300 feet of an emergency vehicle with its siren or flashing lights on.",
+  "option_notes": [
+   "Wrong: 100 feet is too close.",
+   "Wrong: 500 feet is the oncoming-headlight dimming distance.",
+   "Correct: stay at least 300 feet behind."
+  ],
+  "tip": "Emergency vehicle: 300 feet back.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Emergency Vehicles; CVC §21706",
+  "difficulty": "medium",
+  "tags": [
+   "emergency vehicles",
+   "work zones",
+   "move over"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_04_q04",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "On a freeway, you approach a tow truck stopped on the shoulder with amber lights flashing. What does the law require?",
+  "options": [
+   "Move over a lane if it is safe, or slow down",
+   "Nothing special, since it is not a police car",
+   "Stop behind it until the driver waves you on"
+  ],
+  "correct_index": 0,
+  "explanation": "The Move Over law covers stopped emergency vehicles, tow trucks and road work vehicles with flashing lights.",
+  "rule": "When approaching a stationary emergency vehicle, tow truck or Caltrans vehicle with flashing lights, move over to a non-adjacent lane if safe; otherwise slow down.",
+  "option_notes": [
+   "Correct: move over, or slow down if you cannot.",
+   "Wrong: tow trucks with flashing amber lights are covered by the law.",
+   "Wrong: you do not need to stop behind it."
+  ],
+  "tip": "Flashing lights on the shoulder: move over or slow down.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Emergency Vehicles; CVC §21809",
+  "difficulty": "hard",
+  "tags": [
+   "emergency vehicles",
+   "work zones",
+   "move over"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_04_q05",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "What happens to traffic fines in a highway construction zone when workers are present?",
+  "options": [
+   "They stay the same",
+   "They are doubled",
+   "They are waived for first offenses"
+  ],
+  "correct_index": 1,
+  "explanation": "Fines double in work zones when workers are present.",
+  "rule": "Fines are doubled in highway construction or maintenance zones when workers are present, and in Safety Enhanced-Double Fine Zones.",
+  "option_notes": [
+   "Wrong: work zones carry higher fines.",
+   "Correct: fines are doubled.",
+   "Wrong: there is no first-offense waiver."
+  ],
+  "tip": "Workers present = double fines.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Road Workers and Work Zones; CVC §42009",
+  "difficulty": "medium",
+  "tags": [
+   "emergency vehicles",
+   "work zones",
+   "move over"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_04_q06",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "What does an orange and red triangle on the back of a vehicle indicate?",
+  "options": [
+   "A vehicle carrying hazardous materials",
+   "A vehicle with a student driver",
+   "A slow-moving vehicle"
+  ],
+  "correct_index": 2,
+  "explanation": "The orange and red triangle marks slow-moving vehicles.",
+  "rule": "Slow-moving vehicles, such as road maintenance or farm equipment, display an orange and red triangle; they usually travel 25 mph or less.",
+  "option_notes": [
+   "Wrong: hazardous materials use diamond-shaped placards.",
+   "Wrong: student-driver signs are not required in this form.",
+   "Correct: it marks a slow-moving vehicle."
+  ],
+  "tip": "Orange triangle = slow vehicle ahead.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Slow-Moving Vehicles",
+  "difficulty": "easy",
+  "tags": [
+   "emergency vehicles",
+   "work zones",
+   "move over"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_04_q07",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "What is the maximum speed of a neighborhood electric vehicle (NEV)?",
+  "options": [
+   "15 mph",
+   "25 mph",
+   "35 mph"
+  ],
+  "correct_index": 1,
+  "explanation": "NEVs and low-speed vehicles reach a maximum of 25 mph.",
+  "rule": "NEVs and LSVs have a maximum speed of 25 mph and are restricted from roads with a speed limit over 35 mph.",
+  "option_notes": [
+   "Wrong: 15 mph is lower than an NEV's top speed.",
+   "Correct: an NEV tops out at 25 mph.",
+   "Wrong: 35 mph is the road speed limit above which NEVs are restricted."
+  ],
+  "tip": "NEV: goes 25, banned above 35.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Neighborhood Electric Vehicles",
+  "difficulty": "medium",
+  "tags": [
+   "emergency vehicles",
+   "work zones",
+   "move over"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_04_q08",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "You come upon a person riding a horse on the side of the road. What should you do?",
+  "options": [
+   "Slow down, give plenty of room and avoid startling the horse",
+   "Honk so the rider knows you are there",
+   "Speed past quickly to reduce the time near the horse"
+  ],
+  "correct_index": 0,
+  "explanation": "It is illegal to intentionally scare horses or livestock.",
+  "rule": "Slow down or stop near animals, avoid scaring them, and follow the directions of the person in charge of the animals.",
+  "option_notes": [
+   "Correct: slow down and pass with care.",
+   "Wrong: a horn can frighten the horse.",
+   "Wrong: speed and noise can startle the animal."
+  ],
+  "tip": "Horses spook easily – slow and quiet.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Animals",
+  "difficulty": "hard",
+  "tags": [
+   "emergency vehicles",
+   "work zones",
+   "move over"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_sh_04_q09",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "Is it legal to drive to the scene of a fire or collision just to watch?",
+  "options": [
+   "Yes, if you park outside the police tape",
+   "Yes, unless the scene is on a freeway",
+   "No, you can be arrested for it"
+  ],
+  "correct_index": 2,
+  "explanation": "Sightseers can block emergency responders.",
+  "rule": "It is against the law to drive to the scene of a fire, collision or disaster just to look; you can be arrested.",
+  "option_notes": [
+   "Wrong: parking farther away does not make the trip legal.",
+   "Wrong: the rule applies on all roads, not only freeways.",
+   "Correct: sightseeing at emergency scenes is illegal."
+  ],
+  "tip": "Let responders work.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Emergency Vehicles",
+  "difficulty": "medium",
+  "tags": [
+   "emergency vehicles",
+   "work zones",
+   "move over"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
  }
 ]
