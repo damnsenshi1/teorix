@@ -48,6 +48,10 @@ jobs:
         continue-on-error: true
         run: set -o pipefail; flutter test 2>&1 | tee test.log
 
+      - name: content validation (report)
+        continue-on-error: true
+        run: python3 tools/validate_content.py 2>&1 | tee content.log
+
       - name: build direct APK + play AAB
         id: apk
         continue-on-error: true
