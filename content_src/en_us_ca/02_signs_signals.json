@@ -1,0 +1,1223 @@
+{
+ "lessons": [
+  {
+   "id": "ca_ss_01",
+   "category": "Signs and Signals",
+   "module": "Traffic Signals",
+   "order": 0,
+   "title": "Traffic lights and arrows",
+   "minutes": 9,
+   "summary": "What every steady, flashing and arrow signal means, and what to do when signals fail.",
+   "sections": [
+    {
+     "heading": "Red and yellow",
+     "body": "A solid red light means stop at the limit line or before the crosswalk; a right turn is allowed after a full stop unless a sign forbids it. A red arrow means you may not turn in that direction until a green light or green arrow appears. A flashing red light is treated exactly like a STOP sign. A solid yellow light warns that red is coming: stop if you can do so safely, otherwise cross with caution. A yellow arrow means the protected turn is ending.",
+     "bullets": [
+      "Flashing red = STOP sign.",
+      "Red arrow = no turn.",
+      "Solid yellow = stop if you safely can."
+     ]
+    },
+    {
+     "heading": "Green and flashing yellow",
+     "body": "A solid green light means go, but you must still yield to vehicles and pedestrians already in the intersection and must not enter if you cannot clear it. A green arrow gives a protected turn. A flashing yellow light means proceed with caution without stopping. A flashing yellow arrow allows a left turn that is not protected, so you must yield to oncoming traffic and pedestrians first.",
+     "bullets": [
+      "Green arrow = protected turn.",
+      "Flashing yellow arrow = unprotected, yield first.",
+      "Flashing yellow = slow down, be alert."
+     ]
+    },
+    {
+     "heading": "Pedestrian signals and dark signals",
+     "body": "A WALK or walking-person signal means pedestrians may cross; a steady DON'T WALK or raised hand means they may not. A flashing hand means pedestrians must not start crossing, and a countdown shows the seconds left. Drivers must still yield to pedestrians who are in the crosswalk. If traffic lights are completely out, treat the intersection as if there were STOP signs in all directions.",
+     "bullets": [
+      "Flashing hand: do not start crossing.",
+      "Dark signal = all-way stop.",
+      "Drivers yield to pedestrians still crossing."
+     ]
+    }
+   ],
+   "key_points": [
+    "Flashing red = stop, then go when safe.",
+    "Red arrow: no turn until green.",
+    "Flashing yellow arrow: turn allowed but must yield.",
+    "Signal out = all-way stop.",
+    "Solid green still requires yielding to people in the intersection."
+   ],
+   "exam_tips": [
+    "Arrows and balls are tested in pairs: red ball vs red arrow, green ball vs green arrow.",
+    "A 'dark' traffic signal is a favorite question – the answer is always an all-way stop."
+   ],
+   "tags": [
+    "traffic signals",
+    "lights"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Control, Traffic Signals and Pedestrian Signals",
+    "CVC §21450–21457"
+   ]
+  },
+  {
+   "id": "ca_ss_02",
+   "category": "Signs and Signals",
+   "module": "Traffic Signs",
+   "order": 0,
+   "title": "Traffic signs by shape and color",
+   "minutes": 9,
+   "summary": "Recognize regulatory, warning and guide signs by shape and color, including STOP, YIELD, DO NOT ENTER and WRONG WAY.",
+   "sections": [
+    {
+     "heading": "Regulatory signs",
+     "body": "The eight-sided red STOP sign requires a full stop at the limit line, before the crosswalk, or before entering the intersection. The downward-pointing red and white triangle (YIELD) means slow down and be ready to stop for traffic and pedestrians. Red and white rectangular signs such as DO NOT ENTER and WRONG WAY tell you that you are about to travel against traffic. A red circle with a red slash means the action shown is prohibited.",
+     "bullets": [
+      "Octagon = STOP.",
+      "Inverted triangle = YIELD.",
+      "Red circle with slash = not allowed."
+     ]
+    },
+    {
+     "heading": "Warning and school signs",
+     "body": "Yellow diamond-shaped signs warn of road conditions or hazards ahead, such as curves, merging lanes or slippery pavement. A five-sided (pentagon) sign marks a school zone or school crossing. A round yellow sign warns of a railroad crossing ahead. White rectangular signs give regulations you must obey, such as speed limits.",
+     "bullets": [
+      "Diamond = warning.",
+      "Pentagon = school.",
+      "Round yellow = railroad ahead.",
+      "White rectangle = regulation."
+     ]
+    },
+    {
+     "heading": "If you are going the wrong way",
+     "body": "If you see a WRONG WAY or DO NOT ENTER sign, you have entered a road or ramp against traffic. Safely pull over, then back out or turn around when it is safe. At night, red reflectors on the pavement shining back at you in your headlights mean you are on the wrong side of the road or going the wrong way on a ramp.",
+     "bullets": [
+      "Red pavement reflectors at night = wrong way.",
+      "Turn around only when safe."
+     ]
+    }
+   ],
+   "key_points": [
+    "Shapes: octagon STOP, triangle YIELD, diamond warning, pentagon school, round railroad.",
+    "Red = stop, prohibited or wrong way.",
+    "Yellow = warning.",
+    "White rectangle = rule you must obey."
+   ],
+   "exam_tips": [
+    "You can identify many signs by shape alone – the test sometimes shows a blank shape.",
+    "Red pavement reflectors at night are a classic wrong-way question."
+   ],
+   "tags": [
+    "traffic signs",
+    "sign shapes"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signs",
+    "California MUTCD (Caltrans) Part 2B, 2C, 7B, 8B",
+    "CVC §21461"
+   ]
+  },
+  {
+   "id": "ca_ss_03",
+   "category": "Signs and Signals",
+   "module": "Pavement Markings",
+   "order": 0,
+   "title": "Lines and pavement markings",
+   "minutes": 8,
+   "summary": "Yellow and white lines, solid and broken lines, double lines, limit lines and yield lines.",
+   "sections": [
+    {
+     "heading": "Yellow lines",
+     "body": "Yellow lines separate traffic moving in opposite directions. A broken yellow line next to your lane means you may pass when it is safe. A solid yellow line on your side means you may not pass. Double solid yellow lines may not be crossed to pass; you may cross them only to turn left into or out of a driveway or private road, to make a legal U-turn, or when directed by construction or detour signs. Two sets of double yellow lines two or more feet apart act as a barrier.",
+     "bullets": [
+      "Broken yellow on your side: passing allowed when safe.",
+      "Double solid yellow: no passing.",
+      "Two sets of double yellow = barrier."
+     ]
+    },
+    {
+     "heading": "White lines and other markings",
+     "body": "White lines separate lanes moving in the same direction. A broken white line allows lane changes; a single solid white line discourages them, and double solid white lines may never be crossed. Large broken lines mark the end of a lane or an exit. A row of white triangles pointing toward you is a yield line showing where to yield or stop. A solid white limit line marks where to stop at an intersection.",
+     "bullets": [
+      "Broken white: lane change allowed.",
+      "Double solid white: never cross.",
+      "White triangles: yield line."
+     ]
+    }
+   ],
+   "key_points": [
+    "Yellow = opposite directions; white = same direction.",
+    "Broken lines allow crossing when safe; solid lines restrict it.",
+    "Double solid yellow: cross only to turn left or make a legal U-turn.",
+    "Two sets of double yellow lines are a barrier."
+   ],
+   "exam_tips": [
+    "Ask yourself first: is the line yellow or white? That tells you which way the other traffic is going.",
+    "Double yellow can be crossed to turn left – a frequent trick question."
+   ],
+   "tags": [
+    "pavement markings",
+    "lane lines"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 6: Navigating the Roads – Lane Markings",
+    "CVC §21460, §21460.5"
+   ]
+  },
+  {
+   "id": "ca_ss_04",
+   "category": "Signs and Signals",
+   "module": "Railroad Crossings",
+   "order": 0,
+   "title": "Railroad and light-rail crossings",
+   "minutes": 8,
+   "summary": "Warning signs, flashing lights and gates at railroad crossings, where to stop, and what to do if you stall on the tracks.",
+   "sections": [
+    {
+     "heading": "Warnings and where to stop",
+     "body": "A round yellow sign and an X-shaped crossbuck warn of a railroad crossing. When flashing red lights, lowered gates or a bell warn of a train, stop at least 15 feet from the nearest rail. Do not go around or under lowered gates, and do not proceed until the lights stop flashing, even if the gate goes up. Expect a train on any track, from either direction, at any time.",
+     "bullets": [
+      "Stop at least 15 feet from the nearest track.",
+      "Never go around lowered gates.",
+      "Wait until lights stop flashing."
+     ]
+    },
+    {
+     "heading": "Crossing safely and emergencies",
+     "body": "Never stop on the tracks; do not start across unless there is room on the other side for your whole vehicle. Buses, school buses and vehicles displaying hazardous-materials placards must stop before every crossing, so be prepared to stop behind them. If your vehicle stalls on the tracks and a train is coming, get everyone out immediately and run diagonally away from the tracks in the direction the train is coming from, then call 911.",
+     "bullets": [
+      "Room to clear before you start across.",
+      "Buses and hazmat vehicles stop at crossings.",
+      "Stalled: get out, run toward the train at an angle."
+     ]
+    }
+   ],
+   "key_points": [
+    "Stop at least 15 feet from the nearest rail.",
+    "Flashing red lights: wait until they stop, even if the gate rises.",
+    "Never stop on tracks.",
+    "Stalled with a train coming: exit and run diagonally toward the train's direction."
+   ],
+   "exam_tips": [
+    "15 feet from the tracks and 15 mph at blind crossings – two different 15s.",
+    "Running toward the train (at an angle) avoids being hit by flying debris."
+   ],
+   "tags": [
+    "railroad crossings",
+    "light rail"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 7: Laws and Rules of the Road – Railroad Track and Light Rail Crossings",
+    "California Driver Handbook, Section 8: Safe Driving – Stalled on Railroad Tracks",
+    "CVC §22451"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "ca_ss_01_q01",
+   "lesson_id": "ca_ss_01",
+   "category": "Signs and Signals",
+   "text": "What should you do at a flashing red traffic light?",
+   "options": [
+    "Stop, then go when it is safe",
+    "Slow down and proceed with caution",
+    "Stop and wait until the light turns green"
+   ],
+   "correct_index": 0,
+   "explanation": "A flashing red signal is treated the same as a STOP sign.",
+   "rule": "At a flashing red light, make a full stop, then proceed when it is safe and the right-of-way rules allow.",
+   "option_notes": [
+    "Correct: flashing red works like a STOP sign.",
+    "Wrong: that describes a flashing yellow light.",
+    "Wrong: a flashing red light will not turn green; you go when safe."
+   ],
+   "tip": "Flashing RED = STOP sign. Flashing YELLOW = caution.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signals; CVC §21457",
+   "difficulty": "easy",
+   "tags": [
+    "traffic signals",
+    "lights"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_01_q02",
+   "lesson_id": "ca_ss_01",
+   "category": "Signs and Signals",
+   "text": "What does a flashing yellow light mean?",
+   "options": [
+    "Stop, then proceed when safe",
+    "Proceed with caution; you do not have to stop",
+    "The light is about to turn red, so stop if you can do so safely"
+   ],
+   "correct_index": 1,
+   "explanation": "A flashing yellow light warns you to slow down and be careful, but it does not require a stop.",
+   "rule": "At a flashing yellow light, proceed with caution; no stop is required.",
+   "option_notes": [
+    "Wrong: stopping first is the rule for a flashing red light.",
+    "Correct: slow down and be alert, but you need not stop.",
+    "Wrong: a steady yellow, not a flashing one, warns that red is next."
+   ],
+   "tip": "Flashing yellow = careful, keep going.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signals; CVC §21457",
+   "difficulty": "easy",
+   "tags": [
+    "traffic signals",
+    "lights"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_01_q03",
+   "lesson_id": "ca_ss_01",
+   "category": "Signs and Signals",
+   "text": "The light turns solid yellow as you approach the intersection. What should you do?",
+   "options": [
+    "Speed up so you clear the intersection before it turns red",
+    "Stop immediately, even if you are very close to the line",
+    "Stop if you can do so safely; otherwise cross with caution"
+   ],
+   "correct_index": 2,
+   "explanation": "A steady yellow means the light will soon be red; stop if it is safe to do so.",
+   "rule": "At a solid yellow light, stop if you can do so safely; if you cannot, cross the intersection cautiously.",
+   "option_notes": [
+    "Wrong: speeding up to beat the red is dangerous.",
+    "Wrong: a panic stop very close to the line may cause a rear-end collision.",
+    "Correct: stop when safe, otherwise continue carefully."
+   ],
+   "tip": "Yellow: can you stop safely? Then stop.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signals; CVC §21452",
+   "difficulty": "medium",
+   "tags": [
+    "traffic signals",
+    "lights"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_01_q04",
+   "lesson_id": "ca_ss_01",
+   "category": "Signs and Signals",
+   "text": "You want to turn left and the signal shows a flashing yellow arrow. What does this mean?",
+   "options": [
+    "You may turn left, but must first yield to oncoming traffic and pedestrians",
+    "Your turn is protected; oncoming traffic is stopped",
+    "Left turns are not allowed until a green arrow appears for your lane"
+   ],
+   "correct_index": 0,
+   "explanation": "A flashing yellow arrow permits an unprotected turn.",
+   "rule": "A flashing yellow arrow lets you turn, but the turn is not protected: yield to oncoming vehicles and pedestrians first.",
+   "option_notes": [
+    "Correct: turn only after yielding.",
+    "Wrong: a protected turn is shown by a green arrow.",
+    "Wrong: a red arrow, not a flashing yellow one, prohibits the turn."
+   ],
+   "tip": "Flashing yellow arrow = you may turn, others may be coming.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signals",
+   "difficulty": "medium",
+   "tags": [
+    "traffic signals",
+    "lights"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_01_q05",
+   "lesson_id": "ca_ss_01",
+   "category": "Signs and Signals",
+   "text": "What does a green arrow pointing left mean?",
+   "options": [
+    "You must yield to oncoming traffic before turning",
+    "You may turn left; oncoming traffic is stopped by a red light",
+    "Left turns must still wait for a gap in oncoming traffic before going"
+   ],
+   "correct_index": 1,
+   "explanation": "A green arrow gives a protected turn in the direction shown.",
+   "rule": "A green arrow means go in the direction of the arrow; it is a protected turn, though you still watch for vehicles and pedestrians in the intersection.",
+   "option_notes": [
+    "Wrong: yielding to oncoming traffic is required on a solid green ball or flashing yellow arrow.",
+    "Correct: the arrow protects your turn.",
+    "Wrong: the green arrow itself allows the turn."
+   ],
+   "tip": "Green arrow = protected turn.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signals; CVC §21451",
+   "difficulty": "easy",
+   "tags": [
+    "traffic signals",
+    "lights"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_01_q06",
+   "lesson_id": "ca_ss_01",
+   "category": "Signs and Signals",
+   "text": "You reach an intersection where the traffic lights are not working at all. What should you do?",
+   "options": [
+    "Proceed at reduced speed without stopping if no cross traffic is visible",
+    "Yield only to vehicles on your right",
+    "Stop as if there were STOP signs in all directions"
+   ],
+   "correct_index": 2,
+   "explanation": "A dark signal is treated as an all-way stop.",
+   "rule": "If the traffic signal lights are not working, stop as if the intersection were controlled by STOP signs in all directions, then proceed when safe.",
+   "option_notes": [
+    "Wrong: you must stop at a dark signal.",
+    "Wrong: yielding to the right happens only after everyone has stopped.",
+    "Correct: treat it as an all-way stop."
+   ],
+   "tip": "Lights out = four-way stop.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signals; CVC §21800(d)",
+   "difficulty": "medium",
+   "tags": [
+    "traffic signals",
+    "lights"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_01_q07",
+   "lesson_id": "ca_ss_01",
+   "category": "Signs and Signals",
+   "text": "Your light is green, but a pedestrian is still crossing in front of you after the signal changed. What must you do?",
+   "options": [
+    "Wait until the pedestrian has finished crossing",
+    "Go, because the green gives you the right-of-way",
+    "Honk so the pedestrian hurries"
+   ],
+   "correct_index": 0,
+   "explanation": "A green light never removes the duty to yield to pedestrians lawfully in the crosswalk.",
+   "rule": "On a green light, you must still yield to any vehicles, bicyclists or pedestrians in the intersection.",
+   "option_notes": [
+    "Correct: let the pedestrian finish crossing.",
+    "Wrong: green means go only when the way is clear.",
+    "Wrong: honking can startle or confuse a pedestrian."
+   ],
+   "tip": "Green light, people in the crosswalk? They go first.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signals and Pedestrian Signals; CVC §21451",
+   "difficulty": "hard",
+   "tags": [
+    "traffic signals",
+    "lights"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_01_q08",
+   "lesson_id": "ca_ss_01",
+   "category": "Signs and Signals",
+   "text": "A pedestrian signal shows a flashing raised hand. What does it tell pedestrians?",
+   "options": [
+    "Cross quickly; vehicles must stop",
+    "Do not start crossing the street",
+    "The walk phase is just starting"
+   ],
+   "correct_index": 1,
+   "explanation": "A flashing DON'T WALK or flashing hand means pedestrians should not begin crossing.",
+   "rule": "A flashing hand means do not start crossing; those already in the crosswalk may finish, and drivers must still yield to them.",
+   "option_notes": [
+    "Wrong: the flashing hand does not give pedestrians priority to start.",
+    "Correct: no one should step off the curb.",
+    "Wrong: the walking-person symbol begins the walk phase."
+   ],
+   "tip": "Flashing hand = finish if you're in, don't start.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Pedestrian Signals",
+   "difficulty": "medium",
+   "tags": [
+    "traffic signals",
+    "lights"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_01_q09",
+   "lesson_id": "ca_ss_01",
+   "category": "Signs and Signals",
+   "text": "A yellow arrow appears for your left-turn lane after a green arrow. What does it mean?",
+   "options": [
+    "Left turns are now unprotected but still allowed indefinitely",
+    "Oncoming traffic must stop for you",
+    "The protected turn is ending; stop if you safely can"
+   ],
+   "correct_index": 2,
+   "explanation": "A steady yellow arrow warns that the protected turn is about to end.",
+   "rule": "A yellow arrow means the protected turning time is ending; stop if you can do so safely, or complete the turn cautiously if you cannot or are already in the intersection.",
+   "option_notes": [
+    "Wrong: that describes a flashing yellow arrow, not a steady one.",
+    "Wrong: oncoming traffic may soon get a green light.",
+    "Correct: get ready to stop; the protection is ending."
+   ],
+   "tip": "Steady yellow arrow = protection is ending.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signals",
+   "difficulty": "hard",
+   "tags": [
+    "traffic signals",
+    "lights"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_01_q10",
+   "lesson_id": "ca_ss_01",
+   "category": "Signs and Signals",
+   "text": "Where should you stop for a solid red light when there is a white limit line?",
+   "options": [
+    "Before the limit line",
+    "Past the limit line, at the edge of the crosswalk",
+    "In the crosswalk if it is empty"
+   ],
+   "correct_index": 0,
+   "explanation": "At a red light you stop at the marked limit line.",
+   "rule": "Stop at the limit line; if there is none, stop before the crosswalk, or before entering the intersection.",
+   "option_notes": [
+    "Correct: stop before the limit line.",
+    "Wrong: stopping past the limit line blocks the crosswalk area.",
+    "Wrong: you must never stop in a crosswalk."
+   ],
+   "tip": "Limit line = your stopping point.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signals; CVC §21453",
+   "difficulty": "easy",
+   "tags": [
+    "traffic signals",
+    "lights"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_02_q01",
+   "lesson_id": "ca_ss_02",
+   "category": "Signs and Signals",
+   "text": "What does an eight-sided red sign mean?",
+   "options": [
+    "Yield the right-of-way",
+    "Make a full stop",
+    "Do not enter"
+   ],
+   "correct_index": 1,
+   "explanation": "The octagon is used only for STOP signs.",
+   "rule": "At a STOP sign make a full stop at the limit line, before the crosswalk, or before entering the intersection.",
+   "option_notes": [
+    "Wrong: YIELD signs are downward-pointing triangles.",
+    "Correct: the octagon always means STOP.",
+    "Wrong: DO NOT ENTER is a square sign with a red circle and a white bar."
+   ],
+   "tip": "8 sides = STOP.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signs; California MUTCD (Caltrans) §2B.05",
+   "difficulty": "easy",
+   "tags": [
+    "traffic signs",
+    "sign shapes"
+   ],
+   "visual_key": "stop",
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_02_q02",
+   "lesson_id": "ca_ss_02",
+   "category": "Signs and Signals",
+   "text": "A red and white triangle pointing downward means:",
+   "options": [
+    "Stop, then proceed when safe",
+    "Merge only; no stopping allowed",
+    "Slow down and be ready to stop for traffic and pedestrians"
+   ],
+   "correct_index": 2,
+   "explanation": "A YIELD sign requires slowing and stopping if needed to give the right-of-way.",
+   "rule": "At a YIELD sign, slow down and be ready to stop to let vehicles and pedestrians with the right-of-way go first.",
+   "option_notes": [
+    "Wrong: a mandatory full stop is the STOP sign's rule.",
+    "Wrong: you must stop if traffic or pedestrians require it.",
+    "Correct: slow down and yield."
+   ],
+   "tip": "Triangle = yield; stop only if needed.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signs; CVC §21803",
+   "difficulty": "easy",
+   "tags": [
+    "traffic signs",
+    "sign shapes"
+   ],
+   "visual_key": "yield",
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_02_q03",
+   "lesson_id": "ca_ss_02",
+   "category": "Signs and Signals",
+   "text": "You see a DO NOT ENTER sign at the start of a freeway ramp. What does it mean?",
+   "options": [
+    "You would be entering against traffic",
+    "The ramp is closed to trucks and vehicles towing trailers",
+    "You may enter only after stopping"
+   ],
+   "correct_index": 0,
+   "explanation": "DO NOT ENTER marks a road or ramp where traffic comes toward you.",
+   "rule": "A DO NOT ENTER sign means you must not enter that road or ramp because you would be driving against traffic.",
+   "option_notes": [
+    "Correct: it warns you would be going the wrong way.",
+    "Wrong: truck restrictions use their own signs.",
+    "Wrong: no stop makes entry legal."
+   ],
+   "tip": "DO NOT ENTER = wrong-way trap.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signs",
+   "difficulty": "medium",
+   "tags": [
+    "traffic signs",
+    "sign shapes"
+   ],
+   "visual_key": "no_entry",
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_02_q04",
+   "lesson_id": "ca_ss_02",
+   "category": "Signs and Signals",
+   "text": "Driving at night, you see red reflectors in your lane shining back at you. What does this mean?",
+   "options": [
+    "You are approaching a railroad crossing",
+    "You are driving the wrong way",
+    "The lane ends ahead"
+   ],
+   "correct_index": 1,
+   "explanation": "Red reflectors facing you indicate wrong-way travel.",
+   "rule": "At night, if red reflectors on the road shine back at you in your headlights, you are on the wrong side of the road or going the wrong way on a ramp.",
+   "option_notes": [
+    "Wrong: railroad crossings use round yellow signs and crossbucks.",
+    "Correct: red reflectors facing you mean wrong way.",
+    "Wrong: lane endings are marked with signs and large broken lines."
+   ],
+   "tip": "Red reflectors in your headlights = turn around safely.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signs, Wrong Way",
+   "difficulty": "medium",
+   "tags": [
+    "traffic signs",
+    "sign shapes"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_02_q05",
+   "lesson_id": "ca_ss_02",
+   "category": "Signs and Signals",
+   "text": "What does a yellow diamond-shaped sign usually tell you?",
+   "options": [
+    "A rule that you must obey, such as a speed limit",
+    "Directions to services",
+    "A warning about road conditions or hazards ahead"
+   ],
+   "correct_index": 2,
+   "explanation": "Diamond-shaped signs warn of conditions ahead.",
+   "rule": "Diamond-shaped signs warn you about specific road conditions or dangers ahead.",
+   "option_notes": [
+    "Wrong: white rectangular signs state rules.",
+    "Wrong: guide and service signs are rectangular, often green or blue.",
+    "Correct: the diamond is the warning shape."
+   ],
+   "tip": "Diamond = danger ahead.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signs; California MUTCD (Caltrans) Part 2C",
+   "difficulty": "easy",
+   "tags": [
+    "traffic signs",
+    "sign shapes"
+   ],
+   "visual_key": "warning",
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_02_q06",
+   "lesson_id": "ca_ss_02",
+   "category": "Signs and Signals",
+   "text": "What does a five-sided (pentagon) sign indicate?",
+   "options": [
+    "A school zone or school crossing",
+    "A railroad crossing ahead",
+    "A no-passing zone"
+   ],
+   "correct_index": 0,
+   "explanation": "The pentagon shape is used for school zone and school crossing signs.",
+   "rule": "A five-sided sign means you are near a school; drive slowly and stop for children in the crosswalk.",
+   "option_notes": [
+    "Correct: pentagon = school.",
+    "Wrong: railroad advance signs are round.",
+    "Wrong: no-passing zone signs are pennant-shaped."
+   ],
+   "tip": "Five sides, schoolhouse shape = school.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signs; California MUTCD (Caltrans) Part 7B",
+   "difficulty": "medium",
+   "tags": [
+    "traffic signs",
+    "sign shapes"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_02_q07",
+   "lesson_id": "ca_ss_02",
+   "category": "Signs and Signals",
+   "text": "What does a red circle with a red diagonal line through a symbol mean?",
+   "options": [
+    "The action shown is recommended",
+    "The action shown is not allowed",
+    "The action shown is allowed only at night"
+   ],
+   "correct_index": 1,
+   "explanation": "A red circle with a slash prohibits the action pictured.",
+   "rule": "A red circle with a red line through it shows what you cannot do, such as NO U-TURN or NO LEFT TURN.",
+   "option_notes": [
+    "Wrong: the slash means the opposite of recommended.",
+    "Correct: it prohibits the pictured action.",
+    "Wrong: time-limited restrictions are shown with extra text, not by the slash itself."
+   ],
+   "tip": "Slash = NO.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signs",
+   "difficulty": "hard",
+   "tags": [
+    "traffic signs",
+    "sign shapes"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_02_q08",
+   "lesson_id": "ca_ss_02",
+   "category": "Signs and Signals",
+   "text": "White rectangular signs with black lettering, such as a speed limit sign, are:",
+   "options": [
+    "Suggestions only",
+    "Warnings about temporary hazards",
+    "Regulations you must obey"
+   ],
+   "correct_index": 2,
+   "explanation": "White rectangular signs are regulatory.",
+   "rule": "White rectangular signs communicate rules you must obey, such as speed limits.",
+   "option_notes": [
+    "Wrong: regulatory signs are enforceable, not advisory.",
+    "Wrong: warning signs are usually yellow diamonds, and work-zone signs are orange.",
+    "Correct: they give rules you must follow."
+   ],
+   "tip": "White rectangle = the law.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signs",
+   "difficulty": "medium",
+   "tags": [
+    "traffic signs",
+    "sign shapes"
+   ],
+   "visual_key": "speed25",
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_02_q09",
+   "lesson_id": "ca_ss_02",
+   "category": "Signs and Signals",
+   "text": "You realize you have turned onto a ramp marked WRONG WAY. What should you do?",
+   "options": [
+    "Pull over safely, then back out or turn around when safe",
+    "Continue carefully to the next exit",
+    "Stop in the lane and turn on hazard lights until help arrives"
+   ],
+   "correct_index": 0,
+   "explanation": "If you are going the wrong way, get out of the path of traffic and turn around when it is safe.",
+   "rule": "If you see a WRONG WAY sign, pull to the side when it is safe and back out or turn around.",
+   "option_notes": [
+    "Correct: get off the travel lane and correct course safely.",
+    "Wrong: continuing puts you head-on with traffic.",
+    "Wrong: stopping in the lane leaves you facing oncoming traffic."
+   ],
+   "tip": "Wrong way? Get out of the lane, then turn around.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signs, Wrong Way",
+   "difficulty": "hard",
+   "tags": [
+    "traffic signs",
+    "sign shapes"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_03_q01",
+   "lesson_id": "ca_ss_03",
+   "category": "Signs and Signals",
+   "text": "What do yellow lines on the road separate?",
+   "options": [
+    "Lanes moving in the same direction",
+    "Traffic moving in opposite directions",
+    "Parking spaces from travel lanes"
+   ],
+   "correct_index": 1,
+   "explanation": "Yellow center lines divide opposing traffic.",
+   "rule": "Yellow lines mark the center of a road used for two-way traffic; white lines separate lanes going the same way.",
+   "option_notes": [
+    "Wrong: white lines separate lanes in the same direction.",
+    "Correct: yellow divides opposing traffic.",
+    "Wrong: parking spaces are marked with white lines."
+   ],
+   "tip": "Yellow = oncoming traffic on the other side.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Lane Markings",
+   "difficulty": "easy",
+   "tags": [
+    "pavement markings",
+    "lane lines"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_03_q02",
+   "lesson_id": "ca_ss_03",
+   "category": "Signs and Signals",
+   "text": "There is a broken yellow line on your side of the center line. What does it allow?",
+   "options": [
+    "No passing at any time",
+    "Passing only motorcycles",
+    "Passing when it is safe"
+   ],
+   "correct_index": 2,
+   "explanation": "A broken yellow line next to your lane allows passing when the way is clear.",
+   "rule": "You may pass when a broken yellow line is next to your lane and it is safe to do so.",
+   "option_notes": [
+    "Wrong: a solid yellow line on your side would prohibit passing.",
+    "Wrong: the line does not depend on the type of vehicle being passed.",
+    "Correct: broken yellow on your side permits passing when safe."
+   ],
+   "tip": "Broken on your side = you may pass.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Lane Markings",
+   "difficulty": "medium",
+   "tags": [
+    "pavement markings",
+    "lane lines"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_03_q03",
+   "lesson_id": "ca_ss_03",
+   "category": "Signs and Signals",
+   "text": "When may you cross double solid yellow lines?",
+   "options": [
+    "To turn left into a driveway or make a legal U-turn",
+    "To pass a slow vehicle when the oncoming lane is clear",
+    "Never, under any circumstances"
+   ],
+   "correct_index": 0,
+   "explanation": "Double yellow lines may be crossed to turn left, not to pass.",
+   "rule": "Do not pass over double solid yellow lines; you may cross them to turn left into or out of a driveway or private road, or to make a legal U-turn.",
+   "option_notes": [
+    "Correct: left turns and legal U-turns may cross them.",
+    "Wrong: passing over double yellow lines is illegal.",
+    "Wrong: there are specific exceptions, including left turns."
+   ],
+   "tip": "Double yellow: no passing, but OK to turn left.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Lane Markings; CVC §21460",
+   "difficulty": "medium",
+   "tags": [
+    "pavement markings",
+    "lane lines"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_03_q04",
+   "lesson_id": "ca_ss_03",
+   "category": "Signs and Signals",
+   "text": "Two sets of double solid yellow lines are painted two or more feet apart. How should you treat them?",
+   "options": [
+    "Like a single set of double yellow lines",
+    "As a solid barrier you may not drive on or turn across",
+    "As a center left-turn lane"
+   ],
+   "correct_index": 1,
+   "explanation": "Two sets of double yellow lines two or more feet apart are a barrier.",
+   "rule": "Do not drive on or over two sets of double yellow lines, and do not turn left or U-turn across them except at designated openings.",
+   "option_notes": [
+    "Wrong: a single set may be crossed to turn left; this marking may not.",
+    "Correct: treat it as a barrier.",
+    "Wrong: a center left-turn lane uses a solid outer line and broken inner line."
+   ],
+   "tip": "Two sets of double yellow = a wall made of paint.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Lane Markings; CVC §21651",
+   "difficulty": "hard",
+   "tags": [
+    "pavement markings",
+    "lane lines"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_03_q05",
+   "lesson_id": "ca_ss_03",
+   "category": "Signs and Signals",
+   "text": "What does a broken white line between two lanes mean?",
+   "options": [
+    "Lane changes are prohibited",
+    "The lanes carry opposite directions",
+    "Lane changes are allowed when safe"
+   ],
+   "correct_index": 2,
+   "explanation": "Broken white lines separate same-direction lanes and allow lane changes.",
+   "rule": "Broken white lines separate traffic lanes on roads with two or more lanes in the same direction; you may change lanes when safe.",
+   "option_notes": [
+    "Wrong: double solid white lines prohibit lane changes.",
+    "Wrong: opposite directions are separated by yellow lines.",
+    "Correct: you may cross a broken white line when safe."
+   ],
+   "tip": "Broken white = OK to change lanes.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Lane Markings",
+   "difficulty": "easy",
+   "tags": [
+    "pavement markings",
+    "lane lines"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_03_q06",
+   "lesson_id": "ca_ss_03",
+   "category": "Signs and Signals",
+   "text": "What do double solid white lines mean?",
+   "options": [
+    "Never cross them; wait for a broken line",
+    "You may cross them if you signal",
+    "They mark a two-way left-turn lane"
+   ],
+   "correct_index": 0,
+   "explanation": "Double solid white lines may never be crossed.",
+   "rule": "Double solid white lines separate regular and preferential lanes such as carpool lanes; never change lanes over them.",
+   "option_notes": [
+    "Correct: wait for a single broken white line.",
+    "Wrong: signaling never makes crossing double solid lines legal.",
+    "Wrong: a center left-turn lane is marked with yellow lines."
+   ],
+   "tip": "Double solid white = do not cross.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Lane Markings",
+   "difficulty": "medium",
+   "tags": [
+    "pavement markings",
+    "lane lines"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_03_q07",
+   "lesson_id": "ca_ss_03",
+   "category": "Signs and Signals",
+   "text": "What does a row of solid white triangles painted across your lane, pointing toward you, mean?",
+   "options": [
+    "A speed bump is ahead",
+    "Yield or stop at that line as required",
+    "The lane is for buses only"
+   ],
+   "correct_index": 1,
+   "explanation": "White triangles across the lane form a yield line.",
+   "rule": "A yield line of solid white triangles pointing toward approaching vehicles shows where you must yield or stop.",
+   "option_notes": [
+    "Wrong: speed humps are marked differently, often with chevrons or signs.",
+    "Correct: it is a yield line.",
+    "Wrong: bus lanes are marked with words like BUS ONLY."
+   ],
+   "tip": "Shark teeth = yield line.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Lane Markings",
+   "difficulty": "hard",
+   "tags": [
+    "pavement markings",
+    "lane lines"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_03_q08",
+   "lesson_id": "ca_ss_03",
+   "category": "Signs and Signals",
+   "text": "What do large, widely spaced broken lines along the edge of your lane usually indicate?",
+   "options": [
+    "The lane is a passing lane",
+    "Parking is allowed along the line",
+    "Your lane may end or exit ahead"
+   ],
+   "correct_index": 2,
+   "explanation": "Large broken lines mark the end of a lane or an exit lane.",
+   "rule": "Wide broken end-of-lane markings mean the lane will end or become an exit lane, so be ready to exit or merge.",
+   "option_notes": [
+    "Wrong: passing lanes are not marked this way.",
+    "Wrong: these lines do not mark parking.",
+    "Correct: be ready to exit or merge."
+   ],
+   "tip": "Big dashes = this lane is ending or exiting.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Lane Markings",
+   "difficulty": "medium",
+   "tags": [
+    "pavement markings",
+    "lane lines"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_03_q09",
+   "lesson_id": "ca_ss_03",
+   "category": "Signs and Signals",
+   "text": "There is a single solid yellow line on your side of the center line and only one lane in your direction. May you pass?",
+   "options": [
+    "No",
+    "Yes, if the road ahead is clear",
+    "Yes, but only during daylight"
+   ],
+   "correct_index": 0,
+   "explanation": "A solid yellow line on your side prohibits passing.",
+   "rule": "Do not pass if there is only one lane in your direction and a solid yellow center line is on your side.",
+   "option_notes": [
+    "Correct: solid yellow on your side means no passing.",
+    "Wrong: a clear road does not override the no-passing marking.",
+    "Wrong: the marking applies day and night."
+   ],
+   "tip": "Solid on your side = stay in your lane.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Lane Markings",
+   "difficulty": "easy",
+   "tags": [
+    "pavement markings",
+    "lane lines"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_04_q01",
+   "lesson_id": "ca_ss_04",
+   "category": "Signs and Signals",
+   "text": "Railroad crossing lights are flashing. How close to the nearest rail may you stop?",
+   "options": [
+    "No closer than 5 feet",
+    "No closer than 15 feet",
+    "No closer than 50 feet"
+   ],
+   "correct_index": 1,
+   "explanation": "Stop at least 15 feet from the nearest track when a train is signaled.",
+   "rule": "When warned of a train, stop at least 15 feet, but not more than 50 feet, from the nearest track.",
+   "option_notes": [
+    "Wrong: 5 feet is far too close to a passing train.",
+    "Correct: at least 15 feet away.",
+    "Wrong: 50 feet is the outer limit of the stopping zone, not the minimum."
+   ],
+   "tip": "Train coming? Keep 15 feet from the rail.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Railroad Track Crossings; CVC §22451",
+   "difficulty": "easy",
+   "tags": [
+    "railroad crossings",
+    "light rail"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_04_q02",
+   "lesson_id": "ca_ss_04",
+   "category": "Signs and Signals",
+   "text": "A train has passed and the crossing gate is rising, but the red lights are still flashing. What should you do?",
+   "options": [
+    "Cross now, since the gate is going up",
+    "Cross if you can see no train in either direction",
+    "Wait until the lights stop flashing"
+   ],
+   "correct_index": 2,
+   "explanation": "Do not proceed until the flashing lights stop, even if the gate rises.",
+   "rule": "At a railroad crossing, wait until the red lights stop flashing before crossing, even when the gate rises; another train may be coming.",
+   "option_notes": [
+    "Wrong: a rising gate does not mean it is safe yet.",
+    "Wrong: a second train on another track may be hidden.",
+    "Correct: wait for the lights to stop."
+   ],
+   "tip": "Lights still flashing = still stopped.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Railroad Track Crossings",
+   "difficulty": "medium",
+   "tags": [
+    "railroad crossings",
+    "light rail"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_04_q03",
+   "lesson_id": "ca_ss_04",
+   "category": "Signs and Signals",
+   "text": "What does a round yellow sign with a black X and the letters RR mean?",
+   "options": [
+    "A railroad crossing is ahead",
+    "A road crossing for riders on horseback",
+    "A restricted road ahead"
+   ],
+   "correct_index": 0,
+   "explanation": "The round yellow sign is the advance warning for a railroad crossing.",
+   "rule": "A round yellow sign warns of a railroad crossing ahead: look, listen, slow down and be prepared to stop.",
+   "option_notes": [
+    "Correct: it is the railroad advance warning sign.",
+    "Wrong: equestrian crossings use a diamond warning sign with a horse symbol.",
+    "Wrong: restrictions are shown by regulatory signs, not this shape."
+   ],
+   "tip": "Round yellow = railroad.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signs; California MUTCD (Caltrans) §8B.07",
+   "difficulty": "medium",
+   "tags": [
+    "railroad crossings",
+    "light rail"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_04_q04",
+   "lesson_id": "ca_ss_04",
+   "category": "Signs and Signals",
+   "text": "Your car stalls on the tracks and a train is approaching. In which direction should you run after getting out?",
+   "options": [
+    "Straight away from the tracks, in the same direction the train is traveling",
+    "Diagonally away from the tracks, toward the direction the train is coming from",
+    "Along the tracks, away from the train"
+   ],
+   "correct_index": 1,
+   "explanation": "Running toward the train at an angle keeps you clear of debris thrown forward by the impact.",
+   "rule": "If stalled on the tracks with a train coming, exit immediately and run diagonally away from the tracks in the direction the train is coming from, then call 911.",
+   "option_notes": [
+    "Wrong: debris from the crash is thrown forward along the train's path.",
+    "Correct: away from the tracks and toward the train, at an angle.",
+    "Wrong: running along the tracks keeps you in the danger zone."
+   ],
+   "tip": "Run toward the train, away from the tracks – at an angle.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Stalled on Railroad Tracks",
+   "difficulty": "hard",
+   "tags": [
+    "railroad crossings",
+    "light rail"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_04_q05",
+   "lesson_id": "ca_ss_04",
+   "category": "Signs and Signals",
+   "text": "Traffic ahead is stopped just past a railroad crossing. What should you do?",
+   "options": [
+    "Drive around the stopped traffic using the shoulder",
+    "Stop on the tracks behind the last car, but leave the engine running",
+    "Wait before the crossing until there is room to clear the tracks"
+   ],
+   "correct_index": 2,
+   "explanation": "Never stop on railroad tracks.",
+   "rule": "Do not start across railroad tracks unless there is room on the other side for your whole vehicle.",
+   "option_notes": [
+    "Wrong: driving on the shoulder to get around traffic is illegal and can strand you on the tracks.",
+    "Wrong: stopping on the tracks can be fatal; a running engine does not help if you are boxed in.",
+    "Correct: wait until you can get completely across."
+   ],
+   "tip": "No room on the far side? Don't start across.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Railroad Track Crossings",
+   "difficulty": "easy",
+   "tags": [
+    "railroad crossings",
+    "light rail"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_04_q06",
+   "lesson_id": "ca_ss_04",
+   "category": "Signs and Signals",
+   "text": "Which vehicles must stop before crossing railroad tracks, even when no train is signaled?",
+   "options": [
+    "Buses, school buses and vehicles with hazardous-materials placards",
+    "Motorcycles",
+    "Any vehicle towing a trailer"
+   ],
+   "correct_index": 0,
+   "explanation": "Buses, school buses and placarded hazmat vehicles must stop at railroad crossings.",
+   "rule": "Be ready to stop behind buses, school buses and trucks with hazardous-material placards, because they must stop before crossing tracks.",
+   "option_notes": [
+    "Correct: these vehicles must stop at every crossing.",
+    "Wrong: motorcycles do not have a mandatory stop.",
+    "Wrong: towing alone does not require a stop."
+   ],
+   "tip": "Bus or hazmat ahead of a crossing? Expect it to stop.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Railroad Track Crossings; CVC §22452",
+   "difficulty": "medium",
+   "tags": [
+    "railroad crossings",
+    "light rail"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_04_q07",
+   "lesson_id": "ca_ss_04",
+   "category": "Signs and Signals",
+   "text": "You want to turn left across light-rail tracks and a light-rail vehicle is approaching. What should you do?",
+   "options": [
+    "Turn first, since light rail must stop for cars",
+    "Wait; never turn in front of an approaching light-rail vehicle",
+    "Turn if you are sure you can cross the tracks a few seconds before it arrives"
+   ],
+   "correct_index": 1,
+   "explanation": "Light-rail vehicles have the same rights as other vehicles and need long distances to stop.",
+   "rule": "Never turn in front of an approaching light-rail vehicle; check for trains before turning across the tracks and turn only when the signal allows.",
+   "option_notes": [
+    "Wrong: light rail cannot stop quickly and has the same road rights as other vehicles.",
+    "Correct: wait until it has passed.",
+    "Wrong: misjudging a train's speed is a common cause of crashes."
+   ],
+   "tip": "Light rail: never cut in front.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Light Rail Vehicle Crossings",
+   "difficulty": "hard",
+   "tags": [
+    "railroad crossings",
+    "light rail"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ss_04_q08",
+   "lesson_id": "ca_ss_04",
+   "category": "Signs and Signals",
+   "text": "At a railroad crossing, when should you expect a train?",
+   "options": [
+    "Only at the times shown on the posted passenger train schedules",
+    "Only when the warning lights are flashing",
+    "At any time, on any track, from either direction"
+   ],
+   "correct_index": 2,
+   "explanation": "Trains can come at any time and from either direction.",
+   "rule": "Expect a train on any track at any time, traveling in either direction.",
+   "option_notes": [
+    "Wrong: freight and maintenance trains do not follow passenger schedules.",
+    "Wrong: some crossings have no lights at all.",
+    "Correct: always assume a train could come."
+   ],
+   "tip": "Tracks are always 'live'.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Railroad Track Crossings",
+   "difficulty": "medium",
+   "tags": [
+    "railroad crossings",
+    "light rail"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  }
+ ]
+}
