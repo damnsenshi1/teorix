@@ -1,0 +1,81 @@
+name: TeoriX CI
+
+on:
+  push:
+    branches: [main, teorix-tamamlama]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Versions
+        run: flutter --version | tee versions.log
+
+      - name: pub get
+        id: pubget
+        continue-on-error: true
+        run: set -o pipefail; flutter pub get 2>&1 | tee pubget.log
+
+      - name: analyze
+        id: analyze
+        continue-on-error: true
+        run: set -o pipefail; flutter analyze --no-fatal-infos 2>&1 | tee analyze.log
+
+      - name: test
+        id: test
+        continue-on-error: true
+        run: set -o pipefail; flutter test 2>&1 | tee test.log
+
+      - name: build apk (debug)
+        id: apk
+        continue-on-error: true
+        run: set -o pipefail; flutter build apk --debug 2>&1 | tail -150 | tee apk.log
+
+      - name: Publish results to ci-sonuc branch
+        if: always()
+        env:
+          SHA: ${{ github.sha }}
+          REF: ${{ github.ref_name }}
+        run: |
+          mkdir -p /tmp/out
+          cp *.log /tmp/out/ 2>/dev/null || true
+          {
+            echo "sha=$SHA"
+            echo "ref=$REF"
+            echo "pubget=${{ steps.pubget.outcome }}"
+            echo "analyze=${{ steps.analyze.outcome }}"
+            echo "test=${{ steps.test.outcome }}"
+            echo "apk=${{ steps.apk.outcome }}"
+          } > /tmp/out/SUMMARY.txt
+          cd /tmp/out
+          git init -q -b ci-sonuc
+          git config user.name "teorix-ci"
+          git config user.email "ci@senshilabs.com.tr"
+          git add -A
+          git commit -qm "CI $REF $SHA"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci-sonuc
+
+      - name: Fail if any step failed
+        if: steps.pubget.outcome != 'success' || steps.analyze.outcome != 'success' || steps.test.outcome != 'success' || steps.apk.outcome != 'success'
+        run: exit 1
