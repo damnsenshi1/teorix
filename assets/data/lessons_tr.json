@@ -878,5 +878,145 @@
    "Karayolları Trafik Yönetmeliği md. 106",
    "Karayolları Trafik Yönetmeliği md. 127"
   ]
+ },
+ {
+  "id": "tr_park_01",
+  "category": "Trafik ve Cevre",
+  "module": "Durma, Duraklama ve Park",
+  "order": 20,
+  "title": "Durma, duraklama ve duraklama yasakları",
+  "minutes": 9,
+  "summary": "Durma, duraklama ve park etme arasındaki farkı, 5 dakikalık bekleme sınırını ve duraklamanın yasak olduğu yerleri öğretir.",
+  "sections": [
+   {
+    "heading": "Üç kavram",
+    "body": "Durma; görevlinin dur emri, kırmızı ışık, işaret levhası, önündeki aracın durması ya da arıza gibi trafik zorunlulukları nedeniyle aracın durdurulmasıdır. Duraklama; bu zorunluluklar dışında yolcu indirip bindirmek, yük alıp boşaltmak veya beklemek amacıyla aracın kısa süre durdurulmasıdır. Bekleme amaçlı duraklama en çok 5 dakikadır; bu süre aşılırsa işlem park etme sayılır. Park etme ise aracın durma ve duraklama hâlleri dışında bırakılmasıdır.",
+    "bullets": [
+     "Durma: zorunluluk.",
+     "Duraklama: kısa süre, bekleme en çok 5 dk.",
+     "Park: bunların dışında bırakmak."
+    ]
+   },
+   {
+    "heading": "Duraklamanın yasak olduğu yerler",
+    "body": "Duraklama; işaretle yasaklanan yerlerde, raylı sistem bulunanlar dışında sol şeritte, yaya ve okul geçitlerinde, kavşak, tünel, köprü ve bağlantı yollarında ve bunların yerleşim yeri içinde 5 metre, yerleşim yeri dışında 100 metre yakınında, görüşün yetersiz olduğu tepe üstleri ve dönemeçlerde, otobüs, tramvay ve taksi duraklarında, duraklamış veya park etmiş araçların yol tarafında yasaktır. Zorunlu hâller dışında yerleşim yeri dışındaki karayollarında taşıt yolu üzerinde de duraklanamaz.",
+    "bullets": [
+     "Kavşak/tünel/köprü yakını: şehir içi 5 m, şehir dışı 100 m.",
+     "Çift sıra duraklamak yasak.",
+     "Tepe üstü ve dönemeçte duraklama yasak."
+    ]
+   }
+  ],
+  "key_points": [
+   "Bekleme amaçlı duraklama en çok 5 dakikadır.",
+   "Kavşağa şehir içinde 5 m, şehir dışında 100 m yakında duraklanmaz.",
+   "Park etmiş aracın yol tarafında duraklamak (çift sıra) yasaktır."
+  ],
+  "exam_tips": [
+   "Durma ile duraklama sorularında 'zorunluluk' kelimesini ara.",
+   "5 m / 100 m değerlerini 30 m / 150 m şerit yasağıyla karıştırma."
+  ],
+  "tags": [
+   "duraklama",
+   "park",
+   "durma"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 111-112",
+   "Karayolları Trafik Yönetmeliği md. 113",
+   "Karayolları Trafik Yönetmeliği md. 3"
+  ]
+ },
+ {
+  "id": "tr_park_02",
+  "category": "Trafik ve Cevre",
+  "module": "Durma, Duraklama ve Park",
+  "order": 21,
+  "title": "Park etmenin yasak olduğu yerler",
+  "minutes": 9,
+  "summary": "Yangın musluğu, durak, geçiş yolu, alt-üst geçit ve engelli park yeri gibi park yasaklarını ve ilgili metre değerlerini öğretir.",
+  "sections": [
+   {
+    "heading": "Genel kural",
+    "body": "Duraklamanın yasak olduğu her yerde park etmek de yasaktır. Bunlara ek olarak işaretle park yasaklanan yerlerde, geçiş yollarının önünde ve üzerinde, kurallara uygun park etmiş araçların çıkışını engelleyecek yerlerde, yaya yollarında (işaretli izinli yerler hariç), engellilere ayrılmış park yerlerinde ve belirli kişi veya kurumlara ayrılmış işaretli park yerlerinde park edilemez. Zorunlu hâller dışında yerleşim yeri dışındaki karayollarında taşıt yolu üzerine de park edilmez.",
+    "bullets": [
+     "Duraklama yasak → park da yasak.",
+     "Engelli park yeri yalnız izinli araçlar için."
+    ]
+   },
+   {
+    "heading": "Metreli park yasakları",
+    "body": "Yangın musluklarının her iki yönünde 5 metre, kamuya ait binaların giriş-çıkış kapılarının her iki yönünde 5 metre, kamu yolcu taşıtı duraklarını gösteren levhanın her iki yönünde 15 metre, geçiş üstünlüğüne sahip araçların giriş-çıkış levhasından itibaren 15 metre içinde park etmek yasaktır. Park yeri ayrılmamışsa alt ve üst geçitlerde, köprülerde ve bunlara 10 metre mesafede de park edilemez. Üç veya daha fazla şeritli yollarda, aksine işaret yoksa gidiş yönünün en sağ şeridi dışındaki şeritlere park edilmez.",
+    "bullets": [
+     "Yangın musluğu: 5 m.",
+     "Otobüs durağı levhası: 15 m.",
+     "İtfaiye/ambulans giriş-çıkışı: 15 m.",
+     "Alt-üst geçit, köprü: 10 m."
+    ]
+   }
+  ],
+  "key_points": [
+   "Yangın musluğuna 5 m yakında park edilmez.",
+   "Durak levhasının her iki yönünde 15 m park yasaktır.",
+   "Köprü ve alt-üst geçide 10 m yakında park edilmez."
+  ],
+  "exam_tips": [
+   "5 – 10 – 15 metre değerleri birbirine karıştırılarak sorulur.",
+   "Engelli park yerine kısa süreli bile park edilmez."
+  ],
+  "tags": [
+   "park yasağı"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 115"
+  ]
+ },
+ {
+  "id": "tr_park_03",
+  "category": "Trafik ve Cevre",
+  "module": "Durma, Duraklama ve Park",
+  "order": 22,
+  "title": "Arızalı araç ve araç çekme",
+  "minutes": 9,
+  "summary": "Yolda arızalanan aracın nasıl işaretleneceğini ve arızalı bir aracın başka bir araçla çekilmesindeki kuralları açıklar.",
+  "sections": [
+   {
+    "heading": "Arızalanan aracın işaretlenmesi",
+    "body": "Yolda kalan aracın park veya kuyruk ışıkları yakılamıyorsa ya da 150 metreden açıkça görülemiyorsa, aracın önüne ve arkasına 150 metreden görülebilen birer kırmızı yansıtıcı (reflektör) veya kırmızı ışıklı cihaz konur. Dönemeç veya tepe üstünde bu cihazlar aracın en az 30 metre önüne ve arkasına yerleştirilir. Bu önlemler alınana kadar acil uyarı (dörtlü) lambaları yakılır. Motosiklet ve motorlu bisiklet dışındaki bütün motorlu araçlarda iki adet reflektör bulundurulur.",
+    "bullets": [
+     "Reflektör 150 m'den görülebilmeli.",
+     "Dönemeç/tepe üstü: en az 30 m mesafe.",
+     "Önce dörtlüleri yak."
+    ]
+   },
+   {
+    "heading": "Araç çekme kuralları",
+    "body": "Arızalı araç kural olarak kurtarıcıyla çekilir; ancak bakım yerine kadar başka bir araçla da çekilebilir. Bu durumda çekilen aracın ağırlığı çeken aracın taşıma sınırını aşmaz ve çekilen aracı bir sürücü yönetir. İki araç da boş olur; sürücüler dışında yolcu bulunmaz. Bağlantı çelik çubuk, halat veya zincirle yapılır ve iki araç arasındaki açıklık 5 metreyi geçmez; açıklık 2,5 metreden fazlaysa bağlantının ortasına gündüz kırmızı bez veya yansıtıcı, gece kırmızı ışık konur. Çekilen aracın freni bozuksa açıklık 1 metreyi geçmez, çeki demiri kullanılır ve hız 15 km/sa'i, diğer hâllerde 20 km/sa'i aşamaz.",
+    "bullets": [
+     "Açıklık en çok 5 m; 2,5 m'den uzunsa işaret.",
+     "Fren bozuksa çeki demiri, en çok 1 m, 15 km/sa.",
+     "Normal çekmede en çok 20 km/sa."
+    ]
+   }
+  ],
+  "key_points": [
+   "Bozulan araç reflektörleri 150 m'den görülmelidir.",
+   "Çekmede araçlar arası en fazla 5 m.",
+   "Freni bozuk araç çekilirken hız en çok 15 km/sa."
+  ],
+  "exam_tips": [
+   "Çekme sorularında 5 m – 2,5 m – 1 m ve 15 – 20 km/sa değerleri sorulur.",
+   "Çekilen araçta yolcu taşınmaz."
+  ],
+  "tags": [
+   "arıza",
+   "reflektör",
+   "çekme"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 135",
+   "Karayolları Trafik Yönetmeliği md. 133",
+   "Karayolları Trafik Yönetmeliği 1 sayılı cetvel"
+  ]
  }
 ]
