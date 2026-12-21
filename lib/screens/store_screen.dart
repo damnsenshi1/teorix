@@ -36,7 +36,9 @@ class _StoreScreenState extends State<StoreScreen> {
 
   TxStorePackage? _package(String productId) {
     for (final p in packages) {
-      if (p.productId == productId) return p;
+      // Google Play subscriptions arrive as "<subscriptionId>:<basePlanId>"
+      // (e.g. teorix_pro_monthly:monthly); match on the subscription id.
+      if (p.productId == productId || p.productId.split(':').first == productId) return p;
     }
     return null;
   }
