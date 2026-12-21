@@ -17,3 +17,4 @@ config/teorix.local.json
 
 # One-time Supabase remote-content seed credential (never commit)
 SEED_SUPABASE_CONTENT.ps1
+.claude/worktrees/
