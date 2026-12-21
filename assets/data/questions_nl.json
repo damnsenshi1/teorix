@@ -5572,7 +5572,7 @@
   "explanation": "De beginnersperiode duurt 5 jaar; 7 jaar geldt alleen in een bijzonder geval met een eerder AM- of T-rijbewijs.",
   "rule": "Een eerste rijbewijs is gedurende 5 jaar (in bepaalde gevallen 7 jaar) een beginnersrijbewijs (OM; WVW 1994 art. 8 lid 3).",
   "option_notes": [
-   "Fout: 3 jaar is te kort.",
+   "Fout: 3 jaar is korter dan de wettelijke beginnersperiode.",
    "Goed: de beginnersperiode duurt dan 5 jaar.",
    "Fout: 7 jaar geldt als je eerste rijbewijs een AM- of T-rijbewijs was dat je vóór je 18e haalde."
   ],
