@@ -3092,5 +3092,97 @@
    "MEB MTSK Trafik ve Çevre Bilgisi dersi",
    "TÜİK Karayolu Trafik Kaza İstatistikleri (kusur dağılımı)"
   ]
+ },
+ {
+  "id": "tr_iy_vaka_01",
+  "category": "Ilk Yardim",
+  "module": "İlk Yardım Uygulamaları",
+  "order": 68,
+  "title": "Kaza yerinde karar verme: vaka örnekleri",
+  "minutes": 10,
+  "summary": "Trafik kazası senaryolarında yaralının bilinç, solunum ve kanama durumuna göre hangi ilk yardım uygulamasının seçileceğini vaka örnekleriyle pekiştirir.",
+  "sections": [
+   {
+    "heading": "Karar zinciri",
+    "body": "Kaza yerinde ilk yardımcı her yaralı için aynı soruları sırayla sorar: Ortam güvenli mi? Yaralı yanıt veriyor mu? Normal soluyor mu? Hayatı tehdit eden bir kanama var mı? Omurga yaralanması şüphesi var mı? Yanıtsız ve normal solumayan yaralıda hemen TYD başlatılır; yanıtsız ama normal soluyan yaralı baş-boyun ekseni korunarak derlenme pozisyonuna alınır; bilinci açık yaralıda ise kanama kontrolü, sabitleme ve izlem öne çıkar.",
+    "bullets": [
+     "Güvenlik → yanıt → solunum → kanama → omurga.",
+     "Yanıtsız + solumuyor → TYD.",
+     "Yanıtsız + soluyor → derlenme."
+    ]
+   },
+   {
+    "heading": "Sık karşılaşılan durumlar",
+    "body": "Bacağından kan fışkıran bilinçli yaralıda önce güçlü doğrudan baskı uygulanır; baskıyla durmayan hayati kanamada turnikeye geçilir. Boynunda ağrı olan ve araç içinde oturan yaralı, yangın gibi tehlike yoksa yerinden çıkarılmaz. Göğüs ağrısı çeken ve terleyen sürücü yarı oturur pozisyonda dinlendirilir ve 112 aranır. Şok belirtileri gösteren yaralı düz yatırılır, üzeri örtülür ve ağızdan bir şey verilmez. Her durumda yaralının bilinç ve solunumu düzenli olarak izlenir.",
+    "bullets": [
+     "Fışkıran kanama: önce baskı.",
+     "Boyun ağrısı: hareket ettirme.",
+     "Şok: düz yatır, ört, ağızdan bir şey verme."
+    ]
+   }
+  ],
+  "key_points": [
+   "Yanıtsız ve normal solumayan yaralıda TYD hemen başlatılır.",
+   "Yanıtsız ama soluyan yaralı derlenme pozisyonuna alınır.",
+   "Hayati kanamada önce doğrudan baskı uygulanır."
+  ],
+  "exam_tips": [
+   "Vaka sorularında önce bilinç ve solunum bilgisini bul; doğru uygulama buna göre seçilir.",
+   "Tehlike yoksa araç içindeki yaralı yerinde bırakılır."
+  ],
+  "tags": [
+   "vaka",
+   "karar verme"
+  ],
+  "sources": [
+   "Sağlık Bakanlığı İlk Yardım Uygulamaları Beceri Rehberi ve İlk Yardım Eğitim Kitabı (Eylül 2025)",
+   "Sağlık Bakanlığı temel yaşam desteği eğitim içeriği; ERC Temel Yaşam Desteği kılavuzu"
+  ]
+ },
+ {
+  "id": "tr_iy_hata_01",
+  "category": "Ilk Yardim",
+  "module": "İlk Yardım Uygulamaları",
+  "order": 69,
+  "title": "İlk yardımda yapılmaması gerekenler",
+  "minutes": 8,
+  "summary": "İlk yardımda sık yapılan ve zarar veren hatalı uygulamaları, doğru uygulamalarıyla karşılaştırarak özetler.",
+  "sections": [
+   {
+    "heading": "Zarar veren yaygın uygulamalar",
+    "body": "İyi niyetle yapılan bazı uygulamalar yaralıya zarar verir: yanığa yoğurt, diş macunu veya buz sürmek; zehir yutan kişiyi kusturmak; nöbet geçirenin ağzına cisim sokmak; çıkık eklemi yerine oturtmaya çalışmak; saplanmış cismi çıkarmak; donmuş bölgeyi ovmak; bayılan kişiye koku koklatmak ve tokat atmak. Bu uygulamaların tamamı ilk yardım rehberlerinde açıkça önerilmeyen davranışlardır.",
+    "bullets": [
+     "Yanığa yoğurt/buz yok.",
+     "Zehirde kusturma yok.",
+     "Nöbette ağza cisim yok.",
+     "Saplanan cismi çıkarma."
+    ]
+   },
+   {
+    "heading": "Ağızdan verilen ve hareket ettiren hatalar",
+    "body": "Bilinci kapalı kişiye, şoktaki yaralıya, karın yaralanması olan veya kırık şüphesi bulunan kişiye su dahil hiçbir şey verilmez. Omurga yaralanması şüphesi olan kişi zorunlu olmadıkça hareket ettirilmez ve yürütülmez. Turnike uygulandıktan sonra sağlık ekibi gelene kadar gevşetilmez. Kopan bir uzuv doğrudan buza konmaz; önce temiz beze sarılıp poşetlenir, poşet buzlu suya yerleştirilir.",
+    "bullets": [
+     "Bilinçsiz, şokta, karın yarasında: ağızdan sıfır.",
+     "Turnikeyi gevşetme.",
+     "Kopan parça doğrudan buza değmez."
+    ]
+   }
+  ],
+  "key_points": [
+   "Zehir yutan kişi kusturulmaz.",
+   "Bilinci kapalı kişiye ağızdan bir şey verilmez.",
+   "Turnike sağlık ekibi gelene kadar gevşetilmez."
+  ],
+  "exam_tips": [
+   "'Halk arasında bilinen' yöntemler genellikle yanlış cevaptır.",
+   "Su vermek çoğu ciddi durumda yanlıştır."
+  ],
+  "tags": [
+   "yapılmaması gerekenler"
+  ],
+  "sources": [
+   "Sağlık Bakanlığı İlk Yardım Uygulamaları Beceri Rehberi ve İlk Yardım Eğitim Kitabı (Eylül 2025)",
+   "Sağlık Bakanlığı İlk Yardım Eğitimi modülleri (yanık, bilinç bozuklukları, kırık-çıkık, yaralanmalar)"
+  ]
  }
 ]

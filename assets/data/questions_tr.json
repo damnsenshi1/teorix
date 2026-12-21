@@ -12429,5 +12429,468 @@
    "kaza önleme"
   ],
   "visual_key": null
+ },
+ {
+  "id": "tr_iy_vaka_01_q01",
+  "lesson_id": "tr_iy_vaka_01",
+  "category": "Ilk Yardim",
+  "text": "Kaza yerinde yerde yatan bir yaralı seslenmeye ve omzuna dokunulmaya yanıt vermiyor ve göğsü hiç hareket etmiyor. İlk yardımcı ne yapmalıdır?",
+  "options": [
+   "Yaralıyı derlenme pozisyonuna alıp beklemelidir",
+   "112'yi arayıp hemen göğüs basısına başlamalıdır",
+   "Bacaklarını kaldırıp üzerini örtmelidir",
+   "Yüzüne su serperek uyandırmaya çalışmalıdır"
+  ],
+  "correct_index": 1,
+  "explanation": "Solunum yoksa her saniye beyin hasarı riskini artırır.",
+  "rule": "Yanıtsız ve normal solumayan yetişkinde 112 aranır ve temel yaşam desteğine hemen başlanır.",
+  "option_notes": [
+   "Derlenme pozisyonu yalnız normal soluyan bilinçsiz kişiler içindir.",
+   "Doğru. Yanıtsız ve normal solumayan yaralıda TYD gecikmeden başlatılır.",
+   "Şok pozisyonu solunumu olmayan kişiye çözüm değildir.",
+   "Su serpmek zaman kaybettirir ve önerilmez."
+  ],
+  "tip": "Yanıt yok + nefes yok = bas.",
+  "source": "Sağlık Bakanlığı temel yaşam desteği eğitim içeriği; ERC Temel Yaşam Desteği kılavuzu",
+  "difficulty": "medium",
+  "tags": [
+   "vaka",
+   "TYD"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_vaka_01_q02",
+  "lesson_id": "tr_iy_vaka_01",
+  "category": "Ilk Yardim",
+  "text": "Kaza sonrası bilinci kapalı ancak düzenli soluyan ve omurga yaralanması şüphesi bulunan yaralıya hangi uygulama yapılır?",
+  "options": [
+   "Baş-boyun-gövde ekseni korunarak derlenme pozisyonuna alınır",
+   "Hemen göğüs basısına başlanır",
+   "Oturtulup başı dizlerinin arasına alınarak bekletilir",
+   "Ayağa kaldırılıp yürütülmeye çalışılır"
+  ],
+  "correct_index": 0,
+  "explanation": "Bilinçsiz kişide dil geriye kaçarak hava yolunu kapatabilir.",
+  "rule": "Bilinci kapalı ama solunumu olan yaralı, yaralanma şüphesinde baş-boyun-gövde ekseni korunarak derlenme pozisyonuna alınır.",
+  "option_notes": [
+   "Doğru. Solunum varsa hava yolu derlenme pozisyonuyla korunur, eksen bozulmaz.",
+   "Normal soluyan kişiye göğüs basısı yapılmaz.",
+   "Bu pozisyon omurgaya zarar verir ve hava yolunu daraltır.",
+   "Bilinçsiz kişi yürütülemez."
+  ],
+  "tip": "Soluyorsa yan yatır, ekseni koru.",
+  "source": "Sağlık Bakanlığı İlk Yardım Uygulamaları Beceri Rehberi ve İlk Yardım Eğitim Kitabı (Eylül 2025)",
+  "difficulty": "medium",
+  "tags": [
+   "vaka",
+   "derlenme pozisyonu"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_vaka_01_q03",
+  "lesson_id": "tr_iy_vaka_01",
+  "category": "Ilk Yardim",
+  "text": "Bilinci açık bir yaralının bacağından açık kırmızı renkte kan fışkırıyor. İlk uygulama hangisidir?",
+  "options": [
+   "Bacağı hemen sıcak suyla yıkamak",
+   "Yaralıyı yürüterek hastaneye götürmek",
+   "Yaraya güçlü doğrudan baskı uygulamak",
+   "Yaraya pamuk bastırıp hemen bırakmak"
+  ],
+  "correct_index": 2,
+  "explanation": "Baskıyla durmayan hayati uzuv kanamasında turnike düşünülür.",
+  "rule": "Dış kanamada temiz bezle yaraya en az 5 dakika doğrudan baskı uygulanır.",
+  "option_notes": [
+   "Yıkamak kanamayı durdurmaz, zaman kaybettirir.",
+   "Yürümek kanamayı artırır.",
+   "Doğru. Dış kanamada ilk adım doğrudan baskıdır.",
+   "Baskı kısa süre değil, sürekli olmalıdır."
+  ],
+  "tip": "Fışkıran kana önce el.",
+  "source": "Sağlık Bakanlığı kanamalarda ilk yardım eğitim içeriği",
+  "difficulty": "easy",
+  "tags": [
+   "vaka",
+   "kanama"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_vaka_01_q04",
+  "lesson_id": "tr_iy_vaka_01",
+  "category": "Ilk Yardim",
+  "text": "Araç içinde oturan, bilinci açık ve boynunda ağrı olduğunu söyleyen sürücünün aracında yangın veya patlama tehlikesi yoktur. Doğru davranış hangisidir?",
+  "options": [
+   "Rentek manevrasıyla hemen araçtan çıkarmak",
+   "Başını sağa sola çevirtip ağrının yerini bulmak",
+   "Kendi aracıyla hastaneye götürmek",
+   "Yaralıyı araçtan çıkarmadan başını desteklemek ve 112'yi beklemek"
+  ],
+  "correct_index": 3,
+  "explanation": "Boyun ağrısı omurga yaralanmasının belirtisi olabilir.",
+  "rule": "Hayati tehlike yoksa araç içindeki yaralı çıkarılmaz; baş-boyun-gövde ekseni korunur.",
+  "option_notes": [
+   "Rentek manevrası hayati tehlike varken kullanılır.",
+   "Baş hareketleri omurilik hasarına yol açabilir.",
+   "Uygun olmayan taşıma yaralanmayı ağırlaştırabilir.",
+   "Doğru. Tehlike yoksa omurga şüphesindeki yaralı yerinden oynatılmaz."
+  ],
+  "tip": "Boyun ağrısı = kıpırdatma.",
+  "source": "Sağlık Bakanlığı Temel İlk Yardım Eğitimi (hasta/yaralı taşıma ve trafik kazaları)",
+  "difficulty": "hard",
+  "tags": [
+   "vaka",
+   "omurga"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_vaka_01_q05",
+  "lesson_id": "tr_iy_vaka_01",
+  "category": "Ilk Yardim",
+  "text": "Kazaya karışan bir sürücü soğuk terler içinde, solgun, nabzı hızlı ve zayıf; susadığını söylüyor. Ne yapılmalıdır?",
+  "options": [
+   "Bol su içirip yürütmek",
+   "Düz yatırıp üzerini örtmek, su vermemek ve 112'yi aramak",
+   "Sıcak kahve verip oturtmak",
+   "Kendi aracını kullanarak hastaneye gitmesini söylemek"
+  ],
+  "correct_index": 1,
+  "explanation": "Şok belirtileri gösteren kişi hızla kötüleşebilir.",
+  "rule": "Şokta kişi düz zeminde sırtüstü yatırılır, üzeri örtülür, yiyecek ve içecek verilmez, 112 aranır.",
+  "option_notes": [
+   "Şokta ağızdan bir şey verilmez ve hareket ettirilmez.",
+   "Doğru. Bu tablo şoka işaret eder.",
+   "Şoktaki kişiye içecek verilmez.",
+   "Şoktaki kişi araç kullanamaz."
+  ],
+  "tip": "Soğuk, solgun, hızlı nabız = şok.",
+  "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Şok ve göğüs ağrılarında ilk yardım modülü",
+  "difficulty": "medium",
+  "tags": [
+   "vaka",
+   "şok"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_vaka_01_q06",
+  "lesson_id": "tr_iy_vaka_01",
+  "category": "Ilk Yardim",
+  "text": "Kaza yerinde bir yaralı göğsünü tutarak ağrının sol koluna yayıldığını söylüyor ve terliyor. Doğru davranış hangisidir?",
+  "options": [
+   "112'yi arayıp kişiyi yarı oturur pozisyonda dinlendirmek",
+   "Kişiyi hızlı yürüterek rahatlatmak",
+   "Bacaklarını yukarı kaldırıp sırtüstü yatırmak",
+   "Sırtına vurarak öksürtmek"
+  ],
+  "correct_index": 0,
+  "explanation": "Göğüs ağrısında hareket ettirmemek ve hızlı 112 çağrısı hayat kurtarır.",
+  "rule": "Göğüs ağrısında 112 aranır, kişi yarı oturur pozisyonda oturtulur ve hareket etmemesi istenir.",
+  "option_notes": [
+   "Doğru. Bu belirtiler kalp krizini düşündürür.",
+   "Yürümek kalbin yükünü artırır.",
+   "Kalp krizi şüphesinde bacaklar kaldırılmaz.",
+   "Sırta vurma hava yolu tıkanması içindir."
+  ],
+  "tip": "Göğüs ağrısı: otur, kıpırdama, 112.",
+  "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Şok ve göğüs ağrılarında ilk yardım modülü",
+  "difficulty": "medium",
+  "tags": [
+   "vaka",
+   "göğüs ağrısı"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_vaka_01_q07",
+  "lesson_id": "tr_iy_vaka_01",
+  "category": "Ilk Yardim",
+  "text": "Kaza yerinde üç yaralı var: biri bağırarak bacağındaki ağrıdan yakınıyor, biri sessiz yatıyor ve yanıt vermiyor, biri ayakta ve kolunda sıyrık var. İlk yardımcı önce hangisini değerlendirmelidir?",
+  "options": [
+   "Sessiz yatan ve yanıt vermeyen yaralıyı",
+   "Bacağındaki şiddetli ağrıdan bağırarak yardım isteyen yaralıyı",
+   "Kolunda sıyrık olan yaralıyı",
+   "Kendisine en yakın olanı"
+  ],
+  "correct_index": 0,
+  "explanation": "Sessiz yaralı en tehlikeli yaralı olabilir.",
+  "rule": "Hasta/yaralı değerlendirmesi birincil kontrolle (bilinç ve solunum) başlar; yanıtsız yaralının yaşam bulguları öncelikle kontrol edilir.",
+  "option_notes": [
+   "Doğru. Yanıtsız yaralının solunumu durmuş olabilir; öncelik odur.",
+   "Bağırabilen yaralının hava yolu ve solunumu çalışmaktadır.",
+   "Sıyrık hayatı tehdit etmez.",
+   "Değerlendirme sırası yakınlığa değil hayati tehlikeye göre yapılır."
+  ],
+  "tip": "Sessiz olan önce.",
+  "source": "Sağlık Bakanlığı İlk Yardım Uygulamaları Beceri Rehberi ve İlk Yardım Eğitim Kitabı (Eylül 2025)",
+  "difficulty": "hard",
+  "tags": [
+   "vaka",
+   "öncelik"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_vaka_01_q08",
+  "lesson_id": "tr_iy_vaka_01",
+  "category": "Ilk Yardim",
+  "text": "Motosiklet kazası geçiren ve kaskı başında olan yaralı bilinçli ve rahat soluyor. Kaskla ilgili doğru davranış hangisidir?",
+  "options": [
+   "Kaskı hemen çekip çıkarmak",
+   "Kaskı çıkarmadan yaralıyı hareketsiz tutmak",
+   "Kaskın üzerinden başı sallayarak kontrol etmek",
+   "Kaskı çıkarıp yaralıyı oturtmak"
+  ],
+  "correct_index": 1,
+  "explanation": "Kaskı çıkarma kararı hava yolu ve solunuma göre verilir.",
+  "rule": "Baş ve boyun yaralanması şüphesinde yaralı hareket ettirilmez; kask, hava yolunu açmak gerekmedikçe çıkarılmaz.",
+  "option_notes": [
+   "Gereksiz kask çıkarma boyun yaralanmasını ağırlaştırabilir.",
+   "Doğru. Hava yolu açık ve solunum normalse kask çıkarılmaz.",
+   "Baş hareketleri omurgaya zarar verir.",
+   "Oturtmak omurgayı yükler."
+  ],
+  "tip": "Nefes varsa kask kalsın.",
+  "source": "Sağlık Bakanlığı Temel İlk Yardım Eğitimi (hasta/yaralı taşıma ve trafik kazaları)",
+  "difficulty": "easy",
+  "tags": [
+   "vaka",
+   "kask"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_hata_01_q01",
+  "lesson_id": "tr_iy_hata_01",
+  "category": "Ilk Yardim",
+  "text": "Aşağıdaki uygulamalardan hangisi ilk yardımda doğrudur?",
+  "options": [
+   "Yanık bölgeyi soğuk akan su altında tutmak",
+   "Yanığın üzerine serinletmek için diş macunu sürmek",
+   "Zehir içen çocuğu kusturmak",
+   "Saplanmış bıçağı yaradan çıkarmak"
+  ],
+  "correct_index": 0,
+  "explanation": "Doğru uygulama basit ama kesindir: soğuk su.",
+  "rule": "Isı yanığında yanık bölge en az 20 dakika soğuk su altında tutulur; yanığa yoğurt, buz ve merhem sürülmez.",
+  "option_notes": [
+   "Doğru. Isı yanığında en az 20 dakika soğuk suyla soğutma yapılır.",
+   "Diş macunu ısıyı hapseder ve enfeksiyon riski yaratır.",
+   "Sindirim yoluyla zehirlenmede kusturulmaz.",
+   "Saplanmış cisim çıkarılmaz, sabitlenir."
+  ],
+  "tip": "Yanık = su, macun değil.",
+  "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Yanık, soğuk ve sıcak acillerinde ilk yardım modülü",
+  "difficulty": "easy",
+  "tags": [
+   "yapılmaması gerekenler",
+   "yanık"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_hata_01_q02",
+  "lesson_id": "tr_iy_hata_01",
+  "category": "Ilk Yardim",
+  "text": "Turnike uygulanmış bir yaralıyla ilgili hangisi yanlış bir davranıştır?",
+  "options": [
+   "Turnikenin üzerini açık bırakmak",
+   "Uygulama saatini not etmek",
+   "Yaralının rahatlaması için turnikeyi 15 dakikada bir gevşetmek",
+   "Yaralının bilinç ve solunumunu ambulans gelene kadar izlemek"
+  ],
+  "correct_index": 2,
+  "explanation": "Gevşetilen turnike kanamayı yeniden başlatır.",
+  "rule": "Turnike uygulandıktan sonra sağlık ekibi gelene kadar gevşetilmez; üzeri açık bırakılır ve saati yazılır.",
+  "option_notes": [
+   "Turnikenin üzeri açık bırakılır; bu doğru uygulamadır.",
+   "Saatin yazılması doğru uygulamadır.",
+   "Doğru (yanlış davranış). Turnike sağlık ekibi gelene kadar gevşetilmez.",
+   "Yaşam bulgularını izlemek doğru uygulamadır."
+  ],
+  "tip": "Turnike bağlandı mı, dokunma.",
+  "source": "Sağlık Bakanlığı kanamalarda ilk yardım eğitim içeriği",
+  "difficulty": "medium",
+  "tags": [
+   "turnike",
+   "yapılmaması gerekenler"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_hata_01_q03",
+  "lesson_id": "tr_iy_hata_01",
+  "category": "Ilk Yardim",
+  "text": "Aşağıdaki kişilerden hangisine ağızdan su verilebilir?",
+  "options": [
+   "Bilinci kapalı kişiye",
+   "Şok belirtileri gösteren yaralıya",
+   "Karın bölgesinden delici yarası olan yaralıya",
+   "Sıcak yorgunluğu yaşayan, bilinci açık ve kusmayan kişiye"
+  ],
+  "correct_index": 3,
+  "explanation": "Ağızdan sıvı ancak bilinç açık ve özel bir engel yoksa düşünülür.",
+  "rule": "Sıcak yorgunluğunda kişi serin yere alınır ve bol su içirilir; bilinç kapalı, şokta veya karın yaralanmasında ağızdan bir şey verilmez.",
+  "option_notes": [
+   "Bilinçsiz kişiye verilen sıvı soluk yoluna kaçar.",
+   "Şoktaki kişiye yiyecek-içecek verilmez.",
+   "Karın yaralanmasında su dahil hiçbir şey verilmez.",
+   "Doğru. Sıcak yorgunluğunda bilinç açıksa bol su içirilir."
+  ],
+  "tip": "Su yalnız bilinci açık ve uygun olana.",
+  "source": "Sağlık Bakanlığı İlk Yardım Eğitimi modülleri",
+  "difficulty": "medium",
+  "tags": [
+   "su verme"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_hata_01_q04",
+  "lesson_id": "tr_iy_hata_01",
+  "category": "Ilk Yardim",
+  "text": "Yerinden çıkmış bir parmak eklemi için ilk yardımcının yapmaması gereken hangisidir?",
+  "options": [
+   "Takıları çıkarıp parmağı sabitlemek",
+   "Bezle sarılmış buzu 20 dakikayı geçmeden uygulamak",
+   "Yaralıyı sağlık kuruluşuna yönlendirmek",
+   "Parmağı çekerek eklemi yerine oturtmaya çalışmak"
+  ],
+  "correct_index": 3,
+  "explanation": "Çıkığı oturtma girişimi damar ve sinirlere zarar verebilir.",
+  "rule": "Çıkıkta eklem hareket ettirilmez ve yerine oturtulmaya çalışılmaz; sabit tutulur.",
+  "option_notes": [
+   "Takıları çıkarmak ve sabitlemek doğrudur.",
+   "Bu, rehberdeki doğru soğuk uygulamadır.",
+   "Sağlık kuruluşuna yönlendirmek doğrudur.",
+   "Doğru (yapılmaz). Çıkık eklem yerine oturtulmaya çalışılmaz."
+  ],
+  "tip": "Çıkık = sabitle, oturtma.",
+  "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Kırık, çıkık ve burkulmalarda ilk yardım modülü",
+  "difficulty": "hard",
+  "tags": [
+   "çıkık",
+   "yapılmaması gerekenler"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_hata_01_q05",
+  "lesson_id": "tr_iy_hata_01",
+  "category": "Ilk Yardim",
+  "text": "Bayılan bir kişiye yapılan aşağıdaki uygulamalardan hangisi önerilmez?",
+  "options": [
+   "Düz zemine sırtüstü yatırmak",
+   "Kolonya koklatmak ve tokat atmak",
+   "Sıkan giysilerini gevşetmek",
+   "Bilincini ve solunumunu düzenli olarak izlemek"
+  ],
+  "correct_index": 1,
+  "explanation": "Koku ve tokat bayılmayı düzeltmez, zarar verebilir.",
+  "rule": "Bayılan kişi düz zemine sırtüstü uzatılır; koklatma, su dökme ve tokat atma yapılmaz.",
+  "option_notes": [
+   "Bu rehberin önerdiği doğru uygulamadır.",
+   "Doğru (önerilmez). Rehber koklatma, su dökme ve tokat atmayı önermez.",
+   "Bu doğru bir uygulamadır.",
+   "Bu doğru bir uygulamadır."
+  ],
+  "tip": "Bayılana kolonya değil düz zemin.",
+  "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Bilinç bozuklukları modülü",
+  "difficulty": "easy",
+  "tags": [
+   "bayılma",
+   "yapılmaması gerekenler"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_hata_01_q06",
+  "lesson_id": "tr_iy_hata_01",
+  "category": "Ilk Yardim",
+  "text": "Kopan bir el parmağı sağlık kuruluşuna götürülürken aşağıdakilerden hangisi yanlıştır?",
+  "options": [
+   "Parmağı doğrudan buz kalıbının üzerine koymak",
+   "Parmağı temiz gazlı beze sarmak",
+   "Sarılı parmağı su geçirmez poşete koymak",
+   "Poşeti su ve buz bulunan ikinci bir kaba yerleştirmek"
+  ],
+  "correct_index": 0,
+  "explanation": "Parça soğuk tutulmalı ama donmamalıdır.",
+  "rule": "Kopan parça temiz beze sarılıp poşete konur; poşet su ve buz bulunan ikinci kaba yerleştirilir, buzla doğrudan temas ettirilmez.",
+  "option_notes": [
+   "Doğru (yanlış uygulama). Buzla doğrudan temas dokuyu dondurur.",
+   "Temiz beze sarmak doğru ilk adımdır.",
+   "Poşet parçayı sudan korur; doğrudur.",
+   "Buzlu su parçayı dondurmadan soğutur; doğrudur."
+  ],
+  "tip": "Parça buza değil, buzlu suya.",
+  "source": "Sağlık Bakanlığı kanamalarda ilk yardım eğitim içeriği",
+  "difficulty": "medium",
+  "tags": [
+   "uzuv kopması",
+   "yapılmaması gerekenler"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_hata_01_q07",
+  "lesson_id": "tr_iy_hata_01",
+  "category": "Ilk Yardim",
+  "text": "Omurga yaralanması şüphesi olan, bilinci açık bir yaralı 'ayağa kalkabilirim' diyor. İlk yardımcının doğru tutumu hangisidir?",
+  "options": [
+   "Kalkmasına yardım edip birkaç adım yürütmek",
+   "Hareket etmemesini isteyip başını desteklemek",
+   "Oturtup boynuna masaj yapmak",
+   "Kendi isteğine bırakıp olay yerinden ayrılmak"
+  ],
+  "correct_index": 1,
+  "explanation": "Omurga yaralanmasında belirtiler hemen ortaya çıkmayabilir.",
+  "rule": "Boyun ve omurga yaralanmalarında yaralı bulunduğu pozisyonda hareketsiz tutulur; hareket etmesine izin verilmez.",
+  "option_notes": [
+   "Yürümek omurilik hasarına yol açabilir.",
+   "Doğru. Omurga şüphesinde yaralı hareket ettirilmez ve kalkmasına izin verilmez.",
+   "Masaj ve oturtma omurgayı tehlikeye atar.",
+   "Yaralıyı yalnız bırakmak doğru değildir."
+  ],
+  "tip": "Omurga şüphesi: 'kımıldama' de.",
+  "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Yaralanmalarda ilk yardım modülü",
+  "difficulty": "hard",
+  "tags": [
+   "omurga",
+   "yapılmaması gerekenler"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_hata_01_q08",
+  "lesson_id": "tr_iy_hata_01",
+  "category": "Ilk Yardim",
+  "text": "Donma yaşayan bir kişiye aşağıdaki uygulamalardan hangisi yapılmaz?",
+  "options": [
+   "Islak giysilerini çıkarıp kuru giysilerle değiştirmek",
+   "Kişiyi sıcak, kapalı bir ortama almak",
+   "Donmuş bölgeyi sobaya tutarak hızla ısıtmak",
+   "Bilinci açıksa sıcak içecek vermek"
+  ],
+  "correct_index": 2,
+  "explanation": "Donmuş doku ısıyı hissetmez ve kolayca yanar.",
+  "rule": "Donmada bölge ovulmaz ve ateş veya ısıtıcıyla doğrudan ısıtılmaz.",
+  "option_notes": [
+   "Bu doğru bir uygulamadır.",
+   "Bu doğru bir uygulamadır.",
+   "Doğru (yapılmaz). Ateş veya ısıtıcıyla doğrudan ısı uygulanmaz.",
+   "Bu doğru bir uygulamadır."
+  ],
+  "tip": "Donmuş eli sobaya tutma.",
+  "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Yanık, soğuk ve sıcak acillerinde ilk yardım modülü",
+  "difficulty": "medium",
+  "tags": [
+   "donma",
+   "yapılmaması gerekenler"
+  ],
+  "visual_key": null
  }
 ]
