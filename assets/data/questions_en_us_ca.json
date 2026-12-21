@@ -7265,5 +7265,1032 @@
   ],
   "visual_key": null,
   "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_01_q01",
+  "lesson_id": "ca_ds_01",
+  "category": "Driver Safety",
+  "text": "A 14-year-old passenger in your car is not wearing a seat belt. Who can be ticketed?",
+  "options": [
+   "Only the passenger",
+   "No one, if the trip is short",
+   "You, the driver"
+  ],
+  "correct_index": 2,
+  "explanation": "Drivers are responsible for belting passengers under 16.",
+  "rule": "You can be ticketed if any passenger under 16 is not wearing a seat belt or proper restraint.",
+  "option_notes": [
+   "Wrong: for passengers under 16 the driver is responsible.",
+   "Wrong: the law has no short-trip exception.",
+   "Correct: the driver can be ticketed."
+  ],
+  "tip": "Under 16 unbuckled = driver's ticket.",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Seat Belts; CVC §27315, §27360",
+  "difficulty": "easy",
+  "tags": [
+   "seat belts",
+   "child safety",
+   "airbags"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_01_q02",
+  "lesson_id": "ca_ds_01",
+  "category": "Driver Safety",
+  "text": "How should the shoulder harness of a seat belt be worn?",
+  "options": [
+   "Behind your back if it rubs against your neck and is uncomfortable",
+   "Under your arm",
+   "Across your shoulder and chest with little or no slack"
+  ],
+  "correct_index": 2,
+  "explanation": "A shoulder belt must cross the shoulder and chest to protect you.",
+  "rule": "Wear the shoulder harness across the shoulder and chest with little or no slack, and the lap belt low across the hips.",
+  "option_notes": [
+   "Wrong: behind the back gives no upper-body protection.",
+   "Wrong: under the arm can cause serious internal injuries.",
+   "Correct: across shoulder and chest."
+  ],
+  "tip": "Shoulder belt: shoulder and chest.",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Seat Belts",
+  "difficulty": "easy",
+  "tags": [
+   "seat belts",
+   "child safety",
+   "airbags"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_01_q03",
+  "lesson_id": "ca_ds_01",
+  "category": "Driver Safety",
+  "text": "A 1-year-old child weighs 22 pounds and is 30 inches tall. How must the child ride?",
+  "options": [
+   "In a rear-facing child restraint",
+   "In a forward-facing seat in the front",
+   "On a booster seat with a lap belt"
+  ],
+  "correct_index": 0,
+  "explanation": "Children under 2 who are under 40 pounds and under 40 inches must ride rear-facing.",
+  "rule": "Children under 2 must ride in a rear-facing child restraint unless they weigh 40 pounds or more or are 40 inches or taller.",
+  "option_notes": [
+   "Correct: this child must ride rear-facing.",
+   "Wrong: forward-facing in front is not allowed for this child.",
+   "Wrong: booster seats are for older, larger children."
+  ],
+  "tip": "Under 2 = rear-facing.",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Child Restraint Systems; CVC §27360",
+  "difficulty": "medium",
+  "tags": [
+   "seat belts",
+   "child safety",
+   "airbags"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_01_q04",
+  "lesson_id": "ca_ds_01",
+  "category": "Driver Safety",
+  "text": "Until what age or height must a child ride in a child restraint in the rear seat, in most cases?",
+  "options": [
+   "Under 8 years or under 4 feet 9 inches",
+   "Under 6 years or under 4 feet",
+   "Under 10 years old or under 5 feet tall"
+  ],
+  "correct_index": 0,
+  "explanation": "The child restraint rule covers children under 8 or under 4 feet 9 inches.",
+  "rule": "Children under 8, or shorter than 4 feet 9 inches, must be secured in a child restraint in the rear seat, with limited exceptions.",
+  "option_notes": [
+   "Correct: under 8 or under 4'9\".",
+   "Wrong: 6 years and 4 feet are too young and too short.",
+   "Wrong: 10 years and 5 feet go beyond the law."
+  ],
+  "tip": "8 years or 4'9\".",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Child Restraint Systems; CVC §27360",
+  "difficulty": "medium",
+  "tags": [
+   "seat belts",
+   "child safety",
+   "airbags"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_01_q05",
+  "lesson_id": "ca_ds_01",
+  "category": "Driver Safety",
+  "text": "A 7-year-old is 4 feet 10 inches tall. What restraint may the child use?",
+  "options": [
+   "A rear-facing seat",
+   "Nothing, if sitting in the back",
+   "A properly fitted seat belt"
+  ],
+  "correct_index": 2,
+  "explanation": "A child at least 4 feet 9 inches tall may use a properly fitted seat belt.",
+  "rule": "Children 8 or older, or at least 4 feet 9 inches tall, may use a properly secured seat belt that meets federal standards.",
+  "option_notes": [
+   "Wrong: rear-facing seats are for children under 2.",
+   "Wrong: every passenger must be restrained.",
+   "Correct: the height threshold is met."
+  ],
+  "tip": "Age OR height: reach either and a seat belt may fit.",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Child Restraint Systems; CVC §27360.5",
+  "difficulty": "hard",
+  "tags": [
+   "seat belts",
+   "child safety",
+   "airbags"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_01_q06",
+  "lesson_id": "ca_ds_01",
+  "category": "Driver Safety",
+  "text": "How far should you sit from the steering wheel airbag?",
+  "options": [
+   "At least 5 inches",
+   "At least 20 inches",
+   "At least 10 inches"
+  ],
+  "correct_index": 2,
+  "explanation": "Sitting at least 10 inches away reduces airbag injury risk.",
+  "rule": "Sit at least 10 inches from the airbag cover, measured from the center of the steering wheel to your breastbone.",
+  "option_notes": [
+   "Wrong: 5 inches is too close to a deploying airbag.",
+   "Wrong: 20 inches is more than required and may be too far to reach the controls.",
+   "Correct: at least 10 inches."
+  ],
+  "tip": "10 inches from the wheel to your breastbone.",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Air Bags",
+  "difficulty": "medium",
+  "tags": [
+   "seat belts",
+   "child safety",
+   "airbags"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_01_q07",
+  "lesson_id": "ca_ds_01",
+  "category": "Driver Safety",
+  "text": "Where may a rear-facing child seat never be placed?",
+  "options": [
+   "In front of an active passenger airbag",
+   "Behind the driver",
+   "In the center of the rear seat, between two other passengers"
+  ],
+  "correct_index": 0,
+  "explanation": "A deploying airbag can strike the back of a rear-facing seat.",
+  "rule": "A rear-facing child restraint must not be used in the front seat of a vehicle with an active passenger airbag.",
+  "option_notes": [
+   "Correct: never in front of an active airbag.",
+   "Wrong: behind the driver is a rear seating position.",
+   "Wrong: the center rear seat is often the safest position."
+  ],
+  "tip": "Rear-facing + front airbag = never.",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Child Restraint Systems; CVC §27360",
+  "difficulty": "hard",
+  "tags": [
+   "seat belts",
+   "child safety",
+   "airbags"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_01_q08",
+  "lesson_id": "ca_ds_01",
+  "category": "Driver Safety",
+  "text": "How should the lap part of a seat belt be worn?",
+  "options": [
+   "Loose across the stomach so it does not restrict breathing",
+   "Snug and low across the hips",
+   "High across the ribs"
+  ],
+  "correct_index": 1,
+  "explanation": "The lap belt should sit on the strong hip bones.",
+  "rule": "Wear the lap belt snug and low across your hips.",
+  "option_notes": [
+   "Wrong: a loose belt across the stomach can cause internal injuries.",
+   "Correct: snug and low on the hips.",
+   "Wrong: a belt across the ribs can injure organs in a crash."
+  ],
+  "tip": "Lap belt on the hip bones.",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Seat Belts",
+  "difficulty": "medium",
+  "tags": [
+   "seat belts",
+   "child safety",
+   "airbags"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_01_q09",
+  "lesson_id": "ca_ds_01",
+  "category": "Driver Safety",
+  "text": "How should a pregnant driver wear the lap belt?",
+  "options": [
+   "Across the middle of the belly",
+   "Not at all; she should wear only the shoulder belt across her chest",
+   "As low as possible under the abdomen"
+  ],
+  "correct_index": 2,
+  "explanation": "The lap belt goes low, under the abdomen.",
+  "rule": "A pregnant driver should wear the lap belt as low as possible under the abdomen, with the shoulder strap between the breasts and to the side of the belly.",
+  "option_notes": [
+   "Wrong: a belt across the belly can harm the fetus in a crash.",
+   "Wrong: both parts of the belt must be worn.",
+   "Correct: low, under the abdomen."
+  ],
+  "tip": "Pregnant: lap belt under the bump.",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Seat Belts",
+  "difficulty": "hard",
+  "tags": [
+   "seat belts",
+   "child safety",
+   "airbags"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_02_q01",
+  "lesson_id": "ca_ds_02",
+  "category": "Driver Safety",
+  "text": "Under California law, may an adult driver hold a phone to make a call while driving?",
+  "options": [
+   "No, handheld use is illegal",
+   "Yes, if the call is short",
+   "Yes, while stopped at a red light or in stop-and-go traffic"
+  ],
+  "correct_index": 0,
+  "explanation": "Holding and operating a phone while driving is illegal.",
+  "rule": "Drivers may not hold and operate a handheld wireless phone; use hands-free, voice-operated features instead.",
+  "option_notes": [
+   "Correct: handheld use is illegal.",
+   "Wrong: there is no short-call exception.",
+   "Wrong: stopped at a light you are still driving."
+  ],
+  "tip": "Phone in hand = ticket.",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Cell Phones; CVC §23123.5",
+  "difficulty": "easy",
+  "tags": [
+   "cell phones",
+   "distracted driving"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_02_q02",
+  "lesson_id": "ca_ds_02",
+  "category": "Driver Safety",
+  "text": "Your phone is mounted on the dashboard and does not block your view. How may you operate it while driving?",
+  "options": [
+   "By typing a text message",
+   "With a single swipe or tap",
+   "By holding it to unlock it"
+  ],
+  "correct_index": 1,
+  "explanation": "A mounted device may be activated with a single swipe or tap.",
+  "rule": "A mounted device may be operated only with a single swipe or tap of the driver's finger.",
+  "option_notes": [
+   "Wrong: typing a text takes many touches.",
+   "Correct: one swipe or tap.",
+   "Wrong: you may not hold the device."
+  ],
+  "tip": "Mounted: one touch.",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Cell Phones; CVC §23123.5",
+  "difficulty": "medium",
+  "tags": [
+   "cell phones",
+   "distracted driving"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_02_q03",
+  "lesson_id": "ca_ds_02",
+  "category": "Driver Safety",
+  "text": "A 17-year-old driver wants to use a hands-free device to take a call. Is it allowed?",
+  "options": [
+   "Yes, hands-free is legal for everyone",
+   "Yes, if a parent or guardian is the one calling and it is hands-free",
+   "No, minors may not use a phone while driving except in an emergency"
+  ],
+  "correct_index": 2,
+  "explanation": "Drivers under 18 may not use wireless devices even hands-free.",
+  "rule": "Minors may not use a cell phone, even hands-free, to make calls or text while driving, except to call for emergency help.",
+  "option_notes": [
+   "Wrong: the hands-free allowance does not apply to minors.",
+   "Wrong: calls from parents are not an exception.",
+   "Correct: minors may not use phones while driving."
+  ],
+  "tip": "Under 18: no phone, period.",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Cell Phones; CVC §23124",
+  "difficulty": "medium",
+  "tags": [
+   "cell phones",
+   "distracted driving"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_02_q04",
+  "lesson_id": "ca_ds_02",
+  "category": "Driver Safety",
+  "text": "What is the base fine for a first offense of using a handheld phone while driving?",
+  "options": [
+   "$20",
+   "$50",
+   "$100"
+  ],
+  "correct_index": 0,
+  "explanation": "The base fine is $20 for a first offense and $50 for later ones, before added court costs.",
+  "rule": "A handheld phone violation has a base fine of $20 for the first offense and $50 for each subsequent offense.",
+  "option_notes": [
+   "Correct: the first-offense base fine is $20.",
+   "Wrong: $50 is the base fine for later offenses.",
+   "Wrong: $100 is not the base fine, though total costs can be higher with assessments."
+  ],
+  "tip": "Base fines: $20 then $50.",
+  "source": "CVC §23123.5(d)",
+  "difficulty": "hard",
+  "tags": [
+   "cell phones",
+   "distracted driving"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_02_q05",
+  "lesson_id": "ca_ds_02",
+  "category": "Driver Safety",
+  "text": "Is it legal to drive wearing earbuds in both ears?",
+  "options": [
+   "Yes, if the volume is low",
+   "No",
+   "Yes, on freeways"
+  ],
+  "correct_index": 1,
+  "explanation": "Headsets or earplugs covering both ears are illegal while driving.",
+  "rule": "It is illegal to wear a headset or earplugs in both ears while driving.",
+  "option_notes": [
+   "Wrong: volume does not matter; covering both ears is the problem.",
+   "Correct: it is illegal under California law.",
+   "Wrong: the rule applies on all roads."
+  ],
+  "tip": "Both ears covered = illegal.",
+  "source": "California Driver Handbook, Section 5: An Introduction to Driving – Headsets; CVC §27400",
+  "difficulty": "easy",
+  "tags": [
+   "cell phones",
+   "distracted driving"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_02_q06",
+  "lesson_id": "ca_ds_02",
+  "category": "Driver Safety",
+  "text": "You want to run into a store for a few minutes. May you leave your 5-year-old alone in the car?",
+  "options": [
+   "No, not without supervision by someone at least 12 years old",
+   "Yes, if the windows are cracked",
+   "Yes, if the engine is left running with the air conditioning on"
+  ],
+  "correct_index": 0,
+  "explanation": "Children 6 or younger may not be left alone in a vehicle.",
+  "rule": "It is illegal to leave a child 6 years old or younger unattended in a vehicle without supervision by someone at least 12 years old.",
+  "option_notes": [
+   "Correct: the child needs a supervisor 12 or older.",
+   "Wrong: cracked windows do not make it legal or safe.",
+   "Wrong: a running engine creates more dangers, not an exception."
+  ],
+  "tip": "6 and under: never alone; supervisor 12+.",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Unattended Children; CVC §15620",
+  "difficulty": "medium",
+  "tags": [
+   "cell phones",
+   "distracted driving"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_02_q07",
+  "lesson_id": "ca_ds_02",
+  "category": "Driver Safety",
+  "text": "Does leaving a car window slightly open keep a pet or child safe in a parked car on a hot day?",
+  "options": [
+   "No, the temperature can still rise to dangerous levels",
+   "Yes, if it is open at least two inches on each side of the car",
+   "Yes, for up to 30 minutes"
+  ],
+  "correct_index": 0,
+  "explanation": "A cracked window does not prevent dangerous heat buildup.",
+  "rule": "Leaving children or animals in a hot vehicle is dangerous and illegal; a slightly open window does not stop the temperature from rising.",
+  "option_notes": [
+   "Correct: heat still builds up.",
+   "Wrong: no window gap makes it safe.",
+   "Wrong: dangerous temperatures can develop within minutes."
+  ],
+  "tip": "Cracked window ≠ cool car.",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Unattended Children and Pets",
+  "difficulty": "hard",
+  "tags": [
+   "cell phones",
+   "distracted driving"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_02_q08",
+  "lesson_id": "ca_ds_02",
+  "category": "Driver Safety",
+  "text": "Is it legal to smoke in a vehicle when a minor is a passenger?",
+  "options": [
+   "Yes, with the windows open",
+   "No",
+   "Yes, if the minor is over 12"
+  ],
+  "correct_index": 1,
+  "explanation": "Smoking with a minor in the vehicle is illegal.",
+  "rule": "It is illegal to smoke in a vehicle when a minor is present, and you can be fined.",
+  "option_notes": [
+   "Wrong: open windows do not create an exception.",
+   "Correct: it is illegal under California law.",
+   "Wrong: the rule covers all minors."
+  ],
+  "tip": "Minor in the car: no smoking.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Smoking",
+  "difficulty": "easy",
+  "tags": [
+   "cell phones",
+   "distracted driving"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_02_q09",
+  "lesson_id": "ca_ds_02",
+  "category": "Driver Safety",
+  "text": "Which video display may legally be visible to the driver while driving?",
+  "options": [
+   "A movie on a tablet mounted on the dashboard",
+   "A video call",
+   "A navigation map"
+  ],
+  "correct_index": 2,
+  "explanation": "Driver-visible screens are limited to vehicle information, navigation and similar functions.",
+  "rule": "A video screen visible to the driver may show only vehicle information, navigation, or media and radio controls – not movies or video entertainment.",
+  "option_notes": [
+   "Wrong: watching video while driving is illegal.",
+   "Wrong: video calls are a visual distraction and not allowed.",
+   "Correct: navigation displays are allowed."
+  ],
+  "tip": "Map yes, movie no.",
+  "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Video Screens; CVC §27602",
+  "difficulty": "medium",
+  "tags": [
+   "cell phones",
+   "distracted driving"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_02_q10",
+  "lesson_id": "ca_ds_02",
+  "category": "Driver Safety",
+  "text": "Which of these is a visual distraction that takes your eyes off the road?",
+  "options": [
+   "Looking at a navigation screen while moving",
+   "Listening to the radio at a low volume",
+   "Checking your mirrors every few seconds while driving"
+  ],
+  "correct_index": 0,
+  "explanation": "Looking at a screen while moving takes your eyes off the road.",
+  "rule": "Distractions include looking at a phone or navigation system, attending to children or pets, changing music, and grooming.",
+  "option_notes": [
+   "Correct: looking at a screen is a visual distraction.",
+   "Wrong: low-volume radio is not the visual distraction described.",
+   "Wrong: checking mirrors is part of safe scanning."
+  ],
+  "tip": "Eyes on the road, not the screen.",
+  "source": "California Driver Handbook, Section 8: Safe Driving (Continued) – Distractions",
+  "difficulty": "medium",
+  "tags": [
+   "cell phones",
+   "distracted driving"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_03_q01",
+  "lesson_id": "ca_ds_03",
+  "category": "Driver Safety",
+  "text": "What is the minimum age to apply for an instruction permit in California?",
+  "options": [
+   "15",
+   "15½",
+   "16"
+  ],
+  "correct_index": 1,
+  "explanation": "Minors may apply for a permit at 15½.",
+  "rule": "A minor must be at least 15½ years old to apply for an instruction permit.",
+  "option_notes": [
+   "Wrong: 15 is too young to apply for a permit.",
+   "Correct: the minimum age is 15½ years old.",
+   "Wrong: 16 is the minimum age for a license."
+  ],
+  "tip": "Permit 15½, license 16.",
+  "source": "California Driver Handbook, Section 2: Getting an Instruction Permit and Driver's License – Minors; CVC §12509",
+  "difficulty": "easy",
+  "tags": [
+   "permit",
+   "provisional license",
+   "minors"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_03_q02",
+  "lesson_id": "ca_ds_03",
+  "category": "Driver Safety",
+  "text": "How long must a minor hold an instruction permit before taking the drive test?",
+  "options": [
+   "3 months",
+   "6 months",
+   "12 months"
+  ],
+  "correct_index": 1,
+  "explanation": "Minors must hold the permit for at least six months.",
+  "rule": "A minor must have an instruction permit for at least 6 months before scheduling the behind-the-wheel test.",
+  "option_notes": [
+   "Wrong: 3 months is too short.",
+   "Correct: the permit must be held 6 months.",
+   "Wrong: 12 months is the length of the provisional restrictions."
+  ],
+  "tip": "Permit for 6 months.",
+  "source": "California Driver Handbook, Section 2: Getting an Instruction Permit and Driver's License – Minors; CVC §12814.6",
+  "difficulty": "medium",
+  "tags": [
+   "permit",
+   "provisional license",
+   "minors"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_03_q03",
+  "lesson_id": "ca_ds_03",
+  "category": "Driver Safety",
+  "text": "How many hours of supervised practice must a minor complete before getting a license?",
+  "options": [
+   "30 hours, including 5 at night",
+   "50 hours, including 10 at night",
+   "100 hours, including 20 at night"
+  ],
+  "correct_index": 1,
+  "explanation": "Minors need 50 hours of practice, 10 of them at night.",
+  "rule": "Minors must practice at least 50 hours, including 10 hours at night, with a California-licensed driver at least 25 years old.",
+  "option_notes": [
+   "Wrong: 30 hours is less than required.",
+   "Correct: 50 hours with 10 at night.",
+   "Wrong: 100 hours exceeds the requirement."
+  ],
+  "tip": "50 and 10.",
+  "source": "California Driver Handbook, Section 2: Getting an Instruction Permit and Driver's License – Minors; CVC §12814.6",
+  "difficulty": "medium",
+  "tags": [
+   "permit",
+   "provisional license",
+   "minors"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_03_q04",
+  "lesson_id": "ca_ds_03",
+  "category": "Driver Safety",
+  "text": "How old must the licensed driver supervising a minor with a permit be?",
+  "options": [
+   "At least 18",
+   "At least 25",
+   "At least 21"
+  ],
+  "correct_index": 1,
+  "explanation": "Supervisors of minors must be at least 25.",
+  "rule": "A minor with a permit must practice with a California-licensed driver who is at least 25 years old; adults with a permit may practice with a licensed driver at least 18.",
+  "option_notes": [
+   "Wrong: 18 is the supervisor age for adult permit holders.",
+   "Correct: the supervisor must be at least 25.",
+   "Wrong: 21 is not the stated age."
+  ],
+  "tip": "Minor's supervisor: 25+.",
+  "source": "California Driver Handbook, Section 2: Getting an Instruction Permit and Driver's License – Minors; CVC §12509",
+  "difficulty": "easy",
+  "tags": [
+   "permit",
+   "provisional license",
+   "minors"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_03_q05",
+  "lesson_id": "ca_ds_03",
+  "category": "Driver Safety",
+  "text": "During the first year with a provisional license, during which hours may a minor not drive without a qualified adult?",
+  "options": [
+   "10 p.m. to 6 a.m.",
+   "Midnight to 5 a.m.",
+   "11 p.m. to 5 a.m."
+  ],
+  "correct_index": 2,
+  "explanation": "Provisional drivers may not drive from 11 p.m. to 5 a.m. in the first 12 months.",
+  "rule": "During the first 12 months, a provisional driver may not drive between 11 p.m. and 5 a.m. unless accompanied as allowed or covered by an exception.",
+  "option_notes": [
+   "Wrong: 10 p.m. to 6 a.m. is not the California window.",
+   "Wrong: the restriction starts at 11 p.m., not midnight.",
+   "Correct: 11 p.m. to 5 a.m."
+  ],
+  "tip": "Eleven to five.",
+  "source": "California Driver Handbook, Section 2: Getting an Instruction Permit and Driver's License – Provisional License Restrictions; CVC §12814.6",
+  "difficulty": "easy",
+  "tags": [
+   "permit",
+   "provisional license",
+   "minors"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_03_q06",
+  "lesson_id": "ca_ds_03",
+  "category": "Driver Safety",
+  "text": "A 16-year-old has had a provisional license for four months. May they drive friends who are 17 and 18 to the mall alone?",
+  "options": [
+   "No, not without a parent, guardian or licensed driver 25 or older",
+   "Yes, because both friends are older than the driver",
+   "Yes, during daytime only"
+  ],
+  "correct_index": 0,
+  "explanation": "Provisional drivers may not carry passengers under 20 in the first year without a qualified adult.",
+  "rule": "During the first 12 months, provisional drivers may not transport passengers under 20 unless accompanied by a parent or guardian, a licensed driver 25 or older, or a licensed driving instructor.",
+  "option_notes": [
+   "Correct: a qualified adult must be present.",
+   "Wrong: the age limit for passengers is 20.",
+   "Wrong: the passenger restriction applies at all hours."
+  ],
+  "tip": "Passengers under 20 need an adult 25+ in the car.",
+  "source": "California Driver Handbook, Section 2: Getting an Instruction Permit and Driver's License – Provisional License Restrictions; CVC §12814.6",
+  "difficulty": "medium",
+  "tags": [
+   "permit",
+   "provisional license",
+   "minors"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_03_q07",
+  "lesson_id": "ca_ds_03",
+  "category": "Driver Safety",
+  "text": "A provisional driver must drive home from a job that ends at midnight. What is needed to drive legally during restricted hours?",
+  "options": [
+   "Nothing; work is automatically excused",
+   "A signed note from the employer",
+   "A note from a friend over 21"
+  ],
+  "correct_index": 1,
+  "explanation": "Employment exceptions require a signed note from the employer.",
+  "rule": "Exceptions to provisional restrictions for work, school, medical need or family transport require a signed note from the employer, school official, physician or parent, as applicable.",
+  "option_notes": [
+   "Wrong: the exception must be documented.",
+   "Correct: a signed note from the employer.",
+   "Wrong: friends cannot authorize exceptions."
+  ],
+  "tip": "Exceptions need paperwork.",
+  "source": "California Driver Handbook, Section 2: Getting an Instruction Permit and Driver's License – Provisional License Restrictions; CVC §12814.6",
+  "difficulty": "hard",
+  "tags": [
+   "permit",
+   "provisional license",
+   "minors"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_03_q08",
+  "lesson_id": "ca_ds_03",
+  "category": "Driver Safety",
+  "text": "How many times may you take the knowledge test on one application before you must reapply?",
+  "options": [
+   "Two",
+   "Five",
+   "Three"
+  ],
+  "correct_index": 2,
+  "explanation": "You get three attempts per application.",
+  "rule": "You are allowed three attempts to pass the knowledge test before you must reapply.",
+  "option_notes": [
+   "Wrong: two is fewer than allowed.",
+   "Wrong: five is more than allowed.",
+   "Correct: you get three attempts per application."
+  ],
+  "tip": "Three tries per application.",
+  "source": "California Driver Handbook, Section 3: The Testing Process – Knowledge Test",
+  "difficulty": "medium",
+  "tags": [
+   "permit",
+   "provisional license",
+   "minors"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_03_q09",
+  "lesson_id": "ca_ds_03",
+  "category": "Driver Safety",
+  "text": "A 16-year-old fails the knowledge test on Monday. When is the earliest they may retake it?",
+  "options": [
+   "Seven days later, not counting the day of the failure",
+   "The next day, if a testing slot is open",
+   "30 days later"
+  ],
+  "correct_index": 0,
+  "explanation": "Minors must wait seven days after a failed knowledge test.",
+  "rule": "Minors must wait seven days to retake a failed knowledge test, not including the day of the failure.",
+  "option_notes": [
+   "Correct: a seven-day wait.",
+   "Wrong: minors cannot retest the next day.",
+   "Wrong: 30 days is longer than required."
+  ],
+  "tip": "Minor fails? Wait a week.",
+  "source": "California Driver Handbook, Section 3: The Testing Process – Knowledge Test",
+  "difficulty": "hard",
+  "tags": [
+   "permit",
+   "provisional license",
+   "minors"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_03_q10",
+  "lesson_id": "ca_ds_03",
+  "category": "Driver Safety",
+  "text": "May a provisional driver under 18 drive for pay, such as making paid deliveries?",
+  "options": [
+   "Yes, if the employer signs a note explaining that driving is part of the job",
+   "No, driving for pay is not allowed",
+   "Yes, after 6 months of licensure"
+  ],
+  "correct_index": 1,
+  "explanation": "Minors with a provisional license may not drive for pay.",
+  "rule": "A provisional driver may not drive for pay or operate vehicles that require a commercial license.",
+  "option_notes": [
+   "Wrong: the employer note covers driving to and from work, not driving as the job.",
+   "Correct: no driving for pay.",
+   "Wrong: time with the license does not remove this restriction for minors."
+  ],
+  "tip": "Provisional: no paid driving.",
+  "source": "California Driver Handbook, Section 2: Getting an Instruction Permit and Driver's License – Provisional License Restrictions",
+  "difficulty": "medium",
+  "tags": [
+   "permit",
+   "provisional license",
+   "minors"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_04_q01",
+  "lesson_id": "ca_ds_04",
+  "category": "Driver Safety",
+  "text": "On what basis can DMV require a driver to be reexamined?",
+  "options": [
+   "Reaching age 70 or older",
+   "Owning an older vehicle",
+   "A physical or mental condition or a poor driving record"
+  ],
+  "correct_index": 2,
+  "explanation": "DMV reexaminations are based on condition or driving record, not age.",
+  "rule": "DMV may reexamine a driver because of a physical or mental condition or a poor driving record, not because of age.",
+  "option_notes": [
+   "Wrong: age alone is not a basis for reexamination.",
+   "Wrong: vehicle age has nothing to do with driver reexamination.",
+   "Correct: condition or record."
+  ],
+  "tip": "Ability, not age.",
+  "source": "California Driver Handbook, Section 12: Driver Safety – Reexamination",
+  "difficulty": "easy",
+  "tags": [
+   "driver fitness",
+   "reexamination"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_04_q02",
+  "lesson_id": "ca_ds_04",
+  "category": "Driver Safety",
+  "text": "A police officer gives you a Notice of Priority Reexamination. How soon must you contact DMV?",
+  "options": [
+   "Within 5 working days",
+   "Within 30 days",
+   "Within 10 days"
+  ],
+  "correct_index": 0,
+  "explanation": "You must contact DMV within five working days or the privilege is automatically suspended.",
+  "rule": "If you receive a Notice of Priority Reexamination, contact DMV within five working days, or your driving privilege will be automatically suspended.",
+  "option_notes": [
+   "Correct: five working days.",
+   "Wrong: 30 days is too late.",
+   "Wrong: 10 days is the SR 1 and DUI hearing deadline, not this one."
+  ],
+  "tip": "Priority reexam: 5 working days.",
+  "source": "California Driver Handbook, Section 12: Driver Safety – Priority Reexamination; CVC §21061",
+  "difficulty": "hard",
+  "tags": [
+   "driver fitness",
+   "reexamination"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_04_q03",
+  "lesson_id": "ca_ds_04",
+  "category": "Driver Safety",
+  "text": "Which professionals are required to report patients with conditions such as lapses of consciousness to DMV?",
+  "options": [
+   "Pharmacists",
+   "Physicians",
+   "Driving instructors"
+  ],
+  "correct_index": 1,
+  "explanation": "Physicians must report patients 14 or older with such conditions.",
+  "rule": "Physicians must report patients aged 14 or older who have conditions, such as lapse of consciousness, that may affect safe driving.",
+  "option_notes": [
+   "Wrong: pharmacists do not have this reporting duty.",
+   "Correct: physicians must report.",
+   "Wrong: instructors are not required to file these reports."
+  ],
+  "tip": "Doctors report lapses of consciousness.",
+  "source": "California Driver Handbook, Section 5: An Introduction to Driving – Medical Conditions; Health and Safety Code §103900",
+  "difficulty": "medium",
+  "tags": [
+   "driver fitness",
+   "reexamination"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_04_q04",
+  "lesson_id": "ca_ds_04",
+  "category": "Driver Safety",
+  "text": "Which is a common restriction DMV may place on a driver's license?",
+  "options": [
+   "Must drive only red vehicles",
+   "Must carry a passenger at all times",
+   "Must wear corrective lenses"
+  ],
+  "correct_index": 2,
+  "explanation": "Corrective lenses are one of the most common license restrictions.",
+  "rule": "License restrictions may include corrective lenses, no night or freeway driving, special mechanical devices, or extra mirrors.",
+  "option_notes": [
+   "Wrong: vehicle color is never a restriction.",
+   "Wrong: passenger requirements are not a standard restriction.",
+   "Correct: corrective lenses."
+  ],
+  "tip": "Glasses are the classic restriction.",
+  "source": "California Driver Handbook, Section 12: Driver Safety – License Restrictions",
+  "difficulty": "easy",
+  "tags": [
+   "driver fitness",
+   "reexamination"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_04_q05",
+  "lesson_id": "ca_ds_04",
+  "category": "Driver Safety",
+  "text": "Who may refer a driver to DMV for reexamination?",
+  "options": [
+   "A physician, law enforcement officer or family member",
+   "Only a court",
+   "Only the driver's insurance company, after a claim is filed"
+  ],
+  "correct_index": 0,
+  "explanation": "Referrals may come from doctors, police or family.",
+  "rule": "A physician, law enforcement officer or family member can request a reexamination using form DS 699.",
+  "option_notes": [
+   "Correct: doctors, police or family.",
+   "Wrong: courts are not the only source.",
+   "Wrong: insurers are not the listed referral source."
+  ],
+  "tip": "DS 699 = reexamination request.",
+  "source": "California Driver Handbook, Section 12: Driver Safety – Reexamination",
+  "difficulty": "medium",
+  "tags": [
+   "driver fitness",
+   "reexamination"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_04_q06",
+  "lesson_id": "ca_ds_04",
+  "category": "Driver Safety",
+  "text": "Which of these might DMV do after reexamining a driver?",
+  "options": [
+   "Automatically cancel the driver's vehicle registration",
+   "Issue a limited-term license",
+   "Require the driver to buy a new car"
+  ],
+  "correct_index": 1,
+  "explanation": "A limited-term license is one possible outcome.",
+  "rule": "DMV may take no action, request medical information, require tests, issue a limited-term license, add restrictions, or suspend or revoke the privilege.",
+  "option_notes": [
+   "Wrong: registration is separate from the driver's license.",
+   "Correct: a limited-term license is possible.",
+   "Wrong: DMV does not require vehicle purchases."
+  ],
+  "tip": "Outcomes range from no action to suspension.",
+  "source": "California Driver Handbook, Section 12: Driver Safety – Reexamination",
+  "difficulty": "hard",
+  "tags": [
+   "driver fitness",
+   "reexamination"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
+ },
+ {
+  "id": "ca_ds_04_q07",
+  "lesson_id": "ca_ds_04",
+  "category": "Driver Safety",
+  "text": "Does California place driving restrictions on drivers based only on age?",
+  "options": [
+   "Yes, starting automatically at age 70",
+   "Yes, at age 80",
+   "No, restrictions are based on ability, not age"
+  ],
+  "correct_index": 2,
+  "explanation": "There are no age-based license restrictions.",
+  "rule": "There are no age-based restrictions on a California driver's license; restrictions depend on a driver's abilities.",
+  "option_notes": [
+   "Wrong: there is no age-70 restriction.",
+   "Wrong: there is no age-80 restriction either.",
+   "Correct: ability, not age."
+  ],
+  "tip": "No age-based restrictions.",
+  "source": "California Driver Handbook, Section 12: Driver Safety – License Restrictions",
+  "difficulty": "medium",
+  "tags": [
+   "driver fitness",
+   "reexamination"
+  ],
+  "visual_key": null,
+  "penalty_points": 2
  }
 ]

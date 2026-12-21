@@ -1582,5 +1582,216 @@
    "California Driver Handbook, Section 7: Laws and Rules of the Road – Points, Evading Police",
    "CVC §12810.5, §14601"
   ]
+ },
+ {
+  "id": "ca_ds_01",
+  "category": "Driver Safety",
+  "module": "Occupant Protection",
+  "order": 31,
+  "title": "Seat belts, child seats and airbags",
+  "minutes": 9,
+  "summary": "Seat belt law, how to wear a belt correctly, California's child passenger restraint rules, and safe distance from airbags.",
+  "sections": [
+   {
+    "heading": "Seat belts",
+    "body": "The driver and every passenger must wear a seat belt, and the driver can be ticketed if a passenger under 16 is not properly buckled. Wear the lap belt snug and low across the hips, and the shoulder harness across the shoulder and chest with little or no slack – never under the arm or behind the back. A pregnant driver should wear the lap belt as low as possible under the abdomen with the shoulder strap between the breasts and to the side of the belly.",
+    "bullets": [
+     "Everyone buckles up.",
+     "Driver is responsible for passengers under 16.",
+     "Lap belt low on the hips; shoulder belt across the chest."
+    ]
+   },
+   {
+    "heading": "Child passenger restraints",
+    "body": "Children under 2 years old must ride in a rear-facing child restraint unless they weigh 40 pounds or more or are 40 inches (3 feet 4 inches) or taller; a rear-facing seat may not be placed in front of an active airbag. Children under 8, or shorter than 4 feet 9 inches, must be secured in a child restraint in the rear seat, with limited exceptions such as a vehicle with no rear seat. Children 8 or older, or at least 4 feet 9 inches tall, may use a properly fitted seat belt.",
+    "bullets": [
+     "Under 2: rear-facing.",
+     "Under 8 or under 4'9\": child restraint in the back seat.",
+     "8+ or 4'9\"+: properly fitted seat belt."
+    ]
+   },
+   {
+    "heading": "Airbags",
+    "body": "Airbags deploy with great force. Sit at least 10 inches from the airbag cover, measured from the center of the steering wheel to your breastbone, and passengers should also sit at least 10 inches from the passenger airbag. Children sitting next to a side airbag may be at risk of serious or fatal injury.",
+    "bullets": [
+     "At least 10 inches from the airbag.",
+     "Never put a rear-facing seat in front of an active airbag."
+    ]
+   }
+  ],
+  "key_points": [
+   "Everyone must wear a seat belt; driver is responsible for passengers under 16.",
+   "Under 2 years: rear-facing seat (with weight/height exceptions).",
+   "Under 8 or under 4'9\": child restraint in the rear seat.",
+   "Sit at least 10 inches from the airbag."
+  ],
+  "exam_tips": [
+   "Two child-seat thresholds are tested: age 8 and height 4 feet 9 inches.",
+   "Shoulder belt behind your back or under your arm is always a wrong answer."
+  ],
+  "tags": [
+   "seat belts",
+   "child safety",
+   "airbags"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 8: Safe Driving (Continued) – Seat Belts, Child Restraint Systems, Air Bags",
+   "CVC §27315, §27360, §27360.5, §27363"
+  ]
+ },
+ {
+  "id": "ca_ds_02",
+  "category": "Driver Safety",
+  "module": "Distractions",
+  "order": 32,
+  "title": "Phones, distractions and unattended children",
+  "minutes": 9,
+  "summary": "California's handheld phone law, the stricter rule for minors, headsets, video screens, and leaving children or pets in a vehicle.",
+  "sections": [
+   {
+    "heading": "Phones and screens",
+    "body": "It is illegal to drive while holding and operating a phone or other wireless device. A device may be used only in a hands-free, voice-operated way, or if it is mounted on the windshield, dashboard or center console without blocking your view and is operated with a single swipe or tap. The base fine is $20 for a first offense and $50 for each later one, plus court costs. Drivers under 18 may not use a phone at all while driving, even hands-free, except to call for emergency help. Video screens visible to the driver may show only vehicle information, navigation or similar driving-related content.",
+    "bullets": [
+     "No holding the phone.",
+     "Mounted device: one swipe or tap only.",
+     "Under 18: no phone use, even hands-free."
+    ]
+   },
+   {
+    "heading": "Other distractions",
+    "body": "Reading, eating, grooming, adjusting music, and attending to children or pets all take attention from the road. It is illegal to wear a headset or earplugs covering both ears while driving. Smoking in a vehicle with a minor present is illegal.",
+    "bullets": [
+     "No headphones or earplugs in both ears.",
+     "No smoking with a minor in the vehicle."
+    ]
+   },
+   {
+    "heading": "Children and pets left in vehicles",
+    "body": "It is illegal to leave a child 6 years old or younger alone in a vehicle without the supervision of someone at least 12 years old. Leaving children or animals in a hot vehicle is dangerous and illegal; cracking a window does not stop the temperature from rising to deadly levels.",
+    "bullets": [
+     "Child 6 or under needs a supervisor at least 12.",
+     "Cracked windows do not make a hot car safe."
+    ]
+   }
+  ],
+  "key_points": [
+   "Handheld phone use while driving is illegal.",
+   "Mounted phones: single swipe or tap.",
+   "Drivers under 18: no phones, even hands-free, except emergencies.",
+   "No headsets or earplugs in both ears.",
+   "Never leave a child 6 or under without a supervisor 12 or older."
+  ],
+  "exam_tips": [
+   "The under-18 rule is stricter: hands-free is not allowed for minors.",
+   "Remember the two ages in the unattended-child rule: 6 and 12."
+  ],
+  "tags": [
+   "cell phones",
+   "distracted driving"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 8: Safe Driving (Continued) – Distractions, Cell Phones",
+   "California Driver Handbook, Section 5: An Introduction to Driving – Headsets",
+   "California Driver Handbook, Section 8: Safe Driving (Continued) – Unattended Children",
+   "CVC §23123.5, §23124, §27400, §15620"
+  ]
+ },
+ {
+  "id": "ca_ds_03",
+  "category": "Driver Safety",
+  "module": "Licensing",
+  "order": 33,
+  "title": "Instruction permits and provisional licenses",
+  "minutes": 9,
+  "summary": "Requirements for minors to get a permit and a license, supervised practice, and the provisional license restrictions in the first year.",
+  "sections": [
+   {
+    "heading": "Permit and license requirements for minors",
+    "body": "A minor may apply for an instruction permit at 15½ after completing (or enrolling in) driver education. To take the drive test and get a license, the minor must be at least 16, have held the permit for at least 6 months, have completed driver education and driver training, and have practiced at least 50 hours, including 10 hours at night, with a California-licensed driver who is at least 25. Adults with a permit practice with a licensed driver at least 18. The knowledge test allows three attempts per application, and a minor who fails must wait seven days to retake it.",
+    "bullets": [
+     "Permit at 15½.",
+     "Permit held 6 months, license at 16.",
+     "50 hours practice, 10 at night.",
+     "Supervisor 25+ for minors, 18+ for adults."
+    ]
+   },
+   {
+    "heading": "Provisional license restrictions",
+    "body": "For the first 12 months with a provisional license, a driver under 18 may not drive between 11 p.m. and 5 a.m., and may not transport passengers under 20 unless accompanied by a parent or guardian, a licensed driver 25 or older, or a licensed or certified driving instructor. Exceptions require a signed note for medical need, school or school activities, employment, or transporting an immediate family member. Provisional drivers may not drive for pay or drive vehicles that require a commercial license.",
+    "bullets": [
+     "No driving 11 p.m.–5 a.m. in the first year.",
+     "No passengers under 20 without a qualified adult.",
+     "Exceptions need a signed note."
+    ]
+   }
+  ],
+  "key_points": [
+   "Permit at 15½; license at 16 after 6 months with a permit.",
+   "50 hours of practice, 10 at night, with a supervisor 25+.",
+   "First 12 months: no driving 11 p.m.–5 a.m.",
+   "First 12 months: no passengers under 20 without a qualified adult.",
+   "Three attempts at the knowledge test; minors wait 7 days after failing."
+  ],
+  "exam_tips": [
+   "The night limit is 11 p.m. to 5 a.m., not midnight.",
+   "Passenger rule: under 20 – not under 18."
+  ],
+  "tags": [
+   "permit",
+   "provisional license",
+   "minors"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 2: Getting an Instruction Permit and Driver's License – Minors",
+   "California Driver Handbook, Section 3: The Testing Process – Knowledge Test",
+   "CVC §12509, §12814.6"
+  ]
+ },
+ {
+  "id": "ca_ds_04",
+  "category": "Driver Safety",
+  "module": "Driver Fitness",
+  "order": 34,
+  "title": "Fitness to drive and reexamination",
+  "minutes": 7,
+  "summary": "How medical conditions and driving records can lead to a DMV reexamination, and what restrictions DMV may place on a license.",
+  "sections": [
+   {
+    "heading": "Reexamination",
+    "body": "DMV may reexamine any driver because of a physical or mental condition or a poor driving record – never simply because of age. Referrals can come from a physician, law enforcement or a family member, using a Request for Driver Reexamination (DS 699). Physicians are required to report patients 14 or older who have conditions, such as lapses of consciousness, that may affect safe driving. If law enforcement gives you a Notice of Priority Reexamination, you must contact DMV within five working days or your driving privilege is automatically suspended.",
+    "bullets": [
+     "Reexams are based on condition or record, not age.",
+     "Physicians report patients 14+ with lapse-of-consciousness conditions.",
+     "Priority reexam: contact DMV within 5 working days."
+    ]
+   },
+   {
+    "heading": "Restrictions and self-assessment",
+    "body": "After a reexamination DMV may take no action, request medical information, require knowledge, vision or drive tests, issue a limited-term license, add restrictions, or suspend or revoke the privilege if there is an immediate safety risk. Restrictions can include corrective lenses, no night or freeway driving, or extra equipment such as outside mirrors. Drivers concerned about their own skills can ask a licensed driver to observe them or take professional lessons.",
+    "bullets": [
+     "Common restriction: corrective lenses.",
+     "Others: no night driving, no freeway driving, extra mirrors."
+    ]
+   }
+  ],
+  "key_points": [
+   "DMV reexams are based on medical condition or driving record, not age.",
+   "Priority reexamination: contact DMV within five working days.",
+   "Physicians report patients 14+ with conditions such as lapses of consciousness.",
+   "Restrictions can limit night or freeway driving."
+  ],
+  "exam_tips": [
+   "Age alone never triggers a reexamination or restriction.",
+   "Five working days is the key number for a priority reexamination."
+  ],
+  "tags": [
+   "driver fitness",
+   "reexamination"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 12: Driver Safety – Reexamination",
+   "California Driver Handbook, Section 5: An Introduction to Driving – Medical Conditions",
+   "CVC §13801"
+  ]
  }
 ]
