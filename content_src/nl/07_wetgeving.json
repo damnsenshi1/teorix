@@ -367,7 +367,7 @@
    "text": "Je hebt rijbewijs B met code 96 (B+). Wat mag je daarmee extra?",
    "options": [
     "Een combinatie van auto en aanhanger tot 4250 kg",
-    "Een aanhanger tot 3500 kg achter elke auto",
+    "Een aanhanger tot 3500 kg achter elke personenauto met trekhaak",
     "Een vrachtauto tot 7500 kg"
    ],
    "correct_index": 0,
@@ -554,7 +554,7 @@
    "text": "Je bent betrokken bij een aanrijding waarbij de andere partij licht gewond raakt. Wat mag je niet doen?",
    "options": [
     "De politie bellen",
-    "Een schadeformulier invullen",
+    "Samen met de ander een schadeformulier invullen",
     "Doorrijden zonder je identiteit bekend te maken"
    ],
    "correct_index": 2,
@@ -739,7 +739,7 @@
    "text": "Je auto staat al maanden geparkeerd op de openbare weg en je gebruikt hem niet. Moet hij verzekerd zijn?",
    "options": [
     "Ja, minimaal WA, zolang hij op de weg staat",
-    "Nee, alleen als je ermee rijdt",
+    "Nee, de verzekeringsplicht geldt alleen als je ermee rijdt",
     "Alleen als hij een APK heeft"
    ],
    "correct_index": 0,
@@ -778,7 +778,7 @@
    ],
    "tip": "WA = schade aan anderen.",
    "source": "WAM",
-   "difficulty": "easy",
+   "difficulty": "medium",
    "tags": [
     "verzekering"
    ],
@@ -897,7 +897,7 @@
    "options": [
     "De witte, die zijn permanent",
     "De gele, tijdelijke markering gaat voor",
-    "Wat je zelf het veiligst vindt"
+    "De markering die je zelf op dat moment het veiligst vindt"
    ],
    "correct_index": 1,
    "explanation": "Tijdelijke wegdektekens, meestal geel, gaan boven de gewone witte markering.",

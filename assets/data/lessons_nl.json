@@ -1381,5 +1381,201 @@
    "RVV 1990 art. 84",
    "ANWB: De verkeersregelaar"
   ]
+ },
+ {
+  "id": "nl_vk_01",
+  "category": "Voertuigkennis",
+  "module": "Onderhoud en controle",
+  "order": 29,
+  "title": "Banden, remmen en controles",
+  "minutes": 8,
+  "summary": "Welke onderdelen je zelf regelmatig controleert, met de wettelijke minimale profieldiepte van banden.",
+  "sections": [
+   {
+    "heading": "Banden",
+    "body": "De wettelijke minimale profieldiepte van autobanden in Nederland is 1,6 mm, voor zomer- en winterbanden. Hoe minder profiel, hoe slechter de band water kan afvoeren en hoe groter de kans op aquaplaning. In de groeven zitten slijtage-indicatoren: als het profiel daarmee gelijk ligt, is de band op. Meet de bandenspanning bij koude banden en houd je aan de waarden van de fabrikant, die vaak in de deurstijl of het tankklepje staan. Bij een volle belading is meestal een hogere spanning nodig.",
+    "bullets": [
+     "Minimaal 1,6 mm profiel.",
+     "Spanning meten met koude banden."
+    ]
+   },
+   {
+    "heading": "Remmen, vloeistoffen en zicht",
+    "body": "Controleer regelmatig het niveau van motorolie, koelvloeistof, remvloeistof en ruitensproeiervloeistof. Een remvloeistofniveau dat daalt kan op slijtage of een lek wijzen. Voelt het rempedaal zacht of trekt de auto bij remmen naar één kant, laat de remmen dan direct nakijken. Zorg dat alle lampen werken en dat je ruiten en spiegels schoon en ijsvrij zijn voordat je wegrijdt: je moet rondom goed zicht hebben.",
+    "bullets": [
+     "Zacht rempedaal = direct laten controleren.",
+     "Ruiten helemaal vrij maken voor vertrek."
+    ]
+   }
+  ],
+  "key_points": [
+   "Minimale profieldiepte 1,6 mm.",
+   "Bandenspanning volgens fabrikant, meten bij koude banden.",
+   "Slijtage-indicatoren tonen wanneer een band op is.",
+   "Zacht rempedaal of scheef trekken: remmen laten nakijken.",
+   "Ruiten en spiegels vrij voor vertrek."
+  ],
+  "exam_tips": [
+   "1,6 mm is het wettelijke minimum, niet het advies voor veilig rijden.",
+   "Warme banden geven een te hoge drukmeting."
+  ],
+  "tags": [
+   "banden",
+   "remmen",
+   "onderhoud"
+  ],
+  "sources": [
+   "Regeling voertuigen (eisen aan banden)",
+   "ANWB: Profieldiepte",
+   "RVV 1990 art. 19"
+  ]
+ },
+ {
+  "id": "nl_vk_02",
+  "category": "Voertuigkennis",
+  "module": "Rijhulpsystemen",
+  "order": 30,
+  "title": "Rijhulpsystemen (ADAS)",
+  "minutes": 9,
+  "summary": "Wat noodremassistent, adaptieve cruisecontrol, rijstrookassistent, dodehoekdetectie en verkeersbordherkenning doen, en waar hun grenzen liggen.",
+  "sections": [
+   {
+    "heading": "Wat de systemen doen",
+    "body": "Een autonoom noodremsysteem (AEB) remt automatisch als het een botsing dreigt te zien. Adaptieve cruisecontrol (ACC) houdt een ingestelde snelheid en afstand tot je voorganger. Een rijstrookassistent (LKA) stuurt bij als je zonder richting aan te geven over een streep dreigt te gaan. Dodehoekdetectie (BSD) waarschuwt voor voertuigen naast je in de dode hoek. Verkeersbordherkenning (TSR) toont de maximumsnelheid die de camera heeft gezien.",
+    "bullets": [
+     "AEB remt bij dreigende botsing.",
+     "ACC houdt afstand en snelheid.",
+     "LKA houdt je tussen de strepen."
+    ]
+   },
+   {
+    "heading": "Grenzen en verantwoordelijkheid",
+    "body": "Rijhulpsystemen ondersteunen, maar jij blijft als bestuurder verantwoordelijk. Camera's en radar kunnen minder goed werken bij regen, sneeuw, tegenlicht of vuil op de sensoren. Een rijstrookassistent werkt slecht als de strepen ontbreken of versleten zijn, bijvoorbeeld bij werkzaamheden. Verkeersbordherkenning kan een vies of beschadigd bord verkeerd lezen of een tijdelijk bord missen. ACC reageert niet altijd op stilstaande voertuigen of fietsers. Blijf daarom zelf kijken, sturen en klaar om te remmen.",
+    "bullets": [
+     "Jij blijft verantwoordelijk.",
+     "Slecht weer, vuil en ontbrekende strepen = systeem minder betrouwbaar."
+    ]
+   }
+  ],
+  "key_points": [
+   "Rijhulpsystemen ondersteunen; de bestuurder blijft verantwoordelijk.",
+   "LKA heeft zichtbare strepen nodig.",
+   "Verkeersbordherkenning kan vieze of tijdelijke borden missen.",
+   "Sensoren werken minder goed bij regen, sneeuw, tegenlicht of vuil.",
+   "ACC ontslaat je niet van opletten."
+  ],
+  "exam_tips": [
+   "Antwoorden waarin het systeem 'altijd' iets doet, zijn bijna altijd fout.",
+   "Bij twijfel tussen systeem en bord: het bord langs de weg geldt."
+  ],
+  "tags": [
+   "ADAS",
+   "rijhulpsystemen",
+   "techniek"
+  ],
+  "sources": [
+   "WVW 1994 art. 5",
+   "RVV 1990 art. 19",
+   "RVV 1990 art. 62",
+   "CBR theorie-examen B (rijhulpsystemen, vernieuwd examen 2025)"
+  ]
+ },
+ {
+  "id": "nl_vk_03",
+  "category": "Voertuigkennis",
+  "module": "Aanhanger en belading",
+  "order": 31,
+  "title": "Aanhanger, caravan en belading",
+  "minutes": 8,
+  "summary": "Hoe je veilig rijdt met een aanhanger of zware lading, en wat je controleert voor vertrek.",
+  "sections": [
+   {
+    "heading": "Voor vertrek",
+    "body": "Controleer op het kentekenbewijs (of via de RDW) hoeveel je auto mag trekken; dat maximum mag je niet overschrijden. Zet de aanhanger goed vast op de trekhaak, sluit de stekker aan en controleer verlichting, richtingaanwijzers en remlichten van de aanhanger. Verdeel de lading zo dat het zwaarste deel laag en rond de as ligt, en zet de lading vast zodat die niet kan schuiven. Ook in de auto zet je bagage vast: losse voorwerpen worden bij een noodstop projectielen.",
+    "bullets": [
+     "Trekgewicht staat op het kentekenbewijs.",
+     "Lading zwaar en laag, rond de as, vastgezet."
+    ]
+   },
+   {
+    "heading": "Rijden met een aanhanger",
+    "body": "Met een aanhanger mag je maximaal 90 km/h, en minder waar een lagere limiet geldt (RVV 1990 art. 22). Je remweg is langer en je combinatie is langer en breder: houd meer afstand, neem bochten ruimer en reken bij inhalen op een veel langere inhaalweg. Gaat de aanhanger slingeren, laat dan het gas los en houd het stuur recht; ga niet tegensturen of hard remmen. Op een autosnelweg met drie of meer rijstroken blijf je met een combinatie langer dan 7 meter op de twee rechterstroken (art. 43).",
+    "bullets": [
+     "Max. 90 km/h met aanhanger.",
+     "Slingeren: gas los, stuur recht."
+    ]
+   }
+  ],
+  "key_points": [
+   "Maximaal trekgewicht staat op het kentekenbewijs.",
+   "Lading zwaar en laag rond de as, goed vastgezet.",
+   "Verlichting van de aanhanger controleren.",
+   "Max. 90 km/h met aanhanger (art. 22).",
+   "Slingerende aanhanger: gas los, stuur recht."
+  ],
+  "exam_tips": [
+   "Bij slingeren is hard remmen of tegensturen het foute antwoord.",
+   "Een aanhanger vergroot je remweg en inhaalweg."
+  ],
+  "tags": [
+   "aanhanger",
+   "caravan",
+   "belading"
+  ],
+  "sources": [
+   "RVV 1990 art. 22",
+   "RVV 1990 art. 43",
+   "RDW: Rijbewijscategorieën (trekgewicht op het kentekenbewijs)"
+  ]
+ },
+ {
+  "id": "nl_vk_04",
+  "category": "Voertuigkennis",
+  "module": "Dashboard en elektrisch rijden",
+  "order": 32,
+  "title": "Waarschuwingslampjes en elektrisch rijden",
+  "minutes": 8,
+  "summary": "Wat je doet bij rode en oranje lampjes op het dashboard, en waar je op let in een elektrische auto.",
+  "sections": [
+   {
+    "heading": "Waarschuwingslampjes",
+    "body": "Rode lampjes op het dashboard wijzen op een ernstig probleem, zoals te lage oliedruk, een te hoge motortemperatuur of een storing in het remsysteem: stop zo snel mogelijk op een veilige plek en zet de motor uit. Oranje of gele lampjes geven een storing aan die niet direct gevaarlijk is, zoals een probleem met de motor- of uitlaatgassenregeling of een te lage bandenspanning: laat dat zo snel mogelijk nakijken. Groene en blauwe lampjes zijn informatief, bijvoorbeeld voor dimlicht of grootlicht.",
+    "bullets": [
+     "Rood = veilig stoppen, motor uit.",
+     "Oranje = binnenkort laten nakijken.",
+     "Blauw = grootlicht aan."
+    ]
+   },
+   {
+    "heading": "Elektrische auto",
+    "body": "Een elektrische auto maakt bij lage snelheid weinig geluid, waardoor voetgangers en fietsers je soms niet horen aankomen. Nieuwe elektrische auto's hebben daarom een geluidssysteem voor lage snelheden, maar je blijft extra alert in woonwijken en op parkeerterreinen. Elektrische auto's trekken krachtig en direct op, dus doseer het gaspedaal. Bij kou is de actieradius kleiner. Bij afremmen wint de auto energie terug (regeneratief remmen). Sluit de laadkabel zo aan dat niemand erover kan struikelen.",
+    "bullets": [
+     "Stil bij lage snelheid: let op voetgangers.",
+     "Directe acceleratie: gas doseren.",
+     "Kou = minder bereik."
+    ]
+   }
+  ],
+  "key_points": [
+   "Rood lampje: zo snel mogelijk veilig stoppen.",
+   "Oranje lampje: snel laten nakijken.",
+   "Blauw lampje: grootlicht.",
+   "Elektrische auto is stil bij lage snelheid.",
+   "Kou vermindert de actieradius van een elektrische auto."
+  ],
+  "exam_tips": [
+   "Rood oliedruklampje tijdens het rijden: direct stoppen, niet doorrijden naar de garage.",
+   "Bij vragen over EV's gaat het vaak om stilte en acceleratie."
+  ],
+  "tags": [
+   "dashboard",
+   "elektrische auto",
+   "techniek"
+  ],
+  "sources": [
+   "WVW 1994 art. 5",
+   "RVV 1990 art. 32",
+   "CBR theorie-examen B (voertuigkennis)"
+  ]
  }
 ]

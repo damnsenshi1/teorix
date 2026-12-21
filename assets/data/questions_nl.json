@@ -4557,8 +4557,8 @@
   "text": "Je hebt op een feestje twee glazen wijn gedronken en wilt naar huis rijden. Wat werkt om sneller alcohol kwijt te raken?",
   "options": [
    "Niets: je lichaam breekt alcohol langzaam af, je moet wachten of niet rijden",
-   "Sterke koffie drinken",
-   "Flink bewegen of dansen"
+   "Een paar koppen sterke zwarte koffie drinken voor vertrek",
+   "Een kwartier flink bewegen of dansen, zodat je het eruit zweet"
   ],
   "correct_index": 0,
   "explanation": "De afbraak van alcohol door de lever gaat in een vrijwel vast tempo. Koffie, frisse lucht of sporten versnellen dat niet.",
@@ -4583,7 +4583,7 @@
   "text": "Je gebruikt een nieuw medicijn tegen hooikoorts. Hoe weet je of je ermee mag rijden?",
   "options": [
    "Medicijnen zonder recept hebben nooit invloed op het rijden",
-   "Je rijdt een proefrondje om te voelen of het gaat",
+   "Je rijdt eerst een proefrondje door de wijk om te voelen of het nog goed gaat",
    "Je leest de bijsluiter en vraagt het bij twijfel aan je arts of apotheker"
   ],
   "correct_index": 2,
@@ -4596,7 +4596,7 @@
   ],
   "tip": "Medicijn nieuw? Eerst de bijsluiter.",
   "source": "WVW 1994 art. 8 lid 1",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "tags": [
    "medicijnen"
   ],
@@ -4688,7 +4688,7 @@
   "text": "Je staat voor een rood verkeerslicht en pakt je telefoon om een bericht te lezen. Is dat toegestaan?",
   "options": [
    "Ja, je staat stil",
-   "Ja, als je motor uit is",
+   "Ja, als je motor door de start-stopfunctie uit staat",
    "Nee, ook dan neem je deel aan het verkeer"
   ],
   "correct_index": 2,
@@ -4714,7 +4714,7 @@
   "text": "Welke handeling is tijdens het rijden verboden volgens de telefoonregel?",
   "options": [
    "Handsfree bellen via de auto",
-   "Navigatie volgen op een telefoon in een vaste houder",
+   "Navigatie volgen op een telefoon die in een vaste houder op het dashboard zit",
    "Je telefoon in je hand houden om de route te bekijken"
   ],
   "correct_index": 2,
@@ -4741,7 +4741,7 @@
   "options": [
    "Op de eerstvolgende parkeerplaats stoppen en rusten of even slapen",
    "Het raam opendoen en de radio harder zetten",
-   "Een energiedrankje nemen en doorrijden"
+   "Een energiedrankje nemen en doorrijden tot je bestemming, het is nog maar een uur"
   ],
   "correct_index": 0,
   "explanation": "Dit zijn signalen van vermoeidheid. Raam open, muziek of cafeïne helpen hooguit kort; alleen rust en slaap helpen echt.",
@@ -4848,7 +4848,7 @@
   "options": [
    "Hard rijden om stoom af te blazen",
    "Eerst tot rust komen voordat je gaat rijden",
-   "Rijden maar wel de muziek hard zetten"
+   "Wel rijden, maar de muziek hard zetten om je af te leiden van de ruzie"
   ],
   "correct_index": 1,
   "explanation": "Sterke emoties maken je minder oplettend en meer geneigd tot risico. Tot rust komen voorkomt gevaarlijk rijgedrag.",
@@ -4902,7 +4902,7 @@
   "options": [
    "Het gas loslaten en in je versnelling laten uitrollen",
    "Doorrijden en vlak voor het licht remmen",
-   "Ontkoppelen en in de vrijstand laten rollen"
+   "Ontkoppelen en de auto in de vrijstand naar het verkeerslicht laten rollen"
   ],
   "correct_index": 0,
   "explanation": "Uitrollen in een versnelling gebruikt nauwelijks brandstof, en misschien is het licht weer groen als je er bent.",
@@ -4927,7 +4927,7 @@
   "text": "Wat is het effect van te zachte banden?",
   "options": [
    "Lager verbruik en meer comfort",
-   "Geen effect zolang het profiel goed is",
+   "Geen effect op verbruik of weggedrag zolang het profiel nog goed is",
    "Hoger verbruik en minder stabiel weggedrag"
   ],
   "correct_index": 2,
@@ -4940,7 +4940,7 @@
   ],
   "tip": "Eens per maand bandenspanning checken.",
   "source": "Het Nieuwe Rijden; Regeling voertuigen (banden)",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "tags": [
    "banden",
    "zuinig rijden"
@@ -4981,7 +4981,7 @@
   "options": [
    "Omdat de motor bij 130 in een lagere versnelling draait",
    "Omdat de luchtweerstand sterk toeneemt bij hogere snelheid",
-   "Omdat de banden bij hoge snelheid zachter worden"
+   "Omdat de banden bij hoge snelheid zachter worden en meer rolweerstand geven"
   ],
   "correct_index": 1,
   "explanation": "De luchtweerstand neemt kwadratisch toe met de snelheid. Een kleine snelheidsverhoging kost daardoor veel extra energie.",
@@ -5088,7 +5088,7 @@
   "options": [
    "Omdat de remmen dan minder slijten, verder maakt het niets uit",
    "Omdat de elektromotor bij afremmen energie terugwint in de accu",
-   "Omdat de accu dan afkoelt"
+   "Omdat de accu dan afkoelt en daardoor minder stroom verbruikt tijdens het rijden"
   ],
   "correct_index": 1,
   "explanation": "Bij regeneratief remmen werkt de elektromotor als dynamo. Vroeg en soepel afremmen levert zo energie op.",
@@ -5127,7 +5127,7 @@
   ],
   "tip": "Onder 1,35 m = zitje.",
   "source": "RVV 1990 art. 59",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "tags": [
    "kinderzitje"
   ],
@@ -5168,7 +5168,7 @@
   "options": [
    "De bestuurder en alle passagiers op plaatsen met een gordel",
    "Alleen de bestuurder en de passagier voorin",
-   "Alleen inzittenden buiten de bebouwde kom"
+   "Alle inzittenden, maar alleen buiten de bebouwde kom en op de snelweg"
   ],
   "correct_index": 0,
   "explanation": "De gordelplicht geldt voor iedereen in de auto, voor en achter, binnen en buiten de bebouwde kom.",
@@ -5220,7 +5220,7 @@
   "text": "De auto voor je trekt bij groen licht niet direct op. Mag je toeteren?",
   "options": [
    "Ja, om hem te laten opschieten",
-   "Ja, maar alleen kort",
+   "Ja, maar alleen één keer kort, zodat de bestuurder het groene licht opmerkt",
    "Nee, de claxon mag alleen om dreigend gevaar af te wenden"
   ],
   "correct_index": 2,
@@ -5484,7 +5484,7 @@
   "text": "Je hebt rijbewijs B met code 96 (B+). Wat mag je daarmee extra?",
   "options": [
    "Een combinatie van auto en aanhanger tot 4250 kg",
-   "Een aanhanger tot 3500 kg achter elke auto",
+   "Een aanhanger tot 3500 kg achter elke personenauto met trekhaak",
    "Een vrachtauto tot 7500 kg"
   ],
   "correct_index": 0,
@@ -5671,7 +5671,7 @@
   "text": "Je bent betrokken bij een aanrijding waarbij de andere partij licht gewond raakt. Wat mag je niet doen?",
   "options": [
    "De politie bellen",
-   "Een schadeformulier invullen",
+   "Samen met de ander een schadeformulier invullen",
    "Doorrijden zonder je identiteit bekend te maken"
   ],
   "correct_index": 2,
@@ -5856,7 +5856,7 @@
   "text": "Je auto staat al maanden geparkeerd op de openbare weg en je gebruikt hem niet. Moet hij verzekerd zijn?",
   "options": [
    "Ja, minimaal WA, zolang hij op de weg staat",
-   "Nee, alleen als je ermee rijdt",
+   "Nee, de verzekeringsplicht geldt alleen als je ermee rijdt",
    "Alleen als hij een APK heeft"
   ],
   "correct_index": 0,
@@ -5895,7 +5895,7 @@
   ],
   "tip": "WA = schade aan anderen.",
   "source": "WAM",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "tags": [
    "verzekering"
   ],
@@ -6014,7 +6014,7 @@
   "options": [
    "De witte, die zijn permanent",
    "De gele, tijdelijke markering gaat voor",
-   "Wat je zelf het veiligst vindt"
+   "De markering die je zelf op dat moment het veiligst vindt"
   ],
   "correct_index": 1,
   "explanation": "Tijdelijke wegdektekens, meestal geel, gaan boven de gewone witte markering.",
@@ -6163,6 +6163,915 @@
   "tags": [
    "rangorde",
    "verkeersregelaar"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_01_q01",
+  "lesson_id": "nl_vk_01",
+  "category": "Voertuigkennis",
+  "text": "Wat is in Nederland de wettelijke minimale profieldiepte van autobanden?",
+  "options": [
+   "1,0 mm",
+   "3,0 mm",
+   "1,6 mm"
+  ],
+  "correct_index": 2,
+  "explanation": "De wet eist minimaal 1,6 mm profiel, voor zomer- en winterbanden.",
+  "rule": "De profieldiepte van banden van personenauto's moet minimaal 1,6 mm zijn (Regeling voertuigen; ANWB).",
+  "option_notes": [
+   "Fout: 1,0 mm is minder dan het wettelijke minimum.",
+   "Fout: 3,0 mm wordt vaak geadviseerd, maar is geen wettelijke eis in Nederland.",
+   "Goed: 1,6 mm is het minimum."
+  ],
+  "tip": "1,6 mm = de grens.",
+  "source": "Regeling voertuigen; ANWB: Profieldiepte",
+  "difficulty": "easy",
+  "tags": [
+   "banden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_01_q02",
+  "lesson_id": "nl_vk_01",
+  "category": "Voertuigkennis",
+  "text": "Wanneer meet je de bandenspanning het best?",
+  "options": [
+   "Als de banden koud zijn",
+   "Direct na een lange snelwegrit",
+   "Alleen bij de APK"
+  ],
+  "correct_index": 0,
+  "explanation": "Warme banden hebben een hogere druk; dan meet je een te hoge waarde en pomp je ze te zacht.",
+  "rule": "Meet de bandenspanning bij koude banden en houd de waarden van de fabrikant aan.",
+  "option_notes": [
+   "Goed: meten bij koude banden.",
+   "Fout: warme banden geven een te hoge meting.",
+   "Fout: de spanning kan in een jaar flink dalen; regelmatig controleren is nodig."
+  ],
+  "tip": "Koud meten, eerlijk meten.",
+  "source": "ANWB / fabrikantvoorschrift bandenspanning",
+  "difficulty": "medium",
+  "tags": [
+   "banden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_01_q03",
+  "lesson_id": "nl_vk_01",
+  "category": "Voertuigkennis",
+  "text": "Je band heeft nog 2 mm profiel. Wat is het gevolg op een nat wegdek?",
+  "options": [
+   "Grotere kans op aquaplaning en een langere remweg",
+   "Geen verschil, de band is nog wettelijk toegestaan",
+   "Betere grip omdat er meer rubber op de weg staat"
+  ],
+  "correct_index": 0,
+  "explanation": "Met weinig profiel kan de band minder water afvoeren. Ook boven het wettelijke minimum neemt de grip op nat wegdek merkbaar af.",
+  "rule": "Wettelijk minimum 1,6 mm (Regeling voertuigen); je snelheid moet passen bij de omstandigheden (RVV 1990 art. 19).",
+  "option_notes": [
+   "Goed: minder waterafvoer, meer kans op aquaplaning.",
+   "Fout: wettelijk toegestaan betekent niet dat de grip even goed is.",
+   "Fout: op nat wegdek drijft de band juist eerder op het water."
+  ],
+  "tip": "Weinig profiel = drijven op water.",
+  "source": "ANWB: Profieldiepte; RVV 1990 art. 19",
+  "difficulty": "medium",
+  "tags": [
+   "banden",
+   "aquaplaning"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_01_q04",
+  "lesson_id": "nl_vk_01",
+  "category": "Voertuigkennis",
+  "text": "Waar vind je meestal de juiste bandenspanning voor je auto?",
+  "options": [
+   "Op de zijkant van de band staat de spanning die je moet gebruiken",
+   "Die is voor alle personenauto's gelijk: 2,0 bar",
+   "In het instructieboekje of op een sticker in de deurstijl of het tankklepje"
+  ],
+  "correct_index": 2,
+  "explanation": "De fabrikant geeft de spanning per model en belading op; die staat in het boekje en vaak op een sticker.",
+  "rule": "Houd de bandenspanning aan die de fabrikant voorschrijft.",
+  "option_notes": [
+   "Fout: op de band staat de maximale druk, niet de juiste druk voor jouw auto.",
+   "Fout: de juiste spanning verschilt per auto en belading.",
+   "Goed: boekje of sticker van de fabrikant."
+  ],
+  "tip": "Sticker in de deur of het tankklepje.",
+  "source": "Fabrikantvoorschrift; ANWB",
+  "difficulty": "easy",
+  "tags": [
+   "banden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_01_q05",
+  "lesson_id": "nl_vk_01",
+  "category": "Voertuigkennis",
+  "text": "Tijdens het remmen trekt je auto duidelijk naar links. Wat is de meest waarschijnlijke oorzaak en wat doe je?",
+  "options": [
+   "Een probleem met de remmen of banden; laten controleren",
+   "De wielen zijn verkeerd uitgelijnd, dat is onschuldig",
+   "De stuurbekrachtiging is te sterk afgesteld; je stuur gewoon steviger vasthouden"
+  ],
+  "correct_index": 0,
+  "explanation": "Scheef trekken bij remmen wijst meestal op een remprobleem of een verschil in bandenspanning; dat is een veiligheidsrisico.",
+  "rule": "Een voertuig moet in een staat zijn dat het veilig kan worden bestuurd; gevaar veroorzaken is verboden (WVW 1994 art. 5).",
+  "option_notes": [
+   "Goed: remmen en banden laten controleren.",
+   "Fout: uitlijning kan scheef trekken geven, maar bij remmen is een remprobleem waarschijnlijker en niet onschuldig.",
+   "Fout: harder vasthouden lost het probleem niet op."
+  ],
+  "tip": "Trekt bij remmen = garage.",
+  "source": "WVW 1994 art. 5",
+  "difficulty": "medium",
+  "tags": [
+   "remmen"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_01_q06",
+  "lesson_id": "nl_vk_01",
+  "category": "Voertuigkennis",
+  "text": "Het rempedaal voelt zacht en zakt verder in dan normaal. Wat is het verstandigst?",
+  "options": [
+   "Rustig doorrijden en bij de volgende APK melden",
+   "Vaker pompen met het rempedaal tijdens het rijden",
+   "Zo snel mogelijk veilig stoppen en de auto laten nakijken"
+  ],
+  "correct_index": 2,
+  "explanation": "Een zacht pedaal kan op lucht in het systeem of een lek wijzen; de remwerking kan plotseling sterk afnemen.",
+  "rule": "Rijden met een voertuig dat gevaar kan veroorzaken is verboden (WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: wachten tot de APK kan levensgevaarlijk zijn.",
+   "Fout: pompen verhelpt de oorzaak niet.",
+   "Goed: stoppen en laten nakijken."
+  ],
+  "tip": "Zacht pedaal = niet verder rijden.",
+  "source": "WVW 1994 art. 5",
+  "difficulty": "easy",
+  "tags": [
+   "remmen"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_01_q07",
+  "lesson_id": "nl_vk_01",
+  "category": "Voertuigkennis",
+  "text": "Op een koude ochtend is je voorruit bevroren. Je krabt alleen een klein kijkgaatje vrij. Wat is het probleem?",
+  "options": [
+   "Geen probleem, het ijs smelt onderweg",
+   "Alleen een probleem op de snelweg, in de stad rijd je toch langzaam genoeg",
+   "Je hebt onvoldoende zicht rondom en ziet bijvoorbeeld fietsers van opzij niet"
+  ],
+  "correct_index": 2,
+  "explanation": "Met een kijkgaatje mis je verkeer van opzij en schuin achter. Je maakt alle ruiten en spiegels vrij voor vertrek.",
+  "rule": "Je moet de weg kunnen overzien en kunnen stoppen binnen die afstand (RVV 1990 art. 19); gevaar veroorzaken is verboden (WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: tot het ijs gesmolten is, rijd je met ernstig beperkt zicht.",
+   "Fout: juist in de stad komen fietsers en voetgangers van opzij.",
+   "Goed: rondom zicht is nodig."
+  ],
+  "tip": "Alle ruiten vrij, niet alleen een gaatje.",
+  "source": "RVV 1990 art. 19; WVW 1994 art. 5",
+  "difficulty": "medium",
+  "tags": [
+   "zicht",
+   "winter"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_01_q08",
+  "lesson_id": "nl_vk_01",
+  "category": "Voertuigkennis",
+  "text": "Je rijdt met een volgeladen auto met vier personen en bagage op vakantie. Wat doe je met de bandenspanning?",
+  "options": [
+   "Verlagen voor meer comfort",
+   "Gelijk laten, belading maakt niet uit",
+   "Verhogen volgens de waarde voor volle belading van de fabrikant"
+  ],
+  "correct_index": 2,
+  "explanation": "Bij zware belading schrijft de fabrikant meestal een hogere spanning voor, zodat de banden niet te veel vervormen.",
+  "rule": "Houd de bandenspanning aan die de fabrikant voor de belading voorschrijft.",
+  "option_notes": [
+   "Fout: te zachte banden bij zware belading worden warm en kunnen klappen.",
+   "Fout: de fabrikant geeft vaak aparte waarden voor volle belading.",
+   "Goed: verhogen naar de waarde voor volle belading."
+  ],
+  "tip": "Volle auto = hogere spanning.",
+  "source": "Fabrikantvoorschrift; ANWB",
+  "difficulty": "hard",
+  "tags": [
+   "banden",
+   "belading"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_01_q09",
+  "lesson_id": "nl_vk_01",
+  "category": "Voertuigkennis",
+  "text": "Je ziet dat het profiel van een band gelijk ligt met de kleine rubberen verhogingen in de groeven. Wat betekent dat?",
+  "options": [
+   "De band moet harder worden opgepompt",
+   "De band is versleten en moet worden vervangen",
+   "De band is net nieuw"
+  ],
+  "correct_index": 1,
+  "explanation": "Die verhogingen zijn de slijtage-indicatoren; ze liggen ongeveer op de wettelijke minimumdiepte.",
+  "rule": "De minimale profieldiepte is 1,6 mm; slijtage-indicatoren geven aan wanneer de band dat minimum nadert (ANWB).",
+  "option_notes": [
+   "Fout: oppompen verandert het profiel niet.",
+   "Goed: slijtage-indicator bereikt = band vervangen.",
+   "Fout: bij een nieuwe band ligt het profiel ruim boven de indicatoren."
+  ],
+  "tip": "Indicator gelijk met profiel = nieuwe band.",
+  "source": "ANWB: Profieldiepte",
+  "difficulty": "hard",
+  "tags": [
+   "banden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_02_q01",
+  "lesson_id": "nl_vk_02",
+  "category": "Voertuigkennis",
+  "text": "Je auto heeft een rijstrookassistent. Je rijdt door een wegwerkvak waar de witte strepen zijn weggehaald en nog geen gele liggen. Wat is waar?",
+  "options": [
+   "De assistent werkt altijd, ook zonder strepen",
+   "De assistent werkt hier mogelijk niet goed; je stuurt zelf goed op",
+   "Je moet de assistent uitzetten, anders is het verboden"
+  ],
+  "correct_index": 1,
+  "explanation": "Een rijstrookassistent gebruikt een camera om de strepen te zien. Zonder zichtbare markering valt hij weg of reageert hij verkeerd.",
+  "rule": "Rijhulpsystemen ondersteunen, maar de bestuurder blijft verantwoordelijk en mag geen gevaar veroorzaken (WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: zonder zichtbare strepen kan het systeem de rijstrook niet volgen.",
+   "Goed: zonder strepen is de assistent onbetrouwbaar.",
+   "Fout: uitzetten is niet verplicht, maar je moet zelf blijven sturen."
+  ],
+  "tip": "Geen strepen = geen rijstrookhulp.",
+  "source": "WVW 1994 art. 5; CBR (rijhulpsystemen)",
+  "difficulty": "medium",
+  "tags": [
+   "ADAS",
+   "rijstrookassistent"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_02_q02",
+  "lesson_id": "nl_vk_02",
+  "category": "Voertuigkennis",
+  "text": "Je verkeersbordherkenning toont 100 km/h, maar langs de weg staat een tijdelijk geel bord met 70 bij wegwerkzaamheden. Hoe hard mag je?",
+  "options": [
+   "70 km/h",
+   "100 km/h, het systeem leest de juiste limiet",
+   "Het gemiddelde: 85 km/h"
+  ],
+  "correct_index": 0,
+  "explanation": "Het bord langs de weg is bepalend. Verkeersbordherkenning kan tijdelijke of vieze borden missen.",
+  "rule": "Verkeerstekens moeten worden opgevolgd (RVV 1990 art. 62); bij verschillende limieten geldt de laagste (art. 63b).",
+  "option_notes": [
+   "Goed: het bord langs de weg geldt.",
+   "Fout: het systeem kan het tijdelijke bord gemist hebben; het bord geldt.",
+   "Fout: een gemiddelde bestaat niet in de regels."
+  ],
+  "tip": "Bord langs de weg > scherm in de auto.",
+  "source": "RVV 1990 art. 62 en 63b",
+  "difficulty": "easy",
+  "tags": [
+   "ADAS",
+   "verkeersbordherkenning"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_02_q03",
+  "lesson_id": "nl_vk_02",
+  "category": "Voertuigkennis",
+  "text": "Wat doet adaptieve cruisecontrol (ACC)?",
+  "options": [
+   "De auto stuurt zelfstandig en remt automatisch voor alle obstakels",
+   "Het waarschuwt alleen als je te hard rijdt",
+   "Het houdt een ingestelde snelheid en past die aan om afstand te houden tot je voorganger"
+  ],
+  "correct_index": 2,
+  "explanation": "ACC regelt snelheid en volgafstand. Sturen en opletten blijven jouw taak.",
+  "rule": "Rijhulpsystemen ontslaan de bestuurder niet van zijn verantwoordelijkheid (WVW 1994 art. 5; RVV 1990 art. 19).",
+  "option_notes": [
+   "Fout: ACC stuurt niet en ziet niet alles.",
+   "Fout: alleen waarschuwen is een snelheidswaarschuwing, geen ACC.",
+   "Goed: snelheid en afstand regelen."
+  ],
+  "tip": "ACC = gas en rem, niet sturen.",
+  "source": "CBR (rijhulpsystemen); RVV 1990 art. 19",
+  "difficulty": "easy",
+  "tags": [
+   "ADAS",
+   "ACC"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_02_q04",
+  "lesson_id": "nl_vk_02",
+  "category": "Voertuigkennis",
+  "text": "Je rijdt met ACC aan op de snelweg. Verderop staat een stilstaande file achter een bocht. Wat is juist?",
+  "options": [
+   "Je let zelf op en remt indien nodig; ACC herkent stilstaand verkeer niet altijd",
+   "ACC remt altijd op tijd voor stilstaand verkeer",
+   "Je zet ACC hoger, zodat het systeem sneller reageert"
+  ],
+  "correct_index": 0,
+  "explanation": "Veel ACC-systemen reageren minder goed op stilstaande voertuigen, zeker achter een bocht. Jij blijft verantwoordelijk.",
+  "rule": "Je moet kunnen stoppen binnen de afstand die je kunt overzien en die vrij is (RVV 1990 art. 19), ook met rijhulpsystemen.",
+  "option_notes": [
+   "Goed: zelf opletten en ingrijpen.",
+   "Fout: geen enkel systeem garandeert dat het altijd op tijd remt.",
+   "Fout: een hogere snelheid instellen maakt de situatie gevaarlijker."
+  ],
+  "tip": "File in zicht? Voet naar de rem, niet wachten op de auto.",
+  "source": "RVV 1990 art. 19",
+  "difficulty": "hard",
+  "tags": [
+   "ADAS",
+   "ACC",
+   "file"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_02_q05",
+  "lesson_id": "nl_vk_02",
+  "category": "Voertuigkennis",
+  "text": "Het sneeuwt en de radar achter het logo in je grille raakt bedekt met sneeuw. Wat kan er gebeuren?",
+  "options": [
+   "Niets, radar werkt door alles heen",
+   "De noodremassistent en ACC kunnen uitvallen of minder goed werken",
+   "De auto gaat automatisch langzamer rijden tot 30 km/h"
+  ],
+  "correct_index": 1,
+  "explanation": "Vuil, sneeuw of ijs op sensoren beperkt hun werking. Vaak verschijnt een melding dat het systeem niet beschikbaar is.",
+  "rule": "Rijhulpsystemen zijn afhankelijk van sensoren; de bestuurder blijft verantwoordelijk (WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: sneeuw en ijs kunnen radar en camera blokkeren.",
+   "Goed: bedekte sensoren werken minder of niet.",
+   "Fout: de auto gaat niet vanzelf naar een vaste lage snelheid."
+  ],
+  "tip": "Sensor vies = systeem blind.",
+  "source": "WVW 1994 art. 5; CBR (rijhulpsystemen)",
+  "difficulty": "medium",
+  "tags": [
+   "ADAS",
+   "sensoren"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_02_q06",
+  "lesson_id": "nl_vk_02",
+  "category": "Voertuigkennis",
+  "text": "Je wilt op de snelweg naar links. Het dodehoeklampje in je linkerspiegel brandt niet. Wat doe je?",
+  "options": [
+   "Meteen van strook wisselen, het lampje is uit",
+   "Alleen richting aangeven en dan direct wisselen",
+   "Toch zelf in de spiegel en over je schouder kijken voordat je wisselt"
+  ],
+  "correct_index": 2,
+  "explanation": "Dodehoekdetectie kan snelle naderende voertuigen of motoren missen. De schouderblik blijft nodig.",
+  "rule": "Wie van rijstrook wisselt laat het overige verkeer voorgaan (RVV 1990 art. 54); dat controleer je zelf.",
+  "option_notes": [
+   "Fout: het systeem kan een snelle motor of auto missen.",
+   "Fout: richting aangeven geeft geen voorrang en vervangt de controle niet.",
+   "Goed: zelf controleren blijft nodig."
+  ],
+  "tip": "Lampje uit is geen garantie.",
+  "source": "RVV 1990 art. 54",
+  "difficulty": "medium",
+  "tags": [
+   "ADAS",
+   "dode hoek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_02_q07",
+  "lesson_id": "nl_vk_02",
+  "category": "Voertuigkennis",
+  "text": "Je auto heeft een noodremsysteem (AEB). Wat is een juiste verwachting?",
+  "options": [
+   "Je kunt dichter op je voorganger rijden, het systeem remt toch",
+   "Het systeem kan een botsing voorkomen of verzachten, maar niet in alle situaties",
+   "Het systeem werkt alleen boven 100 km/h, in de stad heb je er niets aan"
+  ],
+  "correct_index": 1,
+  "explanation": "AEB is een vangnet. Het werkt niet altijd, bijvoorbeeld bij slecht zicht, hoge snelheid of plotseling overstekende personen.",
+  "rule": "Je moet zelf voldoende afstand houden en kunnen stoppen binnen de vrije afstand (RVV 1990 art. 19).",
+  "option_notes": [
+   "Fout: met minder afstand wordt het risico groter, ook met AEB.",
+   "Goed: een vangnet, geen garantie.",
+   "Fout: veel AEB-systemen werken juist vooral bij lagere snelheden."
+  ],
+  "tip": "AEB = vangnet, geen excuus.",
+  "source": "RVV 1990 art. 19; CBR (rijhulpsystemen)",
+  "difficulty": "medium",
+  "tags": [
+   "ADAS",
+   "noodremsysteem"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_02_q08",
+  "lesson_id": "nl_vk_02",
+  "category": "Voertuigkennis",
+  "text": "Wie is verantwoordelijk als je auto met rijstrookassistent en ACC een ongeval veroorzaakt terwijl je je telefoon in je hand had?",
+  "options": [
+   "Jij als bestuurder",
+   "De fabrikant van de auto",
+   "Niemand, het systeem stuurde"
+  ],
+  "correct_index": 0,
+  "explanation": "Bij rijhulpsystemen blijf jij de bestuurder. Je moet blijven opletten en ingrijpen; een telefoon vasthouden is bovendien verboden.",
+  "rule": "De bestuurder blijft verantwoordelijk (WVW 1994 art. 5 en 6); een mobiel apparaat vasthouden tijdens het rijden is verboden (RVV 1990 art. 61a).",
+  "option_notes": [
+   "Goed: jij blijft verantwoordelijk.",
+   "Fout: rijhulpsystemen nemen de verantwoordelijkheid niet over.",
+   "Fout: er is altijd een bestuurder die verantwoordelijk is."
+  ],
+  "tip": "Hulp aan = jij nog steeds aan het stuur.",
+  "source": "WVW 1994 art. 5; RVV 1990 art. 61a",
+  "difficulty": "easy",
+  "tags": [
+   "ADAS",
+   "verantwoordelijkheid"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_02_q09",
+  "lesson_id": "nl_vk_02",
+  "category": "Voertuigkennis",
+  "text": "Je rijdt in de avondzon recht tegen een laagstaande zon in. Welk systeem werkt dan waarschijnlijk minder betrouwbaar?",
+  "options": [
+   "Systemen die op een camera werken, zoals verkeersbordherkenning en rijstrookassistent",
+   "De ABS",
+   "De richtingaanwijzers"
+  ],
+  "correct_index": 0,
+  "explanation": "Camera's kunnen door tegenlicht verblind raken, net als jijzelf.",
+  "rule": "Rijhulpsystemen hebben beperkingen; de bestuurder past zijn rijgedrag aan het zicht aan (RVV 1990 art. 19).",
+  "option_notes": [
+   "Goed: camerasystemen kunnen door tegenlicht falen.",
+   "Fout: ABS werkt met wielsensoren en heeft geen last van zonlicht.",
+   "Fout: richtingaanwijzers zijn niet afhankelijk van zicht."
+  ],
+  "tip": "Wat jij niet ziet, ziet de camera vaak ook niet.",
+  "source": "RVV 1990 art. 19; CBR (rijhulpsystemen)",
+  "difficulty": "hard",
+  "tags": [
+   "ADAS",
+   "camera"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_03_q01",
+  "lesson_id": "nl_vk_03",
+  "category": "Voertuigkennis",
+  "text": "Waar vind je hoeveel jouw auto maximaal mag trekken?",
+  "options": [
+   "Op de trekhaak zelf",
+   "Dat is voor elke personenauto met trekhaak wettelijk 1500 kg",
+   "Op het kentekenbewijs of in het kentekenregister van de RDW"
+  ],
+  "correct_index": 2,
+  "explanation": "Het maximaal trekgewicht (geremd en ongeremd) staat bij de voertuiggegevens op het kentekenbewijs en bij de RDW.",
+  "rule": "Het maximaal toegestane trekgewicht staat bij de registratiegegevens van het voertuig (RDW).",
+  "option_notes": [
+   "Fout: op de trekhaak staat de belastbaarheid van de haak, niet het trekgewicht van de auto.",
+   "Fout: het trekgewicht verschilt per auto.",
+   "Goed: kentekenbewijs of RDW."
+  ],
+  "tip": "Trekgewicht = kentekenbewijs.",
+  "source": "RDW: Rijbewijscategorieën",
+  "difficulty": "medium",
+  "tags": [
+   "aanhanger"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_03_q02",
+  "lesson_id": "nl_vk_03",
+  "category": "Voertuigkennis",
+  "text": "Je laadt een aanhanger met zware dozen en lichte kussens. Hoe verdeel je de lading?",
+  "options": [
+   "Zware dozen zo ver mogelijk achterin",
+   "Zware dozen laag en rond de as, en alles vastzetten",
+   "Zware dozen bovenop, zodat ze niet schuiven"
+  ],
+  "correct_index": 1,
+  "explanation": "Zwaar en laag rond de as geeft de meeste stabiliteit; vastzetten voorkomt verschuiven.",
+  "rule": "Lading moet zo zijn geplaatst en vastgezet dat ze geen gevaar oplevert (WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: veel gewicht achterin maakt de aanhanger instabiel en kan slingeren veroorzaken.",
+   "Goed: laag zwaartepunt en goed verdeeld.",
+   "Fout: zwaar bovenop verhoogt het zwaartepunt en de kans op kantelen."
+  ],
+  "tip": "Zwaar = laag en bij de as.",
+  "source": "WVW 1994 art. 5",
+  "difficulty": "medium",
+  "tags": [
+   "belading",
+   "aanhanger"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_03_q03",
+  "lesson_id": "nl_vk_03",
+  "category": "Voertuigkennis",
+  "text": "Je caravan begint op de snelweg te slingeren. Wat doe je?",
+  "options": [
+   "Hard remmen",
+   "Tegensturen om de slinger op te vangen",
+   "Gas loslaten en het stuur recht houden"
+  ],
+  "correct_index": 2,
+  "explanation": "Door gas los te laten neemt de snelheid geleidelijk af en dempt de slingerbeweging. Remmen of tegensturen maakt het vaak erger.",
+  "rule": "Met een aanhanger mag je maximaal 90 km/h (RVV 1990 art. 22); een slingerende combinatie stabiliseer je door gas los te laten.",
+  "option_notes": [
+   "Fout: hard remmen kan de combinatie laten scharen.",
+   "Fout: tegensturen versterkt de slingerbeweging vaak.",
+   "Goed: gas los, stuur recht."
+  ],
+  "tip": "Slingeren = voet van het gas.",
+  "source": "RVV 1990 art. 22",
+  "difficulty": "medium",
+  "tags": [
+   "caravan",
+   "slingeren"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_03_q04",
+  "lesson_id": "nl_vk_03",
+  "category": "Voertuigkennis",
+  "text": "Je hebt een aanhanger gekoppeld. Wat controleer je voordat je wegrijdt, naast de koppeling?",
+  "options": [
+   "Of de aanhanger dezelfde kleur heeft als de auto",
+   "De werking van verlichting, remlichten en richtingaanwijzers van de aanhanger",
+   "Of de handrem van de auto los is, verder niets"
+  ],
+  "correct_index": 1,
+  "explanation": "Achterliggers zien je remlichten en richtingaanwijzers alleen via de aanhanger. Controleer dus of de stekker goed zit en alles werkt.",
+  "rule": "Een voertuig moet de voorgeschreven verlichting voeren; je mag geen gevaar veroorzaken (RVV 1990 art. 32; WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: de kleur van de aanhanger heeft geen invloed op de veiligheid.",
+   "Goed: verlichting en richtingaanwijzers controleren.",
+   "Fout: alleen de handrem controleren is onvoldoende."
+  ],
+  "tip": "Stekker erin, lampen checken.",
+  "source": "RVV 1990 art. 32; WVW 1994 art. 5",
+  "difficulty": "easy",
+  "tags": [
+   "aanhanger",
+   "verlichting"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_03_q05",
+  "lesson_id": "nl_vk_03",
+  "category": "Voertuigkennis",
+  "text": "Met een aanhanger wil je op een 80 km/h-weg een vrachtauto inhalen. Waar moet je extra rekening mee houden?",
+  "options": [
+   "Je inhaalweg is veel langer door je extra lengte en tragere acceleratie",
+   "Je mag met aanhanger niet inhalen",
+   "Je mag tijdens het inhalen tijdelijk 100 km/h rijden"
+  ],
+  "correct_index": 0,
+  "explanation": "Met een aanhanger accelereer je trager en is je combinatie langer, dus heb je veel meer vrije ruimte nodig.",
+  "rule": "Inhalen mag alleen als dat zonder gevaar kan (WVW 1994 art. 5); de snelheidslimiet geldt ook tijdens het inhalen (RVV 1990 art. 21 en 22).",
+  "option_notes": [
+   "Goed: langere inhaalweg, dus meer vrije ruimte nodig.",
+   "Fout: inhalen met aanhanger is niet verboden, wel lastiger.",
+   "Fout: de maximumsnelheid geldt ook tijdens het inhalen."
+  ],
+  "tip": "Aanhanger = dubbel zo lang inhalen.",
+  "source": "WVW 1994 art. 5; RVV 1990 art. 22",
+  "difficulty": "hard",
+  "tags": [
+   "aanhanger",
+   "inhalen"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_03_q06",
+  "lesson_id": "nl_vk_03",
+  "category": "Voertuigkennis",
+  "text": "Op de achterbank van je auto ligt een losse krat met flessen. Waarom is dat gevaarlijk?",
+  "options": [
+   "Het geeft extra luchtweerstand",
+   "Het is alleen gevaarlijk en verboden als je harder rijdt dan 50 km/h",
+   "Bij een noodstop schiet de krat naar voren met een veelvoud van zijn gewicht"
+  ],
+  "correct_index": 2,
+  "explanation": "Losse voorwerpen worden bij een botsing of noodstop projectielen die inzittenden ernstig kunnen verwonden.",
+  "rule": "Lading moet zo zijn vastgezet dat er geen gevaar ontstaat (WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: lading binnen in de auto heeft geen invloed op de luchtweerstand.",
+   "Fout: het gevaar bestaat bij elke snelheid.",
+   "Goed: een losse krat wordt een gevaarlijk projectiel."
+  ],
+  "tip": "Wat los ligt, vliegt.",
+  "source": "WVW 1994 art. 5",
+  "difficulty": "medium",
+  "tags": [
+   "belading"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_03_q07",
+  "lesson_id": "nl_vk_03",
+  "category": "Voertuigkennis",
+  "text": "Je rijdt met een aanhanger een scherpe bocht naar rechts in een smalle straat. Waar let je op?",
+  "options": [
+   "De aanhanger snijdt de bocht af; neem de bocht ruimer en let op de stoeprand en fietsers",
+   "De aanhanger volgt precies je eigen spoor",
+   "Je moet de bocht juist zo krap mogelijk nemen"
+  ],
+  "correct_index": 0,
+  "explanation": "Een aanhanger loopt in de bocht naar binnen. Door ruimer te sturen voorkom je dat hij de stoep, paaltjes of fietsers raakt.",
+  "rule": "Gevaar of schade veroorzaken is verboden (WVW 1994 art. 5).",
+  "option_notes": [
+   "Goed: ruimer sturen en binnenkant van de bocht in de gaten houden.",
+   "Fout: een aanhanger volgt een kleinere boog dan de auto.",
+   "Fout: krap sturen laat de aanhanger over de stoep lopen."
+  ],
+  "tip": "Aanhanger snijdt de bocht af.",
+  "source": "WVW 1994 art. 5",
+  "difficulty": "hard",
+  "tags": [
+   "aanhanger",
+   "bochten"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_03_q08",
+  "lesson_id": "nl_vk_03",
+  "category": "Voertuigkennis",
+  "text": "Je rijdt met een aanhanger. Wat gebeurt er met je remweg?",
+  "options": [
+   "Die wordt langer; houd meer afstand",
+   "Die wordt korter door het extra gewicht",
+   "Die blijft gelijk"
+  ],
+  "correct_index": 0,
+  "explanation": "Meer massa betekent meer bewegingsenergie; de combinatie heeft daardoor meestal een langere remweg nodig.",
+  "rule": "Je moet kunnen stoppen binnen de vrije afstand (RVV 1990 art. 19).",
+  "option_notes": [
+   "Goed: langere remweg, meer afstand.",
+   "Fout: meer gewicht maakt de remweg niet korter.",
+   "Fout: de extra massa moet ook worden afgeremd."
+  ],
+  "tip": "Zwaarder = later stil.",
+  "source": "RVV 1990 art. 19",
+  "difficulty": "easy",
+  "tags": [
+   "aanhanger",
+   "remweg"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_04_q01",
+  "lesson_id": "nl_vk_04",
+  "category": "Voertuigkennis",
+  "text": "Tijdens het rijden gaat een rood lampje in de vorm van een oliekannetje branden. Wat doe je?",
+  "options": [
+   "Doorrijden naar de garage, dat is nog een paar kilometer",
+   "Zo snel mogelijk veilig stoppen en de motor uitzetten",
+   "Negeren tot het lampje gaat knipperen"
+  ],
+  "correct_index": 1,
+  "explanation": "Te lage oliedruk kan binnen korte tijd ernstige motorschade geven. Rood betekent: zo snel mogelijk veilig stoppen.",
+  "rule": "Rode waarschuwingslampjes wijzen op een ernstig probleem; rijden met een voertuig dat gevaar kan opleveren is verboden (WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: doorrijden kan de motor in korte tijd beschadigen.",
+   "Goed: veilig stoppen en motor uit.",
+   "Fout: een rood lampje vraagt direct actie."
+  ],
+  "tip": "Rood = stoppen.",
+  "source": "WVW 1994 art. 5",
+  "difficulty": "easy",
+  "tags": [
+   "dashboard",
+   "oliedruk"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_04_q02",
+  "lesson_id": "nl_vk_04",
+  "category": "Voertuigkennis",
+  "text": "Er gaat een oranje motorstoringslampje branden, maar de auto rijdt normaal. Wat is het beste?",
+  "options": [
+   "Direct de vluchtstrook op en de motor uitzetten",
+   "Niets, oranje lampjes zijn alleen informatief",
+   "Zo snel mogelijk laten controleren door een garage"
+  ],
+  "correct_index": 2,
+  "explanation": "Oranje betekent een storing die niet direct gevaarlijk is, maar die je wel snel laat nakijken.",
+  "rule": "Een voertuig moet in een staat verkeren dat het geen gevaar oplevert (WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: een oranje lampje is meestal geen noodgeval voor de vluchtstrook.",
+   "Fout: oranje is een storingsmelding, geen informatie zoals groen of blauw.",
+   "Goed: binnenkort laten nakijken."
+  ],
+  "tip": "Oranje = binnenkort garage.",
+  "source": "WVW 1994 art. 5",
+  "difficulty": "medium",
+  "tags": [
+   "dashboard"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_04_q03",
+  "lesson_id": "nl_vk_04",
+  "category": "Voertuigkennis",
+  "text": "Op je dashboard brandt een blauw lampje met een koplamp en rechte lijnen. Wat betekent dat?",
+  "options": [
+   "Grootlicht is aan",
+   "Mistlicht voor is aan",
+   "Dimlicht is defect"
+  ],
+  "correct_index": 0,
+  "explanation": "Het blauwe lampje geeft aan dat je grootlicht brandt; let op tegenliggers en voorgangers.",
+  "rule": "Grootlicht mag niet worden gevoerd als je tegenliggers of voorgangers verblindt (RVV 1990 art. 32).",
+  "option_notes": [
+   "Goed: blauw = grootlicht.",
+   "Fout: het mistlicht vóór heeft een groen lampje met een golvende lijn door de lichtbundel.",
+   "Fout: een defect lampje is meestal oranje, niet blauw."
+  ],
+  "tip": "Blauw = groot.",
+  "source": "RVV 1990 art. 32",
+  "difficulty": "medium",
+  "tags": [
+   "dashboard",
+   "verlichting"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_04_q04",
+  "lesson_id": "nl_vk_04",
+  "category": "Voertuigkennis",
+  "text": "Je rijdt met een elektrische auto stapvoets over een parkeerterrein. Waar let je extra op?",
+  "options": [
+   "Voetgangers kunnen je niet horen aankomen",
+   "Je moet sneller rijden om de accu te sparen",
+   "Je hoeft niet op te letten, het geluidssysteem waarschuwt iedereen"
+  ],
+  "correct_index": 0,
+  "explanation": "Elektrische auto's zijn bij lage snelheid stil. Ook met een geluidssysteem kunnen voetgangers je laat opmerken.",
+  "rule": "Gedrag dat gevaar veroorzaakt is verboden (WVW 1994 art. 5); achteruitrijden en wegrijden zijn bijzondere manoeuvres (RVV 1990 art. 54).",
+  "option_notes": [
+   "Goed: stille auto = extra opletten op voetgangers.",
+   "Fout: sneller rijden op een parkeerterrein is gevaarlijk en spaart de accu niet.",
+   "Fout: het geluidssysteem neemt jouw verantwoordelijkheid niet over."
+  ],
+  "tip": "Stil rijden = extra kijken.",
+  "source": "WVW 1994 art. 5",
+  "difficulty": "medium",
+  "tags": [
+   "elektrische auto",
+   "voetgangers"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_04_q05",
+  "lesson_id": "nl_vk_04",
+  "category": "Voertuigkennis",
+  "text": "Je stapt over van een kleine benzineauto naar een krachtige elektrische auto. Waar moet je bij het optrekken op letten?",
+  "options": [
+   "Elektrische auto's trekken traag op, dus je moet flink gas geven bij het wegrijden",
+   "Je moet eerst schakelen naar de tweede versnelling",
+   "Het volle vermogen is direct beschikbaar; doseer het gaspedaal"
+  ],
+  "correct_index": 2,
+  "explanation": "Elektromotoren leveren direct hun maximale koppel. Te veel gas kan de auto onverwacht snel laten wegschieten.",
+  "rule": "Gedrag dat gevaar veroorzaakt is verboden (WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: elektrische auto's trekken juist snel op.",
+   "Fout: de meeste elektrische auto's hebben geen versnellingen om te schakelen.",
+   "Goed: het gaspedaal rustig en gedoseerd intrappen."
+  ],
+  "tip": "EV: rustig met je rechtervoet.",
+  "source": "WVW 1994 art. 5",
+  "difficulty": "medium",
+  "tags": [
+   "elektrische auto"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_04_q06",
+  "lesson_id": "nl_vk_04",
+  "category": "Voertuigkennis",
+  "text": "Het vriest flink en je plant een lange rit met je elektrische auto. Waar houd je rekening mee?",
+  "options": [
+   "Een kleinere actieradius door de kou",
+   "Een grotere actieradius doordat de accu koel blijft",
+   "Geen verschil met de zomer"
+  ],
+  "correct_index": 0,
+  "explanation": "Kou vermindert de capaciteit van de accu en verwarming kost energie. Plan dus extra laadstops.",
+  "rule": "Plan je rit zo dat je niet met een lege accu stil komt te staan op een gevaarlijke plek, zoals de autosnelweg (RVV 1990 art. 43).",
+  "option_notes": [
+   "Goed: in de kou is het bereik kleiner.",
+   "Fout: een koude accu levert juist minder energie.",
+   "Fout: de winter heeft wel invloed op het bereik."
+  ],
+  "tip": "Winter = eerder laden.",
+  "source": "RVV 1990 art. 43",
+  "difficulty": "easy",
+  "tags": [
+   "elektrische auto",
+   "winter"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_04_q07",
+  "lesson_id": "nl_vk_04",
+  "category": "Voertuigkennis",
+  "text": "Tijdens het rijden gaat het lampje van de koelvloeistoftemperatuur rood branden en de wijzer staat in het rood. Wat doe je?",
+  "options": [
+   "Gas geven, zodat de koelventilator harder draait",
+   "De verwarming uitzetten en rustig doorrijden naar de dichtstbijzijnde garage",
+   "Op een veilige plek stoppen en de motor uitzetten"
+  ],
+  "correct_index": 2,
+  "explanation": "Een oververhitte motor kan ernstig beschadigd raken. Stop veilig en laat de motor afkoelen; open de koelvloeistoftank niet als hij heet is.",
+  "rule": "Rode waarschuwingslampjes vragen om direct veilig stoppen; rijden met een gevaarlijk voertuig is verboden (WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: meer gas maakt de motor nog warmer.",
+   "Fout: doorrijden met een oververhitte motor kan grote schade veroorzaken.",
+   "Goed: stoppen en de motor uitzetten."
+  ],
+  "tip": "Temperatuur in het rood = stoppen.",
+  "source": "WVW 1994 art. 5",
+  "difficulty": "medium",
+  "tags": [
+   "dashboard",
+   "koeling"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_04_q08",
+  "lesson_id": "nl_vk_04",
+  "category": "Voertuigkennis",
+  "text": "Je laadt je elektrische auto thuis op aan een laadpaal langs de stoep. Wat is belangrijk?",
+  "options": [
+   "De kabel over de rijbaan leggen naar je huis",
+   "De kabel zo leggen dat voetgangers er niet over kunnen struikelen",
+   "De auto dubbel parkeren als de laadpaal bezet is"
+  ],
+  "correct_index": 1,
+  "explanation": "Een laadkabel over het trottoir kan voetgangers laten struikelen. Gebruik een openbare laadpaal of een veilige oplossing.",
+  "rule": "Gedrag dat gevaar of hinder veroorzaakt is verboden (WVW 1994 art. 5); dubbel parkeren is verboden (RVV 1990 art. 24).",
+  "option_notes": [
+   "Fout: een kabel over de rijbaan is gevaarlijk en hindert het verkeer.",
+   "Goed: niemand mag over je kabel struikelen.",
+   "Fout: dubbel parkeren is verboden, ook om te laden."
+  ],
+  "tip": "Kabel = struikelgevaar.",
+  "source": "WVW 1994 art. 5; RVV 1990 art. 24",
+  "difficulty": "hard",
+  "tags": [
+   "elektrische auto",
+   "laden"
   ],
   "visual_key": null
  }

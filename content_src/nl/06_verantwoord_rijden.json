@@ -311,8 +311,8 @@
    "text": "Je hebt op een feestje twee glazen wijn gedronken en wilt naar huis rijden. Wat werkt om sneller alcohol kwijt te raken?",
    "options": [
     "Niets: je lichaam breekt alcohol langzaam af, je moet wachten of niet rijden",
-    "Sterke koffie drinken",
-    "Flink bewegen of dansen"
+    "Een paar koppen sterke zwarte koffie drinken voor vertrek",
+    "Een kwartier flink bewegen of dansen, zodat je het eruit zweet"
    ],
    "correct_index": 0,
    "explanation": "De afbraak van alcohol door de lever gaat in een vrijwel vast tempo. Koffie, frisse lucht of sporten versnellen dat niet.",
@@ -337,7 +337,7 @@
    "text": "Je gebruikt een nieuw medicijn tegen hooikoorts. Hoe weet je of je ermee mag rijden?",
    "options": [
     "Medicijnen zonder recept hebben nooit invloed op het rijden",
-    "Je rijdt een proefrondje om te voelen of het gaat",
+    "Je rijdt eerst een proefrondje door de wijk om te voelen of het nog goed gaat",
     "Je leest de bijsluiter en vraagt het bij twijfel aan je arts of apotheker"
    ],
    "correct_index": 2,
@@ -350,7 +350,7 @@
    ],
    "tip": "Medicijn nieuw? Eerst de bijsluiter.",
    "source": "WVW 1994 art. 8 lid 1",
-   "difficulty": "easy",
+   "difficulty": "medium",
    "tags": [
     "medicijnen"
    ],
@@ -442,7 +442,7 @@
    "text": "Je staat voor een rood verkeerslicht en pakt je telefoon om een bericht te lezen. Is dat toegestaan?",
    "options": [
     "Ja, je staat stil",
-    "Ja, als je motor uit is",
+    "Ja, als je motor door de start-stopfunctie uit staat",
     "Nee, ook dan neem je deel aan het verkeer"
    ],
    "correct_index": 2,
@@ -468,7 +468,7 @@
    "text": "Welke handeling is tijdens het rijden verboden volgens de telefoonregel?",
    "options": [
     "Handsfree bellen via de auto",
-    "Navigatie volgen op een telefoon in een vaste houder",
+    "Navigatie volgen op een telefoon die in een vaste houder op het dashboard zit",
     "Je telefoon in je hand houden om de route te bekijken"
    ],
    "correct_index": 2,
@@ -495,7 +495,7 @@
    "options": [
     "Op de eerstvolgende parkeerplaats stoppen en rusten of even slapen",
     "Het raam opendoen en de radio harder zetten",
-    "Een energiedrankje nemen en doorrijden"
+    "Een energiedrankje nemen en doorrijden tot je bestemming, het is nog maar een uur"
    ],
    "correct_index": 0,
    "explanation": "Dit zijn signalen van vermoeidheid. Raam open, muziek of cafeïne helpen hooguit kort; alleen rust en slaap helpen echt.",
@@ -602,7 +602,7 @@
    "options": [
     "Hard rijden om stoom af te blazen",
     "Eerst tot rust komen voordat je gaat rijden",
-    "Rijden maar wel de muziek hard zetten"
+    "Wel rijden, maar de muziek hard zetten om je af te leiden van de ruzie"
    ],
    "correct_index": 1,
    "explanation": "Sterke emoties maken je minder oplettend en meer geneigd tot risico. Tot rust komen voorkomt gevaarlijk rijgedrag.",
@@ -656,7 +656,7 @@
    "options": [
     "Het gas loslaten en in je versnelling laten uitrollen",
     "Doorrijden en vlak voor het licht remmen",
-    "Ontkoppelen en in de vrijstand laten rollen"
+    "Ontkoppelen en de auto in de vrijstand naar het verkeerslicht laten rollen"
    ],
    "correct_index": 0,
    "explanation": "Uitrollen in een versnelling gebruikt nauwelijks brandstof, en misschien is het licht weer groen als je er bent.",
@@ -681,7 +681,7 @@
    "text": "Wat is het effect van te zachte banden?",
    "options": [
     "Lager verbruik en meer comfort",
-    "Geen effect zolang het profiel goed is",
+    "Geen effect op verbruik of weggedrag zolang het profiel nog goed is",
     "Hoger verbruik en minder stabiel weggedrag"
    ],
    "correct_index": 2,
@@ -694,7 +694,7 @@
    ],
    "tip": "Eens per maand bandenspanning checken.",
    "source": "Het Nieuwe Rijden; Regeling voertuigen (banden)",
-   "difficulty": "easy",
+   "difficulty": "medium",
    "tags": [
     "banden",
     "zuinig rijden"
@@ -735,7 +735,7 @@
    "options": [
     "Omdat de motor bij 130 in een lagere versnelling draait",
     "Omdat de luchtweerstand sterk toeneemt bij hogere snelheid",
-    "Omdat de banden bij hoge snelheid zachter worden"
+    "Omdat de banden bij hoge snelheid zachter worden en meer rolweerstand geven"
    ],
    "correct_index": 1,
    "explanation": "De luchtweerstand neemt kwadratisch toe met de snelheid. Een kleine snelheidsverhoging kost daardoor veel extra energie.",
@@ -842,7 +842,7 @@
    "options": [
     "Omdat de remmen dan minder slijten, verder maakt het niets uit",
     "Omdat de elektromotor bij afremmen energie terugwint in de accu",
-    "Omdat de accu dan afkoelt"
+    "Omdat de accu dan afkoelt en daardoor minder stroom verbruikt tijdens het rijden"
    ],
    "correct_index": 1,
    "explanation": "Bij regeneratief remmen werkt de elektromotor als dynamo. Vroeg en soepel afremmen levert zo energie op.",
@@ -881,7 +881,7 @@
    ],
    "tip": "Onder 1,35 m = zitje.",
    "source": "RVV 1990 art. 59",
-   "difficulty": "easy",
+   "difficulty": "medium",
    "tags": [
     "kinderzitje"
    ],
@@ -922,7 +922,7 @@
    "options": [
     "De bestuurder en alle passagiers op plaatsen met een gordel",
     "Alleen de bestuurder en de passagier voorin",
-    "Alleen inzittenden buiten de bebouwde kom"
+    "Alle inzittenden, maar alleen buiten de bebouwde kom en op de snelweg"
    ],
    "correct_index": 0,
    "explanation": "De gordelplicht geldt voor iedereen in de auto, voor en achter, binnen en buiten de bebouwde kom.",
@@ -974,7 +974,7 @@
    "text": "De auto voor je trekt bij groen licht niet direct op. Mag je toeteren?",
    "options": [
     "Ja, om hem te laten opschieten",
-    "Ja, maar alleen kort",
+    "Ja, maar alleen één keer kort, zodat de bestuurder het groene licht opmerkt",
     "Nee, de claxon mag alleen om dreigend gevaar af te wenden"
    ],
    "correct_index": 2,
