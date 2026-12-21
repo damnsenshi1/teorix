@@ -784,5 +784,204 @@
    "WVW 1994 art. 5",
    "CBR: theorie-examen auto (gevaarherkenning als onderdeel van het examen)"
   ]
+ },
+ {
+  "id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "module": "Verbodsborden",
+  "order": 17,
+  "title": "Snelheids- en verbodsborden",
+  "minutes": 9,
+  "summary": "De A-borden voor snelheid en de C-borden die een weg afsluiten voor bepaalde voertuigen of afmetingen, inclusief milieuzones.",
+  "sections": [
+   {
+    "heading": "A-borden: snelheid",
+    "body": "Bord A1 (rond, rode rand, zwart getal) geeft een maximumsnelheid aan die je niet mag overschrijden. A2 is het einde van die maximumsnelheid. Staat A1 op een bord met het woord ZONE, dan geldt de limiet in het hele gebied tot het bord einde zone. A4 is een vierkant blauw bord met een witte snelheid: dat is een adviessnelheid, bijvoorbeeld voor een scherpe bocht. Een advies is niet verplicht, maar de bocht is vaak niet veilig sneller te nemen.",
+    "bullets": [
+     "A1 = maximumsnelheid, A2 = einde.",
+     "A4 = adviessnelheid (blauw vierkant)."
+    ]
+   },
+   {
+    "heading": "C-borden: gesloten voor",
+    "body": "Ronde borden met rode rand sluiten de weg af. C1 (wit vlak) betekent gesloten voor alle voertuigen in beide richtingen; C2 (rood met witte balk) gesloten in deze richting. C6 sluit de weg voor motorvoertuigen op meer dan twee wielen, C7 voor vrachtauto's en C12 voor alle motorvoertuigen. C17 tot en met C21 sluiten de weg voor voertuigen die langer, breder, hoger of zwaarder zijn dan op het bord staat. Bord C22e geeft een milieuzone of zero-emissiezone aan; het onderbord vertelt voor welke voertuigen en emissieklassen die geldt.",
+    "bullets": [
+     "C1 = beide richtingen dicht, C2 = deze richting dicht.",
+     "C19 = maximale hoogte, C21 = maximale massa.",
+     "C22e + onderbord = milieuzone of zero-emissiezone."
+    ]
+   }
+  ],
+  "key_points": [
+   "A1 maximumsnelheid, A2 einde maximumsnelheid.",
+   "A4 adviessnelheid (blauw, niet verplicht).",
+   "C1 gesloten beide richtingen, C2 gesloten in deze richting.",
+   "C6 meer dan twee wielen, C7 vrachtauto's, C12 alle motorvoertuigen.",
+   "C22e: milieuzone; onderbord bepaalt voor wie."
+  ],
+  "exam_tips": [
+   "Kijk bij C-borden precies welk voertuig is afgebeeld.",
+   "Adviessnelheid is niet hetzelfde als maximumsnelheid."
+  ],
+  "tags": [
+   "verkeersborden",
+   "verbodsborden",
+   "snelheid"
+  ],
+  "sources": [
+   "RVV 1990 bijlage 1, borden A1-A5",
+   "RVV 1990 bijlage 1, borden C1-C22f",
+   "RVV 1990 art. 62",
+   "RVV 1990 art. 86d"
+  ]
+ },
+ {
+  "id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "module": "Gebods- en parkeerborden",
+  "order": 18,
+  "title": "Gebods-, parkeer- en doorgangsborden",
+  "minutes": 8,
+  "summary": "De blauwe D-borden voor de rijrichting, de E-borden voor parkeren en de F-borden voor smalle doorgangen.",
+  "sections": [
+   {
+    "heading": "D- en G-borden",
+    "body": "Ronde blauwe borden met een witte pijl zijn gebodsborden: D1 geeft een rotonde aan, D2 betekent dat je het bord voorbijgaat aan de kant van de pijl, en D4 tot en met D7 schrijven een rijrichting voor. Rechthoekige blauwe G-borden geven een soort weg aan: G7 voetpad, G11 verplicht fietspad, G12a fiets/bromfietspad en G13 onverplicht fietspad.",
+    "bullets": [
+     "Rond blauw = gebod.",
+     "G7 voetpad, G11 verplicht fietspad, G12a fiets/bromfietspad."
+    ]
+   },
+   {
+    "heading": "E- en F-borden",
+    "body": "E1 is een parkeerverbod en E2 een stilstaanverbod. E4 geeft een parkeergelegenheid aan; met onderborden kan dat beperkt zijn tot bepaalde voertuigen of tijden. E6 is een gehandicaptenparkeerplaats, E7 een plaats voor onmiddellijk laden en lossen, E9 alleen voor vergunninghouders en E10 het begin van een parkeerschijfzone. Bij een smalle doorgang betekent F5 dat je tegenliggers voor laat gaan; F6 betekent dat tegenliggers jou voor moeten laten gaan.",
+    "bullets": [
+     "E7 laden/lossen, E9 vergunninghouders, E10 parkeerschijf.",
+     "F5: jij wacht. F6: tegenligger wacht."
+    ]
+   }
+  ],
+  "key_points": [
+   "D1 rotonde, D2 voorbijgaan aan de kant van de pijl.",
+   "G7 voetpad, G11 verplicht fietspad, G13 onverplicht fietspad.",
+   "E6 gehandicaptenparkeerplaats, E7 laden en lossen, E9 vergunninghouders.",
+   "E10 parkeerschijfzone.",
+   "F5: tegenliggers voor laten gaan; F6: jij gaat voor."
+  ],
+  "exam_tips": [
+   "F5 en F6 lijken op elkaar: de rode pijl is de partij die moet wachten.",
+   "Blauw rond = moet, rood rond = mag niet."
+  ],
+  "tags": [
+   "verkeersborden",
+   "gebodsborden",
+   "parkeren"
+  ],
+  "sources": [
+   "RVV 1990 bijlage 1, borden D1-D7",
+   "RVV 1990 bijlage 1, borden E1-E13",
+   "RVV 1990 bijlage 1, borden F5 en F6",
+   "RVV 1990 bijlage 1, borden G7-G14"
+  ]
+ },
+ {
+  "id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "module": "Waarschuwings- en informatieborden",
+  "order": 19,
+  "title": "Waarschuwings- en informatieborden",
+  "minutes": 8,
+  "summary": "De driehoekige J-borden waarschuwen voor gevaar; de L-borden geven informatie, zoals een bushalte of een doodlopende weg.",
+  "sections": [
+   {
+    "heading": "J-borden: waarschuwing",
+    "body": "Driehoekige borden met rode rand waarschuwen voor een gevaar verderop. Voorbeelden: J8 gevaarlijk kruispunt, J10 overweg met slagbomen, J11 overweg zonder slagbomen, J15 beweegbare brug, J16 werk in uitvoering, J20 slipgevaar, J22 voetgangersoversteekplaats, J23 voetgangers, J33 file en J37 algemeen gevaar met een onderbord dat het gevaar noemt. Een waarschuwingsbord legt zelf geen limiet op, maar vraagt dat je je snelheid en aandacht aanpast.",
+    "bullets": [
+     "Driehoek met rode rand = waarschuwing.",
+     "J22 zebra verderop, J23 voetgangers op de weg."
+    ]
+   },
+   {
+    "heading": "L-borden: informatie",
+    "body": "Rechthoekige blauwe informatieborden vertellen je iets over de weg. L2 markeert een voetgangersoversteekplaats ter plaatse, L3 een bus- of tramhalte, L5 het einde van een rijstrook en L8 een doodlopende weg. L1 geeft de hoogte van een onderdoorgang aan. Informatieborden zijn geen verbod of gebod, maar ze helpen je op tijd te anticiperen.",
+    "bullets": [
+     "L2 zebra hier, L3 halte, L8 doodlopend.",
+     "L5: rijstrook houdt op, tijdig invoegen."
+    ]
+   }
+  ],
+  "key_points": [
+   "J-borden waarschuwen, het onderbord kan het gevaar noemen.",
+   "J10 overweg met slagbomen, J11 zonder slagbomen.",
+   "J16 werk in uitvoering, J20 slipgevaar, J33 file.",
+   "L2 oversteekplaats, L3 halte, L8 doodlopende weg."
+  ],
+  "exam_tips": [
+   "Verwar J22 (waarschuwing vooraf) niet met L2 (de oversteekplaats zelf).",
+   "Bij een waarschuwingsbord: het juiste antwoord is meestal snelheid aanpassen."
+  ],
+  "tags": [
+   "verkeersborden",
+   "waarschuwingsborden",
+   "informatieborden"
+  ],
+  "sources": [
+   "RVV 1990 bijlage 1, borden J1-J39",
+   "RVV 1990 bijlage 1, borden L1-L21"
+  ]
+ },
+ {
+  "id": "nl_vt_04",
+  "category": "Verkeerstekens en aanwijzingen",
+  "module": "Lichten, markeringen en aanwijzingen",
+  "order": 20,
+  "title": "Verkeerslichten, markeringen en aanwijzingen",
+  "minutes": 10,
+  "summary": "Wat verkeerslichten, wegmarkeringen en armgebaren van verkeersregelaars betekenen, en welke voorgaan.",
+  "sections": [
+   {
+    "heading": "Verkeerslichten",
+    "body": "Bij een driekleurig verkeerslicht betekent groen doorrijden, geel stoppen tenzij je zo dichtbij bent dat stoppen redelijkerwijs niet meer kan, en rood stoppen (RVV 1990 art. 68). Een verlichte pijl geldt alleen voor de richting van de pijl. Witte lichten of witte knipperlichten zijn voor trams en lijnbussen (art. 70). Geel knipperlicht betekent: gevaarlijk punt, wees voorzichtig (art. 75). Voor voetgangers betekent groen knipperend dat ze nog mogen oversteken maar dat rood snel volgt (art. 74).",
+    "bullets": [
+     "Geel = stoppen als het nog veilig kan.",
+     "Pijl geldt alleen voor die richting."
+    ]
+   },
+   {
+    "heading": "Markeringen en aanwijzingen",
+    "body": "Een verdrijvingsvlak (schuine strepen tussen rijstroken of bij een splitsing) mag je niet gebruiken (art. 77). Bij een stopstreep stop je als stoppen geboden is (art. 79). Aanwijzingen van politie, buitengewone opsporingsambtenaren en verkeersregelaars moet je opvolgen, en ze gaan boven verkeerslichten, borden en regels (art. 82 en 84). Een verkeersregelaar die één arm recht omhoog houdt, betekent stoppen voor al het verkeer. Twee armen zijwaarts gestrekt betekent stoppen voor het verkeer van voren en van achteren. Een stopteken met een rode lamp of het transparant 'stop politie' moet je opvolgen (art. 83).",
+    "bullets": [
+     "Arm omhoog = iedereen stoppen.",
+     "Armen zijwaarts = verkeer van voren en achteren stopt.",
+     "Aanwijzing > licht > bord > regel."
+    ]
+   }
+  ],
+  "key_points": [
+   "Geel licht: stoppen, tenzij dat redelijkerwijs niet meer kan (art. 68).",
+   "Verlichte pijl geldt alleen voor die richting.",
+   "Witte lichten zijn voor tram en bus (art. 70).",
+   "Verdrijvingsvlak niet berijden (art. 77).",
+   "Aanwijzingen van verkeersregelaars gaan boven alles (art. 84)."
+  ],
+  "exam_tips": [
+   "Bij een verkeersregelaar gelden de lichten even niet.",
+   "Oranje/geel licht is geen teken om gas te geven."
+  ],
+  "tags": [
+   "verkeerslichten",
+   "wegmarkering",
+   "verkeersregelaar"
+  ],
+  "sources": [
+   "RVV 1990 art. 68",
+   "RVV 1990 art. 70",
+   "RVV 1990 art. 74",
+   "RVV 1990 art. 75",
+   "RVV 1990 art. 77",
+   "RVV 1990 art. 79",
+   "RVV 1990 art. 82-84",
+   "ANWB: De verkeersregelaar"
+  ]
  }
 ]
