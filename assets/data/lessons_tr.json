@@ -1350,5 +1350,280 @@
    "MEB MTSK Trafik ve Çevre Bilgisi dersi (çevre kirliliği)",
    "MEB MTSK Araç Tekniği dersi (lastikler)"
   ]
+ },
+ {
+  "id": "tr_iy_temel_01",
+  "category": "Ilk Yardim",
+  "module": "İlk Yardım Temel Bilgiler",
+  "order": 30,
+  "title": "İlk yardımın tanımı, amaçları ve ilk yardımcı",
+  "minutes": 8,
+  "summary": "İlk yardımın ne olduğunu, amaçlarını ve iyi bir ilk yardımcının taşıması gereken özellikleri öğretir.",
+  "sections": [
+   {
+    "heading": "Tanım ve amaçlar",
+    "body": "İlk yardım; ani bir hastalık veya yaralanma durumunda, sağlık ekibi gelene kadar olay yerindeki imkânlarla yapılan hızlı ve etkili müdahaledir. Amaçları hayatı korumak, durumun kötüleşmesini önlemek, iyileşmeye destek olmak ve hastanın en yakın sağlık kuruluşuna güvenle ulaşmasına yardımcı olmaktır. İlk yardım tedavi değildir; ilaç vermek, dikiş atmak gibi tıbbi işlemler ilk yardımcının görevi değildir.",
+    "bullets": [
+     "İlk yardım: olay yerindeki imkânlarla geçici müdahale.",
+     "Amaç: hayatı korumak, kötüleşmeyi önlemek."
+    ]
+   },
+   {
+    "heading": "İyi bir ilk yardımcı",
+    "body": "İlk yardımcı önce kendi can güvenliğini korur; tehlikeli bir ortama hazırlıksız girmez. Sakin, kendine güvenen ve pratik olmalı, eldeki imkânları değerlendirebilmeli, olayı 112'ye hemen ve doğru bildirebilmeli, çevredekileri organize edebilmeli ve iyi iletişim kurabilmelidir. İnsan vücudu hakkında temel bilgiye sahip olmak da doğru karar vermeyi kolaylaştırır.",
+    "bullets": [
+     "Önce kendi güvenliğin.",
+     "Sakin ol, organize et, 112'yi doğru bilgilendir."
+    ]
+   }
+  ],
+  "key_points": [
+   "İlk yardımcı önce kendi güvenliğini sağlar.",
+   "İlk yardım tedavi değildir; ilaç verilmez.",
+   "Amaç hayatı korumak ve durumun kötüleşmesini önlemektir."
+  ],
+  "exam_tips": [
+   "'İlaç vermek' içeren şıklar ilk yardım tanımına uymaz.",
+   "Kendi güvenliğini riske atan kahramanlık davranışı yanlış cevaptır."
+  ],
+  "tags": [
+   "ilk yardım",
+   "tanım"
+  ],
+  "sources": [
+   "Sağlık Bakanlığı İlk Yardım Uygulamaları Beceri Rehberi ve İlk Yardım Eğitim Kitabı (Eylül 2025)"
+  ]
+ },
+ {
+  "id": "tr_iy_temel_02",
+  "category": "Ilk Yardim",
+  "module": "İlk Yardım Temel Bilgiler",
+  "order": 31,
+  "title": "112'yi arama ve olay yeri güvenliği",
+  "minutes": 8,
+  "summary": "112 acil çağrıda verilmesi gereken bilgileri, olay yerinin işaretlenmesini ve hangi durumlarda mutlaka 112'nin aranacağını açıklar.",
+  "sections": [
+   {
+    "heading": "112'yi aramak",
+    "body": "Türkiye'de tüm acil çağrılar 112 numarasında toplanır. Yaşamı tehdit eden, kötüleşme ihtimali olan veya hareket ettirilmesi daha fazla yaralanmaya yol açabilecek durumlarda 112 aranır. Aramada sakin ve net konuşulur; arayan kendini tanıtır, olayı ve yaralı sayısını, yaralıların durumunu ve uygulanan ilk yardımı anlatır, olay yerinin tam adresini verir. Telefon, görevli 'tamam' diyene kadar kapatılmaz; gerekirse görevlinin talimatları uygulanır.",
+    "bullets": [
+     "Kendini tanıt, olayı anlat.",
+     "Yaralı sayısı ve durumu.",
+     "Tam adres.",
+     "Telefonu önce sen kapatma."
+    ]
+   },
+   {
+    "heading": "Olay yerini korumak",
+    "body": "Trafik kazasında ikinci bir kazayı önlemek için olay yeri işaretlenir: uyarı işaretleri şehir içinde en az 30 metre, şehirlerarası yollarda en az 150 metre geriye konur. Kontak kapatılır, sigara içilmez, akan yakıt veya elektrik kablosu gibi tehlikeler kontrol edilir. Yüksekten düşme (kişinin boyunun 3 katından fazla), araç çarpışmaları, bilinç değişikliği, baş-göğüs-karın yaralanmaları, nefes darlığı, felç belirtileri, zehirlenme, suda boğulma ve büyük yanıklar mutlaka 112 aranacak durumlardır.",
+    "bullets": [
+     "Uyarı işareti: şehir içi 30 m, şehirlerarası 150 m.",
+     "Kontağı kapat, sigara içme.",
+     "Boyunun 3 katından yüksekten düşme → 112."
+    ]
+   }
+  ],
+  "key_points": [
+   "Acil çağrı numarası 112'dir.",
+   "Olay yeri şehir içinde 30 m, şehirlerarasında 150 m geriden işaretlenir.",
+   "Aramada tam adres mutlaka verilir."
+  ],
+  "exam_tips": [
+   "112 görüşmesinde en önemli bilgi adrestir.",
+   "Olay yeri işaretleme mesafeleri trafik kuralıyla aynı mantıktadır: 30 m ve 150 m."
+  ],
+  "tags": [
+   "112",
+   "olay yeri"
+  ],
+  "sources": [
+   "Sağlık Bakanlığı İlk Yardım Uygulamaları Beceri Rehberi ve İlk Yardım Eğitim Kitabı (Eylül 2025)"
+  ]
+ },
+ {
+  "id": "tr_iy_deger_01",
+  "category": "Ilk Yardim",
+  "module": "Hasta ve Yaralı Değerlendirme",
+  "order": 32,
+  "title": "Bilinç, solunum ve derlenme pozisyonu",
+  "minutes": 9,
+  "summary": "Hasta/yaralı değerlendirmesinin adımlarını, bilinç düzeyini belirlemede USAY yöntemini ve derlenme (koma) pozisyonunun ne zaman kullanılacağını öğretir.",
+  "sections": [
+   {
+    "heading": "Değerlendirme adımları ve bilinç",
+    "body": "Hasta/yaralı değerlendirmesi üç adımda yapılır: birincil kontrol (bilinç ve solunum), tüm vücudun değerlendirilmesi ve öykü alma. Hareketsiz kişinin omuzlarına hafifçe dokunulup yüksek sesle 'İyi misiniz?' diye sorulur; yanıt verene 'yanıtlı', vermeyene 'yanıtsız' denir. Bilinç düzeyi USAY ile sınıflandırılır: Uyanık, Sese yanıt veriyor, Acıya yanıt veriyor, Yanıtsız. Acıya yanıt, kaşların arası veya göğüs kemiğine baskı uygulanarak kontrol edilir.",
+    "bullets": [
+     "3 adım: birincil kontrol, tüm vücut, öykü.",
+     "USAY: Uyanık – Sese – Acıya – Yanıtsız."
+    ]
+   },
+   {
+    "heading": "Solunum ve derlenme pozisyonu",
+    "body": "Solunum, göğsün yükselip alçalmasına bakılarak ve en fazla 10 saniye içinde değerlendirilir; anormal sesler ve solunum hızı da dikkate alınır. Bilinci kapalı ama normal solunumu olan kişi derlenme (koma) pozisyonuna alınır; böylece dil geriye kaçmaz, kusmuk hava yoluna kaçmaz. Yaralanma şüphesinde baş-boyun-gövde ekseni korunur. Derlenme pozisyonundaki kişinin solunumu izlenir; solunum durursa hemen temel yaşam desteğine başlanır.",
+    "bullets": [
+     "Bilinç kapalı + solunum var → derlenme pozisyonu.",
+     "Solunum yok → TYD.",
+     "Solunum kontrolü en fazla 10 saniye."
+    ]
+   }
+  ],
+  "key_points": [
+   "USAY: Uyanık, Sese yanıt, Acıya yanıt, Yanıtsız.",
+   "Bilinci kapalı ama normal soluyan kişi derlenme pozisyonuna alınır.",
+   "Solunum durursa TYD başlatılır."
+  ],
+  "exam_tips": [
+   "'Bilinç kapalı, solunum var' ifadesi derlenme pozisyonunun anahtarıdır.",
+   "Acı uyaranı kaş arası veya göğüs kemiğine baskıdır; tokat atmak değildir."
+  ],
+  "tags": [
+   "bilinç",
+   "solunum",
+   "derlenme pozisyonu"
+  ],
+  "sources": [
+   "Sağlık Bakanlığı İlk Yardım Uygulamaları Beceri Rehberi ve İlk Yardım Eğitim Kitabı (Eylül 2025)",
+   "Sağlık Bakanlığı İlk Yardım Eğitimi: Bilinç bozuklukları modülü"
+  ]
+ },
+ {
+  "id": "tr_iy_tyd_01",
+  "category": "Ilk Yardim",
+  "module": "Temel Yaşam Desteği",
+  "order": 33,
+  "title": "Yetişkinde temel yaşam desteği",
+  "minutes": 10,
+  "summary": "Yanıtsız ve normal solumayan yetişkinde göğüs basısının yeri, derinliği, hızı ve 30:2 oranıyla temel yaşam desteğini öğretir.",
+  "sections": [
+   {
+    "heading": "Ne zaman başlanır?",
+    "body": "Yanıtsız ve normal solumayan (ya da yalnız aralıklı, iç çeker gibi soluyan) yetişkinde temel yaşam desteğine hemen başlanır. İlk yardımcı yalnızsa 112'yi kendisi arar, mümkünse telefonun hoparlörünü açarak uygulamaya geçer; yanında başkaları varsa biri 112'yi arar ve varsa otomatik eksternal defibrilatörü (OED) getirir. Hava yolu baş geri-çene yukarı hareketiyle açılır.",
+    "bullets": [
+     "Yanıtsız + normal solumuyor → TYD.",
+     "Yalnızsan 112'yi sen ara (hoparlör).",
+     "Biri OED getirsin."
+    ]
+   },
+   {
+    "heading": "Göğüs basısı ve soluk",
+    "body": "Hasta sert bir zemine sırtüstü yatırılır. Bir elin topuğu göğüs kemiğinin alt yarısına, diğer el onun üzerine konur; kollar dirsekten bükülmeden göğüs kemiği en az 5 cm, en fazla 6 cm çöktürülür. Bası hızı dakikada 100–120'dir ve her basıdan sonra göğsün eski hâline dönmesine izin verilir. 30 göğüs basısından sonra her biri yaklaşık 1 saniye süren, göğsü kaldıracak 2 kurtarıcı soluk verilir. Bası aralarındaki duraklama 10 saniyeyi geçmez; uygulama yaşam belirtileri görülene, sağlık ekibi gelene veya ilk yardımcı tükenene kadar sürdürülür.",
+    "bullets": [
+     "Yer: göğüs kemiğinin alt yarısı.",
+     "Derinlik 5–6 cm, hız 100–120/dk.",
+     "Oran 30:2, soluk ~1 sn."
+    ]
+   }
+  ],
+  "key_points": [
+   "Yetişkinde 30 bası : 2 soluk.",
+   "Bası derinliği 5–6 cm, hızı dakikada 100–120.",
+   "Basılar göğüs kemiğinin alt yarısına yapılır."
+  ],
+  "exam_tips": [
+   "Derinlik sorularında 4 cm bebek, yaklaşık 5 cm çocuk, 5–6 cm yetişkin değeridir.",
+   "15:2 oranı yetişkinde tek ilk yardımcı için yanlış cevaptır."
+  ],
+  "tags": [
+   "TYD",
+   "kalp masajı",
+   "suni solunum"
+  ],
+  "sources": [
+   "Sağlık Bakanlığı temel yaşam desteği eğitim içeriği; ERC Temel Yaşam Desteği kılavuzu"
+  ]
+ },
+ {
+  "id": "tr_iy_tyd_02",
+  "category": "Ilk Yardim",
+  "module": "Temel Yaşam Desteği",
+  "order": 34,
+  "title": "Çocuk ve bebekte TYD, OED kullanımı",
+  "minutes": 9,
+  "summary": "Çocuk ve bebeklerde temel yaşam desteğinin yetişkinden farklarını ve otomatik eksternal defibrilatörün (OED) güvenli kullanımını açıklar.",
+  "sections": [
+   {
+    "heading": "Çocuk ve bebek farkları",
+    "body": "Çocuk 1 yaştan ergenliğe kadar, bebek 29 günlükten 1 yaşına kadar kabul edilir. Çocukta göğüs kemiği yaklaşık 5 cm çöktürülür; tek ilk yardımcı 30:2, iki veya daha fazla kurtarıcı 15:2 oranını uygular. Bebekte bası derinliği yaklaşık 4 cm'dir; tek kurtarıcı yan yana iki parmakla (işaret ve orta parmak), iki kurtarıcı iki başparmakla bası yapar. Küçük bebeklerde soluk ağızdan ağız ve buruna verilir. Hız tüm yaş gruplarında dakikada 100–120'dir.",
+    "bullets": [
+     "Çocuk: ~5 cm, bebek: ~4 cm.",
+     "Tek kurtarıcı 30:2, iki kurtarıcı 15:2.",
+     "Bebekte iki parmak; soluk ağız-buruna."
+    ]
+   },
+   {
+    "heading": "OED kullanımı",
+    "body": "OED, kalp ritmini analiz ederek gerekiyorsa elektrik şoku veren ve kullanıcıya sesli komut veren cihazdır. Göğüs kurulanır, gerekiyorsa kıllar tıraş edilir; pedler açık yara veya ilaç bantlarının üzerine konmaz, kalp pilinden en az 2,5 cm uzak tutulur. Bir ped göğüs kemiğinin sağında köprücük kemiğinin altına, diğeri sol meme ucunun solunda alt kaburga kenarının üzerine yapıştırılır. Analiz ve şok sırasında kimse hastaya dokunmaz. 8 yaşından büyüklerde yetişkin pedleri, 1–8 yaş arasında varsa çocuk pedleri kullanılır.",
+    "bullets": [
+     "Analiz ve şokta kimse dokunmaz.",
+     "Pedler: sağ köprücük altı + sol yan.",
+     "8 yaş üstü yetişkin pedi."
+    ]
+   }
+  ],
+  "key_points": [
+   "Bebekte bası derinliği yaklaşık 4 cm, çocukta yaklaşık 5 cm'dir.",
+   "İki kurtarıcılı çocuk/bebek TYD'sinde oran 15:2'dir.",
+   "OED analiz ve şok verirken hastaya dokunulmaz."
+  ],
+  "exam_tips": [
+   "Bebek tanımı: 29 gün – 1 yaş; çocuk: 1 yaş – ergenlik.",
+   "OED sorularında 'kimse dokunmasın' komutu mutlaka çıkar."
+  ],
+  "tags": [
+   "TYD",
+   "çocuk",
+   "bebek",
+   "OED"
+  ],
+  "sources": [
+   "Sağlık Bakanlığı temel yaşam desteği eğitim içeriği; ERC Temel Yaşam Desteği kılavuzu",
+   "Sağlık Bakanlığı Çocuk ve Bebek Temel Yaşam Desteği eğitim içeriği"
+  ]
+ },
+ {
+  "id": "tr_iy_tikanma_01",
+  "category": "Ilk Yardim",
+  "module": "Temel Yaşam Desteği",
+  "order": 35,
+  "title": "Yabancı cisimle hava yolu tıkanması",
+  "minutes": 9,
+  "summary": "Kısmi ve tam hava yolu tıkanmasını ayırt etmeyi; yetişkinde sırt vuruşu ve karın basısı, bebekte sırt vuruşu ve göğüs basısı uygulamalarını öğretir.",
+  "sections": [
+   {
+    "heading": "Kısmi ve tam tıkanma",
+    "body": "Kısmi tıkanmada kişi konuşabilir, güçlü öksürür ve bir miktar hava alır; ilk yardımcı kişiyi öksürmeye teşvik eder ve yanından ayrılmaz. Tam tıkanmada kişi konuşamaz, öksüremez veya çok zayıf öksürür, nefes alamaz ve genellikle ellerini boğazına götürür; cilt morarır. Görünür ve kolayca alınabilecek bir cisim yoksa ağza körlemesine parmak sokulmaz, cisim daha derine itilebilir.",
+    "bullets": [
+     "Konuşabiliyor, öksürebiliyor → öksürmeye teşvik.",
+     "Konuşamıyor, öksüremiyor → tam tıkanma.",
+     "Körlemesine parmak yok."
+    ]
+   },
+   {
+    "heading": "Yetişkin ve bebekte uygulama",
+    "body": "Tam tıkanmada yetişkine önce, öne eğilmiş hâldeyken kürek kemikleri arasına el topuğuyla 5 kez vurulur; sonuç alınmazsa 5 kez karın basısı (Heimlich) yapılır: arkasına geçilir, yumruk göbek ile göğüs kemiğinin alt ucu arasına konup içe ve yukarı doğru çekilir. Bu döngü cisim çıkana veya kişi bilincini kaybedene kadar sürdürülür; bilinci kaybolursa yere yatırılıp 112 aranır ve TYD başlatılır. Şişman kişilerde ve ileri gebelikte karın yerine göğüs basısı yapılır. Bebekte yüzüstü 5 sırt vuruşu, ardından sırtüstü iki parmakla 5 göğüs basısı uygulanır; bebeğe karın basısı yapılmaz.",
+    "bullets": [
+     "Yetişkin: 5 sırt vuruşu + 5 karın basısı.",
+     "Şişman/gebe: göğüs basısı.",
+     "Bebek: 5 sırt vuruşu + 5 göğüs basısı."
+    ]
+   }
+  ],
+  "key_points": [
+   "Kısmi tıkanmada öksürmeye teşvik edilir, sırta vurulmaz.",
+   "Tam tıkanmada 5 sırt vuruşu ve 5 karın basısı dönüşümlü uygulanır.",
+   "Bebeğe karın basısı yapılmaz; göğüs basısı yapılır."
+  ],
+  "exam_tips": [
+   "'Öksürebiliyor' ifadesi gördüğünde doğru cevap öksürmeye teşviktir.",
+   "Bilinç kaybolursa Heimlich bırakılır, TYD'ye geçilir."
+  ],
+  "tags": [
+   "hava yolu tıkanması",
+   "Heimlich"
+  ],
+  "sources": [
+   "Sağlık Bakanlığı hava yolu tıkanıklığında ilk yardım eğitim içeriği",
+   "Sağlık Bakanlığı temel yaşam desteği eğitim içeriği; ERC Temel Yaşam Desteği kılavuzu"
+  ]
  }
 ]
