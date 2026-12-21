@@ -2447,5 +2447,97 @@
    "MEB MTSK Araç Tekniği dersi",
    "Karayolları Trafik Yönetmeliği 1 sayılı cetvel (araç donanımı)"
   ]
+ },
+ {
+  "id": "tr_at_yakit_01",
+  "category": "Arac Teknigi",
+  "module": "Elektrik ve Yakıt",
+  "order": 54,
+  "title": "Yakıt, hava ve egzoz sistemi",
+  "minutes": 8,
+  "summary": "Yakıt ve hava filtrelerinin görevini, enjektör ve susturucuyu, egzoz dumanının renginden çıkarılabilecek arıza ipuçlarını açıklar.",
+  "sections": [
+   {
+    "heading": "Yakıt ve hava",
+    "body": "Yakıt deposundaki yakıt, yakıt pompası ile motora gönderilir; yakıt filtresi yakıttaki kir ve su gibi yabancı maddeleri tutar. Enjektörler yakıtı ince zerrecikler hâlinde emme manifolduna veya doğrudan silindire püskürtür. Hava filtresi motora giren havadaki toz ve kiri tutar; tıkanmış hava filtresi motorun yeterli hava alamamasına, güç kaybına ve yakıt tüketiminin artmasına yol açar. Filtreler bakım takvimine göre değiştirilir.",
+    "bullets": [
+     "Yakıt filtresi: yakıttaki kir ve su.",
+     "Hava filtresi tıkalı: güç kaybı, tüketim artışı.",
+     "Enjektör: yakıtı püskürtür."
+    ]
+   },
+   {
+    "heading": "Egzoz ve duman rengi",
+    "body": "Egzoz sistemi yanmış gazları motordan uzaklaştırır; susturucu egzoz sesini azaltır, katalitik konvertör zararlı gazları dönüştürür. Egzozdan çıkan dumanın rengi arıza hakkında ipucu verir: mavimsi duman motorun yağ yaktığını, yoğun siyah duman yakıtın tam yanmadığını (zengin karışım), motor ısındıktan sonra da devam eden yoğun beyaz duman ise yanma odasına soğutma sıvısı girdiğini düşündürür. Soğuk havada ilk çalıştırmada görülen ince beyaz buhar ise yoğuşan su buharıdır ve normaldir.",
+    "bullets": [
+     "Mavi duman: yağ yakma.",
+     "Siyah duman: tam yanmama.",
+     "Sürekli yoğun beyaz: soğutma sıvısı yanıyor olabilir."
+    ]
+   }
+  ],
+  "key_points": [
+   "Tıkalı hava filtresi güç kaybı ve fazla yakıt tüketimine yol açar.",
+   "Susturucu egzoz sesini azaltır.",
+   "Mavi egzoz dumanı motorun yağ yaktığını gösterir."
+  ],
+  "exam_tips": [
+   "Duman rengi soruları: mavi-yağ, siyah-yakıt, beyaz-su.",
+   "Soğuk sabahlardaki ince buhar arıza değildir."
+  ],
+  "tags": [
+   "yakıt",
+   "hava filtresi",
+   "egzoz"
+  ],
+  "sources": [
+   "MEB MTSK Araç Tekniği dersi"
+  ]
+ },
+ {
+  "id": "tr_at_pratik_01",
+  "category": "Arac Teknigi",
+  "module": "Gösterge ve Bakım",
+  "order": 55,
+  "title": "Lastik değiştirme, zincir ve yol kenarı pratikleri",
+  "minutes": 8,
+  "summary": "Patlayan lastiğin güvenle değiştirilmesini, kar zincirinin hangi tekerleklere takılacağını ve yol kenarında arıza anında yapılacakları açıklar.",
+  "sections": [
+   {
+    "heading": "Lastik değiştirme",
+    "body": "Lastik patladığında direksiyon sıkı tutulur, ani fren yapılmadan araç yavaşça yol dışına alınır. Araç düz ve sağlam bir zemine park edilir, el freni çekilir, vites takılır, dörtlü ikaz lambaları yakılır ve reflektör yerleştirilir. Bijonlar araç henüz kriko ile kaldırılmadan, tekerlek yerdeyken biraz gevşetilir; sonra araç kriko ile kaldırılır, tekerlek değiştirilir ve bijonlar çapraz sırayla sıkılır. Kriko yalnız üreticinin belirttiği kaldırma noktalarına yerleştirilir ve kriko ile kaldırılmış aracın altına girilmez.",
+    "bullets": [
+     "Bijonları tekerlek yerdeyken gevşet.",
+     "Bijonları çapraz sık.",
+     "Kriko üstündeki aracın altına girme."
+    ]
+   },
+   {
+    "heading": "Kar zinciri ve kış hazırlığı",
+    "body": "Kar zinciri tahrik (çekiş) tekerleklerine takılır: önden çekişli araçta ön, arkadan itişli araçta arka tekerleklere. Zincirli araçla düşük hızda gidilir ve karsız zeminde zincir çıkarılır. Kışa girmeden önce antifriz oranı, akü durumu, silecekler ve cam suyunun donmaya karşı katkısı kontrol edilir; kış lastikleri soğuk havada yolda daha iyi tutunur.",
+    "bullets": [
+     "Zincir tahrik tekerleğine.",
+     "Zincirle yavaş git.",
+     "Kış öncesi: antifriz, akü, silecek."
+    ]
+   }
+  ],
+  "key_points": [
+   "Bijonlar tekerlek yerdeyken gevşetilir.",
+   "Kar zinciri çekiş yapan tekerleklere takılır.",
+   "Kriko ile kaldırılmış aracın altına girilmez."
+  ],
+  "exam_tips": [
+   "Önden çekişli araçta zincir arkaya takılmaz.",
+   "Lastik patladığında ani fren yanlış cevaptır."
+  ],
+  "tags": [
+   "lastik değiştirme",
+   "kar zinciri"
+  ],
+  "sources": [
+   "MEB MTSK Araç Tekniği dersi",
+   "Karayolları Trafik Yönetmeliği md. 135"
+  ]
  }
 ]
