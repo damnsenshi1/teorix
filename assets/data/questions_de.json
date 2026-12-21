@@ -4323,5 +4323,622 @@
   ],
   "visual_key": null,
   "penalty_points": 3
+ },
+ {
+  "id": "de_bes_01_q01",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Sie haben die gewünschte Autobahnausfahrt knapp verpasst. Was tun Sie?",
+  "options": [
+   "Auf dem Seitenstreifen vorsichtig zurücksetzen",
+   "Bis zur nächsten Ausfahrt weiterfahren",
+   "Auf dem Seitenstreifen anhalten und auf eine Lücke zum Wenden warten"
+  ],
+  "correct_index": 1,
+  "explanation": "Eine verpasste Ausfahrt bedeutet: weiterfahren bis zur nächsten Ausfahrt.",
+  "rule": "Auf Autobahnen und Kraftfahrstraßen sind Wenden und Rückwärtsfahren verboten (§ 18 Abs. 7 StVO).",
+  "option_notes": [
+   "Falsch. Rückwärtsfahren ist auf der Autobahn ausnahmslos verboten, auch auf dem Seitenstreifen.",
+   "Richtig. Das ist die einzige erlaubte Möglichkeit.",
+   "Falsch. Halten und Wenden sind auf der Autobahn verboten."
+  ],
+  "tip": "Verpasst ist verpasst – weiterfahren.",
+  "source": "§ 18 Abs. 7 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Autobahn",
+   "Rückwärtsfahren"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_bes_01_q02",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Sie fahren über den Beschleunigungsstreifen auf die Autobahn. Wer hat Vorfahrt?",
+  "options": [
+   "Sie, weil der Beschleunigungsstreifen endet",
+   "Wer schneller ist",
+   "Der Verkehr auf der durchgehenden Fahrbahn",
+   "Sie, nach dem Reißverschlussverfahren"
+  ],
+  "correct_index": 2,
+  "explanation": "Auf Autobahnen hat der Verkehr auf der durchgehenden Fahrbahn Vorfahrt vor Einfahrenden.",
+  "rule": "Der Verkehr auf der durchgehenden Fahrbahn hat die Vorfahrt (§ 18 Abs. 3 StVO).",
+  "option_notes": [
+   "Falsch. Das Ende des Streifens gibt keine Vorfahrt; notfalls muss man anhalten.",
+   "Falsch. Die Geschwindigkeit regelt die Vorfahrt nicht.",
+   "Richtig. Einfahrende müssen sich in den fließenden Verkehr einfädeln.",
+   "Falsch. Das Reißverschlussverfahren gilt bei Fahrstreifenverengungen, nicht für Autobahnauffahrten."
+  ],
+  "tip": "Wer auffährt, ordnet sich ein.",
+  "source": "§ 18 Abs. 3 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Autobahn",
+   "Einfahren"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_bes_01_q03",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Welche Fahrzeuge dürfen die Autobahn benutzen?",
+  "options": [
+   "Alle Kraftfahrzeuge mit Versicherungskennzeichen",
+   "Kraftfahrzeuge, die mindestens 50 km/h fahren können",
+   "Kfz mit Bauartgeschwindigkeit über 60 km/h"
+  ],
+  "correct_index": 2,
+  "explanation": "Nur schnell genug gebaute Fahrzeuge (über 60 km/h) dürfen Autobahnen und Kraftfahrstraßen benutzen.",
+  "rule": "Autobahnen und Kraftfahrstraßen dürfen nur mit Kraftfahrzeugen benutzt werden, deren bauartbedingte Höchstgeschwindigkeit mehr als 60 km/h beträgt (§ 18 Abs. 1 StVO).",
+  "option_notes": [
+   "Falsch. Das Versicherungskennzeichen sagt nichts über die bauartbedingte Höchstgeschwindigkeit.",
+   "Falsch. Die Grenze liegt höher.",
+   "Richtig. So bestimmt es § 18 Abs. 1 StVO."
+  ],
+  "tip": "Autobahn: mehr als 60 km/h Bauart.",
+  "source": "§ 18 Abs. 1 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Autobahn",
+   "Bauartgeschwindigkeit"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_bes_01_q04",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Sie möchten auf der Autobahn kurz auf dem Seitenstreifen anhalten, um im Navi eine neue Route einzugeben. Ist das erlaubt?",
+  "options": [
+   "Nein, das ist verboten",
+   "Ja, für höchstens drei Minuten",
+   "Ja, wenn das Warnblinklicht eingeschaltet ist"
+  ],
+  "correct_index": 0,
+  "explanation": "Der Seitenstreifen ist für Notfälle da, nicht für freiwilliges Halten.",
+  "rule": "Auf Autobahnen und Kraftfahrstraßen ist das Halten, auch auf Seitenstreifen, verboten (§ 18 Abs. 8 StVO).",
+  "option_notes": [
+   "Richtig. Für die Navigation nutzt man den nächsten Parkplatz.",
+   "Falsch. Auf der Autobahn ist jedes Halten verboten, auch kurz.",
+   "Falsch. Warnblinklicht macht verbotenes Halten nicht erlaubt."
+  ],
+  "tip": "Seitenstreifen nur bei Panne.",
+  "source": "§ 18 Abs. 8 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Autobahn",
+   "Halten"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_bes_01_q05",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Wie nutzen Sie den Beschleunigungsstreifen richtig?",
+  "options": [
+   "Langsam fahren und am Anfang des Streifens auf eine große Lücke warten",
+   "Beschleunigen und blinkend einfädeln",
+   "Sofort nach links wechseln, weil die durchgehende Fahrbahn dann Platz machen muss"
+  ],
+  "correct_index": 1,
+  "explanation": "Der Beschleunigungsstreifen dient zum Angleichen der Geschwindigkeit an den fließenden Verkehr.",
+  "rule": "Wer auf die Autobahn auffährt, muss den Verkehr auf der durchgehenden Fahrbahn beachten (§ 18 Abs. 3 StVO) und den Fahrstreifenwechsel ankündigen (§ 7 Abs. 5 StVO).",
+  "option_notes": [
+   "Falsch. Wer langsam einfährt, kann sich nicht sicher in schnellen Verkehr einordnen.",
+   "Richtig. So entsteht ein sicherer Übergang.",
+   "Falsch. Der durchgehende Verkehr hat Vorfahrt und muss keinen Platz machen."
+  ],
+  "tip": "Beschleunigen, blinken, einfädeln.",
+  "source": "§ 18 Abs. 3 StVO; § 7 Abs. 5 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Autobahn",
+   "Beschleunigungsstreifen"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_bes_01_q06",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Was unterscheidet eine Kraftfahrstraße (Zeichen 331.1) beim Ein- und Ausfahren von einer Autobahn?",
+  "options": [
+   "Auf Kraftfahrstraßen gibt es keine Beschränkung für langsame Fahrzeuge",
+   "Auf Kraftfahrstraßen ist Wenden erlaubt",
+   "Dort sind auch Kreuzungen als Zufahrt erlaubt"
+  ],
+  "correct_index": 2,
+  "explanation": "Kraftfahrstraßen können normale Kreuzungen haben, über die man ein- und ausfahren darf.",
+  "rule": "Auf Kraftfahrstraßen darf nur an Kreuzungen oder Einmündungen eingefahren und ausgefahren werden; auf Autobahnen nur an gekennzeichneten Anschlussstellen (§ 18 Abs. 2 und 10 StVO).",
+  "option_notes": [
+   "Falsch. Auch dort gilt die Grenze der bauartbedingten Höchstgeschwindigkeit über 60 km/h.",
+   "Falsch. Wenden ist auch auf Kraftfahrstraßen verboten.",
+   "Richtig. Auf Autobahnen nur an gekennzeichneten Anschlussstellen."
+  ],
+  "tip": "Kraftfahrstraße = Kreuzungen möglich.",
+  "source": "§ 18 Abs. 2 und 10 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Kraftfahrstraße"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_bes_01_q07",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Ihr Beifahrer will auf der Autobahn aussteigen und zu Fuß zur nahen Ausfahrt gehen, weil dort ein Freund wartet. Was gilt?",
+  "options": [
+   "Fußgänger dürfen Autobahnen nicht betreten",
+   "Das ist erlaubt, wenn er auf dem Seitenstreifen geht",
+   "Das ist erlaubt, wenn er eine Warnweste trägt"
+  ],
+  "correct_index": 0,
+  "explanation": "Autobahnen sind für Fußgänger tabu – außer im Notfall beim Absichern eines liegengebliebenen Fahrzeugs.",
+  "rule": "Fußgänger dürfen Autobahnen nicht betreten (§ 18 Abs. 9 StVO); Halten ist verboten (§ 18 Abs. 8 StVO).",
+  "option_notes": [
+   "Richtig. Zudem ist das Halten zum Aussteigen verboten.",
+   "Falsch. Fußgänger dürfen Autobahnen generell nicht betreten.",
+   "Falsch. Die Warnweste ist für Notfälle gedacht und erlaubt kein Betreten der Autobahn."
+  ],
+  "tip": "Autobahn = keine Fußgänger.",
+  "source": "§ 18 Abs. 8 und 9 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Autobahn",
+   "Fußgänger"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_bes_01_q08",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Ein Pkw mit Dachlast soll auf die Autobahn. Wie hoch dürfen Fahrzeug und Ladung zusammen höchstens sein?",
+  "options": [
+   "3,50 m",
+   "4,00 m",
+   "4,50 m"
+  ],
+  "correct_index": 1,
+  "explanation": "Die Gesamthöhe von Fahrzeug und Ladung ist auf 4 m begrenzt.",
+  "rule": "Fahrzeug und Ladung dürfen zusammen nicht höher als 4 m und nicht breiter als 2,55 m sein (§ 18 Abs. 1 StVO; § 22 Abs. 2 StVO).",
+  "option_notes": [
+   "Falsch. 3,50 m ist ein typischer Wert für Durchfahrtsbeschränkungen, nicht die gesetzliche Höchstgrenze.",
+   "Richtig. Fahrzeug und Ladung dürfen nicht höher als 4 m sein.",
+   "Falsch. 4,50 m überschreiten die zulässige Höhe."
+  ],
+  "tip": "4 m hoch, 2,55 m breit.",
+  "source": "§ 18 Abs. 1 StVO; § 22 Abs. 2 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Autobahn",
+   "Abmessungen"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_bes_02_q01",
+  "lesson_id": "de_bes_02",
+  "category": "Besondere Situationen",
+  "text": "Auf einer dreispurigen Autobahn stockt der Verkehr bis zur Schrittgeschwindigkeit. Wo bilden Sie die Rettungsgasse?",
+  "options": [
+   "Zwischen dem mittleren und dem rechten Fahrstreifen",
+   "Auf dem Seitenstreifen, der für Einsatzfahrzeuge frei bleibt",
+   "Zwischen dem linken und dem mittleren Fahrstreifen"
+  ],
+  "correct_index": 2,
+  "explanation": "Die Rettungsgasse liegt immer zwischen dem äußerst linken und dem unmittelbar rechts daneben liegenden Fahrstreifen.",
+  "rule": "Die freie Gasse ist zwischen dem äußerst linken und dem unmittelbar rechts daneben liegenden Fahrstreifen für eine Richtung zu bilden (§ 11 Abs. 2 StVO).",
+  "option_notes": [
+   "Falsch. Die Gasse liegt zwischen dem äußerst linken und dem mittleren Streifen.",
+   "Falsch. Der Seitenstreifen ist nicht als Rettungsgasse vorgesehen und oft blockiert.",
+   "Richtig. Linke Spur nach links, die anderen nach rechts."
+  ],
+  "tip": "Ganz links nach links, alle anderen nach rechts.",
+  "source": "§ 11 Abs. 2 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Rettungsgasse"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_bes_02_q02",
+  "lesson_id": "de_bes_02",
+  "category": "Besondere Situationen",
+  "text": "Wann müssen Sie auf der Autobahn eine Rettungsgasse bilden?",
+  "options": [
+   "Sobald der Verkehr Schrittgeschwindigkeit fährt oder steht",
+   "Erst wenn ein Einsatzfahrzeug mit Blaulicht zu sehen ist",
+   "Nur wenn die Polizei per Lautsprecher dazu auffordert"
+  ],
+  "correct_index": 0,
+  "explanation": "Die Rettungsgasse wird gebildet, sobald Schrittgeschwindigkeit oder Stillstand erreicht ist.",
+  "rule": "Sobald Fahrzeuge auf Autobahnen sowie auf Außerortsstraßen mit mindestens zwei Fahrstreifen für eine Richtung mit Schrittgeschwindigkeit fahren oder sich die Fahrzeuge im Stillstand befinden, müssen sie eine freie Gasse bilden (§ 11 Abs. 2 StVO).",
+  "option_notes": [
+   "Richtig. Die Pflicht entsteht unabhängig von Einsatzfahrzeugen.",
+   "Falsch. Dann ist es oft zu spät; die Gasse muss vorher stehen.",
+   "Falsch. Die Pflicht ergibt sich unmittelbar aus der StVO."
+  ],
+  "tip": "Stau beginnt = Gasse bilden.",
+  "source": "§ 11 Abs. 2 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Rettungsgasse",
+   "Zeitpunkt"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_bes_02_q03",
+  "lesson_id": "de_bes_02",
+  "category": "Besondere Situationen",
+  "text": "Auf einer zweispurigen Außerortsstraße stehen Sie im Stau auf dem rechten Fahrstreifen. Wohin fahren Sie?",
+  "options": [
+   "Nach links, damit rechts Platz für Einsatzfahrzeuge entsteht",
+   "So weit wie möglich nach rechts",
+   "Gar nicht, weil Rettungsgassen nur auf Autobahnen gelten"
+  ],
+  "correct_index": 1,
+  "explanation": "Auf zwei Streifen weicht der linke nach links, der rechte nach rechts aus.",
+  "rule": "Die Rettungsgasse ist auch auf Außerortsstraßen mit mindestens zwei Fahrstreifen für eine Richtung zu bilden (§ 11 Abs. 2 StVO).",
+  "option_notes": [
+   "Falsch. Damit würden Sie die Gasse versperren.",
+   "Richtig. Die Gasse entsteht zwischen dem linken und dem rechten Streifen.",
+   "Falsch. Die Pflicht gilt auch auf Außerortsstraßen mit zwei Streifen je Richtung."
+  ],
+  "tip": "Rechte Spur = rechts ran.",
+  "source": "§ 11 Abs. 2 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Rettungsgasse",
+   "Zweispurig"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_bes_02_q04",
+  "lesson_id": "de_bes_02",
+  "category": "Besondere Situationen",
+  "text": "Hinter Ihnen nähert sich ein Rettungswagen mit Blaulicht und Einsatzhorn. Was müssen Sie tun?",
+  "options": [
+   "Beschleunigen, um vor ihm die nächste Kreuzung zu erreichen",
+   "Sofort auf der Stelle eine Vollbremsung machen",
+   "Sofort freie Bahn schaffen"
+  ],
+  "correct_index": 2,
+  "explanation": "Blaulicht und Einsatzhorn zusammen bedeuten: sofort Platz machen, ohne andere zu gefährden.",
+  "rule": "Blaues Blinklicht zusammen mit dem Einsatzhorn ordnet an: Alle übrigen Verkehrsteilnehmer haben sofort freie Bahn zu schaffen (§ 38 Abs. 1 StVO).",
+  "option_notes": [
+   "Falsch. Damit behindern Sie den Rettungswagen weiterhin.",
+   "Falsch. Abruptes Bremsen kann Auffahrunfälle verursachen und blockiert womöglich den Weg.",
+   "Richtig. Das ordnet § 38 Abs. 1 StVO an."
+  ],
+  "tip": "Blau plus Ton = Platz machen.",
+  "source": "§ 38 Abs. 1 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Einsatzfahrzeug",
+   "Blaulicht"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_bes_02_q05",
+  "lesson_id": "de_bes_02",
+  "category": "Besondere Situationen",
+  "text": "An einer Unfallstelle steht ein Polizeifahrzeug nur mit blauem Blinklicht, ohne Einsatzhorn. Was bedeutet das?",
+  "options": [
+   "Es warnt vor einer Gefahr; Sie fahren besonders vorsichtig",
+   "Sie müssen anhalten und auf Anweisungen warten",
+   "Sie müssen sofort rechts ranfahren und den Motor abstellen"
+  ],
+  "correct_index": 0,
+  "explanation": "Blaues Blinklicht allein warnt an Unfall- oder Einsatzstellen.",
+  "rule": "Blaues Blinklicht allein darf nur zur Warnung an Unfall- oder sonstigen Einsatzstellen, bei Einsatzfahrten oder bei der Begleitung von Fahrzeugen verwendet werden (§ 38 Abs. 2 StVO).",
+  "option_notes": [
+   "Richtig. Blaulicht allein dient der Warnung.",
+   "Falsch. Blaulicht allein ist keine Anhalteanordnung.",
+   "Falsch. Das verlangt nur die Kombination mit dem Einsatzhorn – und auch dann kein Motorabstellen."
+  ],
+  "tip": "Nur Blaulicht = Vorsicht.",
+  "source": "§ 38 Abs. 2 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Blaulicht ohne Horn"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_bes_02_q06",
+  "lesson_id": "de_bes_02",
+  "category": "Besondere Situationen",
+  "text": "Sie stehen an einer roten Ampel; hinter Ihnen kommt ein Notarztwagen mit Blaulicht und Einsatzhorn und kann nicht vorbei. Was dürfen Sie tun?",
+  "options": [
+   "Nichts, bei Rot darf man nie in die Kreuzung einfahren",
+   "Vorsichtig vorrollen, ohne andere zu gefährden",
+   "Mit Vollgas über die Kreuzung fahren, damit der Notarzt folgen kann"
+  ],
+  "correct_index": 1,
+  "explanation": "Die Pflicht zur freien Bahn kann ein vorsichtiges Vorrollen in die Kreuzung erlauben.",
+  "rule": "Bei Blaulicht und Einsatzhorn ist sofort freie Bahn zu schaffen (§ 38 Abs. 1 StVO); dabei darf niemand gefährdet werden (§ 1 Abs. 2 StVO).",
+  "option_notes": [
+   "Falsch. Um freie Bahn zu schaffen, darf man vorsichtig vorrollen, wenn niemand gefährdet wird.",
+   "Richtig. Freie Bahn schaffen hat hier Vorrang.",
+   "Falsch. Querverkehr darf nicht gefährdet werden."
+  ],
+  "tip": "Platz machen ja – aber ohne Risiko für andere.",
+  "source": "§ 38 Abs. 1 StVO; § 1 Abs. 2 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Einsatzfahrzeug",
+   "Ampel"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_bes_02_q07",
+  "lesson_id": "de_bes_02",
+  "category": "Besondere Situationen",
+  "text": "Sie nähern sich auf der Autobahn einem Stauende. Wann dürfen Sie das Warnblinklicht einschalten?",
+  "options": [
+   "Gar nicht, es ist nur für Pannen erlaubt",
+   "Erst wenn Sie völlig zum Stillstand gekommen sind",
+   "Beim Annähern an den Stau, um Nachfolgende zu warnen"
+  ],
+  "correct_index": 2,
+  "explanation": "Warnblinklicht warnt den nachfolgenden Verkehr vor dem Stauende.",
+  "rule": "Warnblinklicht darf einschalten, wer andere durch sein Fahrzeug gefährdet oder andere vor Gefahren warnen will, z. B. bei Annäherung an einen Stau (§ 16 Abs. 2 StVO).",
+  "option_notes": [
+   "Falsch. Die StVO erlaubt es ausdrücklich auch bei Annäherung an einen Stau.",
+   "Falsch. Gerade beim Annähern ist die Warnung wichtig.",
+   "Richtig. Das ist ein ausdrücklich erlaubter Fall."
+  ],
+  "tip": "Stauende = Warnblinker an.",
+  "source": "§ 16 Abs. 2 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Stauende",
+   "Warnblinklicht"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_bes_03_q01",
+  "lesson_id": "de_bes_03",
+  "category": "Besondere Situationen",
+  "text": "Ihr Pkw bleibt auf einer schnell befahrenen Landstraße liegen. In welcher Entfernung stellen Sie das Warndreieck etwa auf?",
+  "options": [
+   "Etwa 100 m hinter dem Fahrzeug",
+   "10 m hinter dem Fahrzeug",
+   "30 m hinter dem Fahrzeug",
+   "500 m hinter dem Fahrzeug"
+  ],
+  "correct_index": 0,
+  "explanation": "Bei schnellem Verkehr soll das Warnzeichen etwa 100 m vor der Gefahrenstelle stehen.",
+  "rule": "Mindestens ein auffällig warnendes Zeichen ist gut sichtbar in ausreichender Entfernung aufzustellen, und zwar bei schnellem Verkehr in etwa 100 m Entfernung (§ 15 StVO).",
+  "option_notes": [
+   "Richtig. Bei schnellem Verkehr nennt die StVO etwa 100 m.",
+   "Falsch. So nah würde der nachfolgende Verkehr das Hindernis viel zu spät erkennen.",
+   "Falsch. Bei schnellem Verkehr ist das zu wenig.",
+   "Falsch. So weit entfernt würde man den Zusammenhang zum Hindernis nicht mehr erkennen."
+  ],
+  "tip": "Schneller Verkehr = rund 100 m.",
+  "source": "§ 15 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Panne",
+   "Warndreieck"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_bes_03_q02",
+  "lesson_id": "de_bes_03",
+  "category": "Besondere Situationen",
+  "text": "Ihr Auto bleibt mit einer Panne auf dem Seitenstreifen der Autobahn liegen. Was tun Sie zuerst?",
+  "options": [
+   "Das Warndreieck aufstellen",
+   "Den Pannendienst anrufen",
+   "Die Motorhaube öffnen, um die Ursache zu finden",
+   "Warnblinklicht einschalten"
+  ],
+  "correct_index": 3,
+  "explanation": "Als Erstes wird das Warnblinklicht eingeschaltet, dann Warnweste, dann Warndreieck.",
+  "rule": "Bleibt ein mehrspuriges Fahrzeug liegen, ist sofort Warnblinklicht einzuschalten (§ 15 StVO).",
+  "option_notes": [
+   "Falsch. Das Warndreieck folgt erst, nachdem Warnblinker an und Warnweste angezogen sind.",
+   "Falsch. Zuerst muss die Gefahrenstelle gesichert werden.",
+   "Falsch. Reparaturversuche kommen erst nach dem Absichern – auf der Autobahn am besten gar nicht.",
+   "Richtig. Das Warnblinklicht ist sofort einzuschalten, noch vor dem Aussteigen."
+  ],
+  "tip": "Erst blinken, dann Weste, dann Dreieck.",
+  "source": "§ 15 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Panne",
+   "Reihenfolge"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_bes_03_q03",
+  "lesson_id": "de_bes_03",
+  "category": "Besondere Situationen",
+  "text": "Wo warten die Insassen nach einer Panne auf der Autobahn am sichersten?",
+  "options": [
+   "Mit Warnweste hinter der Schutzplanke",
+   "Im Fahrzeug mit angelegtem Gurt",
+   "Auf dem Seitenstreifen direkt hinter dem Fahrzeug"
+  ],
+  "correct_index": 0,
+  "explanation": "Hinter der Schutzplanke sind die Insassen vor nachfolgenden Fahrzeugen geschützt.",
+  "rule": "Liegengebliebene Fahrzeuge sind zu sichern (§ 15 StVO); Fußgänger dürfen die Autobahn nur im Notfall betreten (§ 18 Abs. 9 StVO) – deshalb sofort hinter die Schutzplanke.",
+  "option_notes": [
+   "Richtig. Dort sind sie vom fließenden Verkehr getrennt.",
+   "Falsch. Bei einem Auffahrunfall sind Insassen im Fahrzeug stark gefährdet.",
+   "Falsch. Dort stehen sie im Gefahrenbereich nachfolgender Fahrzeuge."
+  ],
+  "tip": "Raus, Weste, hinter die Leitplanke.",
+  "source": "§ 15 StVO; ADAC: Panne auf der Autobahn",
+  "difficulty": "medium",
+  "tags": [
+   "Panne",
+   "Autobahn"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_bes_03_q04",
+  "lesson_id": "de_bes_03",
+  "category": "Besondere Situationen",
+  "text": "Sie verursachen beim Ausparken eine Delle an einem geparkten Auto, niemand ist in der Nähe. Was ist richtig?",
+  "options": [
+   "Einen Zettel mit Ihrer Telefonnummer unter den Scheibenwischer klemmen und wegfahren",
+   "Angemessen warten und, wenn niemand kommt, die Polizei verständigen",
+   "Wegfahren, weil kein Mensch verletzt wurde"
+  ],
+  "correct_index": 1,
+  "explanation": "Wer einen Unfall verursacht, muss Feststellungen ermöglichen – notfalls über die Polizei.",
+  "rule": "Ein Unfallbeteiligter darf sich nicht vom Unfallort entfernen, bevor er Feststellungen ermöglicht oder eine angemessene Zeit gewartet hat; danach sind sie unverzüglich nachträglich zu ermöglichen (§ 142 StGB, § 34 StVO).",
+  "option_notes": [
+   "Falsch. Ein Zettel allein reicht nicht; das kann als Unfallflucht gelten.",
+   "Richtig. So ermöglichen Sie die nötigen Feststellungen.",
+   "Falsch. Unerlaubtes Entfernen vom Unfallort ist auch bei Sachschaden strafbar."
+  ],
+  "tip": "Zettel ist keine Unfallmeldung.",
+  "source": "§ 142 StGB; § 34 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Unfall",
+   "Pflichten"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_bes_03_q05",
+  "lesson_id": "de_bes_03",
+  "category": "Besondere Situationen",
+  "text": "Nach einem leichten Auffahrunfall ohne Verletzte stehen beide Fahrzeuge auf der Fahrbahn. Was tun Sie?",
+  "options": [
+   "Fahrzeuge stehen lassen, bis die Polizei kommt",
+   "Sofort weiterfahren und die Daten später per Telefon austauschen",
+   "Sichern, dokumentieren, beiseite fahren"
+  ],
+  "correct_index": 2,
+  "explanation": "Bagatellunfälle sollen den Verkehr nicht unnötig blockieren.",
+  "rule": "Nach einem Unfall hat jeder Beteiligte den Verkehr zu sichern und bei geringfügigem Schaden unverzüglich beiseite zu fahren (§ 34 Abs. 1 StVO).",
+  "option_notes": [
+   "Falsch. Bei geringfügigem Schaden muss man unverzüglich beiseite fahren.",
+   "Falsch. Daten müssen am Unfallort ausgetauscht werden.",
+   "Richtig. Bei geringfügigem Schaden ist beiseite zu fahren."
+  ],
+  "tip": "Kleiner Blechschaden = sichern, dokumentieren, Platz machen.",
+  "source": "§ 34 Abs. 1 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Unfall",
+   "Bagatellschaden"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_bes_03_q06",
+  "lesson_id": "de_bes_03",
+  "category": "Besondere Situationen",
+  "text": "Sie kommen als Erste an eine Unfallstelle mit einer verletzten Person. Was ist Ihre Pflicht?",
+  "options": [
+   "Sichern, 112 rufen, Erste Hilfe leisten",
+   "Weiterfahren, weil nur Ärzte helfen dürfen",
+   "Nur die Polizei rufen und am Auto warten"
+  ],
+  "correct_index": 0,
+  "explanation": "Absichern, Notruf, Erste Hilfe – soweit zumutbar ist das Pflicht für jeden.",
+  "rule": "Wer bei Unglücksfällen nicht Hilfe leistet, obwohl dies erforderlich und zumutbar ist, macht sich strafbar (§ 323c StGB); Notruf 112.",
+  "option_notes": [
+   "Richtig. Unterlassene Hilfeleistung ist strafbar.",
+   "Falsch. Jeder muss im Rahmen seiner Möglichkeiten Erste Hilfe leisten.",
+   "Falsch. Zumutbare Erste Hilfe ist zusätzlich zur Alarmierung Pflicht."
+  ],
+  "tip": "Sichern – melden – helfen.",
+  "source": "§ 323c StGB",
+  "difficulty": "easy",
+  "tags": [
+   "Erste Hilfe"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_bes_03_q07",
+  "lesson_id": "de_bes_03",
+  "category": "Besondere Situationen",
+  "text": "Welche Ausrüstung muss in einem Pkw in Deutschland mitgeführt werden?",
+  "options": [
+   "Warndreieck, Feuerlöscher und Abschleppseil",
+   "Warndreieck, Warnweste und Verbandkasten",
+   "Warnweste, Ersatzglühlampen und Feuerlöscher"
+  ],
+  "correct_index": 1,
+  "explanation": "Pflicht sind Warndreieck, mindestens eine Warnweste und ein Verbandkasten.",
+  "rule": "In Pkw sind ein Warndreieck und eine Warnweste (§ 53a StVZO) sowie ein Verbandkasten (§ 35h StVZO) mitzuführen.",
+  "option_notes": [
+   "Falsch. Feuerlöscher und Abschleppseil sind für Pkw nicht vorgeschrieben.",
+   "Richtig. Diese drei Dinge sind vorgeschrieben.",
+   "Falsch. Ersatzlampen und Feuerlöscher sind in Deutschland für Pkw keine Pflicht."
+  ],
+  "tip": "Dreieck, Weste, Kasten.",
+  "source": "§ 53a StVZO; § 35h StVZO",
+  "difficulty": "hard",
+  "tags": [
+   "Pflichtausrüstung"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
  }
 ]
