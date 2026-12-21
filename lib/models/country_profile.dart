@@ -36,6 +36,8 @@ class CountryProfile {
   final int maxPenaltyPoints;
   final bool failOnTwoFivePointErrors;
   final List<ExamCategorySpec> categories;
+  /// Name of the real exam body. Informational only: never show it as a
+  /// badge or brand, TeoriX is not affiliated with any authority.
   final String examAuthority;
   final String formatNote;
   final bool hasHazardPerception;
@@ -187,10 +189,10 @@ const _licenseTranslations = <String, Map<String, String>>{
 
 const _formatTranslations = <String, Map<String, String>>{
   'tr': {
-    'tr':'MEB e-Sınav pratiği • 50 soru • 45 dakika • en az 70 puan',
-    'nl':'MEB e-examen oefening • 50 vragen • 45 minuten • minimaal 70%',
-    'de':'MEB E-Prüfung Übung • 50 Fragen • 45 Minuten • mindestens 70%',
-    'en':'MEB e-exam practice • 50 questions • 45 minutes • at least 70%',
+    'tr':'e-Sınav formatında pratik • 50 soru • 45 dakika • en az 70 puan',
+    'nl':'Oefenen in Turks e-examenformaat • 50 vragen • 45 minuten • minimaal 70%',
+    'de':'Übung im türkischen E-Prüfungsformat • 50 Fragen • 45 Minuten • mindestens 70%',
+    'en':'Practice in the Turkish e-exam format • 50 questions • 45 minutes • at least 70%',
   },
   'nl': {
     'tr':'Hollanda B teori pratiği • 50 değerlendirilen soru • 30 dakika • 44 doğru hedefi',

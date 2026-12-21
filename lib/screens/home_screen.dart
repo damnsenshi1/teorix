@@ -237,7 +237,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(TxText.t('full_exam'), style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w900)),
-                          Text(_t('${profile.fullExamQuestions} soru • ${profile.examMinutes} dakika • ${profile.examAuthority}','${profile.fullExamQuestions} vragen • ${profile.examMinutes} min • ${profile.examAuthority}','${profile.fullExamQuestions} Fragen • ${profile.examMinutes} Min. • ${profile.examAuthority}','${profile.fullExamQuestions} questions • ${profile.examMinutes} min • ${profile.examAuthority}'), style: const TextStyle(color: Colors.white70, fontSize: 12)),
+                          Text(_t('${profile.fullExamQuestions} soru • ${profile.examMinutes} dakika • sınav formatı','${profile.fullExamQuestions} vragen • ${profile.examMinutes} min • examenformaat','${profile.fullExamQuestions} Fragen • ${profile.examMinutes} Min. • Prüfungsformat','${profile.fullExamQuestions} questions • ${profile.examMinutes} min • exam format'), style: const TextStyle(color: Colors.white70, fontSize: 12)),
                         ],
                       ),
                     ),

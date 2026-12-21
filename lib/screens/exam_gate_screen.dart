@@ -112,7 +112,7 @@ class _ExamGateScreenState extends State<ExamGateScreen> {
       final split = weighted.map((c) => '${c.questionWeight} ${profile.localizedCategoryLabel(c.id, AppSettingsService.instance.locale)}').join(' • ');
       return _t('${profile.fullExamQuestions} soru • $split','${profile.fullExamQuestions} vragen • $split','${profile.fullExamQuestions} Fragen • $split','${profile.fullExamQuestions} questions • $split');
     }
-    return _t('${profile.fullExamQuestions} soru • ${profile.examAuthority} çalışma formatı','${profile.fullExamQuestions} vragen • ${profile.examAuthority}-oefenformaat','${profile.fullExamQuestions} Fragen • ${profile.examAuthority}-Übungsformat','${profile.fullExamQuestions} questions • ${profile.examAuthority} practice format');
+    return _t('${profile.fullExamQuestions} soru • gerçek sınav formatında pratik','${profile.fullExamQuestions} vragen • oefenen in examenformaat','${profile.fullExamQuestions} Fragen • Übung im Prüfungsformat','${profile.fullExamQuestions} questions • practice in exam format');
   }
 
   @override
@@ -142,7 +142,7 @@ class _ExamGateScreenState extends State<ExamGateScreen> {
                     Container(
                       padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 7),
                       decoration: BoxDecoration(color: Colors.white.withValues(alpha: .05), borderRadius: BorderRadius.circular(99)),
-                      child: Text(profile.examAuthority, style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800)),
+                      child: Text(profile.flag, style: const TextStyle(fontSize: 14)),
                     ),
                   ],
                 ),
