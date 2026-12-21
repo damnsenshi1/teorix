@@ -9144,5 +9144,882 @@
    "güvenlik"
   ],
   "visual_key": null
+ },
+ {
+  "id": "tr_at_aktarma_01_q01",
+  "lesson_id": "tr_at_aktarma_01",
+  "category": "Arac Teknigi",
+  "text": "Motor ile vites kutusu arasındaki hareket iletimini isteğe bağlı olarak kesip bağlayan sistem hangisidir?",
+  "options": [
+   "Diferansiyel",
+   "Debriyaj",
+   "Kardan mili",
+   "Amortisör"
+  ],
+  "correct_index": 1,
+  "explanation": "Debriyaj pedalına basıldığında motorun hareketi vites kutusuna gitmez.",
+  "rule": "Debriyaj, motor ile vites kutusu arasındaki hareket iletimini keser ve bağlar.",
+  "option_notes": [
+   "Diferansiyel tekerlekler arasındaki hız farkını dengeler.",
+   "Doğru. Debriyaj kalkışta ve vites değişiminde bağlantıyı keser.",
+   "Kardan mili hareketi arka aksa iletir.",
+   "Amortisör süspansiyon sisteminin parçasıdır."
+  ],
+  "tip": "Debriyaj = motorla tekerlek arasındaki anahtar.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "debriyaj"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_aktarma_01_q02",
+  "lesson_id": "tr_at_aktarma_01",
+  "category": "Arac Teknigi",
+  "text": "Araç virajı dönerken dış tekerleğin iç tekerlekten daha hızlı dönmesini sağlayan parça hangisidir?",
+  "options": [
+   "Debriyaj",
+   "Vites kutusu",
+   "Diferansiyel",
+   "Rot başı"
+  ],
+  "correct_index": 2,
+  "explanation": "Diferansiyel olmasaydı virajda lastikler yola sürtünerek kayardı.",
+  "rule": "Diferansiyel, virajlarda tekerleklerin farklı hızlarda dönmesini sağlar.",
+  "option_notes": [
+   "Debriyaj motor ile vites kutusu arasında çalışır.",
+   "Vites kutusu iki tekerleği aynı oranda etkiler; aralarındaki farkı sağlamaz.",
+   "Doğru. Diferansiyel virajda tekerlekler arası hız farkını sağlar.",
+   "Rot başı direksiyon sisteminde tekerleklere yön verir."
+  ],
+  "tip": "Viraj = diferansiyel.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "diferansiyel"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_aktarma_01_q03",
+  "lesson_id": "tr_at_aktarma_01",
+  "category": "Arac Teknigi",
+  "text": "Seyir sırasında ayağı sürekli debriyaj pedalının üzerinde tutmanın sonucu nedir?",
+  "options": [
+   "Fren mesafesinin kısalması",
+   "Yakıt tüketiminin azalması",
+   "Motor yağının silindirlerde daha iyi dolaşması",
+   "Debriyaj balatasının erken aşınması"
+  ],
+  "correct_index": 3,
+  "explanation": "Sol ayak, kullanılmadığında pedalın yanındaki dayanak yerinde durmalıdır.",
+  "rule": "Ayağı debriyaj pedalı üzerinde tutmak (yarım debriyaj) balatanın erken aşınmasına yol açar.",
+  "option_notes": [
+   "Debriyaja basmak fren mesafesini kısaltmaz.",
+   "Kayan debriyaj enerji kaybına yol açar, tasarruf sağlamaz.",
+   "Debriyaj kullanımı yağ dolaşımını etkilemez.",
+   "Doğru. Yarım basılı pedal balatanın kaymasına ve aşınmasına yol açar."
+  ],
+  "tip": "Sol ayak dinlenme yerinde.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "debriyaj"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_aktarma_01_q04",
+  "lesson_id": "tr_at_aktarma_01",
+  "category": "Arac Teknigi",
+  "text": "Dik bir yokuşu çıkarken küçük vitese geçilmesinin nedeni nedir?",
+  "options": [
+   "Küçük viteste tekerleklere iletilen çekiş gücü daha yüksek olduğu için",
+   "Küçük vites aracın hızını artırdığı için",
+   "Küçük viteste yakıt tüketimi her zaman en düşük olduğu için",
+   "Küçük vites fren sistemini devreye aldığı için"
+  ],
+  "correct_index": 0,
+  "explanation": "Vites kutusu, motor gücünü hız ve kuvvet arasında paylaştırır.",
+  "rule": "Küçük viteslerde çekiş gücü yüksek, hız düşüktür; büyük viteslerde hız yüksek, çekiş gücü düşüktür.",
+  "option_notes": [
+   "Doğru. Küçük vites hız yerine kuvvet sağlar.",
+   "Küçük viteste hız düşük, çekiş gücü yüksektir.",
+   "Küçük viteste devir yüksek olduğu için tüketim genellikle artar.",
+   "Vites fren sistemini doğrudan devreye almaz; motor freni etkisi farklı bir konudur."
+  ],
+  "tip": "Yokuşta küçük vites = güçlü vites.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "hard",
+  "tags": [
+   "vites"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_aktarma_01_q05",
+  "lesson_id": "tr_at_aktarma_01",
+  "category": "Arac Teknigi",
+  "text": "Arkadan itişli araçlarda hareketi vites kutusundan arka aksa ileten parça hangisidir?",
+  "options": [
+   "Kardan mili",
+   "Krank mili",
+   "Eksantrik mili",
+   "Direksiyon mili"
+  ],
+  "correct_index": 0,
+  "explanation": "Önden çekişli araçlarda uzun bir kardan mili bulunmaz.",
+  "rule": "Arkadan itişli araçlarda hareket vites kutusundan kardan mili ile arka akslara iletilir.",
+  "option_notes": [
+   "Doğru. Kardan mili hareketi arka diferansiyele iletir.",
+   "Krank mili motorun içinde piston hareketini dönmeye çevirir.",
+   "Eksantrik mili supapları kontrol eder.",
+   "Direksiyon mili yön vermeye yarar."
+  ],
+  "tip": "Kardan: önden arkaya köprü.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "kardan mili"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_fren_01_q01",
+  "lesson_id": "tr_at_fren_01",
+  "category": "Arac Teknigi",
+  "text": "ABS'nin temel görevi nedir?",
+  "options": [
+   "Ani frenlemede tekerleklerin kilitlenmesini önlemek",
+   "Aracın azami hızını yol koşullarına göre otomatik sınırlamak",
+   "Motor gücünü artırmak",
+   "Lastik basıncını ayarlamak"
+  ],
+  "correct_index": 0,
+  "explanation": "Kilitlenen tekerlek kayar ve direksiyona tepki vermez.",
+  "rule": "ABS, ani frenlemede tekerleklerin kilitlenmesini önleyerek direksiyon hâkimiyetini korur.",
+  "option_notes": [
+   "Doğru. Böylece sürücü frenlerken yön verebilir.",
+   "Hız sınırlama ABS'nin görevi değildir.",
+   "ABS motorla ilgili bir sistem değildir.",
+   "Lastik basıncı ABS tarafından ayarlanmaz."
+  ],
+  "tip": "ABS = frenlerken direksiyon çalışır.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "ABS"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_fren_01_q02",
+  "lesson_id": "tr_at_fren_01",
+  "category": "Arac Teknigi",
+  "text": "ABS'li bir araçta acil frenleme nasıl yapılmalıdır?",
+  "options": [
+   "Fren pedalı hızlıca pompalanmalıdır",
+   "Fren pedalına sonuna kadar ve sürekli basılmalıdır",
+   "Önce el freni sertçe çekilmelidir",
+   "Pedala hafifçe dokunup motor freninin aracı durdurması beklenmelidir"
+  ],
+  "correct_index": 1,
+  "explanation": "Pedalda hissedilen titreşim ABS'nin devrede olduğunu gösterir.",
+  "rule": "ABS'li araçta acil frenlemede pedala sonuna kadar ve sürekli basılır, pompalama yapılmaz.",
+  "option_notes": [
+   "Pompalama ABS'siz araçlarda önerilen eski bir yöntemdir; ABS'li araçta frenlemeyi zayıflatır.",
+   "Doğru. ABS kilitlenmeyi kendisi önler; pedal bırakılmaz.",
+   "El freni arka tekerlekleri kilitleyip savrulmaya yol açar.",
+   "Acil durumda tam fren gücü gerekir."
+  ],
+  "tip": "ABS varsa bas ve bırakma.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "ABS",
+   "acil fren"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_fren_01_q03",
+  "lesson_id": "tr_at_fren_01",
+  "category": "Arac Teknigi",
+  "text": "Uzun bir yokuş inişinde sürekli fren kullanmanın sakıncası nedir?",
+  "options": [
+   "Frenlerin aşırı ısınıp etkisini yitirmesi",
+   "Motorun hararet yapması",
+   "Akünün boşalması",
+   "Lastik basıncının hızla düşüp sıfırlanması"
+  ],
+  "correct_index": 0,
+  "explanation": "Motor freni, inişte frenlerin yükünü azaltır.",
+  "rule": "Uzun inişlerde sürekli fren kullanmak frenleri aşırı ısıtır ve etkisini azaltır; motor freninden yararlanılır.",
+  "option_notes": [
+   "Doğru. Isınan balata ve diskler fren gücünü kaybeder.",
+   "Sürekli fren motor sıcaklığını doğrudan artırmaz.",
+   "Fren kullanımı aküyü boşaltmaz.",
+   "Fren lastik basıncını sıfırlamaz."
+  ],
+  "tip": "İnişte vites frenlesin, pedal dinlensin.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "fren",
+   "eğim"
+  ],
+  "visual_key": "steep_down"
+ },
+ {
+  "id": "tr_at_fren_01_q04",
+  "lesson_id": "tr_at_fren_01",
+  "category": "Arac Teknigi",
+  "text": "Fren hidroliğinin belirli aralıklarla değiştirilmesinin nedeni nedir?",
+  "options": [
+   "Motor yağıyla karışması",
+   "Zamanla nem çekerek etkisini yitirmesi",
+   "Soğukta donarak boruların içinde kristalleşmesi",
+   "Yakıt tüketimini artırması"
+  ],
+  "correct_index": 1,
+  "explanation": "Nemli hidrolik yoğun frenlemede buharlaşarak pedalın boşa gitmesine yol açabilir.",
+  "rule": "Fren hidroliği zamanla nem çeker; üreticinin önerdiği aralıklarla değiştirilir.",
+  "option_notes": [
+   "Fren hidroliği ayrı bir kapalı devrededir.",
+   "Doğru. Nem, hidroliğin kaynama noktasını düşürür ve fren etkisini azaltır.",
+   "Asıl sorun nem çekmesidir.",
+   "Fren hidroliğinin yakıt tüketimiyle ilgisi yoktur."
+  ],
+  "tip": "Hidrolik nem çeker, frenin gücü gider.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "hard",
+  "tags": [
+   "fren hidroliği"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_fren_01_q05",
+  "lesson_id": "tr_at_fren_01",
+  "category": "Arac Teknigi",
+  "text": "Gösterge panelindeki fren uyarı lambası el freni indirilmiş olmasına rağmen yanıyorsa ne düşünülmelidir?",
+  "options": [
+   "Motor yağı fazladır",
+   "Akü tam dolmuştur",
+   "Yakıt deposu tamamen doludur ve havalandırma kapalıdır",
+   "Fren hidroliği seviyesi düşmüş olabilir"
+  ],
+  "correct_index": 3,
+  "explanation": "Fren uyarısı ihmal edilmemesi gereken kırmızı lambalardandır.",
+  "rule": "Fren uyarı lambası, el freni çekiliyken veya fren hidroliği seviyesi düştüğünde yanar.",
+  "option_notes": [
+   "Yağ seviyesi fren lambasıyla bildirilmez.",
+   "Dolu akü uyarı lambası yakmaz.",
+   "Yakıt seviyesi fren lambasıyla bildirilmez.",
+   "Doğru. Hidrolik seviyesinin düşmesi kaçak veya balata aşınmasına işaret eder."
+  ],
+  "tip": "El freni inik + fren lambası = hidrolik kontrol.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "fren",
+   "gösterge"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_fren_01_q06",
+  "lesson_id": "tr_at_fren_01",
+  "category": "Arac Teknigi",
+  "text": "El freninin (park freninin) temel görevi nedir?",
+  "options": [
+   "Yüksek hızda aracı hızla durdurmak",
+   "Aracı park hâlinde sabit tutmak",
+   "Virajda aracı döndürmek",
+   "ABS'yi devreye almak"
+  ],
+  "correct_index": 1,
+  "explanation": "Eğimde park ederken el freni çekilir ve uygun vites takılır.",
+  "rule": "El freni aracı park hâlinde sabit tutar; seyir hâlinde ani çekilirse arka tekerlekleri kilitleyebilir.",
+  "option_notes": [
+   "Seyir hâlinde ani el freni savrulmaya yol açar.",
+   "Doğru. El freni aracı park hâlinde kaymaya karşı tutar.",
+   "El freniyle döndürme tehlikelidir ve kural dışıdır.",
+   "El freni ABS'yi devreye almaz."
+  ],
+  "tip": "El freni park için.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "el freni"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_fren_01_q07",
+  "lesson_id": "tr_at_fren_01",
+  "category": "Arac Teknigi",
+  "text": "ABS'nin kaygan zeminde frenleme sırasında sağladığı asıl avantaj hangisidir?",
+  "options": [
+   "Frenlerken direksiyonla engelden kaçabilmeyi sağlaması",
+   "Her koşulda fren mesafesini yarıya indirmesi",
+   "Takip mesafesini gereksiz kılması",
+   "Lastiklerin aşınmasını tamamen önlemesi"
+  ],
+  "correct_index": 0,
+  "explanation": "ABS'ye güvenip mesafeyi kısaltmak yanlış bir davranıştır.",
+  "rule": "ABS'nin temel faydası, ani frenlemede tekerlekler kilitlenmediği için direksiyon hâkimiyetinin korunmasıdır.",
+  "option_notes": [
+   "Doğru. Tekerlekler kilitlenmediği için araç yön değiştirebilir.",
+   "ABS fren mesafesini her koşulda kısaltmaz; gevşek zeminde uzatabilir de.",
+   "ABS takip mesafesi kuralını ortadan kaldırmaz.",
+   "ABS lastik aşınmasını tamamen önlemez."
+  ],
+  "tip": "ABS mesafe değil yön kazandırır.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "hard",
+  "tags": [
+   "ABS"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_direksiyon_01_q01",
+  "lesson_id": "tr_at_direksiyon_01",
+  "category": "Arac Teknigi",
+  "text": "Düz bir yolda direksiyon serbest bırakıldığında aracın sürekli bir tarafa çekmesinin olası nedeni hangisidir?",
+  "options": [
+   "Motor yağı seviyesinin MIN altında olması",
+   "Akünün zayıf olması",
+   "Rot ayarının bozuk olması",
+   "Antifrizin eksik olması"
+  ],
+  "correct_index": 2,
+  "explanation": "İki taraftaki lastik basıncının farklı olması da çekmeye yol açabilir.",
+  "rule": "Rot ayarı bozuk araç düz yolda bir tarafa çeker ve lastikler düzensiz aşınır.",
+  "option_notes": [
+   "Yağ seviyesi aracın yönünü etkilemez.",
+   "Akü aracın yön tutmasını etkilemez.",
+   "Doğru. Rot ayarı bozukluğu aracı bir tarafa çeker.",
+   "Antifriz soğutma sistemiyle ilgilidir."
+  ],
+  "tip": "Çekiyorsa rot.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "rot"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_direksiyon_01_q02",
+  "lesson_id": "tr_at_direksiyon_01",
+  "category": "Arac Teknigi",
+  "text": "Belirli bir hızda direksiyonda titreme hissedilmesinin en olası nedeni hangisidir?",
+  "options": [
+   "Fren hidroliği seviyesinin eksik olması",
+   "Tekerlek balansının bozuk olması",
+   "Termostatın arızalı olması",
+   "Sigortanın atmış olması"
+  ],
+  "correct_index": 1,
+  "explanation": "Balans, tekerleğe küçük ağırlıklar takılarak ayarlanır.",
+  "rule": "Balans ayarı bozuk tekerlek belirli hızlarda direksiyonda titremeye yol açar.",
+  "option_notes": [
+   "Hidrolik eksikliği direksiyonda titreme değil fren zayıflığı yapar.",
+   "Doğru. Balansı bozuk tekerlek belirli hızlarda titreşim yapar.",
+   "Termostat motor sıcaklığıyla ilgilidir.",
+   "Sigorta elektrik devresini etkiler, tekerleği değil."
+  ],
+  "tip": "Titriyorsa balans.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "balans"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_direksiyon_01_q03",
+  "lesson_id": "tr_at_direksiyon_01",
+  "category": "Arac Teknigi",
+  "text": "Amortisörlerin görevi nedir?",
+  "options": [
+   "Motora giden havayı temizlemek",
+   "Ani frenlemede tekerleklerin kilitlenmesini elektronik olarak önlemek",
+   "Yayların salınımını sönümleyerek tekerleklerin yolla temasını korumak",
+   "Vites geçişlerini yumuşatmak"
+  ],
+  "correct_index": 2,
+  "explanation": "Yay darbeyi karşılar; amortisör yayın sürekli sallanmasını engeller.",
+  "rule": "Amortisörler yayların salınımını sönümler; bozuk amortisör yol tutuşunu azaltır.",
+  "option_notes": [
+   "Bu hava filtresinin görevidir.",
+   "Tekerlek kilitlenmesini önlemek ABS'nin görevidir.",
+   "Doğru. Amortisör zıplamayı ve yalpalamayı önler.",
+   "Vites geçişleri debriyaj ve senkromeçle ilgilidir."
+  ],
+  "tip": "Yay zıplatır, amortisör durdurur.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "amortisör"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_direksiyon_01_q04",
+  "lesson_id": "tr_at_direksiyon_01",
+  "category": "Arac Teknigi",
+  "text": "Amortisörleri bozuk bir araçta aşağıdakilerden hangisi görülür?",
+  "options": [
+   "Fren mesafesinin uzaması ve virajda yalpalama",
+   "Yakıt tüketiminin uzun yolda belirgin şekilde azalması",
+   "Motor gücünün artması",
+   "Akünün daha hızlı şarj olması"
+  ],
+  "correct_index": 0,
+  "explanation": "Amortisör kontrolü güvenlik açısından fren kontrolü kadar önemlidir.",
+  "rule": "Amortisörü bozuk araç zıplar, virajda yalpalar, yol tutuşu azalır ve fren mesafesi uzar.",
+  "option_notes": [
+   "Doğru. Tekerlek yoldan sekerek tutuşu kaybeder.",
+   "Bozuk amortisör tüketimi azaltmaz.",
+   "Süspansiyon motor gücünü etkilemez.",
+   "Amortisörün şarj sistemine etkisi yoktur."
+  ],
+  "tip": "Zıplayan araç geç durur.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "hard",
+  "tags": [
+   "amortisör",
+   "fren mesafesi"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_direksiyon_01_q05",
+  "lesson_id": "tr_at_direksiyon_01",
+  "category": "Arac Teknigi",
+  "text": "Hidrolik direksiyonlu bir araçta motor çalışmıyorken direksiyonun ağır dönmesinin nedeni nedir?",
+  "options": [
+   "Lastiklerin aşırı şişirilmiş olması",
+   "Direksiyon destek sisteminin motor çalışmadan devreye girmemesi",
+   "Fren hidroliğinin bitmiş olması",
+   "Antifrizin donmuş olması"
+  ],
+  "correct_index": 1,
+  "explanation": "Seyir hâlinde motor stop ederse direksiyon ağırlaşacağı için sürücü buna hazırlıklı olmalıdır.",
+  "rule": "Hidrolik direksiyon destekli araçlarda motor çalışmazken direksiyon belirgin şekilde ağırlaşır.",
+  "option_notes": [
+   "Motor kapalıyken ağırlaşmanın nedeni destek sistemidir.",
+   "Doğru. Hidrolik pompa motorla çalışır.",
+   "Fren hidroliği direksiyonla ilgili değildir.",
+   "Antifriz direksiyon sistemini etkilemez."
+  ],
+  "tip": "Motor durunca direksiyon ağırlaşır.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "direksiyon"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_direksiyon_01_q06",
+  "lesson_id": "tr_at_direksiyon_01",
+  "category": "Arac Teknigi",
+  "text": "Bir çukura sertçe girildikten sonra hangi kontrolün yaptırılması önerilir?",
+  "options": [
+   "Rot ve balans ayarının kontrolü",
+   "Motor yağının ve yağ filtresinin değiştirilmesi",
+   "Antifriz oranının ölçülmesi",
+   "Sigortaların değiştirilmesi"
+  ],
+  "correct_index": 0,
+  "explanation": "Ayar bozukluğu lastik ömrünü kısaltır ve yol tutuşunu azaltır.",
+  "rule": "Lastik değiştirildiğinde veya sert darbe alındığında rot ve balans kontrol ettirilmelidir.",
+  "option_notes": [
+   "Doğru. Sert darbeler rot ve balans ayarını bozabilir.",
+   "Çukur darbesi motor yağını etkilemez.",
+   "Darbenin soğutma sıvısına etkisi beklenmez.",
+   "Çukur sigortaları etkilemez."
+  ],
+  "tip": "Sert darbe = ön düzen kontrolü.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "rot",
+   "balans"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_lastik_01_q01",
+  "lesson_id": "tr_at_lastik_01",
+  "category": "Arac Teknigi",
+  "text": "Lastik basıncı ne zaman ölçülmelidir?",
+  "options": [
+   "Lastikler soğukken",
+   "Uzun yolculuktan hemen sonra",
+   "Yalnız lastik patladığında",
+   "Sadece yaz aylarında"
+  ],
+  "correct_index": 0,
+  "explanation": "Basınç ayda en az bir kez ve uzun yol öncesinde kontrol edilmelidir.",
+  "rule": "Lastik basıncı lastikler soğukken ve üreticinin belirttiği değerlere göre ölçülür.",
+  "option_notes": [
+   "Doğru. Sıcak lastikte basınç olduğundan yüksek görünür.",
+   "Isınan hava basıncı yükseltir; ölçüm yanıltıcı olur.",
+   "Basınç düzenli aralıklarla kontrol edilmelidir.",
+   "Basınç her mevsim kontrol edilir; soğukta düşer."
+  ],
+  "tip": "Soğuk lastik, doğru basınç.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "lastik basıncı"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_lastik_01_q02",
+  "lesson_id": "tr_at_lastik_01",
+  "category": "Arac Teknigi",
+  "text": "Lastiğin her iki kenarından fazla aşınması genellikle neyi gösterir?",
+  "options": [
+   "Lastik basıncının yüksek olduğunu",
+   "Balansın çok iyi olduğunu",
+   "Lastik basıncının düşük olduğunu",
+   "Lastiğin yeni olduğunu"
+  ],
+  "correct_index": 2,
+  "explanation": "Aşınma şekli lastiğin nasıl kullanıldığını anlatır.",
+  "rule": "Düşük basınçlı lastik kenarlardan, aşırı basınçlı lastik ortadan fazla aşınır.",
+  "option_notes": [
+   "Yüksek basınç lastiğin ortasını aşındırır.",
+   "Balans bozukluğu düzensiz, lekeli aşınmaya yol açar.",
+   "Doğru. Düşük basınçta lastik kenarları üzerine basar.",
+   "Yeni lastikte belirgin aşınma olmaz."
+  ],
+  "tip": "Kenar = havasız, orta = fazla hava.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "lastik aşınması"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_lastik_01_q03",
+  "lesson_id": "tr_at_lastik_01",
+  "category": "Arac Teknigi",
+  "text": "Lastiğin sırt ortasından fazla aşınmasının nedeni hangisidir?",
+  "options": [
+   "Lastik basıncının sürekli yüksek tutulması",
+   "Lastik basıncının üretici değerinin sürekli altında tutulması",
+   "Rot ayarının tamamen doğru olması",
+   "Aracın az kullanılması"
+  ],
+  "correct_index": 0,
+  "explanation": "Aşırı basınç yol tutuşunu da azaltır.",
+  "rule": "Aşırı basınçlı lastik ortadan fazla aşınır.",
+  "option_notes": [
+   "Doğru. Aşırı şişirilmiş lastik ortasından basar.",
+   "Düşük basınç kenarları aşındırır.",
+   "Doğru rot ayarı düzgün aşınma sağlar.",
+   "Az kullanım ortadan aşınmaya yol açmaz."
+  ],
+  "tip": "Fazla hava ortayı yer.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "hard",
+  "tags": [
+   "lastik aşınması"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_lastik_01_q04",
+  "lesson_id": "tr_at_lastik_01",
+  "category": "Arac Teknigi",
+  "text": "Otomobillerde lastik diş derinliğinin en az kaç mm olması gerekir?",
+  "options": [
+   "1,0",
+   "1,6",
+   "3,0",
+   "4,0"
+  ],
+  "correct_index": 1,
+  "explanation": "Diş derinliği azaldıkça ıslak zeminde fren mesafesi uzar.",
+  "rule": "Otomobil, kamyonet ve minibüs lastiklerinde diş derinliği 1,6 mm'nin altında olmamalıdır.",
+  "option_notes": [
+   "1,0 mm su tahliyesi için yetersizdir.",
+   "Doğru. Otomobillerde asgari diş derinliği 1,6 mm'dir.",
+   "3 mm güvenlik açısından önerilebilir ama yasal alt sınır değildir.",
+   "4 mm, kış lastiği zorunluluğunda ağır taşıtlar için belirlenen değerdir."
+  ],
+  "tip": "Bir virgül altı milimetre: son sınır.",
+  "source": "Kış Lastiği Kullanma Zorunluluğu ile İlgili Usul ve Esaslar Hakkında Tebliğ md. 6-7",
+  "difficulty": "medium",
+  "tags": [
+   "diş derinliği"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_lastik_01_q05",
+  "lesson_id": "tr_at_lastik_01",
+  "category": "Arac Teknigi",
+  "text": "Lastik yanağındaki M+S işareti neyi gösterir?",
+  "options": [
+   "Lastiğin azami hız sınıfını",
+   "Lastiğin çamur ve kar koşullarına uygun kış lastiği olduğunu",
+   "Lastiğin üretim tarihini",
+   "Lastiğin yalnız yazın kullanılacağını"
+  ],
+  "correct_index": 1,
+  "explanation": "Dağ-kar tanesi sembolü de kış lastiğini gösterir.",
+  "rule": "Kış lastikleri yanaklarındaki M+S işareti, M+S ile kar tanesi veya yalnız kar tanesi sembolüyle tanınır.",
+  "option_notes": [
+   "Hız sınıfı ayrı bir harfle gösterilir.",
+   "Doğru. M+S (mud and snow) kış lastiği işaretidir.",
+   "Üretim tarihi DOT kodundaki rakamlarla gösterilir.",
+   "M+S kış koşullarına uygunluğu belirtir."
+  ],
+  "tip": "M+S = Mud + Snow.",
+  "source": "Kış Lastiği Kullanma Zorunluluğu ile İlgili Usul ve Esaslar Hakkında Tebliğ md. 6-7",
+  "difficulty": "easy",
+  "tags": [
+   "kış lastiği"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_lastik_01_q06",
+  "lesson_id": "tr_at_lastik_01",
+  "category": "Arac Teknigi",
+  "text": "Islak yolda yüksek hızla giderken lastiklerin yolla temasının kesilip aracın su üzerinde kayması olayına ne denir?",
+  "options": [
+   "Su kızağı (aquaplaning)",
+   "Patinaj",
+   "Arkadan savrulma (drift)",
+   "Hararet"
+  ],
+  "correct_index": 0,
+  "explanation": "Hız ve aşınmış lastik su kızağı riskini artırır.",
+  "rule": "Islak yolda lastik suyu tahliye edemezse lastik ile yol arasında su tabakası oluşur ve araç kızaklar.",
+  "option_notes": [
+   "Doğru. Lastik suyu tahliye edemediğinde su tabakası üzerinde kızaklar.",
+   "Patinaj, tahrik tekerleklerinin yerinde dönmesidir.",
+   "Savrulma arka tarafın kontrolsüz kaymasıdır; nedeni su tabakası olmak zorunda değildir.",
+   "Hararet motorun aşırı ısınmasıdır."
+  ],
+  "tip": "Su kızağında gazı bırak, direksiyonu sabit tut.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "hard",
+  "tags": [
+   "su kızağı"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_lastik_01_q07",
+  "lesson_id": "tr_at_lastik_01",
+  "category": "Arac Teknigi",
+  "text": "Su kızağına giren bir araçta sürücü ne yapmalıdır?",
+  "options": [
+   "Sert biçimde frene basmalıdır",
+   "Gazı yavaşça bırakıp ani fren ve direksiyon hareketinden kaçınmalıdır",
+   "Direksiyonu hızla sağa sola çevirmelidir",
+   "Gaza basarak sudan hızla çıkmalıdır"
+  ],
+  "correct_index": 1,
+  "explanation": "Tutunma geri geldiğinde direksiyon düz olmalıdır.",
+  "rule": "Su kızağında gaz yavaşça bırakılır, ani fren ve ani direksiyon hareketinden kaçınılır.",
+  "option_notes": [
+   "Ani fren tekerlekleri kilitleyip kontrolü tamamen kaybettirir.",
+   "Doğru. Araç yavaşladıkça lastikler yeniden yola tutunur.",
+   "Ani direksiyon, tutunma geri geldiğinde savrulmaya yol açar.",
+   "Hızlanmak su kızağını derinleştirir."
+  ],
+  "tip": "Kızakta sakin ayak, sabit el.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "su kızağı"
+  ],
+  "visual_key": "slippery"
+ },
+ {
+  "id": "tr_at_bakim_01_q01",
+  "lesson_id": "tr_at_bakim_01",
+  "category": "Arac Teknigi",
+  "text": "Gösterge panelinde seyir hâlinde kırmızı bir uyarı lambası yanarsa genel kural nedir?",
+  "options": [
+   "Lamba sönene kadar hızlanarak devam edilir",
+   "Güvenli bir yerde durulup sorun kontrol edilir",
+   "Lamba görmezden gelinip bir sonraki bakımda bakılır",
+   "Radyo kapatılırsa lamba söner"
+  ],
+  "correct_index": 1,
+  "explanation": "Kırmızı = acil; sarı = yakında; yeşil/mavi = bilgi.",
+  "rule": "Kırmızı uyarı lambaları güvenliği veya motoru tehdit eden durumları bildirir; seyir hâlinde yanarsa güvenli yerde durulur.",
+  "option_notes": [
+   "Hızlanmak arızayı büyütür.",
+   "Doğru. Kırmızı lambalar acil müdahale gerektiren arızaları gösterir.",
+   "Kırmızı uyarı ertelenemez.",
+   "Uyarı lambaları radyoyla ilgili değildir."
+  ],
+  "tip": "Panelde kırmızı = sağa çek.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "gösterge"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_bakim_01_q02",
+  "lesson_id": "tr_at_bakim_01",
+  "category": "Arac Teknigi",
+  "text": "Gösterge panelinde sarı renkli motor arıza lambası yanarsa doğru davranış hangisidir?",
+  "options": [
+   "Aracı dikkatle kullanıp en kısa sürede servise götürmek",
+   "Motoru hemen kapatıp aracı yol ortasında bırakmak",
+   "Lambayı tamamen önemsemeyip sürüşe sınırsız devam etmek",
+   "Gaza basarak lambanın sönmesini sağlamak"
+  ],
+  "correct_index": 0,
+  "explanation": "Sarı lambalar 'yakında ilgilen' anlamı taşır.",
+  "rule": "Sarı veya turuncu lambalar arıza ya da dikkat gerektiren durumları bildirir; araç en kısa sürede servise götürülür.",
+  "option_notes": [
+   "Doğru. Sarı lamba arızaya işaret eder; servis kontrolü gerekir.",
+   "Yol ortasında durmak tehlikelidir; sarı lamba anında durmayı gerektirmez.",
+   "Sarı lamba ihmal edilirse arıza büyüyebilir.",
+   "Gaza basmak arızayı gidermez."
+  ],
+  "tip": "Sarı = servis randevusu.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "gösterge",
+   "motor arıza"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_bakim_01_q03",
+  "lesson_id": "tr_at_bakim_01",
+  "category": "Arac Teknigi",
+  "text": "Gösterge panelinde mavi renkte yanan far simgesi neyi gösterir?",
+  "options": [
+   "Far ampulünün yandığını (arızalandığını)",
+   "Sis farlarının bozulduğunu",
+   "Uzun farların açık olduğunu",
+   "Akünün zayıfladığını"
+  ],
+  "correct_index": 2,
+  "explanation": "Uzun far simgesi yanarken karşılaşmada kısa fara geçilmelidir.",
+  "rule": "Mavi ve yeşil gösterge lambaları bir sistemin çalıştığını bildirir; mavi far simgesi uzun farın açık olduğunu gösterir.",
+  "option_notes": [
+   "Mavi simge arıza değil, uzun farın açık olduğu bilgisidir.",
+   "Sis farı farklı bir simgeyle gösterilir.",
+   "Doğru. Mavi far simgesi uzun far göstergesidir.",
+   "Akü uyarısı kırmızı akü simgesiyle gösterilir."
+  ],
+  "tip": "Mavi far = uzun far açık.",
+  "source": "MEB MTSK Araç Tekniği dersi; Karayolları Trafik Yönetmeliği md. 127",
+  "difficulty": "medium",
+  "tags": [
+   "gösterge",
+   "far"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_bakim_01_q04",
+  "lesson_id": "tr_at_bakim_01",
+  "category": "Arac Teknigi",
+  "text": "Yola çıkmadan önce yapılacak kontrollerden biri hangisidir?",
+  "options": [
+   "Egzoz borusunun iç çapının ölçülmesi",
+   "Lastik basıncı ve ışıkların kontrolü",
+   "Motor bloğunun sökülmesi",
+   "Vites kutusunun yağının boşaltılması"
+  ],
+  "correct_index": 1,
+  "explanation": "Kısa bir kontrol uzun bir arızayı önler.",
+  "rule": "Yola çıkmadan önce sıvı seviyeleri, lastikler, ışıklar, silecekler ve aynalar kontrol edilir.",
+  "option_notes": [
+   "Bu, günlük sürüş öncesi kontrol kapsamında değildir.",
+   "Doğru. Lastikler ve ışıklar temel güvenlik kontrolleridir.",
+   "Motor sökmek bakım değil, ağır onarımdır.",
+   "Bu işlem servis işidir ve günlük kontrol değildir."
+  ],
+  "tip": "Lastik – ışık – sıvı – ayna.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "bakım",
+   "sürüş öncesi"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_bakim_01_q05",
+  "lesson_id": "tr_at_bakim_01",
+  "category": "Arac Teknigi",
+  "text": "Aşağıdakilerden hangisi sürüş öncesi kontrol edilmesi gereken sıvılardan biri değildir?",
+  "options": [
+   "Motor yağı seviyesi",
+   "Fren hidroliğinin depodaki seviyesi",
+   "Akü elektrolitinin kaynama noktası",
+   "Cam suyu seviyesi"
+  ],
+  "correct_index": 2,
+  "explanation": "Sürücü kontrolleri gözle yapılabilen basit kontrollerdir.",
+  "rule": "Sürüş öncesi motor yağı, soğutma sıvısı, fren hidroliği ve cam suyu seviyeleri kontrol edilir.",
+  "option_notes": [
+   "Motor yağı seviyesi sürücünün düzenli kontrol etmesi gereken bir sıvıdır.",
+   "Fren hidroliği seviyesi güvenlik için düzenli kontrol edilir.",
+   "Doğru. Sürücünün böyle bir ölçüm yapması beklenmez; diğerleri temel sıvı kontrolleridir.",
+   "Cam suyu görüş güvenliği için kontrol edilir."
+  ],
+  "tip": "Dört sıvı: yağ, su, fren, cam.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "hard",
+  "tags": [
+   "bakım"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_bakim_01_q06",
+  "lesson_id": "tr_at_bakim_01",
+  "category": "Arac Teknigi",
+  "text": "Sürüşe başlamadan önce aynalar ne zaman ayarlanmalıdır?",
+  "options": [
+   "Seyir hâlinde, ilk virajdan sonra",
+   "Sürücü koltuğu ayarlandıktan sonra, araç hareket etmeden önce",
+   "Yalnız geri manevra yaparken",
+   "Hiçbir zaman; fabrika ayarı yeterlidir"
+  ],
+  "correct_index": 1,
+  "explanation": "Önce koltuk, sonra ayna; aksi hâlde ayna ayarı bozulur.",
+  "rule": "Koltuk, direksiyon ve aynalar araç hareket etmeden önce sürüş pozisyonuna göre ayarlanır.",
+  "option_notes": [
+   "Seyir hâlinde ayna ayarlamak dikkati dağıtır.",
+   "Doğru. Ayna ayarı sürücünün oturma pozisyonuna göre yapılır.",
+   "Aynalar her sürüşten önce ayarlanmalıdır.",
+   "Ayna ayarı her sürücüye göre değişir."
+  ],
+  "tip": "Koltuk → ayna → kemer → kontak.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "ayna",
+   "sürüş öncesi"
+  ],
+  "visual_key": null
  }
 ]

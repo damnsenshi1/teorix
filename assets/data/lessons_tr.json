@@ -2218,5 +2218,234 @@
   "sources": [
    "MEB MTSK Araç Tekniği dersi"
   ]
+ },
+ {
+  "id": "tr_at_aktarma_01",
+  "category": "Arac Teknigi",
+  "module": "Aktarma ve Fren",
+  "order": 49,
+  "title": "Debriyaj, vites kutusu ve diferansiyel",
+  "minutes": 8,
+  "summary": "Motorun gücünü tekerleklere ileten aktarma organlarını; debriyajın, vites kutusunun ve diferansiyelin görevlerini açıklar.",
+  "sections": [
+   {
+    "heading": "Debriyaj ve vites kutusu",
+    "body": "Debriyaj, motor ile vites kutusu arasındaki hareket iletimini isteğe bağlı olarak keser ve yeniden bağlar; kalkışta ve vites değiştirirken kullanılır. Seyir sırasında ayağı debriyaj pedalının üzerinde tutmak (yarım debriyaj) balatanın erken aşınmasına yol açar. Vites kutusu, motorun devrini ve gücünü yol koşullarına göre ayarlar: küçük viteslerde çekiş gücü yüksek, hız düşüktür; büyük viteslerde hız yüksek, çekiş gücü düşüktür. Geri vites aracın geriye gitmesini sağlar.",
+    "bullets": [
+     "Debriyaj: motor–vites kutusu bağlantısını keser/bağlar.",
+     "Küçük vites: güç; büyük vites: hız.",
+     "Ayağı pedalda tutma."
+    ]
+   },
+   {
+    "heading": "Kardan ve diferansiyel",
+    "body": "Arkadan itişli araçlarda hareket vites kutusundan kardan mili ile arka akslara iletilir. Diferansiyel, virajlarda dış tekerleğin iç tekerlekten daha fazla yol almasına imkân vererek tekerleklerin farklı hızlarda dönmesini sağlar; böylece lastikler sürüklenmez ve araç virajı rahat döner. Önden çekişli araçlarda diferansiyel ve vites kutusu çoğunlukla tek gövde içindedir ve hareket tekerleklere aks milleriyle iletilir.",
+    "bullets": [
+     "Diferansiyel: virajda iç-dış tekerlek hız farkı.",
+     "Kardan mili: vites kutusu → arka aks."
+    ]
+   }
+  ],
+  "key_points": [
+   "Debriyaj motor ile vites kutusu arasındaki bağlantıyı keser ve bağlar.",
+   "Diferansiyel virajda tekerleklerin farklı hızda dönmesini sağlar.",
+   "Küçük viteste çekiş gücü yüksektir."
+  ],
+  "exam_tips": [
+   "Diferansiyel sorularında anahtar kelime 'viraj'dır.",
+   "Yarım debriyaj alışkanlığı balatayı aşındırır."
+  ],
+  "tags": [
+   "debriyaj",
+   "vites",
+   "diferansiyel"
+  ],
+  "sources": [
+   "MEB MTSK Araç Tekniği dersi"
+  ]
+ },
+ {
+  "id": "tr_at_fren_01",
+  "category": "Arac Teknigi",
+  "module": "Aktarma ve Fren",
+  "order": 50,
+  "title": "Fren sistemleri ve ABS",
+  "minutes": 9,
+  "summary": "Hidrolik fren sistemini, fren hidroliğini, ABS'nin çalışmasını, el frenini ve uzun inişlerde fren ısınmasını açıklar.",
+  "sections": [
+   {
+    "heading": "Hidrolik fren ve hidrolik",
+    "body": "Otomobillerde servis freni çoğunlukla hidroliktir: pedala uygulanan kuvvet ana merkezde basınca dönüşür ve fren hidroliği aracılığıyla tekerleklerdeki disk veya kampanalara iletilir. Fren hidroliği zamanla nem çektiği için etkisini yitirir ve üreticinin önerdiği aralıklarla değiştirilir; seviyesi depodaki MIN-MAX işaretleri arasında olmalıdır. Fren uyarı lambası yanıyorsa hidrolik seviyesi düşmüş veya el freni çekili olabilir. Uzun yokuş inişlerinde sürekli fren kullanmak balata ve diskleri aşırı ısıtır, fren etkisi azalır; bu nedenle motor freninden yararlanılır.",
+    "bullets": [
+     "Fren hidroliği nem çeker, periyodik değişir.",
+     "Uzun inişte sürekli fren → ısınma, etki kaybı.",
+     "Motor freni kullan."
+    ]
+   },
+   {
+    "heading": "ABS ve el freni",
+    "body": "ABS (kilitlenmeyi önleyici fren sistemi), ani frenlemede tekerleklerin kilitlenmesini önleyerek sürücünün direksiyon hâkimiyetini korumasını sağlar. ABS'li araçta acil durumda frene sonuna kadar ve sürekli basılır, pompalama yapılmaz; pedalda hissedilen titreşim sistemin çalıştığını gösterir. ABS her koşulda fren mesafesini kısaltmaz; asıl faydası frenlerken yön verebilmektir. El (park) freni aracı park hâlinde sabit tutar; seyir hâlinde ani çekilirse arka tekerlekleri kilitleyerek savrulmaya yol açabilir.",
+    "bullets": [
+     "ABS: kilitlenme yok, direksiyon hâkimiyeti var.",
+     "ABS'de pedala sürekli bas, pompalama.",
+     "El freni park içindir."
+    ]
+   }
+  ],
+  "key_points": [
+   "ABS tekerleklerin kilitlenmesini önler ve direksiyon hâkimiyeti sağlar.",
+   "ABS'li araçta acil frende pedala sürekli basılır.",
+   "Fren hidroliği nem çektiği için periyodik değiştirilir."
+  ],
+  "exam_tips": [
+   "'ABS fren mesafesini her zaman kısaltır' ifadesi yanlıştır.",
+   "Uzun inişte doğru cevap motor freni ve küçük vitestir."
+  ],
+  "tags": [
+   "fren",
+   "ABS"
+  ],
+  "sources": [
+   "MEB MTSK Araç Tekniği dersi"
+  ]
+ },
+ {
+  "id": "tr_at_direksiyon_01",
+  "category": "Arac Teknigi",
+  "module": "Direksiyon, Süspansiyon ve Lastik",
+  "order": 51,
+  "title": "Direksiyon ve süspansiyon",
+  "minutes": 8,
+  "summary": "Rot ve balans ayarı bozukluklarının belirtilerini, amortisörün görevini ve hidrolik direksiyonu açıklar.",
+  "sections": [
+   {
+    "heading": "Rot ve balans",
+    "body": "Rot (ön düzen) ayarı, tekerleklerin yola doğru açıyla basmasını sağlar. Rot ayarı bozuk araç düz yolda bir tarafa çeker ve lastikler düzensiz aşınır. Balans ayarı, tekerleğin ağırlığının çevresine eşit dağılmasını sağlar; balansı bozuk tekerlek belirli hızlarda direksiyonda titremeye yol açar. Lastik değiştirildiğinde veya bir çukura sert girildiğinde rot ve balans kontrol ettirilmelidir. Hidrolik veya elektrikli direksiyon destekli araçlarda motor çalışmazken direksiyon belirgin şekilde ağırlaşır.",
+    "bullets": [
+     "Rot bozuk: araç bir yana çeker.",
+     "Balans bozuk: direksiyon titrer.",
+     "Lastik değişince ayar kontrolü."
+    ]
+   },
+   {
+    "heading": "Süspansiyon",
+    "body": "Süspansiyon sistemi yaylar ve amortisörlerden oluşur; yolun bozukluklarından gelen darbeleri karşılar ve tekerleklerin yolla temasını korur. Yaylar darbeyi karşılar, amortisörler ise yayların salınımını sönümler. Amortisörü bozuk araç bozuk yolda zıplar, virajda yalpalar, yol tutuşu azalır ve fren mesafesi uzar. Ayrıca lastiklerde düzensiz aşınma görülebilir.",
+    "bullets": [
+     "Yay: darbeyi karşılar; amortisör: salınımı söndürür.",
+     "Bozuk amortisör: zıplama, uzun fren mesafesi."
+    ]
+   }
+  ],
+  "key_points": [
+   "Rot ayarı bozuk araç bir tarafa çeker.",
+   "Balans bozukluğu direksiyonda titreme yapar.",
+   "Amortisör yay salınımını sönümler."
+  ],
+  "exam_tips": [
+   "'Direksiyon titriyor' → balans; 'araç bir yana çekiyor' → rot ayarı veya lastik basıncı.",
+   "Bozuk amortisör fren mesafesini de uzatır."
+  ],
+  "tags": [
+   "rot",
+   "balans",
+   "amortisör"
+  ],
+  "sources": [
+   "MEB MTSK Araç Tekniği dersi"
+  ]
+ },
+ {
+  "id": "tr_at_lastik_01",
+  "category": "Arac Teknigi",
+  "module": "Direksiyon, Süspansiyon ve Lastik",
+  "order": 52,
+  "title": "Lastikler",
+  "minutes": 9,
+  "summary": "Lastik basıncının kontrolünü, aşınma şekillerini, diş derinliğini, kış lastiği işaretlerini ve su kızağı (aquaplaning) olayını açıklar.",
+  "sections": [
+   {
+    "heading": "Basınç ve aşınma",
+    "body": "Lastik basıncı lastikler soğukken, üreticinin kapı kenarında veya kullanım kılavuzunda belirttiği değerlere göre ölçülür; uzun yoldan hemen sonra ölçülen basınç olduğundan yüksek görünür. Düşük basınçlı lastik kenarlardan, aşırı basınçlı lastik ise ortadan fazla aşınır. Düşük basınç yakıt tüketimini artırır, lastiği ısıtır ve patlama riskini yükseltir. Otomobillerde lastik diş derinliği 1,6 mm'nin altına inmemelidir; kış lastiği zorunluluğu kapsamında ağır taşıtlar için bu değer 4 mm'dir.",
+    "bullets": [
+     "Basınç soğukken ölçülür.",
+     "Düşük basınç: kenar aşınması; yüksek: orta aşınma.",
+     "Otomobilde diş derinliği ≥ 1,6 mm."
+    ]
+   },
+   {
+    "heading": "Kış lastiği ve su kızağı",
+    "body": "Kış lastikleri yanaklarındaki M+S işareti veya dağ-kar tanesi sembolüyle tanınır; soğuk havada daha yumuşak kalan hamuru ve özel diş yapısı sayesinde karda ve soğuk zeminde daha iyi tutunur. Islak yolda yüksek hızla gidilirken lastik suyu tahliye edemezse lastik ile yol arasında su tabakası oluşur ve araç su üzerinde kızaklar; buna su kızağı (aquaplaning) denir. Diş derinliği azaldıkça ve hız arttıkça risk büyür. Su kızağında gaz yavaşça bırakılır, ani fren ve ani direksiyon hareketinden kaçınılır.",
+    "bullets": [
+     "M+S / kar tanesi = kış lastiği.",
+     "Su kızağı: hız ↑ ve diş ↓ → risk ↑.",
+     "Su kızağında gazı bırak, ani manevra yapma."
+    ]
+   }
+  ],
+  "key_points": [
+   "Lastik basıncı soğukken ölçülür.",
+   "Düşük basınç lastiğin kenarlarını aşındırır.",
+   "Otomobil lastiğinde diş derinliği en az 1,6 mm olmalıdır.",
+   "Su kızağında ani fren yapılmaz."
+  ],
+  "exam_tips": [
+   "Aşınma sorularında: kenar = az hava, orta = fazla hava.",
+   "1,6 mm (otomobil) ile 4 mm (ağır taşıt kış lastiği) değerlerini karıştırma."
+  ],
+  "tags": [
+   "lastik",
+   "kış lastiği",
+   "su kızağı"
+  ],
+  "sources": [
+   "MEB MTSK Araç Tekniği dersi",
+   "Kış Lastiği Kullanma Zorunluluğu ile İlgili Usul ve Esaslar Hakkında Tebliğ md. 6-7"
+  ]
+ },
+ {
+  "id": "tr_at_bakim_01",
+  "category": "Arac Teknigi",
+  "module": "Gösterge ve Bakım",
+  "order": 53,
+  "title": "Gösterge lambaları ve sürüş öncesi kontroller",
+  "minutes": 8,
+  "summary": "Gösterge panelindeki uyarı lambalarının renk anlamlarını ve yola çıkmadan önce yapılacak temel kontrolleri öğretir.",
+  "sections": [
+   {
+    "heading": "Uyarı lambaları",
+    "body": "Gösterge panelindeki kırmızı uyarı lambaları güvenliği veya motoru doğrudan tehdit eden durumları bildirir: yağ basıncı, hararet, fren sistemi ve şarj lambaları bu gruptadır; seyir hâlinde yanarlarsa güvenli bir yerde durulmalıdır. Sarı veya turuncu lambalar (örneğin motor arıza, ABS, lastik basıncı uyarısı) bir arızaya veya dikkat gerektiren bir duruma işaret eder; araç dikkatle kullanılabilir ama en kısa sürede servise götürülmelidir. Yeşil ve mavi lambalar ise bir sistemin çalıştığını (ör. sinyal, uzun far) gösterir.",
+    "bullets": [
+     "Kırmızı: dur.",
+     "Sarı/turuncu: servise git.",
+     "Yeşil/mavi: bilgi."
+    ]
+   },
+   {
+    "heading": "Yola çıkmadan önce",
+    "body": "Sürücü yola çıkmadan önce motor yağı, soğutma sıvısı, fren hidroliği ve cam suyu seviyelerini; lastiklerin basıncını ve görünür hasarını; far, stop, sinyal ve dörtlü ikaz lambalarını; silecekleri ve aynaları kontrol eder. Koltuk, direksiyon ve aynalar sürüş pozisyonuna göre ayarlanır, emniyet kemeri takılır. Araçta reflektör, yangın söndürücü, stepne ve kriko bulunduğundan emin olunur.",
+    "bullets": [
+     "Sıvılar: yağ, soğutma, fren, cam suyu.",
+     "Lastik ve ışıklar.",
+     "Ayna, koltuk, kemer."
+    ]
+   }
+  ],
+  "key_points": [
+   "Kırmızı uyarı lambası yanarsa güvenli yerde durulur.",
+   "Sarı/turuncu lamba en kısa sürede servis gerektirir.",
+   "Yola çıkmadan önce sıvı seviyeleri, lastikler ve ışıklar kontrol edilir."
+  ],
+  "exam_tips": [
+   "Renk mantığı trafik ışığına benzer: kırmızı dur, sarı dikkat.",
+   "Sürüş öncesi kontrol listesinde 'aynalar ve ışıklar' sık sorulur."
+  ],
+  "tags": [
+   "gösterge",
+   "bakım"
+  ],
+  "sources": [
+   "MEB MTSK Araç Tekniği dersi",
+   "Karayolları Trafik Yönetmeliği 1 sayılı cetvel (araç donanımı)"
+  ]
  }
 ]
