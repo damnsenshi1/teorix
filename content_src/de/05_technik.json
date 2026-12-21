@@ -1,0 +1,793 @@
+{
+ "lessons": [
+  {
+   "id": "de_tec_01",
+   "category": "Fahrzeugtechnik",
+   "module": "Fahrwerk und Bremsen",
+   "order": 0,
+   "title": "Bremsen, ABS und ESP",
+   "minutes": 9,
+   "summary": "Wie die Bremsanlage funktioniert, was ABS und ESP leisten und wie man Bremsversagen und Überhitzung vermeidet.",
+   "sections": [
+    {
+     "heading": "Bremsanlage",
+     "body": "Die Betriebsbremse arbeitet hydraulisch: Bremsflüssigkeit überträgt die Pedalkraft auf die Radbremsen. Bremsflüssigkeit nimmt mit der Zeit Wasser auf; dadurch sinkt ihr Siedepunkt und es können Dampfblasen entstehen, die die Bremswirkung plötzlich verringern. Deshalb wird sie nach Herstellerangabe regelmäßig gewechselt. Bei langen Gefällen werden die Bremsen heiß und lassen nach (Fading) – besser einen kleineren Gang einlegen und die Motorbremse nutzen. Der Bremskraftverstärker arbeitet nur bei laufendem Motor.",
+     "bullets": [
+      "Rote Bremswarnleuchte: sofort anhalten und prüfen lassen",
+      "Bergab: gleicher Gang wie bergauf"
+     ]
+    },
+    {
+     "heading": "ABS und Bremsassistent",
+     "body": "Das Antiblockiersystem verhindert, dass die Räder bei einer Vollbremsung blockieren. Dadurch bleibt das Fahrzeug lenkbar, man kann also während der Bremsung einem Hindernis ausweichen. Bei einer Gefahrbremsung mit ABS tritt man das Bremspedal kräftig durch und hält den Druck; bei Schaltwagen zusätzlich die Kupplung treten. Das Pulsieren im Pedal ist normal. ABS verkürzt den Bremsweg nicht in jedem Fall – auf losem Schotter oder Neuschnee kann er sogar länger werden.",
+     "bullets": []
+    },
+    {
+     "heading": "ESP",
+     "body": "Das elektronische Stabilitätsprogramm erkennt, wenn das Fahrzeug über- oder untersteuert, und bremst einzelne Räder gezielt ab, um es zu stabilisieren. ESP kann die Grenzen der Physik nicht aufheben: Wer zu schnell in eine Kurve fährt, kann trotzdem von der Straße abkommen.",
+     "bullets": []
+    }
+   ],
+   "key_points": [
+    "ABS = lenkfähig bei Vollbremsung; Pedal voll durchtreten und halten.",
+    "Bremsflüssigkeit zieht Wasser – regelmäßig wechseln.",
+    "Lange Gefälle: Motorbremse nutzen, um Fading zu vermeiden."
+   ],
+   "exam_tips": [
+    "„ABS verkürzt den Bremsweg immer“ ist eine typische falsche Aussage.",
+    "Stotterbremsen ist mit ABS falsch – das macht das System selbst."
+   ],
+   "tags": [
+    "Bremsen",
+    "ABS",
+    "ESP",
+    "Fahrzeugtechnik"
+   ],
+   "sources": [
+    "§ 41 StVZO",
+    "ADAC: Bremsflüssigkeit und ABS",
+    "Herstellerangaben/Betriebsanleitung"
+   ]
+  },
+  {
+   "id": "de_tec_02",
+   "category": "Fahrzeugtechnik",
+   "module": "Fahrwerk und Bremsen",
+   "order": 0,
+   "title": "Reifen, Profil und Winterreifen",
+   "minutes": 9,
+   "summary": "Mindestprofiltiefe, Winterreifenpflicht mit Alpine-Symbol, Reifendruck und Verhalten bei Aquaplaning.",
+   "sections": [
+    {
+     "heading": "Profiltiefe und Zustand",
+     "body": "Die Hauptrillen eines Reifens müssen am ganzen Umfang mindestens 1,6 mm tief sein (§ 36 StVZO). Fachleute wie der ADAC empfehlen für Sommerreifen mindestens 3 mm und für Winterreifen mindestens 4 mm, weil die Haftung bei Nässe und Schnee darunter deutlich nachlässt. Am Fahrzeug dürfen nicht Diagonal- und Radialreifen gemischt werden. Der Reifendruck wird bei kalten Reifen nach Herstellerangabe geprüft.",
+     "bullets": [
+      "Gesetzliches Minimum: 1,6 mm",
+      "Empfehlung: Sommer 3 mm, Winter 4 mm"
+     ]
+    },
+    {
+     "heading": "Winterreifenpflicht",
+     "body": "Bei Glatteis, Schneeglätte, Schneematsch, Eisglätte oder Reifglätte darf ein Kraftfahrzeug nur mit Reifen gefahren werden, die die Anforderungen des § 36 Abs. 4 StVZO erfüllen (§ 2 Abs. 3a StVO). Seit dem 1. Oktober 2024 sind das nur noch Reifen mit dem Alpine-Symbol (Bergpiktogramm mit Schneeflocke); reine M+S-Reifen genügen nicht mehr. Die Pflicht ist situativ, nicht an ein Datum gebunden. Wer gegen sie verstößt, muss mit Bußgeld und einem Punkt rechnen.",
+     "bullets": []
+    },
+    {
+     "heading": "Aquaplaning",
+     "body": "Bei Wasser auf der Fahrbahn kann sich ein Wasserkeil unter den Reifen schieben, das Fahrzeug verliert den Kontakt zur Straße. Anzeichen: Die Lenkung wird plötzlich leicht. Dann auskuppeln, nicht bremsen und das Lenkrad gerade halten, bis die Reifen wieder greifen. Vorbeugend helfen gute Profiltiefe und angepasste Geschwindigkeit.",
+     "bullets": []
+    }
+   ],
+   "key_points": [
+    "Mindestprofil 1,6 mm (§ 36 StVZO).",
+    "Winterliche Glätte: nur Reifen mit Alpine-Symbol (seit 1.10.2024).",
+    "Aquaplaning: auskuppeln, nicht bremsen, nicht lenken."
+   ],
+   "exam_tips": [
+    "Die Winterreifenpflicht hat kein festes Datum – „von Oktober bis Ostern“ ist nur eine Faustregel."
+   ],
+   "tags": [
+    "Reifen",
+    "Winterreifen",
+    "Aquaplaning"
+   ],
+   "sources": [
+    "§ 36 StVZO",
+    "§ 2 Abs. 3a StVO",
+    "ADAC: Alpine-Symbol ist Pflicht beim Winterreifen (2024)"
+   ]
+  },
+  {
+   "id": "de_tec_03",
+   "category": "Fahrzeugtechnik",
+   "module": "Licht und Kontrolle",
+   "order": 0,
+   "title": "Beleuchtung, Kontrollleuchten und Hauptuntersuchung",
+   "minutes": 9,
+   "summary": "Wann welches Licht benutzt wird, was Kontrollleuchten bedeuten und welche Fristen für die Hauptuntersuchung gelten.",
+   "sections": [
+    {
+     "heading": "Beleuchtung (§ 17 StVO)",
+     "body": "Während der Dämmerung, bei Dunkelheit oder wenn die Sichtverhältnisse es erfordern, sind die vorgeschriebenen Beleuchtungseinrichtungen zu benutzen. Nur mit Standlicht darf nicht gefahren werden. Fernlicht ist rechtzeitig abzublenden, wenn ein Fahrzeug entgegenkommt oder mit geringem Abstand vorausfährt. Nebelscheinwerfer dürfen nur bei erheblicher Sichtbehinderung durch Nebel, Schneefall oder Regen eingeschaltet werden, die Nebelschlussleuchte nur, wenn durch Nebel die Sichtweite unter 50 m liegt.",
+     "bullets": [
+      "Nebelschlussleuchte: Nebel und Sicht unter 50 m",
+      "Bei Beladung Leuchtweite anpassen"
+     ]
+    },
+    {
+     "heading": "Kontrollleuchten",
+     "body": "Rote Kontrollleuchten zeigen sicherheitskritische Störungen an, etwa zu geringen Öldruck, Bremsfehler oder zu hohe Kühlmitteltemperatur – dann so bald wie möglich anhalten und den Motor abstellen. Gelbe Leuchten weisen auf Störungen hin, die bald in einer Werkstatt geprüft werden müssen, etwa die Motorkontrollleuchte. Grüne und blaue Leuchten informieren über eingeschaltete Funktionen, z. B. Blinker oder Fernlicht.",
+     "bullets": []
+    },
+    {
+     "heading": "Hauptuntersuchung",
+     "body": "Neue Pkw müssen erstmals nach 36 Monaten zur Hauptuntersuchung, danach alle 24 Monate (§ 29 und Anlage VIII StVZO). Die Abgasuntersuchung ist Teil der HU. Die Prüfplakette am hinteren Kennzeichen zeigt, wann die nächste HU fällig ist: Die Zahl in der Mitte ist das Jahr, die oben stehende Zahl der Monat.",
+     "bullets": []
+    }
+   ],
+   "key_points": [
+    "Nebelschlussleuchte nur bei Nebel mit Sicht unter 50 m.",
+    "Rot = anhalten; Gelb = Werkstatt; Grün/Blau = Info.",
+    "HU Pkw: erstmals nach 36 Monaten, dann alle 24 Monate."
+   ],
+   "exam_tips": [
+    "Achten Sie bei Lichtfragen darauf, ob „Nebelscheinwerfer“ oder „Nebelschlussleuchte“ gefragt ist."
+   ],
+   "tags": [
+    "Licht",
+    "Kontrollleuchten",
+    "Hauptuntersuchung"
+   ],
+   "sources": [
+    "§ 17 StVO",
+    "§ 29 StVZO",
+    "Anlage VIII StVZO",
+    "§ 23 StVO"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "de_tec_01_q01",
+   "lesson_id": "de_tec_01",
+   "category": "Fahrzeugtechnik",
+   "text": "Wie bremsen Sie bei einem Fahrzeug mit ABS in einer Gefahrensituation richtig?",
+   "options": [
+    "Mehrmals kurz hintereinander bremsen (Stotterbremse)",
+    "Vorsichtig dosiert bremsen, damit das ABS nicht anspringt",
+    "Pedal kräftig durchtreten und den Druck halten",
+    "Nur die Handbremse ziehen, um das ABS nicht zu überlasten"
+   ],
+   "correct_index": 2,
+   "explanation": "Bei der Gefahrbremsung mit ABS gilt: voll bremsen und durchgetreten lassen.",
+   "rule": "ABS verhindert das Blockieren der Räder; der Fahrer muss mit voller Kraft bremsen, damit das System regeln kann (ADAC, Herstellerangaben).",
+   "option_notes": [
+    "Falsch. Die Intervallbremsung übernimmt das ABS selbst; Stottern verlängert den Bremsweg.",
+    "Falsch. Zu zaghaftes Bremsen verschenkt Bremsweg.",
+    "Richtig. Nur mit vollem Pedaldruck kann ABS optimal regeln.",
+    "Falsch. Die Handbremse wirkt nur auf eine Achse und kann das Heck ausbrechen lassen."
+   ],
+   "tip": "Mit ABS: drauf und drauf bleiben.",
+   "source": "ADAC: ABS – richtig bremsen",
+   "difficulty": "easy",
+   "tags": [
+    "ABS",
+    "Gefahrbremsung"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_tec_01_q02",
+   "lesson_id": "de_tec_01",
+   "category": "Fahrzeugtechnik",
+   "text": "Welcher Vorteil ergibt sich durch ABS bei einer Vollbremsung?",
+   "options": [
+    "Der Bremsweg wird auf jedem Untergrund kürzer",
+    "Das Fahrzeug bleibt lenkbar",
+    "Das Fahrzeug kann nicht mehr ins Schleudern geraten, egal wie schnell man fährt"
+   ],
+   "correct_index": 1,
+   "explanation": "Der wichtigste Vorteil des ABS ist die erhaltene Lenkfähigkeit.",
+   "rule": "ABS verhindert das Blockieren der Räder und erhält so die Lenkbarkeit des Fahrzeugs beim Bremsen (ADAC).",
+   "option_notes": [
+    "Falsch. Auf Schotter oder Neuschnee kann der Bremsweg mit ABS sogar länger sein.",
+    "Richtig. Weil die Räder nicht blockieren, kann man während des Bremsens ausweichen.",
+    "Falsch. ABS hebt die Physik nicht auf; zu hohe Geschwindigkeit bleibt gefährlich."
+   ],
+   "tip": "ABS = Bremsen und Lenken gleichzeitig.",
+   "source": "ADAC: ABS",
+   "difficulty": "medium",
+   "tags": [
+    "ABS",
+    "Lenkbarkeit"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_tec_01_q03",
+   "lesson_id": "de_tec_01",
+   "category": "Fahrzeugtechnik",
+   "text": "Warum muss die Bremsflüssigkeit regelmäßig gewechselt werden?",
+   "options": [
+    "Weil sie mit der Zeit verdunstet und der Behälter leer wird",
+    "Weil sie mit der Zeit zu dickflüssig für ABS wird",
+    "Weil sie Wasser aufnimmt und ihr Siedepunkt sinkt"
+   ],
+   "correct_index": 2,
+   "explanation": "Wasserhaltige Bremsflüssigkeit kann bei starker Beanspruchung Dampfblasen bilden.",
+   "rule": "Bremsflüssigkeit ist hygroskopisch und muss nach Herstellervorgabe gewechselt werden; die Bremsanlage muss jederzeit wirksam sein (§ 41 StVZO).",
+   "option_notes": [
+    "Falsch. Ein sinkender Pegel deutet eher auf Verschleiß oder Undichtigkeit hin, nicht auf Verdunstung.",
+    "Falsch. Das Problem ist die Wasseraufnahme, nicht die Zähigkeit.",
+    "Richtig. Dann können sich Dampfblasen bilden und die Bremse versagt."
+   ],
+   "tip": "Wasser in der Bremse = Dampf im Ernstfall.",
+   "source": "§ 41 StVZO; ADAC: Bremsflüssigkeit",
+   "difficulty": "medium",
+   "tags": [
+    "Bremsflüssigkeit"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_tec_01_q04",
+   "lesson_id": "de_tec_01",
+   "category": "Fahrzeugtechnik",
+   "text": "Sie fahren eine lange, steile Passstraße hinunter. Wie schützen Sie die Bremsen vor Überhitzung?",
+   "options": [
+    "Kleineren Gang wählen, Motorbremse nutzen",
+    "Im Leerlauf rollen und dauerhaft leicht bremsen",
+    "Den höchsten Gang wählen, damit der Motor geschont wird"
+   ],
+   "correct_index": 0,
+   "explanation": "Die Motorbremse entlastet die Betriebsbremse bei langen Gefällen.",
+   "rule": "Bei langen Gefällen ist ein Gang zu wählen, in dem die Motorbremse wirkt, um ein Nachlassen der Bremswirkung (Fading) zu vermeiden (ADAC).",
+   "option_notes": [
+    "Richtig. Der Motor bremst mit, die Bremsen bleiben kühler.",
+    "Falsch. Dauerbremsen überhitzt die Bremsen; im Leerlauf fehlt zudem die Motorbremse.",
+    "Falsch. Im hohen Gang bremst der Motor kaum mit."
+   ],
+   "tip": "Bergab gleicher Gang wie bergauf.",
+   "source": "ADAC: Fahren im Gebirge",
+   "difficulty": "medium",
+   "tags": [
+    "Bremsen",
+    "Gefälle"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_tec_01_q05",
+   "lesson_id": "de_tec_01",
+   "category": "Fahrzeugtechnik",
+   "text": "Welche Aufgabe hat das ESP?",
+   "options": [
+    "Es hält automatisch den Abstand zum Vordermann",
+    "Es stabilisiert das Fahrzeug durch gezieltes Abbremsen einzelner Räder",
+    "Es verhindert, dass die Räder beim Anfahren durchdrehen, und sonst nichts"
+   ],
+   "correct_index": 1,
+   "explanation": "ESP greift ein, wenn das Fahrzeug aus der Spur zu geraten droht.",
+   "rule": "Das elektronische Stabilitätsprogramm bremst bei Über- oder Untersteuern einzelne Räder ab und reduziert ggf. die Motorleistung (ADAC).",
+   "option_notes": [
+    "Falsch. Das ist die Aufgabe eines Abstandsregeltempomaten (ACC).",
+    "Richtig. So wirkt ESP dem Schleudern entgegen.",
+    "Falsch. Das beschreibt die Antriebsschlupfregelung; ESP kann mehr."
+   ],
+   "tip": "ESP = Anti-Schleuder-Helfer.",
+   "source": "ADAC: ESP",
+   "difficulty": "easy",
+   "tags": [
+    "ESP"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_tec_01_q06",
+   "lesson_id": "de_tec_01",
+   "category": "Fahrzeugtechnik",
+   "text": "Ihr Motor geht während der Fahrt aus und lässt sich nicht starten. Was merken Sie an der Bremse?",
+   "options": [
+    "Nichts, die Bremse funktioniert unverändert",
+    "Die Bremse fällt komplett aus, weil die Hydraulik nur mit laufendem Motor arbeitet",
+    "Sie müssen deutlich stärker auf das Pedal treten"
+   ],
+   "correct_index": 2,
+   "explanation": "Die Bremse funktioniert ohne Motor, aber nur mit erheblich höherem Kraftaufwand.",
+   "rule": "Der Bremskraftverstärker benötigt den laufenden Motor; ohne ihn wirkt die Bremse nur mit deutlich höherer Pedalkraft (Herstellerangaben, ADAC).",
+   "option_notes": [
+    "Falsch. Ohne laufenden Motor fehlt die Unterstützung des Bremskraftverstärkers.",
+    "Falsch. Die hydraulische Bremse wirkt weiter, nur ohne Verstärkung.",
+    "Richtig. Ohne Bremskraftverstärker ist mehr Kraft nötig."
+   ],
+   "tip": "Motor aus = Bremse schwer.",
+   "source": "ADAC: Bremsanlage; § 41 StVZO",
+   "difficulty": "hard",
+   "tags": [
+    "Bremskraftverstärker"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_tec_01_q07",
+   "lesson_id": "de_tec_01",
+   "category": "Fahrzeugtechnik",
+   "text": "Während der Fahrt leuchtet die rote Bremswarnleuchte auf. Was tun Sie?",
+   "options": [
+    "So bald wie möglich gefahrlos anhalten und die Ursache prüfen lassen",
+    "Bis zur nächsten Inspektion weiterfahren und dort Bescheid sagen",
+    "Die Feststellbremse während der Fahrt mehrmals betätigen, um den Fehler zu beheben"
+   ],
+   "correct_index": 0,
+   "explanation": "Eine rote Bremswarnleuchte kann auf zu wenig Bremsflüssigkeit oder einen Defekt hinweisen.",
+   "rule": "Wer ein Fahrzeug führt, ist für dessen vorschriftsmäßigen Zustand verantwortlich (§ 23 Abs. 1 StVO); bei einem Mangel, der die Sicherheit beeinträchtigt, ist das Fahrzeug auf dem kürzesten Weg aus dem Verkehr zu ziehen (§ 23 Abs. 2 StVO).",
+   "option_notes": [
+    "Richtig. Rote Warnleuchten bedeuten: anhalten.",
+    "Falsch. Rote Warnleuchten deuten auf einen sicherheitskritischen Fehler hin.",
+    "Falsch. Damit wird der Fehler nicht behoben und das Fahrzeug kann instabil werden."
+   ],
+   "tip": "Rote Leuchte = rechts ran.",
+   "source": "§ 23 Abs. 1 und 2 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Bremse",
+    "Warnleuchte"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_tec_01_q08",
+   "lesson_id": "de_tec_01",
+   "category": "Fahrzeugtechnik",
+   "text": "Auf welchem Untergrund kann der Bremsweg mit ABS länger sein als ohne ABS?",
+   "options": [
+    "Auf trockenem Asphalt",
+    "Auf losem Schotter oder Neuschnee",
+    "Auf nasser Fahrbahn"
+   ],
+   "correct_index": 1,
+   "explanation": "Auf losem Untergrund verhindert ABS den bremsenden Keil vor blockierten Rädern; dafür bleibt das Fahrzeug lenkbar.",
+   "rule": "ABS erhält die Lenkfähigkeit, verkürzt aber nicht auf jedem Untergrund den Bremsweg (ADAC).",
+   "option_notes": [
+    "Falsch. Auf trockenem Asphalt erreicht ABS sehr kurze Bremswege.",
+    "Richtig. Blockierte Räder schieben dort einen Keil auf, der bremst – ABS verhindert das.",
+    "Falsch. Bei Nässe hilft ABS, Blockieren und Rutschen zu vermeiden."
+   ],
+   "tip": "Schotter und Neuschnee = ABS kann länger brauchen.",
+   "source": "ADAC: ABS",
+   "difficulty": "hard",
+   "tags": [
+    "ABS",
+    "Untergrund"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_tec_02_q01",
+   "lesson_id": "de_tec_02",
+   "category": "Fahrzeugtechnik",
+   "text": "Wie tief muss das Profil von Pkw-Reifen gesetzlich mindestens sein?",
+   "options": [
+    "1,6 mm",
+    "1,0 mm",
+    "3,0 mm",
+    "4,0 mm"
+   ],
+   "correct_index": 0,
+   "explanation": "Gesetzlich vorgeschrieben ist eine Mindestprofiltiefe von 1,6 mm am ganzen Umfang.",
+   "rule": "Die Hauptrillen müssen am ganzen Umfang eine Profiltiefe von mindestens 1,6 mm aufweisen (§ 36 StVZO).",
+   "option_notes": [
+    "Richtig. § 36 StVZO verlangt mindestens 1,6 mm in den Hauptrillen.",
+    "Falsch. 1 mm gilt nur für Mofas und Kleinkrafträder.",
+    "Falsch. 3 mm sind eine Empfehlung für Sommerreifen, keine Pflicht.",
+    "Falsch. 4 mm sind eine Empfehlung für Winterreifen, keine Pflicht."
+   ],
+   "tip": "1,6 ist Pflicht, 3 und 4 sind Empfehlung.",
+   "source": "§ 36 StVZO",
+   "difficulty": "easy",
+   "tags": [
+    "Reifen",
+    "Profiltiefe"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_tec_02_q02",
+   "lesson_id": "de_tec_02",
+   "category": "Fahrzeugtechnik",
+   "text": "Welche Reifen erfüllen seit dem 1. Oktober 2024 die Winterreifenpflicht bei Schneeglätte?",
+   "options": [
+    "Alle Reifen mit der Kennzeichnung M+S",
+    "Sommerreifen mit mindestens 4 mm Profil",
+    "Reifen mit Alpine-Symbol"
+   ],
+   "correct_index": 2,
+   "explanation": "Bei winterlichen Verhältnissen sind nur noch Reifen mit Alpine-Symbol zulässig.",
+   "rule": "Bei Glatteis, Schneeglätte, Schneematsch, Eis- oder Reifglätte sind Reifen nach § 36 Abs. 4 StVZO vorgeschrieben (§ 2 Abs. 3a StVO); M+S-Reifen ohne Alpine-Symbol sind seit 1.10.2024 nicht mehr ausreichend.",
+   "option_notes": [
+    "Falsch. Reine M+S-Reifen genügen seit dem 1. Oktober 2024 nicht mehr.",
+    "Falsch. Profiltiefe allein macht keinen Winterreifen.",
+    "Richtig. Nur diese erfüllen die Anforderungen des § 36 Abs. 4 StVZO."
+   ],
+   "tip": "Schneeflocke im Berg – sonst kein Winterreifen.",
+   "source": "§ 2 Abs. 3a StVO; § 36 Abs. 4 StVZO; ADAC (2024)",
+   "difficulty": "medium",
+   "tags": [
+    "Winterreifen",
+    "Alpine-Symbol"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_tec_02_q03",
+   "lesson_id": "de_tec_02",
+   "category": "Fahrzeugtechnik",
+   "text": "Wann besteht in Deutschland Winterreifenpflicht?",
+   "options": [
+    "Grundsätzlich vom 1. November bis 31. März",
+    "Nur bei Fahrten in Gebirgsregionen",
+    "Ab einer Außentemperatur unter 7 °C",
+    "Wenn Glatteis, Schneeglätte, Schneematsch, Eis- oder Reifglätte herrschen"
+   ],
+   "correct_index": 3,
+   "explanation": "Die Winterreifenpflicht ist situativ: Sie gilt bei winterlichen Straßenverhältnissen.",
+   "rule": "Bei Glatteis, Schneeglätte, Schneematsch, Eisglätte oder Reifglätte darf ein Kfz nur mit wintertauglichen Reifen gefahren werden (§ 2 Abs. 3a StVO).",
+   "option_notes": [
+    "Falsch. Ein festes Datum gibt es in Deutschland nicht.",
+    "Falsch. Die Pflicht gilt überall bei winterlichen Verhältnissen.",
+    "Falsch. 7 °C ist eine Faustregel der Reifenhersteller, aber keine Rechtsgrundlage.",
+    "Richtig. Die Pflicht richtet sich nach den Straßenverhältnissen."
+   ],
+   "tip": "Glätte entscheidet, nicht der Kalender.",
+   "source": "§ 2 Abs. 3a StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Winterreifen",
+    "Pflicht"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_tec_02_q04",
+   "lesson_id": "de_tec_02",
+   "category": "Fahrzeugtechnik",
+   "text": "Bei starkem Regen wird die Lenkung plötzlich ganz leicht. Was ist richtig?",
+   "options": [
+    "Auskuppeln und das Lenkrad gerade halten",
+    "Kräftig bremsen, um schnell langsamer zu werden",
+    "Gegenlenken, um in der Spur zu bleiben"
+   ],
+   "correct_index": 0,
+   "explanation": "Bei Aquaplaning gilt: auskuppeln, nicht bremsen, Lenkrad gerade halten.",
+   "rule": "Bei Aquaplaning hat das Fahrzeug keinen Kontakt zur Fahrbahn; Bremsen und Lenken sind wirkungslos und gefährlich (ADAC); vorbeugend ist die Geschwindigkeit den Witterungsverhältnissen anzupassen (§ 3 Abs. 1 StVO).",
+   "option_notes": [
+    "Richtig. So greifen die Reifen nach dem Wasserkeil wieder kontrolliert.",
+    "Falsch. Bremsen ohne Bodenhaftung kann das Fahrzeug ins Schleudern bringen.",
+    "Falsch. Eingeschlagene Räder können beim Wiederfassen das Fahrzeug abrupt versetzen."
+   ],
+   "tip": "Lenkung leicht = Kupplung treten, geradeaus halten.",
+   "source": "ADAC: Aquaplaning; § 3 Abs. 1 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Aquaplaning"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_tec_02_q05",
+   "lesson_id": "de_tec_02",
+   "category": "Fahrzeugtechnik",
+   "text": "Wann sollte der Reifendruck geprüft werden?",
+   "options": [
+    "Nach einer langen Autobahnfahrt, wenn die Reifen warm sind",
+    "Regelmäßig bei kalten Reifen",
+    "Nur bei der Hauptuntersuchung"
+   ],
+   "correct_index": 1,
+   "explanation": "Der Reifendruck wird im kalten Zustand nach Herstellerangaben geprüft.",
+   "rule": "Reifen müssen nach Herstellerangabe befüllt sein; Prüfung bei kalten Reifen (ADAC). Der Fahrer ist für den vorschriftsmäßigen Zustand verantwortlich (§ 23 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Warme Reifen zeigen einen zu hohen Druck an.",
+    "Richtig. Nur kalt gemessen sind die Herstellerwerte vergleichbar.",
+    "Falsch. Der Reifendruck verändert sich laufend und muss viel häufiger kontrolliert werden."
+   ],
+   "tip": "Kalt messen, Werte im Tankdeckel.",
+   "source": "ADAC: Reifendruck; § 23 Abs. 1 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Reifendruck"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_tec_02_q06",
+   "lesson_id": "de_tec_02",
+   "category": "Fahrzeugtechnik",
+   "text": "Was ist bei der Bereifung eines Pkw verboten?",
+   "options": [
+    "Unterschiedliche Profiltiefen über 1,6 mm an Vorder- und Hinterachse",
+    "Reifen verschiedener Marken auf den beiden Achsen",
+    "Diagonal- und Radialreifen gemeinsam zu verwenden"
+   ],
+   "correct_index": 2,
+   "explanation": "Die Mischung von Diagonal- und Radialreifen ist bei Pkw unzulässig.",
+   "rule": "Pkw und andere Kfz bis 3,5 t mit einer bauartbedingten Höchstgeschwindigkeit über 40 km/h müssen entweder ringsum mit Diagonal- oder ringsum mit Radialreifen ausgerüstet sein (§ 36 Abs. 6 StVZO).",
+   "option_notes": [
+    "Falsch. Unterschiedliche Profiltiefen sind nicht verboten, solange 1,6 mm überall erreicht sind.",
+    "Falsch. Verschiedene Marken auf unterschiedlichen Achsen sind zulässig.",
+    "Richtig. Pkw müssen rundum entweder Diagonal- oder Radialreifen haben."
+   ],
+   "tip": "Bauart einheitlich – Radial oder Diagonal.",
+   "source": "§ 36 Abs. 6 StVZO",
+   "difficulty": "hard",
+   "tags": [
+    "Reifen",
+    "Mischbereifung"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_tec_02_q07",
+   "lesson_id": "de_tec_02",
+   "category": "Fahrzeugtechnik",
+   "text": "Was erhöht die Gefahr von Aquaplaning am stärksten?",
+   "options": [
+    "Eingeschaltetes Abblendlicht bei Regen",
+    "Hohe Geschwindigkeit und geringe Profiltiefe",
+    "Niedrige Drehzahl im hohen Gang",
+    "Voller Tank und Gepäck im Kofferraum"
+   ],
+   "correct_index": 1,
+   "explanation": "Je schneller und je abgefahrener die Reifen, desto eher schwimmt das Fahrzeug auf.",
+   "rule": "Die Geschwindigkeit ist den Straßen- und Wetterverhältnissen anzupassen (§ 3 Abs. 1 StVO); gute Profiltiefe senkt das Aquaplaningrisiko (ADAC).",
+   "option_notes": [
+    "Falsch. Das Licht hat keinen Einfluss auf die Bodenhaftung.",
+    "Richtig. Beides verringert die Fähigkeit des Reifens, Wasser zu verdrängen.",
+    "Falsch. Die Drehzahl spielt für Aquaplaning keine Rolle; Tempo und Profil sind entscheidend.",
+    "Falsch. Zusätzliches Gewicht erhöht die Gefahr nicht wesentlich, es drückt die Reifen eher an."
+   ],
+   "tip": "Viel Wasser = runter vom Gas.",
+   "source": "§ 3 Abs. 1 StVO; ADAC: Aquaplaning",
+   "difficulty": "hard",
+   "tags": [
+    "Aquaplaning",
+    "Vorbeugen"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_tec_03_q01",
+   "lesson_id": "de_tec_03",
+   "category": "Fahrzeugtechnik",
+   "text": "Wann dürfen Sie die Nebelschlussleuchte einschalten?",
+   "options": [
+    "Wenn durch Nebel die Sichtweite unter 50 m liegt",
+    "Bei starkem Regen, damit Sie von hinten besser gesehen werden",
+    "Bei Dunkelheit auf unbeleuchteten Landstraßen"
+   ],
+   "correct_index": 0,
+   "explanation": "Die Nebelschlussleuchte ist ausschließlich bei Nebel mit Sicht unter 50 m erlaubt.",
+   "rule": "Nebelschlussleuchten dürfen nur dann benutzt werden, wenn durch Nebel die Sichtweite weniger als 50 m beträgt (§ 17 Abs. 3 StVO).",
+   "option_notes": [
+    "Richtig. Nur dann ist sie zulässig.",
+    "Falsch. Bei Regen ist die Nebelschlussleuchte nicht erlaubt; sie blendet den nachfolgenden Verkehr.",
+    "Falsch. Dunkelheit allein rechtfertigt die Nebelschlussleuchte nicht."
+   ],
+   "tip": "Nebel + unter 50 m = Nebelschluss an.",
+   "source": "§ 17 Abs. 3 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Nebelschlussleuchte"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_tec_03_q02",
+   "lesson_id": "de_tec_03",
+   "category": "Fahrzeugtechnik",
+   "text": "Wann dürfen Nebelscheinwerfer eingeschaltet werden?",
+   "options": [
+    "Nur bei Nebel mit Sichtweite unter 50 m",
+    "Bei erheblicher Sichtbehinderung durch Witterung",
+    "Immer bei Dunkelheit als Ergänzung zum Abblendlicht"
+   ],
+   "correct_index": 1,
+   "explanation": "Nebelscheinwerfer sind bei Nebel, Schneefall oder Regen mit erheblicher Sichtbehinderung erlaubt.",
+   "rule": "Behindern Nebel, Schneefall oder Regen die Sicht erheblich, dürfen Nebelscheinwerfer eingeschaltet werden; nur bei solcher Witterung (§ 17 Abs. 3 StVO).",
+   "option_notes": [
+    "Falsch. Das ist die Regel für die Nebelschlussleuchte, nicht für Nebelscheinwerfer.",
+    "Richtig. Nebelscheinwerfer sind nicht nur bei Nebel erlaubt.",
+    "Falsch. Bei Dunkelheit ohne Sichtbehinderung sind Nebelscheinwerfer nicht erlaubt."
+   ],
+   "tip": "Scheinwerfer = Sicht schlecht; Schlussleuchte = unter 50 m Nebel.",
+   "source": "§ 17 Abs. 3 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Nebelscheinwerfer"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_tec_03_q03",
+   "lesson_id": "de_tec_03",
+   "category": "Fahrzeugtechnik",
+   "text": "Sie fahren nachts mit Fernlicht auf einer Landstraße. Wann müssen Sie abblenden?",
+   "options": [
+    "Erst wenn das entgegenkommende Fahrzeug mit der Lichthupe signalisiert",
+    "Nur innerhalb geschlossener Ortschaften",
+    "Wenn ein Fahrzeug entgegenkommt oder mit geringem Abstand vorausfährt"
+   ],
+   "correct_index": 2,
+   "explanation": "Rechtzeitiges Abblenden verhindert Blendung anderer Verkehrsteilnehmer.",
+   "rule": "Es ist rechtzeitig abzublenden, wenn ein Fahrzeug entgegenkommt oder mit geringem Abstand vorausfährt (§ 17 Abs. 2 StVO).",
+   "option_notes": [
+    "Falsch. Abblenden muss man von sich aus rechtzeitig.",
+    "Falsch. Auch außerorts muss vor entgegenkommenden oder vorausfahrenden Fahrzeugen abgeblendet werden.",
+    "Richtig. So vermeidet man Blendung."
+   ],
+   "tip": "Gegenverkehr oder Vordermann = Fernlicht aus.",
+   "source": "§ 17 Abs. 2 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Fernlicht"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_tec_03_q04",
+   "lesson_id": "de_tec_03",
+   "category": "Fahrzeugtechnik",
+   "text": "Sie fahren in der Dämmerung durch eine gut beleuchtete Innenstadt. Welche Beleuchtung ist vorgeschrieben?",
+   "options": [
+    "Abblendlicht",
+    "Standlicht genügt, da die Straße beleuchtet ist",
+    "Keine, weil die Straßenbeleuchtung ausreicht"
+   ],
+   "correct_index": 0,
+   "explanation": "Fahren nur mit Standlicht ist verboten; vorgeschrieben ist das Abblendlicht.",
+   "rule": "Während der Dämmerung und bei Dunkelheit sind die vorgeschriebenen Beleuchtungseinrichtungen zu benutzen; es darf nicht nur mit Standlicht gefahren werden (§ 17 Abs. 1 und 2 StVO).",
+   "option_notes": [
+    "Richtig. In der Dämmerung muss mindestens mit Abblendlicht gefahren werden.",
+    "Falsch. Allein mit Standlicht darf nicht gefahren werden.",
+    "Falsch. Bei Dämmerung sind die vorgeschriebenen Beleuchtungseinrichtungen immer einzuschalten."
+   ],
+   "tip": "Standlicht ist Parklicht, kein Fahrlicht.",
+   "source": "§ 17 Abs. 1 und 2 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Standlicht"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_tec_03_q05",
+   "lesson_id": "de_tec_03",
+   "category": "Fahrzeugtechnik",
+   "text": "Während der Fahrt leuchtet die rote Öldruck-Kontrollleuchte auf. Was tun Sie?",
+   "options": [
+    "Weiterfahren und beim nächsten Tankstopp Öl nachfüllen",
+    "Möglichst bald gefahrlos anhalten und den Motor abstellen",
+    "Die Drehzahl erhöhen, damit die Ölpumpe schneller dreht und der Druck steigt"
+   ],
+   "correct_index": 1,
+   "explanation": "Ohne Öldruck fehlt die Schmierung – Motor sofort abstellen und prüfen.",
+   "rule": "Bei Mängeln, die die Verkehrssicherheit oder das Fahrzeug erheblich gefährden, ist die Fahrt zu unterbrechen (§ 23 Abs. 2 StVO); rote Warnleuchten zeigen kritische Störungen (Betriebsanleitung).",
+   "option_notes": [
+    "Falsch. Bei fehlendem Öldruck kann der Motor in kurzer Zeit schwer beschädigt werden.",
+    "Richtig. Rote Kontrollleuchten bedeuten: sofort reagieren.",
+    "Falsch. Höhere Drehzahl ohne Schmierung beschleunigt den Motorschaden."
+   ],
+   "tip": "Rot = Stopp, Gelb = Werkstatt.",
+   "source": "§ 23 Abs. 2 StVO; Betriebsanleitung des Herstellers",
+   "difficulty": "easy",
+   "tags": [
+    "Kontrollleuchte",
+    "Öldruck"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_tec_03_q06",
+   "lesson_id": "de_tec_03",
+   "category": "Fahrzeugtechnik",
+   "text": "Ein Pkw wurde im März 2026 neu zugelassen. Wann muss er erstmals zur Hauptuntersuchung?",
+   "options": [
+    "März 2027",
+    "März 2028",
+    "März 2029",
+    "März 2031"
+   ],
+   "correct_index": 2,
+   "explanation": "Die erste HU eines neuen Pkw ist nach 36 Monaten fällig, danach alle 24 Monate.",
+   "rule": "Pkw sind erstmals 36 Monate nach der Erstzulassung, danach alle 24 Monate zur Hauptuntersuchung vorzuführen (§ 29 StVZO, Anlage VIII).",
+   "option_notes": [
+    "Falsch. Nach zwölf Monaten müssen Pkw nicht zur HU.",
+    "Falsch. 24 Monate gelten erst für die folgenden Untersuchungen.",
+    "Richtig. Neue Pkw müssen erstmals nach 36 Monaten zur HU.",
+    "Falsch. Fünf Jahre bis zur ersten HU sind in Deutschland nicht vorgesehen."
+   ],
+   "tip": "Neuwagen: 3 Jahre, dann alle 2 Jahre.",
+   "source": "§ 29 StVZO; Anlage VIII StVZO",
+   "difficulty": "medium",
+   "tags": [
+    "Hauptuntersuchung",
+    "Fristen"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_tec_03_q07",
+   "lesson_id": "de_tec_03",
+   "category": "Fahrzeugtechnik",
+   "text": "Sie haben den Kofferraum schwer beladen. Was müssen Sie am Licht beachten?",
+   "options": [
+    "Nichts, die Scheinwerfer passen sich nur bei Xenonlicht an",
+    "Fernlicht einschalten, weil der Lichtkegel durch die Beladung sinkt",
+    "Die Leuchtweite nach unten regeln"
+   ],
+   "correct_index": 2,
+   "explanation": "Eine schwere Heckbeladung richtet die Scheinwerfer nach oben; das muss ausgeglichen werden.",
+   "rule": "Beleuchtungseinrichtungen dürfen andere nicht blenden (§ 17 StVO); die Leuchtweite ist entsprechend der Beladung einzustellen (Betriebsanleitung, § 50 StVZO).",
+   "option_notes": [
+    "Falsch. Viele Fahrzeuge haben eine manuelle Leuchtweitenregulierung, die der Fahrer bedienen muss.",
+    "Falsch. Durch Hecklast steigt der Lichtkegel nach oben und blendet.",
+    "Richtig. Heckbeladung hebt die Scheinwerfer an."
+   ],
+   "tip": "Hinten schwer = Leuchtweite runter.",
+   "source": "§ 17 StVO; § 50 StVZO",
+   "difficulty": "hard",
+   "tags": [
+    "Leuchtweite"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_tec_03_q08",
+   "lesson_id": "de_tec_03",
+   "category": "Fahrzeugtechnik",
+   "text": "Die HU-Plakette auf dem hinteren Kennzeichen zeigt in der Mitte „27“, die Zahl 3 steht oben. Wann ist die nächste HU fällig?",
+   "options": [
+    "Im März 2027",
+    "Im Juli 2026",
+    "Am 27. März"
+   ],
+   "correct_index": 0,
+   "explanation": "In der Mitte steht das Jahr, oben (12-Uhr-Position) der Monat der Fälligkeit.",
+   "rule": "Die Prüfplakette zeigt Monat und Jahr der nächsten Hauptuntersuchung (§ 29 StVZO, Anlage IX).",
+   "option_notes": [
+    "Richtig. Die Zahl in der Mitte ist das Jahr, die oben stehende Zahl der Monat.",
+    "Falsch. Die Mitte zeigt das Jahr 2027, nicht 2026.",
+    "Falsch. Die Plakette zeigt keinen Tag, sondern Monat und Jahr."
+   ],
+   "tip": "Mitte = Jahr, oben = Monat.",
+   "source": "§ 29 StVZO; Anlage IX StVZO",
+   "difficulty": "hard",
+   "tags": [
+    "Prüfplakette"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  }
+ ]
+}

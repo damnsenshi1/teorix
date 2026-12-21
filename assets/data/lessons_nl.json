@@ -1,1570 +1,1581 @@
 [
-  {
-    "id": "nl_001",
-    "category": "Wetgeving",
-    "module": "Rijbewijs en documenten",
-    "order": 1,
-    "title": "Rijbewijs, kenteken en documenten",
-    "minutes": 11,
-    "summary": "Als bestuurder moet je weten welke documenten en wettelijke verplichtingen bij het gebruik van een auto horen.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Als bestuurder moet je weten welke documenten en wettelijke verplichtingen bij het gebruik van een auto horen.",
-        "bullets": [
-          "Controleer dat je bevoegd bent om het voertuig te besturen.",
-          "De bestuurder blijft verantwoordelijk voor naleving van verkeersregels."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Controleer dat je bevoegd bent om het voertuig te besturen.",
-        "bullets": [
-          "De bestuurder blijft verantwoordelijk voor naleving van verkeersregels.",
-          "Voertuig- en bestuurdersdocumenten hebben ieder een eigen functie."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Lees in de vraag goed of het om de bestuurder of het voertuig gaat.",
-        "bullets": [
-          "Lees in de vraag goed of het om de bestuurder of het voertuig gaat.",
-          "Verwar rijbewijs en voertuigdocumenten niet."
-        ]
-      }
-    ],
-    "key_points": [
-      "Controleer dat je bevoegd bent om het voertuig te besturen.",
-      "De bestuurder blijft verantwoordelijk voor naleving van verkeersregels.",
-      "Voertuig- en bestuurdersdocumenten hebben ieder een eigen functie."
-    ],
-    "exam_tips": [
-      "Lees in de vraag goed of het om de bestuurder of het voertuig gaat.",
-      "Verwar rijbewijs en voertuigdocumenten niet."
-    ],
-    "tags": [
-      "wetgeving",
-      "rijbewijs en documenten",
-      "rijbewijs, kenteken en documenten"
+ {
+  "id": "nl_weg_01",
+  "category": "Gebruik van de weg",
+  "module": "Plaats op de weg",
+  "order": 1,
+  "title": "Je plaats op de weg",
+  "minutes": 8,
+  "summary": "Waar rijdt welke weggebruiker? Je leert de hoofdregel 'zoveel mogelijk rechts' en welke paden en stroken voor fietsers, bromfietsers en voetgangers bedoeld zijn.",
+  "sections": [
+   {
+    "heading": "Zoveel mogelijk rechts",
+    "body": "De basisregel van het RVV 1990 is dat bestuurders zoveel mogelijk rechts houden (art. 3). Op een weg met meerdere rijstroken in jouw richting gebruik je dus de rechterrijstrook, behalve als je inhaalt, voorsorteert of als er file staat. Fietsers mogen met z'n tweeën naast elkaar rijden; voor snorfietsers geldt die uitzondering niet.",
+    "bullets": [
+     "Rechts houden is de norm, links rijden is de uitzondering.",
+     "Fietsers mogen naast elkaar rijden; houd daar als automobilist rekening mee."
     ]
-  },
-  {
-    "id": "nl_002",
-    "category": "Wetgeving",
-    "module": "Verantwoordelijkheid",
-    "order": 2,
-    "title": "Aansprakelijkheid en verantwoordelijkheid",
-    "minutes": 12,
-    "summary": "Verantwoord rijgedrag betekent regels volgen, risico’s beperken en rekening houden met anderen.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Verantwoord rijgedrag betekent regels volgen, risico’s beperken en rekening houden met anderen.",
-        "bullets": [
-          "Een bestuurder moet gevaar zo veel mogelijk voorkomen.",
-          "Verkeersveiligheid weegt zwaarder dan tijdwinst."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Een bestuurder moet gevaar zo veel mogelijk voorkomen.",
-        "bullets": [
-          "Verkeersveiligheid weegt zwaarder dan tijdwinst.",
-          "Ook bij voorrang blijft voorzichtigheid nodig."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Voorrang hebben betekent niet dat je zonder controle mag doorrijden.",
-        "bullets": [
-          "Voorrang hebben betekent niet dat je zonder controle mag doorrijden.",
-          "Kies in twijfelgevallen voor de veilige oplossing."
-        ]
-      }
-    ],
-    "key_points": [
-      "Een bestuurder moet gevaar zo veel mogelijk voorkomen.",
-      "Verkeersveiligheid weegt zwaarder dan tijdwinst.",
-      "Ook bij voorrang blijft voorzichtigheid nodig."
-    ],
-    "exam_tips": [
-      "Voorrang hebben betekent niet dat je zonder controle mag doorrijden.",
-      "Kies in twijfelgevallen voor de veilige oplossing."
-    ],
-    "tags": [
-      "wetgeving",
-      "verantwoordelijkheid",
-      "aansprakelijkheid en verantwoordelijkheid"
+   },
+   {
+    "heading": "Paden en stroken",
+    "body": "Een fietser gebruikt het verplichte fietspad (bord G11) of het fiets/bromfietspad (G12a); is dat er niet, dan de rijbaan (art. 5). Een bromfietser rijdt op het fiets/bromfietspad of anders op de rijbaan (art. 6). Een fietsstrook met een doorgetrokken streep mag niet worden gebruikt door andere bestuurders dan fietsers en bromfietsers (art. 10). Voetgangers gebruiken het trottoir of voetpad, anders het fietspad en daarna de berm of de rand van de rijbaan (art. 4).",
+    "bullets": [
+     "G11 = verplicht fietspad, G12a = fiets/bromfietspad.",
+     "Voetganger zonder trottoir: fietspad, dan berm of kant van de rijbaan."
     ]
-  },
-  {
-    "id": "nl_003",
-    "category": "Wetgeving",
-    "module": "Rijgeschiktheid",
-    "order": 3,
-    "title": "Rijvaardigheid en rijgeschiktheid",
-    "minutes": 13,
-    "summary": "Vermoeidheid, ziekte, alcohol, drugs en sommige medicijnen kunnen de rijgeschiktheid beïnvloeden.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Vermoeidheid, ziekte, alcohol, drugs en sommige medicijnen kunnen de rijgeschiktheid beïnvloeden.",
-        "bullets": [
-          "Rijd niet als je rijvaardigheid duidelijk verminderd is.",
-          "Medicijnen kunnen reactievermogen en aandacht beïnvloeden."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Rijd niet als je rijvaardigheid duidelijk verminderd is.",
-        "bullets": [
-          "Medicijnen kunnen reactievermogen en aandacht beïnvloeden.",
-          "Vermoeidheid verlengt de reactietijd."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Let op woorden als vermoeid, suf of verminderd reactievermogen.",
-        "bullets": [
-          "Let op woorden als vermoeid, suf of verminderd reactievermogen.",
-          "De veilige keuze is stoppen of niet rijden."
-        ]
-      }
-    ],
-    "key_points": [
-      "Rijd niet als je rijvaardigheid duidelijk verminderd is.",
-      "Medicijnen kunnen reactievermogen en aandacht beïnvloeden.",
-      "Vermoeidheid verlengt de reactietijd."
-    ],
-    "exam_tips": [
-      "Let op woorden als vermoeid, suf of verminderd reactievermogen.",
-      "De veilige keuze is stoppen of niet rijden."
-    ],
-    "tags": [
-      "wetgeving",
-      "rijgeschiktheid",
-      "rijvaardigheid en rijgeschiktheid"
+   }
+  ],
+  "key_points": [
+   "Bestuurders houden zoveel mogelijk rechts (RVV art. 3).",
+   "Fietsers mogen met twee naast elkaar rijden, snorfietsers niet.",
+   "Bromfietsers rijden op het fiets/bromfietspad, anders op de rijbaan (art. 6).",
+   "Fietsstrook met doorgetrokken streep is niet voor auto's (art. 10)."
+  ],
+  "exam_tips": [
+   "Let in de vraag op het soort pad of strook: fietspad, fiets/bromfietspad of fietsstrook.",
+   "Het verschil tussen fietser en snorfietser wordt vaak getoetst bij naast elkaar rijden."
+  ],
+  "tags": [
+   "rechts houden",
+   "fietspad",
+   "bromfiets"
+  ],
+  "sources": [
+   "RVV 1990 art. 3",
+   "RVV 1990 art. 4",
+   "RVV 1990 art. 5",
+   "RVV 1990 art. 6",
+   "RVV 1990 art. 10"
+  ]
+ },
+ {
+  "id": "nl_weg_02",
+  "category": "Gebruik van de weg",
+  "module": "Snelheid",
+  "order": 2,
+  "title": "Maximumsnelheden",
+  "minutes": 9,
+  "summary": "De wettelijke maximumsnelheden binnen en buiten de bebouwde kom, op autowegen en autosnelwegen, met aanhanger en voor bromfietsen.",
+  "sections": [
+   {
+    "heading": "Algemene limieten",
+    "body": "Binnen de bebouwde kom geldt voor motorvoertuigen 50 km/h (RVV art. 20). Buiten de bebouwde kom is dat 80 km/h, op een autoweg 100 km/h en op een autosnelweg 130 km/h (art. 21). Borden gaan voor de algemene regel: op de meeste rijkswegen geldt overdag (06.00-19.00 uur) 100 km/h, aangegeven met een bord A1 met onderbord. Buiten die tijden geldt daar de limiet die verder is aangegeven, vaak 120 of 130 km/h.",
+    "bullets": [
+     "50 binnen bebouwde kom, 80 buiten.",
+     "Autoweg 100, autosnelweg 130 tenzij borden anders aangeven."
     ]
-  },
-  {
-    "id": "nl_004",
-    "category": "Wetgeving",
-    "module": "Verplichtingen",
-    "order": 4,
-    "title": "Gedrag na pech of ongeval",
-    "minutes": 14,
-    "summary": "Na pech of een ongeval moet je eerst verdere gevaren voorkomen en daarna passende hulp inschakelen.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Na pech of een ongeval moet je eerst verdere gevaren voorkomen en daarna passende hulp inschakelen.",
-        "bullets": [
-          "Breng jezelf en anderen niet onnodig in gevaar.",
-          "Waarschuw ander verkeer wanneer dat veilig kan."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Breng jezelf en anderen niet onnodig in gevaar.",
-        "bullets": [
-          "Waarschuw ander verkeer wanneer dat veilig kan.",
-          "Bel hulpdiensten bij ernstige of onveilige situaties."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Eerst veiligheid, daarna administratie.",
-        "bullets": [
-          "Eerst veiligheid, daarna administratie.",
-          "Denk aan zichtbaarheid en een veilige positie."
-        ]
-      }
-    ],
-    "key_points": [
-      "Breng jezelf en anderen niet onnodig in gevaar.",
-      "Waarschuw ander verkeer wanneer dat veilig kan.",
-      "Bel hulpdiensten bij ernstige of onveilige situaties."
-    ],
-    "exam_tips": [
-      "Eerst veiligheid, daarna administratie.",
-      "Denk aan zichtbaarheid en een veilige positie."
-    ],
-    "tags": [
-      "wetgeving",
-      "verplichtingen",
-      "gedrag na pech of ongeval"
+   },
+   {
+    "heading": "Bijzondere limieten",
+    "body": "Rijd je met een personenauto met een aanhangwagen, dan is je limiet 90 km/h, maar alleen waar niet al een lagere limiet geldt (art. 22). Op een gewone weg buiten de bebouwde kom blijft het dus 80 km/h. Bromfietsen mogen binnen de bebouwde kom 30 km/h op het fiets/bromfietspad en 45 km/h op de rijbaan; buiten de bebouwde kom 40 km/h op het pad. Een snorfiets mag maximaal 25 km/h. Daarnaast moet je altijd kunnen stoppen binnen de afstand die je kunt overzien en die vrij is (art. 19).",
+    "bullets": [
+     "Auto met aanhanger: maximaal 90 km/h.",
+     "Bromfiets 45 op de rijbaan, snorfiets 25."
     ]
-  },
-  {
-    "id": "nl_005",
-    "category": "Gebruik van de weg",
-    "module": "Plaats op de weg",
-    "order": 1,
-    "title": "Plaats op de weg en rijstroken",
-    "minutes": 10,
-    "summary": "Een juiste plaats op de weg maakt je gedrag voorspelbaar voor andere weggebruikers.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Een juiste plaats op de weg maakt je gedrag voorspelbaar voor andere weggebruikers.",
-        "bullets": [
-          "Volg rijstrookmarkeringen en verkeerstekens.",
-          "Kijk ruim voor een rijstrookwissel."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Volg rijstrookmarkeringen en verkeerstekens.",
-        "bullets": [
-          "Kijk ruim voor een rijstrookwissel.",
-          "Gebruik spiegels en controleer de dode hoek."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Rijstrook wisselen is een bijzondere manoeuvre: controleer altijd eerst.",
-        "bullets": [
-          "Rijstrook wisselen is een bijzondere manoeuvre: controleer altijd eerst.",
-          "Voorsorteren doe je tijdig, niet op het laatste moment."
-        ]
-      }
-    ],
-    "key_points": [
-      "Volg rijstrookmarkeringen en verkeerstekens.",
-      "Kijk ruim voor een rijstrookwissel.",
-      "Gebruik spiegels en controleer de dode hoek."
-    ],
-    "exam_tips": [
-      "Rijstrook wisselen is een bijzondere manoeuvre: controleer altijd eerst.",
-      "Voorsorteren doe je tijdig, niet op het laatste moment."
-    ],
-    "tags": [
-      "verkeersregels",
-      "plaats op de weg",
-      "plaats op de weg en rijstroken"
+   }
+  ],
+  "key_points": [
+   "Binnen bebouwde kom 50 km/h, buiten 80 km/h.",
+   "Autoweg 100 km/h, autosnelweg 130 km/h (tenzij borden lager aangeven).",
+   "Overdag 06.00-19.00 uur meestal 100 km/h op autosnelwegen (bord met onderbord).",
+   "Personenauto met aanhanger: max. 90 km/h.",
+   "Altijd kunnen stoppen binnen de overzienbare vrije afstand (art. 19)."
+  ],
+  "exam_tips": [
+   "Kijk bij snelweg-vragen goed naar het tijdstip en het onderbord.",
+   "Bij aanhanger-vragen: 90 geldt niet op wegen waar al 80 of lager geldt."
+  ],
+  "tags": [
+   "snelheid",
+   "maximumsnelheid",
+   "aanhanger"
+  ],
+  "sources": [
+   "RVV 1990 art. 19",
+   "RVV 1990 art. 20",
+   "RVV 1990 art. 21",
+   "RVV 1990 art. 22",
+   "Rijkswaterstaat: Maximumsnelheden op auto(snel)wegen"
+  ]
+ },
+ {
+  "id": "nl_weg_03",
+  "category": "Gebruik van de weg",
+  "module": "Inhalen",
+  "order": 3,
+  "title": "Inhalen en rijstroken",
+  "minutes": 8,
+  "summary": "Wanneer je links of rechts mag inhalen, waar inhalen verboden is en wat strepen op de weg betekenen voor van rijstrook wisselen.",
+  "sections": [
+   {
+    "heading": "Links inhalen en de uitzonderingen",
+    "body": "Inhalen gebeurt links (RVV art. 11). Rechts inhalen mag wel bij een bestuurder die links is voorgesorteerd en naar links richting aangeeft, en een tram mag je rechts inhalen. Fietsers en bromfietsers mogen andere weggebruikers rechts inhalen, dus let daar op bij afslaan. Staan er langzaam rijdende of stilstaande rijen (file), dan mag je rechts sneller rijden dan de rij links van je (art. 13).",
+    "bullets": [
+     "Links voorgesorteerde auto: rechts inhalen mag.",
+     "Tram: rechts inhalen mag."
     ]
-  },
-  {
-    "id": "nl_006",
-    "category": "Gebruik van de weg",
-    "module": "Snelheid",
-    "order": 2,
-    "title": "Snelheid aanpassen aan omstandigheden",
-    "minutes": 11,
-    "summary": "De toegestane maximumsnelheid is geen verplichting om die snelheid te rijden.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "De toegestane maximumsnelheid is geen verplichting om die snelheid te rijden.",
-        "bullets": [
-          "Pas snelheid aan aan zicht, drukte en wegdek.",
-          "Een lagere snelheid geeft meer tijd om te reageren."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Pas snelheid aan aan zicht, drukte en wegdek.",
-        "bullets": [
-          "Een lagere snelheid geeft meer tijd om te reageren.",
-          "Houd rekening met kwetsbare weggebruikers."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Bij slecht zicht of gladheid is langzamer vaak het juiste antwoord.",
-        "bullets": [
-          "Bij slecht zicht of gladheid is langzamer vaak het juiste antwoord.",
-          "Veilige snelheid hangt ook van omstandigheden af."
-        ]
-      }
-    ],
-    "key_points": [
-      "Pas snelheid aan aan zicht, drukte en wegdek.",
-      "Een lagere snelheid geeft meer tijd om te reageren.",
-      "Houd rekening met kwetsbare weggebruikers."
-    ],
-    "exam_tips": [
-      "Bij slecht zicht of gladheid is langzamer vaak het juiste antwoord.",
-      "Veilige snelheid hangt ook van omstandigheden af."
-    ],
-    "tags": [
-      "verkeersregels",
-      "snelheid",
-      "snelheid aanpassen aan omstandigheden"
+   },
+   {
+    "heading": "Inhaalverboden en strepen",
+    "body": "Vlak voor of op een voetgangersoversteekplaats mag je geen voertuig inhalen (art. 12). Een doorgetrokken streep mag je niet overschrijden (art. 76). Ligt er een onderbroken streep naast een doorgetrokken streep, dan mag je oversteken vanaf de kant van de onderbroken streep. Bord F1 verbiedt motorvoertuigen elkaar in te halen; een fietser of bromfietser mag je dan nog wel inhalen.",
+    "bullets": [
+     "Doorgetrokken streep: nooit overschrijden.",
+     "F1: geen motorvoertuigen inhalen."
     ]
-  },
-  {
-    "id": "nl_007",
-    "category": "Gebruik van de weg",
-    "module": "Inhalen",
-    "order": 3,
-    "title": "Inhalen en voorbijgaan",
-    "minutes": 12,
-    "summary": "Inhalen vraagt voldoende zicht, ruimte en een veilige snelheidsinschatting.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Inhalen vraagt voldoende zicht, ruimte en een veilige snelheidsinschatting.",
-        "bullets": [
-          "Haal alleen in als de manoeuvre veilig kan worden voltooid.",
-          "Controleer voor en naast het voertuig."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Haal alleen in als de manoeuvre veilig kan worden voltooid.",
-        "bullets": [
-          "Controleer voor en naast het voertuig.",
-          "Snijd na het inhalen niet te vroeg terug."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Let op verboden, markeringen en tegenliggers.",
-        "bullets": [
-          "Let op verboden, markeringen en tegenliggers.",
-          "Twijfel over ruimte betekent meestal niet inhalen."
-        ]
-      }
-    ],
-    "key_points": [
-      "Haal alleen in als de manoeuvre veilig kan worden voltooid.",
-      "Controleer voor en naast het voertuig.",
-      "Snijd na het inhalen niet te vroeg terug."
-    ],
-    "exam_tips": [
-      "Let op verboden, markeringen en tegenliggers.",
-      "Twijfel over ruimte betekent meestal niet inhalen."
-    ],
-    "tags": [
-      "verkeersregels",
-      "inhalen",
-      "inhalen en voorbijgaan"
+   }
+  ],
+  "key_points": [
+   "Inhalen in principe links (art. 11).",
+   "Rechts inhalen mag bij links voorgesorteerd verkeer en bij trams.",
+   "Niet inhalen vlak voor of op een zebra (art. 12).",
+   "Doorgetrokken streep niet overschrijden (art. 76)."
+  ],
+  "exam_tips": [
+   "Vragen over inhalen draaien vaak om de uitzonderingen: tram, voorsorteerder, file.",
+   "Bij een dubbele streep telt de streep aan jouw kant."
+  ],
+  "tags": [
+   "inhalen",
+   "rijstrook",
+   "wegmarkering"
+  ],
+  "sources": [
+   "RVV 1990 art. 11",
+   "RVV 1990 art. 12",
+   "RVV 1990 art. 13",
+   "RVV 1990 art. 76",
+   "RVV 1990 bijlage 1, bord F1"
+  ]
+ },
+ {
+  "id": "nl_weg_04",
+  "category": "Gebruik van de weg",
+  "module": "Stilstaan en parkeren",
+  "order": 4,
+  "title": "Stilstaan en parkeren",
+  "minutes": 9,
+  "summary": "Het verschil tussen stilstaan en parkeren, de plekken waar het verboden is en de afstanden die je moet kennen (5 en 12 meter).",
+  "sections": [
+   {
+    "heading": "Stilstaan verboden",
+    "body": "Parkeren is langer stilstaan dan nodig is voor het in- of uitstappen van personen of het laden of lossen van goederen. Stilstaan is in alle gevallen verboden op een kruispunt of overweg, op een fietsstrook, op of binnen 5 meter van een voetgangersoversteekplaats, in een tunnel, op een busstrook en langs een gele doorgetrokken streep (RVV art. 23). Bij een bushalte zonder geblokte markering mag je binnen 12 meter van het haltebord niet stilstaan.",
+    "bullets": [
+     "Zebra: niet op of binnen 5 m stilstaan.",
+     "Bushalte zonder markering: 12 m vrijhouden."
     ]
-  },
-  {
-    "id": "nl_008",
-    "category": "Gebruik van de weg",
-    "module": "Stilstaan en parkeren",
-    "order": 4,
-    "title": "Stilstaan, parkeren en uitstappen",
-    "minutes": 13,
-    "summary": "Een voertuig mag niet zo staan dat het zicht, de doorgang of de veiligheid onnodig wordt belemmerd.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Een voertuig mag niet zo staan dat het zicht, de doorgang of de veiligheid onnodig wordt belemmerd.",
-        "bullets": [
-          "Controleer borden en markeringen voordat je parkeert.",
-          "Let bij uitstappen op fietsers en ander verkeer."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Controleer borden en markeringen voordat je parkeert.",
-        "bullets": [
-          "Let bij uitstappen op fietsers en ander verkeer.",
-          "Houd doorgangen en zichtlijnen vrij."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Denk aan het verschil tussen stilstaan en parkeren.",
-        "bullets": [
-          "Denk aan het verschil tussen stilstaan en parkeren.",
-          "Controleer vóór het openen van een deur de omgeving."
-        ]
-      }
-    ],
-    "key_points": [
-      "Controleer borden en markeringen voordat je parkeert.",
-      "Let bij uitstappen op fietsers en ander verkeer.",
-      "Houd doorgangen en zichtlijnen vrij."
-    ],
-    "exam_tips": [
-      "Denk aan het verschil tussen stilstaan en parkeren.",
-      "Controleer vóór het openen van een deur de omgeving."
-    ],
-    "tags": [
-      "verkeersregels",
-      "stilstaan en parkeren",
-      "stilstaan, parkeren en uitstappen"
+   },
+   {
+    "heading": "Parkeren verboden",
+    "body": "Parkeren mag niet binnen 5 meter van een kruispunt, voor een in- of uitrit, buiten de bebouwde kom op de rijbaan van een voorrangsweg, langs een gele onderbroken streep, op een laad- en losplaats en dubbel (art. 24). In een parkeerschijfzone (bord E10) leg je een parkeerschijf met je aankomsttijd zichtbaar neer (art. 25). Een gehandicaptenparkeerplaats (E6) is alleen voor een voertuig met een geldige gehandicaptenparkeerkaart en alleen als die wordt gebruikt voor vervoer van de kaarthouder (art. 26).",
+    "bullets": [
+     "Gele onderbroken streep = parkeerverbod.",
+     "Gele doorgetrokken streep = stilstaanverbod."
     ]
-  },
-  {
-    "id": "nl_009",
-    "category": "Voorrang en voor laten gaan",
-    "module": "Basis voorrang",
-    "order": 1,
-    "title": "Voorrang op kruispunten",
-    "minutes": 14,
-    "summary": "Voorrang wordt bepaald door verkeerslichten, aanwijzingen, borden en algemene regels.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Voorrang wordt bepaald door verkeerslichten, aanwijzingen, borden en algemene regels.",
-        "bullets": [
-          "Volg altijd aanwijzingen van bevoegde verkeersregelaars.",
-          "Kijk ook wanneer jij voorrang hebt."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Volg altijd aanwijzingen van bevoegde verkeersregelaars.",
-        "bullets": [
-          "Kijk ook wanneer jij voorrang hebt.",
-          "Nader een onoverzichtelijk kruispunt met aangepaste snelheid."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Bepaal eerst welke regel de situatie beheerst.",
-        "bullets": [
-          "Bepaal eerst welke regel de situatie beheerst.",
-          "Veiligheid blijft gelden naast de formele voorrangsregel."
-        ]
-      }
-    ],
-    "key_points": [
-      "Volg altijd aanwijzingen van bevoegde verkeersregelaars.",
-      "Kijk ook wanneer jij voorrang hebt.",
-      "Nader een onoverzichtelijk kruispunt met aangepaste snelheid."
-    ],
-    "exam_tips": [
-      "Bepaal eerst welke regel de situatie beheerst.",
-      "Veiligheid blijft gelden naast de formele voorrangsregel."
-    ],
-    "tags": [
-      "voorrang en kruispunten",
-      "basis voorrang",
-      "voorrang op kruispunten"
+   }
+  ],
+  "key_points": [
+   "Parkeren = langer stilstaan dan nodig voor in-/uitstappen of laden/lossen.",
+   "Niet stilstaan op of binnen 5 m van een zebra (art. 23).",
+   "Niet parkeren binnen 5 m van een kruispunt (art. 24).",
+   "Bushalte zonder geblokte markering: binnen 12 m niet stilstaan.",
+   "Gele doorgetrokken streep: stilstaan verboden; gele onderbroken: parkeren verboden."
+  ],
+  "exam_tips": [
+   "Lees goed of de vraag over stilstaan of over parkeren gaat.",
+   "Onthoud: 5 m (zebra, kruispunt) en 12 m (bushalte)."
+  ],
+  "tags": [
+   "parkeren",
+   "stilstaan",
+   "afstanden"
+  ],
+  "sources": [
+   "RVV 1990 art. 1 (begripsbepalingen)",
+   "RVV 1990 art. 23",
+   "RVV 1990 art. 24",
+   "RVV 1990 art. 25",
+   "RVV 1990 art. 26"
+  ]
+ },
+ {
+  "id": "nl_vr_01",
+  "category": "Voorrang en voor laten gaan",
+  "module": "Kruispunten",
+  "order": 5,
+  "title": "Gelijkwaardige kruispunten",
+  "minutes": 9,
+  "summary": "Op een kruispunt zonder borden, lichten of haaientanden geldt de hoofdregel: verkeer van rechts gaat voor. Met twee belangrijke uitzonderingen.",
+  "sections": [
+   {
+    "heading": "Rechts gaat voor",
+    "body": "Op een gelijkwaardig kruispunt moet je voorrang verlenen aan bestuurders die van rechts naderen (RVV 1990 art. 15 lid 1). Bestuurders zijn alle weggebruikers behalve voetgangers: dus ook fietsers, bromfietsers en ruiters. Komt iemand van links, dan heb jij voorrang op hem, maar je blijft natuurlijk opletten of hij dat ook doet.",
+    "bullets": [
+     "Van rechts = voorrang verlenen.",
+     "Ook een fietser of ruiter van rechts gaat voor."
     ]
-  },
-  {
-    "id": "nl_010",
-    "category": "Voorrang en voor laten gaan",
-    "module": "Afslaan",
-    "order": 2,
-    "title": "Afslaan en rechtdoorgaand verkeer",
-    "minutes": 10,
-    "summary": "Bij afslaan moet je rekening houden met verkeer dat je pad kruist of rechtdoor gaat.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Bij afslaan moet je rekening houden met verkeer dat je pad kruist of rechtdoor gaat.",
-        "bullets": [
-          "Kijk vóór het afslaan in spiegels en dode hoek.",
-          "Geef richting tijdig en duidelijk aan."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Kijk vóór het afslaan in spiegels en dode hoek.",
-        "bullets": [
-          "Geef richting tijdig en duidelijk aan.",
-          "Let extra op fietsers en voetgangers."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Afslaan is een moment waarop kwetsbare weggebruikers vaak uit het zicht raken.",
-        "bullets": [
-          "Afslaan is een moment waarop kwetsbare weggebruikers vaak uit het zicht raken.",
-          "Controleer vlak vóór de manoeuvre opnieuw."
-        ]
-      }
-    ],
-    "key_points": [
-      "Kijk vóór het afslaan in spiegels en dode hoek.",
-      "Geef richting tijdig en duidelijk aan.",
-      "Let extra op fietsers en voetgangers."
-    ],
-    "exam_tips": [
-      "Afslaan is een moment waarop kwetsbare weggebruikers vaak uit het zicht raken.",
-      "Controleer vlak vóór de manoeuvre opnieuw."
-    ],
-    "tags": [
-      "voorrang en kruispunten",
-      "afslaan",
-      "afslaan en rechtdoorgaand verkeer"
+   },
+   {
+    "heading": "Uitzonderingen: onverhard en tram",
+    "body": "Wie van een onverharde weg komt, verleent voorrang aan verkeer op een verharde weg, ook als dat van links komt. Daarnaast verlenen alle bestuurders voorrang aan trams (art. 15). Borden en haaientanden gaan wel boven deze regels: staan er voor de tram haaientanden, dan moet ook de tram voorrang verlenen (art. 63). Verder mag je een kruispunt nooit blokkeren: rijd pas door als je het kruispunt ook weer kunt verlaten (art. 14).",
+    "bullets": [
+     "Onverhard verleent voorrang aan verhard.",
+     "Tram heeft voorrang, tenzij borden iets anders regelen.",
+     "Kruispunt nooit blokkeren."
     ]
-  },
-  {
-    "id": "nl_011",
-    "category": "Voorrang en voor laten gaan",
-    "module": "Rotondes",
-    "order": 3,
-    "title": "Rotondes en rijstrookkeuze",
-    "minutes": 11,
-    "summary": "Op rotondes bepalen borden, markeringen en rijstroken hoe je veilig invoegt en uitvoegt.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Op rotondes bepalen borden, markeringen en rijstroken hoe je veilig invoegt en uitvoegt.",
-        "bullets": [
-          "Kies tijdig de juiste rijstrook.",
-          "Observeer verkeer op en rond de rotonde."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Kies tijdig de juiste rijstrook.",
-        "bullets": [
-          "Observeer verkeer op en rond de rotonde.",
-          "Geef duidelijk aan wanneer je de rotonde verlaat."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Lees borden en pijlen vóór je de rotonde oprijdt.",
-        "bullets": [
-          "Lees borden en pijlen vóór je de rotonde oprijdt.",
-          "Een late rijstrookwissel verhoogt het risico."
-        ]
-      }
-    ],
-    "key_points": [
-      "Kies tijdig de juiste rijstrook.",
-      "Observeer verkeer op en rond de rotonde.",
-      "Geef duidelijk aan wanneer je de rotonde verlaat."
-    ],
-    "exam_tips": [
-      "Lees borden en pijlen vóór je de rotonde oprijdt.",
-      "Een late rijstrookwissel verhoogt het risico."
-    ],
-    "tags": [
-      "voorrang en kruispunten",
-      "rotondes",
-      "rotondes en rijstrookkeuze"
+   }
+  ],
+  "key_points": [
+   "Gelijkwaardig kruispunt: verkeer van rechts gaat voor (art. 15).",
+   "Onverharde weg verleent voorrang aan verharde weg.",
+   "Trams hebben voorrang op kruispunten.",
+   "Een kruispunt niet blokkeren (art. 14)."
+  ],
+  "exam_tips": [
+   "Kijk eerst of er borden, haaientanden of lichten zijn; pas daarna geldt 'rechts gaat voor'.",
+   "Een zandweg die uitkomt op asfalt is een klassieke strikvraag."
+  ],
+  "tags": [
+   "voorrang",
+   "gelijkwaardig kruispunt",
+   "tram"
+  ],
+  "sources": [
+   "RVV 1990 art. 14",
+   "RVV 1990 art. 15",
+   "RVV 1990 art. 63"
+  ]
+ },
+ {
+  "id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "module": "Voorrangsborden",
+  "order": 6,
+  "title": "Voorrangsborden, haaientanden en lichten",
+  "minutes": 9,
+  "summary": "Welke borden voorrang regelen (B1 t/m B7), wat haaientanden betekenen en wat er gebeurt als verkeerslichten en borden elkaar tegenspreken.",
+  "sections": [
+   {
+    "heading": "De B-borden",
+    "body": "Bord B1 geeft een voorrangsweg aan: op de kruispunten van die weg heb je voorrang. B2 is het einde van de voorrangsweg. B3 betekent dat je op het eerstvolgende kruispunt voorrang hebt; B4 en B5 doen hetzelfde voor een zijweg links of rechts. B6 (omgekeerde driehoek) betekent dat je voorrang verleent aan bestuurders op de kruisende weg. Bij B7 (STOP) moet je eerst volledig stoppen en daarna voorrang verlenen.",
+    "bullets": [
+     "B1/B3 = jij hebt voorrang.",
+     "B6/B7 = jij verleent voorrang; bij B7 altijd eerst stoppen."
     ]
-  },
-  {
-    "id": "nl_012",
-    "category": "Voorrang en voor laten gaan",
-    "module": "Voetgangers",
-    "order": 4,
-    "title": "Voetgangers en oversteekplaatsen",
-    "minutes": 12,
-    "summary": "Bij oversteekplaatsen moet je snelheid en aandacht aanpassen zodat voetgangers veilig kunnen oversteken.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Bij oversteekplaatsen moet je snelheid en aandacht aanpassen zodat voetgangers veilig kunnen oversteken.",
-        "bullets": [
-          "Nader een oversteekplaats alert en beheerst.",
-          "Houd rekening met kinderen, ouderen en mensen met een beperking."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Nader een oversteekplaats alert en beheerst.",
-        "bullets": [
-          "Houd rekening met kinderen, ouderen en mensen met een beperking.",
-          "Blokkeer een oversteekplaats niet."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Kijk ook naar de stoep en niet alleen naar de rijbaan.",
-        "bullets": [
-          "Kijk ook naar de stoep en niet alleen naar de rijbaan.",
-          "Kwetsbare weggebruikers kunnen onverwacht bewegen."
-        ]
-      }
-    ],
-    "key_points": [
-      "Nader een oversteekplaats alert en beheerst.",
-      "Houd rekening met kinderen, ouderen en mensen met een beperking.",
-      "Blokkeer een oversteekplaats niet."
-    ],
-    "exam_tips": [
-      "Kijk ook naar de stoep en niet alleen naar de rijbaan.",
-      "Kwetsbare weggebruikers kunnen onverwacht bewegen."
-    ],
-    "tags": [
-      "voorrang en kruispunten",
-      "voetgangers",
-      "voetgangers en oversteekplaatsen"
+   },
+   {
+    "heading": "Haaientanden en rangorde",
+    "body": "Haaientanden (witte driehoeken op het wegdek met de punt naar je toe) betekenen dat je voorrang verleent aan bestuurders op de kruisende weg (RVV 1990 art. 80). Verkeerstekens gaan boven de verkeersregels (art. 63) en verkeerslichten gaan boven tekens die de voorrang regelen (art. 64). Brandt het licht op groen, dan mag je dus doorrijden, ook al staat er een B6. Zijn de lichten uit of knippert geel, dan gelden de borden en haaientanden weer.",
+    "bullets": [
+     "Haaientanden = voorrang verlenen.",
+     "Licht gaat boven voorrangsbord."
     ]
-  },
-  {
-    "id": "nl_013",
-    "category": "Verkeerstekens en aanwijzingen",
-    "module": "Borden",
-    "order": 1,
-    "title": "Gebods-, verbods- en waarschuwingsborden",
-    "minutes": 13,
-    "summary": "De vorm en kleur van een verkeersbord geven vaak al aan tot welke groep het behoort.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "De vorm en kleur van een verkeersbord geven vaak al aan tot welke groep het behoort.",
-        "bullets": [
-          "Rode randen wijzen vaak op een verbod of beperking.",
-          "Blauwe ronde borden geven vaak een gebod aan."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Rode randen wijzen vaak op een verbod of beperking.",
-        "bullets": [
-          "Blauwe ronde borden geven vaak een gebod aan.",
-          "Waarschuwingsborden vragen om extra aandacht."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Leer bordgroepen naast losse symbolen.",
-        "bullets": [
-          "Leer bordgroepen naast losse symbolen.",
-          "Combineer bord en onderbord bij de interpretatie."
-        ]
-      }
-    ],
-    "key_points": [
-      "Rode randen wijzen vaak op een verbod of beperking.",
-      "Blauwe ronde borden geven vaak een gebod aan.",
-      "Waarschuwingsborden vragen om extra aandacht."
-    ],
-    "exam_tips": [
-      "Leer bordgroepen naast losse symbolen.",
-      "Combineer bord en onderbord bij de interpretatie."
-    ],
-    "tags": [
-      "verkeerstekens",
-      "borden",
-      "gebods-, verbods- en waarschuwingsborden"
+   }
+  ],
+  "key_points": [
+   "B1 voorrangsweg, B2 einde voorrangsweg.",
+   "B3: voorrang op het eerstvolgende kruispunt.",
+   "B6 voorrang verlenen, B7 stoppen en voorrang verlenen.",
+   "Haaientanden = voorrang verlenen (art. 80).",
+   "Verkeerslichten gaan boven voorrangsborden (art. 64)."
+  ],
+  "exam_tips": [
+   "Een STOP-vraag test of je ook stopt als de weg vrij is: dat moet altijd.",
+   "Lichten uit of geel knipperend: kijk naar de borden."
+  ],
+  "tags": [
+   "voorrangsborden",
+   "haaientanden",
+   "verkeerslichten"
+  ],
+  "sources": [
+   "RVV 1990 bijlage 1, borden B1-B7",
+   "RVV 1990 art. 63",
+   "RVV 1990 art. 64",
+   "RVV 1990 art. 75",
+   "RVV 1990 art. 79",
+   "RVV 1990 art. 80"
+  ]
+ },
+ {
+  "id": "nl_vr_03",
+  "category": "Voorrang en voor laten gaan",
+  "module": "Afslaan en manoeuvres",
+  "order": 7,
+  "title": "Afslaan en bijzondere manoeuvres",
+  "minutes": 8,
+  "summary": "Wie gaat voor als je afslaat, wegrijdt, een uitrit verlaat, invoegt of van rijstrook wisselt.",
+  "sections": [
+   {
+    "heading": "Afslaan",
+    "body": "Wie afslaat, laat het tegemoetkomende verkeer op dezelfde weg voorgaan, en ook het verkeer dat naast of vlak achter je op dezelfde weg rijdt, zoals fietsers rechts van je (RVV 1990 art. 18). Sla je linksaf, dan laat je ook tegemoetkomende bestuurders voorgaan die op hetzelfde kruispunt rechtsaf slaan. Voor trams gelden deze afslaanregels niet: een afslaande tram hoeft het rechtdoorgaande verkeer niet voor te laten gaan.",
+    "bullets": [
+     "Afslaan = rechtdoorgaand verkeer op dezelfde weg gaat voor.",
+     "Linksaf laat ook tegemoetkomend rechtsaf voorgaan."
     ]
-  },
-  {
-    "id": "nl_014",
-    "category": "Verkeerstekens en aanwijzingen",
-    "module": "Verkeerslichten",
-    "order": 2,
-    "title": "Verkeerslichten en pijlen",
-    "minutes": 14,
-    "summary": "Verkeerslichten regelen conflicterende verkeersstromen en kunnen per rijrichting gelden.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Verkeerslichten regelen conflicterende verkeersstromen en kunnen per rijrichting gelden.",
-        "bullets": [
-          "Rood betekent stoppen.",
-          "Volg een pijl voor de richting waarop die van toepassing is."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Rood betekent stoppen.",
-        "bullets": [
-          "Volg een pijl voor de richting waarop die van toepassing is.",
-          "Blijf aandacht houden voor verkeer dat de kruising nog verlaat."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Kijk welk licht voor jouw rijstrook of richting geldt.",
-        "bullets": [
-          "Kijk welk licht voor jouw rijstrook of richting geldt.",
-          "Groen betekent gaan als de situatie veilig is."
-        ]
-      }
-    ],
-    "key_points": [
-      "Rood betekent stoppen.",
-      "Volg een pijl voor de richting waarop die van toepassing is.",
-      "Blijf aandacht houden voor verkeer dat de kruising nog verlaat."
-    ],
-    "exam_tips": [
-      "Kijk welk licht voor jouw rijstrook of richting geldt.",
-      "Groen betekent gaan als de situatie veilig is."
-    ],
-    "tags": [
-      "verkeerstekens",
-      "verkeerslichten",
-      "verkeerslichten en pijlen"
+   },
+   {
+    "heading": "Bijzondere manoeuvres",
+    "body": "Bij een bijzondere manoeuvre laat je al het andere verkeer voorgaan (art. 54). Daaronder vallen: wegrijden vanaf een parkeerplaats of de kant van de weg, achteruitrijden, keren, een uitrit in- of uitrijden, invoegen en van rijstrook wisselen. Kom je een uitrit uit over het trottoir, dan laat je dus ook voetgangers en fietsers voorgaan.",
+    "bullets": [
+     "Uitrit, wegrijden, keren, achteruit: iedereen gaat voor.",
+     "Invoegen en rijstrook wisselen: verkeer op de strook gaat voor."
     ]
-  },
-  {
-    "id": "nl_015",
-    "category": "Verkeerstekens en aanwijzingen",
-    "module": "Wegmarkering",
-    "order": 3,
-    "title": "Strepen, pijlen en markeringen",
-    "minutes": 10,
-    "summary": "Wegmarkeringen sturen rijstrookgebruik, stopplaatsen en verkeersbewegingen.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Wegmarkeringen sturen rijstrookgebruik, stopplaatsen en verkeersbewegingen.",
-        "bullets": [
-          "Een doorgetrokken lijn mag niet zomaar worden overschreden.",
-          "Pijlen kunnen rijrichtingen per strook aangeven."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Een doorgetrokken lijn mag niet zomaar worden overschreden.",
-        "bullets": [
-          "Pijlen kunnen rijrichtingen per strook aangeven.",
-          "Stop- en haaientanden ondersteunen voorrangsregels."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Lees de wegmarkering samen met de borden.",
-        "bullets": [
-          "Lees de wegmarkering samen met de borden.",
-          "Markeringen kunnen al vroeg vertellen wat er verderop gebeurt."
-        ]
-      }
-    ],
-    "key_points": [
-      "Een doorgetrokken lijn mag niet zomaar worden overschreden.",
-      "Pijlen kunnen rijrichtingen per strook aangeven.",
-      "Stop- en haaientanden ondersteunen voorrangsregels."
-    ],
-    "exam_tips": [
-      "Lees de wegmarkering samen met de borden.",
-      "Markeringen kunnen al vroeg vertellen wat er verderop gebeurt."
-    ],
-    "tags": [
-      "verkeerstekens",
-      "wegmarkering",
-      "strepen, pijlen en markeringen"
+   }
+  ],
+  "key_points": [
+   "Afslaand verkeer laat rechtdoorgaand verkeer op dezelfde weg voorgaan (art. 18).",
+   "Linksaf laat tegemoetkomend rechtsaf voorgaan.",
+   "Afslaanregels gelden niet voor trams.",
+   "Bijzondere manoeuvre = al het verkeer voor laten gaan (art. 54)."
+  ],
+  "exam_tips": [
+   "Bij afslaan voorrang verwar je makkelijk met 'van rechts': afslaan gaat over dezelfde weg.",
+   "Uitrit = altijd voor laten gaan, ook voetgangers."
+  ],
+  "tags": [
+   "afslaan",
+   "bijzondere manoeuvre",
+   "invoegen"
+  ],
+  "sources": [
+   "RVV 1990 art. 18",
+   "RVV 1990 art. 54",
+   "RVV 1990 art. 15"
+  ]
+ },
+ {
+  "id": "nl_vr_04",
+  "category": "Voorrang en voor laten gaan",
+  "module": "Voetgangers en openbaar vervoer",
+  "order": 8,
+  "title": "Voetgangers, bussen en hulpdiensten",
+  "minutes": 8,
+  "summary": "Wanneer laat je voetgangers, bussen, trams en voorrangsvoertuigen voorgaan?",
+  "sections": [
+   {
+    "heading": "Voetgangers",
+    "body": "Bij een voetgangersoversteekplaats (zebra) laat je voetgangers voorgaan die oversteken of op het punt staan dat te doen (RVV 1990 art. 49). Dat geldt niet als voor de voetganger een rood voetgangerslicht geldt. Blinden met een witte stok en mensen die zich moeilijk kunnen voortbewegen laat je altijd voorgaan, ook buiten een zebra.",
+    "bullets": [
+     "Zebra: voetganger op of bij de oversteek gaat voor.",
+     "Witte stok: altijd voor laten gaan."
     ]
-  },
-  {
-    "id": "nl_016",
-    "category": "Verkeerstekens en aanwijzingen",
-    "module": "Aanwijzingen",
-    "order": 4,
-    "title": "Aanwijzingen van verkeersregelaars",
-    "minutes": 11,
-    "summary": "Aanwijzingen van bevoegde personen gaan vóór normale verkeersregels en verkeerstekens.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Aanwijzingen van bevoegde personen gaan vóór normale verkeersregels en verkeerstekens.",
-        "bullets": [
-          "Volg een duidelijke aanwijzing ook als een verkeerslicht iets anders toont.",
-          "Blijf rustig en voorspelbaar reageren."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Volg een duidelijke aanwijzing ook als een verkeerslicht iets anders toont.",
-        "bullets": [
-          "Blijf rustig en voorspelbaar reageren.",
-          "Stop op een veilige plaats wanneer dat wordt aangegeven."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Zoek eerst naar een verkeersregelaar voordat je borden afweegt.",
-        "bullets": [
-          "Zoek eerst naar een verkeersregelaar voordat je borden afweegt.",
-          "Aanwijzingen hebben voorrang op de normale regeling."
-        ]
-      }
-    ],
-    "key_points": [
-      "Volg een duidelijke aanwijzing ook als een verkeerslicht iets anders toont.",
-      "Blijf rustig en voorspelbaar reageren.",
-      "Stop op een veilige plaats wanneer dat wordt aangegeven."
-    ],
-    "exam_tips": [
-      "Zoek eerst naar een verkeersregelaar voordat je borden afweegt.",
-      "Aanwijzingen hebben voorrang op de normale regeling."
-    ],
-    "tags": [
-      "verkeerstekens",
-      "aanwijzingen",
-      "aanwijzingen van verkeersregelaars"
+   },
+   {
+    "heading": "Bussen, trams en voorrangsvoertuigen",
+    "body": "Binnen de bebouwde kom geef je een lijnbus die bij een halte wil wegrijden en richting aangeeft de gelegenheid om weg te rijden (art. 56). Stilstaande trams en bussen waar mensen in- en uitstappen passeer je zo dat die passagiers veilig kunnen in- en uitstappen (art. 52). Voorrangsvoertuigen met blauw zwaailicht en/of tweetonige hoorn laat je altijd voorgaan (art. 50); maak ruimte zonder gevaar te veroorzaken.",
+    "bullets": [
+     "Bus binnen de kom die richting aangeeft: laten wegrijden.",
+     "Zwaailicht en sirene: ruimte maken en voor laten gaan."
     ]
-  },
-  {
-    "id": "nl_017",
-    "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
-    "module": "Kijken",
-    "order": 1,
-    "title": "Kijktechniek en dode hoek",
-    "minutes": 12,
-    "summary": "Goed kijken is een continu proces van ver vooruit kijken, spiegels gebruiken en dode hoeken controleren.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Goed kijken is een continu proces van ver vooruit kijken, spiegels gebruiken en dode hoeken controleren.",
-        "bullets": [
-          "Scan de verkeersomgeving voortdurend.",
-          "Controleer spiegels vóór snelheids- of richtingsveranderingen."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Scan de verkeersomgeving voortdurend.",
-        "bullets": [
-          "Controleer spiegels vóór snelheids- of richtingsveranderingen.",
-          "Dodehoekcontrole is belangrijk bij afslaan en rijstrookwissels."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Een enkele blik is niet genoeg: blijf scannen.",
-        "bullets": [
-          "Een enkele blik is niet genoeg: blijf scannen.",
-          "Let extra op fietsers naast de auto."
-        ]
-      }
-    ],
-    "key_points": [
-      "Scan de verkeersomgeving voortdurend.",
-      "Controleer spiegels vóór snelheids- of richtingsveranderingen.",
-      "Dodehoekcontrole is belangrijk bij afslaan en rijstrookwissels."
-    ],
-    "exam_tips": [
-      "Een enkele blik is niet genoeg: blijf scannen.",
-      "Let extra op fietsers naast de auto."
-    ],
-    "tags": [
-      "veilig rijden",
-      "kijken",
-      "kijktechniek en dode hoek"
+   }
+  ],
+  "key_points": [
+   "Zebra: voetgangers die oversteken of willen oversteken gaan voor (art. 49).",
+   "Niet bij een rood voetgangerslicht.",
+   "Bus binnen de bebouwde kom laten wegrijden als hij richting aangeeft (art. 56).",
+   "Voorrangsvoertuigen altijd voor laten gaan (art. 50)."
+  ],
+  "exam_tips": [
+   "De busregel geldt alleen binnen de bebouwde kom.",
+   "'Op het punt staan over te steken' telt ook: wacht niet tot iemand al op de zebra staat."
+  ],
+  "tags": [
+   "voetgangers",
+   "bus",
+   "hulpdiensten"
+  ],
+  "sources": [
+   "RVV 1990 art. 49",
+   "RVV 1990 art. 50",
+   "RVV 1990 art. 52",
+   "RVV 1990 art. 56"
+  ]
+ },
+ {
+  "id": "nl_bw_01",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "module": "Autosnelweg en autoweg",
+  "order": 9,
+  "title": "Autosnelweg en autoweg",
+  "minutes": 10,
+  "summary": "Wie mag de autosnelweg en autoweg op, wat is daar verboden en hoe lees je de rijstrooksignalering boven de weg?",
+  "sections": [
+   {
+    "heading": "Toegang en verboden",
+    "body": "Een autosnelweg (bord G1) is alleen toegankelijk voor motorvoertuigen die minstens 60 km/h mogen en kunnen rijden; op een autoweg (G3) is dat 50 km/h (RVV 1990 art. 42). Keren, achteruitrijden en stilstaan op de rijbaan zijn er verboden. De vluchtstrook, vluchthaven en berm gebruik je alleen in noodgevallen (art. 43). Op een rijbaan met drie of meer rijstroken mogen vrachtauto's en combinaties langer dan 7 meter alleen de twee rechterstroken gebruiken, behalve om voor te sorteren.",
+    "bullets": [
+     "Autosnelweg: minimaal 60 km/h kunnen en mogen.",
+     "Autoweg: minimaal 50 km/h.",
+     "Niet keren, niet achteruit, niet stilstaan op de rijbaan."
     ]
-  },
-  {
-    "id": "nl_018",
-    "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
-    "module": "Afstand",
-    "order": 2,
-    "title": "Volgafstand en remruimte",
-    "minutes": 13,
-    "summary": "Meer afstand geeft meer tijd om te reageren en vergroot de veiligheidsmarge.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Meer afstand geeft meer tijd om te reageren en vergroot de veiligheidsmarge.",
-        "bullets": [
-          "Vergroot afstand bij slecht weer of beperkt zicht.",
-          "Remweg neemt sterk toe bij hogere snelheid."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Vergroot afstand bij slecht weer of beperkt zicht.",
-        "bullets": [
-          "Remweg neemt sterk toe bij hogere snelheid.",
-          "Plak niet achter grote voertuigen omdat je zicht dan beperkt is."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Meer snelheid vraagt duidelijk meer ruimte.",
-        "bullets": [
-          "Meer snelheid vraagt duidelijk meer ruimte.",
-          "Afstand is je reactiebuffer."
-        ]
-      }
-    ],
-    "key_points": [
-      "Vergroot afstand bij slecht weer of beperkt zicht.",
-      "Remweg neemt sterk toe bij hogere snelheid.",
-      "Plak niet achter grote voertuigen omdat je zicht dan beperkt is."
-    ],
-    "exam_tips": [
-      "Meer snelheid vraagt duidelijk meer ruimte.",
-      "Afstand is je reactiebuffer."
-    ],
-    "tags": [
-      "veilig rijden",
-      "afstand",
-      "volgafstand en remruimte"
+   },
+   {
+    "heading": "Rijstrooksignalering",
+    "body": "Boven veel autosnelwegen hangen matrixborden (art. 73). Een groene pijl of een snelheid in een rode cirkel (A3) betekent dat je de rijstrook mag gebruiken; die snelheid is dan een echte maximumsnelheid. Een rood kruis betekent dat je de rijstrook niet meer mag gebruiken. Een witte schuine pijl is de voorwaarschuwing voor een rood kruis: ga op tijd naar de rijstrook waar de pijl naartoe wijst. Een spitsstrook gebruik je alleen als die met een pijl of snelheid is opengesteld.",
+    "bullets": [
+     "Rood kruis = rijstrook dicht.",
+     "Witte pijl = verlaat de strook in de richting van de pijl.",
+     "Snelheid in rode cirkel = wettelijke limiet."
     ]
-  },
-  {
-    "id": "nl_019",
-    "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
-    "module": "Verlichting",
-    "order": 3,
-    "title": "Verlichting en zichtbaarheid",
-    "minutes": 14,
-    "summary": "Gebruik verlichting zodat je zelf goed ziet én door anderen goed wordt gezien.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Gebruik verlichting zodat je zelf goed ziet én door anderen goed wordt gezien.",
-        "bullets": [
-          "Pas verlichting aan aan duisternis en zicht.",
-          "Zorg dat lampen schoon en werkend zijn."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Pas verlichting aan aan duisternis en zicht.",
-        "bullets": [
-          "Zorg dat lampen schoon en werkend zijn.",
-          "Voorkom verblinding van andere weggebruikers."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Verlichting is ook bedoeld om gezien te worden.",
-        "bullets": [
-          "Verlichting is ook bedoeld om gezien te worden.",
-          "Kies de stand die past bij de situatie."
-        ]
-      }
-    ],
-    "key_points": [
-      "Pas verlichting aan aan duisternis en zicht.",
-      "Zorg dat lampen schoon en werkend zijn.",
-      "Voorkom verblinding van andere weggebruikers."
-    ],
-    "exam_tips": [
-      "Verlichting is ook bedoeld om gezien te worden.",
-      "Kies de stand die past bij de situatie."
-    ],
-    "tags": [
-      "veilig rijden",
-      "verlichting",
-      "verlichting en zichtbaarheid"
+   }
+  ],
+  "key_points": [
+   "Autosnelweg alleen voor voertuigen die ≥ 60 km/h kunnen en mogen (art. 42).",
+   "Autoweg: ≥ 50 km/h.",
+   "Keren, achteruitrijden en stilstaan op de rijbaan verboden (art. 43).",
+   "Rood kruis: rijstrook niet gebruiken (art. 73).",
+   "Vrachtauto's en combinaties > 7 m: alleen twee rechterstroken bij 3+ stroken."
+  ],
+  "exam_tips": [
+   "Snelheden op matrixborden zijn bindend, geen advies.",
+   "Vragen over bromfietsen of trekkers op de autosnelweg toetsen de 60 km/h-eis."
+  ],
+  "tags": [
+   "autosnelweg",
+   "autoweg",
+   "rijstrooksignalering"
+  ],
+  "sources": [
+   "RVV 1990 art. 42",
+   "RVV 1990 art. 43",
+   "RVV 1990 art. 73",
+   "RVV 1990 bijlage 1, borden G1-G4"
+  ]
+ },
+ {
+  "id": "nl_bw_02",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "module": "Erf",
+  "order": 10,
+  "title": "Erf en woonwijken",
+  "minutes": 7,
+  "summary": "Op een erf (bord G5) gelden eigen regels voor snelheid, parkeren en de positie van voetgangers.",
+  "sections": [
+   {
+    "heading": "Regels op een erf",
+    "body": "Een erf begint bij bord G5 en eindigt bij G6. Op een erf mogen voetgangers de hele breedte van de weg gebruiken en kunnen kinderen op straat spelen (RVV 1990 art. 44). Bestuurders rijden er niet harder dan 15 km/h (art. 45). Parkeren mag alleen op plaatsen die daarvoor zijn aangeduid, bijvoorbeeld met een P of parkeervakken (art. 46).",
+    "bullets": [
+     "Erf: maximaal 15 km/h.",
+     "Voetgangers mogen de volle breedte gebruiken.",
+     "Parkeren alleen op aangegeven plaatsen."
     ]
-  },
-  {
-    "id": "nl_020",
-    "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
-    "module": "Noodsituaties",
-    "order": 4,
-    "title": "Pech, noodstop en onverwachte situaties",
-    "minutes": 10,
-    "summary": "In een noodsituatie is stabiliteit en overzicht belangrijker dan een snelle impulsieve reactie.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "In een noodsituatie is stabiliteit en overzicht belangrijker dan een snelle impulsieve reactie.",
-        "bullets": [
-          "Blijf sturen en rem beheerst waar mogelijk.",
-          "Maak jezelf zichtbaar bij pech."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Blijf sturen en rem beheerst waar mogelijk.",
-        "bullets": [
-          "Maak jezelf zichtbaar bij pech.",
-          "Zoek een veilige plek voordat je uitstapt als dat mogelijk is."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Vermijd panieksturen.",
-        "bullets": [
-          "Vermijd panieksturen.",
-          "Eerst verdere aanrijdingen voorkomen."
-        ]
-      }
-    ],
-    "key_points": [
-      "Blijf sturen en rem beheerst waar mogelijk.",
-      "Maak jezelf zichtbaar bij pech.",
-      "Zoek een veilige plek voordat je uitstapt als dat mogelijk is."
-    ],
-    "exam_tips": [
-      "Vermijd panieksturen.",
-      "Eerst verdere aanrijdingen voorkomen."
-    ],
-    "tags": [
-      "veilig rijden",
-      "noodsituaties",
-      "pech, noodstop en onverwachte situaties"
+   },
+   {
+    "heading": "Rijden op een erf",
+    "body": "Omdat voetgangers en spelende kinderen overal op de weg kunnen zijn, rijd je extra langzaam en ben je klaar om te stoppen. Voetgangers hebben op een erf geen voorrang, maar zij mogen je wel hinderen: zij mogen er lopen waar ze willen, en jij past je snelheid aan. Kijk ook uit voor drempels, plantenbakken en geparkeerde auto's die het zicht beperken.",
+    "bullets": [
+     "Reken op kinderen achter geparkeerde auto's.",
+     "Remklaar rijden is de norm."
     ]
-  },
-  {
-    "id": "nl_021",
-    "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
-    "module": "Risicoperceptie",
-    "order": 1,
-    "title": "Gevaar vroeg herkennen",
-    "minutes": 11,
-    "summary": "Risicoherkenning betekent niet alleen een gevaar zien, maar ook voorspellen wat er kan gebeuren.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Risicoherkenning betekent niet alleen een gevaar zien, maar ook voorspellen wat er kan gebeuren.",
-        "bullets": [
-          "Kijk naar mogelijke conflicten voordat ze ontstaan.",
-          "Let op gedrag van weggebruikers en niet alleen op regels."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Kijk naar mogelijke conflicten voordat ze ontstaan.",
-        "bullets": [
-          "Let op gedrag van weggebruikers en niet alleen op regels.",
-          "Pas snelheid vroeg aan bij onzekerheid."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Vraag jezelf af: wat kan hier onverwacht gebeuren?",
-        "bullets": [
-          "Vraag jezelf af: wat kan hier onverwacht gebeuren?",
-          "Vroeg reageren is meestal veiliger dan hard remmen op het laatste moment."
-        ]
-      }
-    ],
-    "key_points": [
-      "Kijk naar mogelijke conflicten voordat ze ontstaan.",
-      "Let op gedrag van weggebruikers en niet alleen op regels.",
-      "Pas snelheid vroeg aan bij onzekerheid."
-    ],
-    "exam_tips": [
-      "Vraag jezelf af: wat kan hier onverwacht gebeuren?",
-      "Vroeg reageren is meestal veiliger dan hard remmen op het laatste moment."
-    ],
-    "tags": [
-      "risico en gevaar",
-      "risicoperceptie",
-      "gevaar vroeg herkennen"
+   }
+  ],
+  "key_points": [
+   "Erf: bord G5 begin, G6 einde.",
+   "Maximaal 15 km/h (art. 45).",
+   "Voetgangers mogen de volle breedte gebruiken (art. 44).",
+   "Parkeren alleen op aangeduide plaatsen (art. 46)."
+  ],
+  "exam_tips": [
+   "Het oude 'stapvoets' is vervangen door 15 km/h.",
+   "Parkeervragen op een erf: alleen in vakken of bij P."
+  ],
+  "tags": [
+   "erf",
+   "woonwijk",
+   "snelheid"
+  ],
+  "sources": [
+   "RVV 1990 art. 44",
+   "RVV 1990 art. 45",
+   "RVV 1990 art. 46",
+   "RVV 1990 bijlage 1, borden G5 en G6"
+  ]
+ },
+ {
+  "id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "module": "Rotondes, overwegen en tunnels",
+  "order": 11,
+  "title": "Rotondes, overwegen, bruggen en tunnels",
+  "minutes": 9,
+  "summary": "Bijzondere weggedeelten waar eigen regels en risico's gelden: rotondes, spoorwegovergangen, beweegbare bruggen en tunnels.",
+  "sections": [
+   {
+    "heading": "Rotondes en overwegen",
+    "body": "Een rotonde wordt aangekondigd met J9 en bij de rotonde staat D1 (verplichte rijrichting). Meestal staan bij het oprijden haaientanden of bord B6: dan heeft het verkeer op de rotonde voorrang. Staan die er niet, dan is de rotonde gelijkwaardig en gaat verkeer van rechts (dat de rotonde oprijdt) voor. Bij het verlaten van de rotonde geef je richting aan naar rechts. Bij een overweg betekent rood knipperlicht stoppen (art. 71). Op een overweg mag je nooit stilstaan (art. 23): rijd pas op als je er ook helemaal af kunt.",
+    "bullets": [
+     "Haaientanden bij de ingang: verkeer op de rotonde gaat voor.",
+     "Overweg: rood knipperlicht = stoppen."
     ]
-  },
-  {
-    "id": "nl_022",
-    "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
-    "module": "Weer",
-    "order": 2,
-    "title": "Regen, mist, gladheid en wind",
-    "minutes": 12,
-    "summary": "Weersomstandigheden veranderen grip, zicht en de benodigde veiligheidsmarge.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Weersomstandigheden veranderen grip, zicht en de benodigde veiligheidsmarge.",
-        "bullets": [
-          "Vergroot afstand bij gladheid of regen.",
-          "Pas snelheid aan bij beperkt zicht."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Vergroot afstand bij gladheid of regen.",
-        "bullets": [
-          "Pas snelheid aan bij beperkt zicht.",
-          "Wees voorzichtig met plotselinge zijwind."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Slecht weer vraagt rustiger rijden en meer ruimte.",
-        "bullets": [
-          "Slecht weer vraagt rustiger rijden en meer ruimte.",
-          "Zicht en grip kunnen tegelijk slechter worden."
-        ]
-      }
-    ],
-    "key_points": [
-      "Vergroot afstand bij gladheid of regen.",
-      "Pas snelheid aan bij beperkt zicht.",
-      "Wees voorzichtig met plotselinge zijwind."
-    ],
-    "exam_tips": [
-      "Slecht weer vraagt rustiger rijden en meer ruimte.",
-      "Zicht en grip kunnen tegelijk slechter worden."
-    ],
-    "tags": [
-      "risico en gevaar",
-      "weer",
-      "regen, mist, gladheid en wind"
+   },
+   {
+    "heading": "Bruggen en tunnels",
+    "body": "Bij een beweegbare brug (J15) betekent rood licht of rood knipperlicht stoppen (art. 72). In een tunnel is stilstaan verboden, behalve bij file of nood (art. 23). Krijg je pech in een tunnel, rijd dan zo mogelijk de tunnel uit. Lukt dat niet: alarmlichten aan, zo dicht mogelijk tegen de tunnelwand, motor uit en sleutel in het contact, zodat hulpdiensten je auto kunnen verplaatsen. Bij brand loop je weg van de brand naar de nooduitgang. Keer of rijd nooit achteruit in een tunnel.",
+    "bullets": [
+     "Pech in tunnel: sleutel in het contact laten.",
+     "Brand: weg van de rook, naar de nooduitgang."
     ]
-  },
-  {
-    "id": "nl_023",
-    "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
-    "module": "Afleiding",
-    "order": 3,
-    "title": "Telefoon en andere afleiding",
-    "minutes": 13,
-    "summary": "Afleiding haalt aandacht weg van de rijtaak en kan waarneming en reactietijd verslechteren.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Afleiding haalt aandacht weg van de rijtaak en kan waarneming en reactietijd verslechteren.",
-        "bullets": [
-          "Bedien geen apparaten als dat je aandacht van de weg haalt.",
-          "Plan handelingen bij voorkeur vóór vertrek."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Bedien geen apparaten als dat je aandacht van de weg haalt.",
-        "bullets": [
-          "Plan handelingen bij voorkeur vóór vertrek.",
-          "Ook gesprekken en zoeken naar spullen kunnen afleiden."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "De veilige oplossing is aandacht op de rijtaak houden.",
-        "bullets": [
-          "De veilige oplossing is aandacht op de rijtaak houden.",
-          "Een paar seconden niet kijken kan veel afstand betekenen."
-        ]
-      }
-    ],
-    "key_points": [
-      "Bedien geen apparaten als dat je aandacht van de weg haalt.",
-      "Plan handelingen bij voorkeur vóór vertrek.",
-      "Ook gesprekken en zoeken naar spullen kunnen afleiden."
-    ],
-    "exam_tips": [
-      "De veilige oplossing is aandacht op de rijtaak houden.",
-      "Een paar seconden niet kijken kan veel afstand betekenen."
-    ],
-    "tags": [
-      "risico en gevaar",
-      "afleiding",
-      "telefoon en andere afleiding"
+   }
+  ],
+  "key_points": [
+   "Haaientanden/B6 bij rotonde: verkeer op de rotonde heeft voorrang.",
+   "Rotonde zonder tekens: verkeer van rechts gaat voor.",
+   "Overweg: rood knipperlicht = stoppen (art. 71); nooit stilstaan op de overweg.",
+   "Brug: rood licht = stoppen (art. 72).",
+   "Tunnel: niet stilstaan; bij pech motor uit, sleutel erin."
+  ],
+  "exam_tips": [
+   "Rotondevragen: kijk of er haaientanden staan.",
+   "Tunnelvragen gaan vaak over de sleutel en de nooduitgang."
+  ],
+  "tags": [
+   "rotonde",
+   "overweg",
+   "tunnel",
+   "brug"
+  ],
+  "sources": [
+   "RVV 1990 art. 23",
+   "RVV 1990 art. 71",
+   "RVV 1990 art. 72",
+   "RVV 1990 art. 80",
+   "RVV 1990 bijlage 1, borden D1, J9-J15",
+   "Rijkswaterstaat: Pech, file, ongeval of brand in een tunnel"
+  ]
+ },
+ {
+  "id": "nl_bw_04",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "module": "Weggebruikers en manoeuvres",
+  "order": 12,
+  "title": "Kwetsbare weggebruikers, keren en slepen",
+  "minutes": 8,
+  "summary": "Hoe je omgaat met fietsers, kinderen en langzaam verkeer, en welke regels gelden bij keren, achteruitrijden en slepen.",
+  "sections": [
+   {
+    "heading": "Kwetsbare en langzame weggebruikers",
+    "body": "Fietsers, voetgangers en kinderen zijn bij een aanrijding het meest kwetsbaar. Haal fietsers in met ruime zijafstand en houd rekening met slingeren, zeker bij wind of bij kinderen. Bord J21 waarschuwt voor kinderen, bijvoorbeeld bij scholen. Landbouwtrekkers en andere langzame voertuigen rijden in de regel maximaal 25 km/h (RVV 1990 art. 22a); haal ze alleen in als je het hele inhaaltraject kunt overzien.",
+    "bullets": [
+     "Fietsers: ruime zijafstand.",
+     "J21: kinderen in de buurt.",
+     "Tractor: meestal maximaal 25 km/h."
     ]
-  },
-  {
-    "id": "nl_024",
-    "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
-    "module": "Vermoeidheid",
-    "order": 4,
-    "title": "Vermoeidheid en concentratie",
-    "minutes": 14,
-    "summary": "Vermoeidheid vermindert concentratie en kan leiden tot gemiste signalen of microslaap.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Vermoeidheid vermindert concentratie en kan leiden tot gemiste signalen of microslaap.",
-        "bullets": [
-          "Neem pauze als je slaperig wordt.",
-          "Frisse lucht vervangt echte rust niet."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Neem pauze als je slaperig wordt.",
-        "bullets": [
-          "Frisse lucht vervangt echte rust niet.",
-          "Plan lange ritten met rustmomenten."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Slaperigheid is een reden om te stoppen.",
-        "bullets": [
-          "Slaperigheid is een reden om te stoppen.",
-          "Trucs tegen slaap zijn geen vervanging voor rust."
-        ]
-      }
-    ],
-    "key_points": [
-      "Neem pauze als je slaperig wordt.",
-      "Frisse lucht vervangt echte rust niet.",
-      "Plan lange ritten met rustmomenten."
-    ],
-    "exam_tips": [
-      "Slaperigheid is een reden om te stoppen.",
-      "Trucs tegen slaap zijn geen vervanging voor rust."
-    ],
-    "tags": [
-      "risico en gevaar",
-      "vermoeidheid",
-      "vermoeidheid en concentratie"
+   },
+   {
+    "heading": "Keren, achteruitrijden en slepen",
+    "body": "Keren en achteruitrijden zijn bijzondere manoeuvres: je laat al het andere verkeer voorgaan (art. 54). Bord F7 is een keerverbod en op een autosnelweg of autoweg is keren en achteruitrijden altijd verboden. Sleep je een ander motorvoertuig, dan mag de afstand tussen de achterkant van het trekkende voertuig en de voorkant van het gesleepte voertuig niet meer dan 5 meter zijn (art. 53).",
+    "bullets": [
+     "Keren/achteruit: iedereen gaat voor.",
+     "F7: keerverbod.",
+     "Slepen: maximaal 5 m tussenruimte."
     ]
-  },
-  {
-    "id": "nl_025",
-    "category": "Voertuigkennis",
-    "module": "Basiscontrole",
-    "order": 1,
-    "title": "Banden, vloeistoffen en verlichting",
-    "minutes": 10,
-    "summary": "Een veilige auto begint met eenvoudige controles van banden, verlichting en belangrijke vloeistoffen.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Een veilige auto begint met eenvoudige controles van banden, verlichting en belangrijke vloeistoffen.",
-        "bullets": [
-          "Controleer bandenspanning en zichtbare schade.",
-          "Waarschuwingslampjes mogen niet structureel worden genegeerd."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Controleer bandenspanning en zichtbare schade.",
-        "bullets": [
-          "Waarschuwingslampjes mogen niet structureel worden genegeerd.",
-          "Defecte verlichting vermindert zichtbaarheid."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Een technische waarschuwing vraagt beoordeling, niet negeren.",
-        "bullets": [
-          "Een technische waarschuwing vraagt beoordeling, niet negeren.",
-          "Banden beïnvloeden grip en remweg."
-        ]
-      }
-    ],
-    "key_points": [
-      "Controleer bandenspanning en zichtbare schade.",
-      "Waarschuwingslampjes mogen niet structureel worden genegeerd.",
-      "Defecte verlichting vermindert zichtbaarheid."
-    ],
-    "exam_tips": [
-      "Een technische waarschuwing vraagt beoordeling, niet negeren.",
-      "Banden beïnvloeden grip en remweg."
-    ],
-    "tags": [
-      "voertuig en milieu",
-      "basiscontrole",
-      "banden, vloeistoffen en verlichting"
+   }
+  ],
+  "key_points": [
+   "Keren en achteruitrijden: overig verkeer gaat voor (art. 54).",
+   "F7 = keerverbod.",
+   "Slepen: maximaal 5 m tussen de voertuigen (art. 53).",
+   "Landbouwtrekkers: in de regel max. 25 km/h (art. 22a).",
+   "J21 waarschuwt voor kinderen."
+  ],
+  "exam_tips": [
+   "De 5-meterregel bij slepen komt vaak terug.",
+   "Bij gevaarherkenning: kinderen, fietsers en bussen zijn bronnen van onverwacht gedrag."
+  ],
+  "tags": [
+   "kwetsbare weggebruikers",
+   "keren",
+   "slepen"
+  ],
+  "sources": [
+   "RVV 1990 art. 22a",
+   "RVV 1990 art. 53",
+   "RVV 1990 art. 54",
+   "RVV 1990 bijlage 1, borden F7 en J21"
+  ]
+ },
+ {
+  "id": "nl_vv_01",
+  "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
+  "module": "Afstand en remweg",
+  "order": 13,
+  "title": "Afstand houden en stopafstand",
+  "minutes": 9,
+  "summary": "Hoe stopafstand is opgebouwd, waarom snelheid de remweg kwadratisch beïnvloedt en hoeveel afstand je houdt tot je voorganger.",
+  "sections": [
+   {
+    "heading": "Reactieafstand en remweg",
+    "body": "Je stopafstand bestaat uit de reactieafstand (de afstand die je aflegt voordat je remt) en de remweg (de afstand tijdens het remmen). Bij een reactietijd van ongeveer één seconde leg je bij 50 km/h al bijna 14 meter af voordat je remt. De remweg groeit met het kwadraat van de snelheid: rijd je twee keer zo hard, dan wordt je remweg ongeveer vier keer zo lang. Op een nat of glad wegdek is de remweg nog veel langer.",
+    "bullets": [
+     "Stopafstand = reactieafstand + remweg.",
+     "Dubbele snelheid ≈ viervoudige remweg."
     ]
-  },
-  {
-    "id": "nl_026",
-    "category": "Voertuigkennis",
-    "module": "Dashboard",
-    "order": 2,
-    "title": "Dashboardlampjes en waarschuwingen",
-    "minutes": 11,
-    "summary": "Dashboardlampjes geven informatie over voertuigsystemen en mogelijke storingen.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Dashboardlampjes geven informatie over voertuigsystemen en mogelijke storingen.",
-        "bullets": [
-          "Rode waarschuwingen kunnen om direct handelen vragen.",
-          "Lees de handleiding als een symbool onbekend is."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Rode waarschuwingen kunnen om direct handelen vragen.",
-        "bullets": [
-          "Lees de handleiding als een symbool onbekend is.",
-          "Negeer een terugkerende storing niet."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Kleur en symbool geven urgentie aan.",
-        "bullets": [
-          "Kleur en symbool geven urgentie aan.",
-          "Bij twijfel veilig stoppen en controleren."
-        ]
-      }
-    ],
-    "key_points": [
-      "Rode waarschuwingen kunnen om direct handelen vragen.",
-      "Lees de handleiding als een symbool onbekend is.",
-      "Negeer een terugkerende storing niet."
-    ],
-    "exam_tips": [
-      "Kleur en symbool geven urgentie aan.",
-      "Bij twijfel veilig stoppen en controleren."
-    ],
-    "tags": [
-      "voertuig en milieu",
-      "dashboard",
-      "dashboardlampjes en waarschuwingen"
+   },
+   {
+    "heading": "Volgafstand",
+    "body": "De wet vraagt dat je altijd kunt stoppen binnen de afstand die je kunt overzien en die vrij is (RVV 1990 art. 19). Als vuistregel houd je bij droog weer minstens twee seconden afstand tot je voorganger: kies een vast punt en tel als je voorganger het passeert. Bij regen, mist of gladheid vergroot je die afstand flink. Bumperkleven is gevaarlijk en kan zelfs als zwaar verkeersdelict worden gezien (WVW 1994 art. 5a).",
+    "bullets": [
+     "Twee seconden bij droog weer, meer bij nat of glad.",
+     "Bumperkleven: gevaarlijk en strafbaar."
     ]
-  },
-  {
-    "id": "nl_027",
-    "category": "Voertuigkennis",
-    "module": "Lading",
-    "order": 3,
-    "title": "Lading en voertuiggewicht",
-    "minutes": 12,
-    "summary": "Lading moet veilig zijn vastgezet en mag zicht of voertuigbeheersing niet onnodig verslechteren.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Lading moet veilig zijn vastgezet en mag zicht of voertuigbeheersing niet onnodig verslechteren.",
-        "bullets": [
-          "Zet losse voorwerpen vast.",
-          "Verdeel gewicht zo stabiel mogelijk."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Zet losse voorwerpen vast.",
-        "bullets": [
-          "Verdeel gewicht zo stabiel mogelijk.",
-          "Houd rekening met langere remweg bij extra massa."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Losse lading kan bij hard remmen gevaarlijk worden.",
-        "bullets": [
-          "Losse lading kan bij hard remmen gevaarlijk worden.",
-          "Zicht en verlichting mogen niet worden geblokkeerd."
-        ]
-      }
-    ],
-    "key_points": [
-      "Zet losse voorwerpen vast.",
-      "Verdeel gewicht zo stabiel mogelijk.",
-      "Houd rekening met langere remweg bij extra massa."
-    ],
-    "exam_tips": [
-      "Losse lading kan bij hard remmen gevaarlijk worden.",
-      "Zicht en verlichting mogen niet worden geblokkeerd."
-    ],
-    "tags": [
-      "voertuig en milieu",
-      "lading",
-      "lading en voertuiggewicht"
+   }
+  ],
+  "key_points": [
+   "Stopafstand = reactieafstand + remweg.",
+   "Reactietijd ongeveer 1 seconde.",
+   "Remweg neemt kwadratisch toe met de snelheid.",
+   "Minimaal 2 seconden volgafstand bij droog weer.",
+   "Altijd kunnen stoppen binnen de vrije zichtafstand (art. 19)."
+  ],
+  "exam_tips": [
+   "Rekenvragen over remweg gaan vaak over verdubbelen van de snelheid.",
+   "Bij slecht weer is het antwoord bijna altijd: meer afstand en lagere snelheid."
+  ],
+  "tags": [
+   "remweg",
+   "volgafstand",
+   "snelheid"
+  ],
+  "sources": [
+   "RVV 1990 art. 19",
+   "WVW 1994 art. 5 en 5a"
+  ]
+ },
+ {
+  "id": "nl_vv_02",
+  "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
+  "module": "Verlichting en zicht",
+  "order": 14,
+  "title": "Verlichting en zicht",
+  "minutes": 8,
+  "summary": "Wanneer dimlicht verplicht is, wanneer grootlicht verboden is en wanneer je mistlampen voor en achter mag gebruiken.",
+  "sections": [
+   {
+    "heading": "Dimlicht en grootlicht",
+    "body": "Bij nacht voer je dimlicht, en overdag ook als het zicht ernstig wordt belemmerd (RVV 1990 art. 32). Grootlicht in plaats van dimlicht mag niet overdag, niet als je tegenliggers verblindt en niet als je dicht achter een ander voertuig rijdt. Het achterlicht brandt altijd samen met de verlichting voor. Dagrijlicht mag bij dag, maar niet tegelijk met ander licht aan de voorkant (art. 41). Let op: bij veel auto's brandt met dagrijlicht het achterlicht niet.",
+    "bullets": [
+     "Nacht of slecht zicht: dimlicht.",
+     "Grootlicht uit bij tegenliggers en voorgangers."
     ]
-  },
-  {
-    "id": "nl_028",
-    "category": "Voertuigkennis",
-    "module": "Zuinig rijden",
-    "order": 4,
-    "title": "Milieubewust en rustig rijden",
-    "minutes": 13,
-    "summary": "Vooruitkijken, gelijkmatig rijden en onnodig accelereren vermijden helpt verbruik en slijtage beperken.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Vooruitkijken, gelijkmatig rijden en onnodig accelereren vermijden helpt verbruik en slijtage beperken.",
-        "bullets": [
-          "Anticipeer op verkeersstromen.",
-          "Vermijd onnodig hard optrekken en remmen."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Anticipeer op verkeersstromen.",
-        "bullets": [
-          "Vermijd onnodig hard optrekken en remmen.",
-          "Correcte bandenspanning helpt efficiënt rijden."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Rustig en voorspelbaar rijden is vaak zuiniger én veiliger.",
-        "bullets": [
-          "Rustig en voorspelbaar rijden is vaak zuiniger én veiliger.",
-          "Vooruitkijken voorkomt onnodige snelheidswisselingen."
-        ]
-      }
-    ],
-    "key_points": [
-      "Anticipeer op verkeersstromen.",
-      "Vermijd onnodig hard optrekken en remmen.",
-      "Correcte bandenspanning helpt efficiënt rijden."
-    ],
-    "exam_tips": [
-      "Rustig en voorspelbaar rijden is vaak zuiniger én veiliger.",
-      "Vooruitkijken voorkomt onnodige snelheidswisselingen."
-    ],
-    "tags": [
-      "voertuig en milieu",
-      "zuinig rijden",
-      "milieubewust en rustig rijden"
+   },
+   {
+    "heading": "Mistlicht",
+    "body": "Mistlicht vóór mag je gebruiken bij mist, sneeuwval of regen die het zicht ernstig beperkt (art. 34 lid 1). Het mistachterlicht mag alleen bij mist of sneeuwval waarbij het zicht minder dan 50 meter is (art. 34 lid 2). Bij regen mag het mistachterlicht dus niet aan, omdat het achterliggers verblindt en remlichten minder opvallen. Word je zelf verblind door een tegenligger, kijk dan naar de rechterkant van de weg en ga langzamer rijden.",
+    "bullets": [
+     "Mistachterlicht: alleen mist of sneeuw en zicht < 50 m.",
+     "Verblind? Kijk naar de rechterwegrand."
     ]
-  },
-  {
-    "id": "nl_029",
-    "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
-    "module": "Fietsers",
-    "order": 1,
-    "title": "Fietsers en bromfietsers",
-    "minutes": 14,
-    "summary": "Fietsers zijn kwetsbaar en kunnen in de dode hoek terechtkomen, vooral bij afslaan.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Fietsers zijn kwetsbaar en kunnen in de dode hoek terechtkomen, vooral bij afslaan.",
-        "bullets": [
-          "Controleer de dode hoek vóór afslaan.",
-          "Houd voldoende zijruimte."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Controleer de dode hoek vóór afslaan.",
-        "bullets": [
-          "Houd voldoende zijruimte.",
-          "Verwacht fietsers bij fietspaden en kruisingen."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Kijk vóór én vlak tijdens het afslaan.",
-        "bullets": [
-          "Kijk vóór én vlak tijdens het afslaan.",
-          "Een fietser kan sneller naast je zijn dan je verwacht."
-        ]
-      }
-    ],
-    "key_points": [
-      "Controleer de dode hoek vóór afslaan.",
-      "Houd voldoende zijruimte.",
-      "Verwacht fietsers bij fietspaden en kruisingen."
-    ],
-    "exam_tips": [
-      "Kijk vóór én vlak tijdens het afslaan.",
-      "Een fietser kan sneller naast je zijn dan je verwacht."
-    ],
-    "tags": [
-      "bijzondere weggebruikers",
-      "fietsers",
-      "fietsers en bromfietsers"
+   }
+  ],
+  "key_points": [
+   "Dimlicht bij nacht en bij ernstig beperkt zicht overdag (art. 32).",
+   "Grootlicht niet bij tegenliggers, voorgangers of overdag.",
+   "Mistlicht voor: mist, sneeuw of regen met ernstig beperkt zicht (art. 34).",
+   "Mistachterlicht: alleen bij mist of sneeuwval en zicht minder dan 50 m.",
+   "Dagrijlicht niet samen met ander licht voor (art. 41)."
+  ],
+  "exam_tips": [
+   "Regen + mistachterlicht = fout antwoord.",
+   "Let op het verschil tussen mistlicht vóór en mistachterlicht."
+  ],
+  "tags": [
+   "verlichting",
+   "mist",
+   "zicht"
+  ],
+  "sources": [
+   "RVV 1990 art. 32",
+   "RVV 1990 art. 34",
+   "RVV 1990 art. 41"
+  ]
+ },
+ {
+  "id": "nl_vv_03",
+  "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
+  "module": "Pech en ongeval",
+  "order": 15,
+  "title": "Pech, ongeval en slippen",
+  "minutes": 9,
+  "summary": "Wat je doet bij pech of een ongeval, wanneer je een gevarendriehoek plaatst en hoe je reageert bij aquaplaning en slippen.",
+  "sections": [
+   {
+    "heading": "Pech en ongeval",
+    "body": "Krijg je pech op de autosnelweg, rijd dan zo mogelijk door naar een parkeerplaats of tankstation; lukt dat niet, dan zet je de auto ver rechts op de vluchtstrook. Stap rechts uit en wacht achter de vangrail (Rijkswaterstaat). Vormt een stilstaand voertuig een gevaar omdat naderend verkeer het niet tijdig kan zien, dan plaats je een gevarendriehoek op ongeveer 30 meter, tenzij je alarmlichten knipperen (RVV 1990 art. 58). Na een ongeval met schade of letsel mag je niet doorrijden zonder je identiteit bekend te maken (WVW 1994 art. 7). Bij ernstig letsel bel je 112.",
+    "bullets": [
+     "Snelweg: rechts uitstappen, achter de vangrail.",
+     "Gevarendriehoek ~30 m, niet nodig met alarmlichten aan.",
+     "Niet doorrijden na een ongeval."
     ]
-  },
-  {
-    "id": "nl_030",
-    "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
-    "module": "Voetgangers",
-    "order": 2,
-    "title": "Kinderen, ouderen en voetgangers",
-    "minutes": 10,
-    "summary": "Kwetsbare voetgangers kunnen snelheid en afstand anders inschatten of onverwacht bewegen.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Kwetsbare voetgangers kunnen snelheid en afstand anders inschatten of onverwacht bewegen.",
-        "bullets": [
-          "Verlaag snelheid bij scholen en drukke oversteekplaatsen.",
-          "Geef extra tijd aan mensen die minder snel bewegen."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Verlaag snelheid bij scholen en drukke oversteekplaatsen.",
-        "bullets": [
-          "Geef extra tijd aan mensen die minder snel bewegen.",
-          "Houd rekening met onverwachte bewegingen van kinderen."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Kwetsbaar = extra marge.",
-        "bullets": [
-          "Kwetsbaar = extra marge.",
-          "Kijk naar lichaamstaal en omgeving."
-        ]
-      }
-    ],
-    "key_points": [
-      "Verlaag snelheid bij scholen en drukke oversteekplaatsen.",
-      "Geef extra tijd aan mensen die minder snel bewegen.",
-      "Houd rekening met onverwachte bewegingen van kinderen."
-    ],
-    "exam_tips": [
-      "Kwetsbaar = extra marge.",
-      "Kijk naar lichaamstaal en omgeving."
-    ],
-    "tags": [
-      "bijzondere weggebruikers",
-      "voetgangers",
-      "kinderen, ouderen en voetgangers"
+   },
+   {
+    "heading": "Aquaplaning en slippen",
+    "body": "Bij aquaplaning rijden je banden op een laagje water en verlies je grip: je stuur voelt plotseling licht aan. Laat het gas los, houd het stuur recht en rem niet hard totdat je weer grip hebt. Raak je in een slip, kijk en stuur dan in de richting waar je naartoe wilt. Moderne auto's hebben ABS: bij een noodstop rem je vol en blijf je doorsturen. Voorkomen is beter: snelheid aanpassen bij regen, plassen en gladheid, en banden met voldoende profiel.",
+    "bullets": [
+     "Aquaplaning: gas los, stuur recht.",
+     "ABS: vol remmen en sturen tegelijk."
     ]
-  },
-  {
-    "id": "nl_031",
-    "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
-    "module": "Grote voertuigen",
-    "order": 3,
-    "title": "Vrachtwagens en bussen",
-    "minutes": 11,
-    "summary": "Grote voertuigen hebben grotere dode hoeken, meer ruimte en vaak een langere remweg nodig.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Grote voertuigen hebben grotere dode hoeken, meer ruimte en vaak een langere remweg nodig.",
-        "bullets": [
-          "Blijf uit grote dode hoeken.",
-          "Snijd niet direct voor een zwaar voertuig in."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Blijf uit grote dode hoeken.",
-        "bullets": [
-          "Snijd niet direct voor een zwaar voertuig in.",
-          "Geef ruimte bij brede bochten."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Als jij de spiegels van een vrachtwagen niet ziet, ziet de chauffeur jou mogelijk ook niet.",
-        "bullets": [
-          "Als jij de spiegels van een vrachtwagen niet ziet, ziet de chauffeur jou mogelijk ook niet.",
-          "Geef grote voertuigen extra ruimte."
-        ]
-      }
-    ],
-    "key_points": [
-      "Blijf uit grote dode hoeken.",
-      "Snijd niet direct voor een zwaar voertuig in.",
-      "Geef ruimte bij brede bochten."
-    ],
-    "exam_tips": [
-      "Als jij de spiegels van een vrachtwagen niet ziet, ziet de chauffeur jou mogelijk ook niet.",
-      "Geef grote voertuigen extra ruimte."
-    ],
-    "tags": [
-      "bijzondere weggebruikers",
-      "grote voertuigen",
-      "vrachtwagens en bussen"
+   }
+  ],
+  "key_points": [
+   "Pech op de snelweg: vluchtstrook, rechts uitstappen, achter de vangrail.",
+   "Gevarendriehoek op ongeveer 30 m; niet verplicht als de alarmlichten knipperen (art. 58).",
+   "Doorrijden na een ongeval is strafbaar (WVW art. 7).",
+   "Aquaplaning: gas los, stuur recht, niet hard remmen.",
+   "Met ABS: vol remmen en blijven sturen."
+  ],
+  "exam_tips": [
+   "Bij aquaplaning is 'hard remmen' altijd fout.",
+   "Onthoud 30 meter voor de gevarendriehoek."
+  ],
+  "tags": [
+   "pech",
+   "ongeval",
+   "aquaplaning"
+  ],
+  "sources": [
+   "RVV 1990 art. 58",
+   "WVW 1994 art. 7",
+   "Rijkswaterstaat: Ongeval en pech"
+  ]
+ },
+ {
+  "id": "nl_vv_04",
+  "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
+  "module": "Gevaarherkenning",
+  "order": 16,
+  "title": "Gevaarherkenning in de praktijk",
+  "minutes": 10,
+  "summary": "Oefen met beschreven verkeerssituaties: kies tussen remmen, gas loslaten of niets doen, zoals in het gevaarherkenningsdeel van het examen.",
+  "sections": [
+   {
+    "heading": "Drie reacties",
+    "body": "Bij gevaarherkenning beoordeel je een situatie terwijl je rijdt. Remmen kies je als er direct gevaar is: je moet snelheid verminderen om een botsing te voorkomen. Gas loslaten kies je als er een mogelijk gevaar is dat zich nog kan ontwikkelen, zoals een fietser die misschien gaat afslaan. Niets doen kies je als de situatie veilig is en je met de huidige snelheid verder kunt. Je rijdt in deze oefeningen steeds met de toegestane snelheid, tenzij anders vermeld.",
+    "bullets": [
+     "Direct gevaar: remmen.",
+     "Mogelijk gevaar: gas loslaten.",
+     "Geen gevaar: niets."
     ]
-  },
-  {
-    "id": "nl_032",
-    "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
-    "module": "Hulpdiensten",
-    "order": 4,
-    "title": "Voorrangsvoertuigen en hulpdiensten",
-    "minutes": 12,
-    "summary": "Bij naderende hulpdiensten moet je voorspelbaar ruimte maken zonder zelf een nieuwe gevaarlijke situatie te veroorzaken.",
-    "sections": [
-      {
-        "heading": "Kernuitleg",
-        "body": "Bij naderende hulpdiensten moet je voorspelbaar ruimte maken zonder zelf een nieuwe gevaarlijke situatie te veroorzaken.",
-        "bullets": [
-          "Blijf kalm en kijk waar veilige ruimte is.",
-          "Blokkeer kruisingen niet onnodig."
-        ]
-      },
-      {
-        "heading": "Veilige toepassing",
-        "body": "Blijf kalm en kijk waar veilige ruimte is.",
-        "bullets": [
-          "Blokkeer kruisingen niet onnodig.",
-          "Volg aanwijzingen van hulpverleners en verkeersregelaars."
-        ]
-      },
-      {
-        "heading": "Examentip",
-        "body": "Maak ruimte, maar doe geen gevaarlijke manoeuvre.",
-        "bullets": [
-          "Maak ruimte, maar doe geen gevaarlijke manoeuvre.",
-          "Kijk eerst waar andere weggebruikers zijn."
-        ]
-      }
-    ],
-    "key_points": [
-      "Blijf kalm en kijk waar veilige ruimte is.",
-      "Blokkeer kruisingen niet onnodig.",
-      "Volg aanwijzingen van hulpverleners en verkeersregelaars."
-    ],
-    "exam_tips": [
-      "Maak ruimte, maar doe geen gevaarlijke manoeuvre.",
-      "Kijk eerst waar andere weggebruikers zijn."
-    ],
-    "tags": [
-      "bijzondere weggebruikers",
-      "hulpdiensten",
-      "voorrangsvoertuigen en hulpdiensten"
+   },
+   {
+    "heading": "Waar let je op?",
+    "body": "Kijk ver vooruit en zoek signalen: een bal die de weg op rolt, een fietser die over zijn schouder kijkt, remlichten verderop, een bus die bij een halte staat, een portier dat opengaat, of een voetganger met zijn telefoon bij de zebra. Let op de dode hoek van vrachtauto's en op verkeer dat zich niet aan de regels houdt. Hoe eerder je een gevaar herkent, hoe rustiger je kunt reageren.",
+    "bullets": [
+     "Zoek signalen vóór het gevaar.",
+     "Remlichten verderop = vroeg gas los."
     ]
-  }
+   }
+  ],
+  "key_points": [
+   "Remmen bij direct gevaar.",
+   "Gas loslaten bij een mogelijk of zich ontwikkelend gevaar.",
+   "Niets doen als de situatie veilig is.",
+   "Signalen: rollende bal, schouderblik, remlichten, openslaand portier."
+  ],
+  "exam_tips": [
+   "Remmen is niet altijd het veiligste antwoord: onnodig remmen kan een kop-staartbotsing veroorzaken.",
+   "Vraag je af: moet ik nu snelheid minderen om een botsing te voorkomen?"
+  ],
+  "tags": [
+   "gevaarherkenning",
+   "anticiperen"
+  ],
+  "sources": [
+   "RVV 1990 art. 19",
+   "WVW 1994 art. 5",
+   "CBR: theorie-examen auto (gevaarherkenning als onderdeel van het examen)"
+  ]
+ },
+ {
+  "id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "module": "Verbodsborden",
+  "order": 17,
+  "title": "Snelheids- en verbodsborden",
+  "minutes": 9,
+  "summary": "De A-borden voor snelheid en de C-borden die een weg afsluiten voor bepaalde voertuigen of afmetingen, inclusief milieuzones.",
+  "sections": [
+   {
+    "heading": "A-borden: snelheid",
+    "body": "Bord A1 (rond, rode rand, zwart getal) geeft een maximumsnelheid aan die je niet mag overschrijden. A2 is het einde van die maximumsnelheid. Staat A1 op een bord met het woord ZONE, dan geldt de limiet in het hele gebied tot het bord einde zone. A4 is een vierkant blauw bord met een witte snelheid: dat is een adviessnelheid, bijvoorbeeld voor een scherpe bocht. Een advies is niet verplicht, maar de bocht is vaak niet veilig sneller te nemen.",
+    "bullets": [
+     "A1 = maximumsnelheid, A2 = einde.",
+     "A4 = adviessnelheid (blauw vierkant)."
+    ]
+   },
+   {
+    "heading": "C-borden: gesloten voor",
+    "body": "Ronde borden met rode rand sluiten de weg af. C1 (wit vlak) betekent gesloten voor alle voertuigen in beide richtingen; C2 (rood met witte balk) gesloten in deze richting. C6 sluit de weg voor motorvoertuigen op meer dan twee wielen, C7 voor vrachtauto's en C12 voor alle motorvoertuigen. C17 tot en met C21 sluiten de weg voor voertuigen die langer, breder, hoger of zwaarder zijn dan op het bord staat. Bord C22e geeft een milieuzone of zero-emissiezone aan; het onderbord vertelt voor welke voertuigen en emissieklassen die geldt.",
+    "bullets": [
+     "C1 = beide richtingen dicht, C2 = deze richting dicht.",
+     "C19 = maximale hoogte, C21 = maximale massa.",
+     "C22e + onderbord = milieuzone of zero-emissiezone."
+    ]
+   }
+  ],
+  "key_points": [
+   "A1 maximumsnelheid, A2 einde maximumsnelheid.",
+   "A4 adviessnelheid (blauw, niet verplicht).",
+   "C1 gesloten beide richtingen, C2 gesloten in deze richting.",
+   "C6 meer dan twee wielen, C7 vrachtauto's, C12 alle motorvoertuigen.",
+   "C22e: milieuzone; onderbord bepaalt voor wie."
+  ],
+  "exam_tips": [
+   "Kijk bij C-borden precies welk voertuig is afgebeeld.",
+   "Adviessnelheid is niet hetzelfde als maximumsnelheid."
+  ],
+  "tags": [
+   "verkeersborden",
+   "verbodsborden",
+   "snelheid"
+  ],
+  "sources": [
+   "RVV 1990 bijlage 1, borden A1-A5",
+   "RVV 1990 bijlage 1, borden C1-C22f",
+   "RVV 1990 art. 62",
+   "RVV 1990 art. 86d"
+  ]
+ },
+ {
+  "id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "module": "Gebods- en parkeerborden",
+  "order": 18,
+  "title": "Gebods-, parkeer- en doorgangsborden",
+  "minutes": 8,
+  "summary": "De blauwe D-borden voor de rijrichting, de E-borden voor parkeren en de F-borden voor smalle doorgangen.",
+  "sections": [
+   {
+    "heading": "D- en G-borden",
+    "body": "Ronde blauwe borden met een witte pijl zijn gebodsborden: D1 geeft een rotonde aan, D2 betekent dat je het bord voorbijgaat aan de kant van de pijl, en D4 tot en met D7 schrijven een rijrichting voor. Rechthoekige blauwe G-borden geven een soort weg aan: G7 voetpad, G11 verplicht fietspad, G12a fiets/bromfietspad en G13 onverplicht fietspad.",
+    "bullets": [
+     "Rond blauw = gebod.",
+     "G7 voetpad, G11 verplicht fietspad, G12a fiets/bromfietspad."
+    ]
+   },
+   {
+    "heading": "E- en F-borden",
+    "body": "E1 is een parkeerverbod en E2 een stilstaanverbod. E4 geeft een parkeergelegenheid aan; met onderborden kan dat beperkt zijn tot bepaalde voertuigen of tijden. E6 is een gehandicaptenparkeerplaats, E7 een plaats voor onmiddellijk laden en lossen, E9 alleen voor vergunninghouders en E10 het begin van een parkeerschijfzone. Bij een smalle doorgang betekent F5 dat je tegenliggers voor laat gaan; F6 betekent dat tegenliggers jou voor moeten laten gaan.",
+    "bullets": [
+     "E7 laden/lossen, E9 vergunninghouders, E10 parkeerschijf.",
+     "F5: jij wacht. F6: tegenligger wacht."
+    ]
+   }
+  ],
+  "key_points": [
+   "D1 rotonde, D2 voorbijgaan aan de kant van de pijl.",
+   "G7 voetpad, G11 verplicht fietspad, G13 onverplicht fietspad.",
+   "E6 gehandicaptenparkeerplaats, E7 laden en lossen, E9 vergunninghouders.",
+   "E10 parkeerschijfzone.",
+   "F5: tegenliggers voor laten gaan; F6: jij gaat voor."
+  ],
+  "exam_tips": [
+   "F5 en F6 lijken op elkaar: de rode pijl is de partij die moet wachten.",
+   "Blauw rond = moet, rood rond = mag niet."
+  ],
+  "tags": [
+   "verkeersborden",
+   "gebodsborden",
+   "parkeren"
+  ],
+  "sources": [
+   "RVV 1990 bijlage 1, borden D1-D7",
+   "RVV 1990 bijlage 1, borden E1-E13",
+   "RVV 1990 bijlage 1, borden F5 en F6",
+   "RVV 1990 bijlage 1, borden G7-G14"
+  ]
+ },
+ {
+  "id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "module": "Waarschuwings- en informatieborden",
+  "order": 19,
+  "title": "Waarschuwings- en informatieborden",
+  "minutes": 8,
+  "summary": "De driehoekige J-borden waarschuwen voor gevaar; de L-borden geven informatie, zoals een bushalte of een doodlopende weg.",
+  "sections": [
+   {
+    "heading": "J-borden: waarschuwing",
+    "body": "Driehoekige borden met rode rand waarschuwen voor een gevaar verderop. Voorbeelden: J8 gevaarlijk kruispunt, J10 overweg met slagbomen, J11 overweg zonder slagbomen, J15 beweegbare brug, J16 werk in uitvoering, J20 slipgevaar, J22 voetgangersoversteekplaats, J23 voetgangers, J33 file en J37 algemeen gevaar met een onderbord dat het gevaar noemt. Een waarschuwingsbord legt zelf geen limiet op, maar vraagt dat je je snelheid en aandacht aanpast.",
+    "bullets": [
+     "Driehoek met rode rand = waarschuwing.",
+     "J22 zebra verderop, J23 voetgangers op de weg."
+    ]
+   },
+   {
+    "heading": "L-borden: informatie",
+    "body": "Rechthoekige blauwe informatieborden vertellen je iets over de weg. L2 markeert een voetgangersoversteekplaats ter plaatse, L3 een bus- of tramhalte, L5 het einde van een rijstrook en L8 een doodlopende weg. L1 geeft de hoogte van een onderdoorgang aan. Informatieborden zijn geen verbod of gebod, maar ze helpen je op tijd te anticiperen.",
+    "bullets": [
+     "L2 zebra hier, L3 halte, L8 doodlopend.",
+     "L5: rijstrook houdt op, tijdig invoegen."
+    ]
+   }
+  ],
+  "key_points": [
+   "J-borden waarschuwen, het onderbord kan het gevaar noemen.",
+   "J10 overweg met slagbomen, J11 zonder slagbomen.",
+   "J16 werk in uitvoering, J20 slipgevaar, J33 file.",
+   "L2 oversteekplaats, L3 halte, L8 doodlopende weg."
+  ],
+  "exam_tips": [
+   "Verwar J22 (waarschuwing vooraf) niet met L2 (de oversteekplaats zelf).",
+   "Bij een waarschuwingsbord: het juiste antwoord is meestal snelheid aanpassen."
+  ],
+  "tags": [
+   "verkeersborden",
+   "waarschuwingsborden",
+   "informatieborden"
+  ],
+  "sources": [
+   "RVV 1990 bijlage 1, borden J1-J39",
+   "RVV 1990 bijlage 1, borden L1-L21"
+  ]
+ },
+ {
+  "id": "nl_vt_04",
+  "category": "Verkeerstekens en aanwijzingen",
+  "module": "Lichten, markeringen en aanwijzingen",
+  "order": 20,
+  "title": "Verkeerslichten, markeringen en aanwijzingen",
+  "minutes": 10,
+  "summary": "Wat verkeerslichten, wegmarkeringen en armgebaren van verkeersregelaars betekenen, en welke voorgaan.",
+  "sections": [
+   {
+    "heading": "Verkeerslichten",
+    "body": "Bij een driekleurig verkeerslicht betekent groen doorrijden, geel stoppen tenzij je zo dichtbij bent dat stoppen redelijkerwijs niet meer kan, en rood stoppen (RVV 1990 art. 68). Een verlichte pijl geldt alleen voor de richting van de pijl. Witte lichten of witte knipperlichten zijn voor trams en lijnbussen (art. 70). Geel knipperlicht betekent: gevaarlijk punt, wees voorzichtig (art. 75). Voor voetgangers betekent groen knipperend dat ze nog mogen oversteken maar dat rood snel volgt (art. 74).",
+    "bullets": [
+     "Geel = stoppen als het nog veilig kan.",
+     "Pijl geldt alleen voor die richting."
+    ]
+   },
+   {
+    "heading": "Markeringen en aanwijzingen",
+    "body": "Een verdrijvingsvlak (schuine strepen tussen rijstroken of bij een splitsing) mag je niet gebruiken (art. 77). Bij een stopstreep stop je als stoppen geboden is (art. 79). Aanwijzingen van politie, buitengewone opsporingsambtenaren en verkeersregelaars moet je opvolgen, en ze gaan boven verkeerslichten, borden en regels (art. 82 en 84). Een verkeersregelaar die één arm recht omhoog houdt, betekent stoppen voor al het verkeer. Twee armen zijwaarts gestrekt betekent stoppen voor het verkeer van voren en van achteren. Een stopteken met een rode lamp of het transparant 'stop politie' moet je opvolgen (art. 83).",
+    "bullets": [
+     "Arm omhoog = iedereen stoppen.",
+     "Armen zijwaarts = verkeer van voren en achteren stopt.",
+     "Aanwijzing > licht > bord > regel."
+    ]
+   }
+  ],
+  "key_points": [
+   "Geel licht: stoppen, tenzij dat redelijkerwijs niet meer kan (art. 68).",
+   "Verlichte pijl geldt alleen voor die richting.",
+   "Witte lichten zijn voor tram en bus (art. 70).",
+   "Verdrijvingsvlak niet berijden (art. 77).",
+   "Aanwijzingen van verkeersregelaars gaan boven alles (art. 84)."
+  ],
+  "exam_tips": [
+   "Bij een verkeersregelaar gelden de lichten even niet.",
+   "Oranje/geel licht is geen teken om gas te geven."
+  ],
+  "tags": [
+   "verkeerslichten",
+   "wegmarkering",
+   "verkeersregelaar"
+  ],
+  "sources": [
+   "RVV 1990 art. 68",
+   "RVV 1990 art. 70",
+   "RVV 1990 art. 74",
+   "RVV 1990 art. 75",
+   "RVV 1990 art. 77",
+   "RVV 1990 art. 79",
+   "RVV 1990 art. 82-84",
+   "ANWB: De verkeersregelaar"
+  ]
+ },
+ {
+  "id": "nl_vd_01",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "module": "Alcohol, drugs en medicijnen",
+  "order": 21,
+  "title": "Alcohol, drugs en medicijnen",
+  "minutes": 9,
+  "summary": "De wettelijke alcohollimieten voor ervaren en beginnende bestuurders, de regels voor drugs en wat je doet met medicijnen.",
+  "sections": [
+   {
+    "heading": "Alcohollimieten",
+    "body": "Een ervaren bestuurder mag niet rijden met meer dan 0,5 promille alcohol in het bloed of 220 microgram alcohol per liter uitgeademde lucht (WVW 1994 art. 8 lid 2). Voor beginnende bestuurders geldt 0,2 promille of 88 microgram per liter (art. 8 lid 3). Je bent beginnend bestuurder in de eerste 5 jaar na het halen van je eerste rijbewijs; dat geldt ook als je je B-rijbewijs met 17 jaar hebt gehaald. Wie zonder rijbewijs rijdt, valt ook onder de lage limiet. Bij een te hoog promillage kan het CBR een educatieve maatregel opleggen: bij beginners al boven 0,5 promille, bij ervaren bestuurders boven 0,8 promille.",
+    "bullets": [
+     "Ervaren: 0,5 ‰ / 220 µg/l.",
+     "Beginner (eerste 5 jaar): 0,2 ‰ / 88 µg/l."
+    ]
+   },
+   {
+    "heading": "Drugs en medicijnen",
+    "body": "Het is verboden te rijden onder invloed van een stof waarvan je weet of redelijkerwijs moet weten dat die de rijvaardigheid kan verminderen (art. 8 lid 1). Voor een aantal drugs gelden daarnaast wettelijke grenswaarden in het bloed. Ook sommige medicijnen, zoals slaap- en kalmeringsmiddelen of sommige middelen tegen allergie, kunnen je rijvaardigheid verminderen. Lees daarom de bijsluiter en vraag het bij twijfel aan je arts of apotheker. Je mag ook niemand laten rijden van wie je weet dat hij onder invloed is (art. 8 lid 6).",
+    "bullets": [
+     "Rijden onder invloed van drugs is verboden.",
+     "Bijsluiter lezen bij medicijnen.",
+     "Ook verboden: iemand onder invloed laten rijden."
+    ]
+   }
+  ],
+  "key_points": [
+   "Ervaren bestuurder: max. 0,5 promille / 220 µg/l adem (WVW art. 8).",
+   "Beginnend bestuurder: max. 0,2 promille / 88 µg/l adem.",
+   "Beginnend = eerste 5 jaar na je eerste rijbewijs.",
+   "Rijden onder invloed van drugs of rijvaardigheidverminderende medicijnen is verboden.",
+   "Je mag iemand onder invloed niet laten rijden (art. 8 lid 6)."
+  ],
+  "exam_tips": [
+   "Let op de eenheid: promille in bloed of microgram per liter adem.",
+   "Vragen over 2toDrive: ook dan ben je de eerste 5 jaar beginner."
+  ],
+  "tags": [
+   "alcohol",
+   "drugs",
+   "medicijnen"
+  ],
+  "sources": [
+   "WVW 1994 art. 8",
+   "Rijksoverheid: Mag ik met alcohol op deelnemen aan het verkeer?"
+  ]
+ },
+ {
+  "id": "nl_vd_02",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "module": "Vermoeidheid en afleiding",
+  "order": 22,
+  "title": "Vermoeidheid, afleiding en de telefoon",
+  "minutes": 8,
+  "summary": "Waarom vermoeidheid en afleiding gevaarlijk zijn, wat de telefoonregel precies verbiedt en hoe je er verstandig mee omgaat.",
+  "sections": [
+   {
+    "heading": "Telefoon en andere apparaten",
+    "body": "Het is verboden tijdens het rijden een mobiel elektronisch apparaat vast te houden dat kan worden gebruikt voor communicatie of informatieverwerking, zoals een telefoon, tablet of mediaspeler (RVV 1990 art. 61a). Ook stilstaan voor een verkeerslicht of in de file geldt als deelnemen aan het verkeer. Handsfree bellen is niet verboden, maar ook een gesprek leidt je aandacht af. Zet je navigatie in een houder en stel hem in voordat je vertrekt. Zeer gevaarlijk gedrag met een telefoon kan als zwaar verkeersdelict worden vervolgd (WVW 1994 art. 5a).",
+    "bullets": [
+     "Telefoon vasthouden tijdens het rijden: verboden.",
+     "Ook bij rood licht en in de file.",
+     "Handsfree mag, maar leidt ook af."
+    ]
+   },
+   {
+    "heading": "Vermoeidheid",
+    "body": "Vermoeidheid verlengt je reactietijd en kan leiden tot microslaapjes van enkele seconden; bij 100 km/h rijd je dan tientallen meters blind. Signalen zijn gapen, zware oogleden, slingeren en afritten missen. Het enige echte middel is slaap. Neem op lange ritten ongeveer elke twee uur een pauze, en stop direct als je slaperig wordt. Raam open, harde muziek of energiedrank lossen vermoeidheid niet op.",
+    "bullets": [
+     "Pauze ongeveer elke 2 uur.",
+     "Slaperig? Stoppen; alleen slaap helpt."
+    ]
+   }
+  ],
+  "key_points": [
+   "Mobiel apparaat vasthouden tijdens het rijden is verboden (art. 61a).",
+   "Dat geldt ook bij stilstand voor een verkeerslicht of in de file.",
+   "Handsfree is toegestaan maar leidt af.",
+   "Pauze ongeveer elke 2 uur bij lange ritten.",
+   "Alleen slaap helpt tegen vermoeidheid."
+  ],
+  "exam_tips": [
+   "Een telefoon in een houder bedienen is niet hetzelfde als vasthouden, maar afleiding blijft gevaarlijk.",
+   "Vermoeidheidsvragen: koffie of raam open is nooit het beste antwoord."
+  ],
+  "tags": [
+   "afleiding",
+   "telefoon",
+   "vermoeidheid"
+  ],
+  "sources": [
+   "RVV 1990 art. 61a",
+   "WVW 1994 art. 5 en 5a"
+  ]
+ },
+ {
+  "id": "nl_vd_03",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "module": "Milieubewust rijden",
+  "order": 23,
+  "title": "Milieubewust en zuinig rijden",
+  "minutes": 8,
+  "summary": "Met een rustige rijstijl, de juiste bandenspanning en slimme keuzes verbruik je minder brandstof of stroom en stoot je minder uit.",
+  "sections": [
+   {
+    "heading": "Rijstijl",
+    "body": "Zuinig rijden begint met vooruitkijken. Wie anticipeert, hoeft minder te remmen en op te trekken. Schakel vroeg op naar een hogere versnelling en rijd met een constante snelheid. Laat de auto uitrollen in zijn versnelling als je een rood licht of file ziet; moderne motoren gebruiken dan nauwelijks brandstof. Hoe harder je rijdt, hoe meer luchtweerstand en verbruik: op de snelweg scheelt 100 in plaats van 130 km/h veel brandstof. Laat de motor niet onnodig stationair draaien.",
+    "bullets": [
+     "Anticiperen en uitrollen in de versnelling.",
+     "Vroeg opschakelen, constante snelheid."
+    ]
+   },
+   {
+    "heading": "Auto en keuzes",
+    "body": "Te zachte banden vergroten de rolweerstand en het verbruik, en maken de auto minder stabiel; controleer de bandenspanning regelmatig volgens het voorschrift van de fabrikant. Een lege dakkoffer of fietsendrager vergroot de luchtweerstand, dus haal die eraf als je hem niet gebruikt. Overbodige bagage en de airco kosten ook extra energie. In steeds meer steden gelden milieuzones of zero-emissiezones (bord C22e); het onderbord geeft aan welke voertuigen er niet in mogen. Een elektrische auto wint bij afremmen energie terug.",
+    "bullets": [
+     "Bandenspanning regelmatig controleren.",
+     "Dakkoffer eraf als je hem niet gebruikt.",
+     "Milieuzone: bord C22e met onderbord."
+    ]
+   }
+  ],
+  "key_points": [
+   "Anticiperen en uitrollen bespaart brandstof.",
+   "Vroeg opschakelen en constante snelheid.",
+   "Hogere snelheid = meer luchtweerstand en verbruik.",
+   "Juiste bandenspanning verlaagt verbruik en verhoogt veiligheid.",
+   "Milieuzones aangegeven met C22e."
+  ],
+  "exam_tips": [
+   "Het zuinigste antwoord is meestal ook het rustigste en meest anticiperende.",
+   "Uitrollen in de versnelling is zuiniger dan in de vrijstand."
+  ],
+  "tags": [
+   "milieu",
+   "zuinig rijden",
+   "milieuzone"
+  ],
+  "sources": [
+   "RVV 1990 bijlage 1, bord C22e",
+   "RVV 1990 art. 86d",
+   "Rijkswaterstaat: Maximumsnelheden op auto(snel)wegen"
+  ]
+ },
+ {
+  "id": "nl_vd_04",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "module": "Veilig en sociaal gedrag",
+  "order": 24,
+  "title": "Gordel, kinderen en sociaal rijgedrag",
+  "minutes": 8,
+  "summary": "De regels voor gordels, kinderzitjes en helmen, en gedrag dat anderen niet in gevaar brengt of hindert.",
+  "sections": [
+   {
+    "heading": "Gordel en kinderen",
+    "body": "Bestuurder en passagiers dragen de autogordel als die aanwezig is (RVV 1990 art. 59). Kinderen jonger dan 18 jaar die kleiner zijn dan 1,35 meter vervoer je in een goedgekeurd kinderbeveiligingssysteem dat bij hun lengte of gewicht past. Kinderen onder de 3 jaar mogen niet worden vervoerd in een auto zonder gordels. Zet je een kinderzitje tegen de rijrichting in op de voorstoel, dan moet de frontale airbag daar uitgeschakeld zijn. Op bromfietsen, snorfietsen en motoren is een helm verplicht (art. 60).",
+    "bullets": [
+     "Kleiner dan 1,35 m en jonger dan 18: kinderzitje.",
+     "Zitje tegen de rijrichting voorin: airbag uit."
+    ]
+   },
+   {
+    "heading": "Sociaal rijgedrag",
+    "body": "Het is verboden je zo te gedragen dat je gevaar of hinder veroorzaakt (WVW 1994 art. 5). Geluids- en lichtsignalen gebruik je alleen om dreigend gevaar af te wenden (RVV 1990 art. 28), dus niet om iemand op te jagen. Bestuurders van motorvoertuigen mogen geen onnodig geluid veroorzaken (art. 57). Bij een rijstrook die eindigt helpt ritsen: om de beurt invoegen bij het einde van de strook, zodat het verkeer vlot blijft doorstromen. Houd rekening met fouten van anderen en blijf kalm bij agressief gedrag.",
+    "bullets": [
+     "Claxon alleen bij dreigend gevaar.",
+     "Geen onnodig geluid.",
+     "Ritsen: om de beurt invoegen."
+    ]
+   }
+  ],
+  "key_points": [
+   "Gordel verplicht voor bestuurder en passagiers (art. 59).",
+   "Jonger dan 18 en kleiner dan 1,35 m: kinderbeveiligingssysteem.",
+   "Onder 3 jaar niet in een auto zonder gordels.",
+   "Claxon en lichtsignaal alleen om dreigend gevaar af te wenden (art. 28).",
+   "Gevaar of hinder veroorzaken is verboden (WVW art. 5)."
+  ],
+  "exam_tips": [
+   "De 1,35 m-grens komt vaak terug in vragen over kinderen.",
+   "Toeteren om iemand op te jagen is altijd fout."
+  ],
+  "tags": [
+   "gordel",
+   "kinderzitje",
+   "sociaal gedrag"
+  ],
+  "sources": [
+   "RVV 1990 art. 28",
+   "RVV 1990 art. 57",
+   "RVV 1990 art. 59",
+   "RVV 1990 art. 60",
+   "WVW 1994 art. 5"
+  ]
+ },
+ {
+  "id": "nl_wg_01",
+  "category": "Wetgeving",
+  "module": "Rijbewijs",
+  "order": 25,
+  "title": "Rijbewijs B en begeleid rijden",
+  "minutes": 9,
+  "summary": "Wat je met rijbewijs B mag besturen, welke aanhangers erachter mogen en hoe begeleid rijden vanaf 17 jaar werkt.",
+  "sections": [
+   {
+    "heading": "Wat mag je met rijbewijs B?",
+    "body": "Met rijbewijs B bestuur je een motorvoertuig met vier of meer wielen en een toegestane maximummassa van ten hoogste 3500 kg, waarin maximaal 9 personen mogen zitten inclusief de bestuurder. Erachter mag een aanhangwagen tot 750 kg toegestane maximummassa, of een zwaardere aanhanger als de combinatie samen niet meer dan 3500 kg weegt. Met de code 96 (B+) mag de combinatie tot 4250 kg wegen; voor een aanhanger tot 3500 kg heb je BE nodig. Een rijbewijs B is maximaal 10 jaar geldig; vanaf 65 jaar gelden kortere termijnen.",
+    "bullets": [
+     "Max. 3500 kg, max. 9 personen inclusief bestuurder.",
+     "Aanhanger 750 kg, of combinatie tot 3500 kg.",
+     "Code 96: combinatie tot 4250 kg."
+    ]
+   },
+   {
+    "heading": "Begeleid rijden (2toDrive)",
+    "body": "Vanaf 17 jaar kun je examen doen en daarna onder begeleiding rijden tot je 18e verjaardag. Je hebt dan een begeleiderspas met 1 tot 5 begeleiders. Een begeleider is minstens 27 jaar, heeft minstens 5 jaar een rijbewijs B en is in de 4 jaar voor de aanvraag niet veroordeeld voor verkeersdelicten en heeft geen alcohol-, drugs- of gedragscursus hoeven volgen. Tijdens de rit heb je je rijbewijs en de begeleiderspas bij je, en de begeleider mag niet onder invloed zijn. Begeleid rijden mag alleen in Nederland.",
+    "bullets": [
+     "Begeleider: ≥ 27 jaar, ≥ 5 jaar rijbewijs B.",
+     "Maximaal 5 begeleiders op de pas.",
+     "Alleen in Nederland, tot je 18e."
+    ]
+   }
+  ],
+  "key_points": [
+   "Rijbewijs B: max. 3500 kg en max. 9 personen inclusief bestuurder.",
+   "Aanhanger max. 750 kg, of combinatie max. 3500 kg.",
+   "B+ (code 96): combinatie tot 4250 kg; BE: aanhanger tot 3500 kg.",
+   "Begeleider: minimaal 27 jaar en 5 jaar rijbewijs.",
+   "Begeleid rijden alleen in Nederland, tot 18 jaar.",
+   "Rijbewijs B maximaal 10 jaar geldig."
+  ],
+  "exam_tips": [
+   "Reken bij aanhangervragen altijd met de toegestane maximummassa, niet met het leeggewicht.",
+   "Het aantal personen is inclusief bestuurder."
+  ],
+  "tags": [
+   "rijbewijs",
+   "begeleid rijden",
+   "aanhanger"
+  ],
+  "sources": [
+   "RDW: Rijbewijscategorieën",
+   "RDW: Begeleid rijden",
+   "RDW: Geldigheid rijbewijs",
+   "WVW 1994 art. 107"
+  ]
+ },
+ {
+  "id": "nl_wg_02",
+  "category": "Wetgeving",
+  "module": "Overtredingen en sancties",
+  "order": 26,
+  "title": "Beginnend bestuurder en verkeersdelicten",
+  "minutes": 8,
+  "summary": "Het beginnersrijbewijs, de belangrijkste verboden uit de Wegenverkeerswet en wat er gebeurt bij ernstige overtredingen.",
+  "sections": [
+   {
+    "heading": "Beginnersrijbewijs",
+    "body": "Je eerste rijbewijs is een beginnersrijbewijs gedurende 5 jaar (7 jaar als je eerste rijbewijs een AM- of T-rijbewijs was dat je vóór je 18e haalde). In die periode geldt een lagere alcohollimiet. Voor bepaalde ernstige overtredingen registreert het Openbaar Ministerie een strafpunt op het beginnersrijbewijs. Bij twee registraties in de beginnersperiode meldt het OM dat aan het CBR, dat kan besluiten tot een maatregel, zoals een onderzoek naar je rijvaardigheid.",
+    "bullets": [
+     "Beginnersperiode: 5 jaar (soms 7).",
+     "Twee strafpunten: melding bij het CBR."
+    ]
+   },
+   {
+    "heading": "Belangrijke verboden uit de WVW",
+    "body": "Artikel 5 WVW verbiedt gedrag dat gevaar of hinder veroorzaakt. Artikel 5a maakt zeer gevaarlijk rijgedrag strafbaar, zoals opzettelijk ernstig te hard rijden, bumperkleven of door rood rijden waarbij levensgevaar ontstaat. Artikel 6 stelt strafbaar wie door schuld een ongeval veroorzaakt waarbij iemand overlijdt of zwaar gewond raakt. Artikel 7 verbiedt doorrijden na een ongeval zonder je identiteit bekend te maken. Rijden zonder geldig rijbewijs voor de categorie is verboden (art. 107).",
+    "bullets": [
+     "Art. 5: gevaar of hinder.",
+     "Art. 5a: zeer gevaarlijk rijgedrag.",
+     "Art. 7: doorrijden na ongeval."
+    ]
+   }
+  ],
+  "key_points": [
+   "Beginnersrijbewijs: 5 jaar (7 jaar bij eerste AM/T-rijbewijs vóór 18).",
+   "Twee strafpunten in de beginnersperiode: OM meldt aan CBR.",
+   "Art. 5 WVW: geen gevaar of hinder veroorzaken.",
+   "Art. 5a WVW: zeer gevaarlijk rijgedrag is een misdrijf.",
+   "Art. 7 WVW: niet doorrijden na een ongeval."
+  ],
+  "exam_tips": [
+   "Bij vragen over 'hinder' of 'gevaar' is art. 5 WVW bijna altijd het antwoord.",
+   "Doorrijden na alleen blikschade is ook strafbaar."
+  ],
+  "tags": [
+   "beginnend bestuurder",
+   "sancties",
+   "WVW"
+  ],
+  "sources": [
+   "WVW 1994 art. 5, 5a, 6, 7, 8 en 107",
+   "Openbaar Ministerie: Beginnersrijbewijs"
+  ]
+ },
+ {
+  "id": "nl_wg_03",
+  "category": "Wetgeving",
+  "module": "Voertuig en verplichtingen",
+  "order": 27,
+  "title": "APK, kenteken en verzekering",
+  "minutes": 8,
+  "summary": "Wanneer je auto gekeurd moet worden, wat de verzekeringsplicht inhoudt en wat je moet weten over kenteken en tenaamstelling.",
+  "sections": [
+   {
+    "heading": "APK",
+    "body": "De algemene periodieke keuring (APK) controleert of je auto veilig en milieutechnisch in orde is. Een personenauto op benzine of elektriciteit (nieuw na 2004) moet voor het eerst na 4 jaar naar de APK, daarna om de 2 jaar en vanaf 8 jaar oud elk jaar. Voor auto's op andere brandstoffen, zoals diesel en LPG, is de eerste APK na 3 jaar en daarna jaarlijks. Je mag tot 2 maanden voor de vervaldatum keuren zonder dat je de oude vervaldatum verliest.",
+    "bullets": [
+     "Benzine/elektrisch: 4 - 2 - 2 - daarna jaarlijks vanaf 8 jaar.",
+     "Diesel en LPG: na 3 jaar, daarna jaarlijks."
+    ]
+   },
+   {
+    "heading": "Verzekering en kenteken",
+    "body": "Elk motorrijtuig met kenteken moet volgens de Wet aansprakelijkheidsverzekering motorrijtuigen (WAM) minimaal WA-verzekerd zijn zolang het op de weg staat of rijdt, ook als het geparkeerd staat. De WA-verzekering vergoedt schade die je anderen toebrengt, niet de schade aan je eigen auto. De RDW registreert het kenteken op naam van de eigenaar; die is aansprakelijk voor de verzekering en kan bij een overtreding die met het kenteken is vastgesteld een boete krijgen (kentekenaansprakelijkheid). Wil je een auto langere tijd niet gebruiken, dan kun je het kenteken laten schorsen.",
+    "bullets": [
+     "WA-verzekering verplicht, ook voor een geparkeerde auto.",
+     "WA dekt schade aan anderen.",
+     "Kenteken staat op naam van de eigenaar."
+    ]
+   }
+  ],
+  "key_points": [
+   "APK benzine/elektrisch: eerst na 4 jaar, dan om de 2 jaar, vanaf 8 jaar jaarlijks.",
+   "APK diesel/LPG: eerst na 3 jaar, dan jaarlijks.",
+   "Tot 2 maanden vooraf keuren zonder verlies van vervaldatum.",
+   "WA-verzekering verplicht voor elk motorrijtuig op de weg (WAM).",
+   "WA vergoedt schade aan anderen, niet aan je eigen auto."
+  ],
+  "exam_tips": [
+   "WA versus allrisk: WA is het wettelijke minimum.",
+   "Let op de brandstof bij APK-vragen."
+  ],
+  "tags": [
+   "APK",
+   "verzekering",
+   "kenteken"
+  ],
+  "sources": [
+   "Wet aansprakelijkheidsverzekering motorrijtuigen art. 2",
+   "ANWB: APK vervaldatum",
+   "RDW: APK",
+   "WVW 1994 art. 5 (kentekenregistratie hoofdstuk IV)"
+  ]
+ },
+ {
+  "id": "nl_wg_04",
+  "category": "Wetgeving",
+  "module": "Rangorde en bevoegdheden",
+  "order": 28,
+  "title": "Rangorde van regels en bevoegde personen",
+  "minutes": 7,
+  "summary": "Welke regel gaat voor als aanwijzingen, lichten, borden en verkeersregels elkaar tegenspreken, en wie je aanwijzingen mag geven.",
+  "sections": [
+   {
+    "heading": "De rangorde",
+    "body": "Verkeersregels zijn de algemene regels, zoals rechts voorrang en de algemene maximumsnelheden. Borden en markeringen hebben voorrang op die algemene regels (RVV 1990 art. 63), en een werkend verkeerslicht heeft voorrang op borden en haaientanden (art. 64). Aanwijzingen van bevoegde personen gaan boven alles: boven verkeerslichten, verkeerstekens en verkeersregels (art. 84). Zijn verschillende snelheden aangegeven, dan geldt de laagste (art. 63b), en een tijdelijke markering gaat boven een gewone markering (art. 63a).",
+    "bullets": [
+     "Aanwijzing > verkeerslicht > verkeersteken > verkeersregel.",
+     "Tijdelijke (gele) markering gaat voor."
+    ]
+   },
+   {
+    "heading": "Wie mag aanwijzingen geven?",
+    "body": "Aanwijzingen van politieambtenaren, militairen van de Koninklijke Marechaussee, daartoe aangewezen ambtenaren en verkeersregelaars moet je opvolgen (art. 82). Een beroepsverkeersregelaar is opgeleid en aangesteld om zelfstandig het verkeer te regelen. Een evenementenverkeersregelaar mag alleen bij een evenement aanwijzingen geven, bijvoorbeeld voor parkeren. Een verkeersbrigadier (klaar-over) helpt bij scholen kinderen oversteken. Volg je de aanwijzing van een verkeersregelaar niet op, dan kun je een boete krijgen.",
+    "bullets": [
+     "Politie, marechaussee en verkeersregelaars: altijd opvolgen.",
+     "Evenementenverkeersregelaar: alleen bij een evenement."
+    ]
+   }
+  ],
+  "key_points": [
+   "Verkeerstekens gaan boven verkeersregels (art. 63).",
+   "Verkeerslichten gaan boven voorrangstekens (art. 64).",
+   "Aanwijzingen van bevoegde personen gaan boven alles (art. 84).",
+   "Bij verschillende snelheden geldt de laagste (art. 63b).",
+   "Tijdelijke wegdektekens gaan voor (art. 63a)."
+  ],
+  "exam_tips": [
+   "Rangordevragen: begin bovenaan bij de persoon en werk naar beneden.",
+   "Gele tijdelijke strepen bij wegwerkzaamheden gaan boven de witte."
+  ],
+  "tags": [
+   "rangorde",
+   "verkeersregelaar",
+   "aanwijzingen"
+  ],
+  "sources": [
+   "RVV 1990 art. 63",
+   "RVV 1990 art. 63a",
+   "RVV 1990 art. 63b",
+   "RVV 1990 art. 64",
+   "RVV 1990 art. 82",
+   "RVV 1990 art. 84",
+   "ANWB: De verkeersregelaar"
+  ]
+ },
+ {
+  "id": "nl_vk_01",
+  "category": "Voertuigkennis",
+  "module": "Onderhoud en controle",
+  "order": 29,
+  "title": "Banden, remmen en controles",
+  "minutes": 8,
+  "summary": "Welke onderdelen je zelf regelmatig controleert, met de wettelijke minimale profieldiepte van banden.",
+  "sections": [
+   {
+    "heading": "Banden",
+    "body": "De wettelijke minimale profieldiepte van autobanden in Nederland is 1,6 mm, voor zomer- en winterbanden. Hoe minder profiel, hoe slechter de band water kan afvoeren en hoe groter de kans op aquaplaning. In de groeven zitten slijtage-indicatoren: als het profiel daarmee gelijk ligt, is de band op. Meet de bandenspanning bij koude banden en houd je aan de waarden van de fabrikant, die vaak in de deurstijl of het tankklepje staan. Bij een volle belading is meestal een hogere spanning nodig.",
+    "bullets": [
+     "Minimaal 1,6 mm profiel.",
+     "Spanning meten met koude banden."
+    ]
+   },
+   {
+    "heading": "Remmen, vloeistoffen en zicht",
+    "body": "Controleer regelmatig het niveau van motorolie, koelvloeistof, remvloeistof en ruitensproeiervloeistof. Een remvloeistofniveau dat daalt kan op slijtage of een lek wijzen. Voelt het rempedaal zacht of trekt de auto bij remmen naar één kant, laat de remmen dan direct nakijken. Zorg dat alle lampen werken en dat je ruiten en spiegels schoon en ijsvrij zijn voordat je wegrijdt: je moet rondom goed zicht hebben.",
+    "bullets": [
+     "Zacht rempedaal = direct laten controleren.",
+     "Ruiten helemaal vrij maken voor vertrek."
+    ]
+   }
+  ],
+  "key_points": [
+   "Minimale profieldiepte 1,6 mm.",
+   "Bandenspanning volgens fabrikant, meten bij koude banden.",
+   "Slijtage-indicatoren tonen wanneer een band op is.",
+   "Zacht rempedaal of scheef trekken: remmen laten nakijken.",
+   "Ruiten en spiegels vrij voor vertrek."
+  ],
+  "exam_tips": [
+   "1,6 mm is het wettelijke minimum, niet het advies voor veilig rijden.",
+   "Warme banden geven een te hoge drukmeting."
+  ],
+  "tags": [
+   "banden",
+   "remmen",
+   "onderhoud"
+  ],
+  "sources": [
+   "Regeling voertuigen (eisen aan banden)",
+   "ANWB: Profieldiepte",
+   "RVV 1990 art. 19"
+  ]
+ },
+ {
+  "id": "nl_vk_02",
+  "category": "Voertuigkennis",
+  "module": "Rijhulpsystemen",
+  "order": 30,
+  "title": "Rijhulpsystemen (ADAS)",
+  "minutes": 9,
+  "summary": "Wat noodremassistent, adaptieve cruisecontrol, rijstrookassistent, dodehoekdetectie en verkeersbordherkenning doen, en waar hun grenzen liggen.",
+  "sections": [
+   {
+    "heading": "Wat de systemen doen",
+    "body": "Een autonoom noodremsysteem (AEB) remt automatisch als het een botsing dreigt te zien. Adaptieve cruisecontrol (ACC) houdt een ingestelde snelheid en afstand tot je voorganger. Een rijstrookassistent (LKA) stuurt bij als je zonder richting aan te geven over een streep dreigt te gaan. Dodehoekdetectie (BSD) waarschuwt voor voertuigen naast je in de dode hoek. Verkeersbordherkenning (TSR) toont de maximumsnelheid die de camera heeft gezien.",
+    "bullets": [
+     "AEB remt bij dreigende botsing.",
+     "ACC houdt afstand en snelheid.",
+     "LKA houdt je tussen de strepen."
+    ]
+   },
+   {
+    "heading": "Grenzen en verantwoordelijkheid",
+    "body": "Rijhulpsystemen ondersteunen, maar jij blijft als bestuurder verantwoordelijk. Camera's en radar kunnen minder goed werken bij regen, sneeuw, tegenlicht of vuil op de sensoren. Een rijstrookassistent werkt slecht als de strepen ontbreken of versleten zijn, bijvoorbeeld bij werkzaamheden. Verkeersbordherkenning kan een vies of beschadigd bord verkeerd lezen of een tijdelijk bord missen. ACC reageert niet altijd op stilstaande voertuigen of fietsers. Blijf daarom zelf kijken, sturen en klaar om te remmen.",
+    "bullets": [
+     "Jij blijft verantwoordelijk.",
+     "Slecht weer, vuil en ontbrekende strepen = systeem minder betrouwbaar."
+    ]
+   }
+  ],
+  "key_points": [
+   "Rijhulpsystemen ondersteunen; de bestuurder blijft verantwoordelijk.",
+   "LKA heeft zichtbare strepen nodig.",
+   "Verkeersbordherkenning kan vieze of tijdelijke borden missen.",
+   "Sensoren werken minder goed bij regen, sneeuw, tegenlicht of vuil.",
+   "ACC ontslaat je niet van opletten."
+  ],
+  "exam_tips": [
+   "Antwoorden waarin het systeem 'altijd' iets doet, zijn bijna altijd fout.",
+   "Bij twijfel tussen systeem en bord: het bord langs de weg geldt."
+  ],
+  "tags": [
+   "ADAS",
+   "rijhulpsystemen",
+   "techniek"
+  ],
+  "sources": [
+   "WVW 1994 art. 5",
+   "RVV 1990 art. 19",
+   "RVV 1990 art. 62",
+   "CBR theorie-examen B (rijhulpsystemen, vernieuwd examen 2025)"
+  ]
+ },
+ {
+  "id": "nl_vk_03",
+  "category": "Voertuigkennis",
+  "module": "Aanhanger en belading",
+  "order": 31,
+  "title": "Aanhanger, caravan en belading",
+  "minutes": 8,
+  "summary": "Hoe je veilig rijdt met een aanhanger of zware lading, en wat je controleert voor vertrek.",
+  "sections": [
+   {
+    "heading": "Voor vertrek",
+    "body": "Controleer op het kentekenbewijs (of via de RDW) hoeveel je auto mag trekken; dat maximum mag je niet overschrijden. Zet de aanhanger goed vast op de trekhaak, sluit de stekker aan en controleer verlichting, richtingaanwijzers en remlichten van de aanhanger. Verdeel de lading zo dat het zwaarste deel laag en rond de as ligt, en zet de lading vast zodat die niet kan schuiven. Ook in de auto zet je bagage vast: losse voorwerpen worden bij een noodstop projectielen.",
+    "bullets": [
+     "Trekgewicht staat op het kentekenbewijs.",
+     "Lading zwaar en laag, rond de as, vastgezet."
+    ]
+   },
+   {
+    "heading": "Rijden met een aanhanger",
+    "body": "Met een aanhanger mag je maximaal 90 km/h, en minder waar een lagere limiet geldt (RVV 1990 art. 22). Je remweg is langer en je combinatie is langer en breder: houd meer afstand, neem bochten ruimer en reken bij inhalen op een veel langere inhaalweg. Gaat de aanhanger slingeren, laat dan het gas los en houd het stuur recht; ga niet tegensturen of hard remmen. Op een autosnelweg met drie of meer rijstroken blijf je met een combinatie langer dan 7 meter op de twee rechterstroken (art. 43).",
+    "bullets": [
+     "Max. 90 km/h met aanhanger.",
+     "Slingeren: gas los, stuur recht."
+    ]
+   }
+  ],
+  "key_points": [
+   "Maximaal trekgewicht staat op het kentekenbewijs.",
+   "Lading zwaar en laag rond de as, goed vastgezet.",
+   "Verlichting van de aanhanger controleren.",
+   "Max. 90 km/h met aanhanger (art. 22).",
+   "Slingerende aanhanger: gas los, stuur recht."
+  ],
+  "exam_tips": [
+   "Bij slingeren is hard remmen of tegensturen het foute antwoord.",
+   "Een aanhanger vergroot je remweg en inhaalweg."
+  ],
+  "tags": [
+   "aanhanger",
+   "caravan",
+   "belading"
+  ],
+  "sources": [
+   "RVV 1990 art. 22",
+   "RVV 1990 art. 43",
+   "RDW: Rijbewijscategorieën (trekgewicht op het kentekenbewijs)"
+  ]
+ },
+ {
+  "id": "nl_vk_04",
+  "category": "Voertuigkennis",
+  "module": "Dashboard en elektrisch rijden",
+  "order": 32,
+  "title": "Waarschuwingslampjes en elektrisch rijden",
+  "minutes": 8,
+  "summary": "Wat je doet bij rode en oranje lampjes op het dashboard, en waar je op let in een elektrische auto.",
+  "sections": [
+   {
+    "heading": "Waarschuwingslampjes",
+    "body": "Rode lampjes op het dashboard wijzen op een ernstig probleem, zoals te lage oliedruk, een te hoge motortemperatuur of een storing in het remsysteem: stop zo snel mogelijk op een veilige plek en zet de motor uit. Oranje of gele lampjes geven een storing aan die niet direct gevaarlijk is, zoals een probleem met de motor- of uitlaatgassenregeling of een te lage bandenspanning: laat dat zo snel mogelijk nakijken. Groene en blauwe lampjes zijn informatief, bijvoorbeeld voor dimlicht of grootlicht.",
+    "bullets": [
+     "Rood = veilig stoppen, motor uit.",
+     "Oranje = binnenkort laten nakijken.",
+     "Blauw = grootlicht aan."
+    ]
+   },
+   {
+    "heading": "Elektrische auto",
+    "body": "Een elektrische auto maakt bij lage snelheid weinig geluid, waardoor voetgangers en fietsers je soms niet horen aankomen. Nieuwe elektrische auto's hebben daarom een geluidssysteem voor lage snelheden, maar je blijft extra alert in woonwijken en op parkeerterreinen. Elektrische auto's trekken krachtig en direct op, dus doseer het gaspedaal. Bij kou is de actieradius kleiner. Bij afremmen wint de auto energie terug (regeneratief remmen). Sluit de laadkabel zo aan dat niemand erover kan struikelen.",
+    "bullets": [
+     "Stil bij lage snelheid: let op voetgangers.",
+     "Directe acceleratie: gas doseren.",
+     "Kou = minder bereik."
+    ]
+   }
+  ],
+  "key_points": [
+   "Rood lampje: zo snel mogelijk veilig stoppen.",
+   "Oranje lampje: snel laten nakijken.",
+   "Blauw lampje: grootlicht.",
+   "Elektrische auto is stil bij lage snelheid.",
+   "Kou vermindert de actieradius van een elektrische auto."
+  ],
+  "exam_tips": [
+   "Rood oliedruklampje tijdens het rijden: direct stoppen, niet doorrijden naar de garage.",
+   "Bij vragen over EV's gaat het vaak om stilte en acceleratie."
+  ],
+  "tags": [
+   "dashboard",
+   "elektrische auto",
+   "techniek"
+  ],
+  "sources": [
+   "WVW 1994 art. 5",
+   "RVV 1990 art. 32",
+   "CBR theorie-examen B (voertuigkennis)"
+  ]
+ }
 ]

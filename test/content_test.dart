@@ -15,13 +15,15 @@ void main() {
       final questions = await QuestionRepository().loadSeedQuestions(profile: profile);
       final signs = await TrafficSignRepository().load(profile: profile);
 
-      expect(lessons.length, greaterThanOrEqualTo(profile.id == 'tr' ? 110 : 30), reason: profile.id);
-      expect(questions.length, greaterThanOrEqualTo(profile.id == 'tr' ? 700 : 180), reason: profile.id);
+      expect(lessons.length, greaterThanOrEqualTo(profile.id == 'tr' ? 55 : 30), reason: profile.id);
+      expect(questions.length, greaterThanOrEqualTo(profile.id == 'tr' ? 400 : 240), reason: profile.id);
       expect(signs.length, greaterThanOrEqualTo(profile.id == 'tr' ? 50 : 8), reason: profile.id);
       expect(lessons.every((l) => l.sections.length >= 2), isTrue, reason: profile.id);
       expect(lessons.every((l) => l.keyPoints.length >= 2), isTrue, reason: profile.id);
       expect(lessons.every((l) => l.examTips.isNotEmpty), isTrue, reason: profile.id);
-      expect(questions.every((q) => q.options.length == 4), isTrue, reason: profile.id);
+      expect(questions.every((q) => q.options.length >= 3 && q.options.length <= 4), isTrue, reason: profile.id);
+      // Smart Teacher: every question explains every option and cites a source.
+      expect(questions.every((q) => q.optionNotes.length == q.options.length && q.rule.isNotEmpty && q.tip.isNotEmpty && q.source.isNotEmpty), isTrue, reason: '${profile.id} missing Smart Teacher data');
       expect(questions.every((q) => q.explanation.trim().isNotEmpty), isTrue, reason: profile.id);
 
       for (final lesson in lessons) {

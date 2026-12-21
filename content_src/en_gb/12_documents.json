@@ -1,0 +1,900 @@
+{
+ "lessons": [
+  {
+   "id": "gb_doc_01",
+   "category": "Documents",
+   "module": "Licences and learners",
+   "order": 0,
+   "title": "Driving licences, learners and new drivers",
+   "minutes": 9,
+   "summary": "What learner drivers and their supervisors must have, how long a theory test pass lasts and the special 6-point rule for new drivers.",
+   "sections": [
+    {
+     "heading": "Learners and supervisors",
+     "body": "You must have a valid driving licence for the category of vehicle you are driving. A learner driver must be supervised by someone who is at least 21 years old and has held a full licence for that type of vehicle for at least three years (Highway Code annex 3). Any vehicle driven by a learner must display red L plates (in Wales, red D plates may be used instead) at the front and rear. Learners may drive on motorways only with an approved driving instructor in a car fitted with dual controls (rule 253). A theory test pass certificate lasts 2 years: you must pass the practical driving test within that time or take the theory test again.",
+     "bullets": [
+      "Supervisor: aged 21 or over, full licence for 3 years.",
+      "Theory test pass valid for 2 years."
+     ]
+    },
+    {
+     "heading": "New drivers",
+     "body": "For the first 2 years after passing the practical test you are on probation. If you build up 6 or more penalty points within those 2 years, your licence will be revoked: you must apply for a new provisional licence and pass both the theory and practical tests again. Because some single offences carry 6 points – such as using a hand-held phone while driving or driving without insurance – one offence can be enough to lose your licence.",
+     "bullets": [
+      "6 points within 2 years of passing = licence revoked.",
+      "New drivers may display a 'new driver' plate (rule 217)."
+     ]
+    }
+   ],
+   "key_points": [
+    "Supervisor must be at least 21 and have held a full licence for 3 years.",
+    "L plates (or D plates in Wales) front and rear.",
+    "Theory pass valid 2 years.",
+    "New drivers: 6 points in 2 years = licence revoked."
+   ],
+   "exam_tips": [
+    "Supervisor questions mix up ages (18, 21, 25) and years (1, 3, 5) – remember 21 and 3.",
+    "Revocation means retaking BOTH tests."
+   ],
+   "tags": [
+    "documents",
+    "licence",
+    "learner drivers",
+    "new drivers"
+   ],
+   "sources": [
+    "Highway Code annex 3 – Motor vehicle documentation and learner driver requirements",
+    "GOV.UK – Penalty points: new drivers; Theory test: pass mark and result"
+   ]
+  },
+  {
+   "id": "gb_doc_02",
+   "category": "Documents",
+   "module": "Vehicle documents",
+   "order": 0,
+   "title": "MOT, vehicle tax, SORN and insurance",
+   "minutes": 9,
+   "summary": "When a car needs its first MOT, what vehicle tax and SORN mean, the minimum legal insurance and the penalties for driving without these.",
+   "sections": [
+    {
+     "heading": "MOT and vehicle tax",
+     "body": "Cars must normally pass an MOT test three years from the date of first registration, and every year after that (annex 3). An MOT lasts a year; you can get one up to a month (minus a day) before it runs out and keep the same renewal date. You can be fined up to £1,000 for driving without a valid MOT, but you may drive to a pre-booked MOT test. Vehicles first registered or manufactured over 40 years ago are generally exempt unless substantially changed. Vehicle Excise Duty (vehicle tax) must be paid on all vehicles used or kept on public roads. If you keep a vehicle off the road and untaxed, you must make a Statutory Off Road Notification (SORN); it is an offence not to.",
+     "bullets": [
+      "First MOT: 3 years from registration, then yearly.",
+      "SORN: vehicle kept off the road and untaxed."
+     ]
+    },
+    {
+     "heading": "Insurance",
+     "body": "You must have motor insurance to drive your vehicle on UK roads. Third-party insurance is the minimum cover required by law: it covers injury or damage to other people and their property, but not your own vehicle or yourself (annex 3). Driving without insurance can lead to a fixed penalty of £300 and 6 penalty points; if the case goes to court the fine is unlimited and you could be disqualified. The police can also seize, and in some cases destroy, an uninsured vehicle.",
+     "bullets": [
+      "Third party = legal minimum.",
+      "No insurance: £300 fixed penalty and 6 points."
+     ]
+    }
+   ],
+   "key_points": [
+    "First MOT at 3 years, then every year.",
+    "Up to £1,000 fine for no valid MOT.",
+    "Third-party insurance is the legal minimum.",
+    "No insurance: £300 and 6 points; unlimited fine in court."
+   ],
+   "exam_tips": [
+    "Don't confuse MOT (roadworthiness) with tax (VED) and insurance.",
+    "Third party covers others – not your own car."
+   ],
+   "tags": [
+    "documents",
+    "MOT",
+    "insurance",
+    "vehicle tax",
+    "SORN"
+   ],
+   "sources": [
+    "Highway Code annex 3",
+    "GOV.UK – Getting an MOT; Driving without insurance"
+   ]
+  },
+  {
+   "id": "gb_doc_03",
+   "category": "Documents",
+   "module": "Penalties",
+   "order": 0,
+   "title": "Penalty points, fines and disqualification",
+   "minutes": 8,
+   "summary": "How penalty points build up, how long they stay on your record, and the standard penalties for speeding, phone use, seat belts and insurance offences.",
+   "sections": [
+    {
+     "heading": "Points and totting up",
+     "body": "Penalty points (endorsements) are added to your driving record when you are convicted of certain motoring offences. You can be disqualified from driving if you build up 12 or more penalty points within a period of 3 years ('totting up'). Endorsements must stay on your driving record for 4 or 11 years, depending on the offence. New drivers are subject to the stricter 6-point rule during their first 2 years.",
+     "bullets": [
+      "12 points in 3 years: disqualification.",
+      "Points stay on the record for 4 or 11 years."
+     ]
+    },
+    {
+     "heading": "Common penalties",
+     "body": "The minimum penalty for speeding is a £100 fine and 3 penalty points; you may be offered a speed awareness course instead if eligible and you have not been on one in the past 3 years. Using a hand-held phone while driving carries 6 points and a £200 fine. Not wearing a seat belt when required can lead to a fine of up to £500. Driving without insurance can lead to a £300 fixed penalty and 6 points. Breaking a Highway Code rule marked 'MUST' is a criminal offence; other rules can be used as evidence in court.",
+     "bullets": [
+      "Speeding minimum: £100 + 3 points.",
+      "Phone: £200 + 6 points."
+     ]
+    }
+   ],
+   "key_points": [
+    "Totting up: 12 points in 3 years.",
+    "Endorsements stay 4 or 11 years.",
+    "Speeding minimum: £100 and 3 points.",
+    "Seat belt: up to £500."
+   ],
+   "exam_tips": [
+    "Penalty questions mix the numbers up – make a table: speeding 100/3, phone 200/6, insurance 300/6.",
+    "12 points in 3 years for all drivers; 6 in 2 years for new drivers."
+   ],
+   "tags": [
+    "documents",
+    "penalty points",
+    "fines",
+    "disqualification"
+   ],
+   "sources": [
+    "GOV.UK – Penalty points (endorsements); Speeding penalties; Seat belts: the law",
+    "GOV.UK – Using mobile phones when driving; Driving without insurance"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "gb_doc_01_q01",
+   "lesson_id": "gb_doc_01",
+   "category": "Documents",
+   "text": "How old must the person supervising a learner car driver be?",
+   "options": [
+    "At least 18",
+    "At least 21",
+    "At least 25",
+    "At least 30"
+   ],
+   "correct_index": 1,
+   "explanation": "A supervisor must be at least 21 years old.",
+   "rule": "Learners must be supervised by someone at least 21 years old who has held a full licence for that vehicle for at least three years.",
+   "option_notes": [
+    "18 is too young to supervise; the minimum is 21.",
+    "Correct: annex 3 says the supervisor must be at least 21.",
+    "25 is not the legal minimum.",
+    "30 is not the legal minimum."
+   ],
+   "tip": "Supervisor: 21 and 3.",
+   "source": "Highway Code annex 3",
+   "difficulty": "easy",
+   "tags": [
+    "documents",
+    "licence",
+    "learner drivers",
+    "new drivers"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_01_q02",
+   "lesson_id": "gb_doc_01",
+   "category": "Documents",
+   "text": "For how long must a learner's supervisor have held a full licence for that type of vehicle?",
+   "options": [
+    "At least 1 year",
+    "At least 3 years",
+    "At least 5 years",
+    "At least 10 years"
+   ],
+   "correct_index": 1,
+   "explanation": "The supervisor must have held a full licence for the vehicle type for at least three years.",
+   "rule": "The supervisor must have held a full EC/EEA licence for that type of vehicle for at least three years.",
+   "option_notes": [
+    "One year is not enough: the supervisor must have held a full licence for that type of vehicle for at least three years.",
+    "Correct: annex 3 requires three years.",
+    "Five years is more than the law requires.",
+    "Ten years is not the requirement."
+   ],
+   "tip": "21 years old, 3 years' licence.",
+   "source": "Highway Code annex 3",
+   "difficulty": "easy",
+   "tags": [
+    "documents",
+    "licence",
+    "learner drivers",
+    "new drivers"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_01_q03",
+   "lesson_id": "gb_doc_01",
+   "category": "Documents",
+   "text": "How long is a theory test pass certificate valid?",
+   "options": [
+    "6 months",
+    "1 year",
+    "2 years",
+    "5 years"
+   ],
+   "correct_index": 2,
+   "explanation": "You must pass your practical test within 2 years of passing the theory test, or retake it.",
+   "rule": "The theory test pass certificate number lasts for 2 years.",
+   "option_notes": [
+    "Six months is too short. A theory test pass certificate stays valid for two years before the practical test must be passed.",
+    "One year is not the period.",
+    "Correct: GOV.UK says the pass certificate lasts 2 years.",
+    "Five years is too long. If you have not passed the practical test within two years, you must retake the theory test."
+   ],
+   "tip": "Theory pass: two years.",
+   "source": "GOV.UK – Theory test: pass mark and result",
+   "difficulty": "medium",
+   "tags": [
+    "documents",
+    "licence",
+    "learner drivers",
+    "new drivers"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_01_q04",
+   "lesson_id": "gb_doc_01",
+   "category": "Documents",
+   "text": "You passed your test 18 months ago. How many penalty points will cause your licence to be revoked?",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "12"
+   ],
+   "correct_index": 1,
+   "explanation": "New drivers lose their licence with 6 or more points in their first 2 years.",
+   "rule": "Your licence will be cancelled if you get 6 or more points within 2 years of passing your test.",
+   "option_notes": [
+    "3 points alone would not cause revocation.",
+    "Correct: 6 or more points within 2 years of passing leads to revocation.",
+    "Revocation happens well before 9 points.",
+    "12 points is the totting-up figure for experienced drivers."
+   ],
+   "tip": "New driver: six is the limit.",
+   "source": "GOV.UK – Penalty points: new drivers",
+   "difficulty": "medium",
+   "tags": [
+    "documents",
+    "licence",
+    "learner drivers",
+    "new drivers"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_01_q05",
+   "lesson_id": "gb_doc_01",
+   "category": "Documents",
+   "text": "A new driver's licence is revoked under the 6-point rule. What must they do to drive again?",
+   "options": [
+    "Pay a fine and wait 6 months",
+    "Take an extended practical test only",
+    "Apply for a provisional licence and pass both theory and practical tests",
+    "Attend a speed awareness course"
+   ],
+   "correct_index": 2,
+   "explanation": "After revocation you start again as a learner and must pass both tests.",
+   "rule": "If your licence is cancelled, you must apply for a new provisional licence and pass both theory and practical parts of the driving test again.",
+   "option_notes": [
+    "Revocation is not cured by a fine or waiting period.",
+    "They must retake both parts.",
+    "Correct: GOV.UK sets this out.",
+    "That is not the route back after revocation."
+   ],
+   "tip": "Revoked = back to L plates.",
+   "source": "GOV.UK – Penalty points: new drivers",
+   "difficulty": "medium",
+   "tags": [
+    "documents",
+    "licence",
+    "learner drivers",
+    "new drivers"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_01_q06",
+   "lesson_id": "gb_doc_01",
+   "category": "Documents",
+   "text": "Where must L plates be displayed on a car driven by a learner?",
+   "options": [
+    "Only at the rear",
+    "Only on the windscreen",
+    "Only when on a motorway",
+    "At the front and rear"
+   ],
+   "correct_index": 3,
+   "explanation": "Red L plates (or D plates in Wales) must be shown at the front and rear.",
+   "rule": "Any vehicle driven by a learner must display red L plates (or D plates in Wales) to the front and rear.",
+   "option_notes": [
+    "L plates are needed at the front and rear.",
+    "Plates must be clearly visible front and rear.",
+    "L plates are needed whenever a learner drives.",
+    "Correct: learner vehicles must display red L plates front and rear."
+   ],
+   "tip": "L in front, L behind.",
+   "source": "Highway Code annex 3",
+   "difficulty": "easy",
+   "tags": [
+    "documents",
+    "licence",
+    "learner drivers",
+    "new drivers"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_01_q07",
+   "lesson_id": "gb_doc_01",
+   "category": "Documents",
+   "text": "Which of these offences alone would revoke the licence of a driver who passed their test last year?",
+   "options": [
+    "A first speeding offence dealt with by fixed penalty",
+    "Using a hand-held phone while driving",
+    "Parking on a single yellow line",
+    "Driving without an MOT"
+   ],
+   "correct_index": 1,
+   "explanation": "The hand-held phone offence carries 6 points, enough to revoke a new driver's licence on its own.",
+   "rule": "Using a hand-held phone carries 6 points; new drivers lose their licence with 6 points in 2 years.",
+   "option_notes": [
+    "A minimum speeding penalty is 3 points, below the 6-point threshold.",
+    "Correct: it carries 6 points, which reaches the new-driver limit.",
+    "Parking offences generally carry no penalty points.",
+    "Driving without a valid MOT is a fine of up to £1,000, not points."
+   ],
+   "tip": "Phone + new driver = revoked.",
+   "source": "GOV.UK – Using mobile phones when driving; Penalty points: new drivers",
+   "difficulty": "hard",
+   "tags": [
+    "documents",
+    "licence",
+    "learner drivers",
+    "new drivers"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_01_q08",
+   "lesson_id": "gb_doc_01",
+   "category": "Documents",
+   "text": "A learner wants to practise on a motorway with a parent who is 45 and has driven for 20 years. Is this allowed?",
+   "options": [
+    "Yes, as the parent meets the 21-year and 3-year rule",
+    "Yes, if the car displays L plates",
+    "Yes, at off-peak times",
+    "No – only with an approved driving instructor in a dual-control car"
+   ],
+   "correct_index": 3,
+   "explanation": "Learners may only use motorways with an ADI in a dual-controlled car, not with a family supervisor.",
+   "rule": "Learner car drivers may use motorways only when accompanied by an approved driving instructor in a car with dual controls.",
+   "option_notes": [
+    "Those rules are for ordinary supervision, not motorways.",
+    "L plates are required, but are not enough for motorways.",
+    "There is no time-of-day exception.",
+    "Correct: rule 253 allows learners on motorways only this way."
+   ],
+   "tip": "Motorway practice = instructor only.",
+   "source": "Highway Code rule 253",
+   "difficulty": "hard",
+   "tags": [
+    "documents",
+    "licence",
+    "learner drivers",
+    "new drivers"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_02_q01",
+   "lesson_id": "gb_doc_02",
+   "category": "Documents",
+   "text": "When does a car normally need its first MOT?",
+   "options": [
+    "After 1 year",
+    "After 3 years",
+    "After 5 years",
+    "After 10 years"
+   ],
+   "correct_index": 1,
+   "explanation": "Cars need their first MOT by the third anniversary of registration, then every year.",
+   "rule": "Cars and motorcycles must normally pass an MOT test three years from the date of first registration and annually after that.",
+   "option_notes": [
+    "One year applies to some vehicle types, not ordinary cars.",
+    "Correct: cars must normally pass an MOT three years from first registration.",
+    "Five years is too late. A car needs its first MOT three years after first registration, then every year.",
+    "Ten years is far too late."
+   ],
+   "tip": "Three years, then yearly.",
+   "source": "Highway Code annex 3; GOV.UK – Getting an MOT",
+   "difficulty": "easy",
+   "tags": [
+    "documents",
+    "MOT",
+    "insurance",
+    "vehicle tax",
+    "SORN"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_02_q02",
+   "lesson_id": "gb_doc_02",
+   "category": "Documents",
+   "text": "What is the maximum fine for driving a car without a valid MOT certificate?",
+   "options": [
+    "£100",
+    "£300",
+    "£500",
+    "£1,000"
+   ],
+   "correct_index": 3,
+   "explanation": "Driving without a valid MOT can lead to a fine of up to £1,000.",
+   "rule": "You can be fined up to £1,000 for driving a vehicle without a valid MOT.",
+   "option_notes": [
+    "£100 is the minimum speeding fine.",
+    "£300 is the fixed penalty for no insurance.",
+    "£500 is the maximum seat belt fine.",
+    "Correct: GOV.UK says up to £1,000."
+   ],
+   "tip": "No MOT: up to a grand.",
+   "source": "GOV.UK – Getting an MOT",
+   "difficulty": "medium",
+   "tags": [
+    "documents",
+    "MOT",
+    "insurance",
+    "vehicle tax",
+    "SORN"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_02_q03",
+   "lesson_id": "gb_doc_02",
+   "category": "Documents",
+   "text": "Your car's MOT has expired. When may you drive it on the road?",
+   "options": [
+    "To a pre-booked MOT test",
+    "To work, if it is within 5 miles",
+    "At any time within 30 days of expiry",
+    "Only at night when traffic is light"
+   ],
+   "correct_index": 0,
+   "explanation": "You may drive a car without a current MOT to a pre-arranged test, or to or from repairs.",
+   "rule": "You can drive a vehicle without a valid MOT to a pre-arranged MOT test or to a garage for repairs.",
+   "option_notes": [
+    "Correct: driving to a pre-arranged MOT test is allowed.",
+    "Distance does not create an exception.",
+    "There is no grace period.",
+    "Time of day makes no difference."
+   ],
+   "tip": "No MOT? Only to the test (or repairs).",
+   "source": "GOV.UK – Getting an MOT",
+   "difficulty": "medium",
+   "tags": [
+    "documents",
+    "MOT",
+    "insurance",
+    "vehicle tax",
+    "SORN"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_02_q04",
+   "lesson_id": "gb_doc_02",
+   "category": "Documents",
+   "text": "What is the minimum insurance cover required by law to drive a car?",
+   "options": [
+    "Third party",
+    "Comprehensive",
+    "Third party, fire and theft",
+    "Breakdown cover"
+   ],
+   "correct_index": 0,
+   "explanation": "Third-party insurance is the legal minimum.",
+   "rule": "Third-party insurance is often the cheapest form of insurance and is the minimum cover required by law.",
+   "option_notes": [
+    "Correct: annex 3 says third party is the minimum cover required by law.",
+    "Comprehensive gives more cover but is not legally required.",
+    "This adds fire and theft cover beyond the legal minimum.",
+    "Breakdown cover is not insurance required by law."
+   ],
+   "tip": "Minimum = third party.",
+   "source": "Highway Code annex 3",
+   "difficulty": "easy",
+   "tags": [
+    "documents",
+    "MOT",
+    "insurance",
+    "vehicle tax",
+    "SORN"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_02_q05",
+   "lesson_id": "gb_doc_02",
+   "category": "Documents",
+   "text": "What does third-party insurance cover?",
+   "options": [
+    "Damage to your own car",
+    "Theft of your car",
+    "Injury or damage to other people and their property",
+    "Your own injuries"
+   ],
+   "correct_index": 2,
+   "explanation": "Third-party cover pays for damage and injury you cause to others.",
+   "rule": "Third-party insurance covers anyone you might injure or whose property you might damage; it does not cover damage to your own vehicle or injury to yourself.",
+   "option_notes": [
+    "Third party does not cover your own vehicle.",
+    "Theft cover is an addition.",
+    "Correct: third party covers others, not you or your car.",
+    "Third party does not cover the driver's own injuries."
+   ],
+   "tip": "Third party = the other party.",
+   "source": "Highway Code annex 3",
+   "difficulty": "medium",
+   "tags": [
+    "documents",
+    "MOT",
+    "insurance",
+    "vehicle tax",
+    "SORN"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_02_q06",
+   "lesson_id": "gb_doc_02",
+   "category": "Documents",
+   "text": "What fixed penalty can the police give for driving without insurance?",
+   "options": [
+    "£100 and 3 points",
+    "£200 and 6 points",
+    "£300 and 6 points",
+    "£1,000 and 3 points"
+   ],
+   "correct_index": 2,
+   "explanation": "Driving without insurance can lead to a £300 fixed penalty and 6 points.",
+   "rule": "Police could give you a fixed penalty of £300 and 6 penalty points for driving a vehicle you're not insured to drive.",
+   "option_notes": [
+    "That is the minimum speeding penalty.",
+    "That is the hand-held phone penalty.",
+    "Correct: GOV.UK gives a £300 fixed penalty and 6 points.",
+    "£1,000 is the maximum MOT fine."
+   ],
+   "tip": "No insurance: £300 + 6.",
+   "source": "GOV.UK – Driving without insurance",
+   "difficulty": "medium",
+   "tags": [
+    "documents",
+    "MOT",
+    "insurance",
+    "vehicle tax",
+    "SORN"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_02_q07",
+   "lesson_id": "gb_doc_02",
+   "category": "Documents",
+   "text": "You keep your car untaxed in a garage and do not use it on the road. What must you do?",
+   "options": [
+    "Nothing, as it is off the road",
+    "Keep paying vehicle tax",
+    "Cancel the MOT",
+    "Make a Statutory Off Road Notification (SORN)"
+   ],
+   "correct_index": 3,
+   "explanation": "A vehicle kept untaxed off the road needs a SORN; it is an offence not to make one.",
+   "rule": "If you keep a vehicle untaxed and off the public road, you must declare SORN; it is an offence not to.",
+   "option_notes": [
+    "You must make a SORN; failing to do so is an offence.",
+    "Tax isn't needed if you declare SORN.",
+    "MOTs cannot be cancelled and are not linked to SORN.",
+    "Correct: annex 3 says you must declare SORN."
+   ],
+   "tip": "Off road and untaxed = SORN.",
+   "source": "Highway Code annex 3",
+   "difficulty": "hard",
+   "tags": [
+    "documents",
+    "MOT",
+    "insurance",
+    "vehicle tax",
+    "SORN"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_02_q08",
+   "lesson_id": "gb_doc_02",
+   "category": "Documents",
+   "text": "Which vehicles are generally exempt from the annual MOT test?",
+   "options": [
+    "Cars over 10 years old",
+    "Cars under 5 years old",
+    "Cars first registered over 40 years ago and not substantially changed",
+    "Cars driven less than 1,000 miles a year"
+   ],
+   "correct_index": 2,
+   "explanation": "Vehicles over 40 years old are generally exempt unless they have been substantially changed.",
+   "rule": "Vehicles manufactured or first registered over 40 years ago are exempt from MOT unless substantially changed in the previous 30 years.",
+   "option_notes": [
+    "Older cars still need an MOT.",
+    "Cars need their first MOT at 3 years.",
+    "Correct: annex 3 describes this exemption.",
+    "Mileage does not create an exemption."
+   ],
+   "tip": "40+ years = MOT exempt (usually).",
+   "source": "Highway Code annex 3",
+   "difficulty": "hard",
+   "tags": [
+    "documents",
+    "MOT",
+    "insurance",
+    "vehicle tax",
+    "SORN"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_03_q01",
+   "lesson_id": "gb_doc_03",
+   "category": "Documents",
+   "text": "How many penalty points within 3 years can lead to disqualification for an experienced driver?",
+   "options": [
+    "6",
+    "9",
+    "12",
+    "15"
+   ],
+   "correct_index": 2,
+   "explanation": "Totting up 12 points within 3 years can lead to a ban.",
+   "rule": "You can be disqualified if you build up 12 or more penalty points within a period of 3 years.",
+   "option_notes": [
+    "6 is the limit for new drivers within 2 years of passing.",
+    "9 points does not trigger totting-up disqualification.",
+    "Correct: 12 or more points within 3 years can lead to disqualification.",
+    "Disqualification can happen before 15."
+   ],
+   "tip": "Twelve in three.",
+   "source": "GOV.UK – Penalty points (endorsements)",
+   "difficulty": "easy",
+   "tags": [
+    "documents",
+    "penalty points",
+    "fines",
+    "disqualification"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_03_q02",
+   "lesson_id": "gb_doc_03",
+   "category": "Documents",
+   "text": "What is the minimum penalty for speeding?",
+   "options": [
+    "£100 fine and 3 points",
+    "£50 fine and 2 points",
+    "£200 fine and 6 points",
+    "£300 fine and 6 points"
+   ],
+   "correct_index": 0,
+   "explanation": "The minimum speeding penalty is a £100 fine and 3 penalty points.",
+   "rule": "The minimum penalty for speeding is a £100 fine and 3 penalty points added to your licence.",
+   "option_notes": [
+    "Correct: GOV.UK states this as the minimum.",
+    "These are not UK speeding penalties.",
+    "That is the hand-held phone penalty.",
+    "That is the no-insurance fixed penalty."
+   ],
+   "tip": "Speeding: 100 and 3.",
+   "source": "GOV.UK – Speeding penalties",
+   "difficulty": "easy",
+   "tags": [
+    "documents",
+    "penalty points",
+    "fines",
+    "disqualification"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_03_q03",
+   "lesson_id": "gb_doc_03",
+   "category": "Documents",
+   "text": "How long do endorsements stay on your driving record?",
+   "options": [
+    "1 or 2 years",
+    "4 or 11 years, depending on the offence",
+    "3 years for all offences",
+    "For life"
+   ],
+   "correct_index": 1,
+   "explanation": "Endorsements stay on the record for 4 or 11 years.",
+   "rule": "Endorsements must stay on your driving record for 4 or 11 years depending on the offence.",
+   "option_notes": [
+    "Endorsements last much longer than this.",
+    "Correct: GOV.UK gives 4 or 11 years.",
+    "3 years is the totting-up period, not how long they stay.",
+    "Endorsements are removed after the set period."
+   ],
+   "tip": "Four or eleven.",
+   "source": "GOV.UK – Penalty points (endorsements)",
+   "difficulty": "medium",
+   "tags": [
+    "documents",
+    "penalty points",
+    "fines",
+    "disqualification"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_03_q04",
+   "lesson_id": "gb_doc_03",
+   "category": "Documents",
+   "text": "When might you be offered a speed awareness course instead of points?",
+   "options": [
+    "After any speeding offence, regardless of history",
+    "Only if you are a new driver",
+    "Only if you were caught by a mobile camera",
+    "If eligible and you have not done one in the past 3 years"
+   ],
+   "correct_index": 3,
+   "explanation": "A course may be offered if police decide it's suitable and you haven't attended one in the past 3 years.",
+   "rule": "You may be offered a speed awareness course if police decide it is appropriate and you have not been on one in the past 3 years.",
+   "option_notes": [
+    "Eligibility depends on several conditions.",
+    "The course is not restricted to new drivers.",
+    "Camera type is not the condition.",
+    "Correct: GOV.UK lists this among the conditions."
+   ],
+   "tip": "One course per three years.",
+   "source": "GOV.UK – Speeding penalties",
+   "difficulty": "medium",
+   "tags": [
+    "documents",
+    "penalty points",
+    "fines",
+    "disqualification"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_03_q05",
+   "lesson_id": "gb_doc_03",
+   "category": "Documents",
+   "text": "What is the legal meaning of a Highway Code rule containing the word 'MUST'?",
+   "options": [
+    "It is a legal requirement; breaking it is an offence",
+    "It is good advice only",
+    "It applies only to professional drivers",
+    "It only applies in England"
+   ],
+   "correct_index": 0,
+   "explanation": "'MUST' and 'MUST NOT' rules are backed by law, and breaking them is a criminal offence.",
+   "rule": "Rules using 'MUST' or 'MUST NOT' are legal requirements; disobeying them is a criminal offence.",
+   "option_notes": [
+    "Correct: 'MUST' rules are legal requirements.",
+    "Advisory rules use 'should' or 'do'.",
+    "'MUST' rules apply to everyone they address.",
+    "The Code applies across Great Britain, with some differences noted."
+   ],
+   "tip": "MUST = law.",
+   "source": "Highway Code introduction",
+   "difficulty": "medium",
+   "tags": [
+    "documents",
+    "penalty points",
+    "fines",
+    "disqualification"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_03_q06",
+   "lesson_id": "gb_doc_03",
+   "category": "Documents",
+   "text": "A driver with 9 existing points, all from the last 2 years, is convicted of a 3-point speeding offence. They passed their test 10 years ago. What could happen?",
+   "options": [
+    "Nothing, as they are an experienced driver",
+    "Their licence is revoked under the new-driver rule",
+    "They could be disqualified for reaching 12 points",
+    "They must retake the theory test only"
+   ],
+   "correct_index": 2,
+   "explanation": "9 plus 3 makes 12 points within 3 years, which can lead to a totting-up ban.",
+   "rule": "You can be disqualified if you build up 12 or more penalty points within 3 years.",
+   "option_notes": [
+    "Experienced drivers can still be banned for totting up.",
+    "The new-driver rule only applies in the first 2 years after passing.",
+    "Correct: 12 points within 3 years can lead to disqualification.",
+    "Totting up leads to disqualification, not a theory retest."
+   ],
+   "tip": "Add them up – 12 is the danger line.",
+   "source": "GOV.UK – Penalty points (endorsements)",
+   "difficulty": "hard",
+   "tags": [
+    "documents",
+    "penalty points",
+    "fines",
+    "disqualification"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_03_q07",
+   "lesson_id": "gb_doc_03",
+   "category": "Documents",
+   "text": "Your 10-year-old passenger is not wearing a seat belt. What could happen to you as the driver?",
+   "options": [
+    "Nothing – the child's parent is responsible",
+    "You get 6 penalty points",
+    "The child is fined",
+    "You could be fined up to £500"
+   ],
+   "correct_index": 3,
+   "explanation": "The driver can be fined up to £500 if a child under 14 is not properly restrained.",
+   "rule": "You can be fined up to £500 if a child under 14 is not in the correct car seat or wearing a seat belt while you are driving.",
+   "option_notes": [
+    "The driver is responsible for under-14s.",
+    "The penalty is a fine, not 6 points.",
+    "Children under 14 are not fined.",
+    "Correct: GOV.UK says up to £500."
+   ],
+   "tip": "Child unbelted = driver pays.",
+   "source": "GOV.UK – Seat belts: the law",
+   "difficulty": "hard",
+   "tags": [
+    "documents",
+    "penalty points",
+    "fines",
+    "disqualification"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "gb_doc_03_q08",
+   "lesson_id": "gb_doc_03",
+   "category": "Documents",
+   "text": "What can happen to a vehicle driven without insurance?",
+   "options": [
+    "It must be resprayed",
+    "The police can seize it and may destroy it",
+    "Its MOT is cancelled",
+    "The registration number is withdrawn immediately"
+   ],
+   "correct_index": 1,
+   "explanation": "Police can seize uninsured vehicles and, in some cases, destroy them.",
+   "rule": "The police can seize, and in some cases destroy, a vehicle that is being driven uninsured.",
+   "option_notes": [
+    "There is no such penalty.",
+    "Correct: GOV.UK says police can seize and in some cases destroy it.",
+    "MOT status is unaffected.",
+    "That is not a listed penalty."
+   ],
+   "tip": "Uninsured car = may be crushed.",
+   "source": "GOV.UK – Driving without insurance",
+   "difficulty": "medium",
+   "tags": [
+    "documents",
+    "penalty points",
+    "fines",
+    "disqualification"
+   ],
+   "visual_key": null
+  }
+ ]
+}

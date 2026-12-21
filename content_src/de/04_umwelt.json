@@ -1,0 +1,764 @@
+{
+ "lessons": [
+  {
+   "id": "de_umw_01",
+   "category": "Umweltschutz",
+   "module": "Umweltbewusst fahren",
+   "order": 0,
+   "title": "Kraftstoffsparend und vorausschauend fahren",
+   "minutes": 8,
+   "summary": "Wie Fahrweise, Reifendruck, Dachaufbauten und Zusatzverbraucher den Kraftstoffverbrauch und damit den CO₂-Ausstoß beeinflussen.",
+   "sections": [
+    {
+     "heading": "Fahrweise",
+     "body": "Wer vorausschauend fährt, muss seltener bremsen und wieder beschleunigen – das spart Kraftstoff. Früh hochschalten und im höchstmöglichen Gang mit niedriger Drehzahl fahren senkt den Verbrauch deutlich; als Faustwert gilt das Hochschalten bei etwa 2000 Umdrehungen pro Minute. Wer auf eine rote Ampel zurollt, lässt das Auto im eingelegten Gang ausrollen: Moderne Motoren schalten dabei die Kraftstoffzufuhr ab (Schubabschaltung), während im Leerlauf weiter Kraftstoff verbraucht wird.",
+     "bullets": [
+      "Im Gang rollen statt auskuppeln",
+      "Gleichmäßig fahren, unnötiges Beschleunigen vermeiden"
+     ]
+    },
+    {
+     "heading": "Fahrzeug und Zusatzverbraucher",
+     "body": "Zu niedriger Reifendruck erhöht den Rollwiderstand und damit den Verbrauch; deshalb regelmäßig prüfen und bei Beladung erhöhen. Dachboxen und Fahrradträger auf dem Dach erhöhen den Luftwiderstand und sollten nach Gebrauch abgebaut werden. Unnötiger Ballast im Kofferraum, Klimaanlage und Heckscheibenheizung kosten ebenfalls Energie. Mit steigender Geschwindigkeit wächst der Luftwiderstand überproportional.",
+     "bullets": [
+      "Reifendruck: Angaben im Tankdeckel oder in der Betriebsanleitung",
+      "Dachbox nach dem Urlaub abbauen"
+     ]
+    }
+   ],
+   "key_points": [
+    "Früh hochschalten, niedertourig fahren (etwa 2000/min).",
+    "Rollen im Gang nutzt die Schubabschaltung – Leerlauf verbraucht Kraftstoff.",
+    "Zu niedriger Reifendruck und Dachaufbauten erhöhen den Verbrauch."
+   ],
+   "exam_tips": [
+    "In der Prüfung ist „Auskuppeln beim Zurollen auf die Ampel“ eine typische falsche Antwort.",
+    "Höheres Tempo bedeutet nicht proportional, sondern überproportional mehr Verbrauch."
+   ],
+   "tags": [
+    "Umwelt",
+    "Kraftstoffsparen",
+    "Fahrweise"
+   ],
+   "sources": [
+    "Umweltbundesamt: Spritsparendes Fahren",
+    "ADAC: Spritspartipps",
+    "§ 1 Abs. 2 StVO"
+   ]
+  },
+  {
+   "id": "de_umw_02",
+   "category": "Umweltschutz",
+   "module": "Umweltbewusst fahren",
+   "order": 0,
+   "title": "Lärm, Abgase und Umweltzonen",
+   "minutes": 8,
+   "summary": "Verbote zum Schutz vor Lärm und Abgasen, Regeln für Umweltzonen und warum Kurzstrecken die Umwelt besonders belasten.",
+   "sections": [
+    {
+     "heading": "Unnötiger Lärm und Abgase (§ 30 StVO)",
+     "body": "Bei der Benutzung von Fahrzeugen sind unnötiger Lärm und vermeidbare Abgasbelästigungen verboten. Insbesondere ist es verboten, Fahrzeugmotoren unnötig laufen zu lassen und Fahrzeugtüren übermäßig laut zu schließen. Innerhalb geschlossener Ortschaften ist unnützes Hin- und Herfahren verboten, wenn andere dadurch belästigt werden. Dazu gehört auch das Warmlaufenlassen des Motors im Stand, etwa beim Eiskratzen.",
+     "bullets": [
+      "Motor beim Eiskratzen aus",
+      "Kein „Cruisen“ in der Innenstadt"
+     ]
+    },
+    {
+     "heading": "Umweltzonen",
+     "body": "Umweltzonen sind mit Zeichen 270.1 gekennzeichnet und enden mit Zeichen 270.2. In ihnen dürfen nur Kraftfahrzeuge fahren, die eine Plakette tragen, die durch ein Zusatzzeichen freigegeben ist – in der Regel die grüne Plakette (Schadstoffgruppe 4 nach der 35. BImSchV). Die Plakette muss sichtbar an der Windschutzscheibe angebracht sein.",
+     "bullets": []
+    },
+    {
+     "heading": "Kurzstrecken und Kaltstart",
+     "body": "Ein kalter Motor verbraucht mehr Kraftstoff und stößt mehr Schadstoffe aus, weil der Katalysator erst bei Betriebstemperatur richtig arbeitet. Gerade Kurzstrecken unter wenigen Kilometern belasten daher Umwelt und Motor überdurchschnittlich. Wer kann, geht kurze Wege zu Fuß, fährt Rad oder bildet Fahrgemeinschaften.",
+     "bullets": []
+    }
+   ],
+   "key_points": [
+    "Unnötiges Laufenlassen des Motors ist nach § 30 StVO verboten – auch zum Warmlaufen.",
+    "Umweltzone: Zeichen 270.1, Einfahrt nur mit freigegebener Plakette.",
+    "Katalysator wirkt erst bei Betriebstemperatur."
+   ],
+   "exam_tips": [
+    "Achten Sie auf das Zusatzzeichen unter 270.1 – es nennt die erlaubten Plakettenfarben."
+   ],
+   "tags": [
+    "Lärm",
+    "Abgase",
+    "Umweltzone"
+   ],
+   "sources": [
+    "§ 30 Abs. 1 StVO",
+    "Anlage 2 StVO, Zeichen 270.1 und 270.2",
+    "35. BImSchV (Kennzeichnungsverordnung)",
+    "Umweltbundesamt: Umweltzonen"
+   ]
+  },
+  {
+   "id": "de_umw_03",
+   "category": "Umweltschutz",
+   "module": "Fahrzeug und Umwelt",
+   "order": 0,
+   "title": "Wartung, Betriebsstoffe und Entsorgung",
+   "minutes": 8,
+   "summary": "Umweltgerechter Umgang mit Altöl, Batterien, Reifen und Waschwasser sowie die Rolle von Wartung für Verbrauch und Emissionen.",
+   "sections": [
+    {
+     "heading": "Altöl und Betriebsstoffe",
+     "body": "Altöl ist ein gefährlicher Abfall: Ein Liter kann große Mengen Grundwasser verunreinigen. Wer Motoröl an Endverbraucher verkauft, muss gebrauchtes Öl bis zur Menge des gekauften Öls kostenlos zurücknehmen oder eine Annahmestelle in der Nähe nachweisen (§ 8 AltölV). Öl gehört niemals in den Gully, auf den Boden oder in den Hausmüll. Tropft Öl aus dem Fahrzeug, ist eine Werkstatt aufzusuchen.",
+     "bullets": [
+      "Altöl: Rückgabe beim Händler",
+      "Kühlmittel und Bremsflüssigkeit fachgerecht entsorgen"
+     ]
+    },
+    {
+     "heading": "Waschen, Batterien und Reifen",
+     "body": "Wer sein Auto auf der Straße oder im Hof wäscht, lässt Öl- und Reinigerreste ungeklärt in die Kanalisation oder das Erdreich laufen; viele Gemeinden verbieten das deshalb. Waschanlagen haben Ölabscheider. Altbatterien und Starterbatterien gehören nicht in den Hausmüll, sondern zurück in den Handel oder zu Sammelstellen. Alte Reifen nimmt der Reifenhändler oder der Wertstoffhof an.",
+     "bullets": []
+    },
+    {
+     "heading": "Wartung spart Energie",
+     "body": "Ein regelmäßig gewartetes Fahrzeug verbraucht weniger und stößt weniger Schadstoffe aus. Luftfilter, Zündung und Reifen in gutem Zustand senken den Verbrauch. Die Abgasuntersuchung ist Teil der Hauptuntersuchung.",
+     "bullets": []
+    }
+   ],
+   "key_points": [
+    "Altöl beim Händler zurückgeben – Rücknahmepflicht nach § 8 AltölV.",
+    "Auto in der Waschanlage mit Ölabscheider waschen.",
+    "Batterien und Reifen zurück zum Handel oder Wertstoffhof."
+   ],
+   "exam_tips": [
+    "Sätze wie „kleine Mengen Altöl in den Restmüll“ sind in der Prüfung immer falsch."
+   ],
+   "tags": [
+    "Umwelt",
+    "Altöl",
+    "Entsorgung",
+    "Wartung"
+   ],
+   "sources": [
+    "§ 8 Altölverordnung (AltölV)",
+    "Wasserhaushaltsgesetz § 5",
+    "Umweltbundesamt: Altöl",
+    "§ 29 StVZO"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "de_umw_01_q01",
+   "lesson_id": "de_umw_01",
+   "category": "Umweltschutz",
+   "text": "Bei welcher Fahrweise verbrauchen Sie am wenigsten Kraftstoff?",
+   "options": [
+    "In niedrigen Gängen mit hoher Drehzahl, damit der Motor kräftig zieht",
+    "Früh hochschalten und mit niedriger Drehzahl fahren",
+    "Häufig zwischen Gas und Bremse wechseln, um flexibel zu bleiben"
+   ],
+   "correct_index": 1,
+   "explanation": "Niedrige Drehzahlen im hohen Gang sind die sparsamste Art zu fahren.",
+   "rule": "Spritsparend ist, früh hochzuschalten (Faustwert etwa 2000 U/min) und vorausschauend gleichmäßig zu fahren (Umweltbundesamt, ADAC).",
+   "option_notes": [
+    "Falsch. Hohe Drehzahlen erhöhen Reibung und Verbrauch erheblich.",
+    "Richtig. Niedertouriges Fahren im hohen Gang spart Kraftstoff.",
+    "Falsch. Ständiges Beschleunigen und Bremsen vernichtet Energie."
+   ],
+   "tip": "Früh hoch, spät runter.",
+   "source": "Umweltbundesamt: Spritsparendes Fahren",
+   "difficulty": "easy",
+   "tags": [
+    "Kraftstoffsparen",
+    "Schalten"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_umw_01_q02",
+   "lesson_id": "de_umw_01",
+   "category": "Umweltschutz",
+   "text": "Sie rollen auf eine rote Ampel zu. Wie sparen Sie dabei am meisten Kraftstoff?",
+   "options": [
+    "Auskuppeln und im Leerlauf rollen lassen",
+    "Kurz vor der Ampel Gas geben und dann kräftig bremsen",
+    "Im eingelegten Gang ohne Gas ausrollen lassen",
+    "Den Motor ausschalten und den Wagen ohne Zündung rollen lassen"
+   ],
+   "correct_index": 2,
+   "explanation": "Rollen im Gang nutzt die Schubabschaltung; der Motor verbraucht dabei praktisch keinen Kraftstoff.",
+   "rule": "Moderne Motoren unterbrechen im Schubbetrieb die Kraftstoffzufuhr; im Leerlauf wird dagegen weiter Kraftstoff verbraucht (Umweltbundesamt, ADAC).",
+   "option_notes": [
+    "Falsch. Im Leerlauf braucht der Motor Kraftstoff, um nicht auszugehen.",
+    "Falsch. Beschleunigen vor dem Anhalten verschwendet Energie.",
+    "Richtig. Die Schubabschaltung unterbricht dann die Kraftstoffzufuhr.",
+    "Falsch. Ohne Zündung können Lenkhilfe und Bremskraftverstärker ausfallen – gefährlich."
+   ],
+   "tip": "Im Gang rollen = 0 Liter.",
+   "source": "ADAC: Spritspartipps; Umweltbundesamt",
+   "difficulty": "medium",
+   "tags": [
+    "Schubabschaltung"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_umw_01_q03",
+   "lesson_id": "de_umw_01",
+   "category": "Umweltschutz",
+   "text": "Welche Auswirkung hat ein zu niedriger Reifendruck auf den Verbrauch?",
+   "options": [
+    "Er sinkt, weil der Reifen mehr Haftung hat",
+    "Er bleibt gleich, nur der Reifen nutzt sich schneller ab",
+    "Er steigt"
+   ],
+   "correct_index": 2,
+   "explanation": "Zu wenig Luft im Reifen erhöht den Rollwiderstand und damit den Kraftstoffverbrauch.",
+   "rule": "Der Reifendruck ist regelmäßig nach Herstellerangaben zu prüfen; zu niedriger Druck erhöht Verbrauch und Verschleiß und verschlechtert das Fahrverhalten (ADAC, Umweltbundesamt).",
+   "option_notes": [
+    "Falsch. Mehr Aufstandsfläche bedeutet mehr Rollwiderstand, nicht weniger Verbrauch.",
+    "Falsch. Neben höherem Verschleiß steigt auch der Verbrauch.",
+    "Richtig. Der höhere Rollwiderstand kostet zusätzlichen Kraftstoff."
+   ],
+   "tip": "Platter Reifen = durstiges Auto.",
+   "source": "Umweltbundesamt: Spritsparendes Fahren; ADAC: Reifendruck",
+   "difficulty": "easy",
+   "tags": [
+    "Reifendruck",
+    "Verbrauch"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "de_umw_01_q04",
+   "lesson_id": "de_umw_01",
+   "category": "Umweltschutz",
+   "text": "Ihr Urlaub ist vorbei, die leere Dachbox ist noch montiert. Warum sollten Sie sie abbauen?",
+   "options": [
+    "Sie erhöht den Luftwiderstand und damit den Verbrauch",
+    "Weil leere Dachboxen verboten sind",
+    "Weil sie die zulässige Höchstgeschwindigkeit auf 100 km/h begrenzt"
+   ],
+   "correct_index": 0,
+   "explanation": "Dachaufbauten vergrößern die Stirnfläche und den Luftwiderstand – das kostet Kraftstoff.",
+   "rule": "Unnötige Aufbauten erhöhen Luftwiderstand und Verbrauch und sollten nach Gebrauch entfernt werden (Umweltbundesamt).",
+   "option_notes": [
+    "Richtig. Auch eine leere Dachbox verursacht zusätzlichen Luftwiderstand.",
+    "Falsch. Es gibt kein Verbot leerer Dachboxen; es geht um Verbrauch und Lärm.",
+    "Falsch. Eine solche gesetzliche Begrenzung gibt es nicht; Herstellerangaben zur Dachbox sind aber zu beachten."
+   ],
+   "tip": "Was nicht gebraucht wird, kommt runter.",
+   "source": "Umweltbundesamt: Spritsparendes Fahren",
+   "difficulty": "easy",
+   "tags": [
+    "Dachbox",
+    "Luftwiderstand"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "de_umw_01_q05",
+   "lesson_id": "de_umw_01",
+   "category": "Umweltschutz",
+   "text": "Wie verändert sich der Luftwiderstand, wenn Sie schneller fahren?",
+   "options": [
+    "Er bleibt etwa gleich",
+    "Er wächst überproportional",
+    "Er wächst im gleichen Verhältnis wie die Geschwindigkeit"
+   ],
+   "correct_index": 1,
+   "explanation": "Schon wenige km/h mehr erhöhen den Luftwiderstand und damit den Verbrauch spürbar.",
+   "rule": "Der Luftwiderstand steigt quadratisch mit der Geschwindigkeit; deshalb senkt eine mäßige Reisegeschwindigkeit den Verbrauch deutlich (Umweltbundesamt).",
+   "option_notes": [
+    "Falsch. Der Luftwiderstand hängt stark von der Geschwindigkeit ab.",
+    "Richtig. Der Luftwiderstand steigt mit dem Quadrat der Geschwindigkeit.",
+    "Falsch. Der Anstieg ist nicht linear, sondern deutlich stärker."
+   ],
+   "tip": "Doppelt so schnell = etwa vierfacher Luftwiderstand.",
+   "source": "Umweltbundesamt: Spritsparendes Fahren",
+   "difficulty": "medium",
+   "tags": [
+    "Geschwindigkeit",
+    "Verbrauch"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_umw_01_q06",
+   "lesson_id": "de_umw_01",
+   "category": "Umweltschutz",
+   "text": "Welche Maßnahme senkt den Kraftstoffverbrauch?",
+   "options": [
+    "Unnötiges Gepäck aus dem Kofferraum entfernen",
+    "Die Klimaanlage auf kleinster Temperatur dauerhaft laufen lassen",
+    "Die Heckscheibenheizung während der ganzen Fahrt eingeschaltet lassen",
+    "Den Motor vor der Fahrt im Stand warmlaufen lassen"
+   ],
+   "correct_index": 0,
+   "explanation": "Jedes zusätzliche Kilogramm muss beschleunigt werden; Ballast entfernen spart Kraftstoff.",
+   "rule": "Zusatzverbraucher und unnötiges Gewicht erhöhen den Verbrauch (Umweltbundesamt); unnötiges Laufenlassen des Motors ist verboten (§ 30 Abs. 1 StVO).",
+   "option_notes": [
+    "Richtig. Weniger Masse heißt weniger Energie zum Beschleunigen.",
+    "Falsch. Die Klimaanlage ist ein deutlicher Zusatzverbraucher.",
+    "Falsch. Elektrische Verbraucher belasten die Lichtmaschine und kosten Kraftstoff.",
+    "Falsch. Warmlaufen im Stand verbraucht Kraftstoff und ist zudem nach § 30 StVO verboten."
+   ],
+   "tip": "Kofferraum ist kein Lager.",
+   "source": "Umweltbundesamt: Spritsparendes Fahren; § 30 Abs. 1 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Zusatzverbraucher"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "de_umw_01_q07",
+   "lesson_id": "de_umw_01",
+   "category": "Umweltschutz",
+   "text": "Vor Ihnen schaltet eine Ampel in 300 m Entfernung auf Rot. Was ist aus Umweltsicht am sinnvollsten?",
+   "options": [
+    "Mit gleichem Tempo weiterfahren und erst kurz vor der Ampel bremsen",
+    "Auskuppeln und den Motor im Leerlauf laufen lassen",
+    "Frühzeitig vom Gas gehen und im Gang rollen lassen"
+   ],
+   "correct_index": 2,
+   "explanation": "Frühes Gaswegnehmen spart Kraftstoff und schont die Bremsen.",
+   "rule": "Vorausschauendes Fahren mit Nutzung der Schubabschaltung senkt den Verbrauch (Umweltbundesamt); unnötiges Bremsen ist auch nach § 4 Abs. 1 StVO zu vermeiden.",
+   "option_notes": [
+    "Falsch. Spätes Bremsen verwandelt Bewegungsenergie in Wärme und verschwendet sie.",
+    "Falsch. Leerlauf verbraucht Kraftstoff, während Rollen im Gang nichts verbraucht.",
+    "Richtig. So nutzen Sie die Schubabschaltung und erreichen die Ampel vielleicht schon bei Grün."
+   ],
+   "tip": "Rot in Sicht = Fuß vom Gas.",
+   "source": "Umweltbundesamt: Spritsparendes Fahren; § 4 Abs. 1 StVO",
+   "difficulty": "hard",
+   "tags": [
+    "Vorausschauend fahren"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_umw_02_q01",
+   "lesson_id": "de_umw_02",
+   "category": "Umweltschutz",
+   "text": "Es ist ein frostiger Morgen. Dürfen Sie den Motor laufen lassen, während Sie die Scheiben freikratzen?",
+   "options": [
+    "Nein, unnötiges Laufenlassen des Motors ist verboten",
+    "Ja, damit der Motor schneller warm wird",
+    "Ja, aber höchstens zehn Minuten lang"
+   ],
+   "correct_index": 0,
+   "explanation": "Den Motor im Stand laufen zu lassen, während man Eis kratzt, ist unnötig und verboten.",
+   "rule": "Es ist verboten, Fahrzeugmotoren unnötig laufen zu lassen (§ 30 Abs. 1 StVO).",
+   "option_notes": [
+    "Richtig. § 30 Abs. 1 StVO untersagt das.",
+    "Falsch. Warmlaufen im Stand verursacht unnötige Abgase und ist verboten.",
+    "Falsch. Eine erlaubte Zeitspanne gibt es nicht."
+   ],
+   "tip": "Erst kratzen, dann starten.",
+   "source": "§ 30 Abs. 1 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Motor",
+    "Warmlaufen"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_umw_02_q02",
+   "lesson_id": "de_umw_02",
+   "category": "Umweltschutz",
+   "text": "Welches Verhalten verstößt gegen das Verbot unnötigen Lärms?",
+   "options": [
+    "Mit eingeschaltetem Abblendlicht durch die Stadt fahren",
+    "Fahrzeugtüren übermäßig laut zuschlagen",
+    "Bei Gefahr ein kurzes Schallzeichen geben"
+   ],
+   "correct_index": 1,
+   "explanation": "Lautes Türenschlagen ist vermeidbarer Lärm und deshalb untersagt.",
+   "rule": "Bei der Benutzung von Fahrzeugen sind unnötiger Lärm und vermeidbare Abgasbelästigungen verboten; insbesondere ist es verboten, Fahrzeugtüren übermäßig laut zu schließen (§ 30 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Licht verursacht keinen Lärm und ist oft sogar vorgeschrieben.",
+    "Richtig. Das nennt § 30 Abs. 1 StVO als Beispiel für vermeidbaren Lärm.",
+    "Falsch. Ein Warnsignal bei Gefahr ist ausdrücklich erlaubt."
+   ],
+   "tip": "Leise schließen, Motor nicht unnötig laufen lassen.",
+   "source": "§ 30 Abs. 1 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Lärm"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "de_umw_02_q03",
+   "lesson_id": "de_umw_02",
+   "category": "Umweltschutz",
+   "text": "Eine Gruppe junger Fahrer fährt abends mehrmals laut durch dieselbe Innenstadtstraße. Was gilt?",
+   "options": [
+    "Das ist erlaubt, solange die Höchstgeschwindigkeit eingehalten wird",
+    "Verboten ist es nur nach 22 Uhr wegen der Nachtruhe",
+    "Das ist verboten, wenn andere belästigt werden"
+   ],
+   "correct_index": 2,
+   "explanation": "Wiederholtes, zweckloses Hin- und Herfahren innerorts, das andere belästigt, ist untersagt.",
+   "rule": "Innerhalb geschlossener Ortschaften ist das unnütze Hin- und Herfahren verboten, wenn Andere dadurch belästigt werden (§ 30 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Auch bei erlaubtem Tempo bleibt unnützes Hin- und Herfahren verboten.",
+    "Falsch. Das Verbot gilt zu jeder Tageszeit.",
+    "Richtig. § 30 Abs. 1 StVO verbietet das ausdrücklich."
+   ],
+   "tip": "Kreisen ohne Ziel = Verstoß.",
+   "source": "§ 30 Abs. 1 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Hin- und Herfahren"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_umw_02_q04",
+   "lesson_id": "de_umw_02",
+   "category": "Umweltschutz",
+   "text": "Was bedeutet das Zeichen 270.1 „Umweltzone“?",
+   "options": [
+    "Hier gilt Tempo 30 zum Schutz der Luft",
+    "Einfahrt nur für Elektrofahrzeuge",
+    "Motor an Ampeln abstellen",
+    "Einfahrt nur mit freigegebener Plakette"
+   ],
+   "correct_index": 3,
+   "explanation": "In Umweltzonen dürfen nur Fahrzeuge fahren, deren Plakette durch das Zusatzzeichen zugelassen ist.",
+   "rule": "Zeichen 270.1: Verbot des Verkehrs mit Kraftfahrzeugen innerhalb der Umweltzone; ausgenommen sind Fahrzeuge mit der durch Zusatzzeichen freigegebenen Plakette (Anlage 2 StVO).",
+   "option_notes": [
+    "Falsch. Das Zeichen enthält keine Geschwindigkeitsbegrenzung.",
+    "Falsch. Fahrzeuge mit freigegebener Plakette dürfen ebenfalls einfahren.",
+    "Falsch. Das Zeichen regelt die Zufahrt, nicht das Verhalten an Ampeln.",
+    "Richtig. Ohne passende Plakette ist die Einfahrt verboten."
+   ],
+   "tip": "Umweltzone = Plakette prüfen.",
+   "source": "Anlage 2 StVO, Zeichen 270.1",
+   "difficulty": "easy",
+   "tags": [
+    "Umweltzone"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_umw_02_q05",
+   "lesson_id": "de_umw_02",
+   "category": "Umweltschutz",
+   "text": "Welche Plakettenfarbe wird für die meisten Umweltzonen in Deutschland benötigt?",
+   "options": [
+    "Rot",
+    "Grün",
+    "Gelb",
+    "Blau"
+   ],
+   "correct_index": 1,
+   "explanation": "In den meisten Umweltzonen ist nur die grüne Plakette freigegeben.",
+   "rule": "Die Kennzeichnungsverordnung (35. BImSchV) ordnet die grüne Plakette der Schadstoffgruppe 4 zu; die Zonen geben meist nur diese frei (Umweltbundesamt).",
+   "option_notes": [
+    "Falsch. Die rote Plakette steht für Schadstoffgruppe 2 und ist kaum noch freigegeben.",
+    "Richtig. Die grüne Plakette entspricht der Schadstoffgruppe 4.",
+    "Falsch. Die gelbe Plakette (Schadstoffgruppe 3) genügt in den meisten Zonen nicht mehr.",
+    "Falsch. Eine blaue Plakette ist in Deutschland nicht eingeführt worden."
+   ],
+   "tip": "Grün = freie Fahrt in Umweltzonen.",
+   "source": "35. BImSchV; Umweltbundesamt: Umweltzonen",
+   "difficulty": "medium",
+   "tags": [
+    "Umweltzone",
+    "Plakette"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "de_umw_02_q06",
+   "lesson_id": "de_umw_02",
+   "category": "Umweltschutz",
+   "text": "Warum belasten Kurzstrecken die Umwelt besonders?",
+   "options": [
+    "Weil der Katalysator noch nicht auf Betriebstemperatur ist",
+    "Weil der Motor auf kurzen Strecken mit zu hoher Drehzahl läuft",
+    "Weil die Reifen auf kurzen Strecken zu kalt bleiben und mehr Abrieb erzeugen"
+   ],
+   "correct_index": 0,
+   "explanation": "Kalter Motor und kalter Katalysator führen zu höherem Verbrauch und mehr Schadstoffen.",
+   "rule": "Bei Kaltstart sind Verbrauch und Schadstoffausstoß erhöht, bis Motor und Katalysator ihre Betriebstemperatur erreichen (Umweltbundesamt).",
+   "option_notes": [
+    "Richtig. Erst warm reinigt er die Abgase wirksam.",
+    "Falsch. Die Drehzahl hängt vom Fahrstil ab, nicht von der Streckenlänge.",
+    "Falsch. Reifentemperatur ist nicht der Hauptgrund; entscheidend ist der kalte Motor."
+   ],
+   "tip": "Kurze Wege besser zu Fuß oder mit dem Rad.",
+   "source": "Umweltbundesamt: Kaltstart und Kurzstrecken",
+   "difficulty": "medium",
+   "tags": [
+    "Katalysator",
+    "Kurzstrecke"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_umw_02_q07",
+   "lesson_id": "de_umw_02",
+   "category": "Umweltschutz",
+   "text": "Sie warten vor einer geschlossenen Bahnschranke, ein langer Güterzug fährt vorbei. Was ist sinnvoll?",
+   "options": [
+    "Den Motor laufen lassen, damit die Batterie geladen wird",
+    "Den Motor abstellen",
+    "Gas geben, damit der Motor nicht abkühlt"
+   ],
+   "correct_index": 1,
+   "explanation": "Bei absehbar längeren Wartezeiten sollte der Motor ausgeschaltet werden.",
+   "rule": "Es ist verboten, Fahrzeugmotoren unnötig laufen zu lassen (§ 30 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Im Leerlauf lädt die Batterie kaum und es werden Abgase erzeugt.",
+    "Richtig. Bei längeren Wartezeiten spart das Kraftstoff und vermeidet Abgase.",
+    "Falsch. Gasgeben im Stand verursacht unnötigen Lärm und Abgase."
+   ],
+   "tip": "Schranke zu = Motor aus.",
+   "source": "§ 30 Abs. 1 StVO",
+   "difficulty": "hard",
+   "tags": [
+    "Motor abstellen"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_umw_03_q01",
+   "lesson_id": "de_umw_03",
+   "category": "Umweltschutz",
+   "text": "Sie haben selbst Motoröl nachgefüllt und ein Rest Altöl ist übrig. Wohin gehört es?",
+   "options": [
+    "In den Restmüll, gut verschlossen in der Originalflasche",
+    "In den Gully, weil es dort von der Kläranlage gereinigt wird",
+    "Zur Annahmestelle des Händlers oder zum Schadstoffsammelpunkt"
+   ],
+   "correct_index": 2,
+   "explanation": "Altöl muss bei einer Annahmestelle abgegeben werden – Händler sind zur Rücknahme verpflichtet.",
+   "rule": "Wer Motoren- oder Getriebeöle an Endverbraucher abgibt, muss eine Annahmestelle für gebrauchte Öle einrichten oder nachweisen (§ 8 AltölV).",
+   "option_notes": [
+    "Falsch. Altöl ist gefährlicher Abfall und darf nicht in den Hausmüll.",
+    "Falsch. Öl schädigt Kläranlagen und Gewässer massiv.",
+    "Richtig. Verkaufsstellen müssen gebrauchtes Öl zurücknehmen."
+   ],
+   "tip": "Altöl zurück, wo es gekauft wurde.",
+   "source": "§ 8 AltölV",
+   "difficulty": "easy",
+   "tags": [
+    "Altöl",
+    "Entsorgung"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_umw_03_q02",
+   "lesson_id": "de_umw_03",
+   "category": "Umweltschutz",
+   "text": "Unter Ihrem geparkten Auto bildet sich ein kleiner Ölfleck. Was tun Sie?",
+   "options": [
+    "Das Fahrzeug in einer Werkstatt abdichten lassen",
+    "Nichts, kleine Ölverluste sind bei älteren Autos normal",
+    "Den Fleck mit Wasser in den Gully spülen"
+   ],
+   "correct_index": 0,
+   "explanation": "Ölverluste sind zu beseitigen; der Fleck selbst wird mit Bindemittel aufgenommen und entsorgt.",
+   "rule": "Jeder ist verpflichtet, eine nachteilige Veränderung der Gewässereigenschaften zu vermeiden (§ 5 WHG); undichte Fahrzeuge sind instand zu setzen.",
+   "option_notes": [
+    "Richtig. Undichtigkeiten müssen repariert werden, um Gewässerverschmutzung zu verhindern.",
+    "Falsch. Jeder Ölverlust gefährdet Boden und Wasser und muss behoben werden.",
+    "Falsch. Damit gelangt das Öl direkt in die Kanalisation."
+   ],
+   "tip": "Öl tropft = ab in die Werkstatt.",
+   "source": "§ 5 Wasserhaushaltsgesetz (WHG)",
+   "difficulty": "medium",
+   "tags": [
+    "Ölverlust"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_umw_03_q03",
+   "lesson_id": "de_umw_03",
+   "category": "Umweltschutz",
+   "text": "Warum sollten Sie Ihr Auto in einer Waschanlage statt auf der Straße waschen?",
+   "options": [
+    "Weil das Waschen auf der Straße die Lackgarantie erlöschen lässt",
+    "Weil Ölreste dort abgeschieden werden",
+    "Weil Waschanlagen weniger kosten als Wasser aus der Leitung"
+   ],
+   "correct_index": 1,
+   "explanation": "Waschanlagen behandeln das Abwasser; auf der Straße fließen Öl und Reiniger ungeklärt ab.",
+   "rule": "Gewässer sind vor Verunreinigung zu schützen (§ 5 WHG); viele Gemeinden verbieten die Autowäsche auf öffentlichen Flächen und Privatgrundstücken ohne Abscheider.",
+   "option_notes": [
+    "Falsch. Mit der Lackgarantie hat das nichts zu tun.",
+    "Richtig. So gelangen die Rückstände nicht ins Grundwasser.",
+    "Falsch. Der Grund ist der Umweltschutz, nicht der Preis."
+   ],
+   "tip": "Waschen nur mit Abscheider.",
+   "source": "§ 5 WHG; kommunale Abwassersatzungen",
+   "difficulty": "easy",
+   "tags": [
+    "Autowäsche"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "de_umw_03_q04",
+   "lesson_id": "de_umw_03",
+   "category": "Umweltschutz",
+   "text": "Was machen Sie mit einer alten Starterbatterie?",
+   "options": [
+    "In der gelben Tonne entsorgen",
+    "Im Restmüll entsorgen, wenn sie vollständig entladen ist",
+    "Beim Handel oder an einer Sammelstelle zurückgeben"
+   ],
+   "correct_index": 2,
+   "explanation": "Starterbatterien enthalten Blei und Säure und müssen zurückgegeben werden.",
+   "rule": "Altbatterien dürfen nicht über den Hausmüll entsorgt werden; Vertreiber von Fahrzeugbatterien nehmen Altbatterien zurück (Batterierecht, Umweltbundesamt).",
+   "option_notes": [
+    "Falsch. Die gelbe Tonne ist für Verpackungen, nicht für Batterien.",
+    "Falsch. Auch leere Batterien enthalten Blei und Säure und gehören nicht in den Hausmüll.",
+    "Richtig. Starterbatterien werden über Handel und Sammelstellen zurückgenommen und verwertet."
+   ],
+   "tip": "Batterie zurück in den Laden.",
+   "source": "Umweltbundesamt: Altbatterien; Batterierecht-Durchführungsgesetz",
+   "difficulty": "medium",
+   "tags": [
+    "Batterie",
+    "Entsorgung"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "de_umw_03_q05",
+   "lesson_id": "de_umw_03",
+   "category": "Umweltschutz",
+   "text": "Wie wirkt sich ein verstopfter Luftfilter typischerweise aus?",
+   "options": [
+    "Verbrauch und Emissionen können steigen",
+    "Der Motor läuft sparsamer, weil weniger Luft angesaugt wird",
+    "Es gibt keine Auswirkung, solange die Kontrollleuchte nicht leuchtet"
+   ],
+   "correct_index": 0,
+   "explanation": "Regelmäßige Wartung nach Herstellerangaben hält Verbrauch und Schadstoffe niedrig.",
+   "rule": "Fahrzeuge müssen so beschaffen sein, dass ihr verkehrsüblicher Betrieb niemanden schädigt oder mehr als unvermeidbar belästigt (§ 30 Abs. 1 StVZO); Wartung erhält diesen Zustand.",
+   "option_notes": [
+    "Richtig. Gute Wartung hält den Motor effizient.",
+    "Falsch. Eine gestörte Luftzufuhr verschlechtert die Verbrennung.",
+    "Falsch. Nicht jeder Wartungsmangel löst eine Warnleuchte aus."
+   ],
+   "tip": "Wartungsplan einhalten spart Sprit.",
+   "source": "§ 30 Abs. 1 StVZO; Umweltbundesamt",
+   "difficulty": "medium",
+   "tags": [
+    "Wartung",
+    "Verbrauch"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_umw_03_q06",
+   "lesson_id": "de_umw_03",
+   "category": "Umweltschutz",
+   "text": "Wie entsorgen Sie alte Pkw-Reifen umweltgerecht?",
+   "options": [
+    "Im Sperrmüll mitgeben",
+    "In der Natur ablagern, weil Gummi langsam zerfällt",
+    "Beim Reifenhändler oder am Wertstoffhof abgeben",
+    "Zerkleinert in den Restmüll geben"
+   ],
+   "correct_index": 2,
+   "explanation": "Altreifen werden über Händler und Wertstoffhöfe der Verwertung zugeführt.",
+   "rule": "Abfälle dürfen zur Beseitigung nur in dafür zugelassenen Anlagen behandelt, gelagert oder abgelagert werden (§ 28 Kreislaufwirtschaftsgesetz).",
+   "option_notes": [
+    "Falsch. Altreifen sind in der Regel vom Sperrmüll ausgeschlossen.",
+    "Falsch. Wildes Ablagern ist verboten und belastet die Umwelt über Jahrzehnte.",
+    "Richtig. Dort werden sie gesammelt und verwertet.",
+    "Falsch. Auch zerkleinert gehören Reifen nicht in den Restmüll."
+   ],
+   "tip": "Reifen zurück zum Reifenhändler.",
+   "source": "§ 28 Kreislaufwirtschaftsgesetz (KrWG)",
+   "difficulty": "hard",
+   "tags": [
+    "Altreifen"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_umw_03_q07",
+   "lesson_id": "de_umw_03",
+   "category": "Umweltschutz",
+   "text": "Wie wird bei einem Pkw geprüft, ob die Abgasanlage die Vorschriften erfüllt?",
+   "options": [
+    "Durch eine eigene jährliche Abgasprüfung unabhängig von der HU",
+    "Im Rahmen der Hauptuntersuchung",
+    "Nur bei der Erstzulassung, danach nicht mehr"
+   ],
+   "correct_index": 1,
+   "explanation": "Die Abgasuntersuchung ist seit 2010 Teil der Hauptuntersuchung und wird mit ihr durchgeführt.",
+   "rule": "Die Untersuchung der Abgase ist Bestandteil der Hauptuntersuchung nach § 29 StVZO und Anlage VIII StVZO.",
+   "option_notes": [
+    "Falsch. Eine separate jährliche Prüfung für Pkw ist nicht vorgeschrieben.",
+    "Richtig. Die Untersuchung der Abgase ist Bestandteil der Hauptuntersuchung.",
+    "Falsch. Die Abgase werden bei jeder Hauptuntersuchung erneut geprüft."
+   ],
+   "tip": "AU steckt in der HU.",
+   "source": "§ 29 StVZO; Anlage VIII StVZO",
+   "difficulty": "medium",
+   "tags": [
+    "Abgasuntersuchung"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_umw_03_q08",
+   "lesson_id": "de_umw_03",
+   "category": "Umweltschutz",
+   "text": "Bei einer Reparatur wurde alte Bremsflüssigkeit abgelassen. Was ist richtig?",
+   "options": [
+    "Sie kann mit viel Wasser verdünnt in den Ausguss gegeben werden",
+    "Sie kann im Garten versickern, weil sie biologisch abbaubar ist",
+    "Sie wird als gefährlicher Abfall bei einer Sammelstelle abgegeben"
+   ],
+   "correct_index": 2,
+   "explanation": "Bremsflüssigkeit, Kühlmittel und Öl sind Schadstoffe, die fachgerecht entsorgt werden müssen.",
+   "rule": "Gefährliche Abfälle sind getrennt zu halten und ordnungsgemäß zu entsorgen; Gewässer dürfen nicht verunreinigt werden (§ 5 WHG, Kreislaufwirtschaftsgesetz).",
+   "option_notes": [
+    "Falsch. Verdünnen macht gefährliche Stoffe nicht unschädlich.",
+    "Falsch. Bremsflüssigkeit ist gesundheits- und gewässerschädlich.",
+    "Richtig. Betriebsflüssigkeiten gehören zur Schadstoffsammlung."
+   ],
+   "tip": "Betriebsflüssigkeiten = Schadstoffmobil oder Werkstatt.",
+   "source": "§ 5 WHG; Kreislaufwirtschaftsgesetz",
+   "difficulty": "hard",
+   "tags": [
+    "Kühlmittel",
+    "Bremsflüssigkeit"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  }
+ ]
+}

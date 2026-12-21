@@ -1,1570 +1,1544 @@
 [
-  {
-    "id": "de_001",
-    "category": "Gefahrenlehre",
-    "module": "Mensch",
-    "order": 1,
-    "title": "Wahrnehmung und Reaktion",
-    "minutes": 11,
-    "summary": "Sicheres Fahren beginnt mit rechtzeitigem Erkennen, Entscheiden und Reagieren.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Sicheres Fahren beginnt mit rechtzeitigem Erkennen, Entscheiden und Reagieren.",
-        "bullets": [
-          "Ablenkung verlängert die Zeit bis zur Reaktion.",
-          "Müdigkeit kann Wahrnehmung und Entscheidung verschlechtern."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Ablenkung verlängert die Zeit bis zur Reaktion.",
-        "bullets": [
-          "Müdigkeit kann Wahrnehmung und Entscheidung verschlechtern.",
-          "Vorausschauendes Fahren schafft Zeitreserven."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Gefahr früh erkennen statt spät hart reagieren.",
-        "bullets": [
-          "Gefahr früh erkennen statt spät hart reagieren.",
-          "Bei Unsicherheit Sicherheitsreserve vergrößern."
-        ]
-      }
-    ],
-    "key_points": [
-      "Ablenkung verlängert die Zeit bis zur Reaktion.",
-      "Müdigkeit kann Wahrnehmung und Entscheidung verschlechtern.",
-      "Vorausschauendes Fahren schafft Zeitreserven."
-    ],
-    "exam_tips": [
-      "Gefahr früh erkennen statt spät hart reagieren.",
-      "Bei Unsicherheit Sicherheitsreserve vergrößern."
-    ],
-    "tags": [
-      "gefahrenlehre",
-      "mensch",
-      "wahrnehmung und reaktion"
+ {
+  "id": "de_gef_01",
+  "category": "Gefahrenlehre",
+  "module": "Mensch und Wahrnehmung",
+  "order": 1,
+  "title": "Wahrnehmung, Reaktion und Ablenkung",
+  "minutes": 9,
+  "summary": "Wie lange es dauert, eine Gefahr zu erkennen und zu reagieren, und warum Handy und Bildschirme während der Fahrt verboten sind.",
+  "sections": [
+   {
+    "heading": "Von der Wahrnehmung zur Bremsung",
+    "body": "Zwischen dem Auftauchen einer Gefahr und dem Beginn der Bremsung vergeht die Reaktionszeit. In der Fahrschule rechnet man mit etwa einer Sekunde. In dieser Zeit fährt das Auto ungebremst weiter: bei 50 km/h rund 14 Meter, bei 100 km/h rund 28 Meter. Wer abgelenkt, müde oder alkoholisiert ist, reagiert deutlich später und verlängert so den Anhalteweg.",
+    "bullets": [
+     "Reaktionszeit ≈ 1 s (Faustwert der Fahrschulausbildung)",
+     "In 1 s legt man v ÷ 3,6 Meter zurück"
     ]
-  },
-  {
-    "id": "de_002",
-    "category": "Gefahrenlehre",
-    "module": "Mensch",
-    "order": 2,
-    "title": "Müdigkeit, Stress und Emotionen",
-    "minutes": 12,
-    "summary": "Müdigkeit, Stress und starke Emotionen können die Fahraufgabe deutlich beeinträchtigen.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Müdigkeit, Stress und starke Emotionen können die Fahraufgabe deutlich beeinträchtigen.",
-        "bullets": [
-          "Bei Schläfrigkeit ist eine Pause notwendig.",
-          "Aggressives Fahren erhöht das Konfliktrisiko."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Bei Schläfrigkeit ist eine Pause notwendig.",
-        "bullets": [
-          "Aggressives Fahren erhöht das Konfliktrisiko.",
-          "Zeitdruck ist kein Grund für riskantes Verhalten."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Sicherheit geht vor Zeitgewinn.",
-        "bullets": [
-          "Sicherheit geht vor Zeitgewinn.",
-          "Müdigkeit lässt sich nicht zuverlässig mit Tricks überdecken."
-        ]
-      }
-    ],
-    "key_points": [
-      "Bei Schläfrigkeit ist eine Pause notwendig.",
-      "Aggressives Fahren erhöht das Konfliktrisiko.",
-      "Zeitdruck ist kein Grund für riskantes Verhalten."
-    ],
-    "exam_tips": [
-      "Sicherheit geht vor Zeitgewinn.",
-      "Müdigkeit lässt sich nicht zuverlässig mit Tricks überdecken."
-    ],
-    "tags": [
-      "gefahrenlehre",
-      "mensch",
-      "müdigkeit, stress und emotionen"
+   },
+   {
+    "heading": "Blicktechnik und Vorausschau",
+    "body": "Wer weit vorausschaut, erkennt Gefahren früher und gewinnt Zeit. Der Blick sollte regelmäßig zwischen Nahbereich, Fernbereich und Spiegeln wechseln. Bremsbereitschaft bedeutet: Fuß vom Gas nehmen und über dem Bremspedal halten, sobald eine Situation unklar wird, etwa bei spielenden Kindern am Rand oder einem Ball, der auf die Straße rollt.",
+    "bullets": [
+     "Blick nicht starr auf einen Punkt richten",
+     "Bei Unklarheit: Gas weg, bremsbereit"
     ]
-  },
-  {
-    "id": "de_003",
-    "category": "Gefahrenlehre",
-    "module": "Umwelt",
-    "order": 3,
-    "title": "Wetter, Sicht und Fahrbahn",
-    "minutes": 13,
-    "summary": "Regen, Schnee, Nebel und Dunkelheit verändern Sicht, Haftung und Bremsweg.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Regen, Schnee, Nebel und Dunkelheit verändern Sicht, Haftung und Bremsweg.",
-        "bullets": [
-          "Geschwindigkeit an Sicht und Fahrbahn anpassen.",
-          "Bei schlechter Haftung mehr Abstand halten."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Geschwindigkeit an Sicht und Fahrbahn anpassen.",
-        "bullets": [
-          "Bei schlechter Haftung mehr Abstand halten.",
-          "Mit plötzlich veränderten Bedingungen rechnen."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Schlechtere Bedingungen = größere Reserve.",
-        "bullets": [
-          "Schlechtere Bedingungen = größere Reserve.",
-          "Nicht nur die erlaubte Höchstgeschwindigkeit betrachten."
-        ]
-      }
-    ],
-    "key_points": [
-      "Geschwindigkeit an Sicht und Fahrbahn anpassen.",
-      "Bei schlechter Haftung mehr Abstand halten.",
-      "Mit plötzlich veränderten Bedingungen rechnen."
-    ],
-    "exam_tips": [
-      "Schlechtere Bedingungen = größere Reserve.",
-      "Nicht nur die erlaubte Höchstgeschwindigkeit betrachten."
-    ],
-    "tags": [
-      "gefahrenlehre",
-      "umwelt",
-      "wetter, sicht und fahrbahn"
+   },
+   {
+    "heading": "Handy und Bildschirme (§ 23 Abs. 1a StVO)",
+    "body": "Ein elektronisches Gerät, das der Kommunikation, Information oder Organisation dient, darf während der Fahrt nicht in der Hand gehalten werden. Erlaubt ist die Bedienung nur per Sprachsteuerung oder mit einem kurzen Blick bei gleichzeitig angepasster Blickzuwendung. Das Verbot gilt nicht, wenn das Fahrzeug steht und der Motor vollständig ausgeschaltet ist; das Abschalten durch die Start-Stopp-Automatik zählt nicht. Ein einfacher Verstoß kostet 100 Euro und einen Punkt.",
+    "bullets": [
+     "Ampelhalt mit Start-Stopp = Fahrt im Sinne der Vorschrift",
+     "Halterung + Sprachsteuerung erlaubt"
     ]
-  },
-  {
-    "id": "de_004",
-    "category": "Gefahrenlehre",
-    "module": "Verkehr",
-    "order": 4,
-    "title": "Gefahrenstellen früh erkennen",
-    "minutes": 14,
-    "summary": "Kreuzungen, Baustellen, Haltestellen und unübersichtliche Bereiche verlangen erhöhte Aufmerksamkeit.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Kreuzungen, Baustellen, Haltestellen und unübersichtliche Bereiche verlangen erhöhte Aufmerksamkeit.",
-        "bullets": [
-          "Blickführung weit nach vorn hilft Gefahren früh zu erkennen.",
-          "Bei verdeckter Sicht mit unerwarteten Verkehrsteilnehmern rechnen."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Blickführung weit nach vorn hilft Gefahren früh zu erkennen.",
-        "bullets": [
-          "Bei verdeckter Sicht mit unerwarteten Verkehrsteilnehmern rechnen.",
-          "Geschwindigkeit vor der Gefahrenstelle reduzieren."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Früh reagieren statt in letzter Sekunde.",
-        "bullets": [
-          "Früh reagieren statt in letzter Sekunde.",
-          "Sichtbehinderung bedeutet Unsicherheit."
-        ]
-      }
-    ],
-    "key_points": [
-      "Blickführung weit nach vorn hilft Gefahren früh zu erkennen.",
-      "Bei verdeckter Sicht mit unerwarteten Verkehrsteilnehmern rechnen.",
-      "Geschwindigkeit vor der Gefahrenstelle reduzieren."
-    ],
-    "exam_tips": [
-      "Früh reagieren statt in letzter Sekunde.",
-      "Sichtbehinderung bedeutet Unsicherheit."
-    ],
-    "tags": [
-      "gefahrenlehre",
-      "verkehr",
-      "gefahrenstellen früh erkennen"
+   }
+  ],
+  "key_points": [
+   "Reaktionszeit etwa 1 Sekunde – bei 50 km/h rund 14 m Weg ohne Bremswirkung.",
+   "Handy in der Hand nur bei stehendem Fahrzeug und vollständig ausgeschaltetem Motor.",
+   "Handyverstoß (Pkw, einfach): 100 Euro, 1 Punkt."
+  ],
+  "exam_tips": [
+   "Fragen zur Start-Stopp-Automatik sind eine typische Falle: Motor „aus“ durch Automatik zählt nicht.",
+   "Bei Rechenfragen zur Reaktion: km/h geteilt durch 3,6 ergibt Meter pro Sekunde."
+  ],
+  "tags": [
+   "Wahrnehmung",
+   "Reaktion",
+   "Ablenkung",
+   "Handy"
+  ],
+  "sources": [
+   "§ 23 Abs. 1a StVO",
+   "§ 1 StVO",
+   "ADAC: Handy am Steuer – Regeln und Bußgelder (2026)"
+  ]
+ },
+ {
+  "id": "de_gef_02",
+  "category": "Gefahrenlehre",
+  "module": "Mensch und Wahrnehmung",
+  "order": 2,
+  "title": "Alkohol, Drogen und Müdigkeit",
+  "minutes": 10,
+  "summary": "Promillegrenzen, das absolute Alkoholverbot für Fahranfänger und die Gefahren von Cannabis, Medikamenten und Übermüdung.",
+  "sections": [
+   {
+    "heading": "Promillegrenzen",
+    "body": "Ab 0,5 Promille Blutalkohol oder 0,25 mg/l Atemalkohol liegt eine Ordnungswidrigkeit vor (§ 24a StVG). Beim ersten Verstoß drohen 500 Euro, zwei Punkte und ein Monat Fahrverbot. Schon ab 0,3 Promille macht man sich strafbar, wenn Ausfallerscheinungen auftreten oder ein Unfall passiert (relative Fahruntüchtigkeit). Ab 1,1 Promille gilt man nach der Rechtsprechung als absolut fahruntüchtig – das ist immer eine Straftat nach § 316 StGB.",
+    "bullets": [
+     "0,3 ‰ + Ausfallerscheinung = Straftat",
+     "0,5 ‰ = Ordnungswidrigkeit",
+     "1,1 ‰ = absolute Fahruntüchtigkeit"
     ]
-  },
-  {
-    "id": "de_005",
-    "category": "Verhalten im Straßenverkehr",
-    "module": "Grundregeln",
-    "order": 1,
-    "title": "Rücksicht und gegenseitige Verantwortung",
-    "minutes": 10,
-    "summary": "Teilnahme am Straßenverkehr verlangt ständige Vorsicht und gegenseitige Rücksicht.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Teilnahme am Straßenverkehr verlangt ständige Vorsicht und gegenseitige Rücksicht.",
-        "bullets": [
-          "Eigene Rechte dürfen nicht rücksichtslos durchgesetzt werden.",
-          "Fehler anderer müssen soweit möglich einkalkuliert werden."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Eigene Rechte dürfen nicht rücksichtslos durchgesetzt werden.",
-        "bullets": [
-          "Fehler anderer müssen soweit möglich einkalkuliert werden.",
-          "Vorhersehbares Verhalten erleichtert Kooperation."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Recht haben ersetzt keine Vorsicht.",
-        "bullets": [
-          "Recht haben ersetzt keine Vorsicht.",
-          "Defensives Verhalten ist häufig die sichere Antwort."
-        ]
-      }
-    ],
-    "key_points": [
-      "Eigene Rechte dürfen nicht rücksichtslos durchgesetzt werden.",
-      "Fehler anderer müssen soweit möglich einkalkuliert werden.",
-      "Vorhersehbares Verhalten erleichtert Kooperation."
-    ],
-    "exam_tips": [
-      "Recht haben ersetzt keine Vorsicht.",
-      "Defensives Verhalten ist häufig die sichere Antwort."
-    ],
-    "tags": [
-      "verhalten im straßenverkehr",
-      "grundregeln",
-      "rücksicht und gegenseitige verantwortung"
+   },
+   {
+    "heading": "Alkoholverbot für Fahranfänger",
+    "body": "Wer sich in der Probezeit befindet oder das 21. Lebensjahr noch nicht vollendet hat, darf als Fahrer weder Alkohol zu sich nehmen noch die Fahrt unter Alkoholwirkung antreten (§ 24c StVG). Dasselbe gilt für Cannabis (THC). Ein Verstoß in der Probezeit ist ein schwerwiegender Verstoß: Es folgen ein Aufbauseminar und eine Verlängerung der Probezeit auf insgesamt vier Jahre.",
+    "bullets": [
+     "Probezeit oder unter 21: 0,0 Promille",
+     "Gilt auch für THC"
     ]
-  },
-  {
-    "id": "de_006",
-    "category": "Verhalten im Straßenverkehr",
-    "module": "Fahrstreifen",
-    "order": 2,
-    "title": "Fahrstreifenwechsel und Einordnen",
-    "minutes": 11,
-    "summary": "Vor einem Fahrstreifenwechsel sind Umfeld, Spiegel und toter Winkel zu prüfen.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Vor einem Fahrstreifenwechsel sind Umfeld, Spiegel und toter Winkel zu prüfen.",
-        "bullets": [
-          "Fahrtrichtungsanzeiger rechtzeitig benutzen.",
-          "Andere nicht zu abruptem Bremsen zwingen."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Fahrtrichtungsanzeiger rechtzeitig benutzen.",
-        "bullets": [
-          "Andere nicht zu abruptem Bremsen zwingen.",
-          "Nach dem Wechsel ausreichenden Abstand herstellen."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Spiegel plus Schulterblick.",
-        "bullets": [
-          "Spiegel plus Schulterblick.",
-          "Späte hektische Spurwechsel vermeiden."
-        ]
-      }
-    ],
-    "key_points": [
-      "Fahrtrichtungsanzeiger rechtzeitig benutzen.",
-      "Andere nicht zu abruptem Bremsen zwingen.",
-      "Nach dem Wechsel ausreichenden Abstand herstellen."
-    ],
-    "exam_tips": [
-      "Spiegel plus Schulterblick.",
-      "Späte hektische Spurwechsel vermeiden."
-    ],
-    "tags": [
-      "verhalten im straßenverkehr",
-      "fahrstreifen",
-      "fahrstreifenwechsel und einordnen"
+   },
+   {
+    "heading": "Cannabis, Medikamente und Müdigkeit",
+    "body": "Für THC gilt im Straßenverkehr ein Grenzwert von 3,5 ng/ml im Blutserum (§ 24a Abs. 1a StVG); Mischkonsum mit Alkohol ist gesondert verboten. Viele Medikamente beeinträchtigen ebenfalls die Fahrtüchtigkeit – Beipackzettel lesen. Müdigkeit wirkt ähnlich wie Alkohol: Sekundenschlaf kann jederzeit eintreten. Das einzige wirksame Mittel ist eine Pause mit Schlaf; offene Fenster oder laute Musik helfen nicht zuverlässig.",
+    "bullets": [
+     "Alkoholabbau nur etwa 0,1 bis 0,2 Promille pro Stunde",
+     "Kaffee beschleunigt den Abbau nicht"
     ]
-  },
-  {
-    "id": "de_007",
-    "category": "Verhalten im Straßenverkehr",
-    "module": "Überholen",
-    "order": 3,
-    "title": "Überholen und Vorbeifahren",
-    "minutes": 12,
-    "summary": "Überholen ist nur vertretbar, wenn Strecke, Sicht und Geschwindigkeitsunterschied ausreichen.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Überholen ist nur vertretbar, wenn Strecke, Sicht und Geschwindigkeitsunterschied ausreichen.",
-        "bullets": [
-          "Gegenverkehr und Verbote beachten.",
-          "Sicherheitsabstand beim Ausscheren und Einscheren halten."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Gegenverkehr und Verbote beachten.",
-        "bullets": [
-          "Sicherheitsabstand beim Ausscheren und Einscheren halten.",
-          "Bei Zweifel nicht überholen."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Unklare Sicht = kein Überholversuch.",
-        "bullets": [
-          "Unklare Sicht = kein Überholversuch.",
-          "Nach dem Überholen nicht zu früh einscheren."
-        ]
-      }
-    ],
-    "key_points": [
-      "Gegenverkehr und Verbote beachten.",
-      "Sicherheitsabstand beim Ausscheren und Einscheren halten.",
-      "Bei Zweifel nicht überholen."
-    ],
-    "exam_tips": [
-      "Unklare Sicht = kein Überholversuch.",
-      "Nach dem Überholen nicht zu früh einscheren."
-    ],
-    "tags": [
-      "verhalten im straßenverkehr",
-      "überholen",
-      "überholen und vorbeifahren"
+   }
+  ],
+  "key_points": [
+   "0,5 ‰ / 0,25 mg/l Atemalkohol: Ordnungswidrigkeit (§ 24a StVG).",
+   "Fahranfänger in der Probezeit und unter 21: absolutes Alkoholverbot (§ 24c StVG).",
+   "THC-Grenzwert: 3,5 ng/ml Blutserum."
+  ],
+  "exam_tips": [
+   "Die Prüfung fragt gern, ob man mit 0,4 ‰ sicher straffrei ist – nein, bei Ausfallerscheinungen droht schon ab 0,3 ‰ eine Strafe.",
+   "Ab 21 Jahren endet das Alkoholverbot nur, wenn auch die Probezeit vorbei ist."
+  ],
+  "tags": [
+   "Alkohol",
+   "Drogen",
+   "Müdigkeit",
+   "Fahranfänger"
+  ],
+  "sources": [
+   "§ 24a StVG",
+   "§ 24c StVG",
+   "§ 316 StGB",
+   "ADAC: Promillegrenze und Alkohol am Steuer"
+  ]
+ },
+ {
+  "id": "de_gef_03",
+  "category": "Gefahrenlehre",
+  "module": "Verkehrsteilnehmer",
+  "order": 3,
+  "title": "Kinder, ältere Menschen und Radfahrer",
+  "minutes": 9,
+  "summary": "Besondere Rücksicht gegenüber schwächeren Verkehrsteilnehmern, Verhalten an Bussen und Mindestabstände beim Überholen von Radfahrern.",
+  "sections": [
+   {
+    "heading": "Kinder, Hilfsbedürftige und ältere Menschen",
+    "body": "Gegenüber Kindern, hilfsbedürftigen und älteren Menschen müssen Fahrzeugführer sich so verhalten, dass eine Gefährdung ausgeschlossen ist – insbesondere durch Verminderung der Geschwindigkeit und Bremsbereitschaft (§ 3 Abs. 2a StVO). Kinder können Geschwindigkeiten und Entfernungen schlecht einschätzen, sind klein und werden hinter parkenden Autos leicht übersehen. Ältere Menschen brauchen oft länger zum Überqueren der Fahrbahn.",
+    "bullets": [
+     "Kinder bis zum vollendeten 8. Lebensjahr müssen mit dem Rad den Gehweg benutzen",
+     "Kinder bis zum vollendeten 10. Lebensjahr dürfen den Gehweg benutzen"
     ]
-  },
-  {
-    "id": "de_008",
-    "category": "Verhalten im Straßenverkehr",
-    "module": "Halten und Parken",
-    "order": 4,
-    "title": "Halten, Parken und Aussteigen",
-    "minutes": 13,
-    "summary": "Ein abgestelltes Fahrzeug darf andere nicht gefährden oder wichtige Sicht- und Verkehrsbereiche blockieren.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Ein abgestelltes Fahrzeug darf andere nicht gefährden oder wichtige Sicht- und Verkehrsbereiche blockieren.",
-        "bullets": [
-          "Beschilderung und Markierungen beachten.",
-          "Vor dem Türöffnen auf Radverkehr achten."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Beschilderung und Markierungen beachten.",
-        "bullets": [
-          "Vor dem Türöffnen auf Radverkehr achten.",
-          "Fahrzeug gegen Wegrollen sichern."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Aussteigen gehört noch zur Verkehrssituation.",
-        "bullets": [
-          "Aussteigen gehört noch zur Verkehrssituation.",
-          "Sichtfelder an Kreuzungen freihalten."
-        ]
-      }
-    ],
-    "key_points": [
-      "Beschilderung und Markierungen beachten.",
-      "Vor dem Türöffnen auf Radverkehr achten.",
-      "Fahrzeug gegen Wegrollen sichern."
-    ],
-    "exam_tips": [
-      "Aussteigen gehört noch zur Verkehrssituation.",
-      "Sichtfelder an Kreuzungen freihalten."
-    ],
-    "tags": [
-      "verhalten im straßenverkehr",
-      "halten und parken",
-      "halten, parken und aussteigen"
+   },
+   {
+    "heading": "Busse an Haltestellen (§ 20 StVO)",
+    "body": "Linien- und gekennzeichnete Schulbusse, die sich mit eingeschaltetem Warnblinklicht einer Haltestelle nähern, dürfen nicht überholt werden. Hält ein solcher Bus mit Warnblinklicht, darf man nur mit Schrittgeschwindigkeit und in ausreichendem Abstand vorbeifahren – das gilt auch für den Gegenverkehr. Notfalls muss man warten. Ohne Warnblinklicht darf an haltenden Bussen nur vorsichtig vorbeigefahren werden, beim Ein- und Aussteigen rechts nur mit Schrittgeschwindigkeit.",
+    "bullets": [
+     "Bus fährt von einer gekennzeichneten Haltestelle ab: ihn abfahren lassen"
     ]
-  },
-  {
-    "id": "de_009",
-    "category": "Vorfahrt und Verkehrszeichen",
-    "module": "Vorfahrt",
-    "order": 1,
-    "title": "Vorfahrtregeln an Kreuzungen",
-    "minutes": 14,
-    "summary": "Vorfahrt ergibt sich aus Anweisungen, Lichtzeichen, Beschilderung und den allgemeinen Regeln.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Vorfahrt ergibt sich aus Anweisungen, Lichtzeichen, Beschilderung und den allgemeinen Regeln.",
-        "bullets": [
-          "Anweisungen berechtigter Personen haben Vorrang.",
-          "Auch bei eigener Vorfahrt Kreuzung beobachten."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Anweisungen berechtigter Personen haben Vorrang.",
-        "bullets": [
-          "Auch bei eigener Vorfahrt Kreuzung beobachten.",
-          "Unübersichtliche Bereiche langsam annähern."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Zuerst klären, welche Regel gilt.",
-        "bullets": [
-          "Zuerst klären, welche Regel gilt.",
-          "Vorfahrt nie blind erzwingen."
-        ]
-      }
-    ],
-    "key_points": [
-      "Anweisungen berechtigter Personen haben Vorrang.",
-      "Auch bei eigener Vorfahrt Kreuzung beobachten.",
-      "Unübersichtliche Bereiche langsam annähern."
-    ],
-    "exam_tips": [
-      "Zuerst klären, welche Regel gilt.",
-      "Vorfahrt nie blind erzwingen."
-    ],
-    "tags": [
-      "vorfahrt und verkehrszeichen",
-      "vorfahrt",
-      "vorfahrtregeln an kreuzungen"
+   },
+   {
+    "heading": "Radfahrer und Fußgänger überholen",
+    "body": "Beim Überholen von Fußgängern, Radfahrern und Elektrokleinstfahrzeugen beträgt der Mindestseitenabstand innerorts 1,5 m und außerorts 2 m (§ 5 Abs. 4 StVO). Radfahrer dürfen nebeneinander fahren, wenn der Verkehr nicht behindert wird. Beim Rechtsabbiegen müssen Kraftfahrer besonders auf geradeaus fahrende Radfahrer achten, die Vorrang haben.",
+    "bullets": [
+     "Innerorts 1,5 m, außerorts 2 m Seitenabstand"
     ]
-  },
-  {
-    "id": "de_010",
-    "category": "Vorfahrt und Verkehrszeichen",
-    "module": "Abbiegen",
-    "order": 2,
-    "title": "Abbiegen und Fuß-/Radverkehr",
-    "minutes": 10,
-    "summary": "Beim Abbiegen sind besonders querende Fußgänger und Radfahrer zu beachten.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Beim Abbiegen sind besonders querende Fußgänger und Radfahrer zu beachten.",
-        "bullets": [
-          "Vor dem Abbiegen Spiegel und toten Winkel prüfen.",
-          "Fahrtrichtung klar anzeigen."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Vor dem Abbiegen Spiegel und toten Winkel prüfen.",
-        "bullets": [
-          "Fahrtrichtung klar anzeigen.",
-          "Geschwindigkeit rechtzeitig reduzieren."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Schulterblick vor dem Abbiegen.",
-        "bullets": [
-          "Schulterblick vor dem Abbiegen.",
-          "Mit Radfahrern neben dem Fahrzeug rechnen."
-        ]
-      }
-    ],
-    "key_points": [
-      "Vor dem Abbiegen Spiegel und toten Winkel prüfen.",
-      "Fahrtrichtung klar anzeigen.",
-      "Geschwindigkeit rechtzeitig reduzieren."
-    ],
-    "exam_tips": [
-      "Schulterblick vor dem Abbiegen.",
-      "Mit Radfahrern neben dem Fahrzeug rechnen."
-    ],
-    "tags": [
-      "vorfahrt und verkehrszeichen",
-      "abbiegen",
-      "abbiegen und fuß-/radverkehr"
+   }
+  ],
+  "key_points": [
+   "Schulbus mit Warnblinklicht an Haltestelle: nur Schrittgeschwindigkeit, auch im Gegenverkehr.",
+   "Bus mit Warnblinklicht beim Annähern an Haltestelle: Überholverbot.",
+   "Seitenabstand zu Radfahrern: innerorts 1,5 m, außerorts 2 m."
+  ],
+  "exam_tips": [
+   "Achten Sie darauf, ob der Bus fährt (Überholverbot) oder steht (Schrittgeschwindigkeit).",
+   "Die Schrittgeschwindigkeit gilt auch für den Gegenverkehr – eine beliebte Falle."
+  ],
+  "tags": [
+   "Kinder",
+   "Radfahrer",
+   "Bus",
+   "Schwache Verkehrsteilnehmer"
+  ],
+  "sources": [
+   "§ 3 Abs. 2a StVO",
+   "§ 20 StVO",
+   "§ 5 Abs. 4 StVO",
+   "§ 2 Abs. 5 StVO"
+  ]
+ },
+ {
+  "id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "module": "Fahrbahn und Fahrstreifen",
+  "order": 4,
+  "title": "Rechtsfahrgebot, Fahrstreifen und Abbiegen",
+  "minutes": 10,
+  "summary": "Wo auf der Fahrbahn gefahren wird, wann Fahrstreifen frei gewählt werden dürfen, wie das Reißverschlussverfahren funktioniert und was beim Abbiegen und Einfahren gilt.",
+  "sections": [
+   {
+    "heading": "Rechtsfahrgebot und Fahrstreifen",
+    "body": "Fahrzeuge müssen die Fahrbahn benutzen, bei zwei Fahrbahnen die rechte, und möglichst weit rechts fahren – nicht nur bei Gegenverkehr, sondern auch an Kuppen, in Kurven und beim Überholtwerden (§ 2 StVO). Innerorts dürfen Pkw und andere Kraftfahrzeuge bis 3,5 t auf Fahrbahnen mit mehreren markierten Fahrstreifen für eine Richtung den Fahrstreifen frei wählen; dort darf rechts schneller gefahren werden als links (§ 7 Abs. 3 StVO).",
+    "bullets": [
+     "Seitenstreifen gehören nicht zur Fahrbahn",
+     "Fahrstreifenwechsel nur, wenn eine Gefährdung ausgeschlossen ist (§ 7 Abs. 5 StVO)"
     ]
-  },
-  {
-    "id": "de_011",
-    "category": "Vorfahrt und Verkehrszeichen",
-    "module": "Zeichen",
-    "order": 3,
-    "title": "Gefahr-, Vorschrift- und Richtzeichen",
-    "minutes": 11,
-    "summary": "Form, Farbe und Symbol helfen dabei, Verkehrszeichen schnell einzuordnen.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Form, Farbe und Symbol helfen dabei, Verkehrszeichen schnell einzuordnen.",
-        "bullets": [
-          "Verbots- und Gebotszeichen enthalten klare Verhaltensregeln.",
-          "Gefahrzeichen kündigen besondere Risiken an."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Verbots- und Gebotszeichen enthalten klare Verhaltensregeln.",
-        "bullets": [
-          "Gefahrzeichen kündigen besondere Risiken an.",
-          "Zusatzzeichen verändern oder ergänzen die Bedeutung."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Zeichen immer zusammen mit Zusatzzeichen lesen.",
-        "bullets": [
-          "Zeichen immer zusammen mit Zusatzzeichen lesen.",
-          "Nicht nur Symbol, sondern auch Schildgruppe lernen."
-        ]
-      }
-    ],
-    "key_points": [
-      "Verbots- und Gebotszeichen enthalten klare Verhaltensregeln.",
-      "Gefahrzeichen kündigen besondere Risiken an.",
-      "Zusatzzeichen verändern oder ergänzen die Bedeutung."
-    ],
-    "exam_tips": [
-      "Zeichen immer zusammen mit Zusatzzeichen lesen.",
-      "Nicht nur Symbol, sondern auch Schildgruppe lernen."
-    ],
-    "tags": [
-      "vorfahrt und verkehrszeichen",
-      "zeichen",
-      "gefahr-, vorschrift- und richtzeichen"
+   },
+   {
+    "heading": "Reißverschlussverfahren",
+    "body": "Endet ein Fahrstreifen oder ist er blockiert, müssen die Fahrzeuge auf dem durchgehenden Fahrstreifen den Fahrzeugen auf dem endenden Streifen den Übergang im Wechsel ermöglichen – und zwar unmittelbar vor Beginn der Verengung (§ 7 Abs. 4 StVO). Frühes Einordnen weit vor der Engstelle verschenkt Platz und verursacht längere Staus.",
+    "bullets": [
+     "Einfädeln erst direkt an der Engstelle",
+     "Abwechselnd je ein Fahrzeug"
     ]
-  },
-  {
-    "id": "de_012",
-    "category": "Vorfahrt und Verkehrszeichen",
-    "module": "Lichtzeichen",
-    "order": 4,
-    "title": "Ampeln, Pfeile und Polizeizeichen",
-    "minutes": 12,
-    "summary": "Lichtzeichen und Anweisungen regeln widersprüchliche Verkehrsströme.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Lichtzeichen und Anweisungen regeln widersprüchliche Verkehrsströme.",
-        "bullets": [
-          "Rotes Licht bedeutet grundsätzlich warten.",
-          "Richtungspfeile gelten für die angezeigte Richtung."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Rotes Licht bedeutet grundsätzlich warten.",
-        "bullets": [
-          "Richtungspfeile gelten für die angezeigte Richtung.",
-          "Anweisungen der Polizei gehen der normalen Regelung vor."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Prüfe, welches Signal für deinen Fahrstreifen gilt.",
-        "bullets": [
-          "Prüfe, welches Signal für deinen Fahrstreifen gilt.",
-          "Bei Grün trotzdem Kreuzungsbereich beobachten."
-        ]
-      }
-    ],
-    "key_points": [
-      "Rotes Licht bedeutet grundsätzlich warten.",
-      "Richtungspfeile gelten für die angezeigte Richtung.",
-      "Anweisungen der Polizei gehen der normalen Regelung vor."
-    ],
-    "exam_tips": [
-      "Prüfe, welches Signal für deinen Fahrstreifen gilt.",
-      "Bei Grün trotzdem Kreuzungsbereich beobachten."
-    ],
-    "tags": [
-      "vorfahrt und verkehrszeichen",
-      "lichtzeichen",
-      "ampeln, pfeile und polizeizeichen"
+   },
+   {
+    "heading": "Abbiegen, Wenden und Einfahren",
+    "body": "Wer abbiegen will, muss das rechtzeitig und deutlich ankündigen und sich einordnen: rechts möglichst weit rechts, links bis zur Mitte, in Einbahnstraßen möglichst weit links (§ 9 Abs. 1 StVO). Linksabbieger lassen entgegenkommende Fahrzeuge durchfahren, auch Rechtsabbieger. Einander entgegenkommende Linksabbieger biegen voreinander ab, wenn die Verkehrslage oder Markierungen nichts anderes verlangen. Wer aus einem Grundstück, einem Parkplatz oder vom Fahrbahnrand anfährt, muss eine Gefährdung anderer ausschließen (§ 10 StVO).",
+    "bullets": [
+     "Doppelter Schulterblick vor dem Abbiegen",
+     "Beim Wenden und Rückwärtsfahren notfalls einweisen lassen"
     ]
-  },
-  {
-    "id": "de_013",
-    "category": "Umweltschutz",
-    "module": "Fahrweise",
-    "order": 1,
-    "title": "Umweltschonend und gleichmäßig fahren",
-    "minutes": 13,
-    "summary": "Vorausschauende, gleichmäßige Fahrweise senkt unnötigen Verbrauch und Verschleiß.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Vorausschauende, gleichmäßige Fahrweise senkt unnötigen Verbrauch und Verschleiß.",
-        "bullets": [
-          "Unnötige Beschleunigungs- und Bremsvorgänge vermeiden.",
-          "Rechtzeitig auf Verkehrsentwicklung reagieren."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Unnötige Beschleunigungs- und Bremsvorgänge vermeiden.",
-        "bullets": [
-          "Rechtzeitig auf Verkehrsentwicklung reagieren.",
-          "Korrekter Reifendruck unterstützt Effizienz."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Vorausschauend = oft sicherer und sparsamer.",
-        "bullets": [
-          "Vorausschauend = oft sicherer und sparsamer.",
-          "Unnötige Lastwechsel vermeiden."
-        ]
-      }
-    ],
-    "key_points": [
-      "Unnötige Beschleunigungs- und Bremsvorgänge vermeiden.",
-      "Rechtzeitig auf Verkehrsentwicklung reagieren.",
-      "Korrekter Reifendruck unterstützt Effizienz."
-    ],
-    "exam_tips": [
-      "Vorausschauend = oft sicherer und sparsamer.",
-      "Unnötige Lastwechsel vermeiden."
-    ],
-    "tags": [
-      "umweltschutz",
-      "fahrweise",
-      "umweltschonend und gleichmäßig fahren"
+   }
+  ],
+  "key_points": [
+   "Innerorts freie Fahrstreifenwahl für Kfz bis 3,5 t bei mehreren markierten Streifen.",
+   "Reißverschluss: unmittelbar vor der Engstelle, abwechselnd.",
+   "Gegenüberliegende Linksabbieger: voreinander (tangential) abbiegen."
+  ],
+  "exam_tips": [
+   "Achten Sie bei Fahrstreifen-Fragen auf „innerorts“ oder „außerorts“ – die Regeln unterscheiden sich.",
+   "Beim Anfahren vom Fahrbahnrand ist die höchste Sorgfaltsstufe verlangt: Gefährdung ausschließen."
+  ],
+  "tags": [
+   "Fahrstreifen",
+   "Abbiegen",
+   "Reißverschluss",
+   "Rechtsfahrgebot"
+  ],
+  "sources": [
+   "§ 2 StVO",
+   "§ 7 StVO",
+   "§ 9 StVO",
+   "§ 10 StVO"
+  ]
+ },
+ {
+  "id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "module": "Überholen",
+  "order": 5,
+  "title": "Überholen und Überholverbote",
+  "minutes": 9,
+  "summary": "Voraussetzungen für sicheres Überholen, wichtige Überholverbote und das Verhalten als Überholter.",
+  "sections": [
+   {
+    "heading": "Wann überholt werden darf",
+    "body": "Überholt wird links (§ 5 Abs. 1 StVO). Erlaubt ist das nur, wenn während des ganzen Vorgangs eine Behinderung des Gegenverkehrs ausgeschlossen ist und man mit wesentlich höherer Geschwindigkeit als der Überholte fährt. Bei unklarer Verkehrslage und wo Zeichen 276 oder 277 es verbieten, ist Überholen unzulässig. Außerorts darf das Überholen durch kurze Schall- oder Leuchtzeichen angekündigt werden.",
+    "bullets": [
+     "Ausscheren und Einordnen mit Fahrtrichtungsanzeiger",
+     "Nach dem Überholen sobald wie möglich wieder rechts einordnen"
     ]
-  },
-  {
-    "id": "de_014",
-    "category": "Umweltschutz",
-    "module": "Lärm",
-    "order": 2,
-    "title": "Lärm und unnötige Emissionen vermeiden",
-    "minutes": 14,
-    "summary": "Unnötiger Motorlauf und vermeidbarer Lärm belasten Umwelt und Umgebung.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Unnötiger Motorlauf und vermeidbarer Lärm belasten Umwelt und Umgebung.",
-        "bullets": [
-          "Motor nicht unnötig laufen lassen.",
-          "Defekte Abgasanlage zeitnah prüfen lassen."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Motor nicht unnötig laufen lassen.",
-        "bullets": [
-          "Defekte Abgasanlage zeitnah prüfen lassen.",
-          "Ruhige Fahrweise reduziert Lärm."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Technischen Zustand und Fahrweise zusammen betrachten.",
-        "bullets": [
-          "Technischen Zustand und Fahrweise zusammen betrachten.",
-          "Unnötiger Lärm ist vermeidbar."
-        ]
-      }
-    ],
-    "key_points": [
-      "Motor nicht unnötig laufen lassen.",
-      "Defekte Abgasanlage zeitnah prüfen lassen.",
-      "Ruhige Fahrweise reduziert Lärm."
-    ],
-    "exam_tips": [
-      "Technischen Zustand und Fahrweise zusammen betrachten.",
-      "Unnötiger Lärm ist vermeidbar."
-    ],
-    "tags": [
-      "umweltschutz",
-      "lärm",
-      "lärm und unnötige emissionen vermeiden"
+   },
+   {
+    "heading": "Besondere Fälle",
+    "body": "Fahrzeuge, die sich zum Linksabbiegen eingeordnet haben, werden rechts überholt. Schienenfahrzeuge werden grundsätzlich rechts überholt. An Fußgängerüberwegen darf nicht überholt werden (§ 26 Abs. 3 StVO), ebenso nicht vor Bahnübergängen ab den Warnzeichen 151 oder 156 bis einschließlich des Kreuzungsbereichs (§ 19 Abs. 1 StVO). Lkw über 7,5 t dürfen bei Sichtweite unter 50 m nicht überholen.",
+    "bullets": [
+     "Zeichen 276: Kraftfahrzeuge dürfen keine mehrspurigen Kfz und Krafträder mit Beiwagen überholen",
+     "Zeichen 277: Verbot nur für Kfz über 3,5 t (außer Pkw und Bussen)"
     ]
-  },
-  {
-    "id": "de_015",
-    "category": "Umweltschutz",
-    "module": "Technik",
-    "order": 3,
-    "title": "Reifen und Wartung",
-    "minutes": 10,
-    "summary": "Wartung beeinflusst Sicherheit, Verbrauch und Umweltbelastung.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Wartung beeinflusst Sicherheit, Verbrauch und Umweltbelastung.",
-        "bullets": [
-          "Reifendruck regelmäßig prüfen.",
-          "Mängel an Bremsen oder Beleuchtung nicht ignorieren."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Reifendruck regelmäßig prüfen.",
-        "bullets": [
-          "Mängel an Bremsen oder Beleuchtung nicht ignorieren.",
-          "Wartungsintervalle beachten."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Reifen sind Sicherheits- und Effizienzfaktor.",
-        "bullets": [
-          "Reifen sind Sicherheits- und Effizienzfaktor.",
-          "Warnleuchten ernst nehmen."
-        ]
-      }
-    ],
-    "key_points": [
-      "Reifendruck regelmäßig prüfen.",
-      "Mängel an Bremsen oder Beleuchtung nicht ignorieren.",
-      "Wartungsintervalle beachten."
-    ],
-    "exam_tips": [
-      "Reifen sind Sicherheits- und Effizienzfaktor.",
-      "Warnleuchten ernst nehmen."
-    ],
-    "tags": [
-      "umweltschutz",
-      "technik",
-      "reifen und wartung"
+   },
+   {
+    "heading": "Pflichten des Überholten",
+    "body": "Wer überholt wird, darf seine Geschwindigkeit nicht erhöhen (§ 5 Abs. 6 StVO). Langsamere Fahrzeuge sollen an geeigneter Stelle die Geschwindigkeit verringern und notfalls warten, damit eine Kolonne vorbeikommt. Wer zu langsam fährt und dadurch andere ohne triftigen Grund behindert, verstößt gegen § 3 Abs. 2 StVO.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Überholen nur mit wesentlich höherer Geschwindigkeit und ohne Behinderung des Gegenverkehrs.",
+   "Kein Überholen an Fußgängerüberwegen und vor Bahnübergängen ab Zeichen 151/156.",
+   "Der Überholte darf nicht beschleunigen."
+  ],
+  "exam_tips": [
+   "Zeichen 277 betrifft Pkw nicht – häufige Verwechslung mit Zeichen 276.",
+   "„Unklare Verkehrslage“ heißt: Sie können nicht sicher beurteilen, was die anderen tun – dann nicht überholen."
+  ],
+  "tags": [
+   "Überholen",
+   "Überholverbot",
+   "Zeichen 276"
+  ],
+  "sources": [
+   "§ 5 StVO",
+   "§ 26 Abs. 3 StVO",
+   "§ 19 Abs. 1 StVO",
+   "Anlage 2 StVO, Zeichen 276 und 277"
+  ]
+ },
+ {
+  "id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "module": "Ruhender Verkehr",
+  "order": 6,
+  "title": "Halten und Parken",
+  "minutes": 10,
+  "summary": "Unterschied zwischen Halten und Parken, Halt- und Parkverbote mit ihren Abständen sowie Parkscheibe und Parkregeln.",
+  "sections": [
+   {
+    "heading": "Halten oder Parken?",
+    "body": "Wer sein Fahrzeug verlässt oder länger als drei Minuten hält, der parkt (§ 12 Abs. 2 StVO). Das Halten ist unzulässig an engen und unübersichtlichen Straßenstellen, im Bereich scharfer Kurven, auf Einfädelungs- und Ausfädelungsstreifen, auf Bahnübergängen und vor und in amtlich gekennzeichneten Feuerwehrzufahrten. Auf und bis zu 5 m vor einem Fußgängerüberweg darf ebenfalls nicht gehalten werden (Zeichen 293).",
+    "bullets": [
+     "Zeichen 283: absolutes Haltverbot",
+     "Zeichen 286: eingeschränktes Haltverbot – Halten bis 3 Minuten, Ein- und Aussteigen, Be- und Entladen"
     ]
-  },
-  {
-    "id": "de_016",
-    "category": "Umweltschutz",
-    "module": "Planung",
-    "order": 4,
-    "title": "Fahrten sinnvoll planen",
-    "minutes": 11,
-    "summary": "Gute Planung kann unnötige Wege, Zeitdruck und hektisches Fahren vermeiden.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Gute Planung kann unnötige Wege, Zeitdruck und hektisches Fahren vermeiden.",
-        "bullets": [
-          "Ausreichend Zeit einplanen.",
-          "Verkehrslage bei längeren Fahrten berücksichtigen."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Ausreichend Zeit einplanen.",
-        "bullets": [
-          "Verkehrslage bei längeren Fahrten berücksichtigen.",
-          "Pausen frühzeitig vorsehen."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Zeitdruck erzeugt Risiko.",
-        "bullets": [
-          "Zeitdruck erzeugt Risiko.",
-          "Planung hilft ruhig zu fahren."
-        ]
-      }
-    ],
-    "key_points": [
-      "Ausreichend Zeit einplanen.",
-      "Verkehrslage bei längeren Fahrten berücksichtigen.",
-      "Pausen frühzeitig vorsehen."
-    ],
-    "exam_tips": [
-      "Zeitdruck erzeugt Risiko.",
-      "Planung hilft ruhig zu fahren."
-    ],
-    "tags": [
-      "umweltschutz",
-      "planung",
-      "fahrten sinnvoll planen"
+   },
+   {
+    "heading": "Parkverbote und Abstände",
+    "body": "Das Parken ist unzulässig vor und hinter Kreuzungen und Einmündungen bis zu je 5 m von den Schnittpunkten der Fahrbahnkanten; ist rechts ein Radweg baulich angelegt, beträgt der Abstand vor der Kreuzung 8 m (§ 12 Abs. 3 StVO). Außerdem gilt ein Parkverbot vor Grundstücksein- und -ausfahrten, vor Bordsteinabsenkungen, bis je 15 m vor und hinter Haltestellenschildern (Zeichen 224) und vor dem Andreaskreuz innerorts bis 5 m, außerorts bis 50 m. Vor Ampeln und den Zeichen 205 und 206 darf bis 10 m nicht gehalten werden, wenn sie dadurch verdeckt werden.",
+    "bullets": [
+     "Neben einer Fahrstreifenbegrenzung (Zeichen 295) nur parken, wenn mindestens 3 m Fahrstreifen frei bleiben"
     ]
-  },
-  {
-    "id": "de_017",
-    "category": "Fahrzeugtechnik",
-    "module": "Kontrolle",
-    "order": 1,
-    "title": "Sicherheitskontrolle vor der Fahrt",
-    "minutes": 12,
-    "summary": "Einfache Kontrollen helfen technische Risiken früh zu erkennen.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Einfache Kontrollen helfen technische Risiken früh zu erkennen.",
-        "bullets": [
-          "Reifen auf sichtbare Schäden prüfen.",
-          "Beleuchtung und Scheiben müssen funktionsfähig sein."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Reifen auf sichtbare Schäden prüfen.",
-        "bullets": [
-          "Beleuchtung und Scheiben müssen funktionsfähig sein.",
-          "Warnanzeigen nicht ignorieren."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Mängel vor Fahrtbeginn erkennen.",
-        "bullets": [
-          "Mängel vor Fahrtbeginn erkennen.",
-          "Sicht, Reifen und Licht sind Kernpunkte."
-        ]
-      }
-    ],
-    "key_points": [
-      "Reifen auf sichtbare Schäden prüfen.",
-      "Beleuchtung und Scheiben müssen funktionsfähig sein.",
-      "Warnanzeigen nicht ignorieren."
-    ],
-    "exam_tips": [
-      "Mängel vor Fahrtbeginn erkennen.",
-      "Sicht, Reifen und Licht sind Kernpunkte."
-    ],
-    "tags": [
-      "fahrzeugtechnik",
-      "kontrolle",
-      "sicherheitskontrolle vor der fahrt"
+   },
+   {
+    "heading": "Wie und wo geparkt wird",
+    "body": "Zum Parken ist der rechte Seitenstreifen zu benutzen, wenn er ausreichend befestigt ist, sonst der rechte Fahrbahnrand. Links darf nur in Einbahnstraßen oder bei Schienen auf der rechten Seite geparkt werden. Wo eine Parkscheibe vorgeschrieben ist, stellt man die Ankunftszeit auf den Strich der halben Stunde ein, die dem Zeitpunkt des Anhaltens folgt (§ 13 Abs. 2 StVO).",
+    "bullets": [
+     "Parken auf Gehwegen nur, wenn Zeichen 315 oder Markierungen es erlauben"
     ]
-  },
-  {
-    "id": "de_018",
-    "category": "Fahrzeugtechnik",
-    "module": "Bremsen",
-    "order": 2,
-    "title": "Bremsen, ABS und Fahrstabilität",
-    "minutes": 13,
-    "summary": "Bremsanlagen und Assistenzsysteme unterstützen, ersetzen aber keine angepasste Fahrweise.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Bremsanlagen und Assistenzsysteme unterstützen, ersetzen aber keine angepasste Fahrweise.",
-        "bullets": [
-          "ABS hilft beim starken Bremsen die Lenkbarkeit zu erhalten.",
-          "Assistenzsysteme haben technische Grenzen."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "ABS hilft beim starken Bremsen die Lenkbarkeit zu erhalten.",
-        "bullets": [
-          "Assistenzsysteme haben technische Grenzen.",
-          "Der Fahrer bleibt für Geschwindigkeit und Abstand verantwortlich."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Assistenz ist Hilfe, kein Autopilot.",
-        "bullets": [
-          "Assistenz ist Hilfe, kein Autopilot.",
-          "Technik ersetzt keinen Sicherheitsabstand."
-        ]
-      }
-    ],
-    "key_points": [
-      "ABS hilft beim starken Bremsen die Lenkbarkeit zu erhalten.",
-      "Assistenzsysteme haben technische Grenzen.",
-      "Der Fahrer bleibt für Geschwindigkeit und Abstand verantwortlich."
-    ],
-    "exam_tips": [
-      "Assistenz ist Hilfe, kein Autopilot.",
-      "Technik ersetzt keinen Sicherheitsabstand."
-    ],
-    "tags": [
-      "fahrzeugtechnik",
-      "bremsen",
-      "bremsen, abs und fahrstabilität"
+   }
+  ],
+  "key_points": [
+   "Parken = Fahrzeug verlassen oder länger als 3 Minuten halten.",
+   "Kreuzung: 5 m; mit baulichem Radweg rechts 8 m vor der Kreuzung.",
+   "Haltestelle 15 m, Fußgängerüberweg 5 m Haltverbot, Andreaskreuz 5 m innerorts / 50 m außerorts."
+  ],
+  "exam_tips": [
+   "Unterscheiden Sie in der Prüfung genau zwischen Halt- und Parkverbot – das ändert die richtige Antwort.",
+   "Parkscheibe: immer auf die nächste halbe Stunde nach der Ankunft."
+  ],
+  "tags": [
+   "Halten",
+   "Parken",
+   "Parkscheibe"
+  ],
+  "sources": [
+   "§ 12 StVO",
+   "§ 13 StVO",
+   "Anlage 2 StVO, Zeichen 201, 224, 283, 286, 293, 295"
+  ]
+ },
+ {
+  "id": "de_vor_01",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "module": "Vorfahrt",
+  "order": 7,
+  "title": "Rechts vor links und Grundregeln der Vorfahrt",
+  "minutes": 9,
+  "summary": "Wann „rechts vor links“ gilt, wer keine Vorfahrt hat und wie sich Wartepflichtige und Vorfahrtberechtigte verhalten müssen.",
+  "sections": [
+   {
+    "heading": "Rechts vor links",
+    "body": "An Kreuzungen und Einmündungen hat Vorfahrt, wer von rechts kommt (§ 8 Abs. 1 StVO). Das gilt immer dann, wenn weder Polizei, Ampel noch Verkehrszeichen die Vorfahrt anders regeln. In Tempo-30-Zonen und Wohngebieten ist rechts vor links die Regel. Kommen an einer Kreuzung von allen vier Seiten Fahrzeuge gleichzeitig, müssen sich die Beteiligten verständigen – einer verzichtet durch deutliches Zeichen.",
+    "bullets": [
+     "Rechts vor links gilt nicht für Fahrzeuge, die aus Feld- oder Waldwegen kommen",
+     "Ausfahrten aus Grundstücken und Parkplätzen haben keine Vorfahrt"
     ]
-  },
-  {
-    "id": "de_019",
-    "category": "Fahrzeugtechnik",
-    "module": "Reifen",
-    "order": 3,
-    "title": "Reifen, Grip und Luftdruck",
-    "minutes": 14,
-    "summary": "Reifen stellen den Kontakt zwischen Fahrzeug und Fahrbahn her.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Reifen stellen den Kontakt zwischen Fahrzeug und Fahrbahn her.",
-        "bullets": [
-          "Zu wenig Profil oder falscher Druck kann Sicherheit verschlechtern.",
-          "Reifenzustand regelmäßig prüfen."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Zu wenig Profil oder falscher Druck kann Sicherheit verschlechtern.",
-        "bullets": [
-          "Reifenzustand regelmäßig prüfen.",
-          "Bei Nässe sinkt die Haftungsreserve."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Reifen beeinflussen Lenkung und Bremsen.",
-        "bullets": [
-          "Reifen beeinflussen Lenkung und Bremsen.",
-          "Schäden und Druck früh prüfen."
-        ]
-      }
-    ],
-    "key_points": [
-      "Zu wenig Profil oder falscher Druck kann Sicherheit verschlechtern.",
-      "Reifenzustand regelmäßig prüfen.",
-      "Bei Nässe sinkt die Haftungsreserve."
-    ],
-    "exam_tips": [
-      "Reifen beeinflussen Lenkung und Bremsen.",
-      "Schäden und Druck früh prüfen."
-    ],
-    "tags": [
-      "fahrzeugtechnik",
-      "reifen",
-      "reifen, grip und luftdruck"
+   },
+   {
+    "heading": "Pflichten der Beteiligten",
+    "body": "Wer die Vorfahrt zu beachten hat, muss rechtzeitig durch mäßige Geschwindigkeit erkennen lassen, dass er warten wird. Weiterfahren darf er nur, wenn er übersehen kann, dass er den Vorfahrtberechtigten weder gefährdet noch wesentlich behindert (§ 8 Abs. 2 StVO). Auch der Vorfahrtberechtigte muss vorsichtig bleiben: Vorfahrt ist kein Recht, einen Unfall in Kauf zu nehmen (§ 11 Abs. 3 StVO). Wer Vorfahrt hat, darf sich nur nach Verständigung darauf verlassen, dass ihm der andere den Vorrang lässt.",
+    "bullets": [
+     "Wartepflichtige: deutlich langsamer werden, notfalls anhalten",
+     "Vorfahrtberechtigte: trotzdem bremsbereit"
     ]
-  },
-  {
-    "id": "de_020",
-    "category": "Fahrzeugtechnik",
-    "module": "Beladung",
-    "order": 4,
-    "title": "Beladung und Ladungssicherung",
-    "minutes": 10,
-    "summary": "Ladung verändert Fahrzeugverhalten und muss gegen Verrutschen oder Herabfallen gesichert sein.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Ladung verändert Fahrzeugverhalten und muss gegen Verrutschen oder Herabfallen gesichert sein.",
-        "bullets": [
-          "Schwere Gegenstände möglichst stabil verstauen.",
-          "Sicht und Beleuchtung dürfen nicht verdeckt werden."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Schwere Gegenstände möglichst stabil verstauen.",
-        "bullets": [
-          "Sicht und Beleuchtung dürfen nicht verdeckt werden.",
-          "Mehr Masse kann Bremsweg und Fahrverhalten beeinflussen."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Lose Gegenstände werden bei Bremsung gefährlich.",
-        "bullets": [
-          "Lose Gegenstände werden bei Bremsung gefährlich.",
-          "Ladungssicherung gehört zur Fahrtvorbereitung."
-        ]
-      }
-    ],
-    "key_points": [
-      "Schwere Gegenstände möglichst stabil verstauen.",
-      "Sicht und Beleuchtung dürfen nicht verdeckt werden.",
-      "Mehr Masse kann Bremsweg und Fahrverhalten beeinflussen."
-    ],
-    "exam_tips": [
-      "Lose Gegenstände werden bei Bremsung gefährlich.",
-      "Ladungssicherung gehört zur Fahrtvorbereitung."
-    ],
-    "tags": [
-      "fahrzeugtechnik",
-      "beladung",
-      "beladung und ladungssicherung"
+   }
+  ],
+  "key_points": [
+   "Ohne Regelung durch Polizei, Ampel oder Zeichen gilt rechts vor links.",
+   "Feld- und Waldwege sowie Grundstücksausfahrten haben keine Vorfahrt.",
+   "Wartepflichtige müssen ihre Wartepflicht durch mäßige Geschwindigkeit erkennen lassen."
+  ],
+  "exam_tips": [
+   "Prüfen Sie in Bildfragen immer zuerst, ob ein Zeichen vorhanden ist – erst dann rechts vor links anwenden.",
+   "Ein Feldweg-Einmünder von rechts hat keine Vorfahrt, auch wenn er rechts kommt."
+  ],
+  "tags": [
+   "Vorfahrt",
+   "Rechts vor links"
+  ],
+  "sources": [
+   "§ 8 StVO",
+   "§ 10 StVO",
+   "§ 11 Abs. 3 StVO"
+  ]
+ },
+ {
+  "id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "module": "Vorfahrt",
+  "order": 8,
+  "title": "Vorfahrtzeichen und abknickende Vorfahrt",
+  "minutes": 9,
+  "summary": "Die Zeichen 205, 206, 301, 306 und 307, die abknickende Vorfahrt und das richtige Verhalten am STOP-Schild.",
+  "sections": [
+   {
+    "heading": "Die wichtigsten Vorfahrtzeichen",
+    "body": "Zeichen 205 („Vorfahrt gewähren!“, auf der Spitze stehendes Dreieck) verpflichtet zum Warten vor der Kreuzung. Zeichen 206 („Halt. Vorfahrt gewähren!“, achteckiges STOP-Schild) verlangt zusätzlich vollständiges Anhalten – an der Haltlinie, sonst dort, wo die Straße einzusehen ist. Zeichen 301 (rotes Dreieck mit schwarzem Balken) gibt Vorfahrt nur an der nächsten Kreuzung. Zeichen 306 (gelbe Raute) kennzeichnet eine Vorfahrtstraße bis zum Zeichen 307 „Ende der Vorfahrtstraße“.",
+    "bullets": [
+     "Vor 205 und 206 darf bis 10 m nicht gehalten werden, wenn sie dadurch verdeckt würden",
+     "Auf Vorfahrtstraßen gilt außerorts Parkverbot (Zeichen 306)"
     ]
-  },
-  {
-    "id": "de_021",
-    "category": "Geschwindigkeit und Abstand",
-    "module": "Geschwindigkeit",
-    "order": 1,
-    "title": "Angepasste Geschwindigkeit",
-    "minutes": 11,
-    "summary": "Zulässige Höchstgeschwindigkeit und sichere Geschwindigkeit sind nicht immer gleich.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Zulässige Höchstgeschwindigkeit und sichere Geschwindigkeit sind nicht immer gleich.",
-        "bullets": [
-          "Sichtweite und Fahrbahnzustand berücksichtigen.",
-          "Vor unübersichtlichen Stellen Geschwindigkeit reduzieren."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Sichtweite und Fahrbahnzustand berücksichtigen.",
-        "bullets": [
-          "Vor unübersichtlichen Stellen Geschwindigkeit reduzieren.",
-          "Mit höherer Geschwindigkeit wachsen Reaktions- und Bremsstrecken."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Erlaubt bedeutet nicht immer sicher.",
-        "bullets": [
-          "Erlaubt bedeutet nicht immer sicher.",
-          "Wetter und Sicht entscheiden mit."
-        ]
-      }
-    ],
-    "key_points": [
-      "Sichtweite und Fahrbahnzustand berücksichtigen.",
-      "Vor unübersichtlichen Stellen Geschwindigkeit reduzieren.",
-      "Mit höherer Geschwindigkeit wachsen Reaktions- und Bremsstrecken."
-    ],
-    "exam_tips": [
-      "Erlaubt bedeutet nicht immer sicher.",
-      "Wetter und Sicht entscheiden mit."
-    ],
-    "tags": [
-      "geschwindigkeit und abstand",
-      "geschwindigkeit",
-      "angepasste geschwindigkeit"
+   },
+   {
+    "heading": "Abknickende Vorfahrt",
+    "body": "Ein Zusatzzeichen unter 205, 206 oder 306 zeigt, wenn die Vorfahrtstraße an der Kreuzung abbiegt. Wer der abknickenden Vorfahrtstraße folgen will, muss den Fahrtrichtungsanzeiger benutzen. Wer sie geradeaus verlässt, muss ebenfalls blinken, weil er die Vorfahrtstraße verlässt. Fahrzeuge auf der Vorfahrtstraße untereinander behandeln sich wie an einer normalen Kreuzung: Wer nach links abbiegt, lässt Gegenverkehr durch.",
+    "bullets": [
+     "Wartepflichtige Straßen untereinander: rechts vor links"
     ]
-  },
-  {
-    "id": "de_022",
-    "category": "Geschwindigkeit und Abstand",
-    "module": "Abstand",
-    "order": 2,
-    "title": "Sicherheitsabstand",
-    "minutes": 12,
-    "summary": "Ausreichender Abstand schafft Zeit für Wahrnehmung, Reaktion und Bremsung.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Ausreichender Abstand schafft Zeit für Wahrnehmung, Reaktion und Bremsung.",
-        "bullets": [
-          "Bei Nässe oder schlechter Sicht Abstand vergrößern.",
-          "Nicht dicht hinter großen Fahrzeugen fahren."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Bei Nässe oder schlechter Sicht Abstand vergrößern.",
-        "bullets": [
-          "Nicht dicht hinter großen Fahrzeugen fahren.",
-          "Abstand an Geschwindigkeit anpassen."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Abstand ist deine Zeitreserve.",
-        "bullets": [
-          "Abstand ist deine Zeitreserve.",
-          "Schlechtere Bedingungen brauchen mehr Abstand."
-        ]
-      }
-    ],
-    "key_points": [
-      "Bei Nässe oder schlechter Sicht Abstand vergrößern.",
-      "Nicht dicht hinter großen Fahrzeugen fahren.",
-      "Abstand an Geschwindigkeit anpassen."
-    ],
-    "exam_tips": [
-      "Abstand ist deine Zeitreserve.",
-      "Schlechtere Bedingungen brauchen mehr Abstand."
-    ],
-    "tags": [
-      "geschwindigkeit und abstand",
-      "abstand",
-      "sicherheitsabstand"
+   }
+  ],
+  "key_points": [
+   "206 = vollständig anhalten, auch bei freier Sicht.",
+   "301 = Vorfahrt nur an der nächsten Kreuzung; 306 = Vorfahrtstraße bis 307.",
+   "Abknickende Vorfahrt: Folgen und Verlassen mit Blinker anzeigen."
+  ],
+  "exam_tips": [
+   "Das Zusatzzeichen „abknickende Vorfahrt“ zeigt die dicke Linie als Vorfahrtstraße – sehen Sie genau hin, woher Sie kommen.",
+   "Unter zwei wartepflichtigen Fahrzeugen gilt wieder rechts vor links."
+  ],
+  "tags": [
+   "Vorfahrtzeichen",
+   "STOP",
+   "Abknickende Vorfahrt"
+  ],
+  "sources": [
+   "§ 8 StVO",
+   "Anlage 2 StVO, Zeichen 205, 206",
+   "Anlage 3 StVO, Zeichen 301, 306, 307"
+  ]
+ },
+ {
+  "id": "de_vor_03",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "module": "Verkehrsregelung",
+  "order": 9,
+  "title": "Ampeln, Grünpfeil und Polizei",
+  "minutes": 9,
+  "summary": "Reihenfolge der Verkehrsregelungen, Bedeutung der Lichtzeichen, das Grünpfeil-Schild und die Zeichen von Polizeibeamten.",
+  "sections": [
+   {
+    "heading": "Rangfolge der Regelungen",
+    "body": "Zeichen und Weisungen der Polizeibeamten gehen allen anderen Anordnungen und sonstigen Regeln vor (§ 36 Abs. 1 StVO). Lichtzeichen (Ampeln) gehen Vorrangregeln und vorrangregelnden Verkehrszeichen vor (§ 37 Abs. 1 StVO). Erst danach gelten Verkehrszeichen und zuletzt die allgemeinen Regeln wie rechts vor links. Ist eine Ampel ausgeschaltet oder blinkt gelb, gelten die aufgestellten Vorfahrtzeichen.",
+    "bullets": [
+     "Polizei → Ampel → Verkehrszeichen → allgemeine Regeln"
     ]
-  },
-  {
-    "id": "de_023",
-    "category": "Geschwindigkeit und Abstand",
-    "module": "Bremsweg",
-    "order": 3,
-    "title": "Reaktions-, Brems- und Anhalteweg",
-    "minutes": 13,
-    "summary": "Der Anhalteweg besteht aus Reaktionsweg und Bremsweg.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Der Anhalteweg besteht aus Reaktionsweg und Bremsweg.",
-        "bullets": [
-          "Mehr Geschwindigkeit verlängert den Anhalteweg deutlich.",
-          "Schlechte Haftung verlängert den Bremsweg."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Mehr Geschwindigkeit verlängert den Anhalteweg deutlich.",
-        "bullets": [
-          "Schlechte Haftung verlängert den Bremsweg.",
-          "Ablenkung vergrößert den Reaktionsweg."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Reaktions- und Bremsanteil getrennt denken.",
-        "bullets": [
-          "Reaktions- und Bremsanteil getrennt denken.",
-          "Tempo wirkt stark auf den Bremsweg."
-        ]
-      }
-    ],
-    "key_points": [
-      "Mehr Geschwindigkeit verlängert den Anhalteweg deutlich.",
-      "Schlechte Haftung verlängert den Bremsweg.",
-      "Ablenkung vergrößert den Reaktionsweg."
-    ],
-    "exam_tips": [
-      "Reaktions- und Bremsanteil getrennt denken.",
-      "Tempo wirkt stark auf den Bremsweg."
-    ],
-    "tags": [
-      "geschwindigkeit und abstand",
-      "bremsweg",
-      "reaktions-, brems- und anhalteweg"
+   },
+   {
+    "heading": "Lichtzeichen",
+    "body": "Die Farbfolge ist Grün – Gelb – Rot – Rot und Gelb – Grün (§ 37 Abs. 2 StVO). Gelb ordnet an, vor der Kreuzung auf das nächste Zeichen zu warten; wer nicht mehr gefahrlos anhalten kann, darf weiterfahren. Rot bedeutet „Halt vor der Kreuzung“. Ein grüner Pfeil im Lichtzeichen gibt den Verkehr nur in Pfeilrichtung frei. Das Blechschild mit grünem Pfeil auf schwarzem Grund neben Rot erlaubt das Rechtsabbiegen nach dem Anhalten, wenn niemand behindert oder gefährdet wird.",
+    "bullets": [
+     "Grünpfeil-Schild: erst anhalten, nur vom rechten Fahrstreifen"
     ]
-  },
-  {
-    "id": "de_024",
-    "category": "Geschwindigkeit und Abstand",
-    "module": "Kolonne",
-    "order": 4,
-    "title": "Fahren im dichten Verkehr",
-    "minutes": 14,
-    "summary": "Im dichten Verkehr helfen Abstand und gleichmäßiges Tempo, Auffahrunfälle zu vermeiden.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Im dichten Verkehr helfen Abstand und gleichmäßiges Tempo, Auffahrunfälle zu vermeiden.",
-        "bullets": [
-          "Nicht ständig unnötig beschleunigen und bremsen.",
-          "Rettungswege und Kreuzungen nicht blockieren."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Nicht ständig unnötig beschleunigen und bremsen.",
-        "bullets": [
-          "Rettungswege und Kreuzungen nicht blockieren.",
-          "Genügend Abstand zum Vordermann halten."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Gleichmäßiges Fahren schafft Reserve.",
-        "bullets": [
-          "Gleichmäßiges Fahren schafft Reserve.",
-          "Nicht in Kreuzungsbereiche hineinfahren, wenn du sie nicht verlassen kannst."
-        ]
-      }
-    ],
-    "key_points": [
-      "Nicht ständig unnötig beschleunigen und bremsen.",
-      "Rettungswege und Kreuzungen nicht blockieren.",
-      "Genügend Abstand zum Vordermann halten."
-    ],
-    "exam_tips": [
-      "Gleichmäßiges Fahren schafft Reserve.",
-      "Nicht in Kreuzungsbereiche hineinfahren, wenn du sie nicht verlassen kannst."
-    ],
-    "tags": [
-      "geschwindigkeit und abstand",
-      "kolonne",
-      "fahren im dichten verkehr"
+   },
+   {
+    "heading": "Zeichen der Polizei",
+    "body": "Arm seitlich ausgestreckt oder beide Arme: Halt für den Verkehr, der quer zur Richtung der Arme fährt, also von vorn und hinten. Arm senkrecht nach oben: „Vorsicht, auf das nächste Zeichen warten“ – für Verkehr in der Kreuzung bedeutet das: Kreuzung räumen. Die Zeichen der Polizei gelten auch dann, wenn die Ampel etwas anderes zeigt.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Polizei vor Ampel vor Zeichen vor rechts vor links.",
+   "Grünpfeil-Schild: anhalten, dann vorsichtig rechts abbiegen.",
+   "Gelb: vor der Kreuzung warten, wenn gefahrlos möglich."
+  ],
+  "exam_tips": [
+   "Wenn ein Polizist und eine grüne Ampel sich widersprechen, gilt immer der Polizist.",
+   "Unterscheiden Sie den leuchtenden grünen Pfeil (freigegeben) vom grünen Pfeil-Blechschild (erst anhalten)."
+  ],
+  "tags": [
+   "Ampel",
+   "Grünpfeil",
+   "Polizei",
+   "Lichtzeichen"
+  ],
+  "sources": [
+   "§ 36 StVO",
+   "§ 37 StVO"
+  ]
+ },
+ {
+  "id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "module": "Verkehrszeichen",
+  "order": 10,
+  "title": "Kreisverkehr, Bahnübergang und Gebote",
+  "minutes": 9,
+  "summary": "Verhalten im Kreisverkehr, Vorrang von Schienenfahrzeugen und die Bedeutung wichtiger Gebots- und Verbotszeichen wie Einbahnstraße und verkehrsberuhigter Bereich.",
+  "sections": [
+   {
+    "heading": "Kreisverkehr",
+    "body": "Steht an der Einfahrt Zeichen 215 (Kreisverkehr) unter Zeichen 205, hat der Verkehr auf der Kreisfahrbahn Vorfahrt (§ 8 Abs. 1a StVO). Beim Einfahren darf der Fahrtrichtungsanzeiger nicht benutzt werden; beim Ausfahren muss geblinkt werden. Auf der Kreisfahrbahn ist das Halten verboten. Die Mittelinsel darf nur von Fahrzeugen überfahren werden, die wegen ihrer Größe sonst nicht durchkämen.",
+    "bullets": [
+     "Einfahren: nicht blinken",
+     "Ausfahren: rechts blinken"
     ]
-  },
-  {
-    "id": "de_025",
-    "category": "Besondere Situationen",
-    "module": "Autobahn",
-    "order": 1,
-    "title": "Autobahn und Einfädeln",
-    "minutes": 10,
-    "summary": "Beim Einfädeln sind Beobachtung, Beschleunigung und eine passende Lücke entscheidend.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Beim Einfädeln sind Beobachtung, Beschleunigung und eine passende Lücke entscheidend.",
-        "bullets": [
-          "Beschleunigungsstreifen zum Anpassen der Geschwindigkeit nutzen.",
-          "Spiegel und toten Winkel kontrollieren."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Beschleunigungsstreifen zum Anpassen der Geschwindigkeit nutzen.",
-        "bullets": [
-          "Spiegel und toten Winkel kontrollieren.",
-          "Nicht abrupt in eine zu kleine Lücke wechseln."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Früh beobachten und Lücke planen.",
-        "bullets": [
-          "Früh beobachten und Lücke planen.",
-          "Kein hektischer Spurwechsel."
-        ]
-      }
-    ],
-    "key_points": [
-      "Beschleunigungsstreifen zum Anpassen der Geschwindigkeit nutzen.",
-      "Spiegel und toten Winkel kontrollieren.",
-      "Nicht abrupt in eine zu kleine Lücke wechseln."
-    ],
-    "exam_tips": [
-      "Früh beobachten und Lücke planen.",
-      "Kein hektischer Spurwechsel."
-    ],
-    "tags": [
-      "besondere situationen",
-      "autobahn",
-      "autobahn und einfädeln"
+   },
+   {
+    "heading": "Bahnübergänge",
+    "body": "Schienenfahrzeuge haben an Bahnübergängen mit Andreaskreuz Vorrang (§ 19 StVO). Man nähert sich mit mäßiger Geschwindigkeit. Warten muss man vor dem Andreaskreuz, wenn sich ein Zug nähert, rotes Blinklicht oder gelbe und rote Lichtzeichen leuchten, Schranken sich senken oder geschlossen sind oder ein Bahnbediensteter Halt gebietet. Kann der Übergang wegen des Verkehrs nicht zügig überquert werden, wird ebenfalls vor dem Andreaskreuz gewartet.",
+    "bullets": []
+   },
+   {
+    "heading": "Wichtige Gebote und Verbote",
+    "body": "Zeichen 267 verbietet die Einfahrt, Zeichen 220 kennzeichnet die Einbahnstraße. Im verkehrsberuhigten Bereich (Zeichen 325.1) gilt Schrittgeschwindigkeit, Fußgänger dürfen die ganze Straßenbreite benutzen und Kinderspiele sind überall erlaubt; geparkt werden darf nur auf gekennzeichneten Flächen. Blaue runde Zeichen sind Gebote, etwa Zeichen 209 „Vorgeschriebene Fahrtrichtung rechts“.",
+    "bullets": [
+     "Verkehrsberuhigten Bereich verlassen: wie aus einem Grundstück, also mit höchster Sorgfalt"
     ]
-  },
-  {
-    "id": "de_026",
-    "category": "Besondere Situationen",
-    "module": "Bahnübergang",
-    "order": 2,
-    "title": "Bahnübergänge",
-    "minutes": 11,
-    "summary": "An Bahnübergängen haben Signale, Schranken und Sicht auf den Schienenbereich besondere Bedeutung.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "An Bahnübergängen haben Signale, Schranken und Sicht auf den Schienenbereich besondere Bedeutung.",
-        "bullets": [
-          "Niemals auf den Gleisen warten.",
-          "Bei Warnsignal oder geschlossener Schranke anhalten."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Niemals auf den Gleisen warten.",
-        "bullets": [
-          "Bei Warnsignal oder geschlossener Schranke anhalten.",
-          "Nur weiterfahren, wenn der Bereich frei ist."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Gleisbereich immer vollständig räumen können.",
-        "bullets": [
-          "Gleisbereich immer vollständig räumen können.",
-          "Warnsignale nicht umfahren."
-        ]
-      }
-    ],
-    "key_points": [
-      "Niemals auf den Gleisen warten.",
-      "Bei Warnsignal oder geschlossener Schranke anhalten.",
-      "Nur weiterfahren, wenn der Bereich frei ist."
-    ],
-    "exam_tips": [
-      "Gleisbereich immer vollständig räumen können.",
-      "Warnsignale nicht umfahren."
-    ],
-    "tags": [
-      "besondere situationen",
-      "bahnübergang",
-      "bahnübergänge"
+   }
+  ],
+  "key_points": [
+   "Kreisverkehr mit 215 + 205: Kreis hat Vorfahrt, beim Einfahren nicht blinken.",
+   "Bahnübergang: Warten bei Rotlicht, sich senkenden Schranken oder herannahendem Zug.",
+   "Verkehrsberuhigter Bereich: Schrittgeschwindigkeit, Parken nur auf markierten Flächen."
+  ],
+  "exam_tips": [
+   "In Bildfragen zum Kreisverkehr ist „blinken beim Einfahren“ fast immer die falsche Antwort.",
+   "Rote Ränder = Verbot, blaue Kreise = Gebot – so ordnen Sie unbekannte Zeichen schnell ein."
+  ],
+  "tags": [
+   "Kreisverkehr",
+   "Bahnübergang",
+   "Verkehrszeichen"
+  ],
+  "sources": [
+   "§ 8 Abs. 1a StVO",
+   "§ 10 StVO",
+   "§ 19 StVO",
+   "Anlage 2 StVO, Zeichen 209, 215, 220, 267",
+   "Anlage 3 StVO, Zeichen 325.1"
+  ]
+ },
+ {
+  "id": "de_umw_01",
+  "category": "Umweltschutz",
+  "module": "Umweltbewusst fahren",
+  "order": 11,
+  "title": "Kraftstoffsparend und vorausschauend fahren",
+  "minutes": 8,
+  "summary": "Wie Fahrweise, Reifendruck, Dachaufbauten und Zusatzverbraucher den Kraftstoffverbrauch und damit den CO₂-Ausstoß beeinflussen.",
+  "sections": [
+   {
+    "heading": "Fahrweise",
+    "body": "Wer vorausschauend fährt, muss seltener bremsen und wieder beschleunigen – das spart Kraftstoff. Früh hochschalten und im höchstmöglichen Gang mit niedriger Drehzahl fahren senkt den Verbrauch deutlich; als Faustwert gilt das Hochschalten bei etwa 2000 Umdrehungen pro Minute. Wer auf eine rote Ampel zurollt, lässt das Auto im eingelegten Gang ausrollen: Moderne Motoren schalten dabei die Kraftstoffzufuhr ab (Schubabschaltung), während im Leerlauf weiter Kraftstoff verbraucht wird.",
+    "bullets": [
+     "Im Gang rollen statt auskuppeln",
+     "Gleichmäßig fahren, unnötiges Beschleunigen vermeiden"
     ]
-  },
-  {
-    "id": "de_027",
-    "category": "Besondere Situationen",
-    "module": "Tunnel",
-    "order": 3,
-    "title": "Tunnel und Panne",
-    "minutes": 12,
-    "summary": "Im Tunnel sind Abstand, Beleuchtung und das Verhalten bei Pannen besonders wichtig.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Im Tunnel sind Abstand, Beleuchtung und das Verhalten bei Pannen besonders wichtig.",
-        "bullets": [
-          "Sicherheitsabstand einhalten.",
-          "Bei Panne möglichst eine sichere Stelle erreichen."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Sicherheitsabstand einhalten.",
-        "bullets": [
-          "Bei Panne möglichst eine sichere Stelle erreichen.",
-          "Notruf- und Fluchtinformationen beachten."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Im Tunnel keine unnötigen Wendemanöver.",
-        "bullets": [
-          "Im Tunnel keine unnötigen Wendemanöver.",
-          "Ruhe bewahren und Hinweise befolgen."
-        ]
-      }
-    ],
-    "key_points": [
-      "Sicherheitsabstand einhalten.",
-      "Bei Panne möglichst eine sichere Stelle erreichen.",
-      "Notruf- und Fluchtinformationen beachten."
-    ],
-    "exam_tips": [
-      "Im Tunnel keine unnötigen Wendemanöver.",
-      "Ruhe bewahren und Hinweise befolgen."
-    ],
-    "tags": [
-      "besondere situationen",
-      "tunnel",
-      "tunnel und panne"
+   },
+   {
+    "heading": "Fahrzeug und Zusatzverbraucher",
+    "body": "Zu niedriger Reifendruck erhöht den Rollwiderstand und damit den Verbrauch; deshalb regelmäßig prüfen und bei Beladung erhöhen. Dachboxen und Fahrradträger auf dem Dach erhöhen den Luftwiderstand und sollten nach Gebrauch abgebaut werden. Unnötiger Ballast im Kofferraum, Klimaanlage und Heckscheibenheizung kosten ebenfalls Energie. Mit steigender Geschwindigkeit wächst der Luftwiderstand überproportional.",
+    "bullets": [
+     "Reifendruck: Angaben im Tankdeckel oder in der Betriebsanleitung",
+     "Dachbox nach dem Urlaub abbauen"
     ]
-  },
-  {
-    "id": "de_028",
-    "category": "Besondere Situationen",
-    "module": "Einsatzfahrzeuge",
-    "order": 4,
-    "title": "Einsatzfahrzeuge und Rettungsgasse",
-    "minutes": 13,
-    "summary": "Einsatzfahrzeugen muss sicher und frühzeitig Platz geschaffen werden.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Einsatzfahrzeugen muss sicher und frühzeitig Platz geschaffen werden.",
-        "bullets": [
-          "Keine hektischen gefährlichen Manöver durchführen.",
-          "Rettungswege bei stockendem Verkehr freihalten."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Keine hektischen gefährlichen Manöver durchführen.",
-        "bullets": [
-          "Rettungswege bei stockendem Verkehr freihalten.",
-          "Umfeld prüfen bevor du Platz machst."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Platz schaffen, aber kontrolliert.",
-        "bullets": [
-          "Platz schaffen, aber kontrolliert.",
-          "Andere Verkehrsteilnehmer mitdenken."
-        ]
-      }
-    ],
-    "key_points": [
-      "Keine hektischen gefährlichen Manöver durchführen.",
-      "Rettungswege bei stockendem Verkehr freihalten.",
-      "Umfeld prüfen bevor du Platz machst."
-    ],
-    "exam_tips": [
-      "Platz schaffen, aber kontrolliert.",
-      "Andere Verkehrsteilnehmer mitdenken."
-    ],
-    "tags": [
-      "besondere situationen",
-      "einsatzfahrzeuge",
-      "einsatzfahrzeuge und rettungsgasse"
+   }
+  ],
+  "key_points": [
+   "Früh hochschalten, niedertourig fahren (etwa 2000/min).",
+   "Rollen im Gang nutzt die Schubabschaltung – Leerlauf verbraucht Kraftstoff.",
+   "Zu niedriger Reifendruck und Dachaufbauten erhöhen den Verbrauch."
+  ],
+  "exam_tips": [
+   "In der Prüfung ist „Auskuppeln beim Zurollen auf die Ampel“ eine typische falsche Antwort.",
+   "Höheres Tempo bedeutet nicht proportional, sondern überproportional mehr Verbrauch."
+  ],
+  "tags": [
+   "Umwelt",
+   "Kraftstoffsparen",
+   "Fahrweise"
+  ],
+  "sources": [
+   "Umweltbundesamt: Spritsparendes Fahren",
+   "ADAC: Spritspartipps",
+   "§ 1 Abs. 2 StVO"
+  ]
+ },
+ {
+  "id": "de_umw_02",
+  "category": "Umweltschutz",
+  "module": "Umweltbewusst fahren",
+  "order": 12,
+  "title": "Lärm, Abgase und Umweltzonen",
+  "minutes": 8,
+  "summary": "Verbote zum Schutz vor Lärm und Abgasen, Regeln für Umweltzonen und warum Kurzstrecken die Umwelt besonders belasten.",
+  "sections": [
+   {
+    "heading": "Unnötiger Lärm und Abgase (§ 30 StVO)",
+    "body": "Bei der Benutzung von Fahrzeugen sind unnötiger Lärm und vermeidbare Abgasbelästigungen verboten. Insbesondere ist es verboten, Fahrzeugmotoren unnötig laufen zu lassen und Fahrzeugtüren übermäßig laut zu schließen. Innerhalb geschlossener Ortschaften ist unnützes Hin- und Herfahren verboten, wenn andere dadurch belästigt werden. Dazu gehört auch das Warmlaufenlassen des Motors im Stand, etwa beim Eiskratzen.",
+    "bullets": [
+     "Motor beim Eiskratzen aus",
+     "Kein „Cruisen“ in der Innenstadt"
     ]
-  },
-  {
-    "id": "de_029",
-    "category": "Klasse B Zusatzstoff",
-    "module": "Fahrdynamik",
-    "order": 1,
-    "title": "Kurven, Schwerpunkt und Seitenkräfte",
-    "minutes": 14,
-    "summary": "Geschwindigkeit und Beladung beeinflussen die Stabilität eines Pkw besonders in Kurven.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Geschwindigkeit und Beladung beeinflussen die Stabilität eines Pkw besonders in Kurven.",
-        "bullets": [
-          "Vor der Kurve angemessen Geschwindigkeit reduzieren.",
-          "Abrupte Lenkbewegungen vermeiden."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Vor der Kurve angemessen Geschwindigkeit reduzieren.",
-        "bullets": [
-          "Abrupte Lenkbewegungen vermeiden.",
-          "Beladung kann Schwerpunkt und Fahrverhalten verändern."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Kurve vor dem Einlenken beurteilen.",
-        "bullets": [
-          "Kurve vor dem Einlenken beurteilen.",
-          "Ruhige Lenk- und Geschwindigkeitsänderungen."
-        ]
-      }
-    ],
-    "key_points": [
-      "Vor der Kurve angemessen Geschwindigkeit reduzieren.",
-      "Abrupte Lenkbewegungen vermeiden.",
-      "Beladung kann Schwerpunkt und Fahrverhalten verändern."
-    ],
-    "exam_tips": [
-      "Kurve vor dem Einlenken beurteilen.",
-      "Ruhige Lenk- und Geschwindigkeitsänderungen."
-    ],
-    "tags": [
-      "klasse b zusatzstoff",
-      "fahrdynamik",
-      "kurven, schwerpunkt und seitenkräfte"
+   },
+   {
+    "heading": "Umweltzonen",
+    "body": "Umweltzonen sind mit Zeichen 270.1 gekennzeichnet und enden mit Zeichen 270.2. In ihnen dürfen nur Kraftfahrzeuge fahren, die eine Plakette tragen, die durch ein Zusatzzeichen freigegeben ist – in der Regel die grüne Plakette (Schadstoffgruppe 4 nach der 35. BImSchV). Die Plakette muss sichtbar an der Windschutzscheibe angebracht sein.",
+    "bullets": []
+   },
+   {
+    "heading": "Kurzstrecken und Kaltstart",
+    "body": "Ein kalter Motor verbraucht mehr Kraftstoff und stößt mehr Schadstoffe aus, weil der Katalysator erst bei Betriebstemperatur richtig arbeitet. Gerade Kurzstrecken unter wenigen Kilometern belasten daher Umwelt und Motor überdurchschnittlich. Wer kann, geht kurze Wege zu Fuß, fährt Rad oder bildet Fahrgemeinschaften.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Unnötiges Laufenlassen des Motors ist nach § 30 StVO verboten – auch zum Warmlaufen.",
+   "Umweltzone: Zeichen 270.1, Einfahrt nur mit freigegebener Plakette.",
+   "Katalysator wirkt erst bei Betriebstemperatur."
+  ],
+  "exam_tips": [
+   "Achten Sie auf das Zusatzzeichen unter 270.1 – es nennt die erlaubten Plakettenfarben."
+  ],
+  "tags": [
+   "Lärm",
+   "Abgase",
+   "Umweltzone"
+  ],
+  "sources": [
+   "§ 30 Abs. 1 StVO",
+   "Anlage 2 StVO, Zeichen 270.1 und 270.2",
+   "35. BImSchV (Kennzeichnungsverordnung)",
+   "Umweltbundesamt: Umweltzonen"
+  ]
+ },
+ {
+  "id": "de_umw_03",
+  "category": "Umweltschutz",
+  "module": "Fahrzeug und Umwelt",
+  "order": 13,
+  "title": "Wartung, Betriebsstoffe und Entsorgung",
+  "minutes": 8,
+  "summary": "Umweltgerechter Umgang mit Altöl, Batterien, Reifen und Waschwasser sowie die Rolle von Wartung für Verbrauch und Emissionen.",
+  "sections": [
+   {
+    "heading": "Altöl und Betriebsstoffe",
+    "body": "Altöl ist ein gefährlicher Abfall: Ein Liter kann große Mengen Grundwasser verunreinigen. Wer Motoröl an Endverbraucher verkauft, muss gebrauchtes Öl bis zur Menge des gekauften Öls kostenlos zurücknehmen oder eine Annahmestelle in der Nähe nachweisen (§ 8 AltölV). Öl gehört niemals in den Gully, auf den Boden oder in den Hausmüll. Tropft Öl aus dem Fahrzeug, ist eine Werkstatt aufzusuchen.",
+    "bullets": [
+     "Altöl: Rückgabe beim Händler",
+     "Kühlmittel und Bremsflüssigkeit fachgerecht entsorgen"
     ]
-  },
-  {
-    "id": "de_030",
-    "category": "Klasse B Zusatzstoff",
-    "module": "Anhänger",
-    "order": 2,
-    "title": "Grundlagen Anhängerbetrieb",
-    "minutes": 10,
-    "summary": "Ein Anhänger verändert Länge, Wendigkeit, Bremsverhalten und Rückwärtsfahrt des Gespanns.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Ein Anhänger verändert Länge, Wendigkeit, Bremsverhalten und Rückwärtsfahrt des Gespanns.",
-        "bullets": [
-          "Mehr Platz für Kurven und Rangieren einplanen.",
-          "Kupplung und Sicherung kontrollieren."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Mehr Platz für Kurven und Rangieren einplanen.",
-        "bullets": [
-          "Kupplung und Sicherung kontrollieren.",
-          "Beladung und zulässige Werte beachten."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Gespann fährt anders als Solo-Pkw.",
-        "bullets": [
-          "Gespann fährt anders als Solo-Pkw.",
-          "Vor Abfahrt Verbindung kontrollieren."
-        ]
-      }
-    ],
-    "key_points": [
-      "Mehr Platz für Kurven und Rangieren einplanen.",
-      "Kupplung und Sicherung kontrollieren.",
-      "Beladung und zulässige Werte beachten."
-    ],
-    "exam_tips": [
-      "Gespann fährt anders als Solo-Pkw.",
-      "Vor Abfahrt Verbindung kontrollieren."
-    ],
-    "tags": [
-      "klasse b zusatzstoff",
-      "anhänger",
-      "grundlagen anhängerbetrieb"
+   },
+   {
+    "heading": "Waschen, Batterien und Reifen",
+    "body": "Wer sein Auto auf der Straße oder im Hof wäscht, lässt Öl- und Reinigerreste ungeklärt in die Kanalisation oder das Erdreich laufen; viele Gemeinden verbieten das deshalb. Waschanlagen haben Ölabscheider. Altbatterien und Starterbatterien gehören nicht in den Hausmüll, sondern zurück in den Handel oder zu Sammelstellen. Alte Reifen nimmt der Reifenhändler oder der Wertstoffhof an.",
+    "bullets": []
+   },
+   {
+    "heading": "Wartung spart Energie",
+    "body": "Ein regelmäßig gewartetes Fahrzeug verbraucht weniger und stößt weniger Schadstoffe aus. Luftfilter, Zündung und Reifen in gutem Zustand senken den Verbrauch. Die Abgasuntersuchung ist Teil der Hauptuntersuchung.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Altöl beim Händler zurückgeben – Rücknahmepflicht nach § 8 AltölV.",
+   "Auto in der Waschanlage mit Ölabscheider waschen.",
+   "Batterien und Reifen zurück zum Handel oder Wertstoffhof."
+  ],
+  "exam_tips": [
+   "Sätze wie „kleine Mengen Altöl in den Restmüll“ sind in der Prüfung immer falsch."
+  ],
+  "tags": [
+   "Umwelt",
+   "Altöl",
+   "Entsorgung",
+   "Wartung"
+  ],
+  "sources": [
+   "§ 8 Altölverordnung (AltölV)",
+   "Wasserhaushaltsgesetz § 5",
+   "Umweltbundesamt: Altöl",
+   "§ 29 StVZO"
+  ]
+ },
+ {
+  "id": "de_tec_01",
+  "category": "Fahrzeugtechnik",
+  "module": "Fahrwerk und Bremsen",
+  "order": 14,
+  "title": "Bremsen, ABS und ESP",
+  "minutes": 9,
+  "summary": "Wie die Bremsanlage funktioniert, was ABS und ESP leisten und wie man Bremsversagen und Überhitzung vermeidet.",
+  "sections": [
+   {
+    "heading": "Bremsanlage",
+    "body": "Die Betriebsbremse arbeitet hydraulisch: Bremsflüssigkeit überträgt die Pedalkraft auf die Radbremsen. Bremsflüssigkeit nimmt mit der Zeit Wasser auf; dadurch sinkt ihr Siedepunkt und es können Dampfblasen entstehen, die die Bremswirkung plötzlich verringern. Deshalb wird sie nach Herstellerangabe regelmäßig gewechselt. Bei langen Gefällen werden die Bremsen heiß und lassen nach (Fading) – besser einen kleineren Gang einlegen und die Motorbremse nutzen. Der Bremskraftverstärker arbeitet nur bei laufendem Motor.",
+    "bullets": [
+     "Rote Bremswarnleuchte: sofort anhalten und prüfen lassen",
+     "Bergab: gleicher Gang wie bergauf"
     ]
-  },
-  {
-    "id": "de_031",
-    "category": "Klasse B Zusatzstoff",
-    "module": "Assistenz",
-    "order": 3,
-    "title": "Fahrerassistenzsysteme",
-    "minutes": 11,
-    "summary": "Assistenzsysteme unterstützen den Fahrer, ihre Grenzen müssen aber bekannt sein.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Assistenzsysteme unterstützen den Fahrer, ihre Grenzen müssen aber bekannt sein.",
-        "bullets": [
-          "Sensoren können durch Wetter oder Verschmutzung beeinträchtigt werden.",
-          "Der Fahrer muss die Verkehrslage weiter überwachen."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Sensoren können durch Wetter oder Verschmutzung beeinträchtigt werden.",
-        "bullets": [
-          "Der Fahrer muss die Verkehrslage weiter überwachen.",
-          "Warnungen und Systemgrenzen beachten."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Assistenz ersetzt keine Aufmerksamkeit.",
-        "bullets": [
-          "Assistenz ersetzt keine Aufmerksamkeit.",
-          "Bei unklarer Systemfunktion selbst sicher übernehmen."
-        ]
-      }
-    ],
-    "key_points": [
-      "Sensoren können durch Wetter oder Verschmutzung beeinträchtigt werden.",
-      "Der Fahrer muss die Verkehrslage weiter überwachen.",
-      "Warnungen und Systemgrenzen beachten."
-    ],
-    "exam_tips": [
-      "Assistenz ersetzt keine Aufmerksamkeit.",
-      "Bei unklarer Systemfunktion selbst sicher übernehmen."
-    ],
-    "tags": [
-      "klasse b zusatzstoff",
-      "assistenz",
-      "fahrerassistenzsysteme"
+   },
+   {
+    "heading": "ABS und Bremsassistent",
+    "body": "Das Antiblockiersystem verhindert, dass die Räder bei einer Vollbremsung blockieren. Dadurch bleibt das Fahrzeug lenkbar, man kann also während der Bremsung einem Hindernis ausweichen. Bei einer Gefahrbremsung mit ABS tritt man das Bremspedal kräftig durch und hält den Druck; bei Schaltwagen zusätzlich die Kupplung treten. Das Pulsieren im Pedal ist normal. ABS verkürzt den Bremsweg nicht in jedem Fall – auf losem Schotter oder Neuschnee kann er sogar länger werden.",
+    "bullets": []
+   },
+   {
+    "heading": "ESP",
+    "body": "Das elektronische Stabilitätsprogramm erkennt, wenn das Fahrzeug über- oder untersteuert, und bremst einzelne Räder gezielt ab, um es zu stabilisieren. ESP kann die Grenzen der Physik nicht aufheben: Wer zu schnell in eine Kurve fährt, kann trotzdem von der Straße abkommen.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "ABS = lenkfähig bei Vollbremsung; Pedal voll durchtreten und halten.",
+   "Bremsflüssigkeit zieht Wasser – regelmäßig wechseln.",
+   "Lange Gefälle: Motorbremse nutzen, um Fading zu vermeiden."
+  ],
+  "exam_tips": [
+   "„ABS verkürzt den Bremsweg immer“ ist eine typische falsche Aussage.",
+   "Stotterbremsen ist mit ABS falsch – das macht das System selbst."
+  ],
+  "tags": [
+   "Bremsen",
+   "ABS",
+   "ESP",
+   "Fahrzeugtechnik"
+  ],
+  "sources": [
+   "§ 41 StVZO",
+   "ADAC: Bremsflüssigkeit und ABS",
+   "Herstellerangaben/Betriebsanleitung"
+  ]
+ },
+ {
+  "id": "de_tec_02",
+  "category": "Fahrzeugtechnik",
+  "module": "Fahrwerk und Bremsen",
+  "order": 15,
+  "title": "Reifen, Profil und Winterreifen",
+  "minutes": 9,
+  "summary": "Mindestprofiltiefe, Winterreifenpflicht mit Alpine-Symbol, Reifendruck und Verhalten bei Aquaplaning.",
+  "sections": [
+   {
+    "heading": "Profiltiefe und Zustand",
+    "body": "Die Hauptrillen eines Reifens müssen am ganzen Umfang mindestens 1,6 mm tief sein (§ 36 StVZO). Fachleute wie der ADAC empfehlen für Sommerreifen mindestens 3 mm und für Winterreifen mindestens 4 mm, weil die Haftung bei Nässe und Schnee darunter deutlich nachlässt. Am Fahrzeug dürfen nicht Diagonal- und Radialreifen gemischt werden. Der Reifendruck wird bei kalten Reifen nach Herstellerangabe geprüft.",
+    "bullets": [
+     "Gesetzliches Minimum: 1,6 mm",
+     "Empfehlung: Sommer 3 mm, Winter 4 mm"
     ]
-  },
-  {
-    "id": "de_032",
-    "category": "Klasse B Zusatzstoff",
-    "module": "Elektromobilität",
-    "order": 4,
-    "title": "Elektro- und Hybridfahrzeuge",
-    "minutes": 12,
-    "summary": "Elektrofahrzeuge haben besondere Energie-, Rekuperations- und Geräuscheigenschaften.",
-    "sections": [
-      {
-        "heading": "Grundwissen",
-        "body": "Elektrofahrzeuge haben besondere Energie-, Rekuperations- und Geräuscheigenschaften.",
-        "bullets": [
-          "Mit leiserem Fahrzeuggeräusch bei niedriger Geschwindigkeit rechnen.",
-          "Rekuperation kann das Verzögerungsverhalten beeinflussen."
-        ]
-      },
-      {
-        "heading": "Sichere Anwendung",
-        "body": "Mit leiserem Fahrzeuggeräusch bei niedriger Geschwindigkeit rechnen.",
-        "bullets": [
-          "Rekuperation kann das Verzögerungsverhalten beeinflussen.",
-          "Lade- und Hochvoltsysteme nur sachgerecht bedienen."
-        ]
-      },
-      {
-        "heading": "Prüfungstipp",
-        "body": "Andere können ein leises Fahrzeug später wahrnehmen.",
-        "bullets": [
-          "Andere können ein leises Fahrzeug später wahrnehmen.",
-          "Fahrzeughinweise und Warnungen beachten."
-        ]
-      }
-    ],
-    "key_points": [
-      "Mit leiserem Fahrzeuggeräusch bei niedriger Geschwindigkeit rechnen.",
-      "Rekuperation kann das Verzögerungsverhalten beeinflussen.",
-      "Lade- und Hochvoltsysteme nur sachgerecht bedienen."
-    ],
-    "exam_tips": [
-      "Andere können ein leises Fahrzeug später wahrnehmen.",
-      "Fahrzeughinweise und Warnungen beachten."
-    ],
-    "tags": [
-      "klasse b zusatzstoff",
-      "elektromobilität",
-      "elektro- und hybridfahrzeuge"
+   },
+   {
+    "heading": "Winterreifenpflicht",
+    "body": "Bei Glatteis, Schneeglätte, Schneematsch, Eisglätte oder Reifglätte darf ein Kraftfahrzeug nur mit Reifen gefahren werden, die die Anforderungen des § 36 Abs. 4 StVZO erfüllen (§ 2 Abs. 3a StVO). Seit dem 1. Oktober 2024 sind das nur noch Reifen mit dem Alpine-Symbol (Bergpiktogramm mit Schneeflocke); reine M+S-Reifen genügen nicht mehr. Die Pflicht ist situativ, nicht an ein Datum gebunden. Wer gegen sie verstößt, muss mit Bußgeld und einem Punkt rechnen.",
+    "bullets": []
+   },
+   {
+    "heading": "Aquaplaning",
+    "body": "Bei Wasser auf der Fahrbahn kann sich ein Wasserkeil unter den Reifen schieben, das Fahrzeug verliert den Kontakt zur Straße. Anzeichen: Die Lenkung wird plötzlich leicht. Dann auskuppeln, nicht bremsen und das Lenkrad gerade halten, bis die Reifen wieder greifen. Vorbeugend helfen gute Profiltiefe und angepasste Geschwindigkeit.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Mindestprofil 1,6 mm (§ 36 StVZO).",
+   "Winterliche Glätte: nur Reifen mit Alpine-Symbol (seit 1.10.2024).",
+   "Aquaplaning: auskuppeln, nicht bremsen, nicht lenken."
+  ],
+  "exam_tips": [
+   "Die Winterreifenpflicht hat kein festes Datum – „von Oktober bis Ostern“ ist nur eine Faustregel."
+  ],
+  "tags": [
+   "Reifen",
+   "Winterreifen",
+   "Aquaplaning"
+  ],
+  "sources": [
+   "§ 36 StVZO",
+   "§ 2 Abs. 3a StVO",
+   "ADAC: Alpine-Symbol ist Pflicht beim Winterreifen (2024)"
+  ]
+ },
+ {
+  "id": "de_tec_03",
+  "category": "Fahrzeugtechnik",
+  "module": "Licht und Kontrolle",
+  "order": 16,
+  "title": "Beleuchtung, Kontrollleuchten und Hauptuntersuchung",
+  "minutes": 9,
+  "summary": "Wann welches Licht benutzt wird, was Kontrollleuchten bedeuten und welche Fristen für die Hauptuntersuchung gelten.",
+  "sections": [
+   {
+    "heading": "Beleuchtung (§ 17 StVO)",
+    "body": "Während der Dämmerung, bei Dunkelheit oder wenn die Sichtverhältnisse es erfordern, sind die vorgeschriebenen Beleuchtungseinrichtungen zu benutzen. Nur mit Standlicht darf nicht gefahren werden. Fernlicht ist rechtzeitig abzublenden, wenn ein Fahrzeug entgegenkommt oder mit geringem Abstand vorausfährt. Nebelscheinwerfer dürfen nur bei erheblicher Sichtbehinderung durch Nebel, Schneefall oder Regen eingeschaltet werden, die Nebelschlussleuchte nur, wenn durch Nebel die Sichtweite unter 50 m liegt.",
+    "bullets": [
+     "Nebelschlussleuchte: Nebel und Sicht unter 50 m",
+     "Bei Beladung Leuchtweite anpassen"
     ]
-  }
+   },
+   {
+    "heading": "Kontrollleuchten",
+    "body": "Rote Kontrollleuchten zeigen sicherheitskritische Störungen an, etwa zu geringen Öldruck, Bremsfehler oder zu hohe Kühlmitteltemperatur – dann so bald wie möglich anhalten und den Motor abstellen. Gelbe Leuchten weisen auf Störungen hin, die bald in einer Werkstatt geprüft werden müssen, etwa die Motorkontrollleuchte. Grüne und blaue Leuchten informieren über eingeschaltete Funktionen, z. B. Blinker oder Fernlicht.",
+    "bullets": []
+   },
+   {
+    "heading": "Hauptuntersuchung",
+    "body": "Neue Pkw müssen erstmals nach 36 Monaten zur Hauptuntersuchung, danach alle 24 Monate (§ 29 und Anlage VIII StVZO). Die Abgasuntersuchung ist Teil der HU. Die Prüfplakette am hinteren Kennzeichen zeigt, wann die nächste HU fällig ist: Die Zahl in der Mitte ist das Jahr, die oben stehende Zahl der Monat.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Nebelschlussleuchte nur bei Nebel mit Sicht unter 50 m.",
+   "Rot = anhalten; Gelb = Werkstatt; Grün/Blau = Info.",
+   "HU Pkw: erstmals nach 36 Monaten, dann alle 24 Monate."
+  ],
+  "exam_tips": [
+   "Achten Sie bei Lichtfragen darauf, ob „Nebelscheinwerfer“ oder „Nebelschlussleuchte“ gefragt ist."
+  ],
+  "tags": [
+   "Licht",
+   "Kontrollleuchten",
+   "Hauptuntersuchung"
+  ],
+  "sources": [
+   "§ 17 StVO",
+   "§ 29 StVZO",
+   "Anlage VIII StVZO",
+   "§ 23 StVO"
+  ]
+ },
+ {
+  "id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "module": "Geschwindigkeit",
+  "order": 17,
+  "title": "Zulässige Höchstgeschwindigkeiten",
+  "minutes": 9,
+  "summary": "Die allgemeinen Tempolimits für Pkw innerorts, außerorts und auf Autobahnen, die Richtgeschwindigkeit und Sonderfälle wie Anhänger und Schneeketten.",
+  "sections": [
+   {
+    "heading": "Allgemeine Höchstgeschwindigkeiten (§ 3 Abs. 3 StVO)",
+    "body": "Innerhalb geschlossener Ortschaften gilt für alle Kraftfahrzeuge 50 km/h. Außerhalb geschlossener Ortschaften dürfen Pkw und andere Kfz bis 3,5 t höchstens 100 km/h fahren. Pkw mit Anhänger, Lkw über 3,5 t bis 7,5 t und Busse sind außerorts auf 80 km/h begrenzt. Diese Außerorts-Grenzen gelten nicht auf Autobahnen und nicht auf Straßen, deren Fahrbahnen baulich getrennt sind oder die mindestens zwei markierte Fahrstreifen pro Richtung haben.",
+    "bullets": [
+     "Innerorts 50, außerorts 100 (Pkw)",
+     "Pkw mit Anhänger: 80 – auch auf der Autobahn"
+    ]
+   },
+   {
+    "heading": "Autobahn und Richtgeschwindigkeit",
+    "body": "Für Pkw gibt es auf Autobahnen kein allgemeines Tempolimit; empfohlen wird eine Richtgeschwindigkeit von 130 km/h. Sie gilt auch auf Außerortsstraßen mit baulich getrennten Fahrbahnen oder mindestens zwei markierten Fahrstreifen je Richtung. Wer schneller fährt und in einen Unfall verwickelt wird, kann trotz fehlenden Verschuldens teilweise haften. Mit Schneeketten sind höchstens 50 km/h erlaubt (§ 3 Abs. 4 StVO).",
+    "bullets": [
+     "Richtgeschwindigkeit: 130 km/h",
+     "Schneeketten: max. 50 km/h"
+    ]
+   },
+   {
+    "heading": "Zonen und Schrittgeschwindigkeit",
+    "body": "Zeichen 274.1 kennzeichnet eine Tempo-30-Zone; die Begrenzung gilt bis zum Zonenende (274.2), auch nach Kreuzungen. Im verkehrsberuhigten Bereich und beim Vorbeifahren an Bussen mit Warnblinklicht gilt Schrittgeschwindigkeit. Ein Geschwindigkeitszeichen (274) gilt dagegen bis zu seiner Aufhebung oder bis zum Ende der Strecke, auf die ein Zusatzzeichen hinweist.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Pkw: innerorts 50, außerorts 100, Autobahn Richtgeschwindigkeit 130.",
+   "Pkw mit Anhänger: außerorts und auf Autobahnen 80 km/h (100 nur mit Tempo-100-Zulassung).",
+   "Schneeketten: höchstens 50 km/h."
+  ],
+  "exam_tips": [
+   "Richtgeschwindigkeit ist eine Empfehlung, keine Höchstgeschwindigkeit – Prüfungsfragen spielen mit diesem Unterschied."
+  ],
+  "tags": [
+   "Geschwindigkeit",
+   "Tempolimit",
+   "Richtgeschwindigkeit"
+  ],
+  "sources": [
+   "§ 3 Abs. 3 und 4 StVO",
+   "§ 18 Abs. 5 StVO",
+   "Autobahn-Richtgeschwindigkeits-Verordnung",
+   "Anlage 2 StVO, Zeichen 274, 274.1"
+  ]
+ },
+ {
+  "id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "module": "Geschwindigkeit",
+  "order": 18,
+  "title": "Angepasste Geschwindigkeit, Sicht und Witterung",
+  "minutes": 9,
+  "summary": "Warum die erlaubte Höchstgeschwindigkeit nicht immer die richtige ist: Fahren auf Sicht, Nebel, Glätte und Wildwechsel.",
+  "sections": [
+   {
+    "heading": "Fahren auf Sicht (§ 3 Abs. 1 StVO)",
+    "body": "Wer ein Fahrzeug führt, darf nur so schnell fahren, dass er es ständig beherrscht. Die Geschwindigkeit ist den Straßen-, Verkehrs-, Sicht- und Wetterverhältnissen sowie den persönlichen Fähigkeiten und den Eigenschaften von Fahrzeug und Ladung anzupassen. Man darf nur so schnell fahren, dass man innerhalb der übersehbaren Strecke halten kann. Auf Straßen, die so schmal sind, dass entgegenkommende Fahrzeuge gefährdet werden könnten, muss man sogar innerhalb der Hälfte der übersehbaren Strecke halten können.",
+    "bullets": [
+     "Anhalteweg ≤ Sichtweite",
+     "Schmale Straße: Anhalteweg ≤ halbe Sichtweite"
+    ]
+   },
+   {
+    "heading": "Nebel, Schnee und Regen",
+    "body": "Beträgt die Sichtweite durch Nebel, Schneefall oder Regen weniger als 50 m, darf nicht schneller als 50 km/h gefahren werden, wenn nicht eine geringere Geschwindigkeit geboten ist. Die Leitpfosten am Straßenrand stehen in der Regel im Abstand von 50 m und helfen beim Schätzen der Sichtweite. Bei Glätte verlängert sich der Bremsweg um ein Vielfaches.",
+    "bullets": [
+     "Sicht unter 50 m: höchstens 50 km/h"
+    ]
+   },
+   {
+    "heading": "Zu langsam und Wildwechsel",
+    "body": "Ohne triftigen Grund darf man nicht so langsam fahren, dass der Verkehrsfluss behindert wird (§ 3 Abs. 2 StVO). Bei Wildwechsel (Zeichen 142) gilt: Tempo reduzieren, bei Tieren auf der Straße abblenden, hupen und bremsen. Ein riskantes Ausweichmanöver ist oft gefährlicher als der Zusammenstoß mit einem kleinen Tier.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Sicht unter 50 m durch Nebel, Schnee oder Regen: max. 50 km/h.",
+   "Fahren auf Sicht: innerhalb der übersehbaren Strecke anhalten können.",
+   "Leitpfosten stehen in der Regel 50 m auseinander."
+  ],
+  "exam_tips": [
+   "Ist die Höchstgeschwindigkeit 100 km/h und die Sicht 40 m, ist 100 km/h trotzdem verboten – die Sichtregel geht vor."
+  ],
+  "tags": [
+   "Angepasste Geschwindigkeit",
+   "Sicht",
+   "Nebel",
+   "Wild"
+  ],
+  "sources": [
+   "§ 3 Abs. 1 und 2 StVO",
+   "Anlage 1 StVO, Zeichen 142",
+   "ADAC: Wildunfall"
+  ]
+ },
+ {
+  "id": "de_ges_03",
+  "category": "Geschwindigkeit und Abstand",
+  "module": "Abstand",
+  "order": 19,
+  "title": "Sicherheitsabstand",
+  "minutes": 8,
+  "summary": "Wie groß der Abstand zum Vorausfahrenden sein muss, welche Faustregeln gelten und welche Sonderregeln für Lkw bestehen.",
+  "sections": [
+   {
+    "heading": "Ausreichender Abstand (§ 4 Abs. 1 StVO)",
+    "body": "Der Abstand zu einem vorausfahrenden Fahrzeug muss in der Regel so groß sein, dass auch dann hinter ihm gehalten werden kann, wenn es plötzlich gebremst wird. Wer vorausfährt, darf nicht ohne zwingenden Grund stark bremsen. Als Faustregel außerorts gilt der „halbe Tacho“: Abstand in Metern = Hälfte der gefahrenen Geschwindigkeit in km/h. Das entspricht etwa dem Weg, der in 1,8 Sekunden zurückgelegt wird – deshalb auch die 2-Sekunden-Regel.",
+    "bullets": [
+     "100 km/h → mindestens 50 m",
+     "Zählen: „einundzwanzig, zweiundzwanzig“"
+    ]
+   },
+   {
+    "heading": "Wann mehr Abstand nötig ist",
+    "body": "Bei Nässe, Glätte, schlechter Sicht, mit Anhänger oder schwerer Beladung verlängert sich der Bremsweg – der Abstand ist entsprechend zu vergrößern. Hinter Motorrädern und Lkw sollte mehr Platz bleiben, weil man an Lkw nicht vorbeisieht. Ein zu geringer Abstand ist eine der häufigsten Unfallursachen auf Autobahnen.",
+    "bullets": []
+   },
+   {
+    "heading": "Lkw und lange Fahrzeuge",
+    "body": "Lkw über 3,5 t und Busse müssen auf Autobahnen bei mehr als 50 km/h mindestens 50 m Abstand halten (§ 4 Abs. 3 StVO). Langsame Fahrzeuge und Züge über 7 m Länge müssen außerorts so viel Abstand halten, dass ein Überholender sich vor ihnen einordnen kann (§ 4 Abs. 2 StVO).",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Faustregel: halber Tacho in Metern bzw. 2 Sekunden.",
+   "Kein starkes Bremsen ohne zwingenden Grund.",
+   "Lkw über 3,5 t und Busse auf Autobahnen: mindestens 50 m Abstand bei über 50 km/h."
+  ],
+  "exam_tips": [
+   "Rechenfragen: halber Tacho – bei 80 km/h also 40 m."
+  ],
+  "tags": [
+   "Abstand",
+   "Halber Tacho",
+   "Sicherheitsabstand"
+  ],
+  "sources": [
+   "§ 4 StVO",
+   "ADAC: Abstand halten – Faustregeln"
+  ]
+ },
+ {
+  "id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "module": "Autobahn",
+  "order": 20,
+  "title": "Autobahn und Kraftfahrstraße",
+  "minutes": 9,
+  "summary": "Wer Autobahnen benutzen darf, wie man richtig einfährt und ausfährt und welche Verbote dort gelten.",
+  "sections": [
+   {
+    "heading": "Wer darf auf die Autobahn?",
+    "body": "Autobahnen (Zeichen 330.1) und Kraftfahrstraßen (Zeichen 331.1) dürfen nur mit Kraftfahrzeugen benutzt werden, deren durch die Bauart bestimmte Höchstgeschwindigkeit mehr als 60 km/h beträgt; das gilt auch für Anhänger. Fahrzeug und Ladung dürfen zusammen nicht höher als 4 m und nicht breiter als 2,55 m sein. Fußgänger dürfen Autobahnen nicht betreten (§ 18 StVO).",
+    "bullets": []
+   },
+   {
+    "heading": "Einfahren und Ausfahren",
+    "body": "Auf Autobahnen darf nur an den gekennzeichneten Anschlussstellen eingefahren werden. Der Verkehr auf der durchgehenden Fahrbahn hat Vorfahrt (§ 18 Abs. 3 StVO). Der Beschleunigungsstreifen dient dazu, die Geschwindigkeit an den fließenden Verkehr anzupassen; dabei wird geblinkt. Ausgefahren wird nur an den gekennzeichneten Ausfahrten. Wer eine Ausfahrt verpasst, fährt bis zur nächsten weiter.",
+    "bullets": []
+   },
+   {
+    "heading": "Verbote auf der Autobahn",
+    "body": "Wenden und Rückwärtsfahren sind verboten – auch auf dem Seitenstreifen oder in der Ausfahrt. Halten ist auf Autobahnen verboten, auch auf den Seitenstreifen (§ 18 Abs. 8 StVO). Nur wer liegen bleibt, darf auf dem Seitenstreifen stehen und muss das Fahrzeug sichern.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Autobahn nur für Kfz mit bauartbedingter Höchstgeschwindigkeit über 60 km/h.",
+   "Durchgehende Fahrbahn hat Vorfahrt vor Einfahrenden.",
+   "Wenden, Rückwärtsfahren und Halten sind auf der Autobahn verboten."
+  ],
+  "exam_tips": [
+   "„Ausfahrt verpasst, kurz rückwärts fahren“ ist immer falsch – auch auf dem Seitenstreifen."
+  ],
+  "tags": [
+   "Autobahn",
+   "Kraftfahrstraße",
+   "Einfahren"
+  ],
+  "sources": [
+   "§ 18 StVO",
+   "Anlage 3 StVO, Zeichen 330.1, 331.1"
+  ]
+ },
+ {
+  "id": "de_bes_02",
+  "category": "Besondere Situationen",
+  "module": "Notfälle im Verkehr",
+  "order": 21,
+  "title": "Einsatzfahrzeuge, Rettungsgasse und Stau",
+  "minutes": 9,
+  "summary": "Wie man Einsatzfahrzeugen Platz macht, wie die Rettungsgasse gebildet wird und wie man ein Stauende absichert.",
+  "sections": [
+   {
+    "heading": "Blaues Blinklicht und Einsatzhorn (§ 38 StVO)",
+    "body": "Blaues Blinklicht zusammen mit dem Einsatzhorn ordnet an: Alle übrigen Verkehrsteilnehmer haben sofort freie Bahn zu schaffen. Das kann bedeuten, an den Rand zu fahren, anzuhalten oder bei Rot vorsichtig in die Kreuzung zu rollen, ohne andere zu gefährden. Blaues Blinklicht allein dient nur der Warnung an Unfall- oder Einsatzstellen, bei Einsatzfahrten oder zur Begleitung von Fahrzeugen.",
+    "bullets": [
+     "Blaulicht + Horn: sofort Platz machen",
+     "Blaulicht allein: Warnung"
+    ]
+   },
+   {
+    "heading": "Rettungsgasse (§ 11 Abs. 2 StVO)",
+    "body": "Sobald Fahrzeuge auf Autobahnen sowie auf Außerortsstraßen mit mindestens zwei Fahrstreifen für eine Richtung mit Schrittgeschwindigkeit fahren oder stehen, müssen sie eine freie Gasse für Polizei- und Hilfsfahrzeuge bilden – zwischen dem äußerst linken und dem unmittelbar rechts daneben liegenden Fahrstreifen. Bei drei Fahrstreifen weicht also der linke Streifen nach links aus, die beiden anderen nach rechts. Die Gasse wird schon gebildet, bevor ein Einsatzfahrzeug zu hören ist.",
+    "bullets": []
+   },
+   {
+    "heading": "Stauende sichern",
+    "body": "Wer sich einem Stau nähert, darf das Warnblinklicht einschalten, um den nachfolgenden Verkehr zu warnen (§ 16 Abs. 2 StVO). Abstand halten und den Rückspiegel beobachten – Auffahrunfälle am Stauende sind besonders gefährlich.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Rettungsgasse zwischen dem äußerst linken und dem rechts daneben liegenden Fahrstreifen.",
+   "Rettungsgasse schon bei Schrittgeschwindigkeit bilden, nicht erst bei Sirene.",
+   "Blaulicht + Einsatzhorn = sofort freie Bahn schaffen."
+  ],
+  "exam_tips": [
+   "Bei drei Streifen: links nach links, Mitte und rechts nach rechts."
+  ],
+  "tags": [
+   "Rettungsgasse",
+   "Einsatzfahrzeug",
+   "Stau"
+  ],
+  "sources": [
+   "§ 11 Abs. 2 StVO",
+   "§ 38 StVO",
+   "§ 16 Abs. 2 StVO"
+  ]
+ },
+ {
+  "id": "de_bes_03",
+  "category": "Besondere Situationen",
+  "module": "Notfälle im Verkehr",
+  "order": 22,
+  "title": "Panne, Unfall und Erste Hilfe",
+  "minutes": 9,
+  "summary": "Wie man ein liegengebliebenes Fahrzeug sichert, welche Pflichten nach einem Unfall bestehen und welche Ausrüstung im Pkw sein muss.",
+  "sections": [
+   {
+    "heading": "Liegenbleiben (§ 15 StVO)",
+    "body": "Bleibt ein mehrspuriges Fahrzeug an einer Stelle liegen, an der es nicht rechtzeitig als stehendes Hindernis erkannt werden kann, ist sofort das Warnblinklicht einzuschalten. Danach ist mindestens ein auffällig warnendes Zeichen, etwa das Warndreieck, gut sichtbar in ausreichender Entfernung aufzustellen – bei schnellem Verkehr in etwa 100 m Entfernung. Auf der Autobahn ziehen alle Insassen Warnwesten an und warten hinter der Schutzplanke.",
+    "bullets": [
+     "Reihenfolge: Warnblinker, Warnweste, Warndreieck"
+    ]
+   },
+   {
+    "heading": "Pflichten nach einem Unfall (§ 34 StVO)",
+    "body": "Nach einem Verkehrsunfall hat jeder Beteiligte unverzüglich zu halten, den Verkehr zu sichern und bei geringfügigem Schaden unverzüglich beiseite zu fahren. Er muss sich über die Unfallfolgen vergewissern, Verletzten helfen und anderen Beteiligten seine Beteiligung und auf Verlangen Name und Anschrift angeben. Wer sich unerlaubt vom Unfallort entfernt, macht sich nach § 142 StGB strafbar. Unfallspuren dürfen nicht beseitigt werden, bevor die notwendigen Feststellungen getroffen sind.",
+    "bullets": []
+   },
+   {
+    "heading": "Ausrüstung und Erste Hilfe",
+    "body": "In jedem Pkw müssen ein Warndreieck, eine Warnweste und ein Verbandkasten mitgeführt werden. Erste Hilfe zu leisten ist Pflicht, soweit sie zumutbar ist; unterlassene Hilfeleistung ist strafbar (§ 323c StGB). Der europaweite Notruf lautet 112.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Warndreieck bei schnellem Verkehr etwa 100 m hinter dem Fahrzeug.",
+   "Nach einem Unfall: halten, sichern, helfen, Daten angeben.",
+   "Pflichtausrüstung Pkw: Warndreieck, Warnweste, Verbandkasten."
+  ],
+  "exam_tips": [
+   "Unfallflucht ist auch bei reinem Sachschaden strafbar – bei einem geparkten Auto muss man angemessen warten oder die Polizei informieren."
+  ],
+  "tags": [
+   "Panne",
+   "Unfall",
+   "Erste Hilfe",
+   "Warndreieck"
+  ],
+  "sources": [
+   "§ 15 StVO",
+   "§ 16 StVO",
+   "§ 34 StVO",
+   "§ 142 StGB",
+   "§ 323c StGB",
+   "§ 35h StVZO",
+   "§ 53a StVZO"
+  ]
+ },
+ {
+  "id": "de_zus_01",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Anhalteweg",
+  "order": 23,
+  "title": "Reaktionsweg, Bremsweg und Anhalteweg berechnen",
+  "minutes": 10,
+  "summary": "Die Faustformeln der Fahrschule für Reaktionsweg, normalen Bremsweg, Gefahrbremsung und Anhalteweg mit Rechenbeispielen.",
+  "sections": [
+   {
+    "heading": "Die Faustformeln",
+    "body": "Der Anhalteweg setzt sich aus Reaktionsweg und Bremsweg zusammen. Für den Reaktionsweg rechnet man (Geschwindigkeit ÷ 10) × 3, das entspricht etwa einer Sekunde Reaktionszeit. Für den normalen Bremsweg rechnet man (Geschwindigkeit ÷ 10) × (Geschwindigkeit ÷ 10). Bei einer Gefahrbremsung halbiert sich dieser Wert ungefähr: (Geschwindigkeit ÷ 10)² ÷ 2. Die Formeln liefern Näherungswerte für trockene Fahrbahn.",
+    "bullets": [
+     "Reaktionsweg = (v/10) × 3",
+     "Bremsweg = (v/10)²",
+     "Gefahrbremsung = (v/10)² ÷ 2"
+    ]
+   },
+   {
+    "heading": "Was die Formeln zeigen",
+    "body": "Der Bremsweg wächst mit dem Quadrat der Geschwindigkeit: Bei doppelter Geschwindigkeit wird er viermal so lang, bei dreifacher neunmal so lang. Der Reaktionsweg wächst dagegen nur linear. Bei 50 km/h beträgt der Anhalteweg mit normaler Bremsung 15 m + 25 m = 40 m, bei 100 km/h 30 m + 100 m = 130 m. Nässe, Schnee, schlechte Reifen und Beladung verlängern den Bremsweg zusätzlich; Müdigkeit oder Ablenkung verlängern den Reaktionsweg.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "50 km/h: Reaktionsweg 15 m, Bremsweg 25 m, Anhalteweg 40 m.",
+   "100 km/h: Reaktionsweg 30 m, Bremsweg 100 m, Anhalteweg 130 m.",
+   "Doppelte Geschwindigkeit = vierfacher Bremsweg."
+  ],
+  "exam_tips": [
+   "Lesen Sie genau, ob nach Reaktionsweg, Bremsweg oder Anhalteweg gefragt ist – alle drei Werte stehen oft als Antworten zur Auswahl.",
+   "Bei „Gefahrbremsung“ den normalen Bremsweg halbieren."
+  ],
+  "tags": [
+   "Anhalteweg",
+   "Bremsweg",
+   "Reaktionsweg",
+   "Rechnen"
+  ],
+  "sources": [
+   "Faustformeln der Fahrschulausbildung (Anhalteweg)",
+   "ADAC: Bremsweg und Anhalteweg berechnen",
+   "§ 3 Abs. 1 StVO"
+  ]
+ },
+ {
+  "id": "de_zus_02",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Anhänger",
+  "order": 24,
+  "title": "Fahrerlaubnis B, B96 und BE – welcher Anhänger ist erlaubt?",
+  "minutes": 10,
+  "summary": "Welche Massen mit Klasse B, mit der Schlüsselzahl 96 und mit Klasse BE gezogen werden dürfen und wo die Werte im Fahrzeugschein stehen.",
+  "sections": [
+   {
+    "heading": "Klasse B",
+    "body": "Mit Klasse B dürfen Kraftfahrzeuge bis 3500 kg zulässiger Gesamtmasse mit höchstens acht Sitzplätzen außer dem Fahrersitz gefahren werden (§ 6 FeV). Dazu darf ein Anhänger bis 750 kg zulässiger Gesamtmasse gezogen werden. Ein schwererer Anhänger ist erlaubt, wenn die zulässige Gesamtmasse der Kombination 3500 kg nicht übersteigt. Entscheidend sind immer die zulässigen Gesamtmassen laut Papieren, nicht das tatsächliche Gewicht.",
+    "bullets": [
+     "Anhänger ≤ 750 kg: immer mit B",
+     "Anhänger > 750 kg: Zug insgesamt ≤ 3500 kg"
+    ]
+   },
+   {
+    "heading": "B96 und BE",
+    "body": "Die Schlüsselzahl 96 erweitert Klasse B auf Fahrzeugkombinationen bis 4250 kg zulässiger Gesamtmasse, wenn der Anhänger mehr als 750 kg hat. Dafür ist eine Fahrerschulung in der Fahrschule nötig, aber keine Prüfung. Mit Klasse BE dürfen Anhänger bis 3500 kg zulässiger Gesamtmasse gezogen werden; dafür ist eine praktische Prüfung erforderlich.",
+    "bullets": []
+   },
+   {
+    "heading": "Anhängelast des Zugfahrzeugs",
+    "body": "Unabhängig von der Fahrerlaubnis darf die vom Hersteller festgelegte Anhängelast nicht überschritten werden. Sie steht in der Zulassungsbescheinigung Teil I (Felder O.1 gebremst und O.2 ungebremst). Ungebremste Anhänger dürfen höchstens halb so schwer sein wie das Leergewicht des Zugfahrzeugs und höchstens 750 kg wiegen.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "B: Anhänger bis 750 kg oder Zug bis 3500 kg.",
+   "B96: Zug bis 4250 kg, Schulung ohne Prüfung.",
+   "BE: Anhänger bis 3500 kg."
+  ],
+  "exam_tips": [
+   "Rechnen Sie immer mit den zulässigen Gesamtmassen beider Fahrzeuge aus den Papieren."
+  ],
+  "tags": [
+   "Anhänger",
+   "Fahrerlaubnis",
+   "B96",
+   "BE"
+  ],
+  "sources": [
+   "§ 6 FeV",
+   "§ 6a FeV",
+   "§ 42 StVZO",
+   "ADAC: Anhängerführerschein B96"
+  ]
+ },
+ {
+  "id": "de_zus_03",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Anhänger",
+  "order": 25,
+  "title": "Fahren mit Anhänger",
+  "minutes": 9,
+  "summary": "Höchstgeschwindigkeiten und Tempo-100-Zulassung, Stützlast, Beladen des Anhängers, Pendeln und Rückwärtsfahren.",
+  "sections": [
+   {
+    "heading": "Geschwindigkeit und Tempo 100",
+    "body": "Pkw mit Anhänger dürfen außerorts und auf Autobahnen höchstens 80 km/h fahren (§ 3 Abs. 3, § 18 Abs. 5 StVO). Auf Autobahnen sind 100 km/h erlaubt, wenn die Voraussetzungen der 9. Ausnahmeverordnung zur StVO erfüllt sind: unter anderem ABS am Zugfahrzeug, bestimmte Massenverhältnisse, eine Eintragung in den Fahrzeugpapieren und die Tempo-100-Plakette am Heck des Anhängers. In Wohnwagen dürfen während der Fahrt keine Personen mitfahren (§ 21 Abs. 1 StVO).",
+    "bullets": []
+   },
+   {
+    "heading": "Stützlast und Beladung",
+    "body": "Die Stützlast ist die Kraft, mit der die Deichsel auf die Anhängerkupplung drückt. Bei Anhängern bis 3,5 t muss sie mindestens 4 % des tatsächlichen Anhängergewichts betragen, mehr als 25 kg sind dafür nicht erforderlich (§ 44 StVZO). Die vom Hersteller angegebene maximale Stützlast für Fahrzeug und Kupplung darf nicht überschritten werden. Schwere Ladung gehört tief und über die Achse des Anhängers.",
+    "bullets": []
+   },
+   {
+    "heading": "Fahrverhalten",
+    "body": "Gespanne haben einen längeren Bremsweg und brauchen in Kurven mehr Platz. Beginnt der Anhänger zu pendeln, bremst man kräftig und hält das Lenkrad gerade, statt gegenzulenken. Beim Rückwärtsfahren lenkt man entgegengesetzt zur gewünschten Richtung des Anhängers. Wenn der Anhänger die Sicht nach hinten verdeckt, sind zusätzliche Außenspiegel notwendig.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Gespann: 80 km/h, mit Tempo-100-Zulassung auf Autobahnen 100 km/h.",
+   "Stützlast mindestens 4 % des Anhängergewichts (max. 25 kg nötig), Höchstwert laut Hersteller.",
+   "Pendeln: bremsen, Lenkrad gerade halten."
+  ],
+  "exam_tips": [
+   "„Im Wohnwagen dürfen Kinder angeschnallt mitfahren“ ist falsch – im Wohnwagen fährt niemand mit."
+  ],
+  "tags": [
+   "Anhänger",
+   "Stützlast",
+   "Gespann",
+   "Tempo 100"
+  ],
+  "sources": [
+   "§ 3 Abs. 3 StVO",
+   "§ 18 Abs. 5 StVO",
+   "9. StVO-Ausnahmeverordnung",
+   "§ 44 StVZO",
+   "§ 21 Abs. 1 StVO",
+   "ADAC: Fahren mit Anhänger"
+  ]
+ },
+ {
+  "id": "de_zus_04",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Ladung",
+  "order": 26,
+  "title": "Ladung, Zuladung und Ladungssicherung",
+  "minutes": 9,
+  "summary": "Wie Ladung gesichert wird, wie weit sie überstehen darf, wie sie gekennzeichnet wird und wie man die zulässige Zuladung berechnet.",
+  "sections": [
+   {
+    "heading": "Ladungssicherung (§ 22 Abs. 1 StVO)",
+    "body": "Die Ladung einschließlich Geräten zur Ladungssicherung ist so zu verstauen und zu sichern, dass sie selbst bei Vollbremsung oder plötzlicher Ausweichbewegung nicht verrutschen, umfallen, hin- und herrollen, herabfallen oder vermeidbaren Lärm erzeugen kann. Am besten ist formschlüssige Sicherung: Ladung lückenlos an die Rückenlehne oder Stirnwand stellen. Schwere Gegenstände gehören nach unten. Für die Ladungssicherung sind sowohl Fahrer als auch Verlader verantwortlich.",
+    "bullets": []
+   },
+   {
+    "heading": "Abmessungen und Kennzeichnung",
+    "body": "Fahrzeug und Ladung dürfen höchstens 2,55 m breit und 4 m hoch sein. Nach vorn darf Ladung bis 2,50 m Höhe nicht über das Fahrzeug hinausragen. Nach hinten darf Ladung bis 1,50 m hinausragen, bei einer Beförderungsstrecke bis 100 km bis 3 m. Ragt sie mehr als 1 m über die Rückstrahler hinaus, ist sie mit einer hellroten Fahne von mindestens 30 × 30 cm, einem Schild oder einem Zylinder kenntlich zu machen; bei Dunkelheit mit roter Leuchte und rotem Rückstrahler.",
+    "bullets": []
+   },
+   {
+    "heading": "Zuladung",
+    "body": "Die zulässige Zuladung ergibt sich aus zulässiger Gesamtmasse minus Leermasse (beides in der Zulassungsbescheinigung Teil I). Fahrer, Mitfahrer, Gepäck, Dachlast und Stützlast zählen zur Zuladung. Die zulässige Dachlast laut Hersteller darf nicht überschritten werden. Überladung verlängert den Bremsweg und verschlechtert das Kurvenverhalten.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Ladung muss Vollbremsung und Ausweichen standhalten.",
+   "Hinten: 1,50 m Überstand (bis 100 km: 3 m); ab 1 m kennzeichnen.",
+   "Zuladung = zulässige Gesamtmasse − Leermasse."
+  ],
+  "exam_tips": [
+   "Die Kennzeichnung beginnt bei mehr als 1 m Überstand – nicht bei 1,5 m."
+  ],
+  "tags": [
+   "Ladung",
+   "Ladungssicherung",
+   "Zuladung"
+  ],
+  "sources": [
+   "§ 22 StVO",
+   "§ 23 Abs. 1 StVO",
+   "§ 34 StVZO",
+   "Zulassungsbescheinigung Teil I"
+  ]
+ },
+ {
+  "id": "de_zus_05",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Insassen",
+  "order": 27,
+  "title": "Gurte, Kindersitze und Airbag",
+  "minutes": 8,
+  "summary": "Gurtpflicht, Kindersicherung nach Alter und Größe, Kindersitz und Airbag sowie die richtige Sitz- und Kopfstützeneinstellung.",
+  "sections": [
+   {
+    "heading": "Gurtpflicht und Sitzplätze",
+    "body": "Vorgeschriebene Sicherheitsgurte müssen während der Fahrt angelegt sein (§ 21a StVO). Es dürfen nicht mehr Personen befördert werden, als Sitzplätze mit Sicherheitsgurten vorhanden sind (§ 21 Abs. 1 StVO). Auf Ladeflächen und in Laderäumen dürfen grundsätzlich keine Personen mitfahren. Der Gurt muss straff anliegen, der Beckengurt tief über dem Becken verlaufen. Die Oberkante der Kopfstütze sollte mindestens auf Augenhöhe, besser auf Scheitelhöhe liegen.",
+    "bullets": []
+   },
+   {
+    "heading": "Kinder",
+    "body": "Kinder unter 12 Jahren, die kleiner als 150 cm sind, dürfen nur in einer für sie geeigneten, amtlich genehmigten Kinderrückhalteeinrichtung mitfahren (§ 21 Abs. 1a StVO). Kinder ab drei Jahren dürfen auf Rücksitzen mit dem normalen Gurt gesichert werden, wenn wegen anderer Kindersitze kein weiterer befestigt werden kann. Verantwortlich ist der Fahrer. Rückwärtsgerichtete Kindersitze dürfen auf dem Beifahrersitz nur verwendet werden, wenn der Front-Airbag dort deaktiviert ist (§ 35a Abs. 8 StVZO), denn der auslösende Airbag würde den Sitz mit großer Wucht treffen.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Kinder unter 12 Jahren und unter 150 cm: geeigneter Kindersitz.",
+   "Rückwärtsgerichteter Kindersitz vorn nur bei deaktiviertem Airbag.",
+   "Nicht mehr Personen als Sitzplätze mit Gurt."
+  ],
+  "exam_tips": [
+   "Beide Bedingungen zählen: unter 12 Jahren UND kleiner als 150 cm – wer 150 cm erreicht hat, braucht keinen Kindersitz mehr."
+  ],
+  "tags": [
+   "Gurt",
+   "Kindersitz",
+   "Airbag",
+   "Insassen"
+  ],
+  "sources": [
+   "§ 21 StVO",
+   "§ 21a StVO",
+   "§ 35a Abs. 8 StVZO",
+   "ADAC: Kopfstütze richtig einstellen"
+  ]
+ },
+ {
+  "id": "de_zus_06",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Abschleppen",
+  "order": 28,
+  "title": "Abschleppen",
+  "minutes": 8,
+  "summary": "Regeln für das Abschleppen liegengebliebener Fahrzeuge, Abschleppseil und -stange und das Verhalten im gezogenen Fahrzeug.",
+  "sections": [
+   {
+    "heading": "Regeln nach § 15a StVO",
+    "body": "Beim Abschleppen eines auf der Autobahn liegengebliebenen Fahrzeugs ist die Autobahn bei der nächsten Ausfahrt zu verlassen. Beim Abschleppen eines außerhalb der Autobahn liegengebliebenen Fahrzeugs darf nicht in die Autobahn eingefahren werden. Während des Abschleppens haben beide Fahrzeuge Warnblinklicht einzuschalten. Krafträder dürfen nicht abgeschleppt werden.",
+    "bullets": [
+     "Autobahn: nächste Ausfahrt raus",
+     "Beide Fahrzeuge: Warnblinklicht"
+    ]
+   },
+   {
+    "heading": "Seil, Stange und Fahrtechnik",
+    "body": "Der lichte Abstand zwischen ziehendem und gezogenem Fahrzeug darf beim Abschleppen nicht mehr als 5 m betragen; Seil oder Stange müssen ausreichend erkennbar gemacht werden, etwa durch einen roten Lappen (§ 43 Abs. 3 StVZO). Im gezogenen Fahrzeug wird die Zündung eingeschaltet, damit das Lenkradschloss nicht einrastet und Blinker sowie Bremslichter funktionieren. Ohne laufenden Motor sind Lenkung und Bremse deutlich schwergängiger. Das Seil sollte stets straff gehalten werden; beide Fahrer vereinbaren vorher Zeichen. Fahrzeuge mit Automatikgetriebe dürfen nur nach Herstellerangaben abgeschleppt werden.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Abschleppseil: höchstens 5 m Abstand, gut kenntlich machen.",
+   "Autobahn beim Abschleppen an der nächsten Ausfahrt verlassen.",
+   "Beide Fahrzeuge schalten Warnblinklicht ein."
+  ],
+  "exam_tips": [
+   "Ein abgeschlepptes Fahrzeug darf nie auf die Autobahn gebracht werden – auch nicht für eine Ausfahrt weiter."
+  ],
+  "tags": [
+   "Abschleppen",
+   "Panne",
+   "Abschleppseil"
+  ],
+  "sources": [
+   "§ 15a StVO",
+   "§ 43 Abs. 3 StVZO",
+   "ADAC: Abschleppen"
+  ]
+ },
+ {
+  "id": "de_zus_07",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Fahrerlaubnis",
+  "order": 29,
+  "title": "Probezeit, Punkte und begleitetes Fahren",
+  "minutes": 9,
+  "summary": "Dauer und Maßnahmen der Probezeit, das Punktesystem in Flensburg und die Regeln für das begleitete Fahren ab 17.",
+  "sections": [
+   {
+    "heading": "Probezeit (§ 2a StVG)",
+    "body": "Die Fahrerlaubnis wird beim ersten Erwerb auf Probe erteilt; die Probezeit dauert zwei Jahre. Begeht man einen schwerwiegenden (A-) oder zwei weniger schwerwiegende (B-)Verstöße, wird ein Aufbauseminar angeordnet und die Probezeit verlängert sich um zwei Jahre. Bei einem weiteren solchen Verstoß folgen eine schriftliche Verwarnung und die Empfehlung einer verkehrspsychologischen Beratung innerhalb von zwei Monaten; beim nächsten Verstoß wird die Fahrerlaubnis entzogen. Wer das angeordnete Seminar nicht besucht, verliert die Fahrerlaubnis.",
+    "bullets": []
+   },
+   {
+    "heading": "Fahreignungs-Bewertungssystem (§ 4 StVG)",
+    "body": "Verkehrsverstöße werden mit Punkten im Fahreignungsregister in Flensburg bewertet. Bei 4 oder 5 Punkten wird man ermahnt, bei 6 oder 7 verwarnt, bei 8 Punkten wird die Fahrerlaubnis entzogen. Wer bei 1 bis 5 Punkten freiwillig ein Fahreignungsseminar besucht, bekommt einen Punkt abgezogen – höchstens einmal in fünf Jahren.",
+    "bullets": []
+   },
+   {
+    "heading": "Begleitetes Fahren ab 17 (§ 48a FeV)",
+    "body": "Ab 17 darf man mit der Prüfungsbescheinigung in Begleitung fahren. Die Begleitperson muss mindestens 30 Jahre alt sein, seit mindestens fünf Jahren die Klasse B besitzen und darf höchstens einen Punkt im Fahreignungsregister haben. Sie darf nicht begleiten, wenn sie 0,5 Promille bzw. 0,25 mg/l Atemalkohol oder mehr hat oder unter Drogen- bzw. THC-Einfluss steht. Die Prüfungsbescheinigung gilt bis drei Monate nach dem 18. Geburtstag.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Probezeit 2 Jahre; Verlängerung auf 4 Jahre bei Aufbauseminar.",
+   "4–5 Punkte Ermahnung, 6–7 Verwarnung, 8 Entzug.",
+   "BF17-Begleiter: mind. 30 Jahre, 5 Jahre Klasse B, max. 1 Punkt, unter 0,5 ‰."
+  ],
+  "exam_tips": [
+   "Ein A-Verstoß genügt für das Aufbauseminar, von B-Verstößen braucht es zwei."
+  ],
+  "tags": [
+   "Probezeit",
+   "Punkte",
+   "BF17",
+   "Fahrerlaubnis"
+  ],
+  "sources": [
+   "§ 2a StVG",
+   "§ 4 StVG",
+   "§ 48a FeV",
+   "Anlage 12 FeV"
+  ]
+ },
+ {
+  "id": "de_zus_08",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Fahrerlaubnis",
+  "order": 30,
+  "title": "Fahrzeugpapiere, Versicherung und Halterpflichten",
+  "minutes": 8,
+  "summary": "Welche Dokumente beim Fahren mitgeführt werden müssen, welche Pflichten der Halter hat und warum die Haftpflichtversicherung Pflicht ist.",
+  "sections": [
+   {
+    "heading": "Dokumente beim Fahren",
+    "body": "Wer ein Kraftfahrzeug führt, muss den Führerschein mitführen und zuständigen Personen auf Verlangen aushändigen (§ 4 Abs. 2 FeV). Ebenso ist die Zulassungsbescheinigung Teil I (Fahrzeugschein) mitzuführen (§ 11 FZV). Die Zulassungsbescheinigung Teil II (Fahrzeugbrief) gehört dagegen nicht ins Auto, sondern sicher nach Hause, weil sie das Eigentum dokumentiert und bei Diebstahl den Weiterverkauf erleichtert.",
+    "bullets": [
+     "Mitführen: Führerschein, Zulassungsbescheinigung Teil I",
+     "Zu Hause: Zulassungsbescheinigung Teil II"
+    ]
+   },
+   {
+    "heading": "Pflichten des Halters",
+    "body": "Für jedes zugelassene Fahrzeug muss eine Kfz-Haftpflichtversicherung bestehen (§ 1 PflVG). Sie zahlt Schäden, die anderen durch den Betrieb des Fahrzeugs entstehen; Schäden am eigenen Auto deckt erst eine Kaskoversicherung. Der Halter muss das Fahrzeug fristgerecht zur Hauptuntersuchung vorführen. Er darf nicht anordnen oder zulassen, dass jemand ohne die erforderliche Fahrerlaubnis sein Fahrzeug führt – das ist wie das Fahren ohne Fahrerlaubnis eine Straftat (§ 21 StVG). Kennzeichen müssen stets gut lesbar sein.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Führerschein und Fahrzeugschein immer mitführen.",
+   "Kfz-Haftpflichtversicherung ist Pflicht und deckt Schäden Dritter.",
+   "Fahren ohne Fahrerlaubnis und Zulassen durch den Halter sind Straftaten."
+  ],
+  "exam_tips": [
+   "Haftpflicht = Schäden anderer; Kasko = eigenes Auto. Diese Verwechslung ist eine klassische Falle."
+  ],
+  "tags": [
+   "Fahrzeugpapiere",
+   "Versicherung",
+   "Halter"
+  ],
+  "sources": [
+   "§ 4 Abs. 2 FeV",
+   "§ 11 FZV",
+   "§ 1 PflVG",
+   "§ 21 StVG",
+   "§ 29 StVZO",
+   "§ 10 FZV"
+  ]
+ },
+ {
+  "id": "de_gef_04",
+  "category": "Gefahrenlehre",
+  "module": "Verkehrsteilnehmer",
+  "order": 31,
+  "title": "Lkw, Motorräder, Straßenbahnen und der tote Winkel",
+  "minutes": 8,
+  "summary": "Gefahren durch große Fahrzeuge und tote Winkel, die Einschätzung von Motorrädern und das Verhalten an Straßenbahnhaltestellen.",
+  "sections": [
+   {
+    "heading": "Toter Winkel",
+    "body": "Jedes Fahrzeug hat Bereiche, die der Fahrer weder direkt noch über die Spiegel sieht. Beim Pkw liegt der tote Winkel schräg hinten links und rechts – deshalb gehört vor jedem Fahrstreifenwechsel und Abbiegen der Schulterblick dazu. Bei Lkw und Bussen sind die toten Winkel viel größer, besonders rechts neben dem Fahrerhaus. Lkw über 3,5 t dürfen innerorts nur mit Schrittgeschwindigkeit rechts abbiegen, wenn mit geradeaus fahrendem Radverkehr oder Fußgängern zu rechnen ist (§ 9 Abs. 6 StVO).",
+    "bullets": [
+     "Neben einem Lkw nicht im toten Winkel verweilen",
+     "Schulterblick vor jedem Spurwechsel"
+    ]
+   },
+   {
+    "heading": "Motorräder und Straßenbahnen",
+    "body": "Motorräder sind schmal und werden leicht übersehen; ihre Geschwindigkeit und Entfernung werden oft unterschätzt. Beim Überholen von Lkw und auf Brücken kann Seitenwind das Auto versetzen – Lenkrad fest halten und Tempo anpassen. Halten Straßenbahnen an Haltestellen ohne Haltestelleninsel, darf rechts nur mit Schrittgeschwindigkeit und so vorbeigefahren werden, dass Ein- und Aussteigende nicht gefährdet werden; notfalls muss man warten (§ 20 Abs. 2 StVO).",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Schulterblick deckt den toten Winkel des Pkw ab.",
+   "Lkw über 3,5 t: innerorts Rechtsabbiegen mit Schrittgeschwindigkeit, wenn mit Rad- oder Fußverkehr zu rechnen ist.",
+   "Straßenbahn an Haltestelle mit Fahrgästen: rechts nur Schrittgeschwindigkeit."
+  ],
+  "exam_tips": [
+   "In Bildfragen mit Lkw und Radfahrern ist fast immer der tote Winkel das Thema."
+  ],
+  "tags": [
+   "Toter Winkel",
+   "Lkw",
+   "Motorrad",
+   "Straßenbahn"
+  ],
+  "sources": [
+   "§ 9 Abs. 6 StVO",
+   "§ 20 Abs. 2 StVO",
+   "§ 7 Abs. 5 StVO"
+  ]
+ },
+ {
+  "id": "de_bes_04",
+  "category": "Besondere Situationen",
+  "module": "Notfälle im Verkehr",
+  "order": 32,
+  "title": "Nachtfahrt, Tunnel und Baustellen",
+  "minutes": 8,
+  "summary": "Richtiges Verhalten bei Blendung und Dunkelheit, im Tunnel und in Baustellen mit gelben Markierungen.",
+  "sections": [
+   {
+    "heading": "Dunkelheit und Blendung",
+    "body": "Bei Dunkelheit reicht das Abblendlicht nur eine begrenzte Strecke weit; die Geschwindigkeit muss so gewählt werden, dass man innerhalb der beleuchteten Strecke halten kann (§ 3 Abs. 1 StVO). Fußgänger in dunkler Kleidung sind sehr spät zu erkennen. Wird man vom Gegenverkehr geblendet, richtet man den Blick auf den rechten Fahrbahnrand und verringert die Geschwindigkeit. Gegen Blendung von hinten hilft der abblendbare Innenspiegel.",
+    "bullets": []
+   },
+   {
+    "heading": "Tunnel",
+    "body": "Im Tunnel (Zeichen 327) ist Abblendlicht zu benutzen, auch wenn der Tunnel beleuchtet ist; Wenden ist verboten. Bei einer Panne oder einem Notfall nutzt man nur Nothalte- oder Pannenbuchten. Im Stau Abstand halten und bei längerem Stillstand den Motor abstellen.",
+    "bullets": []
+   },
+   {
+    "heading": "Baustellen",
+    "body": "In Baustellen gelten oft gelbe Markierungen. Sind gelbe Markierungen vorhanden, gehen sie den weißen vor; die weißen Linien sind dann nicht mehr maßgeblich. Fahrstreifen sind in Baustellen schmaler, deshalb ist besondere Aufmerksamkeit nötig, und angeordnete Höchstgeschwindigkeiten sind streng einzuhalten.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Bei Blendung: Blick an den rechten Fahrbahnrand, langsamer werden.",
+   "Im Tunnel Abblendlicht, Wenden verboten.",
+   "Gelbe Markierungen gehen weißen vor."
+  ],
+  "exam_tips": [
+   "Nicht in das Licht des Gegenverkehrs schauen – Fragen dazu zielen auf den Blick nach rechts."
+  ],
+  "tags": [
+   "Nacht",
+   "Blendung",
+   "Tunnel",
+   "Baustelle"
+  ],
+  "sources": [
+   "§ 3 Abs. 1 StVO",
+   "§ 17 StVO",
+   "Anlage 3 StVO, Zeichen 327",
+   "Anlage 2 StVO, Abschnitt 9 (Markierungen)"
+  ]
+ }
 ]

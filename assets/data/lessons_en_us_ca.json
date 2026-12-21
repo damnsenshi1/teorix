@@ -1,1570 +1,1797 @@
 [
-  {
-    "id": "usca_001",
-    "category": "Road Rules",
-    "module": "Intersections",
-    "order": 1,
-    "title": "Intersections and right-of-way",
-    "minutes": 11,
-    "summary": "Right-of-way rules organize conflicts, but every driver must still avoid a collision when possible.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Right-of-way rules organize conflicts, but every driver must still avoid a collision when possible.",
-        "bullets": [
-          "Approach intersections at a speed that allows you to observe cross traffic.",
-          "Yield when required by signs, signals, or the situation."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Approach intersections at a speed that allows you to observe cross traffic.",
-        "bullets": [
-          "Yield when required by signs, signals, or the situation.",
-          "Do not enter an intersection you cannot clear."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Having the right-of-way does not remove the duty to drive safely.",
-        "bullets": [
-          "Having the right-of-way does not remove the duty to drive safely.",
-          "Look for pedestrians and cyclists before turning."
-        ]
-      }
-    ],
-    "key_points": [
-      "Approach intersections at a speed that allows you to observe cross traffic.",
-      "Yield when required by signs, signals, or the situation.",
-      "Do not enter an intersection you cannot clear."
-    ],
-    "exam_tips": [
-      "Having the right-of-way does not remove the duty to drive safely.",
-      "Look for pedestrians and cyclists before turning."
-    ],
-    "tags": [
-      "road rules",
-      "intersections",
-      "intersections and right-of-way"
+ {
+  "id": "ca_rr_01",
+  "category": "Road Rules",
+  "module": "Right-of-Way",
+  "order": 1,
+  "title": "Right-of-way at intersections",
+  "minutes": 9,
+  "summary": "Who goes first at uncontrolled intersections, all-way stops, T-intersections, left turns, driveways and roundabouts.",
+  "sections": [
+   {
+    "heading": "Uncontrolled and all-way stop intersections",
+    "body": "At an intersection without STOP or YIELD signs, the vehicle that arrives first goes first. If two vehicles arrive at about the same time, the driver on the left yields to the driver on the right. At an all-way stop, every driver makes a full stop and then the same arrival-order rule decides who proceeds.",
+    "bullets": [
+     "First to arrive, first to go.",
+     "Simultaneous arrival: yield to the vehicle on your right.",
+     "All-way stop: stop first, then apply arrival order."
     ]
-  },
-  {
-    "id": "usca_002",
-    "category": "Road Rules",
-    "module": "Turns",
-    "order": 2,
-    "title": "Right and left turns",
-    "minutes": 12,
-    "summary": "Safe turns require early signaling, correct lane position, and a final check for other road users.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Safe turns require early signaling, correct lane position, and a final check for other road users.",
-        "bullets": [
-          "Signal before turning.",
-          "Check mirrors and blind spots."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Signal before turning.",
-        "bullets": [
-          "Check mirrors and blind spots.",
-          "Yield to pedestrians and other traffic as required."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Do not start the turn before checking the crosswalk.",
-        "bullets": [
-          "Do not start the turn before checking the crosswalk.",
-          "Use the lane intended for your movement."
-        ]
-      }
-    ],
-    "key_points": [
-      "Signal before turning.",
-      "Check mirrors and blind spots.",
-      "Yield to pedestrians and other traffic as required."
-    ],
-    "exam_tips": [
-      "Do not start the turn before checking the crosswalk.",
-      "Use the lane intended for your movement."
-    ],
-    "tags": [
-      "road rules",
-      "turns",
-      "right and left turns"
+   },
+   {
+    "heading": "T-intersections, left turns and entering the road",
+    "body": "At a T-intersection with no signs, traffic on the through road has the right-of-way over traffic ending at the T. A driver turning left must yield to pedestrians and to oncoming vehicles close enough to be a hazard. A driver entering the street from a driveway, alley or parking lot yields to traffic already on the road.",
+    "bullets": [
+     "Through road beats the road that ends.",
+     "Left-turners yield to oncoming traffic.",
+     "Driveways and alleys yield to the street."
     ]
-  },
-  {
-    "id": "usca_003",
-    "category": "Road Rules",
-    "module": "Speed",
-    "order": 3,
-    "title": "Speed and basic speed law",
-    "minutes": 13,
-    "summary": "A posted limit does not make that speed safe in every condition.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "A posted limit does not make that speed safe in every condition.",
-        "bullets": [
-          "Slow down for poor visibility, traffic, weather, or road conditions.",
-          "Higher speed reduces the time available to react."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Slow down for poor visibility, traffic, weather, or road conditions.",
-        "bullets": [
-          "Higher speed reduces the time available to react.",
-          "Drive at a speed that is reasonable for current conditions."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Conditions can require a speed below the posted limit.",
-        "bullets": [
-          "Conditions can require a speed below the posted limit.",
-          "Think about stopping distance and visibility together."
-        ]
-      }
-    ],
-    "key_points": [
-      "Slow down for poor visibility, traffic, weather, or road conditions.",
-      "Higher speed reduces the time available to react.",
-      "Drive at a speed that is reasonable for current conditions."
-    ],
-    "exam_tips": [
-      "Conditions can require a speed below the posted limit.",
-      "Think about stopping distance and visibility together."
-    ],
-    "tags": [
-      "road rules",
-      "speed",
-      "speed and basic speed law"
+   },
+   {
+    "heading": "Roundabouts and mountain roads",
+    "body": "Vehicles entering a roundabout yield to traffic already circulating and travel counter-clockwise; if you miss your exit, go around again. On a steep, narrow mountain road where two vehicles cannot pass, the vehicle facing uphill has the right-of-way and the downhill vehicle backs up until the uphill one can pass.",
+    "bullets": [
+     "Yield to traffic already in the circle.",
+     "Missed exit: circle again.",
+     "Mountain road: the uphill vehicle has priority."
     ]
-  },
-  {
-    "id": "usca_004",
-    "category": "Road Rules",
-    "module": "Passing",
-    "order": 4,
-    "title": "Passing and lane use",
-    "minutes": 14,
-    "summary": "Passing should only be attempted when visibility, markings, traffic, and available space make it safe.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Passing should only be attempted when visibility, markings, traffic, and available space make it safe.",
-        "bullets": [
-          "Check for vehicles approaching from behind before moving out.",
-          "Do not force another driver to brake sharply."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Check for vehicles approaching from behind before moving out.",
-        "bullets": [
-          "Do not force another driver to brake sharply.",
-          "Return to the lane only when there is enough space."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "If you cannot see enough road ahead, do not pass.",
-        "bullets": [
-          "If you cannot see enough road ahead, do not pass.",
-          "Lane markings matter."
-        ]
-      }
-    ],
-    "key_points": [
-      "Check for vehicles approaching from behind before moving out.",
-      "Do not force another driver to brake sharply.",
-      "Return to the lane only when there is enough space."
-    ],
-    "exam_tips": [
-      "If you cannot see enough road ahead, do not pass.",
-      "Lane markings matter."
-    ],
-    "tags": [
-      "road rules",
-      "passing",
-      "passing and lane use"
+   }
+  ],
+  "key_points": [
+   "Arrival order decides; ties go to the vehicle on the right.",
+   "Through traffic at a T-intersection has the right-of-way.",
+   "Left turns yield to oncoming traffic and pedestrians.",
+   "Roundabout entry yields to circulating traffic.",
+   "Never block an intersection you cannot clear before the light turns red."
+  ],
+  "exam_tips": [
+   "Right-of-way is something you give, not something you take: the test rewards answers that avoid a collision.",
+   "Watch for the word 'simultaneously' in a question: it points to the yield-to-the-right rule."
+  ],
+  "tags": [
+   "right-of-way",
+   "intersections"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 7: Laws and Rules of the Road – Right-of-Way Rules",
+   "CVC §21800, §21801, §21802, §21804"
+  ]
+ },
+ {
+  "id": "ca_rr_02",
+  "category": "Road Rules",
+  "module": "Turns",
+  "order": 2,
+  "title": "Turning correctly",
+  "minutes": 9,
+  "summary": "Lane position, signaling distance and red-light turning rules for right and left turns.",
+  "sections": [
+   {
+    "heading": "Right turns",
+    "body": "For a right turn, drive close to the right edge of the road and signal about 100 feet before the turn. You may enter a bike lane within 200 feet of the turn after checking for bicyclists. Finish the turn in the right lane without swinging wide. You may turn right on a solid red light after a complete stop unless a NO TURN ON RED sign is posted, but never on a red arrow.",
+    "bullets": [
+     "Signal about 100 feet ahead.",
+     "Bike lane may be entered within 200 feet of the turn.",
+     "Right on red: full stop first, never on a red arrow."
     ]
-  },
-  {
-    "id": "usca_005",
-    "category": "Signs and Signals",
-    "module": "Signs",
-    "order": 1,
-    "title": "Regulatory and warning signs",
-    "minutes": 10,
-    "summary": "Signs use shapes, colors, and symbols to communicate rules and hazards quickly.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Signs use shapes, colors, and symbols to communicate rules and hazards quickly.",
-        "bullets": [
-          "A STOP sign requires a complete stop.",
-          "Warning signs alert you to conditions ahead."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "A STOP sign requires a complete stop.",
-        "bullets": [
-          "Warning signs alert you to conditions ahead.",
-          "Read supplemental plaques with the main sign."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Learn sign families, not just individual pictures.",
-        "bullets": [
-          "Learn sign families, not just individual pictures.",
-          "Shape can help identify a sign before the words are readable."
-        ]
-      }
-    ],
-    "key_points": [
-      "A STOP sign requires a complete stop.",
-      "Warning signs alert you to conditions ahead.",
-      "Read supplemental plaques with the main sign."
-    ],
-    "exam_tips": [
-      "Learn sign families, not just individual pictures.",
-      "Shape can help identify a sign before the words are readable."
-    ],
-    "tags": [
-      "signs and signals",
-      "signs",
-      "regulatory and warning signs"
+   },
+   {
+    "heading": "Left turns",
+    "body": "For a left turn, drive close to the center divider or into the left-turn lane and signal about 100 feet ahead. Keep your wheels pointed straight while waiting so a rear-end crash does not push you into oncoming traffic. A left turn on red is allowed only from a one-way street onto another one-way street, after a full stop and when no sign prohibits it.",
+    "bullets": [
+     "Wheels straight while waiting to turn left.",
+     "Left on red: only one-way onto one-way.",
+     "Do not assume an oncoming car with a right signal is turning."
     ]
-  },
-  {
-    "id": "usca_006",
-    "category": "Signs and Signals",
-    "module": "Signals",
-    "order": 2,
-    "title": "Traffic lights and arrows",
-    "minutes": 11,
-    "summary": "Traffic signals control movements through intersections and may apply to specific directions.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Traffic signals control movements through intersections and may apply to specific directions.",
-        "bullets": [
-          "A solid red light requires a stop.",
-          "A red arrow means stop and remain stopped until a permitted signal appears."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "A solid red light requires a stop.",
-        "bullets": [
-          "A red arrow means stop and remain stopped until a permitted signal appears.",
-          "A green signal does not allow you to block the intersection."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Check which signal applies to your lane.",
-        "bullets": [
-          "Check which signal applies to your lane.",
-          "Even with green, scan for traffic still clearing the intersection."
-        ]
-      }
-    ],
-    "key_points": [
-      "A solid red light requires a stop.",
-      "A red arrow means stop and remain stopped until a permitted signal appears.",
-      "A green signal does not allow you to block the intersection."
-    ],
-    "exam_tips": [
-      "Check which signal applies to your lane.",
-      "Even with green, scan for traffic still clearing the intersection."
-    ],
-    "tags": [
-      "signs and signals",
-      "signals",
-      "traffic lights and arrows"
+   },
+   {
+    "heading": "Ending in the correct lane",
+    "body": "When turning from a two-way street onto a two-way street, start in the left lane nearest the center and finish in the left lane nearest the center for your direction. When a one-way street with three or more lanes receives your turn, you may finish in any open lane if it is safe.",
+    "bullets": [
+     "Two-way to two-way: center lane to center lane.",
+     "Turning into a multi-lane one-way street: any open lane."
     ]
-  },
-  {
-    "id": "usca_007",
-    "category": "Signs and Signals",
-    "module": "Markings",
-    "order": 3,
-    "title": "Lane lines and pavement markings",
-    "minutes": 12,
-    "summary": "Pavement markings separate traffic, guide turns, and show restrictions or special-use lanes.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Pavement markings separate traffic, guide turns, and show restrictions or special-use lanes.",
-        "bullets": [
-          "Follow lane arrows before entering the intersection.",
-          "Do not cross markings when the law prohibits it."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Follow lane arrows before entering the intersection.",
-        "bullets": [
-          "Do not cross markings when the law prohibits it.",
-          "Use crosswalk and stop-line markings as reference points."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Read road markings early.",
-        "bullets": [
-          "Read road markings early.",
-          "Combine pavement markings with signs and signals."
-        ]
-      }
-    ],
-    "key_points": [
-      "Follow lane arrows before entering the intersection.",
-      "Do not cross markings when the law prohibits it.",
-      "Use crosswalk and stop-line markings as reference points."
-    ],
-    "exam_tips": [
-      "Read road markings early.",
-      "Combine pavement markings with signs and signals."
-    ],
-    "tags": [
-      "signs and signals",
-      "markings",
-      "lane lines and pavement markings"
+   }
+  ],
+  "key_points": [
+   "Signal at least 100 feet before a turn.",
+   "Right on red only after a complete stop and when no sign forbids it.",
+   "Never turn on a red arrow.",
+   "Left on red only from one-way to one-way.",
+   "Keep wheels straight while waiting to turn left."
+  ],
+  "exam_tips": [
+   "Questions often swap 'red light' and 'red arrow' – a red arrow never allows a turn.",
+   "The 200-foot bike-lane rule and the 100-foot signal rule are easy to mix up."
+  ],
+  "tags": [
+   "turns",
+   "signals"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 6: Navigating the Roads – Turns",
+   "CVC §21453, §22100, §22108"
+  ]
+ },
+ {
+  "id": "ca_rr_03",
+  "category": "Road Rules",
+  "module": "Turns",
+  "order": 3,
+  "title": "U-turns",
+  "minutes": 7,
+  "summary": "Where a U-turn is legal in California and the places where it is never allowed.",
+  "sections": [
+   {
+    "heading": "Where a U-turn is allowed",
+    "body": "Before a U-turn, signal and use the left-turn lane or the far-left lane. A U-turn may be made across a double yellow line, at an intersection on a green light or green arrow unless a NO U-TURN sign is posted, through an opening in the center divider of a divided highway, and in a residence district when no vehicle is approaching within 200 feet.",
+    "bullets": [
+     "Across a single set of double yellow lines.",
+     "At an intersection on green unless posted otherwise.",
+     "Residence district: no vehicle within 200 feet."
     ]
-  },
-  {
-    "id": "usca_008",
-    "category": "Signs and Signals",
-    "module": "Curb",
-    "order": 4,
-    "title": "Curb colors and parking controls",
-    "minutes": 13,
-    "summary": "Curb markings and nearby signs can restrict stopping, loading, or parking.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Curb markings and nearby signs can restrict stopping, loading, or parking.",
-        "bullets": [
-          "Check signs because local rules may add restrictions.",
-          "Do not block accessible spaces or access aisles."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Check signs because local rules may add restrictions.",
-        "bullets": [
-          "Do not block accessible spaces or access aisles.",
-          "Park without creating a visibility or traffic hazard."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Curb color and posted signs work together.",
-        "bullets": [
-          "Curb color and posted signs work together.",
-          "If restrictions conflict, follow the controlling sign or law."
-        ]
-      }
-    ],
-    "key_points": [
-      "Check signs because local rules may add restrictions.",
-      "Do not block accessible spaces or access aisles.",
-      "Park without creating a visibility or traffic hazard."
-    ],
-    "exam_tips": [
-      "Curb color and posted signs work together.",
-      "If restrictions conflict, follow the controlling sign or law."
-    ],
-    "tags": [
-      "signs and signals",
-      "curb",
-      "curb colors and parking controls"
+   },
+   {
+    "heading": "Where a U-turn is illegal",
+    "body": "A U-turn is illegal where a NO U-TURN sign is posted, at or on a railroad crossing, on a one-way street, in front of a fire station or using its driveway, when you cannot see clearly for 200 feet in each direction, and on a divided highway by crossing a curb, strip of land or two sets of double yellow lines. In a business district a U-turn is allowed only at an intersection or a divider opening.",
+    "bullets": [
+     "Never on a one-way street or at a railroad crossing.",
+     "Never in front of a fire station.",
+     "Need a clear view of 200 feet each way."
     ]
-  },
-  {
-    "id": "usca_009",
-    "category": "Safe Driving",
-    "module": "Scanning",
-    "order": 1,
-    "title": "Visual scanning and blind spots",
-    "minutes": 14,
-    "summary": "Safe drivers keep their eyes moving and regularly scan mirrors, the road ahead, and blind spots.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Safe drivers keep their eyes moving and regularly scan mirrors, the road ahead, and blind spots.",
-        "bullets": [
-          "Look well ahead rather than only at the vehicle in front.",
-          "Check blind spots before lane changes."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Look well ahead rather than only at the vehicle in front.",
-        "bullets": [
-          "Check blind spots before lane changes.",
-          "Use mirrors frequently but do not rely on them alone."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "A shoulder check covers areas mirrors may miss.",
-        "bullets": [
-          "A shoulder check covers areas mirrors may miss.",
-          "Early scanning reduces surprise."
-        ]
-      }
-    ],
-    "key_points": [
-      "Look well ahead rather than only at the vehicle in front.",
-      "Check blind spots before lane changes.",
-      "Use mirrors frequently but do not rely on them alone."
-    ],
-    "exam_tips": [
-      "A shoulder check covers areas mirrors may miss.",
-      "Early scanning reduces surprise."
-    ],
-    "tags": [
-      "safe driving",
-      "scanning",
-      "visual scanning and blind spots"
+   }
+  ],
+  "key_points": [
+   "200 feet of clear view in each direction is required.",
+   "Residence district: no approaching vehicle within 200 feet.",
+   "Business district: only at an intersection or a divider opening.",
+   "Never in front of a fire station or on a one-way street."
+  ],
+  "exam_tips": [
+   "The number 200 appears twice in U-turn rules – both for visibility and for approaching vehicles.",
+   "Business vs. residence district is a common twist in U-turn questions."
+  ],
+  "tags": [
+   "u-turns",
+   "turns"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 6: Navigating the Roads – U-Turns",
+   "CVC §22102, §22103, §22104, §22105"
+  ]
+ },
+ {
+  "id": "ca_rr_04",
+  "category": "Road Rules",
+  "module": "Lane Use",
+  "order": 4,
+  "title": "Choosing and using lanes",
+  "minutes": 9,
+  "summary": "Lane numbering, the center left-turn lane, carpool (HOV) lanes, turnouts and lane rules for slow vehicles.",
+  "sections": [
+   {
+    "heading": "Lane numbering and lane choice",
+    "body": "On a multilane road the far-left lane is the Number 1 lane, followed by Number 2, Number 3 and so on to the right. Use the left lane to pass or turn left and the right lane to enter, exit or pull away from the curb. Trucks with three or more axles and vehicles towing must use the far-right lane or a lane marked for slower vehicles.",
+    "bullets": [
+     "Number 1 lane = far left.",
+     "Right lane: entering and exiting.",
+     "Towing or 3+ axle trucks: far-right lane."
     ]
-  },
-  {
-    "id": "usca_010",
-    "category": "Safe Driving",
-    "module": "Following",
-    "order": 2,
-    "title": "Following distance",
-    "minutes": 10,
-    "summary": "Space ahead gives you time to react when traffic slows or hazards appear.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Space ahead gives you time to react when traffic slows or hazards appear.",
-        "bullets": [
-          "Increase following distance in rain or poor visibility.",
-          "Avoid following large vehicles so closely that they block your view."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Increase following distance in rain or poor visibility.",
-        "bullets": [
-          "Avoid following large vehicles so closely that they block your view.",
-          "Leave extra space when being tailgated rather than retaliating."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "More space means more options.",
-        "bullets": [
-          "More space means more options.",
-          "Bad conditions require larger margins."
-        ]
-      }
-    ],
-    "key_points": [
-      "Increase following distance in rain or poor visibility.",
-      "Avoid following large vehicles so closely that they block your view.",
-      "Leave extra space when being tailgated rather than retaliating."
-    ],
-    "exam_tips": [
-      "More space means more options.",
-      "Bad conditions require larger margins."
-    ],
-    "tags": [
-      "safe driving",
-      "following",
-      "following distance"
+   },
+   {
+    "heading": "Center left-turn lane",
+    "body": "A two-way center left-turn lane is marked on each side by a solid outer line and a broken inner line. It is only for starting or finishing left turns and U-turns where allowed. You may not drive in it for more than 200 feet, and it may never be used as a passing lane or a regular travel lane.",
+    "bullets": [
+     "Enter it within 200 feet of the turn.",
+     "Not a passing lane.",
+     "Both directions share it – watch for oncoming turners."
     ]
-  },
-  {
-    "id": "usca_011",
-    "category": "Safe Driving",
-    "module": "Night",
-    "order": 3,
-    "title": "Night and low-visibility driving",
-    "minutes": 11,
-    "summary": "Darkness reduces how far and how clearly you can see hazards.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Darkness reduces how far and how clearly you can see hazards.",
-        "bullets": [
-          "Reduce speed when your sight distance is limited.",
-          "Keep lights and windows clean."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Reduce speed when your sight distance is limited.",
-        "bullets": [
-          "Keep lights and windows clean.",
-          "Avoid staring at bright oncoming headlights."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Do not outrun what you can see.",
-        "bullets": [
-          "Do not outrun what you can see.",
-          "Visibility is part of safe speed."
-        ]
-      }
-    ],
-    "key_points": [
-      "Reduce speed when your sight distance is limited.",
-      "Keep lights and windows clean.",
-      "Avoid staring at bright oncoming headlights."
-    ],
-    "exam_tips": [
-      "Do not outrun what you can see.",
-      "Visibility is part of safe speed."
-    ],
-    "tags": [
-      "safe driving",
-      "night",
-      "night and low-visibility driving"
+   },
+   {
+    "heading": "HOV lanes and turnouts",
+    "body": "Carpool (HOV) lanes are marked with a diamond symbol and signs giving the minimum number of occupants and the hours in force. Enter and exit only at designated openings, never across double solid lines. On a two-lane road where passing is unsafe, a slow driver with five or more vehicles following must use a turnout or other safe place to let them pass.",
+    "bullets": [
+     "Diamond symbol = HOV lane.",
+     "Do not cross double solid lines into or out of an HOV lane.",
+     "Five or more vehicles behind you: use a turnout."
     ]
-  },
-  {
-    "id": "usca_012",
-    "category": "Safe Driving",
-    "module": "Emergency",
-    "order": 4,
-    "title": "Emergency and evasive decisions",
-    "minutes": 12,
-    "summary": "In an emergency, controlled braking and steering are usually safer than panic actions.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "In an emergency, controlled braking and steering are usually safer than panic actions.",
-        "bullets": [
-          "Keep both hands ready to control the vehicle.",
-          "Use available escape space when needed."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Keep both hands ready to control the vehicle.",
-        "bullets": [
-          "Use available escape space when needed.",
-          "After a breakdown, get to a safer location when possible."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Avoid abrupt overcorrection.",
-        "bullets": [
-          "Avoid abrupt overcorrection.",
-          "First prevent a second collision."
-        ]
-      }
-    ],
-    "key_points": [
-      "Keep both hands ready to control the vehicle.",
-      "Use available escape space when needed.",
-      "After a breakdown, get to a safer location when possible."
-    ],
-    "exam_tips": [
-      "Avoid abrupt overcorrection.",
-      "First prevent a second collision."
-    ],
-    "tags": [
-      "safe driving",
-      "emergency",
-      "emergency and evasive decisions"
+   }
+  ],
+  "key_points": [
+   "Number 1 lane is the far-left lane.",
+   "Center left-turn lane: maximum 200 feet.",
+   "HOV lanes: diamond marking, posted occupancy and hours.",
+   "Turnout required with 5 or more vehicles behind on a two-lane road."
+  ],
+  "exam_tips": [
+   "Remember 'five' for turnouts and '200 feet' for the center left-turn lane.",
+   "Double solid white lines next to a carpool lane are a barrier you must never cross."
+  ],
+  "tags": [
+   "lanes",
+   "hov"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 6: Navigating the Roads – Lane Markings, Choosing a Lane, HOV Lanes, Turnouts",
+   "CVC §21460.5, §21655.5, §21656"
+  ]
+ },
+ {
+  "id": "ca_rr_05",
+  "category": "Road Rules",
+  "module": "Lane Use",
+  "order": 5,
+  "title": "Passing, merging and freeways",
+  "minutes": 8,
+  "summary": "When passing is allowed, when it is forbidden, and how to merge onto and exit freeways safely.",
+  "sections": [
+   {
+    "heading": "When not to pass",
+    "body": "Do not pass when approaching a hill or curve where you cannot see oncoming traffic; the hill or curve should be at least one-third of a mile ahead before you start. Do not pass within 100 feet of an intersection, bridge, tunnel, railroad crossing or other hazard, and never leave the paved or main-traveled part of the road to get around another vehicle.",
+    "bullets": [
+     "Hill or curve at least 1/3 mile ahead.",
+     "No passing within 100 feet of intersections, bridges, tunnels, railroad crossings.",
+     "Never pass off the pavement."
     ]
-  },
-  {
-    "id": "usca_013",
-    "category": "Sharing the Road",
-    "module": "Pedestrians",
-    "order": 1,
-    "title": "Pedestrians and crosswalks",
-    "minutes": 13,
-    "summary": "Pedestrians are vulnerable and may be harder to see at night or around parked vehicles.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Pedestrians are vulnerable and may be harder to see at night or around parked vehicles.",
-        "bullets": [
-          "Yield as required at crosswalks.",
-          "Do not pass a vehicle stopped for a pedestrian."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Yield as required at crosswalks.",
-        "bullets": [
-          "Do not pass a vehicle stopped for a pedestrian.",
-          "Watch for children, older adults, and people with disabilities."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Scan sidewalks and curb areas before turning.",
-        "bullets": [
-          "Scan sidewalks and curb areas before turning.",
-          "Expect slower or unexpected movement."
-        ]
-      }
-    ],
-    "key_points": [
-      "Yield as required at crosswalks.",
-      "Do not pass a vehicle stopped for a pedestrian.",
-      "Watch for children, older adults, and people with disabilities."
-    ],
-    "exam_tips": [
-      "Scan sidewalks and curb areas before turning.",
-      "Expect slower or unexpected movement."
-    ],
-    "tags": [
-      "sharing the road",
-      "pedestrians",
-      "pedestrians and crosswalks"
+   },
+   {
+    "heading": "Passing on the right",
+    "body": "Passing on the right is allowed only on an open highway with two or more lanes in your direction, on a one-way street, or when the driver ahead is turning left and you can pass safely without leaving the pavement. If another vehicle passes you, keep your lane and speed and let it go by.",
+    "bullets": [
+     "Two or more lanes in your direction.",
+     "One-way street.",
+     "Driver ahead turning left."
     ]
-  },
-  {
-    "id": "usca_014",
-    "category": "Sharing the Road",
-    "module": "Bicycles",
-    "order": 2,
-    "title": "Bicyclists and bike lanes",
-    "minutes": 14,
-    "summary": "Bicyclists have less physical protection and can be difficult to see in blind spots.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Bicyclists have less physical protection and can be difficult to see in blind spots.",
-        "bullets": [
-          "Check for bicycles before turning or opening a door.",
-          "Give safe space when passing."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Check for bicycles before turning or opening a door.",
-        "bullets": [
-          "Give safe space when passing.",
-          "Do not drive in a bike lane except where permitted for a maneuver."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Look over your shoulder before crossing a bike lane.",
-        "bullets": [
-          "Look over your shoulder before crossing a bike lane.",
-          "Expect bicycles near intersections."
-        ]
-      }
-    ],
-    "key_points": [
-      "Check for bicycles before turning or opening a door.",
-      "Give safe space when passing.",
-      "Do not drive in a bike lane except where permitted for a maneuver."
-    ],
-    "exam_tips": [
-      "Look over your shoulder before crossing a bike lane.",
-      "Expect bicycles near intersections."
-    ],
-    "tags": [
-      "sharing the road",
-      "bicycles",
-      "bicyclists and bike lanes"
+   },
+   {
+    "heading": "Merging and exiting",
+    "body": "Freeway traffic has the right-of-way, so enter from the on-ramp at or near the speed of traffic and merge into a gap with about three seconds of space. Do not cross solid lines. When exiting, change lanes one at a time and signal about five seconds, roughly 400 feet, before the exit.",
+    "bullets": [
+     "Freeway traffic has the right-of-way.",
+     "Signal about 5 seconds before exiting.",
+     "Cross lanes one at a time."
     ]
-  },
-  {
-    "id": "usca_015",
-    "category": "Sharing the Road",
-    "module": "Motorcycles",
-    "order": 3,
-    "title": "Motorcycles",
-    "minutes": 10,
-    "summary": "Motorcycles can be hidden by vehicle pillars and appear farther away because of their smaller size.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Motorcycles can be hidden by vehicle pillars and appear farther away because of their smaller size.",
-        "bullets": [
-          "Double-check before turning across a motorcycle path.",
-          "Allow a full lane position where required."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Double-check before turning across a motorcycle path.",
-        "bullets": [
-          "Allow a full lane position where required.",
-          "Increase care in poor weather."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Look twice at intersections.",
-        "bullets": [
-          "Look twice at intersections.",
-          "Do not judge motorcycle distance by size alone."
-        ]
-      }
-    ],
-    "key_points": [
-      "Double-check before turning across a motorcycle path.",
-      "Allow a full lane position where required.",
-      "Increase care in poor weather."
-    ],
-    "exam_tips": [
-      "Look twice at intersections.",
-      "Do not judge motorcycle distance by size alone."
-    ],
-    "tags": [
-      "sharing the road",
-      "motorcycles",
-      "motorcycles"
+   }
+  ],
+  "key_points": [
+   "No passing within 100 feet of an intersection, bridge, tunnel or railroad crossing.",
+   "Need 1/3 mile of clear road before a hill or curve.",
+   "Signal 5 seconds before a freeway lane change or exit.",
+   "Freeway traffic has the right-of-way over merging vehicles."
+  ],
+  "exam_tips": [
+   "The test likes the 'pass on the right' exceptions – memorize the three cases.",
+   "Stopping on an on-ramp is a wrong answer unless absolutely necessary."
+  ],
+  "tags": [
+   "passing",
+   "freeways",
+   "merging"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 6: Navigating the Roads – Passing, Merging In and Out of Traffic",
+   "CVC §21752, §21754, §21755"
+  ]
+ },
+ {
+  "id": "ca_rr_06",
+  "category": "Road Rules",
+  "module": "Speed",
+  "order": 6,
+  "title": "Speed limits and the Basic Speed Law",
+  "minutes": 9,
+  "summary": "California's Basic Speed Law, maximum limits and the reduced speed zones that are tested most often.",
+  "sections": [
+   {
+    "heading": "The Basic Speed Law",
+    "body": "California's Basic Speed Law says you may never drive faster than is safe for current conditions, regardless of the posted limit. Traffic, weather, visibility and road surface all matter. A driver going the posted limit in dense fog can still be cited for unsafe speed.",
+    "bullets": [
+     "Never faster than is safe for conditions.",
+     "Applies even below the posted limit."
     ]
-  },
-  {
-    "id": "usca_016",
-    "category": "Sharing the Road",
-    "module": "Trucks",
-    "order": 4,
-    "title": "Large trucks and buses",
-    "minutes": 11,
-    "summary": "Large vehicles have significant blind spots and need more room to turn and stop.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Large vehicles have significant blind spots and need more room to turn and stop.",
-        "bullets": [
-          "Avoid lingering beside a truck.",
-          "Do not cut closely in front of a heavy vehicle."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Avoid lingering beside a truck.",
-        "bullets": [
-          "Do not cut closely in front of a heavy vehicle.",
-          "Expect wide turns."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "If you cannot see the truck driver in the mirror, the driver may not see you.",
-        "bullets": [
-          "If you cannot see the truck driver in the mirror, the driver may not see you.",
-          "Give large vehicles extra room."
-        ]
-      }
-    ],
-    "key_points": [
-      "Avoid lingering beside a truck.",
-      "Do not cut closely in front of a heavy vehicle.",
-      "Expect wide turns."
-    ],
-    "exam_tips": [
-      "If you cannot see the truck driver in the mirror, the driver may not see you.",
-      "Give large vehicles extra room."
-    ],
-    "tags": [
-      "sharing the road",
-      "trucks",
-      "large trucks and buses"
+   },
+   {
+    "heading": "Maximum limits",
+    "body": "Unless posted otherwise, the maximum is 65 mph on most highways and 55 mph on two-lane undivided highways. Caltrans may post 70 mph on some state highways. Vehicles towing a trailer and trucks with three or more axles are limited to 55 mph. Driving so slowly that you block normal traffic is also illegal.",
+    "bullets": [
+     "65 mph: most highways.",
+     "55 mph: two-lane undivided highways and towing.",
+     "70 mph: only where posted."
     ]
-  },
-  {
-    "id": "usca_017",
-    "category": "Alcohol and Drugs",
-    "module": "Impairment",
-    "order": 1,
-    "title": "Alcohol, drugs, and impairment",
-    "minutes": 12,
-    "summary": "Alcohol, cannabis, illegal drugs, and some medications can impair judgment, coordination, and reaction.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Alcohol, cannabis, illegal drugs, and some medications can impair judgment, coordination, and reaction.",
-        "bullets": [
-          "Do not drive when impaired.",
-          "Mixing substances can increase impairment."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Do not drive when impaired.",
-        "bullets": [
-          "Mixing substances can increase impairment.",
-          "A legal medication can still make driving unsafe."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "The safest choice after impairment is not to drive.",
-        "bullets": [
-          "The safest choice after impairment is not to drive.",
-          "Read medication warnings."
-        ]
-      }
-    ],
-    "key_points": [
-      "Do not drive when impaired.",
-      "Mixing substances can increase impairment.",
-      "A legal medication can still make driving unsafe."
-    ],
-    "exam_tips": [
-      "The safest choice after impairment is not to drive.",
-      "Read medication warnings."
-    ],
-    "tags": [
-      "alcohol and drugs",
-      "impairment",
-      "alcohol, drugs, and impairment"
+   },
+   {
+    "heading": "Reduced speed zones",
+    "body": "In business or residence districts the limit is 25 mph unless posted. Near a school the limit is 25 mph within 500 feet while children are outside or crossing, and some school zones are 15 mph. The limit is 15 mph at a blind intersection, in an alley, and within 100 feet of a railroad crossing when you cannot see 400 feet down the tracks in both directions.",
+    "bullets": [
+     "25 mph: business, residential, school zones.",
+     "15 mph: blind intersections, alleys, blind railroad crossings.",
+     "Railroad: 100 feet from crossing, 400 feet of track view."
     ]
-  },
-  {
-    "id": "usca_018",
-    "category": "Alcohol and Drugs",
-    "module": "Planning",
-    "order": 2,
-    "title": "Plan a sober ride",
-    "minutes": 13,
-    "summary": "Planning transportation before drinking helps prevent last-minute risky decisions.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Planning transportation before drinking helps prevent last-minute risky decisions.",
-        "bullets": [
-          "Use a sober designated driver or other safe transportation.",
-          "Do not let an impaired person drive if you can safely prevent it."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Use a sober designated driver or other safe transportation.",
-        "bullets": [
-          "Do not let an impaired person drive if you can safely prevent it.",
-          "Leave enough time for impairment to end."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Coffee does not instantly remove impairment.",
-        "bullets": [
-          "Coffee does not instantly remove impairment.",
-          "Plan before the event."
-        ]
-      }
-    ],
-    "key_points": [
-      "Use a sober designated driver or other safe transportation.",
-      "Do not let an impaired person drive if you can safely prevent it.",
-      "Leave enough time for impairment to end."
-    ],
-    "exam_tips": [
-      "Coffee does not instantly remove impairment.",
-      "Plan before the event."
-    ],
-    "tags": [
-      "alcohol and drugs",
-      "planning",
-      "plan a sober ride"
+   }
+  ],
+  "key_points": [
+   "Basic Speed Law: never faster than is safe.",
+   "65 mph default maximum; 70 where posted.",
+   "55 mph on two-lane undivided highways and when towing.",
+   "25 mph in residential/business districts and near schools.",
+   "15 mph at blind intersections, alleys and blind railroad crossings."
+  ],
+  "exam_tips": [
+   "When a question describes bad conditions, the Basic Speed Law usually overrides the posted number.",
+   "Blind intersection = no clear view for the last 100 feet and no signs or signals controlling it."
+  ],
+  "tags": [
+   "speed",
+   "speed limits"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 7: Laws and Rules of the Road – Speed Limits",
+   "California Driver Handbook, Section 8: Safe Driving – Speed",
+   "CVC §22349, §22350, §22352, §22356, §22406"
+  ]
+ },
+ {
+  "id": "ca_ss_01",
+  "category": "Signs and Signals",
+  "module": "Traffic Signals",
+  "order": 7,
+  "title": "Traffic lights and arrows",
+  "minutes": 9,
+  "summary": "What every steady, flashing and arrow signal means, and what to do when signals fail.",
+  "sections": [
+   {
+    "heading": "Red and yellow",
+    "body": "A solid red light means stop at the limit line or before the crosswalk; a right turn is allowed after a full stop unless a sign forbids it. A red arrow means you may not turn in that direction until a green light or green arrow appears. A flashing red light is treated exactly like a STOP sign. A solid yellow light warns that red is coming: stop if you can do so safely, otherwise cross with caution. A yellow arrow means the protected turn is ending.",
+    "bullets": [
+     "Flashing red = STOP sign.",
+     "Red arrow = no turn.",
+     "Solid yellow = stop if you safely can."
     ]
-  },
-  {
-    "id": "usca_019",
-    "category": "Alcohol and Drugs",
-    "module": "Young drivers",
-    "order": 3,
-    "title": "Underage and novice driver risks",
-    "minutes": 14,
-    "summary": "New drivers have less experience managing hazards, so impairment and distraction are especially dangerous.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "New drivers have less experience managing hazards, so impairment and distraction are especially dangerous.",
-        "bullets": [
-          "Follow all license restrictions that apply to you.",
-          "Avoid peer pressure that encourages risky driving."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Follow all license restrictions that apply to you.",
-        "bullets": [
-          "Avoid peer pressure that encourages risky driving.",
-          "Focus on building consistent safe habits."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Experience does not cancel impairment.",
-        "bullets": [
-          "Experience does not cancel impairment.",
-          "Restrictions are designed to reduce high-risk situations."
-        ]
-      }
-    ],
-    "key_points": [
-      "Follow all license restrictions that apply to you.",
-      "Avoid peer pressure that encourages risky driving.",
-      "Focus on building consistent safe habits."
-    ],
-    "exam_tips": [
-      "Experience does not cancel impairment.",
-      "Restrictions are designed to reduce high-risk situations."
-    ],
-    "tags": [
-      "alcohol and drugs",
-      "young drivers",
-      "underage and novice driver risks"
+   },
+   {
+    "heading": "Green and flashing yellow",
+    "body": "A solid green light means go, but you must still yield to vehicles and pedestrians already in the intersection and must not enter if you cannot clear it. A green arrow gives a protected turn. A flashing yellow light means proceed with caution without stopping. A flashing yellow arrow allows a left turn that is not protected, so you must yield to oncoming traffic and pedestrians first.",
+    "bullets": [
+     "Green arrow = protected turn.",
+     "Flashing yellow arrow = unprotected, yield first.",
+     "Flashing yellow = slow down, be alert."
     ]
-  },
-  {
-    "id": "usca_020",
-    "category": "Alcohol and Drugs",
-    "module": "Medication",
-    "order": 4,
-    "title": "Medication and driving",
-    "minutes": 10,
-    "summary": "Prescription and over-the-counter drugs may cause drowsiness, blurred vision, or slower reactions.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Prescription and over-the-counter drugs may cause drowsiness, blurred vision, or slower reactions.",
-        "bullets": [
-          "Read labels and pharmacist instructions.",
-          "Do not combine substances against medical advice."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Read labels and pharmacist instructions.",
-        "bullets": [
-          "Do not combine substances against medical advice.",
-          "If a medicine makes you unsafe to drive, choose another way to travel."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "“Over the counter” does not mean safe for driving.",
-        "bullets": [
-          "“Over the counter” does not mean safe for driving.",
-          "Watch for drowsiness warnings."
-        ]
-      }
-    ],
-    "key_points": [
-      "Read labels and pharmacist instructions.",
-      "Do not combine substances against medical advice.",
-      "If a medicine makes you unsafe to drive, choose another way to travel."
-    ],
-    "exam_tips": [
-      "“Over the counter” does not mean safe for driving.",
-      "Watch for drowsiness warnings."
-    ],
-    "tags": [
-      "alcohol and drugs",
-      "medication",
-      "medication and driving"
+   },
+   {
+    "heading": "Pedestrian signals and dark signals",
+    "body": "A WALK or walking-person signal means pedestrians may cross; a steady DON'T WALK or raised hand means they may not. A flashing hand means pedestrians must not start crossing, and a countdown shows the seconds left. Drivers must still yield to pedestrians who are in the crosswalk. If traffic lights are completely out, treat the intersection as if there were STOP signs in all directions.",
+    "bullets": [
+     "Flashing hand: do not start crossing.",
+     "Dark signal = all-way stop.",
+     "Drivers yield to pedestrians still crossing."
     ]
-  },
-  {
-    "id": "usca_021",
-    "category": "Parking and Curb Rules",
-    "module": "Parking",
-    "order": 1,
-    "title": "Basic parking safety",
-    "minutes": 11,
-    "summary": "Park so the vehicle is secure, legal, and does not interfere with other road users.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Park so the vehicle is secure, legal, and does not interfere with other road users.",
-        "bullets": [
-          "Set the parking brake when appropriate.",
-          "Check traffic before opening a door."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Set the parking brake when appropriate.",
-        "bullets": [
-          "Check traffic before opening a door.",
-          "Do not block driveways or required access areas."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Parking includes the safety of people getting out.",
-        "bullets": [
-          "Parking includes the safety of people getting out.",
-          "Always check signs."
-        ]
-      }
-    ],
-    "key_points": [
-      "Set the parking brake when appropriate.",
-      "Check traffic before opening a door.",
-      "Do not block driveways or required access areas."
-    ],
-    "exam_tips": [
-      "Parking includes the safety of people getting out.",
-      "Always check signs."
-    ],
-    "tags": [
-      "parking and curb rules",
-      "parking",
-      "basic parking safety"
+   }
+  ],
+  "key_points": [
+   "Flashing red = stop, then go when safe.",
+   "Red arrow: no turn until green.",
+   "Flashing yellow arrow: turn allowed but must yield.",
+   "Signal out = all-way stop.",
+   "Solid green still requires yielding to people in the intersection."
+  ],
+  "exam_tips": [
+   "Arrows and balls are tested in pairs: red ball vs red arrow, green ball vs green arrow.",
+   "A 'dark' traffic signal is a favorite question – the answer is always an all-way stop."
+  ],
+  "tags": [
+   "traffic signals",
+   "lights"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Control, Traffic Signals and Pedestrian Signals",
+   "CVC §21450–21457"
+  ]
+ },
+ {
+  "id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "module": "Traffic Signs",
+  "order": 8,
+  "title": "Traffic signs by shape and color",
+  "minutes": 9,
+  "summary": "Recognize regulatory, warning and guide signs by shape and color, including STOP, YIELD, DO NOT ENTER and WRONG WAY.",
+  "sections": [
+   {
+    "heading": "Regulatory signs",
+    "body": "The eight-sided red STOP sign requires a full stop at the limit line, before the crosswalk, or before entering the intersection. The downward-pointing red and white triangle (YIELD) means slow down and be ready to stop for traffic and pedestrians. Red and white rectangular signs such as DO NOT ENTER and WRONG WAY tell you that you are about to travel against traffic. A red circle with a red slash means the action shown is prohibited.",
+    "bullets": [
+     "Octagon = STOP.",
+     "Inverted triangle = YIELD.",
+     "Red circle with slash = not allowed."
     ]
-  },
-  {
-    "id": "usca_022",
-    "category": "Parking and Curb Rules",
-    "module": "Hills",
-    "order": 2,
-    "title": "Parking on hills",
-    "minutes": 12,
-    "summary": "When parking on a slope, secure the vehicle so it is less likely to roll into traffic.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "When parking on a slope, secure the vehicle so it is less likely to roll into traffic.",
-        "bullets": [
-          "Use the parking brake.",
-          "Position wheels according to the curb and slope."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Use the parking brake.",
-        "bullets": [
-          "Position wheels according to the curb and slope.",
-          "Make sure the vehicle is fully stopped before leaving it."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Think about where the vehicle would roll if the brake failed.",
-        "bullets": [
-          "Think about where the vehicle would roll if the brake failed.",
-          "Use both wheel position and parking brake."
-        ]
-      }
-    ],
-    "key_points": [
-      "Use the parking brake.",
-      "Position wheels according to the curb and slope.",
-      "Make sure the vehicle is fully stopped before leaving it."
-    ],
-    "exam_tips": [
-      "Think about where the vehicle would roll if the brake failed.",
-      "Use both wheel position and parking brake."
-    ],
-    "tags": [
-      "parking and curb rules",
-      "hills",
-      "parking on hills"
+   },
+   {
+    "heading": "Warning and school signs",
+    "body": "Yellow diamond-shaped signs warn of road conditions or hazards ahead, such as curves, merging lanes or slippery pavement. A five-sided (pentagon) sign marks a school zone or school crossing. A round yellow sign warns of a railroad crossing ahead. White rectangular signs give regulations you must obey, such as speed limits.",
+    "bullets": [
+     "Diamond = warning.",
+     "Pentagon = school.",
+     "Round yellow = railroad ahead.",
+     "White rectangle = regulation."
     ]
-  },
-  {
-    "id": "usca_023",
-    "category": "Parking and Curb Rules",
-    "module": "Visibility",
-    "order": 3,
-    "title": "Parking near corners and crossings",
-    "minutes": 13,
-    "summary": "Parking too close to crossings or corners can block sight lines and endanger others.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Parking too close to crossings or corners can block sight lines and endanger others.",
-        "bullets": [
-          "Keep required areas clear.",
-          "Do not block crosswalks."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Keep required areas clear.",
-        "bullets": [
-          "Do not block crosswalks.",
-          "Consider what pedestrians and drivers can see."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "A legal-looking space can still be unsafe if it blocks visibility.",
-        "bullets": [
-          "A legal-looking space can still be unsafe if it blocks visibility.",
-          "Check curb and signs."
-        ]
-      }
-    ],
-    "key_points": [
-      "Keep required areas clear.",
-      "Do not block crosswalks.",
-      "Consider what pedestrians and drivers can see."
-    ],
-    "exam_tips": [
-      "A legal-looking space can still be unsafe if it blocks visibility.",
-      "Check curb and signs."
-    ],
-    "tags": [
-      "parking and curb rules",
-      "visibility",
-      "parking near corners and crossings"
+   },
+   {
+    "heading": "If you are going the wrong way",
+    "body": "If you see a WRONG WAY or DO NOT ENTER sign, you have entered a road or ramp against traffic. Safely pull over, then back out or turn around when it is safe. At night, red reflectors on the pavement shining back at you in your headlights mean you are on the wrong side of the road or going the wrong way on a ramp.",
+    "bullets": [
+     "Red pavement reflectors at night = wrong way.",
+     "Turn around only when safe."
     ]
-  },
-  {
-    "id": "usca_024",
-    "category": "Parking and Curb Rules",
-    "module": "Loading",
-    "order": 4,
-    "title": "Passenger and loading zones",
-    "minutes": 14,
-    "summary": "Loading areas and special curb zones have specific uses and time restrictions.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Loading areas and special curb zones have specific uses and time restrictions.",
-        "bullets": [
-          "Use the zone only for the allowed purpose.",
-          "Do not leave the vehicle where stopping is prohibited."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Use the zone only for the allowed purpose.",
-        "bullets": [
-          "Do not leave the vehicle where stopping is prohibited.",
-          "Keep traffic moving when loading or unloading."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Read the exact restriction.",
-        "bullets": [
-          "Read the exact restriction.",
-          "Local signs may specify times."
-        ]
-      }
-    ],
-    "key_points": [
-      "Use the zone only for the allowed purpose.",
-      "Do not leave the vehicle where stopping is prohibited.",
-      "Keep traffic moving when loading or unloading."
-    ],
-    "exam_tips": [
-      "Read the exact restriction.",
-      "Local signs may specify times."
-    ],
-    "tags": [
-      "parking and curb rules",
-      "loading",
-      "passenger and loading zones"
+   }
+  ],
+  "key_points": [
+   "Shapes: octagon STOP, triangle YIELD, diamond warning, pentagon school, round railroad.",
+   "Red = stop, prohibited or wrong way.",
+   "Yellow = warning.",
+   "White rectangle = rule you must obey."
+  ],
+  "exam_tips": [
+   "You can identify many signs by shape alone – the test sometimes shows a blank shape.",
+   "Red pavement reflectors at night are a classic wrong-way question."
+  ],
+  "tags": [
+   "traffic signs",
+   "sign shapes"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signs",
+   "California MUTCD (Caltrans) Part 2B, 2C, 7B, 8B",
+   "CVC §21461"
+  ]
+ },
+ {
+  "id": "ca_ss_03",
+  "category": "Signs and Signals",
+  "module": "Pavement Markings",
+  "order": 9,
+  "title": "Lines and pavement markings",
+  "minutes": 8,
+  "summary": "Yellow and white lines, solid and broken lines, double lines, limit lines and yield lines.",
+  "sections": [
+   {
+    "heading": "Yellow lines",
+    "body": "Yellow lines separate traffic moving in opposite directions. A broken yellow line next to your lane means you may pass when it is safe. A solid yellow line on your side means you may not pass. Double solid yellow lines may not be crossed to pass; you may cross them only to turn left into or out of a driveway or private road, to make a legal U-turn, or when directed by construction or detour signs. Two sets of double yellow lines two or more feet apart act as a barrier.",
+    "bullets": [
+     "Broken yellow on your side: passing allowed when safe.",
+     "Double solid yellow: no passing.",
+     "Two sets of double yellow = barrier."
     ]
-  },
-  {
-    "id": "usca_025",
-    "category": "Collisions and Insurance",
-    "module": "Collision",
-    "order": 1,
-    "title": "What to do after a collision",
-    "minutes": 10,
-    "summary": "After a collision, protect people first, then exchange required information and follow reporting rules.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "After a collision, protect people first, then exchange required information and follow reporting rules.",
-        "bullets": [
-          "Stop and check for injuries.",
-          "Move out of danger when it is safe and lawful to do so."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Stop and check for injuries.",
-        "bullets": [
-          "Move out of danger when it is safe and lawful to do so.",
-          "Call emergency services when needed."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Safety and medical needs come before arguing about fault.",
-        "bullets": [
-          "Safety and medical needs come before arguing about fault.",
-          "Document the situation safely."
-        ]
-      }
-    ],
-    "key_points": [
-      "Stop and check for injuries.",
-      "Move out of danger when it is safe and lawful to do so.",
-      "Call emergency services when needed."
-    ],
-    "exam_tips": [
-      "Safety and medical needs come before arguing about fault.",
-      "Document the situation safely."
-    ],
-    "tags": [
-      "collisions and insurance",
-      "collision",
-      "what to do after a collision"
+   },
+   {
+    "heading": "White lines and other markings",
+    "body": "White lines separate lanes moving in the same direction. A broken white line allows lane changes; a single solid white line discourages them, and double solid white lines may never be crossed. Large broken lines mark the end of a lane or an exit. A row of white triangles pointing toward you is a yield line showing where to yield or stop. A solid white limit line marks where to stop at an intersection.",
+    "bullets": [
+     "Broken white: lane change allowed.",
+     "Double solid white: never cross.",
+     "White triangles: yield line."
     ]
-  },
-  {
-    "id": "usca_026",
-    "category": "Collisions and Insurance",
-    "module": "Insurance",
-    "order": 2,
-    "title": "Financial responsibility",
-    "minutes": 11,
-    "summary": "Drivers must understand the financial-responsibility and insurance requirements that apply to vehicle use.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Drivers must understand the financial-responsibility and insurance requirements that apply to vehicle use.",
-        "bullets": [
-          "Keep required coverage current.",
-          "Be prepared to provide required proof when necessary."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Keep required coverage current.",
-        "bullets": [
-          "Be prepared to provide required proof when necessary.",
-          "A lapse in required coverage can create legal and financial problems."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Insurance rules are part of legal vehicle operation.",
-        "bullets": [
-          "Insurance rules are part of legal vehicle operation.",
-          "Do not assume another person’s policy automatically covers every situation."
-        ]
-      }
-    ],
-    "key_points": [
-      "Keep required coverage current.",
-      "Be prepared to provide required proof when necessary.",
-      "A lapse in required coverage can create legal and financial problems."
-    ],
-    "exam_tips": [
-      "Insurance rules are part of legal vehicle operation.",
-      "Do not assume another person’s policy automatically covers every situation."
-    ],
-    "tags": [
-      "collisions and insurance",
-      "insurance",
-      "financial responsibility"
+   }
+  ],
+  "key_points": [
+   "Yellow = opposite directions; white = same direction.",
+   "Broken lines allow crossing when safe; solid lines restrict it.",
+   "Double solid yellow: cross only to turn left or make a legal U-turn.",
+   "Two sets of double yellow lines are a barrier."
+  ],
+  "exam_tips": [
+   "Ask yourself first: is the line yellow or white? That tells you which way the other traffic is going.",
+   "Double yellow can be crossed to turn left – a frequent trick question."
+  ],
+  "tags": [
+   "pavement markings",
+   "lane lines"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 6: Navigating the Roads – Lane Markings",
+   "CVC §21460, §21460.5"
+  ]
+ },
+ {
+  "id": "ca_ss_04",
+  "category": "Signs and Signals",
+  "module": "Railroad Crossings",
+  "order": 10,
+  "title": "Railroad and light-rail crossings",
+  "minutes": 8,
+  "summary": "Warning signs, flashing lights and gates at railroad crossings, where to stop, and what to do if you stall on the tracks.",
+  "sections": [
+   {
+    "heading": "Warnings and where to stop",
+    "body": "A round yellow sign and an X-shaped crossbuck warn of a railroad crossing. When flashing red lights, lowered gates or a bell warn of a train, stop at least 15 feet from the nearest rail. Do not go around or under lowered gates, and do not proceed until the lights stop flashing, even if the gate goes up. Expect a train on any track, from either direction, at any time.",
+    "bullets": [
+     "Stop at least 15 feet from the nearest track.",
+     "Never go around lowered gates.",
+     "Wait until lights stop flashing."
     ]
-  },
-  {
-    "id": "usca_027",
-    "category": "Collisions and Insurance",
-    "module": "Breakdown",
-    "order": 3,
-    "title": "Breakdowns and roadside safety",
-    "minutes": 12,
-    "summary": "A disabled vehicle can create a secondary collision risk, especially on high-speed roads.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "A disabled vehicle can create a secondary collision risk, especially on high-speed roads.",
-        "bullets": [
-          "Move as far from moving traffic as safely possible.",
-          "Use hazard warning measures when appropriate."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Move as far from moving traffic as safely possible.",
-        "bullets": [
-          "Use hazard warning measures when appropriate.",
-          "Wait in the safest available location."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Avoid standing in live traffic lanes.",
-        "bullets": [
-          "Avoid standing in live traffic lanes.",
-          "Think first about visibility and separation from traffic."
-        ]
-      }
-    ],
-    "key_points": [
-      "Move as far from moving traffic as safely possible.",
-      "Use hazard warning measures when appropriate.",
-      "Wait in the safest available location."
-    ],
-    "exam_tips": [
-      "Avoid standing in live traffic lanes.",
-      "Think first about visibility and separation from traffic."
-    ],
-    "tags": [
-      "collisions and insurance",
-      "breakdown",
-      "breakdowns and roadside safety"
+   },
+   {
+    "heading": "Crossing safely and emergencies",
+    "body": "Never stop on the tracks; do not start across unless there is room on the other side for your whole vehicle. Buses, school buses and vehicles displaying hazardous-materials placards must stop before every crossing, so be prepared to stop behind them. If your vehicle stalls on the tracks and a train is coming, get everyone out immediately and run diagonally away from the tracks in the direction the train is coming from, then call 911.",
+    "bullets": [
+     "Room to clear before you start across.",
+     "Buses and hazmat vehicles stop at crossings.",
+     "Stalled: get out, run toward the train at an angle."
     ]
-  },
-  {
-    "id": "usca_028",
-    "category": "Collisions and Insurance",
-    "module": "Emergency vehicles",
-    "order": 4,
-    "title": "Emergency vehicles and roadside workers",
-    "minutes": 13,
-    "summary": "Drivers must respond safely to emergency vehicles and people working at the roadside.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Drivers must respond safely to emergency vehicles and people working at the roadside.",
-        "bullets": [
-          "Stay alert for lights, sirens, and lane closures.",
-          "Make room without creating a new hazard."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Stay alert for lights, sirens, and lane closures.",
-        "bullets": [
-          "Make room without creating a new hazard.",
-          "Slow and move over when required and safe."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Do not stop in a place that blocks emergency access.",
-        "bullets": [
-          "Do not stop in a place that blocks emergency access.",
-          "Check mirrors before moving aside."
-        ]
-      }
-    ],
-    "key_points": [
-      "Stay alert for lights, sirens, and lane closures.",
-      "Make room without creating a new hazard.",
-      "Slow and move over when required and safe."
-    ],
-    "exam_tips": [
-      "Do not stop in a place that blocks emergency access.",
-      "Check mirrors before moving aside."
-    ],
-    "tags": [
-      "collisions and insurance",
-      "emergency vehicles",
-      "emergency vehicles and roadside workers"
+   }
+  ],
+  "key_points": [
+   "Stop at least 15 feet from the nearest rail.",
+   "Flashing red lights: wait until they stop, even if the gate rises.",
+   "Never stop on tracks.",
+   "Stalled with a train coming: exit and run diagonally toward the train's direction."
+  ],
+  "exam_tips": [
+   "15 feet from the tracks and 15 mph at blind crossings – two different 15s.",
+   "Running toward the train (at an angle) avoids being hit by flying debris."
+  ],
+  "tags": [
+   "railroad crossings",
+   "light rail"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 7: Laws and Rules of the Road – Railroad Track and Light Rail Crossings",
+   "California Driver Handbook, Section 8: Safe Driving – Stalled on Railroad Tracks",
+   "CVC §22451"
+  ]
+ },
+ {
+  "id": "ca_sd_01",
+  "category": "Safe Driving",
+  "module": "Space Management",
+  "order": 11,
+  "title": "Scanning, following distance and blind spots",
+  "minutes": 9,
+  "summary": "How far ahead to look, the three-second rule, when to add space, and how to check blind spots.",
+  "sections": [
+   {
+    "heading": "Look ahead and keep scanning",
+    "body": "Scan the road at least 10 seconds ahead of your vehicle so you can spot hazards early and avoid last-minute moves. Keep your eyes moving: check the sides of the road, your mirrors and intersections, and look both ways even when you have a green light or are stopped at a STOP sign.",
+    "bullets": [
+     "Look at least 10 seconds ahead.",
+     "Check mirrors often.",
+     "Look left and right at every intersection."
     ]
-  },
-  {
-    "id": "usca_029",
-    "category": "Driver Safety",
-    "module": "Distraction",
-    "order": 1,
-    "title": "Phones and distraction",
-    "minutes": 14,
-    "summary": "Any activity that pulls eyes, hands, or attention away from driving increases crash risk.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Any activity that pulls eyes, hands, or attention away from driving increases crash risk.",
-        "bullets": [
-          "Set navigation before driving when possible.",
-          "Do not type or read messages while driving."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Set navigation before driving when possible.",
-        "bullets": [
-          "Do not type or read messages while driving.",
-          "Pull over safely for tasks that require attention."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "A short glance away can cover a long distance.",
-        "bullets": [
-          "A short glance away can cover a long distance.",
-          "Hands-free does not remove all mental distraction."
-        ]
-      }
-    ],
-    "key_points": [
-      "Set navigation before driving when possible.",
-      "Do not type or read messages while driving.",
-      "Pull over safely for tasks that require attention."
-    ],
-    "exam_tips": [
-      "A short glance away can cover a long distance.",
-      "Hands-free does not remove all mental distraction."
-    ],
-    "tags": [
-      "driver safety",
-      "distraction",
-      "phones and distraction"
+   },
+   {
+    "heading": "The three-second rule",
+    "body": "To judge following distance, note when the vehicle ahead passes a fixed object, then count 'one-thousand-one, one-thousand-two, one-thousand-three'. If you pass the object before you finish, you are too close. Allow more space when a tailgater is behind you, when following a motorcyclist on metal grates or gravel, and in bad weather. If someone merges in too closely, take your foot off the accelerator to rebuild the gap.",
+    "bullets": [
+     "Minimum three seconds behind the vehicle ahead.",
+     "More space in poor conditions and behind motorcycles.",
+     "Someone cuts in: ease off the accelerator."
     ]
-  },
-  {
-    "id": "usca_030",
-    "category": "Driver Safety",
-    "module": "Fatigue",
-    "order": 2,
-    "title": "Drowsy driving",
-    "minutes": 10,
-    "summary": "Fatigue can reduce alertness and cause delayed reactions or microsleep.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Fatigue can reduce alertness and cause delayed reactions or microsleep.",
-        "bullets": [
-          "Stop and rest when drowsy.",
-          "Long trips need planned breaks."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Stop and rest when drowsy.",
-        "bullets": [
-          "Long trips need planned breaks.",
-          "Do not rely on loud music or open windows as a substitute for sleep."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Sleepiness is a safety warning.",
-        "bullets": [
-          "Sleepiness is a safety warning.",
-          "Real rest is the reliable response."
-        ]
-      }
-    ],
-    "key_points": [
-      "Stop and rest when drowsy.",
-      "Long trips need planned breaks.",
-      "Do not rely on loud music or open windows as a substitute for sleep."
-    ],
-    "exam_tips": [
-      "Sleepiness is a safety warning.",
-      "Real rest is the reliable response."
-    ],
-    "tags": [
-      "driver safety",
-      "fatigue",
-      "drowsy driving"
+   },
+   {
+    "heading": "Blind spots and tailgaters",
+    "body": "Mirrors do not show everything. Before changing lanes, turning, merging, backing up, pulling away from the curb or opening your door, look over your shoulder by turning only your head. Do not drive in another vehicle's blind spot. If a driver is tailgating you, keep your course and speed and move to the right when it is safe so they can pass.",
+    "bullets": [
+     "Shoulder check: turn only your head.",
+     "Don't linger in others' blind spots.",
+     "Tailgater: steady speed, then let them by."
     ]
-  },
-  {
-    "id": "usca_031",
-    "category": "Driver Safety",
-    "module": "Aggression",
-    "order": 3,
-    "title": "Road rage and aggressive driving",
-    "minutes": 11,
-    "summary": "Aggressive behavior escalates conflict and reduces the time available for safe decisions.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "Aggressive behavior escalates conflict and reduces the time available for safe decisions.",
-        "bullets": [
-          "Do not challenge an aggressive driver.",
-          "Create space and avoid eye-contact confrontation."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Do not challenge an aggressive driver.",
-        "bullets": [
-          "Create space and avoid eye-contact confrontation.",
-          "Contact authorities if a situation becomes dangerous."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Your goal is to leave the conflict safely.",
-        "bullets": [
-          "Your goal is to leave the conflict safely.",
-          "Do not retaliate."
-        ]
-      }
-    ],
-    "key_points": [
-      "Do not challenge an aggressive driver.",
-      "Create space and avoid eye-contact confrontation.",
-      "Contact authorities if a situation becomes dangerous."
-    ],
-    "exam_tips": [
-      "Your goal is to leave the conflict safely.",
-      "Do not retaliate."
-    ],
-    "tags": [
-      "driver safety",
-      "aggression",
-      "road rage and aggressive driving"
+   }
+  ],
+  "key_points": [
+   "Scan at least 10 seconds ahead.",
+   "Keep at least a three-second following distance.",
+   "Add space behind motorcycles, in bad weather and with tailgaters.",
+   "Shoulder-check before every lane change."
+  ],
+  "exam_tips": [
+   "Answers that brake-check or speed up to deal with a tailgater are always wrong.",
+   "Mirrors alone are never enough for a lane change on the test."
+  ],
+  "tags": [
+   "following distance",
+   "scanning",
+   "blind spots"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 8: Safe Driving – Scanning, Tailgating, Blind Spots"
+  ]
+ },
+ {
+  "id": "ca_sd_02",
+  "category": "Safe Driving",
+  "module": "Communicating",
+  "order": 12,
+  "title": "Signals, horn and headlights",
+  "minutes": 9,
+  "summary": "Turn and hand signals, proper horn use, and the headlight rules for darkness, bad weather and oncoming traffic.",
+  "sections": [
+   {
+    "heading": "Signaling",
+    "body": "Signal before turning, changing lanes, slowing down or stopping, and before pulling away from or toward the curb, even if no one seems to be around. Signal at least 100 feet before a turn and at least five seconds before changing lanes on a freeway. If your signal lights fail or are hard to see in bright sun, use hand signals: arm straight out for a left turn, arm bent upward for a right turn, arm bent downward to slow or stop.",
+    "bullets": [
+     "100 feet before a turn.",
+     "5 seconds before a freeway lane change.",
+     "Hand signals: out = left, up = right, down = slow/stop."
     ]
-  },
-  {
-    "id": "usca_032",
-    "category": "Driver Safety",
-    "module": "Preparation",
-    "order": 4,
-    "title": "Trip and vehicle preparation",
-    "minutes": 12,
-    "summary": "A quick pre-trip check can prevent avoidable problems and reduce distraction after you start driving.",
-    "sections": [
-      {
-        "heading": "Core idea",
-        "body": "A quick pre-trip check can prevent avoidable problems and reduce distraction after you start driving.",
-        "bullets": [
-          "Adjust seat, mirrors, and controls before moving.",
-          "Secure loose items."
-        ]
-      },
-      {
-        "heading": "Safe application",
-        "body": "Adjust seat, mirrors, and controls before moving.",
-        "bullets": [
-          "Secure loose items.",
-          "Check fuel/charge and important warning indicators."
-        ]
-      },
-      {
-        "heading": "Test tip",
-        "body": "Prepare before entering traffic.",
-        "bullets": [
-          "Prepare before entering traffic.",
-          "A stable driving position improves control."
-        ]
-      }
-    ],
-    "key_points": [
-      "Adjust seat, mirrors, and controls before moving.",
-      "Secure loose items.",
-      "Check fuel/charge and important warning indicators."
-    ],
-    "exam_tips": [
-      "Prepare before entering traffic.",
-      "A stable driving position improves control."
-    ],
-    "tags": [
-      "driver safety",
-      "preparation",
-      "trip and vehicle preparation"
+   },
+   {
+    "heading": "Using the horn",
+    "body": "Use the horn to let other drivers know you are there, to warn them of a hazard, or to avoid a collision. On narrow mountain roads where you cannot see at least 200 feet ahead, a tap of the horn warns oncoming traffic. Do not use the horn to express anger; honking at pedestrians or animals can startle them into danger.",
+    "bullets": [
+     "Horn = warning, not anger.",
+     "Mountain road, view under 200 feet: tap the horn."
     ]
-  }
+   },
+   {
+    "heading": "Headlight rules",
+    "body": "Headlights are required from 30 minutes after sunset until 30 minutes before sunrise, whenever you cannot see 1,000 feet ahead, and whenever conditions require windshield wipers. Dim your high beams within 500 feet of an oncoming vehicle and within 300 feet of a vehicle you are following. Driving with only parking lights on is illegal. Use headlights on mountain roads and in tunnels too.",
+    "bullets": [
+     "30 minutes after sunset to 30 before sunrise.",
+     "Visibility under 1,000 feet: lights on.",
+     "Wipers on = low beams on.",
+     "Dim: 500 ft oncoming, 300 ft following."
+    ]
+   }
+  ],
+  "key_points": [
+   "Signal 100 feet before turning.",
+   "Low beams whenever wipers are needed.",
+   "Dim high beams at 500 feet (oncoming) and 300 feet (following).",
+   "Headlights: 30 minutes after sunset to 30 minutes before sunrise.",
+   "Never drive on parking lights alone."
+  ],
+  "exam_tips": [
+   "500 vs 300 feet for dimming is a frequent mix-up – oncoming is the bigger number.",
+   "Hand-signal questions describe the arm position; the left arm is always used."
+  ],
+  "tags": [
+   "signals",
+   "headlights",
+   "horn"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 5: An Introduction to Driving – Signaling, Horn, Headlights",
+   "CVC §22108, §22111, §24400, §24409"
+  ]
+ },
+ {
+  "id": "ca_sd_03",
+  "category": "Safe Driving",
+  "module": "Conditions",
+  "order": 13,
+  "title": "Rain, fog, snow and night driving",
+  "minutes": 9,
+  "summary": "How much to slow down in rain, snow and ice, how to drive in fog, wind and darkness, and how to handle glare and flooded roads.",
+  "sections": [
+   {
+    "heading": "Rain, snow and ice",
+    "body": "Slow down at the first sign of rain, drizzle or snow; roads are slickest when rain first mixes with oil on the pavement. Reduce speed by 5 to 10 mph on wet roads, by half on packed snow, and to no more than 5 mph on ice. If you cannot see farther than 100 feet, do not drive faster than 30 mph. Bridges, overpasses and shaded areas freeze first.",
+    "bullets": [
+     "Wet: 5–10 mph slower.",
+     "Packed snow: half speed.",
+     "Ice: 5 mph or less.",
+     "Visibility under 100 feet: 30 mph max."
+    ]
+   },
+   {
+    "heading": "Fog, smoke and wind",
+    "body": "The best advice for heavy fog or smoke is not to drive. If you must, drive slowly with low-beam headlights; high beams reflect off the fog and create glare. Never drive with only parking or fog lights. Increase following distance and avoid passing. If it is too thick, pull completely off the road, turn on emergency flashers and wait. In high winds, slow down, grip the wheel firmly and do not use cruise control.",
+    "bullets": [
+     "Fog: low beams, never high beams.",
+     "Too thick: pull off and use flashers.",
+     "High wind: no cruise control."
+    ]
+   },
+   {
+    "heading": "Night driving, glare and flooded roads",
+    "body": "At night, make sure you can stop within the distance your headlights light up. If an oncoming driver's lights are too bright, look toward the right edge of your lane rather than at the lights. After leaving a brightly lit area, drive slowly until your eyes adjust. You cannot judge the depth of floodwater by looking, so find another route; if you must cross shallow water, drive slowly and test your brakes afterward.",
+    "bullets": [
+     "Out-driving your headlights is dangerous.",
+     "Bright oncoming lights: look at the right edge.",
+     "After water: test the brakes."
+    ]
+   }
+  ],
+  "key_points": [
+   "Wet road: slow 5–10 mph; packed snow: half; ice: max 5 mph.",
+   "Visibility under 100 feet: no faster than 30 mph.",
+   "Fog: low beams only.",
+   "Bridges and shady spots freeze first.",
+   "Glare: look at the right edge of your lane."
+  ],
+  "exam_tips": [
+   "The test likes the specific reductions: 5–10 mph, half, 5 mph.",
+   "Any answer using high beams in fog is wrong."
+  ],
+  "tags": [
+   "weather",
+   "night driving",
+   "fog"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 8: Safe Driving – Driving in Hazardous Conditions, Darkness, Sun Glare, Flooded Roads"
+  ]
+ },
+ {
+  "id": "ca_sd_04",
+  "category": "Safe Driving",
+  "module": "Emergencies",
+  "order": 14,
+  "title": "Skids, hydroplaning and vehicle emergencies",
+  "minutes": 9,
+  "summary": "Recovering from skids and hydroplaning, braking with and without ABS, and handling blowouts, breakdowns and running off the pavement.",
+  "sections": [
+   {
+    "heading": "Skids and braking",
+    "body": "If your vehicle starts to skid on a slippery surface, slowly take your foot off the accelerator, do not use the brakes, and turn the steering wheel in the direction you want the vehicle to go. With four-wheel ABS, press firmly on the brake pedal and let the system work. Without ABS, pump the brakes gently. After driving through deep water, dry your brakes by pressing lightly on the gas and brake at the same time.",
+    "bullets": [
+     "Skid: off the gas, no brakes, steer where you want to go.",
+     "ABS: firm, steady pressure.",
+     "No ABS: pump gently."
+    ]
+   },
+   {
+    "heading": "Hydroplaning and blowouts",
+    "body": "Hydroplaning happens when tires ride on a layer of water and lose contact with the road. To prevent it, slow down in rain and avoid standing water. If it happens, slow down gradually and do not brake. If a tire blows out, hold the steering wheel firmly with both hands, avoid sudden braking, gradually release the accelerator and pull off the road when it is safe.",
+    "bullets": [
+     "Hydroplaning: ease off, don't brake.",
+     "Blowout: firm grip, gradual slowdown."
+    ]
+   },
+   {
+    "heading": "Off the pavement and breakdowns",
+    "body": "If your wheels drop off the pavement, grip the wheel, take your foot off the accelerator, brake gently, check traffic and steer carefully back onto the road without jerking the wheel. If your vehicle breaks down on a freeway, pull onto the right shoulder, exit on the right side, call for help (511 or a call box), and stay buckled inside unless it is unsafe. Never run your engine in a closed garage: carbon monoxide can kill.",
+    "bullets": [
+     "Dropped wheel: slow first, then steer back gently.",
+     "Freeway breakdown: right shoulder, stay buckled.",
+     "No engine in a closed garage."
+    ]
+   }
+  ],
+  "key_points": [
+   "Skid: ease off the accelerator and steer where you want to go.",
+   "Hydroplaning: slow gradually, no hard braking.",
+   "ABS: firm steady pressure; no ABS: pump gently.",
+   "Blowout: hold the wheel firmly, slow gradually.",
+   "Freeway breakdown: right shoulder, stay inside and buckled."
+  ],
+  "exam_tips": [
+   "'Slam on the brakes' is almost never the right answer in skid, hydroplaning or blowout questions.",
+   "Know the difference between ABS (firm pressure) and non-ABS (pump) braking."
+  ],
+  "tags": [
+   "skids",
+   "emergencies",
+   "hydroplaning"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 8: Safe Driving – Skids, Hydroplaning, Vehicle Emergencies",
+   "California Driver Handbook, Section 8 (Continued)"
+  ]
+ },
+ {
+  "id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "module": "Pedestrians",
+  "order": 15,
+  "title": "Pedestrians and crosswalks",
+  "minutes": 8,
+  "summary": "Yielding to pedestrians in marked and unmarked crosswalks, protecting vulnerable road users, and the special rules for blind pedestrians.",
+  "sections": [
+   {
+    "heading": "Crosswalk rules",
+    "body": "Pedestrians have the right-of-way in marked and unmarked crosswalks. An unmarked crosswalk exists at most intersections even without painted lines. Slow down or stop so a pedestrian can finish crossing, stop at the limit line before the crosswalk, and never pass a vehicle that is stopped at a crosswalk, because it may be stopped for someone you cannot see.",
+    "bullets": [
+     "Unmarked crosswalks count.",
+     "Never pass a car stopped at a crosswalk.",
+     "Stop behind the limit line."
+    ]
+   },
+   {
+    "heading": "Vulnerable road users",
+    "body": "Walkers, people on skateboards or roller skates, and people with disabilities using wheelchairs, tricycles or quadricycles are vulnerable road users. Give extra time to seniors, people with small children and people with disabilities. If a pedestrian makes eye contact with you, they are ready to cross, so yield.",
+    "bullets": [
+     "Eye contact = they intend to cross.",
+     "Give extra time to seniors and children."
+    ]
+   },
+   {
+    "heading": "Blind pedestrians",
+    "body": "A pedestrian using a white cane or a guide dog has the right-of-way at all times. Do not stop in the crosswalk, do not honk, and be especially careful when turning or backing up, since blind pedestrians rely on sound and quiet hybrid or electric vehicles are hard to hear. If a blind pedestrian pulls in the cane and steps back from the curb, it usually means you may go.",
+    "bullets": [
+     "White cane or guide dog = always yield.",
+     "Don't honk at a blind pedestrian.",
+     "Cane pulled in = you may proceed."
+    ]
+   }
+  ],
+  "key_points": [
+   "Pedestrians have the right-of-way in marked and unmarked crosswalks.",
+   "Never pass a vehicle stopped at a crosswalk.",
+   "White cane or guide dog: right-of-way at all times.",
+   "Do not honk at blind pedestrians."
+  ],
+  "exam_tips": [
+   "Remember that an intersection without painted lines still has crosswalks.",
+   "Questions about blind pedestrians usually test 'don't honk' and 'cane pulled back'."
+  ],
+  "tags": [
+   "pedestrians",
+   "crosswalks"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 7: Laws and Rules of the Road – Pedestrians, Crosswalks, Blind Pedestrians",
+   "CVC §21950, §21951, §21963"
+  ]
+ },
+ {
+  "id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "module": "Bicycles and Motorcycles",
+  "order": 16,
+  "title": "Bicycles and motorcycles",
+  "minutes": 9,
+  "summary": "Passing bicyclists with three feet of space, bike lanes, bicycle equipment, and giving motorcycles room, including lane splitting.",
+  "sections": [
+   {
+    "heading": "Bicyclists",
+    "body": "Bicyclists have the same rights and duties as drivers and must ride in the direction of traffic. When passing a bicyclist in the same lane, give at least three feet of clearance; if you cannot, wait until it is safe. You may enter a bike lane only within 200 feet of a turn, or to park where allowed. Riders under 18 must wear a helmet. At night a bicycle needs a white front light visible from 300 feet and a red rear reflector or light visible from 500 feet.",
+    "bullets": [
+     "At least 3 feet when passing.",
+     "Bike lane: only within 200 feet of a turn.",
+     "Night: white front light (300 ft), red rear (500 ft)."
+    ]
+   },
+   {
+    "heading": "Motorcyclists",
+    "body": "Motorcycles are hard to see and can stop quickly. Follow a motorcycle by at least three seconds, give it the full width of a lane, and never pass a motorcycle in the same lane. Lane splitting by motorcycles – riding between lanes of slow or stopped traffic – is legal in California, so do not block or swerve at a passing motorcycle. Check for motorcycles before changing lanes or opening your door.",
+    "bullets": [
+     "Three-second following distance.",
+     "Give motorcycles the full lane.",
+     "Lane splitting is legal in California."
+    ]
+   }
+  ],
+  "key_points": [
+   "Pass bicyclists with at least three feet of space.",
+   "Motorcycles get a full lane and a three-second following gap.",
+   "Lane splitting is legal in California.",
+   "Bicycle helmet required under 18."
+  ],
+  "exam_tips": [
+   "If you can't give three feet, the correct answer is to wait.",
+   "Never share a lane with a motorcycle, even if it seems to have room."
+  ],
+  "tags": [
+   "bicycles",
+   "motorcycles"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 7: Laws and Rules of the Road – Bicycles, Motorcycles",
+   "California Driver Handbook, Section 6: Navigating the Roads – Bike Lanes",
+   "CVC §21760, §21209, §21658.1"
+  ]
+ },
+ {
+  "id": "ca_sh_03",
+  "category": "Sharing the Road",
+  "module": "Large Vehicles and Buses",
+  "order": 17,
+  "title": "Trucks, buses and school buses",
+  "minutes": 9,
+  "summary": "Truck blind spots and stopping distances, passing large vehicles, safety zones, and the school bus stopping law.",
+  "sections": [
+   {
+    "heading": "Large trucks",
+    "body": "Large trucks have big blind spots, called No Zones, on all four sides. If you cannot see the truck driver's face in the side mirror, the driver cannot see you. A passenger car at 55 mph needs about 300 feet to stop; a large truck at the same speed can need about 400 feet. Never cut in front of a truck and slow down. Trucks swing wide to turn, so watch their signals and do not squeeze in on the right. Pass large vehicles on the left and do not linger beside them.",
+    "bullets": [
+     "Can't see their mirrors = they can't see you.",
+     "Car 300 ft vs truck 400 ft to stop from 55 mph.",
+     "Pass on the left; don't cut in."
+    ]
+   },
+   {
+    "heading": "Buses, streetcars and safety zones",
+    "body": "A safety zone is a marked area for pedestrians boarding public transit, shown by raised buttons or dotted white lines. Never drive through a safety zone. When a bus, streetcar or trolley is stopped at a safety zone or at a traffic light, you may pass it at no more than 10 mph. Do not pass a light-rail vehicle or streetcar on the left except where allowed on one-way streets or where the tracks are close to the right side.",
+    "bullets": [
+     "Never drive through a safety zone.",
+     "Passing a stopped bus or streetcar: 10 mph max."
+    ]
+   },
+   {
+    "heading": "School buses",
+    "body": "When a school bus flashes yellow lights, slow down and prepare to stop. When it flashes red lights, stop from either direction and remain stopped until the children have crossed and the red lights stop flashing. You need not stop if the bus is on the other side of a divided highway or a multilane highway with two or more lanes in each direction. Failing to stop can bring a fine of up to $1,000 and a one-year license suspension.",
+    "bullets": [
+     "Yellow = prepare to stop.",
+     "Red = stop both directions until lights stop.",
+     "Exception: divided or multilane highway, opposite side."
+    ]
+   }
+  ],
+  "key_points": [
+   "Truck No Zones: if you can't see its mirrors, it can't see you.",
+   "Trucks need about 400 feet to stop from 55 mph.",
+   "Pass stopped buses or streetcars at 10 mph or less.",
+   "School bus red lights: stop until they stop flashing.",
+   "School bus violation: up to $1,000 fine and one-year suspension."
+  ],
+  "exam_tips": [
+   "Divided highway vs two-lane road is the key detail in school bus questions.",
+   "Cutting in front of a truck and braking is a classic wrong answer."
+  ],
+  "tags": [
+   "trucks",
+   "buses",
+   "school buses"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 7: Laws and Rules of the Road – Large Vehicles, Buses, Streetcars and Trolleys, School Buses",
+   "CVC §22454, §21756"
+  ]
+ },
+ {
+  "id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "module": "Special Vehicles and Zones",
+  "order": 18,
+  "title": "Emergency vehicles, work zones and slow vehicles",
+  "minutes": 8,
+  "summary": "Yielding to emergency vehicles, the Move Over law, work zone fines, and sharing the road with slow vehicles, NEVs and animals.",
+  "sections": [
+   {
+    "heading": "Emergency vehicles and Move Over",
+    "body": "Give the right-of-way to police, fire, ambulance and other emergency vehicles using a siren and red lights: drive to the right edge of the road and stop until they pass. If you are in an intersection, drive through it first, then pull over. Do not follow within 300 feet of an emergency vehicle that has its siren or lights on. When approaching a stopped emergency vehicle, tow truck or road-work vehicle with flashing lights, move over a lane if safe, or slow down.",
+    "bullets": [
+     "Siren + red lights: pull right and stop.",
+     "In an intersection: clear it first.",
+     "Stay 300 feet back.",
+     "Move over or slow down for stopped emergency and work vehicles."
+    ]
+   },
+   {
+    "heading": "Work zones",
+    "body": "Slow down in highway construction and maintenance zones, allow extra space and expect sudden stops. Fines are doubled in work zones when workers are present and in Safety Enhanced-Double Fine Zones; work zone fines can be $1,000 or more. Assaulting a highway worker can bring a fine of up to $2,000 and up to one year in prison.",
+    "bullets": [
+     "Fines doubled when workers are present.",
+     "Expect sudden stops and lane shifts."
+    ]
+   },
+   {
+    "heading": "Slow vehicles, NEVs and animals",
+    "body": "A slow-moving vehicle displays an orange and red triangle on its back; road maintenance vehicles usually travel 25 mph or less. Neighborhood electric vehicles and low-speed vehicles reach a maximum of 25 mph and may not use roads with limits over 35 mph. It is against the law to intentionally scare horses or livestock; slow down or stop near animals and follow the directions of the person in charge of them.",
+    "bullets": [
+     "Orange-red triangle = slow-moving vehicle.",
+     "NEVs: max 25 mph, not on roads over 35 mph.",
+     "Never scare horses or livestock."
+    ]
+   }
+  ],
+  "key_points": [
+   "Yield to sirens and red lights by pulling right and stopping.",
+   "Do not follow an emergency vehicle within 300 feet.",
+   "Move over or slow down for stopped emergency, tow and work vehicles.",
+   "Work zone fines double when workers are present."
+  ],
+  "exam_tips": [
+   "If you are already in the intersection when you hear a siren, the answer is to continue through, then pull right.",
+   "300 feet behind emergency vehicles is a frequently tested number."
+  ],
+  "tags": [
+   "emergency vehicles",
+   "work zones",
+   "move over"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 7: Laws and Rules of the Road – Emergency Vehicles, Road Workers and Work Zones, Slow-Moving Vehicles",
+   "CVC §21806, §21706, §21809"
+  ]
+ },
+ {
+  "id": "ca_ad_01",
+  "category": "Alcohol and Drugs",
+  "module": "DUI Law",
+  "order": 19,
+  "title": "Blood alcohol limits",
+  "minutes": 7,
+  "summary": "The BAC limits for adult, commercial, for-hire and under-21 drivers, and why you can be arrested below the limit.",
+  "sections": [
+   {
+    "heading": "The legal limits",
+    "body": "It is illegal to drive with a blood alcohol concentration (BAC) of 0.08% or higher if you are 21 or older. The limit is 0.04% if you hold a commercial driver's license or are driving passengers for hire, and 0.01% if you are under 21 or are on probation for a DUI. Driving under the influence of any drug, or any combination of alcohol and drugs, that impairs your ability to drive safely is also illegal.",
+    "bullets": [
+     "21 and older: 0.08%.",
+     "Commercial license or passengers for hire: 0.04%.",
+     "Under 21 or on DUI probation: 0.01%."
+    ]
+   },
+   {
+    "heading": "Impairment below the limit",
+    "body": "The BAC numbers are not a safe amount to drink. Almost everyone feels negative effects of alcohol at levels below the legal limit, and even one drink can affect your ability to drive. If an officer observes that you are impaired, you can be arrested for DUI even if your BAC is below the limit or no BAC test is done. Tolerance to alcohol also decreases as people age.",
+    "bullets": [
+     "Below the limit is not automatically legal.",
+     "Even one drink affects driving.",
+     "Tolerance falls with age."
+    ]
+   }
+  ],
+  "key_points": [
+   "0.08% for drivers 21+.",
+   "0.04% for commercial drivers and for-hire passenger drivers.",
+   "0.01% for drivers under 21 and anyone on DUI probation.",
+   "Impaired driving is illegal at any BAC."
+  ],
+  "exam_tips": [
+   "Know the four numbers: 0.08, 0.04, 0.01 – and who each applies to.",
+   "Answers claiming you are safe or legal just because you are under 0.08 are traps."
+  ],
+  "tags": [
+   "BAC",
+   "DUI"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 9: Alcohol and Drugs – Blood Alcohol Concentration (BAC) Limits",
+   "CVC §23152, §23136, §23154"
+  ]
+ },
+ {
+  "id": "ca_ad_02",
+  "category": "Alcohol and Drugs",
+  "module": "DUI Law",
+  "order": 20,
+  "title": "Implied consent and DUI consequences",
+  "minutes": 8,
+  "summary": "What implied consent means, the penalty for refusing a chemical test, and what happens after a DUI arrest or conviction.",
+  "sections": [
+   {
+    "heading": "Implied consent",
+    "body": "By driving in California, you have consented to a breath, blood or urine test if an officer suspects you of driving under the influence. An officer may also require a blood or urine test to check for drugs, even after a breath test. If you refuse a required test, DMV will suspend or revoke your driving privilege, and refusing a blood or urine test can result in a one-year suspension or revocation.",
+    "bullets": [
+     "Driving = consent to chemical testing.",
+     "Refusal brings suspension or revocation."
+    ]
+   },
+   {
+    "heading": "Arrest and Administrative Per Se",
+    "body": "When you are arrested for DUI, DMV must take action against your driving privilege under the Administrative Per Se law, separate from any court case. The officer may take your license and give you a 30-day temporary license. You have 10 days from the arrest to request a DMV hearing.",
+    "bullets": [
+     "30-day temporary license.",
+     "10 days to request a DMV hearing.",
+     "DMV action is separate from court."
+    ]
+   },
+   {
+    "heading": "If you are convicted",
+    "body": "A DUI conviction can bring suspension or revocation, a required DUI program, proof of insurance filing (SR 22/SR 1P), reissue fees, possible installation of an ignition interlock device, up to six months in jail, fines and impoundment of your vehicle. The conviction stays on your driving record for 10 years, and you may also be sued if someone is hurt.",
+    "bullets": [
+     "Up to 6 months in jail.",
+     "Ignition interlock may be required.",
+     "Stays on your record 10 years."
+    ]
+   }
+  ],
+  "key_points": [
+   "Driving means consenting to breath, blood or urine tests.",
+   "Refusing a test leads to suspension or revocation.",
+   "After arrest: 30-day temporary license, 10 days to request a hearing.",
+   "DUI convictions stay on your record for 10 years."
+  ],
+  "exam_tips": [
+   "'Implied consent' questions ask what you agreed to by driving – a chemical test.",
+   "Two time limits often confused: 30-day temporary license and 10 days to request a hearing."
+  ],
+  "tags": [
+   "implied consent",
+   "DUI penalties"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 9: Alcohol and Drugs – Implied Consent, DUI Arrests, DUI Convictions",
+   "CVC §23612, §13353, §13353.2"
+  ]
+ },
+ {
+  "id": "ca_ad_03",
+  "category": "Alcohol and Drugs",
+  "module": "Under 21",
+  "order": 21,
+  "title": "Drivers under 21",
+  "minutes": 7,
+  "summary": "Zero-tolerance rules for drivers under 21, preliminary breath tests, and carrying alcohol in the vehicle.",
+  "sections": [
+   {
+    "heading": "Zero tolerance",
+    "body": "Drivers under 21 may not drive with a BAC of 0.01% or higher. If a preliminary alcohol screening (PAS) test shows 0.05% or higher, the officer may require a breath or blood test; if that test also shows 0.05% or higher, the driver may be arrested for DUI and the driving privilege may be suspended. A DUI conviction at 0.01% or higher can bring a one-year revocation and a required DUI program.",
+    "bullets": [
+     "Under 21: 0.01% limit.",
+     "PAS at 0.05%+ can lead to a full test and DUI arrest.",
+     "Conviction: possible one-year revocation."
+    ]
+   },
+   {
+    "heading": "Alcohol in the vehicle",
+    "body": "A driver under 21 may not carry alcohol in the vehicle unless the legal exceptions apply, such as being accompanied as the law allows with the container full, sealed and unopened, or carrying closed containers while working for an off-site alcohol seller. Violations can lead to impoundment of the vehicle for up to 30 days, a fine and a one-year suspension; if the person has no license yet, getting one may be delayed up to one year.",
+    "bullets": [
+     "Unopened, sealed containers only, and only within the exceptions.",
+     "Impound up to 30 days.",
+     "One-year suspension or license delay."
+    ]
+   }
+  ],
+  "key_points": [
+   "Under 21: illegal to drive with 0.01% BAC or more.",
+   "PAS result of 0.05%+ can lead to a required breath or blood test.",
+   "Illegal alcohol in the car: impound up to 30 days and one-year suspension.",
+   "Unlicensed minors can have their first license delayed up to one year."
+  ],
+  "exam_tips": [
+   "For under-21 questions, 0.01% is the limit – 0.05% is only the PAS threshold for further testing.",
+   "Remember that the penalties apply even if the driver was not drinking."
+  ],
+  "tags": [
+   "under 21",
+   "zero tolerance"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 9: Alcohol and Drugs – Drivers Under 21",
+   "CVC §23136, §23140, §23224"
+  ]
+ },
+ {
+  "id": "ca_ad_04",
+  "category": "Alcohol and Drugs",
+  "module": "Open Containers and Drugs",
+  "order": 22,
+  "title": "Open containers, cannabis and medications",
+  "minutes": 8,
+  "summary": "Where alcohol and cannabis containers may be kept, who the rules apply to, and how prescription and over-the-counter drugs fall under DUI law.",
+  "sections": [
+   {
+    "heading": "Open containers and cannabis",
+    "body": "It is illegal to drink alcohol, or to smoke or eat a cannabis product, while driving or while riding as a passenger. Any opened container of alcohol or open cannabis package must be kept in the trunk or in an area where passengers do not sit; the glove box does not count. The rule does not apply to passengers in a bus, taxi, camper or motorhome.",
+    "bullets": [
+     "Open containers go in the trunk.",
+     "Glove box is not allowed.",
+     "Passengers cannot drink or use cannabis either."
+    ]
+   },
+   {
+    "heading": "Medications and other drugs",
+    "body": "DUI law covers any drug that affects your ability to drive, including prescription and over-the-counter medicines. The law makes no distinction between illegal drugs and medication from a doctor or pharmacy. Read labels, know the effects of what you take, and do not drive if a medicine causes drowsiness or dizziness. Combining alcohol and drugs multiplies the danger.",
+    "bullets": [
+     "Prescription drugs can be DUI.",
+     "Read every medication label.",
+     "Alcohol + drugs is especially dangerous."
+    ]
+   }
+  ],
+  "key_points": [
+   "No drinking or cannabis use by the driver or passengers.",
+   "Open containers must be in the trunk or non-passenger area.",
+   "Glove box is not a legal place for an open container.",
+   "Prescription and over-the-counter drugs can be grounds for DUI."
+  ],
+  "exam_tips": [
+   "The glove box is the favorite wrong answer for open-container questions.",
+   "'It was prescribed by my doctor' is not a defense to DUI."
+  ],
+  "tags": [
+   "open container",
+   "cannabis",
+   "medications"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 9: Alcohol and Drugs – Open Containers, Drugs and Medications",
+   "CVC §23152(f), §23220, §23222, §23223, §23225, §23229"
+  ]
+ },
+ {
+  "id": "ca_pk_01",
+  "category": "Parking and Curb Rules",
+  "module": "Curb Colors",
+  "order": 23,
+  "title": "Curb colors",
+  "minutes": 7,
+  "summary": "What white, green, yellow, red and blue painted curbs mean and who may stop or park at each.",
+  "sections": [
+   {
+    "heading": "The five curb colors",
+    "body": "California uses painted curbs to show parking rules. White means stop only long enough to pick up or drop off passengers. Green means park for a limited time, which is posted on a sign or painted on the curb. Yellow means stop only as long as the posted time to load or unload passengers or freight. Red means no stopping, standing or parking. Blue is reserved for disabled persons, or someone driving them, with a disabled person placard or special plates.",
+    "bullets": [
+     "White = passenger pick-up and drop-off.",
+     "Green = limited-time parking.",
+     "Yellow = loading.",
+     "Red = no stopping.",
+     "Blue = disabled parking."
+    ]
+   },
+   {
+    "heading": "Details that are tested",
+    "body": "Drivers of noncommercial vehicles in a yellow zone are usually required to stay with the vehicle. Buses may stop in a red zone only where it is marked for buses. Never park in the crosshatched (striped) area next to a blue disabled parking space, because it gives room for wheelchair lifts and ramps.",
+    "bullets": [
+     "Yellow zone: noncommercial drivers usually stay with the vehicle.",
+     "Red zone: only marked bus stops for buses.",
+     "No parking in the striped area beside a blue space."
+    ]
+   }
+  ],
+  "key_points": [
+   "White: passengers only, briefly.",
+   "Green: time-limited parking.",
+   "Yellow: loading and unloading for the posted time.",
+   "Red: no stopping, standing or parking.",
+   "Blue: disabled placard or plate required."
+  ],
+  "exam_tips": [
+   "White and yellow are the most confused: white is passengers only; yellow adds freight.",
+   "The crosshatched area next to a blue space is never a parking space."
+  ],
+  "tags": [
+   "curb colors",
+   "parking"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 6: Navigating the Roads – Parking at Colored Curbs",
+   "CVC §21458, §22507.8"
+  ]
+ },
+ {
+  "id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "module": "Illegal Parking",
+  "order": 24,
+  "title": "Where you may not park",
+  "minutes": 8,
+  "summary": "Distances from fire hydrants, crosswalks and ramps, and the places where parking is never allowed.",
+  "sections": [
+   {
+    "heading": "Distances to remember",
+    "body": "Do not park within 15 feet of a fire hydrant or the entrance to a fire station driveway. Do not park within 20 feet of a marked or unmarked crosswalk, or within 15 feet of a crosswalk where a curb extension is present, so drivers can see pedestrians. Do not park within 3 feet of a sidewalk ramp for disabled persons or in front of a curb that provides wheelchair access.",
+    "bullets": [
+     "Fire hydrant: 15 feet.",
+     "Crosswalk: 20 feet (15 with a curb extension).",
+     "Disabled sidewalk ramp: 3 feet."
+    ]
+   },
+   {
+    "heading": "Places that are always off-limits",
+    "body": "Never park on a crosswalk or sidewalk, partly blocking a sidewalk, or in front of a driveway. You may not double park, park between a safety zone and the curb, park in a tunnel or on a bridge unless signs allow it, or park on the wrong side of the street. A zero-emission vehicle space may be used only by a zero-emission vehicle. Parking on a freeway is allowed only in an emergency, when an officer requires it, or where stopping is specifically permitted.",
+    "bullets": [
+     "No double parking.",
+     "No parking in tunnels or on bridges unless signed.",
+     "Freeway: emergencies only."
+    ]
+   }
+  ],
+  "key_points": [
+   "15 feet from a fire hydrant or fire station driveway.",
+   "20 feet from a crosswalk; 15 feet with a curb extension.",
+   "3 feet from a disabled sidewalk ramp.",
+   "Never double park or block a driveway or sidewalk."
+  ],
+  "exam_tips": [
+   "The 20-foot crosswalk rule (daylighting) is newer – older study materials may not have it.",
+   "Bridges and tunnels are off-limits unless a sign says otherwise."
+  ],
+  "tags": [
+   "parking",
+   "no parking"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 6: Navigating the Roads – Illegal Parking",
+   "CVC §22500, §22514, §22522"
+  ]
+ },
+ {
+  "id": "ca_pk_03",
+  "category": "Parking and Curb Rules",
+  "module": "Parking Technique",
+  "order": 25,
+  "title": "Parking on hills and parallel parking",
+  "minutes": 8,
+  "summary": "Which way to turn your wheels on hills with and without a curb, and the steps and distances for parallel parking.",
+  "sections": [
+   {
+    "heading": "Parking on a hill",
+    "body": "Always set the parking brake and leave the vehicle in park, or in gear for a manual transmission. Facing downhill, turn your front wheels into the curb or toward the side of the road. Facing uphill with a curb, turn your front wheels away from the curb and let the vehicle roll back a few inches so the wheel gently touches the curb. With no curb, uphill or downhill, turn the wheels to the right so the vehicle would roll away from the center of the road if the brakes failed.",
+    "bullets": [
+     "Downhill: wheels toward the curb.",
+     "Uphill with curb: wheels away from the curb.",
+     "No curb: wheels to the right (toward the shoulder)."
+    ]
+   },
+   {
+    "heading": "Parallel parking",
+    "body": "Find a space at least three feet longer than your vehicle and signal. Pull alongside the vehicle in front of the space with about two feet between you, stop when your rear bumper lines up with the front of the space, check your blind spots, and back in at about a 45-degree angle. Straighten out as your rear wheel nears the curb. When parked, your vehicle must be parallel to and within 18 inches of the curb.",
+    "bullets": [
+     "Space: 3 feet longer than your car.",
+     "About 2 feet beside the other car.",
+     "Back in at about 45 degrees.",
+     "Finish within 18 inches of the curb."
+    ]
+   }
+  ],
+  "key_points": [
+   "Downhill: wheels into the curb.",
+   "Uphill with curb: wheels away from the curb.",
+   "No curb: wheels toward the side of the road.",
+   "Parked within 18 inches of the curb.",
+   "Always set the parking brake."
+  ],
+  "exam_tips": [
+   "Think 'which way would the car roll?' – the wheels should steer it into the curb or off the road.",
+   "Uphill with a curb is the only case where the wheels point away from the curb."
+  ],
+  "tags": [
+   "parking on hills",
+   "parallel parking"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 6: Navigating the Roads – Parking on a Hill, Parallel Parking",
+   "CVC §22509, §22502"
+  ]
+ },
+ {
+  "id": "ca_pk_04",
+  "category": "Parking and Curb Rules",
+  "module": "Parking Technique",
+  "order": 26,
+  "title": "Backing, leaving your vehicle and freeway stops",
+  "minutes": 7,
+  "summary": "Backing safely, what to do before leaving a parked vehicle, and the rules for stopping on a freeway.",
+  "sections": [
+   {
+    "heading": "Backing and leaving the vehicle",
+    "body": "Before backing, check behind the vehicle and look over your shoulder; during the drive test you may be asked to back in a straight line for about three vehicle lengths within about three feet of the curb. Before leaving a parked vehicle, turn it off, set the parking brake, and look carefully for passing vehicles, bicycles and motorcycles before opening your door.",
+    "bullets": [
+     "Look over your shoulder when backing.",
+     "Engine off and parking brake set before leaving.",
+     "Check for bicycles before opening the door."
+    ]
+   },
+   {
+    "heading": "Stopping on a freeway",
+    "body": "Stopping or parking on a freeway is allowed only in an emergency, when directed by an officer, or where specifically permitted. If you must stop, park completely off the pavement, turn on your emergency flashers, and stay in your vehicle with the doors locked until help arrives. A vehicle left stopped, parked or abandoned on a freeway for more than four hours may be removed.",
+    "bullets": [
+     "Get completely off the pavement.",
+     "Stay inside with doors locked.",
+     "Left more than 4 hours: may be towed."
+    ]
+   }
+  ],
+  "key_points": [
+   "Turn off the engine and set the parking brake before leaving the vehicle.",
+   "Check for cyclists before opening your door.",
+   "Freeway stops: emergencies only, completely off the pavement.",
+   "Vehicles left on a freeway over four hours may be removed."
+  ],
+  "exam_tips": [
+   "Freeway breakdown questions favor staying in the vehicle with the seat belt on.",
+   "Four hours is the freeway abandonment threshold."
+  ],
+  "tags": [
+   "backing",
+   "freeway stops"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 6: Navigating the Roads – Backing, Illegal Parking",
+   "CVC §22515, §22517, §22651"
+  ]
+ },
+ {
+  "id": "ca_ci_01",
+  "category": "Collisions and Insurance",
+  "module": "Collisions",
+  "order": 27,
+  "title": "What to do at a collision",
+  "minutes": 8,
+  "summary": "Your legal duties after a collision: stopping, helping the injured, exchanging information, and what to do after hitting an unattended vehicle, property or an animal.",
+  "sections": [
+   {
+    "heading": "Stop and help",
+    "body": "If you are involved in a collision, you must stop. Leaving the scene is hit-and-run, which carries severe penalties. Call 911 immediately if anyone is hurt. If no one is injured, move your vehicle out of the traffic lanes and then call 911 or the police. If anyone is injured or killed, a report must be made to the police or CHP within 24 hours.",
+    "bullets": [
+     "Always stop – leaving is hit-and-run.",
+     "Injury: call 911 at once.",
+     "No injuries: move out of traffic.",
+     "Injury or death: police report within 24 hours."
+    ]
+   },
+   {
+    "heading": "Exchange information",
+    "body": "Show your driver's license, vehicle registration card, insurance information and current address to the other driver, the officers and anyone else involved. If you hit an unattended vehicle or other property and cannot find the owner, leave a note with your name, phone number and address securely attached to it, and report the collision to the city police or, in unincorporated areas, the CHP.",
+    "bullets": [
+     "Share license, registration, insurance and address.",
+     "Unattended vehicle: leave a secure note and report it."
+    ]
+   },
+   {
+    "heading": "If you hit an animal",
+    "body": "If you kill or injure an animal, call the nearest humane society or law enforcement agency. Do not try to move an injured animal, and do not leave it to suffer without reporting it.",
+    "bullets": [
+     "Call the humane society or police.",
+     "Do not move an injured animal."
+    ]
+   }
+  ],
+  "key_points": [
+   "Stop at every collision you are involved in.",
+   "Call 911 if anyone is hurt.",
+   "Exchange license, registration, insurance and address.",
+   "Unattended vehicle: leave a note and report to police or CHP.",
+   "Injury or death: report to police within 24 hours."
+  ],
+  "exam_tips": [
+   "'Leave a note and drive off' is incomplete – you must also report to police.",
+   "Moving uninjured vehicles out of traffic is the recommended first step after a minor collision."
+  ],
+  "tags": [
+   "collisions",
+   "hit and run"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Collisions",
+   "CVC §20001, §20002, §20008"
+  ]
+ },
+ {
+  "id": "ca_ci_02",
+  "category": "Collisions and Insurance",
+  "module": "Collisions",
+  "order": 28,
+  "title": "Reporting a collision to DMV (SR 1)",
+  "minutes": 7,
+  "summary": "When an SR 1 report is required, who must file it, the deadline, and what happens if you do not.",
+  "sections": [
+   {
+    "heading": "When the SR 1 is required",
+    "body": "You must report a collision to DMV on form SR 1 within 10 days if there was more than $1,000 in property damage, or if anyone was injured, even slightly, or killed. Each driver must file, whether or not they caused the collision, and the rule applies even when the collision happens on private property.",
+    "bullets": [
+     "Within 10 days.",
+     "Damage over $1,000, or any injury or death.",
+     "Every driver files, regardless of fault."
+    ]
+   },
+   {
+    "heading": "Filing and consequences",
+    "body": "You or your insurance agent, broker or legal representative may complete the SR 1, but a police report does not replace it; the police do not file it for you. If you fail to file, your driving privilege will be suspended. A reportable collision is added to your driving record regardless of who was at fault.",
+    "bullets": [
+     "Police reports do not replace the SR 1.",
+     "Not filing = suspension.",
+     "Goes on your record even if not your fault."
+    ]
+   }
+  ],
+  "key_points": [
+   "SR 1 within 10 days.",
+   "Required for over $1,000 damage or any injury or death.",
+   "Every driver involved must file.",
+   "Applies on private property too.",
+   "Not filing leads to suspension."
+  ],
+  "exam_tips": [
+   "Two numbers: 10 days and $1,000.",
+   "Fault does not matter for the SR 1 requirement."
+  ],
+  "tags": [
+   "SR 1",
+   "collision report"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Reporting a Collision",
+   "CVC §16000"
+  ]
+ },
+ {
+  "id": "ca_ci_03",
+  "category": "Collisions and Insurance",
+  "module": "Insurance",
+  "order": 29,
+  "title": "Insurance and financial responsibility",
+  "minutes": 8,
+  "summary": "California's minimum liability coverage, carrying proof of insurance, and the penalty for being in a collision without coverage.",
+  "sections": [
+   {
+    "heading": "Minimum liability coverage",
+    "body": "Every vehicle driven in California must be covered by liability insurance or another form of financial responsibility. For policies issued or renewed on or after January 1, 2025, the minimum is $30,000 for injury or death of one person, $60,000 for injury or death of more than one person, and $15,000 for property damage. These limits replaced the older 15/30/5 minimums.",
+    "bullets": [
+     "$30,000 per person.",
+     "$60,000 per collision for injuries.",
+     "$15,000 property damage."
+    ]
+   },
+   {
+    "heading": "Proof and penalties",
+    "body": "Carry proof of insurance whenever you drive and show it after a collision and at a traffic stop. If you are in a collision without the required coverage, your driving privilege is suspended for up to four years, regardless of fault; you may get it back during the last three years by filing proof of financial responsibility (SR 22/SR 1P) and keeping it on file for that period. Parents or guardians are financially responsible for drivers under 18.",
+    "bullets": [
+     "Always carry proof of insurance.",
+     "Uninsured collision: suspension up to 4 years.",
+     "Parents are responsible for drivers under 18."
+    ]
+   }
+  ],
+  "key_points": [
+   "Minimum liability since 2025: 30/60/15.",
+   "Carry proof of insurance in the vehicle.",
+   "Uninsured in a collision: up to four-year suspension, regardless of fault.",
+   "SR 22/SR 1P can restore driving during the last three years."
+  ],
+  "exam_tips": [
+   "Older study guides show 15/30/5 – that changed in 2025.",
+   "The uninsured-collision penalty applies even if the other driver caused the crash."
+  ],
+  "tags": [
+   "insurance",
+   "financial responsibility"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Financial Responsibility, Insurance Requirements",
+   "CVC §16056, §16070",
+   "California Department of Insurance, 'New Year Means New Changes for Insurance' (2025)"
+  ]
+ },
+ {
+  "id": "ca_ci_04",
+  "category": "Collisions and Insurance",
+  "module": "Enforcement",
+  "order": 30,
+  "title": "Traffic stops and your driving record",
+  "minutes": 8,
+  "summary": "What to do when stopped by law enforcement, the documents you must show, and how points can lead to a suspension.",
+  "sections": [
+   {
+    "heading": "When you are pulled over",
+    "body": "When an officer signals you to stop, turn on your right signal and move completely onto the right shoulder, even if you are in a carpool lane, stopping in a well-lit area when possible. Turn off your radio, roll down the window before the officer arrives, stay in the vehicle unless told to get out, and keep your hands and your passengers' hands in clear view. You must show your driver's license, proof of insurance and vehicle registration.",
+    "bullets": [
+     "Move to the right shoulder.",
+     "Stay inside, hands visible.",
+     "Show license, insurance and registration."
+    ]
+   },
+   {
+    "heading": "Your rights and responsibilities",
+    "body": "You may decline a request to search your vehicle, but you must not resist or obstruct the officer. In California only federal officers may ask about immigration status, and you may decline to answer. You may record the stop in public if you do not interfere. Evading a peace officer is a crime punishable by up to one year in county jail, and much more if someone is seriously injured.",
+    "bullets": [
+     "You may decline a search, but never resist.",
+     "Evading police: up to one year in jail."
+    ]
+   },
+   {
+    "heading": "Points and suspensions",
+    "body": "Convictions for traffic violations add points to your driving record. DMV may suspend your driving privilege if you accumulate 4 points in 12 months, 6 points in 24 months, or 8 points in 36 months. A vehicle driven by an unlicensed driver may be impounded for 30 days.",
+    "bullets": [
+     "4 points in 12 months.",
+     "6 points in 24 months.",
+     "8 points in 36 months.",
+     "Unlicensed driver: 30-day impound."
+    ]
+   }
+  ],
+  "key_points": [
+   "Pull completely onto the right shoulder when stopped.",
+   "Show license, proof of insurance and registration.",
+   "Suspension thresholds: 4/12, 6/24, 8/36 months.",
+   "Unlicensed driver's vehicle can be impounded 30 days."
+  ],
+  "exam_tips": [
+   "Even in a carpool lane, you move to the right shoulder for a traffic stop.",
+   "Remember the points pattern: 4-12, 6-24, 8-36."
+  ],
+  "tags": [
+   "traffic stops",
+   "points"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 6: Navigating the Roads – Traffic Stops",
+   "California Driver Handbook, Section 7: Laws and Rules of the Road – Points, Evading Police",
+   "CVC §12810.5, §14601"
+  ]
+ },
+ {
+  "id": "ca_ds_01",
+  "category": "Driver Safety",
+  "module": "Occupant Protection",
+  "order": 31,
+  "title": "Seat belts, child seats and airbags",
+  "minutes": 9,
+  "summary": "Seat belt law, how to wear a belt correctly, California's child passenger restraint rules, and safe distance from airbags.",
+  "sections": [
+   {
+    "heading": "Seat belts",
+    "body": "The driver and every passenger must wear a seat belt, and the driver can be ticketed if a passenger under 16 is not properly buckled. Wear the lap belt snug and low across the hips, and the shoulder harness across the shoulder and chest with little or no slack – never under the arm or behind the back. A pregnant driver should wear the lap belt as low as possible under the abdomen with the shoulder strap between the breasts and to the side of the belly.",
+    "bullets": [
+     "Everyone buckles up.",
+     "Driver is responsible for passengers under 16.",
+     "Lap belt low on the hips; shoulder belt across the chest."
+    ]
+   },
+   {
+    "heading": "Child passenger restraints",
+    "body": "Children under 2 years old must ride in a rear-facing child restraint unless they weigh 40 pounds or more or are 40 inches (3 feet 4 inches) or taller; a rear-facing seat may not be placed in front of an active airbag. Children under 8, or shorter than 4 feet 9 inches, must be secured in a child restraint in the rear seat, with limited exceptions such as a vehicle with no rear seat. Children 8 or older, or at least 4 feet 9 inches tall, may use a properly fitted seat belt.",
+    "bullets": [
+     "Under 2: rear-facing.",
+     "Under 8 or under 4'9\": child restraint in the back seat.",
+     "8+ or 4'9\"+: properly fitted seat belt."
+    ]
+   },
+   {
+    "heading": "Airbags",
+    "body": "Airbags deploy with great force. Sit at least 10 inches from the airbag cover, measured from the center of the steering wheel to your breastbone, and passengers should also sit at least 10 inches from the passenger airbag. Children sitting next to a side airbag may be at risk of serious or fatal injury.",
+    "bullets": [
+     "At least 10 inches from the airbag.",
+     "Never put a rear-facing seat in front of an active airbag."
+    ]
+   }
+  ],
+  "key_points": [
+   "Everyone must wear a seat belt; driver is responsible for passengers under 16.",
+   "Under 2 years: rear-facing seat (with weight/height exceptions).",
+   "Under 8 or under 4'9\": child restraint in the rear seat.",
+   "Sit at least 10 inches from the airbag."
+  ],
+  "exam_tips": [
+   "Two child-seat thresholds are tested: age 8 and height 4 feet 9 inches.",
+   "Shoulder belt behind your back or under your arm is always a wrong answer."
+  ],
+  "tags": [
+   "seat belts",
+   "child safety",
+   "airbags"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 8: Safe Driving (Continued) – Seat Belts, Child Restraint Systems, Air Bags",
+   "CVC §27315, §27360, §27360.5, §27363"
+  ]
+ },
+ {
+  "id": "ca_ds_02",
+  "category": "Driver Safety",
+  "module": "Distractions",
+  "order": 32,
+  "title": "Phones, distractions and unattended children",
+  "minutes": 9,
+  "summary": "California's handheld phone law, the stricter rule for minors, headsets, video screens, and leaving children or pets in a vehicle.",
+  "sections": [
+   {
+    "heading": "Phones and screens",
+    "body": "It is illegal to drive while holding and operating a phone or other wireless device. A device may be used only in a hands-free, voice-operated way, or if it is mounted on the windshield, dashboard or center console without blocking your view and is operated with a single swipe or tap. The base fine is $20 for a first offense and $50 for each later one, plus court costs. Drivers under 18 may not use a phone at all while driving, even hands-free, except to call for emergency help. Video screens visible to the driver may show only vehicle information, navigation or similar driving-related content.",
+    "bullets": [
+     "No holding the phone.",
+     "Mounted device: one swipe or tap only.",
+     "Under 18: no phone use, even hands-free."
+    ]
+   },
+   {
+    "heading": "Other distractions",
+    "body": "Reading, eating, grooming, adjusting music, and attending to children or pets all take attention from the road. It is illegal to wear a headset or earplugs covering both ears while driving. Smoking in a vehicle with a minor present is illegal.",
+    "bullets": [
+     "No headphones or earplugs in both ears.",
+     "No smoking with a minor in the vehicle."
+    ]
+   },
+   {
+    "heading": "Children and pets left in vehicles",
+    "body": "It is illegal to leave a child 6 years old or younger alone in a vehicle without the supervision of someone at least 12 years old. Leaving children or animals in a hot vehicle is dangerous and illegal; cracking a window does not stop the temperature from rising to deadly levels.",
+    "bullets": [
+     "Child 6 or under needs a supervisor at least 12.",
+     "Cracked windows do not make a hot car safe."
+    ]
+   }
+  ],
+  "key_points": [
+   "Handheld phone use while driving is illegal.",
+   "Mounted phones: single swipe or tap.",
+   "Drivers under 18: no phones, even hands-free, except emergencies.",
+   "No headsets or earplugs in both ears.",
+   "Never leave a child 6 or under without a supervisor 12 or older."
+  ],
+  "exam_tips": [
+   "The under-18 rule is stricter: hands-free is not allowed for minors.",
+   "Remember the two ages in the unattended-child rule: 6 and 12."
+  ],
+  "tags": [
+   "cell phones",
+   "distracted driving"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 8: Safe Driving (Continued) – Distractions, Cell Phones",
+   "California Driver Handbook, Section 5: An Introduction to Driving – Headsets",
+   "California Driver Handbook, Section 8: Safe Driving (Continued) – Unattended Children",
+   "CVC §23123.5, §23124, §27400, §15620"
+  ]
+ },
+ {
+  "id": "ca_ds_03",
+  "category": "Driver Safety",
+  "module": "Licensing",
+  "order": 33,
+  "title": "Instruction permits and provisional licenses",
+  "minutes": 9,
+  "summary": "Requirements for minors to get a permit and a license, supervised practice, and the provisional license restrictions in the first year.",
+  "sections": [
+   {
+    "heading": "Permit and license requirements for minors",
+    "body": "A minor may apply for an instruction permit at 15½ after completing (or enrolling in) driver education. To take the drive test and get a license, the minor must be at least 16, have held the permit for at least 6 months, have completed driver education and driver training, and have practiced at least 50 hours, including 10 hours at night, with a California-licensed driver who is at least 25. Adults with a permit practice with a licensed driver at least 18. The knowledge test allows three attempts per application, and a minor who fails must wait seven days to retake it.",
+    "bullets": [
+     "Permit at 15½.",
+     "Permit held 6 months, license at 16.",
+     "50 hours practice, 10 at night.",
+     "Supervisor 25+ for minors, 18+ for adults."
+    ]
+   },
+   {
+    "heading": "Provisional license restrictions",
+    "body": "For the first 12 months with a provisional license, a driver under 18 may not drive between 11 p.m. and 5 a.m., and may not transport passengers under 20 unless accompanied by a parent or guardian, a licensed driver 25 or older, or a licensed or certified driving instructor. Exceptions require a signed note for medical need, school or school activities, employment, or transporting an immediate family member. Provisional drivers may not drive for pay or drive vehicles that require a commercial license.",
+    "bullets": [
+     "No driving 11 p.m.–5 a.m. in the first year.",
+     "No passengers under 20 without a qualified adult.",
+     "Exceptions need a signed note."
+    ]
+   }
+  ],
+  "key_points": [
+   "Permit at 15½; license at 16 after 6 months with a permit.",
+   "50 hours of practice, 10 at night, with a supervisor 25+.",
+   "First 12 months: no driving 11 p.m.–5 a.m.",
+   "First 12 months: no passengers under 20 without a qualified adult.",
+   "Three attempts at the knowledge test; minors wait 7 days after failing."
+  ],
+  "exam_tips": [
+   "The night limit is 11 p.m. to 5 a.m., not midnight.",
+   "Passenger rule: under 20 – not under 18."
+  ],
+  "tags": [
+   "permit",
+   "provisional license",
+   "minors"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 2: Getting an Instruction Permit and Driver's License – Minors",
+   "California Driver Handbook, Section 3: The Testing Process – Knowledge Test",
+   "CVC §12509, §12814.6"
+  ]
+ },
+ {
+  "id": "ca_ds_04",
+  "category": "Driver Safety",
+  "module": "Driver Fitness",
+  "order": 34,
+  "title": "Fitness to drive and reexamination",
+  "minutes": 7,
+  "summary": "How medical conditions and driving records can lead to a DMV reexamination, and what restrictions DMV may place on a license.",
+  "sections": [
+   {
+    "heading": "Reexamination",
+    "body": "DMV may reexamine any driver because of a physical or mental condition or a poor driving record – never simply because of age. Referrals can come from a physician, law enforcement or a family member, using a Request for Driver Reexamination (DS 699). Physicians are required to report patients 14 or older who have conditions, such as lapses of consciousness, that may affect safe driving. If law enforcement gives you a Notice of Priority Reexamination, you must contact DMV within five working days or your driving privilege is automatically suspended.",
+    "bullets": [
+     "Reexams are based on condition or record, not age.",
+     "Physicians report patients 14+ with lapse-of-consciousness conditions.",
+     "Priority reexam: contact DMV within 5 working days."
+    ]
+   },
+   {
+    "heading": "Restrictions and self-assessment",
+    "body": "After a reexamination DMV may take no action, request medical information, require knowledge, vision or drive tests, issue a limited-term license, add restrictions, or suspend or revoke the privilege if there is an immediate safety risk. Restrictions can include corrective lenses, no night or freeway driving, or extra equipment such as outside mirrors. Drivers concerned about their own skills can ask a licensed driver to observe them or take professional lessons.",
+    "bullets": [
+     "Common restriction: corrective lenses.",
+     "Others: no night driving, no freeway driving, extra mirrors."
+    ]
+   }
+  ],
+  "key_points": [
+   "DMV reexams are based on medical condition or driving record, not age.",
+   "Priority reexamination: contact DMV within five working days.",
+   "Physicians report patients 14+ with conditions such as lapses of consciousness.",
+   "Restrictions can limit night or freeway driving."
+  ],
+  "exam_tips": [
+   "Age alone never triggers a reexamination or restriction.",
+   "Five working days is the key number for a priority reexamination."
+  ],
+  "tags": [
+   "driver fitness",
+   "reexamination"
+  ],
+  "sources": [
+   "California Driver Handbook, Section 12: Driver Safety – Reexamination",
+   "California Driver Handbook, Section 5: An Introduction to Driving – Medical Conditions",
+   "CVC §13801"
+  ]
+ }
 ]

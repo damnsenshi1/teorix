@@ -1,0 +1,1082 @@
+{
+ "lessons": [
+  {
+   "id": "de_vor_01",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "module": "Vorfahrt",
+   "order": 0,
+   "title": "Rechts vor links und Grundregeln der Vorfahrt",
+   "minutes": 9,
+   "summary": "Wann „rechts vor links“ gilt, wer keine Vorfahrt hat und wie sich Wartepflichtige und Vorfahrtberechtigte verhalten müssen.",
+   "sections": [
+    {
+     "heading": "Rechts vor links",
+     "body": "An Kreuzungen und Einmündungen hat Vorfahrt, wer von rechts kommt (§ 8 Abs. 1 StVO). Das gilt immer dann, wenn weder Polizei, Ampel noch Verkehrszeichen die Vorfahrt anders regeln. In Tempo-30-Zonen und Wohngebieten ist rechts vor links die Regel. Kommen an einer Kreuzung von allen vier Seiten Fahrzeuge gleichzeitig, müssen sich die Beteiligten verständigen – einer verzichtet durch deutliches Zeichen.",
+     "bullets": [
+      "Rechts vor links gilt nicht für Fahrzeuge, die aus Feld- oder Waldwegen kommen",
+      "Ausfahrten aus Grundstücken und Parkplätzen haben keine Vorfahrt"
+     ]
+    },
+    {
+     "heading": "Pflichten der Beteiligten",
+     "body": "Wer die Vorfahrt zu beachten hat, muss rechtzeitig durch mäßige Geschwindigkeit erkennen lassen, dass er warten wird. Weiterfahren darf er nur, wenn er übersehen kann, dass er den Vorfahrtberechtigten weder gefährdet noch wesentlich behindert (§ 8 Abs. 2 StVO). Auch der Vorfahrtberechtigte muss vorsichtig bleiben: Vorfahrt ist kein Recht, einen Unfall in Kauf zu nehmen (§ 11 Abs. 3 StVO). Wer Vorfahrt hat, darf sich nur nach Verständigung darauf verlassen, dass ihm der andere den Vorrang lässt.",
+     "bullets": [
+      "Wartepflichtige: deutlich langsamer werden, notfalls anhalten",
+      "Vorfahrtberechtigte: trotzdem bremsbereit"
+     ]
+    }
+   ],
+   "key_points": [
+    "Ohne Regelung durch Polizei, Ampel oder Zeichen gilt rechts vor links.",
+    "Feld- und Waldwege sowie Grundstücksausfahrten haben keine Vorfahrt.",
+    "Wartepflichtige müssen ihre Wartepflicht durch mäßige Geschwindigkeit erkennen lassen."
+   ],
+   "exam_tips": [
+    "Prüfen Sie in Bildfragen immer zuerst, ob ein Zeichen vorhanden ist – erst dann rechts vor links anwenden.",
+    "Ein Feldweg-Einmünder von rechts hat keine Vorfahrt, auch wenn er rechts kommt."
+   ],
+   "tags": [
+    "Vorfahrt",
+    "Rechts vor links"
+   ],
+   "sources": [
+    "§ 8 StVO",
+    "§ 10 StVO",
+    "§ 11 Abs. 3 StVO"
+   ]
+  },
+  {
+   "id": "de_vor_02",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "module": "Vorfahrt",
+   "order": 0,
+   "title": "Vorfahrtzeichen und abknickende Vorfahrt",
+   "minutes": 9,
+   "summary": "Die Zeichen 205, 206, 301, 306 und 307, die abknickende Vorfahrt und das richtige Verhalten am STOP-Schild.",
+   "sections": [
+    {
+     "heading": "Die wichtigsten Vorfahrtzeichen",
+     "body": "Zeichen 205 („Vorfahrt gewähren!“, auf der Spitze stehendes Dreieck) verpflichtet zum Warten vor der Kreuzung. Zeichen 206 („Halt. Vorfahrt gewähren!“, achteckiges STOP-Schild) verlangt zusätzlich vollständiges Anhalten – an der Haltlinie, sonst dort, wo die Straße einzusehen ist. Zeichen 301 (rotes Dreieck mit schwarzem Balken) gibt Vorfahrt nur an der nächsten Kreuzung. Zeichen 306 (gelbe Raute) kennzeichnet eine Vorfahrtstraße bis zum Zeichen 307 „Ende der Vorfahrtstraße“.",
+     "bullets": [
+      "Vor 205 und 206 darf bis 10 m nicht gehalten werden, wenn sie dadurch verdeckt würden",
+      "Auf Vorfahrtstraßen gilt außerorts Parkverbot (Zeichen 306)"
+     ]
+    },
+    {
+     "heading": "Abknickende Vorfahrt",
+     "body": "Ein Zusatzzeichen unter 205, 206 oder 306 zeigt, wenn die Vorfahrtstraße an der Kreuzung abbiegt. Wer der abknickenden Vorfahrtstraße folgen will, muss den Fahrtrichtungsanzeiger benutzen. Wer sie geradeaus verlässt, muss ebenfalls blinken, weil er die Vorfahrtstraße verlässt. Fahrzeuge auf der Vorfahrtstraße untereinander behandeln sich wie an einer normalen Kreuzung: Wer nach links abbiegt, lässt Gegenverkehr durch.",
+     "bullets": [
+      "Wartepflichtige Straßen untereinander: rechts vor links"
+     ]
+    }
+   ],
+   "key_points": [
+    "206 = vollständig anhalten, auch bei freier Sicht.",
+    "301 = Vorfahrt nur an der nächsten Kreuzung; 306 = Vorfahrtstraße bis 307.",
+    "Abknickende Vorfahrt: Folgen und Verlassen mit Blinker anzeigen."
+   ],
+   "exam_tips": [
+    "Das Zusatzzeichen „abknickende Vorfahrt“ zeigt die dicke Linie als Vorfahrtstraße – sehen Sie genau hin, woher Sie kommen.",
+    "Unter zwei wartepflichtigen Fahrzeugen gilt wieder rechts vor links."
+   ],
+   "tags": [
+    "Vorfahrtzeichen",
+    "STOP",
+    "Abknickende Vorfahrt"
+   ],
+   "sources": [
+    "§ 8 StVO",
+    "Anlage 2 StVO, Zeichen 205, 206",
+    "Anlage 3 StVO, Zeichen 301, 306, 307"
+   ]
+  },
+  {
+   "id": "de_vor_03",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "module": "Verkehrsregelung",
+   "order": 0,
+   "title": "Ampeln, Grünpfeil und Polizei",
+   "minutes": 9,
+   "summary": "Reihenfolge der Verkehrsregelungen, Bedeutung der Lichtzeichen, das Grünpfeil-Schild und die Zeichen von Polizeibeamten.",
+   "sections": [
+    {
+     "heading": "Rangfolge der Regelungen",
+     "body": "Zeichen und Weisungen der Polizeibeamten gehen allen anderen Anordnungen und sonstigen Regeln vor (§ 36 Abs. 1 StVO). Lichtzeichen (Ampeln) gehen Vorrangregeln und vorrangregelnden Verkehrszeichen vor (§ 37 Abs. 1 StVO). Erst danach gelten Verkehrszeichen und zuletzt die allgemeinen Regeln wie rechts vor links. Ist eine Ampel ausgeschaltet oder blinkt gelb, gelten die aufgestellten Vorfahrtzeichen.",
+     "bullets": [
+      "Polizei → Ampel → Verkehrszeichen → allgemeine Regeln"
+     ]
+    },
+    {
+     "heading": "Lichtzeichen",
+     "body": "Die Farbfolge ist Grün – Gelb – Rot – Rot und Gelb – Grün (§ 37 Abs. 2 StVO). Gelb ordnet an, vor der Kreuzung auf das nächste Zeichen zu warten; wer nicht mehr gefahrlos anhalten kann, darf weiterfahren. Rot bedeutet „Halt vor der Kreuzung“. Ein grüner Pfeil im Lichtzeichen gibt den Verkehr nur in Pfeilrichtung frei. Das Blechschild mit grünem Pfeil auf schwarzem Grund neben Rot erlaubt das Rechtsabbiegen nach dem Anhalten, wenn niemand behindert oder gefährdet wird.",
+     "bullets": [
+      "Grünpfeil-Schild: erst anhalten, nur vom rechten Fahrstreifen"
+     ]
+    },
+    {
+     "heading": "Zeichen der Polizei",
+     "body": "Arm seitlich ausgestreckt oder beide Arme: Halt für den Verkehr, der quer zur Richtung der Arme fährt, also von vorn und hinten. Arm senkrecht nach oben: „Vorsicht, auf das nächste Zeichen warten“ – für Verkehr in der Kreuzung bedeutet das: Kreuzung räumen. Die Zeichen der Polizei gelten auch dann, wenn die Ampel etwas anderes zeigt.",
+     "bullets": []
+    }
+   ],
+   "key_points": [
+    "Polizei vor Ampel vor Zeichen vor rechts vor links.",
+    "Grünpfeil-Schild: anhalten, dann vorsichtig rechts abbiegen.",
+    "Gelb: vor der Kreuzung warten, wenn gefahrlos möglich."
+   ],
+   "exam_tips": [
+    "Wenn ein Polizist und eine grüne Ampel sich widersprechen, gilt immer der Polizist.",
+    "Unterscheiden Sie den leuchtenden grünen Pfeil (freigegeben) vom grünen Pfeil-Blechschild (erst anhalten)."
+   ],
+   "tags": [
+    "Ampel",
+    "Grünpfeil",
+    "Polizei",
+    "Lichtzeichen"
+   ],
+   "sources": [
+    "§ 36 StVO",
+    "§ 37 StVO"
+   ]
+  },
+  {
+   "id": "de_vor_04",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "module": "Verkehrszeichen",
+   "order": 0,
+   "title": "Kreisverkehr, Bahnübergang und Gebote",
+   "minutes": 9,
+   "summary": "Verhalten im Kreisverkehr, Vorrang von Schienenfahrzeugen und die Bedeutung wichtiger Gebots- und Verbotszeichen wie Einbahnstraße und verkehrsberuhigter Bereich.",
+   "sections": [
+    {
+     "heading": "Kreisverkehr",
+     "body": "Steht an der Einfahrt Zeichen 215 (Kreisverkehr) unter Zeichen 205, hat der Verkehr auf der Kreisfahrbahn Vorfahrt (§ 8 Abs. 1a StVO). Beim Einfahren darf der Fahrtrichtungsanzeiger nicht benutzt werden; beim Ausfahren muss geblinkt werden. Auf der Kreisfahrbahn ist das Halten verboten. Die Mittelinsel darf nur von Fahrzeugen überfahren werden, die wegen ihrer Größe sonst nicht durchkämen.",
+     "bullets": [
+      "Einfahren: nicht blinken",
+      "Ausfahren: rechts blinken"
+     ]
+    },
+    {
+     "heading": "Bahnübergänge",
+     "body": "Schienenfahrzeuge haben an Bahnübergängen mit Andreaskreuz Vorrang (§ 19 StVO). Man nähert sich mit mäßiger Geschwindigkeit. Warten muss man vor dem Andreaskreuz, wenn sich ein Zug nähert, rotes Blinklicht oder gelbe und rote Lichtzeichen leuchten, Schranken sich senken oder geschlossen sind oder ein Bahnbediensteter Halt gebietet. Kann der Übergang wegen des Verkehrs nicht zügig überquert werden, wird ebenfalls vor dem Andreaskreuz gewartet.",
+     "bullets": []
+    },
+    {
+     "heading": "Wichtige Gebote und Verbote",
+     "body": "Zeichen 267 verbietet die Einfahrt, Zeichen 220 kennzeichnet die Einbahnstraße. Im verkehrsberuhigten Bereich (Zeichen 325.1) gilt Schrittgeschwindigkeit, Fußgänger dürfen die ganze Straßenbreite benutzen und Kinderspiele sind überall erlaubt; geparkt werden darf nur auf gekennzeichneten Flächen. Blaue runde Zeichen sind Gebote, etwa Zeichen 209 „Vorgeschriebene Fahrtrichtung rechts“.",
+     "bullets": [
+      "Verkehrsberuhigten Bereich verlassen: wie aus einem Grundstück, also mit höchster Sorgfalt"
+     ]
+    }
+   ],
+   "key_points": [
+    "Kreisverkehr mit 215 + 205: Kreis hat Vorfahrt, beim Einfahren nicht blinken.",
+    "Bahnübergang: Warten bei Rotlicht, sich senkenden Schranken oder herannahendem Zug.",
+    "Verkehrsberuhigter Bereich: Schrittgeschwindigkeit, Parken nur auf markierten Flächen."
+   ],
+   "exam_tips": [
+    "In Bildfragen zum Kreisverkehr ist „blinken beim Einfahren“ fast immer die falsche Antwort.",
+    "Rote Ränder = Verbot, blaue Kreise = Gebot – so ordnen Sie unbekannte Zeichen schnell ein."
+   ],
+   "tags": [
+    "Kreisverkehr",
+    "Bahnübergang",
+    "Verkehrszeichen"
+   ],
+   "sources": [
+    "§ 8 Abs. 1a StVO",
+    "§ 10 StVO",
+    "§ 19 StVO",
+    "Anlage 2 StVO, Zeichen 209, 215, 220, 267",
+    "Anlage 3 StVO, Zeichen 325.1"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "de_vor_01_q01",
+   "lesson_id": "de_vor_01",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Sie erreichen in einem Wohngebiet eine Kreuzung ohne Verkehrszeichen und ohne Ampel. Von rechts kommt ein Pkw. Wer hat Vorfahrt?",
+   "options": [
+    "Sie, weil Sie geradeaus fahren",
+    "Wer zuerst an der Kreuzung angekommen ist",
+    "Der Pkw von rechts",
+    "Wer auf der breiteren Straße fährt"
+   ],
+   "correct_index": 2,
+   "explanation": "An ungeregelten Kreuzungen hat der von rechts Kommende Vorfahrt.",
+   "rule": "An Kreuzungen und Einmündungen hat die Vorfahrt, wer von rechts kommt, sofern nichts anderes geregelt ist (§ 8 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Geradeausfahren gibt keine Vorfahrt; das wird mit Abbiegeregeln verwechselt.",
+    "Falsch. Das „Wer zuerst kommt“-Prinzip gibt es in der StVO nicht.",
+    "Richtig. Ohne besondere Regelung gilt rechts vor links.",
+    "Falsch. Die Straßenbreite regelt die Vorfahrt nicht; nur Zeichen tun das."
+   ],
+   "tip": "Kein Zeichen, keine Ampel = rechts vor links.",
+   "source": "§ 8 Abs. 1 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Vorfahrt",
+    "Rechts vor links"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_01_q02",
+   "lesson_id": "de_vor_01",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Von rechts kommt ein Traktor aus einem unbefestigten Feldweg auf Ihre Landstraße zu. Es gibt keine Verkehrszeichen. Wer hat Vorfahrt?",
+   "options": [
+    "Der Traktor, weil rechts vor links gilt",
+    "Sie, denn Feldwege sind wartepflichtig",
+    "Der Traktor, weil langsame Fahrzeuge immer Vorrang haben"
+   ],
+   "correct_index": 1,
+   "explanation": "Wer aus einem Feld- oder Waldweg auf eine andere Straße kommt, muss warten.",
+   "rule": "Die Regel rechts vor links gilt nicht für Fahrzeuge, die aus einem Feld- oder Waldweg auf eine andere Straße kommen (§ 8 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Rechts vor links gilt nicht für Fahrzeuge, die aus Feld- oder Waldwegen kommen.",
+    "Richtig. § 8 Abs. 1 StVO nimmt diese Wege ausdrücklich aus.",
+    "Falsch. Langsame Fahrzeuge haben keinen generellen Vorrang."
+   ],
+   "tip": "Feldweg von rechts = trotzdem warten.",
+   "source": "§ 8 Abs. 1 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Vorfahrt",
+    "Feldweg"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_01_q03",
+   "lesson_id": "de_vor_01",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Ein Fahrzeug will von rechts aus einer Tankstellenausfahrt auf Ihre Straße einfahren. Wer muss warten?",
+   "options": [
+    "Sie, weil das Fahrzeug von rechts kommt",
+    "Niemand, beide fahren gleichzeitig vorsichtig",
+    "Das ausfahrende Fahrzeug"
+   ],
+   "correct_index": 2,
+   "explanation": "Grundstücksausfahrten wie Tankstellen oder Parkplätze haben gegenüber dem Straßenverkehr keine Vorfahrt.",
+   "rule": "Wer aus einem Grundstück auf die Straße einfahren will, muss sich so verhalten, dass eine Gefährdung anderer ausgeschlossen ist (§ 10 StVO).",
+   "option_notes": [
+    "Falsch. Ausfahrten aus Grundstücken sind keine Einmündungen im Sinne von rechts vor links.",
+    "Falsch. Gleichzeitiges Fahren würde zu einer Kollision führen; die Regel ist eindeutig.",
+    "Richtig. Wer aus einem Grundstück einfährt, muss jede Gefährdung des fließenden Verkehrs ausschließen."
+   ],
+   "tip": "Tankstelle, Parkplatz, Hof = keine Vorfahrt.",
+   "source": "§ 10 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Vorfahrt",
+    "Grundstück"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_vor_01_q04",
+   "lesson_id": "de_vor_01",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Wie muss ein Wartepflichtiger sich der Kreuzung nähern?",
+   "options": [
+    "Mit mäßiger Geschwindigkeit, damit seine Wartepflicht erkennbar ist",
+    "Mit unveränderter Geschwindigkeit, um den Verkehr nicht aufzuhalten",
+    "Mit eingeschaltetem Warnblinklicht"
+   ],
+   "correct_index": 0,
+   "explanation": "Durch langsames Heranfahren zeigt der Wartepflichtige, dass er die Vorfahrt beachten wird.",
+   "rule": "Wer die Vorfahrt zu beachten hat, muss rechtzeitig durch sein Fahrverhalten, insbesondere durch mäßige Geschwindigkeit, erkennen lassen, dass er warten wird (§ 8 Abs. 2 StVO).",
+   "option_notes": [
+    "Richtig. So verlangt es § 8 Abs. 2 StVO.",
+    "Falsch. Der Vorfahrtberechtigte muss erkennen können, dass der Wartepflichtige anhalten wird.",
+    "Falsch. Warnblinklicht ist kein Zeichen für Wartepflicht."
+   ],
+   "tip": "Wartepflicht = sichtbar langsamer werden.",
+   "source": "§ 8 Abs. 2 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Vorfahrt",
+    "Wartepflicht"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_vor_01_q05",
+   "lesson_id": "de_vor_01",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Sie haben an einer Kreuzung Grün, aber hinter der Kreuzung staut sich der Verkehr. Was tun Sie?",
+   "options": [
+    "In die Kreuzung einfahren, weil Sie Grün haben",
+    "Vor der Kreuzung warten, bis Sie sie zügig räumen können",
+    "Bis zur Mitte der Kreuzung vorfahren, damit Sie beim nächsten Grün weiterkommen"
+   ],
+   "correct_index": 1,
+   "explanation": "Wer auf der Kreuzung warten müsste, darf trotz Vorfahrt oder Grün nicht einfahren.",
+   "rule": "Stockt der Verkehr, darf trotz Vorfahrt oder grünem Lichtzeichen niemand in die Kreuzung oder Einmündung einfahren, wenn er auf ihr warten müsste (§ 11 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Grün erlaubt nicht, in eine Kreuzung einzufahren, auf der man dann warten müsste.",
+    "Richtig. Bei stockendem Verkehr darf man trotz Grün nicht in die Kreuzung einfahren.",
+    "Falsch. Damit blockieren Sie den Querverkehr."
+   ],
+   "tip": "Kreuzung nur befahren, wenn man sie auch verlassen kann.",
+   "source": "§ 11 Abs. 1 StVO",
+   "difficulty": "hard",
+   "tags": [
+    "Vorfahrt",
+    "Verkehrsstockung"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_01_q06",
+   "lesson_id": "de_vor_01",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Ein Fahrzeug von links winkt Ihnen zu, obwohl Sie von rechts kommen und Vorfahrt haben. Wann dürfen Sie sich darauf verlassen, dass es wartet?",
+   "options": [
+    "Nur wenn Sie sich mit dem Fahrer eindeutig verständigt haben",
+    "Immer, weil Sie ohnehin Vorfahrt haben",
+    "Nie, Vorfahrtberechtigte müssen immer anhalten",
+    "Erst wenn der Fahrer zusätzlich die Lichthupe betätigt"
+   ],
+   "correct_index": 0,
+   "explanation": "Gegenseitige Verständigung ist entscheidend, wenn jemand auf seinen Vorrang verzichtet oder ihn erwartet.",
+   "rule": "Wer sonst nach den Verkehrsregeln weiterfahren darf oder Vorfahrt hat, muss darauf verzichten, wenn die Verkehrslage es erfordert; auf einen Verzicht darf er nur vertrauen, wenn er sich mit dem Verzichtenden verständigt hat (§ 11 Abs. 3 StVO).",
+   "option_notes": [
+    "Richtig. Auf einen Verzicht darf man sich nur nach Verständigung verlassen.",
+    "Falsch. Auch der Vorfahrtberechtigte muss auf Fehler anderer gefasst sein.",
+    "Falsch. Der Vorfahrtberechtigte muss nicht anhalten, nur aufmerksam bleiben.",
+    "Falsch. Die Lichthupe ist kein vorgeschriebenes Verzichtszeichen und oft missverständlich."
+   ],
+   "tip": "Blickkontakt und klares Zeichen – erst dann fahren.",
+   "source": "§ 11 Abs. 3 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Vorfahrt",
+    "Verzicht"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_vor_01_q07",
+   "lesson_id": "de_vor_01",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "An einer ungeregelten Kreuzung kommen gleichzeitig Fahrzeuge aus allen vier Richtungen; alle wollen geradeaus. Wie wird die Situation gelöst?",
+   "options": [
+    "Das größte Fahrzeug fährt zuerst",
+    "Es fährt immer der Fahrer, der am längsten wartet",
+    "Rechts vor links löst die Lage automatisch, alle fahren nacheinander",
+    "Einer verzichtet nach Verständigung erkennbar"
+   ],
+   "correct_index": 3,
+   "explanation": "Bei einer Vierer-Patt-Situation muss sich ein Fahrer erkennbar zum Verzicht entschließen.",
+   "rule": "Wer Vorfahrt hat, muss darauf verzichten, wenn die Verkehrslage es erfordert (§ 11 Abs. 3 StVO); ansonsten gilt rechts vor links (§ 8 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Die Fahrzeuggröße verschafft keine Vorfahrt.",
+    "Falsch. Die Wartezeit ist kein Kriterium der StVO.",
+    "Falsch. Jeder hat jemanden rechts von sich – die Regel führt hier zu einer Blockade.",
+    "Richtig. Nur durch Verständigung lässt sich diese Pattsituation lösen."
+   ],
+   "tip": "Alle vier gleichzeitig = Handzeichen und Verständigung.",
+   "source": "§ 11 Abs. 3 StVO; § 8 Abs. 1 StVO",
+   "difficulty": "hard",
+   "tags": [
+    "Vorfahrt",
+    "Kreuzung"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_01_q08",
+   "lesson_id": "de_vor_01",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Welche Vorfahrtregel gilt in einer Tempo-30-Zone an Kreuzungen in der Regel?",
+   "options": [
+    "Die Straße mit der Busverbindung hat Vorfahrt",
+    "Vorfahrt hat immer die Straße, auf der man sich gerade befindet",
+    "Rechts vor links"
+   ],
+   "correct_index": 2,
+   "explanation": "In Tempo-30-Zonen gilt an Kreuzungen grundsätzlich rechts vor links.",
+   "rule": "Tempo-30-Zonen sollen keine Vorfahrtregelung durch Zeichen 301, 306 oder Lichtzeichen erhalten; es gilt § 8 Abs. 1 StVO (rechts vor links) – vgl. § 45 Abs. 1c StVO.",
+   "option_notes": [
+    "Falsch. Buslinien begründen keine Vorfahrt.",
+    "Falsch. Eine solche Regel existiert nicht; ohne Zeichen gilt rechts vor links.",
+    "Richtig. In Tempo-30-Zonen werden Kreuzungen grundsätzlich nicht durch Vorfahrtzeichen geregelt."
+   ],
+   "tip": "Tempo-30-Zone = rechts vor links erwarten.",
+   "source": "§ 45 Abs. 1c StVO; § 8 Abs. 1 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Vorfahrt",
+    "Tempo-30-Zone"
+   ],
+   "visual_key": "speed30",
+   "penalty_points": 4
+  },
+  {
+   "id": "de_vor_02_q01",
+   "lesson_id": "de_vor_02",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Sie kommen an dieses Zeichen (STOP) und sehen, dass die Kreuzung frei ist. Was müssen Sie tun?",
+   "options": [
+    "Vollständig anhalten und erst dann weiterfahren",
+    "Langsam weiterfahren, weil niemand kommt",
+    "Nur anhalten, wenn Querverkehr zu sehen ist"
+   ],
+   "correct_index": 0,
+   "explanation": "Das STOP-Schild verlangt in jedem Fall einen Halt, auch wenn die Kreuzung leer ist.",
+   "rule": "Zeichen 206: Halt. Vorfahrt gewähren! Ist keine Haltlinie vorhanden, ist dort anzuhalten, wo die andere Straße zu übersehen ist (Anlage 2 StVO).",
+   "option_notes": [
+    "Richtig. Zeichen 206 verlangt immer ein vollständiges Anhalten.",
+    "Falsch. Beim STOP-Schild ist Anhalten auch bei freier Straße Pflicht.",
+    "Falsch. Die Anhaltepflicht gilt unabhängig vom Querverkehr."
+   ],
+   "tip": "STOP heißt Räder still – immer.",
+   "source": "Anlage 2 StVO, Zeichen 206",
+   "difficulty": "easy",
+   "tags": [
+    "Vorfahrt",
+    "STOP"
+   ],
+   "visual_key": "stop",
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_02_q02",
+   "lesson_id": "de_vor_02",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Am STOP-Schild ist keine Haltlinie markiert. Wo halten Sie an?",
+   "options": [
+    "Direkt neben dem Schild, egal ob Sie die Straße einsehen können",
+    "Dort, wo Sie die Vorfahrtstraße überblicken können",
+    "10 m vor dem Schild"
+   ],
+   "correct_index": 1,
+   "explanation": "Fehlt die Haltlinie, hält man dort, wo die bevorrechtigte Straße eingesehen werden kann.",
+   "rule": "Ist keine Haltlinie (Zeichen 294) vorhanden, ist dort anzuhalten, wo die andere Straße zu übersehen ist (Anlage 2 StVO, Zeichen 206).",
+   "option_notes": [
+    "Falsch. Ohne Haltlinie zählt der Punkt, von dem aus man die Straße übersehen kann.",
+    "Richtig. Ohne Haltlinie hält man an der Stelle mit Einblick in die Kreuzung.",
+    "Falsch. 10 m betreffen das Haltverbot vor dem Schild, nicht den Anhaltepunkt."
+   ],
+   "tip": "Keine Linie = halten, wo man sieht.",
+   "source": "Anlage 2 StVO, Zeichen 206",
+   "difficulty": "medium",
+   "tags": [
+    "Vorfahrt",
+    "Haltlinie"
+   ],
+   "visual_key": "stop",
+   "penalty_points": 4
+  },
+  {
+   "id": "de_vor_02_q03",
+   "lesson_id": "de_vor_02",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Was bedeutet dieses Zeichen (auf der Spitze stehendes Dreieck mit rotem Rand)?",
+   "options": [
+    "Vorfahrt an der nächsten Kreuzung",
+    "Vorfahrt gewähren",
+    "Achtung, Gefahrstelle",
+    "Ende der Vorfahrtstraße"
+   ],
+   "correct_index": 1,
+   "explanation": "Das umgekehrte Dreieck ist Zeichen 205 – Sie müssen warten.",
+   "rule": "Zeichen 205: Vorfahrt gewähren! (Anlage 2 StVO).",
+   "option_notes": [
+    "Falsch. Das ist die Bedeutung von Zeichen 301, einem auf der Grundseite stehenden Dreieck.",
+    "Richtig. Zeichen 205 verpflichtet, dem Querverkehr Vorfahrt zu gewähren.",
+    "Falsch. Gefahrzeichen stehen auf der Grundseite und haben ein Symbol in der Mitte.",
+    "Falsch. Das Ende der Vorfahrtstraße zeigt eine durchgestrichene gelbe Raute (Zeichen 307)."
+   ],
+   "tip": "Spitze nach unten = ich bin unten in der Rangordnung.",
+   "source": "Anlage 2 StVO, Zeichen 205",
+   "difficulty": "easy",
+   "tags": [
+    "Vorfahrt",
+    "Zeichen 205"
+   ],
+   "visual_key": "yield",
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_02_q04",
+   "lesson_id": "de_vor_02",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Sie haben gerade eine Kreuzung mit Zeichen 301 („Vorfahrt“) passiert. An der nächsten Kreuzung steht kein Zeichen. Was gilt dort?",
+   "options": [
+    "Sie haben weiterhin Vorfahrt, bis Zeichen 307 kommt",
+    "Die Straße mit mehr Verkehr hat Vorfahrt",
+    "Rechts vor links"
+   ],
+   "correct_index": 2,
+   "explanation": "Zeichen 301 gewährt Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
+   "rule": "Zeichen 301: Vorfahrt an der nächsten Kreuzung oder Einmündung (Anlage 3 StVO); danach gilt wieder § 8 Abs. 1 StVO.",
+   "option_notes": [
+    "Falsch. Das gilt für die Vorfahrtstraße (306), nicht für Zeichen 301.",
+    "Falsch. Verkehrsaufkommen spielt für die Vorfahrt keine Rolle.",
+    "Richtig. Zeichen 301 gilt nur für die unmittelbar folgende Kreuzung."
+   ],
+   "tip": "301 = einmalig; 306 = bis auf Widerruf.",
+   "source": "Anlage 3 StVO, Zeichen 301; § 8 Abs. 1 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Vorfahrt",
+    "Zeichen 301"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_02_q05",
+   "lesson_id": "de_vor_02",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Wie lange gilt die Vorfahrt, die durch Zeichen 306 (gelbe Raute) angezeigt wird?",
+   "options": [
+    "Bis Zeichen 307 oder eine andere Regelung folgt",
+    "Nur an der nächsten Kreuzung",
+    "Bis zum nächsten Ortsschild"
+   ],
+   "correct_index": 0,
+   "explanation": "Die Vorfahrtstraße gilt so lange, bis sie durch Zeichen 307 oder eine andere Vorfahrtregelung beendet wird.",
+   "rule": "Zeichen 306: Vorfahrtstraße; Zeichen 307: Ende der Vorfahrtstraße (Anlage 3 StVO).",
+   "option_notes": [
+    "Richtig. Die Vorfahrtstraße endet mit Zeichen 307 oder an einer anderen Regelung.",
+    "Falsch. Das ist Zeichen 301; die Raute gilt länger.",
+    "Falsch. Das Ortsschild beendet die Vorfahrtstraße nicht."
+   ],
+   "tip": "Gelbe Raute bleibt, bis sie durchgestrichen wird.",
+   "source": "Anlage 3 StVO, Zeichen 306 und 307",
+   "difficulty": "medium",
+   "tags": [
+    "Vorfahrtstraße",
+    "Zeichen 306"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_vor_02_q06",
+   "lesson_id": "de_vor_02",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Sie fahren auf einer Vorfahrtstraße, die an der Kreuzung nach links abknickt. Sie wollen der Vorfahrtstraße folgen. Was müssen Sie tun?",
+   "options": [
+    "Nicht blinken, weil Sie auf der Vorfahrtstraße bleiben",
+    "Links blinken und Gegenverkehr durchlassen",
+    "Rechts blinken, um den Wartepflichtigen zu zeigen, dass Sie nicht geradeaus fahren"
+   ],
+   "correct_index": 1,
+   "explanation": "Auch wer der abknickenden Vorfahrt folgt, muss blinken; Fahrzeuge auf der Vorfahrtstraße untereinander beachten die Abbiegeregeln.",
+   "rule": "Wer der abknickenden Vorfahrtstraße folgen will, muss dies rechtzeitig und deutlich ankündigen; dabei sind die Fahrtrichtungsanzeiger zu benutzen (Anlage 3 StVO, Zeichen 306 mit Zusatzzeichen; § 9 StVO).",
+   "option_notes": [
+    "Falsch. Wer der abknickenden Vorfahrt folgt, muss den Fahrtrichtungsanzeiger benutzen.",
+    "Richtig. Folgen der abknickenden Vorfahrt ist anzukündigen.",
+    "Falsch. Geblinkt wird in die Richtung, in die man fährt – hier links."
+   ],
+   "tip": "Abknickende Vorfahrt = immer blinken.",
+   "source": "Anlage 3 StVO, Zeichen 306 mit Zusatzzeichen 1002; § 9 Abs. 1 StVO",
+   "difficulty": "hard",
+   "tags": [
+    "Abknickende Vorfahrt"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_vor_02_q07",
+   "lesson_id": "de_vor_02",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Zwei Fahrzeuge stehen an einer Kreuzung mit abknickender Vorfahrt beide auf wartepflichtigen Straßen und wollen geradeaus. Wer darf zuerst fahren, wenn auf der Vorfahrtstraße niemand kommt?",
+   "options": [
+    "Wer zuerst angehalten hat",
+    "Beide gleichzeitig, da sie sich nicht kreuzen",
+    "Wer von den beiden von rechts kommt",
+    "Wer das größere Fahrzeug fährt, weil es mehr Platz braucht"
+   ],
+   "correct_index": 2,
+   "explanation": "Unter den wartepflichtigen Straßen einer Kreuzung mit abknickender Vorfahrt gilt rechts vor links.",
+   "rule": "Untereinander gilt für Wartepflichtige an einer Kreuzung die Grundregel rechts vor links (§ 8 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Die Reihenfolge des Anhaltens regelt die Vorfahrt nicht.",
+    "Falsch. Geradeaus fahrende Fahrzeuge aus zwei Seitenstraßen kreuzen sich in der Kreuzung.",
+    "Richtig. Zwischen Wartepflichtigen gilt rechts vor links.",
+    "Falsch. Fahrzeuggröße ist kein Vorfahrtkriterium."
+   ],
+   "tip": "Zwei Wartepflichtige = rechts vor links.",
+   "source": "§ 8 Abs. 1 StVO",
+   "difficulty": "hard",
+   "tags": [
+    "Abknickende Vorfahrt",
+    "Rechts vor links"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_03_q01",
+   "lesson_id": "de_vor_03",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Ein Polizeibeamter gibt Ihnen an einer Kreuzung das Haltzeichen, obwohl Ihre Ampel Grün zeigt. Was gilt?",
+   "options": [
+    "Die grüne Ampel, weil sie fest installiert ist",
+    "Wer zuerst gesehen wurde, Ampel oder Polizist",
+    "Das Zeichen des Polizeibeamten"
+   ],
+   "correct_index": 2,
+   "explanation": "Zeichen und Weisungen der Polizei haben die höchste Rangstufe.",
+   "rule": "Die Zeichen und Weisungen der Polizeibeamten sind zu befolgen; sie gehen allen anderen Anordnungen und sonstigen Regeln vor (§ 36 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Polizeizeichen haben Vorrang vor Lichtzeichen.",
+    "Falsch. Die Rangfolge ist gesetzlich festgelegt und hängt nicht von der Wahrnehmung ab.",
+    "Richtig. Polizeizeichen gehen allen anderen Anordnungen vor."
+   ],
+   "tip": "Polizei schlägt Ampel.",
+   "source": "§ 36 Abs. 1 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Polizei",
+    "Rangfolge"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_03_q02",
+   "lesson_id": "de_vor_03",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "An einer Kreuzung zeigt Ihre Ampel Grün, gleichzeitig steht an Ihrer Straße das Zeichen „Vorfahrt gewähren“. Was gilt?",
+   "options": [
+    "Die Ampel; Sie dürfen bei Grün fahren",
+    "Das Zeichen „Vorfahrt gewähren“, weil Verkehrszeichen immer gelten",
+    "Sie müssen anhalten und dann bei Grün weiterfahren",
+    "Rechts vor links, weil sich zwei Regeln widersprechen"
+   ],
+   "correct_index": 0,
+   "explanation": "Die Ampel hat Vorrang vor dem Vorfahrtzeichen; dieses gilt nur bei ausgeschalteter oder gelb blinkender Ampel.",
+   "rule": "Lichtzeichen gehen Vorrangregeln und Vorrang regelnden Verkehrszeichen vor (§ 37 Abs. 1 StVO).",
+   "option_notes": [
+    "Richtig. Das Vorfahrtzeichen gilt erst, wenn die Ampel aus ist oder gelb blinkt.",
+    "Falsch. Lichtzeichen gehen vorrangregelnden Verkehrszeichen vor.",
+    "Falsch. Grün verlangt kein Anhalten.",
+    "Falsch. Es gibt eine klare Rangfolge – rechts vor links ist die niedrigste Stufe."
+   ],
+   "tip": "Ampel an = Ampel zählt; Ampel aus = Schild zählt.",
+   "source": "§ 37 Abs. 1 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Ampel",
+    "Vorfahrtzeichen"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_03_q03",
+   "lesson_id": "de_vor_03",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "An einer roten Ampel ist rechts ein Blechschild mit grünem Pfeil auf schwarzem Grund angebracht. Wie biegen Sie rechts ab?",
+   "options": [
+    "Ohne anzuhalten, aber mit Schrittgeschwindigkeit",
+    "Nur wenn ein Fußgänger auf dem Überweg Ihnen ein Zeichen gibt",
+    "Aus jedem Fahrstreifen, wenn der Querverkehr frei ist",
+    "Erst anhalten, dann ohne Behinderung anderer abbiegen"
+   ],
+   "correct_index": 3,
+   "explanation": "Das Grünpfeil-Schild verlangt vollständiges Anhalten, Abbiegen nur aus dem rechten Fahrstreifen und ohne Behinderung anderer.",
+   "rule": "Nach dem Anhalten ist das Abbiegen nach rechts bei Rot mit Grünpfeil-Schild erlaubt, nur aus dem rechten Fahrstreifen und wenn eine Behinderung oder Gefährdung anderer, insbesondere des Fußgänger- und Fahrzeugverkehrs der freigegebenen Richtung, ausgeschlossen ist (§ 37 Abs. 2 Nr. 1 StVO).",
+   "option_notes": [
+    "Falsch. Vor dem Abbiegen ist ein vollständiger Halt vorgeschrieben.",
+    "Falsch. Fußgänger haben Vorrang; ein Zeichen von ihnen ist keine Voraussetzung.",
+    "Falsch. Abgebogen werden darf nur aus dem rechten Fahrstreifen.",
+    "Richtig. Das Grünpfeil-Schild erlaubt Rechtsabbiegen nur nach dem Anhalten."
+   ],
+   "tip": "Grünpfeil-Blech = STOP plus Abbiegen.",
+   "source": "§ 37 Abs. 2 Nr. 1 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Grünpfeil"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_03_q04",
+   "lesson_id": "de_vor_03",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Die Ampel springt kurz vor Ihnen von Grün auf Gelb. Sie könnten noch gefahrlos normal anhalten. Was tun Sie?",
+   "options": [
+    "Vor der Kreuzung anhalten",
+    "Beschleunigen, um die Kreuzung noch bei Gelb zu passieren",
+    "Mit gleicher Geschwindigkeit weiterfahren, da Gelb noch erlaubt ist"
+   ],
+   "correct_index": 0,
+   "explanation": "Wer bei Gelb gefahrlos halten kann, muss anhalten.",
+   "rule": "Gelb ordnet an: „Vor der Kreuzung auf das nächste Zeichen warten“ (§ 37 Abs. 2 Nr. 1 StVO).",
+   "option_notes": [
+    "Richtig. Gelb bedeutet „vor der Kreuzung auf das nächste Zeichen warten“.",
+    "Falsch. Gelb ordnet Warten an; Beschleunigen ist nicht vorgesehen.",
+    "Falsch. Weiterfahren ist nur zulässig, wenn man nicht mehr gefahrlos halten kann."
+   ],
+   "tip": "Gelb = Halten, wenn es sicher geht.",
+   "source": "§ 37 Abs. 2 Nr. 1 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Ampel",
+    "Gelb"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_vor_03_q05",
+   "lesson_id": "de_vor_03",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Welche Lichtfolge folgt bei einer Ampel auf „Rot“?",
+   "options": [
+    "Gelb allein",
+    "Rot und Gelb gleichzeitig",
+    "Grün"
+   ],
+   "correct_index": 1,
+   "explanation": "Nach Rot leuchten Rot und Gelb zusammen, bevor Grün kommt.",
+   "rule": "Wechsellichtzeichen haben die Farbfolge Grün – Gelb – Rot – Rot und Gelb (gleichzeitig) – Grün (§ 37 Abs. 2 StVO).",
+   "option_notes": [
+    "Falsch. Gelb allein folgt auf Grün, nicht auf Rot.",
+    "Richtig. Die Farbfolge lautet Grün – Gelb – Rot – Rot/Gelb – Grün.",
+    "Falsch. Vor Grün leuchten Rot und Gelb gemeinsam."
+   ],
+   "tip": "Rot-Gelb = gleich wird es Grün, aber noch nicht fahren.",
+   "source": "§ 37 Abs. 2 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Ampel",
+    "Farbfolge"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_vor_03_q06",
+   "lesson_id": "de_vor_03",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Ein Polizeibeamter steht auf der Kreuzung und hat beide Arme seitlich ausgestreckt; Sie nähern sich von vorn auf ihn zu. Was bedeutet das für Sie?",
+   "options": [
+    "Sie haben freie Fahrt, weil er Ihnen den Weg zeigt",
+    "Vorsicht, auf das nächste Zeichen warten",
+    "Halt"
+   ],
+   "correct_index": 2,
+   "explanation": "Wer auf Brust oder Rücken des Polizisten zufährt, muss anhalten.",
+   "rule": "Seitliches Ausstrecken eines Armes oder beider Arme quer zur Fahrtrichtung bedeutet „Halt“ für den Verkehr von vorn und hinten (§ 36 Abs. 2 StVO).",
+   "option_notes": [
+    "Falsch. Freie Fahrt hat der Verkehr parallel zu den ausgestreckten Armen.",
+    "Falsch. Das bedeutet der senkrecht erhobene Arm.",
+    "Richtig. Für den Verkehr von vorn und hinten bedeutet seitliches Armausstrecken Halt."
+   ],
+   "tip": "Brust oder Rücken = Halt; Arm-Seite = frei.",
+   "source": "§ 36 Abs. 2 StVO",
+   "difficulty": "hard",
+   "tags": [
+    "Polizei",
+    "Handzeichen"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_03_q07",
+   "lesson_id": "de_vor_03",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Eine Ampel blinkt dauerhaft gelb. Wonach richtet sich die Vorfahrt an dieser Kreuzung?",
+   "options": [
+    "Nach den aufgestellten Vorfahrtzeichen",
+    "Nach der Regel rechts vor links, weil die Ampel nicht in Betrieb ist",
+    "Alle Fahrzeuge müssen anhalten wie an einem STOP-Schild"
+   ],
+   "correct_index": 0,
+   "explanation": "Bei gelbem Blinklicht oder ausgefallener Ampel gelten die Vorfahrtzeichen an der Kreuzung.",
+   "rule": "Gelbes Blinklicht warnt vor Gefahren (§ 38 Abs. 3 StVO); Lichtzeichen gehen vorrangregelnden Zeichen nur vor, solange sie die Regelung zeigen (§ 37 Abs. 1 StVO).",
+   "option_notes": [
+    "Richtig. Gelbes Blinklicht warnt; die Vorfahrt regeln dann die Verkehrszeichen.",
+    "Falsch. Rechts vor links gilt nur, wenn auch keine Vorfahrtzeichen vorhanden sind.",
+    "Falsch. Gelbes Blinklicht verlangt Vorsicht, aber kein generelles Anhalten."
+   ],
+   "tip": "Ampel blinkt gelb = auf die Schilder schauen.",
+   "source": "§ 38 Abs. 3 StVO; § 37 Abs. 1 StVO",
+   "difficulty": "hard",
+   "tags": [
+    "Ampel",
+    "gelbes Blinklicht"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_vor_04_q01",
+   "lesson_id": "de_vor_04",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Sie fahren in einen Kreisverkehr mit den Zeichen 215 und 205 ein. Wie verwenden Sie den Blinker?",
+   "options": [
+    "Beim Einfahren rechts blinken",
+    "Beim Einfahren nicht blinken, beim Ausfahren rechts blinken",
+    "Beim Einfahren links blinken, weil man gegen den Uhrzeigersinn fährt",
+    "Überhaupt nicht blinken, weder beim Ein- noch beim Ausfahren"
+   ],
+   "correct_index": 1,
+   "explanation": "Einfahren ohne Blinker, Ausfahren mit Blinker rechts.",
+   "rule": "Bei der Einfahrt in einen Kreisverkehr mit Zeichen 215 unter 205 ist die Benutzung des Fahrtrichtungsanzeigers unzulässig (§ 8 Abs. 1a StVO); das Ausfahren ist anzukündigen (§ 9 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Beim Einfahren ist die Benutzung des Fahrtrichtungsanzeigers unzulässig.",
+    "Richtig. So ist der Kreisverkehr eindeutig für alle.",
+    "Falsch. Links blinken würde einen Abbiegevorgang vortäuschen und ist hier unzulässig.",
+    "Falsch. Das Ausfahren muss mit dem Blinker angekündigt werden."
+   ],
+   "tip": "Rein ohne, raus mit Blinker.",
+   "source": "§ 8 Abs. 1a StVO; § 9 Abs. 1 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Kreisverkehr",
+    "Blinken"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_vor_04_q02",
+   "lesson_id": "de_vor_04",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Wer hat in einem Kreisverkehr mit den Zeichen 215 und 205 an der Einfahrt Vorfahrt?",
+   "options": [
+    "Die einfahrenden Fahrzeuge, weil sie von rechts kommen",
+    "Die Fahrzeuge auf der Kreisfahrbahn",
+    "Das Fahrzeug, das zuerst blinkt"
+   ],
+   "correct_index": 1,
+   "explanation": "Mit Zeichen 205 an der Einfahrt hat der Verkehr im Kreis Vorfahrt.",
+   "rule": "Ist an der Einmündung in einen Kreisverkehr Zeichen 215 unter Zeichen 205 angeordnet, hat der Verkehr auf der Kreisfahrbahn Vorfahrt (§ 8 Abs. 1a StVO).",
+   "option_notes": [
+    "Falsch. Rechts vor links wird hier durch Zeichen 205 aufgehoben.",
+    "Richtig. Durch Zeichen 205 an der Einfahrt sind die Einfahrenden wartepflichtig.",
+    "Falsch. Blinken verschafft keine Vorfahrt, beim Einfahren ist es sogar unzulässig."
+   ],
+   "tip": "Im Kreis = Vorfahrt.",
+   "source": "§ 8 Abs. 1a StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Kreisverkehr",
+    "Vorfahrt"
+   ],
+   "visual_key": "yield",
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_04_q03",
+   "lesson_id": "de_vor_04",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Dürfen Sie auf der Kreisfahrbahn eines Kreisverkehrs (Zeichen 215) kurz halten, um jemanden aussteigen zu lassen?",
+   "options": [
+    "Ja, für höchstens drei Minuten",
+    "Ja, wenn das Warnblinklicht eingeschaltet ist",
+    "Nein, auf der Kreisfahrbahn ist Halten verboten"
+   ],
+   "correct_index": 2,
+   "explanation": "Wer im Kreisverkehr hält, blockiert den Verkehr; deshalb ist Halten dort untersagt.",
+   "rule": "Zeichen 215: Innerhalb des Kreisverkehrs ist auf der Fahrbahn das Halten verboten (Anlage 2 StVO).",
+   "option_notes": [
+    "Falsch. Die Drei-Minuten-Regel betrifft das eingeschränkte Haltverbot, nicht den Kreisverkehr.",
+    "Falsch. Warnblinklicht erlaubt kein Halten im Kreisverkehr.",
+    "Richtig. Zeichen 215 verbietet das Halten auf der Fahrbahn."
+   ],
+   "tip": "Im Kreisel nie halten.",
+   "source": "Anlage 2 StVO, Zeichen 215",
+   "difficulty": "medium",
+   "tags": [
+    "Kreisverkehr",
+    "Halten"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_vor_04_q04",
+   "lesson_id": "de_vor_04",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "An einem Bahnübergang beginnt das rote Blinklicht zu leuchten, die Schranken sind noch oben. Was tun Sie?",
+   "options": [
+    "Vor dem Andreaskreuz warten",
+    "Zügig über die Gleise fahren, solange die Schranken offen sind",
+    "Mit Schrittgeschwindigkeit weiterfahren und auf Zug achten"
+   ],
+   "correct_index": 0,
+   "explanation": "Rotes Blinklicht am Bahnübergang heißt warten – unabhängig von den Schranken.",
+   "rule": "Fahrzeuge haben vor dem Andreaskreuz zu warten, wenn rotes Blinklicht oder gelbe oder rote Lichtzeichen gegeben werden (§ 19 Abs. 2 StVO).",
+   "option_notes": [
+    "Richtig. Bei rotem Blinklicht muss vor dem Andreaskreuz gewartet werden.",
+    "Falsch. Rotes Blinklicht verpflichtet zum Warten, auch bei offenen Schranken.",
+    "Falsch. Langsam weiterfahren ist kein Warten; die Gefahr bleibt bestehen."
+   ],
+   "tip": "Rot am Bahnübergang = stehen, Schranke egal.",
+   "source": "§ 19 Abs. 2 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Bahnübergang",
+    "Warten"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_04_q05",
+   "lesson_id": "de_vor_04",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Hinter einem Bahnübergang staut sich der Verkehr; die Ampel am Übergang zeigt kein Rot. Was ist richtig?",
+   "options": [
+    "Auf die Gleise fahren, weil das Licht nicht rot ist",
+    "Vor dem Andreaskreuz warten, bis hinten Platz ist",
+    "Bis kurz hinter die Schranke vorrollen und dort warten"
+   ],
+   "correct_index": 1,
+   "explanation": "Man fährt erst auf den Bahnübergang, wenn man ihn ohne anzuhalten verlassen kann.",
+   "rule": "Kann der Bahnübergang wegen des Straßenverkehrs nicht zügig und ohne Aufenthalt überquert werden, ist vor dem Andreaskreuz zu warten (§ 19 Abs. 3 StVO).",
+   "option_notes": [
+    "Falsch. Wer auf den Gleisen im Stau stehen bleibt, kann von einem Zug erfasst werden.",
+    "Richtig. Auf den Gleisen darf man nicht zum Stehen kommen.",
+    "Falsch. Direkt hinter der Schranke steht man noch im Gefahrenbereich der Gleise."
+   ],
+   "tip": "Erst auf die Gleise, wenn hinten Platz ist.",
+   "source": "§ 19 Abs. 3 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Bahnübergang",
+    "Stau"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_vor_04_q06",
+   "lesson_id": "de_vor_04",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Was bedeutet dieses Zeichen (roter Kreis mit weißem Querbalken)?",
+   "options": [
+    "Halten verboten",
+    "Verbot für Fahrzeuge aller Art",
+    "Verbot der Einfahrt",
+    "Ende aller Streckenverbote"
+   ],
+   "correct_index": 2,
+   "explanation": "Der rote Kreis mit weißem Balken ist Zeichen 267 – typischerweise am Ende einer Einbahnstraße.",
+   "rule": "Zeichen 267: Verbot der Einfahrt (Anlage 2 StVO).",
+   "option_notes": [
+    "Falsch. Haltverbot zeigt ein rotes Kreuz oder einen roten Schrägbalken auf blauem Grund.",
+    "Falsch. Das ist ein weißes Rund mit rotem Rand ohne Balken (Zeichen 250).",
+    "Richtig. Zeichen 267 verbietet das Einfahren in die Straße.",
+    "Falsch. Das Ende der Streckenverbote zeigt grau-schwarze Schrägstriche auf weißem Grund."
+   ],
+   "tip": "Weißer Balken auf Rot = hier nicht hinein.",
+   "source": "Anlage 2 StVO, Zeichen 267",
+   "difficulty": "easy",
+   "tags": [
+    "Verkehrszeichen",
+    "Einfahrt verboten"
+   ],
+   "visual_key": "no_entry",
+   "penalty_points": 4
+  },
+  {
+   "id": "de_vor_04_q07",
+   "lesson_id": "de_vor_04",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Was schreibt Ihnen dieses blaue runde Zeichen mit weißem Pfeil nach rechts vor?",
+   "options": [
+    "Empfehlung, rechts abzubiegen",
+    "Rechts abbiegen ist verboten",
+    "Sie müssen nach rechts fahren"
+   ],
+   "correct_index": 2,
+   "explanation": "Blaue runde Zeichen sind Vorschriftzeichen mit Gebotswirkung.",
+   "rule": "Zeichen 209: Vorgeschriebene Fahrtrichtung – hier rechts (Anlage 2 StVO).",
+   "option_notes": [
+    "Falsch. Blaue runde Zeichen sind Gebote, keine Empfehlungen.",
+    "Falsch. Verbote haben einen roten Rand; ein blaues Zeichen gebietet.",
+    "Richtig. Zeichen 209 schreibt die Fahrtrichtung rechts vor."
+   ],
+   "tip": "Blau und rund = Pflicht.",
+   "source": "Anlage 2 StVO, Zeichen 209",
+   "difficulty": "medium",
+   "tags": [
+    "Verkehrszeichen",
+    "Gebot"
+   ],
+   "visual_key": "mandatory_right",
+   "penalty_points": 4
+  },
+  {
+   "id": "de_vor_04_q08",
+   "lesson_id": "de_vor_04",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Welche Regel gilt in einem verkehrsberuhigten Bereich (Zeichen 325.1)?",
+   "options": [
+    "Schrittgeschwindigkeit, Parken nur auf gekennzeichneten Flächen",
+    "Höchstgeschwindigkeit 20 km/h, Fußgänger nur auf dem Gehweg",
+    "Rechts vor links gilt nicht, Fahrzeuge haben immer Vorrang vor Fußgängern",
+    "Tempo 30 und Parken überall am rechten Rand"
+   ],
+   "correct_index": 0,
+   "explanation": "Im verkehrsberuhigten Bereich gilt Schrittgeschwindigkeit; Parken ist nur in gekennzeichneten Flächen erlaubt.",
+   "rule": "Zeichen 325.1: Wer ein Fahrzeug führt, muss mit Schrittgeschwindigkeit fahren; Parken außerhalb der dafür gekennzeichneten Flächen ist unzulässig; Fußgänger dürfen die Straße in ihrer ganzen Breite benutzen (Anlage 3 StVO).",
+   "option_notes": [
+    "Richtig. Diese Regeln gelten für Fahrzeuge im verkehrsberuhigten Bereich.",
+    "Falsch. Es gilt Schrittgeschwindigkeit; Fußgänger dürfen die ganze Straßenbreite benutzen.",
+    "Falsch. Fußgänger dürfen nicht behindert werden; notfalls muss der Fahrzeugverkehr warten.",
+    "Falsch. Das beschreibt eher eine Tempo-30-Zone, nicht den verkehrsberuhigten Bereich."
+   ],
+   "tip": "Spielstraße = Schritt und nur markiert parken.",
+   "source": "Anlage 3 StVO, Zeichen 325.1",
+   "difficulty": "hard",
+   "tags": [
+    "Verkehrsberuhigter Bereich"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_vor_04_q09",
+   "lesson_id": "de_vor_04",
+   "category": "Vorfahrt und Verkehrszeichen",
+   "text": "Sie verlassen einen verkehrsberuhigten Bereich und fahren auf eine Straße. Ein Pkw kommt dort von links. Wer hat Vorrang?",
+   "options": [
+    "Der Pkw auf der Straße",
+    "Sie, weil der Pkw von links kommt",
+    "Wer schneller ist, weil er den Verkehr weniger behindert"
+   ],
+   "correct_index": 0,
+   "explanation": "Das Verlassen eines verkehrsberuhigten Bereichs wird wie das Einfahren aus einem Grundstück behandelt.",
+   "rule": "Wer aus einem verkehrsberuhigten Bereich auf die Fahrbahn einfahren will, muss sich so verhalten, dass eine Gefährdung anderer ausgeschlossen ist (§ 10 StVO).",
+   "option_notes": [
+    "Richtig. Wer aus einem verkehrsberuhigten Bereich kommt, muss jede Gefährdung ausschließen.",
+    "Falsch. Beim Verlassen des verkehrsberuhigten Bereichs gilt rechts vor links nicht.",
+    "Falsch. Die Geschwindigkeit begründet keinen Vorrang."
+   ],
+   "tip": "Raus aus der Spielstraße = alle anderen zuerst.",
+   "source": "§ 10 StVO",
+   "difficulty": "hard",
+   "tags": [
+    "Verkehrsberuhigter Bereich",
+    "Ausfahrt"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  }
+ ]
+}

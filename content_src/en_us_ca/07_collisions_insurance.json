@@ -1,0 +1,1111 @@
+{
+ "lessons": [
+  {
+   "id": "ca_ci_01",
+   "category": "Collisions and Insurance",
+   "module": "Collisions",
+   "order": 0,
+   "title": "What to do at a collision",
+   "minutes": 8,
+   "summary": "Your legal duties after a collision: stopping, helping the injured, exchanging information, and what to do after hitting an unattended vehicle, property or an animal.",
+   "sections": [
+    {
+     "heading": "Stop and help",
+     "body": "If you are involved in a collision, you must stop. Leaving the scene is hit-and-run, which carries severe penalties. Call 911 immediately if anyone is hurt. If no one is injured, move your vehicle out of the traffic lanes and then call 911 or the police. If anyone is injured or killed, a report must be made to the police or CHP within 24 hours.",
+     "bullets": [
+      "Always stop – leaving is hit-and-run.",
+      "Injury: call 911 at once.",
+      "No injuries: move out of traffic.",
+      "Injury or death: police report within 24 hours."
+     ]
+    },
+    {
+     "heading": "Exchange information",
+     "body": "Show your driver's license, vehicle registration card, insurance information and current address to the other driver, the officers and anyone else involved. If you hit an unattended vehicle or other property and cannot find the owner, leave a note with your name, phone number and address securely attached to it, and report the collision to the city police or, in unincorporated areas, the CHP.",
+     "bullets": [
+      "Share license, registration, insurance and address.",
+      "Unattended vehicle: leave a secure note and report it."
+     ]
+    },
+    {
+     "heading": "If you hit an animal",
+     "body": "If you kill or injure an animal, call the nearest humane society or law enforcement agency. Do not try to move an injured animal, and do not leave it to suffer without reporting it.",
+     "bullets": [
+      "Call the humane society or police.",
+      "Do not move an injured animal."
+     ]
+    }
+   ],
+   "key_points": [
+    "Stop at every collision you are involved in.",
+    "Call 911 if anyone is hurt.",
+    "Exchange license, registration, insurance and address.",
+    "Unattended vehicle: leave a note and report to police or CHP.",
+    "Injury or death: report to police within 24 hours."
+   ],
+   "exam_tips": [
+    "'Leave a note and drive off' is incomplete – you must also report to police.",
+    "Moving uninjured vehicles out of traffic is the recommended first step after a minor collision."
+   ],
+   "tags": [
+    "collisions",
+    "hit and run"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Collisions",
+    "CVC §20001, §20002, §20008"
+   ]
+  },
+  {
+   "id": "ca_ci_02",
+   "category": "Collisions and Insurance",
+   "module": "Collisions",
+   "order": 0,
+   "title": "Reporting a collision to DMV (SR 1)",
+   "minutes": 7,
+   "summary": "When an SR 1 report is required, who must file it, the deadline, and what happens if you do not.",
+   "sections": [
+    {
+     "heading": "When the SR 1 is required",
+     "body": "You must report a collision to DMV on form SR 1 within 10 days if there was more than $1,000 in property damage, or if anyone was injured, even slightly, or killed. Each driver must file, whether or not they caused the collision, and the rule applies even when the collision happens on private property.",
+     "bullets": [
+      "Within 10 days.",
+      "Damage over $1,000, or any injury or death.",
+      "Every driver files, regardless of fault."
+     ]
+    },
+    {
+     "heading": "Filing and consequences",
+     "body": "You or your insurance agent, broker or legal representative may complete the SR 1, but a police report does not replace it; the police do not file it for you. If you fail to file, your driving privilege will be suspended. A reportable collision is added to your driving record regardless of who was at fault.",
+     "bullets": [
+      "Police reports do not replace the SR 1.",
+      "Not filing = suspension.",
+      "Goes on your record even if not your fault."
+     ]
+    }
+   ],
+   "key_points": [
+    "SR 1 within 10 days.",
+    "Required for over $1,000 damage or any injury or death.",
+    "Every driver involved must file.",
+    "Applies on private property too.",
+    "Not filing leads to suspension."
+   ],
+   "exam_tips": [
+    "Two numbers: 10 days and $1,000.",
+    "Fault does not matter for the SR 1 requirement."
+   ],
+   "tags": [
+    "SR 1",
+    "collision report"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Reporting a Collision",
+    "CVC §16000"
+   ]
+  },
+  {
+   "id": "ca_ci_03",
+   "category": "Collisions and Insurance",
+   "module": "Insurance",
+   "order": 0,
+   "title": "Insurance and financial responsibility",
+   "minutes": 8,
+   "summary": "California's minimum liability coverage, carrying proof of insurance, and the penalty for being in a collision without coverage.",
+   "sections": [
+    {
+     "heading": "Minimum liability coverage",
+     "body": "Every vehicle driven in California must be covered by liability insurance or another form of financial responsibility. For policies issued or renewed on or after January 1, 2025, the minimum is $30,000 for injury or death of one person, $60,000 for injury or death of more than one person, and $15,000 for property damage. These limits replaced the older 15/30/5 minimums.",
+     "bullets": [
+      "$30,000 per person.",
+      "$60,000 per collision for injuries.",
+      "$15,000 property damage."
+     ]
+    },
+    {
+     "heading": "Proof and penalties",
+     "body": "Carry proof of insurance whenever you drive and show it after a collision and at a traffic stop. If you are in a collision without the required coverage, your driving privilege is suspended for up to four years, regardless of fault; you may get it back during the last three years by filing proof of financial responsibility (SR 22/SR 1P) and keeping it on file for that period. Parents or guardians are financially responsible for drivers under 18.",
+     "bullets": [
+      "Always carry proof of insurance.",
+      "Uninsured collision: suspension up to 4 years.",
+      "Parents are responsible for drivers under 18."
+     ]
+    }
+   ],
+   "key_points": [
+    "Minimum liability since 2025: 30/60/15.",
+    "Carry proof of insurance in the vehicle.",
+    "Uninsured in a collision: up to four-year suspension, regardless of fault.",
+    "SR 22/SR 1P can restore driving during the last three years."
+   ],
+   "exam_tips": [
+    "Older study guides show 15/30/5 – that changed in 2025.",
+    "The uninsured-collision penalty applies even if the other driver caused the crash."
+   ],
+   "tags": [
+    "insurance",
+    "financial responsibility"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Financial Responsibility, Insurance Requirements",
+    "CVC §16056, §16070",
+    "California Department of Insurance, 'New Year Means New Changes for Insurance' (2025)"
+   ]
+  },
+  {
+   "id": "ca_ci_04",
+   "category": "Collisions and Insurance",
+   "module": "Enforcement",
+   "order": 0,
+   "title": "Traffic stops and your driving record",
+   "minutes": 8,
+   "summary": "What to do when stopped by law enforcement, the documents you must show, and how points can lead to a suspension.",
+   "sections": [
+    {
+     "heading": "When you are pulled over",
+     "body": "When an officer signals you to stop, turn on your right signal and move completely onto the right shoulder, even if you are in a carpool lane, stopping in a well-lit area when possible. Turn off your radio, roll down the window before the officer arrives, stay in the vehicle unless told to get out, and keep your hands and your passengers' hands in clear view. You must show your driver's license, proof of insurance and vehicle registration.",
+     "bullets": [
+      "Move to the right shoulder.",
+      "Stay inside, hands visible.",
+      "Show license, insurance and registration."
+     ]
+    },
+    {
+     "heading": "Your rights and responsibilities",
+     "body": "You may decline a request to search your vehicle, but you must not resist or obstruct the officer. In California only federal officers may ask about immigration status, and you may decline to answer. You may record the stop in public if you do not interfere. Evading a peace officer is a crime punishable by up to one year in county jail, and much more if someone is seriously injured.",
+     "bullets": [
+      "You may decline a search, but never resist.",
+      "Evading police: up to one year in jail."
+     ]
+    },
+    {
+     "heading": "Points and suspensions",
+     "body": "Convictions for traffic violations add points to your driving record. DMV may suspend your driving privilege if you accumulate 4 points in 12 months, 6 points in 24 months, or 8 points in 36 months. A vehicle driven by an unlicensed driver may be impounded for 30 days.",
+     "bullets": [
+      "4 points in 12 months.",
+      "6 points in 24 months.",
+      "8 points in 36 months.",
+      "Unlicensed driver: 30-day impound."
+     ]
+    }
+   ],
+   "key_points": [
+    "Pull completely onto the right shoulder when stopped.",
+    "Show license, proof of insurance and registration.",
+    "Suspension thresholds: 4/12, 6/24, 8/36 months.",
+    "Unlicensed driver's vehicle can be impounded 30 days."
+   ],
+   "exam_tips": [
+    "Even in a carpool lane, you move to the right shoulder for a traffic stop.",
+    "Remember the points pattern: 4-12, 6-24, 8-36."
+   ],
+   "tags": [
+    "traffic stops",
+    "points"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 6: Navigating the Roads – Traffic Stops",
+    "California Driver Handbook, Section 7: Laws and Rules of the Road – Points, Evading Police",
+    "CVC §12810.5, §14601"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "ca_ci_01_q01",
+   "lesson_id": "ca_ci_01",
+   "category": "Collisions and Insurance",
+   "text": "You are involved in a minor collision. What is the first legal requirement?",
+   "options": [
+    "Stop at the scene",
+    "Drive to the nearest police station",
+    "Call your insurance company before doing anything else"
+   ],
+   "correct_index": 0,
+   "explanation": "Every driver involved in a collision must stop.",
+   "rule": "If you are involved in a collision, you must stop; leaving the scene is hit-and-run.",
+   "option_notes": [
+    "Correct: every driver involved must stop.",
+    "Wrong: driving away from the scene first can be treated as leaving it.",
+    "Wrong: calling your insurer does not replace stopping."
+   ],
+   "tip": "Collision = stop. Always.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Collisions; CVC §20001, §20002",
+   "difficulty": "easy",
+   "tags": [
+    "collisions",
+    "hit and run"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_01_q02",
+   "lesson_id": "ca_ci_01",
+   "category": "Collisions and Insurance",
+   "text": "Someone is injured in a collision you are involved in. What should you do right away?",
+   "options": [
+    "Move the injured person to your car",
+    "Wait for the other driver to call",
+    "Call 911"
+   ],
+   "correct_index": 2,
+   "explanation": "Call 911 immediately when someone is hurt.",
+   "rule": "If anyone is hurt, call 911 immediately.",
+   "option_notes": [
+    "Wrong: moving an injured person can worsen their injuries.",
+    "Wrong: do not rely on someone else to call.",
+    "Correct: get emergency help right away."
+   ],
+   "tip": "Injuries: 911 first.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Collisions",
+   "difficulty": "easy",
+   "tags": [
+    "collisions",
+    "hit and run"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_01_q03",
+   "lesson_id": "ca_ci_01",
+   "category": "Collisions and Insurance",
+   "text": "After a collision in which no one was hurt, the vehicles are blocking a traffic lane. What should you do?",
+   "options": [
+    "Leave them in place until police arrive",
+    "Leave the scene once you have the other driver's plate number",
+    "Move the vehicles out of traffic, then call the police"
+   ],
+   "correct_index": 2,
+   "explanation": "Moving uninjured vehicles out of traffic prevents further collisions.",
+   "rule": "If no one is injured, move your vehicle out of the traffic lanes and then call 911 or the police.",
+   "option_notes": [
+    "Wrong: staying in the lane risks a second collision.",
+    "Wrong: leaving without exchanging information is hit-and-run.",
+    "Correct: move out of traffic first."
+   ],
+   "tip": "No injuries? Get out of the lane.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Collisions; CVC §20002",
+   "difficulty": "easy",
+   "tags": [
+    "collisions",
+    "hit and run"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_01_q04",
+   "lesson_id": "ca_ci_01",
+   "category": "Collisions and Insurance",
+   "text": "What information must you show to the other driver after a collision?",
+   "options": [
+    "Your driver's license, registration card, insurance information and current address",
+    "Only your phone number",
+    "Your Social Security number and the name of your employer"
+   ],
+   "correct_index": 0,
+   "explanation": "Drivers must exchange identifying, registration and insurance information.",
+   "rule": "Show your driver's license, vehicle registration card, insurance information and current address to the other driver, the officer and others involved.",
+   "option_notes": [
+    "Correct: license, registration, insurance and address.",
+    "Wrong: a phone number alone is not enough.",
+    "Wrong: your Social Security number is not required."
+   ],
+   "tip": "License, registration, insurance, address.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Collisions; CVC §16025",
+   "difficulty": "medium",
+   "tags": [
+    "collisions",
+    "hit and run"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_01_q05",
+   "lesson_id": "ca_ci_01",
+   "category": "Collisions and Insurance",
+   "text": "You back into an unattended parked car and cannot find the owner. What must you do?",
+   "options": [
+    "Leave without doing anything if the damage is small",
+    "Wait at the car for up to 24 hours or until the owner returns, whichever comes first",
+    "Leave a note with your name, phone number and address, and report it to police or CHP"
+   ],
+   "correct_index": 2,
+   "explanation": "You must notify the owner and report the collision.",
+   "rule": "If you hit an unattended vehicle and cannot find the owner, leave a note with your name, phone number and address securely attached, and report it to the police or CHP.",
+   "option_notes": [
+    "Wrong: driving away without notice is hit-and-run.",
+    "Wrong: you need not wait, but you must leave a note and report.",
+    "Correct: note plus police report."
+   ],
+   "tip": "Note on the car + report to police.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Collisions; CVC §20002",
+   "difficulty": "medium",
+   "tags": [
+    "collisions",
+    "hit and run"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_01_q06",
+   "lesson_id": "ca_ci_01",
+   "category": "Collisions and Insurance",
+   "text": "Someone was injured in a collision. Within how many hours must a report be made to the police or CHP?",
+   "options": [
+    "12 hours",
+    "24 hours",
+    "72 hours"
+   ],
+   "correct_index": 1,
+   "explanation": "Injury or fatal collisions must be reported to law enforcement within 24 hours.",
+   "rule": "If anyone is injured or killed, make a written report to the police or CHP within 24 hours.",
+   "option_notes": [
+    "Wrong: 12 hours is not the stated deadline.",
+    "Correct: the report is due within 24 hours.",
+    "Wrong: 72 hours is too long."
+   ],
+   "tip": "Injury collision: police within 24 hours, DMV within 10 days.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Collisions; CVC §20008",
+   "difficulty": "hard",
+   "tags": [
+    "collisions",
+    "hit and run"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_01_q07",
+   "lesson_id": "ca_ci_01",
+   "category": "Collisions and Insurance",
+   "text": "You hit a dog that runs into the road and it is injured. What should you do?",
+   "options": [
+    "Call the nearest humane society or law enforcement",
+    "Move the dog to the side of the road and leave",
+    "Drive on, since animals are not covered by reporting rules"
+   ],
+   "correct_index": 0,
+   "explanation": "Injured animals should be reported, not moved.",
+   "rule": "If you kill or injure an animal, call the nearest humane society or law enforcement; do not try to move an injured animal.",
+   "option_notes": [
+    "Correct: report it to the humane society or police.",
+    "Wrong: moving an injured animal can hurt you and it.",
+    "Wrong: you should report it to the proper agency."
+   ],
+   "tip": "Injured animal: call for help, don't move it.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Collisions",
+   "difficulty": "easy",
+   "tags": [
+    "collisions",
+    "hit and run"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_01_q08",
+   "lesson_id": "ca_ci_01",
+   "category": "Collisions and Insurance",
+   "text": "What is it called when a driver involved in a collision leaves without stopping and giving information?",
+   "options": [
+    "A rolling stop",
+    "Reckless driving",
+    "Hit-and-run"
+   ],
+   "correct_index": 2,
+   "explanation": "Leaving the scene of a collision is hit-and-run.",
+   "rule": "Leaving the scene of a collision without stopping is a hit-and-run, which carries severe penalties.",
+   "option_notes": [
+    "Wrong: a rolling stop is failing to stop fully at a sign.",
+    "Wrong: reckless driving is a different offense.",
+    "Correct: it is a hit-and-run."
+   ],
+   "tip": "Leaving = hit-and-run.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Collisions; CVC §20001, §20002",
+   "difficulty": "hard",
+   "tags": [
+    "collisions",
+    "hit and run"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_01_q09",
+   "lesson_id": "ca_ci_01",
+   "category": "Collisions and Insurance",
+   "text": "You damaged a fence while backing and cannot find the property owner. What should you do?",
+   "options": [
+    "Leave a secure note with your name, phone number and address, and report it",
+    "Take a photo of the damage for your records, then leave",
+    "Do nothing unless the fence fell down"
+   ],
+   "correct_index": 0,
+   "explanation": "Damage to property, like an unattended vehicle, must be reported.",
+   "rule": "If you damage unattended property and cannot find the owner, leave a note with your contact information and report it to police.",
+   "option_notes": [
+    "Correct: a note and a report are required.",
+    "Wrong: a photo alone does not notify the owner.",
+    "Wrong: any damage must be reported."
+   ],
+   "tip": "Property damage: same as an unattended car.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Collisions; CVC §20002",
+   "difficulty": "medium",
+   "tags": [
+    "collisions",
+    "hit and run"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_02_q01",
+   "lesson_id": "ca_ci_02",
+   "category": "Collisions and Insurance",
+   "text": "Within how many days must you report a qualifying collision to DMV on form SR 1?",
+   "options": [
+    "5 days",
+    "10 days",
+    "30 days"
+   ],
+   "correct_index": 1,
+   "explanation": "The SR 1 must be filed within 10 days.",
+   "rule": "Report a collision to DMV within 10 days if there was more than $1,000 in damage or anyone was injured or killed.",
+   "option_notes": [
+    "Wrong: 5 days is not the stated deadline.",
+    "Correct: the SR 1 is due within 10 days.",
+    "Wrong: 30 days is too late."
+   ],
+   "tip": "SR 1 = 10 days.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Reporting a Collision; CVC §16000",
+   "difficulty": "easy",
+   "tags": [
+    "SR 1",
+    "collision report"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_02_q02",
+   "lesson_id": "ca_ci_02",
+   "category": "Collisions and Insurance",
+   "text": "Above what amount of property damage must a collision be reported to DMV?",
+   "options": [
+    "$500",
+    "$1,000",
+    "$2,500"
+   ],
+   "correct_index": 1,
+   "explanation": "Collisions with more than $1,000 in damage must be reported.",
+   "rule": "File an SR 1 if property damage is more than $1,000 or anyone was injured or killed.",
+   "option_notes": [
+    "Wrong: $500 is below the threshold.",
+    "Correct: more than $1,000.",
+    "Wrong: $2,500 is higher than the threshold."
+   ],
+   "tip": "Over $1,000 → SR 1.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Reporting a Collision; CVC §16000",
+   "difficulty": "medium",
+   "tags": [
+    "SR 1",
+    "collision report"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_02_q03",
+   "lesson_id": "ca_ci_02",
+   "category": "Collisions and Insurance",
+   "text": "A collision causes $400 in damage, but a passenger has a minor cut. Must you file an SR 1?",
+   "options": [
+    "No, the damage is under $1,000",
+    "Only if the passenger goes to a hospital",
+    "Yes, because someone was injured"
+   ],
+   "correct_index": 2,
+   "explanation": "Any injury, even minor, requires an SR 1.",
+   "rule": "An SR 1 is required if anyone was injured, even slightly, regardless of the amount of damage.",
+   "option_notes": [
+    "Wrong: injury alone triggers the requirement.",
+    "Wrong: no hospital visit is required to make it reportable.",
+    "Correct: any injury means you must report."
+   ],
+   "tip": "Any injury → SR 1, whatever the damage.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Reporting a Collision",
+   "difficulty": "medium",
+   "tags": [
+    "SR 1",
+    "collision report"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_02_q04",
+   "lesson_id": "ca_ci_02",
+   "category": "Collisions and Insurance",
+   "text": "The other driver caused the collision and the police wrote a report. Do you still need to file an SR 1?",
+   "options": [
+    "Yes, each driver must file regardless of fault",
+    "No, the police report replaces it",
+    "No, only the driver who caused the collision has to file the report with DMV"
+   ],
+   "correct_index": 0,
+   "explanation": "Every driver in a reportable collision must file, and police do not file for you.",
+   "rule": "Each driver must file an SR 1, whether or not they caused the collision; the police do not file it for you.",
+   "option_notes": [
+    "Correct: every driver files.",
+    "Wrong: a police report does not replace the SR 1.",
+    "Wrong: fault does not matter."
+   ],
+   "tip": "Fault doesn't matter; police don't file for you.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Reporting a Collision",
+   "difficulty": "hard",
+   "tags": [
+    "SR 1",
+    "collision report"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_02_q05",
+   "lesson_id": "ca_ci_02",
+   "category": "Collisions and Insurance",
+   "text": "A reportable collision happens in a store parking lot. Does the SR 1 requirement apply?",
+   "options": [
+    "No, only public roads count",
+    "Only if the store owner or the parking lot security officer requests it",
+    "Yes, it applies on private property too"
+   ],
+   "correct_index": 2,
+   "explanation": "The reporting requirement also covers collisions on private property.",
+   "rule": "You must report a qualifying collision to DMV even if it happened on private property.",
+   "option_notes": [
+    "Wrong: private property is included.",
+    "Wrong: the requirement does not depend on the owner.",
+    "Correct: it applies on private property too."
+   ],
+   "tip": "Parking lots count.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Reporting a Collision",
+   "difficulty": "medium",
+   "tags": [
+    "SR 1",
+    "collision report"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_02_q06",
+   "lesson_id": "ca_ci_02",
+   "category": "Collisions and Insurance",
+   "text": "What happens if you do not file a required SR 1?",
+   "options": [
+    "Your driving privilege will be suspended",
+    "Nothing, if your insurance pays",
+    "You only pay a small late fee when you eventually file the report"
+   ],
+   "correct_index": 0,
+   "explanation": "Failure to report leads to suspension.",
+   "rule": "If you do not make a required report to DMV, your driving privilege will be suspended.",
+   "option_notes": [
+    "Correct: your driving privilege is suspended.",
+    "Wrong: insurance payments do not satisfy the reporting law.",
+    "Wrong: the penalty is suspension, not just a fee."
+   ],
+   "tip": "No SR 1 = no license.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Reporting a Collision",
+   "difficulty": "easy",
+   "tags": [
+    "SR 1",
+    "collision report"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_02_q07",
+   "lesson_id": "ca_ci_02",
+   "category": "Collisions and Insurance",
+   "text": "Who may complete the SR 1 report for you?",
+   "options": [
+    "You, or your insurance agent, broker or legal representative",
+    "Only a police officer",
+    "Only the other driver's insurance company, after it investigates the claim"
+   ],
+   "correct_index": 0,
+   "explanation": "The driver or the driver's agent, broker or legal representative may file.",
+   "rule": "You, or your insurance agent, broker or legal representative, may complete and submit the SR 1.",
+   "option_notes": [
+    "Correct: you or your representative.",
+    "Wrong: police do not file SR 1 reports for drivers.",
+    "Wrong: the other party's insurer does not file your report."
+   ],
+   "tip": "Your report, your responsibility.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Reporting a Collision",
+   "difficulty": "hard",
+   "tags": [
+    "SR 1",
+    "collision report"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_02_q08",
+   "lesson_id": "ca_ci_02",
+   "category": "Collisions and Insurance",
+   "text": "Does a reportable collision go on your driving record if it was not your fault?",
+   "options": [
+    "No, only at-fault collisions are recorded",
+    "Only if you were cited",
+    "Yes, it is recorded regardless of fault"
+   ],
+   "correct_index": 2,
+   "explanation": "DMV records reportable collisions regardless of fault.",
+   "rule": "A collision that meets the reporting thresholds is added to your driving record whether or not you caused it.",
+   "option_notes": [
+    "Wrong: the record does not depend on fault.",
+    "Wrong: a citation is not required.",
+    "Correct: recorded regardless of fault."
+   ],
+   "tip": "Reported = recorded.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Reporting a Collision",
+   "difficulty": "medium",
+   "tags": [
+    "SR 1",
+    "collision report"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_03_q01",
+   "lesson_id": "ca_ci_03",
+   "category": "Collisions and Insurance",
+   "text": "What is California's minimum liability coverage for injury or death of one person under policies issued or renewed since January 1, 2025?",
+   "options": [
+    "$15,000",
+    "$30,000",
+    "$50,000"
+   ],
+   "correct_index": 1,
+   "explanation": "The per-person minimum rose to $30,000 in 2025.",
+   "rule": "Minimum liability coverage is $30,000 for injury or death of one person, $60,000 for more than one person, and $15,000 for property damage.",
+   "option_notes": [
+    "Wrong: $15,000 was the old per-person minimum before 2025.",
+    "Correct: $30,000 per person since 2025.",
+    "Wrong: $50,000 is not the current minimum."
+   ],
+   "tip": "Current minimum: 30/60/15.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Insurance Requirements; CVC §16056",
+   "difficulty": "medium",
+   "tags": [
+    "insurance",
+    "financial responsibility"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_03_q02",
+   "lesson_id": "ca_ci_03",
+   "category": "Collisions and Insurance",
+   "text": "What is the current minimum liability coverage for injury or death of more than one person?",
+   "options": [
+    "$30,000",
+    "$60,000",
+    "$100,000"
+   ],
+   "correct_index": 1,
+   "explanation": "The per-collision bodily injury minimum is $60,000.",
+   "rule": "Minimum coverage includes $60,000 for injury or death of more than one person.",
+   "option_notes": [
+    "Wrong: $30,000 is the per-person minimum.",
+    "Correct: $60,000 for more than one person.",
+    "Wrong: $100,000 is above the legal minimum."
+   ],
+   "tip": "30 one person, 60 more than one.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Insurance Requirements; CVC §16056",
+   "difficulty": "medium",
+   "tags": [
+    "insurance",
+    "financial responsibility"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_03_q03",
+   "lesson_id": "ca_ci_03",
+   "category": "Collisions and Insurance",
+   "text": "What is the current minimum property damage liability coverage in California?",
+   "options": [
+    "$5,000",
+    "$15,000",
+    "$25,000"
+   ],
+   "correct_index": 1,
+   "explanation": "Property damage minimum rose from $5,000 to $15,000 in 2025.",
+   "rule": "Minimum property damage liability coverage is $15,000 for policies issued or renewed since January 1, 2025.",
+   "option_notes": [
+    "Wrong: $5,000 was the pre-2025 minimum.",
+    "Correct: $15,000 for property damage.",
+    "Wrong: $25,000 is not the current minimum."
+   ],
+   "tip": "Property: 15 (was 5).",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Insurance Requirements; CVC §16056",
+   "difficulty": "hard",
+   "tags": [
+    "insurance",
+    "financial responsibility"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_03_q04",
+   "lesson_id": "ca_ci_03",
+   "category": "Collisions and Insurance",
+   "text": "You are in a collision without the required insurance, and the other driver was at fault. What can happen to your license?",
+   "options": [
+    "Nothing, because you were not at fault",
+    "A warning letter is mailed to you, with no action unless it happens again",
+    "It can be suspended for up to four years"
+   ],
+   "correct_index": 2,
+   "explanation": "Driving uninsured leads to suspension regardless of fault.",
+   "rule": "If you are in a collision without proper insurance, your driving privilege is suspended for up to four years, regardless of fault.",
+   "option_notes": [
+    "Wrong: fault does not matter for this penalty.",
+    "Wrong: the penalty is a suspension, not a warning.",
+    "Correct: up to four years."
+   ],
+   "tip": "Uninsured + collision = up to 4 years, fault or not.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Insurance Requirements",
+   "difficulty": "hard",
+   "tags": [
+    "insurance",
+    "financial responsibility"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_03_q05",
+   "lesson_id": "ca_ci_03",
+   "category": "Collisions and Insurance",
+   "text": "Your license was suspended for driving uninsured in a collision. How can you get it back during the last three years of the suspension?",
+   "options": [
+    "By filing proof of financial responsibility (SR 22/SR 1P) and keeping it for three years",
+    "By paying a fine only",
+    "By retaking the knowledge test and the drive test at a DMV office"
+   ],
+   "correct_index": 0,
+   "explanation": "Proof of financial responsibility allows early reinstatement.",
+   "rule": "You may get your license back during the last three years of the suspension if you provide an SR 22/SR 1P and maintain it for that three-year period.",
+   "option_notes": [
+    "Correct: file and maintain SR 22/SR 1P.",
+    "Wrong: a fine alone does not restore the license.",
+    "Wrong: a knowledge test is not the requirement."
+   ],
+   "tip": "SR 22 = proof you're insured now.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Insurance Requirements",
+   "difficulty": "medium",
+   "tags": [
+    "insurance",
+    "financial responsibility"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_03_q06",
+   "lesson_id": "ca_ci_03",
+   "category": "Collisions and Insurance",
+   "text": "When must you have proof of insurance with you?",
+   "options": [
+    "Only on long trips",
+    "Whenever you drive",
+    "Only when renewing registration"
+   ],
+   "correct_index": 1,
+   "explanation": "Proof of insurance must be carried whenever you drive.",
+   "rule": "Carry proof of insurance whenever you drive, and show it after a collision or when an officer asks.",
+   "option_notes": [
+    "Wrong: the rule applies to every trip.",
+    "Correct: every time you drive.",
+    "Wrong: you need it in the vehicle, not just at renewal."
+   ],
+   "tip": "Keep the insurance card in the car.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Insurance Requirements; CVC §16028",
+   "difficulty": "easy",
+   "tags": [
+    "insurance",
+    "financial responsibility"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_03_q07",
+   "lesson_id": "ca_ci_03",
+   "category": "Collisions and Insurance",
+   "text": "Who is financially responsible for a driver under 18?",
+   "options": [
+    "The driver alone",
+    "The state of California, through the Department of Motor Vehicles",
+    "The driver's parents or guardians"
+   ],
+   "correct_index": 2,
+   "explanation": "Parents or guardians are financially responsible for minors who drive.",
+   "rule": "If you are under 18, your parents or guardians must sign your application and are financially responsible for your driving.",
+   "option_notes": [
+    "Wrong: minors are not solely responsible.",
+    "Wrong: the state does not assume liability.",
+    "Correct: parents or guardians."
+   ],
+   "tip": "Under 18: parents pay.",
+   "source": "California Driver Handbook, Section 10: Financial Responsibility, Insurance Requirements, and Collisions – Financial Responsibility",
+   "difficulty": "medium",
+   "tags": [
+    "insurance",
+    "financial responsibility"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_04_q01",
+   "lesson_id": "ca_ci_04",
+   "category": "Collisions and Insurance",
+   "text": "An officer signals you to pull over. What should you do?",
+   "options": [
+    "Signal right and move completely onto the right shoulder",
+    "Stop immediately in your lane",
+    "Drive to the next exit before stopping, without signaling"
+   ],
+   "correct_index": 0,
+   "explanation": "Move safely to the right shoulder.",
+   "rule": "Turn on your right turn signal and move completely onto the right shoulder, stopping in a well-lit area when possible.",
+   "option_notes": [
+    "Correct: signal and move to the right shoulder.",
+    "Wrong: stopping in a travel lane endangers you and the officer.",
+    "Wrong: failing to acknowledge the officer can look like evasion."
+   ],
+   "tip": "Lights behind you: signal right, pull right.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Traffic Stops",
+   "difficulty": "easy",
+   "tags": [
+    "traffic stops",
+    "points"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_04_q02",
+   "lesson_id": "ca_ci_04",
+   "category": "Collisions and Insurance",
+   "text": "You are driving in a carpool lane on the far left when an officer signals you to stop. Where should you pull over?",
+   "options": [
+    "Onto the left shoulder next to the carpool lane",
+    "Onto the right shoulder",
+    "Stop in the carpool lane"
+   ],
+   "correct_index": 1,
+   "explanation": "Even from a carpool lane, move to the right shoulder.",
+   "rule": "Move completely onto the right shoulder, even if you are in the carpool lane.",
+   "option_notes": [
+    "Wrong: the handbook directs drivers to the right shoulder.",
+    "Correct: the right shoulder.",
+    "Wrong: stopping in a travel lane is dangerous."
+   ],
+   "tip": "Carpool lane or not: right shoulder.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Traffic Stops",
+   "difficulty": "medium",
+   "tags": [
+    "traffic stops",
+    "points"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_04_q03",
+   "lesson_id": "ca_ci_04",
+   "category": "Collisions and Insurance",
+   "text": "During a traffic stop, which documents must the driver produce?",
+   "options": [
+    "Passport, birth certificate and proof of residence",
+    "Only the vehicle's title",
+    "Driver's license, proof of insurance and vehicle registration"
+   ],
+   "correct_index": 2,
+   "explanation": "The driver must show license, insurance and registration.",
+   "rule": "When stopped, the driver must provide a driver's license, proof of insurance and vehicle registration.",
+   "option_notes": [
+    "Wrong: passports and birth certificates are not required.",
+    "Wrong: the title is not a document you must carry.",
+    "Correct: license, insurance and registration."
+   ],
+   "tip": "License, insurance, registration.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Traffic Stops",
+   "difficulty": "medium",
+   "tags": [
+    "traffic stops",
+    "points"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_04_q04",
+   "lesson_id": "ca_ci_04",
+   "category": "Collisions and Insurance",
+   "text": "During a traffic stop, the officer asks to search your vehicle. What does the handbook say?",
+   "options": [
+    "You may decline, but you must not resist or obstruct the officer",
+    "You must always agree",
+    "You may drive away if you calmly explain that you do not agree to the search"
+   ],
+   "correct_index": 0,
+   "explanation": "You can refuse consent to a search but may not resist.",
+   "rule": "You may decline a search request, but do not physically resist or obstruct the officer.",
+   "option_notes": [
+    "Correct: decline politely, never resist.",
+    "Wrong: consent to a search is not required.",
+    "Wrong: driving away is evading a peace officer."
+   ],
+   "tip": "Decline yes, resist never.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Traffic Stops",
+   "difficulty": "hard",
+   "tags": [
+    "traffic stops",
+    "points"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_04_q05",
+   "lesson_id": "ca_ci_04",
+   "category": "Collisions and Insurance",
+   "text": "What should you and your passengers do while the officer approaches your car?",
+   "options": [
+    "Get out and walk toward the officer",
+    "Stay inside with hands in clear view",
+    "Search for documents under the seats"
+   ],
+   "correct_index": 1,
+   "explanation": "Staying inside with visible hands keeps the stop safe.",
+   "rule": "Stay in the vehicle unless directed otherwise, and keep your hands and your passengers' hands in clear view.",
+   "option_notes": [
+    "Wrong: getting out unasked can be seen as a threat.",
+    "Correct: stay in, hands visible.",
+    "Wrong: reaching around the car can alarm the officer."
+   ],
+   "tip": "Hands visible, stay seated.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Traffic Stops",
+   "difficulty": "easy",
+   "tags": [
+    "traffic stops",
+    "points"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_04_q06",
+   "lesson_id": "ca_ci_04",
+   "category": "Collisions and Insurance",
+   "text": "How many points in 12 months can lead DMV to suspend your driving privilege as a negligent operator?",
+   "options": [
+    "2 points",
+    "4 points",
+    "8 points"
+   ],
+   "correct_index": 1,
+   "explanation": "Four points in 12 months can lead to suspension.",
+   "rule": "DMV may suspend your driving privilege for 4 points in 12 months, 6 points in 24 months, or 8 points in 36 months.",
+   "option_notes": [
+    "Wrong: 2 points is below the threshold.",
+    "Correct: 4 points in 12 months.",
+    "Wrong: 8 points is the 36-month threshold."
+   ],
+   "tip": "4-12, 6-24, 8-36.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Points; CVC §12810.5",
+   "difficulty": "hard",
+   "tags": [
+    "traffic stops",
+    "points"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_04_q07",
+   "lesson_id": "ca_ci_04",
+   "category": "Collisions and Insurance",
+   "text": "What can happen to a vehicle driven by an unlicensed driver?",
+   "options": [
+    "It can be impounded for 30 days",
+    "It is automatically sold",
+    "Nothing, if the owner is licensed"
+   ],
+   "correct_index": 0,
+   "explanation": "Vehicles driven by unlicensed drivers may be impounded for 30 days.",
+   "rule": "A vehicle driven by an unlicensed person may be impounded for 30 days.",
+   "option_notes": [
+    "Correct: a 30-day impound is possible.",
+    "Wrong: vehicles are not automatically sold.",
+    "Wrong: the owner's license does not prevent the impound."
+   ],
+   "tip": "No license = car can be held 30 days.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Unlicensed Drivers; CVC §14602.6",
+   "difficulty": "medium",
+   "tags": [
+    "traffic stops",
+    "points"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_ci_04_q08",
+   "lesson_id": "ca_ci_04",
+   "category": "Collisions and Insurance",
+   "text": "What is the possible penalty for evading a police officer, even if no one is hurt?",
+   "options": [
+    "A warning",
+    "Up to one year in county jail",
+    "A $35 fine and one point on your driving record"
+   ],
+   "correct_index": 1,
+   "explanation": "Evading a peace officer is a misdemeanor punishable by up to one year in county jail.",
+   "rule": "Evading a peace officer is a misdemeanor punishable by up to one year in county jail; penalties increase sharply if someone is injured or killed.",
+   "option_notes": [
+    "Wrong: evading is a crime, not a warning offense.",
+    "Correct: up to one year in county jail.",
+    "Wrong: the penalty is far more serious than a small fine."
+   ],
+   "tip": "Never run from the police.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Evading Police; CVC §2800.1",
+   "difficulty": "hard",
+   "tags": [
+    "traffic stops",
+    "points"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  }
+ ]
+}

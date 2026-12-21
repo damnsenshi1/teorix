@@ -1,0 +1,1800 @@
+{
+ "lessons": [
+  {
+   "id": "ca_rr_01",
+   "category": "Road Rules",
+   "module": "Right-of-Way",
+   "order": 0,
+   "title": "Right-of-way at intersections",
+   "minutes": 9,
+   "summary": "Who goes first at uncontrolled intersections, all-way stops, T-intersections, left turns, driveways and roundabouts.",
+   "sections": [
+    {
+     "heading": "Uncontrolled and all-way stop intersections",
+     "body": "At an intersection without STOP or YIELD signs, the vehicle that arrives first goes first. If two vehicles arrive at about the same time, the driver on the left yields to the driver on the right. At an all-way stop, every driver makes a full stop and then the same arrival-order rule decides who proceeds.",
+     "bullets": [
+      "First to arrive, first to go.",
+      "Simultaneous arrival: yield to the vehicle on your right.",
+      "All-way stop: stop first, then apply arrival order."
+     ]
+    },
+    {
+     "heading": "T-intersections, left turns and entering the road",
+     "body": "At a T-intersection with no signs, traffic on the through road has the right-of-way over traffic ending at the T. A driver turning left must yield to pedestrians and to oncoming vehicles close enough to be a hazard. A driver entering the street from a driveway, alley or parking lot yields to traffic already on the road.",
+     "bullets": [
+      "Through road beats the road that ends.",
+      "Left-turners yield to oncoming traffic.",
+      "Driveways and alleys yield to the street."
+     ]
+    },
+    {
+     "heading": "Roundabouts and mountain roads",
+     "body": "Vehicles entering a roundabout yield to traffic already circulating and travel counter-clockwise; if you miss your exit, go around again. On a steep, narrow mountain road where two vehicles cannot pass, the vehicle facing uphill has the right-of-way and the downhill vehicle backs up until the uphill one can pass.",
+     "bullets": [
+      "Yield to traffic already in the circle.",
+      "Missed exit: circle again.",
+      "Mountain road: the uphill vehicle has priority."
+     ]
+    }
+   ],
+   "key_points": [
+    "Arrival order decides; ties go to the vehicle on the right.",
+    "Through traffic at a T-intersection has the right-of-way.",
+    "Left turns yield to oncoming traffic and pedestrians.",
+    "Roundabout entry yields to circulating traffic.",
+    "Never block an intersection you cannot clear before the light turns red."
+   ],
+   "exam_tips": [
+    "Right-of-way is something you give, not something you take: the test rewards answers that avoid a collision.",
+    "Watch for the word 'simultaneously' in a question: it points to the yield-to-the-right rule."
+   ],
+   "tags": [
+    "right-of-way",
+    "intersections"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 7: Laws and Rules of the Road – Right-of-Way Rules",
+    "CVC §21800, §21801, §21802, §21804"
+   ]
+  },
+  {
+   "id": "ca_rr_02",
+   "category": "Road Rules",
+   "module": "Turns",
+   "order": 0,
+   "title": "Turning correctly",
+   "minutes": 9,
+   "summary": "Lane position, signaling distance and red-light turning rules for right and left turns.",
+   "sections": [
+    {
+     "heading": "Right turns",
+     "body": "For a right turn, drive close to the right edge of the road and signal about 100 feet before the turn. You may enter a bike lane within 200 feet of the turn after checking for bicyclists. Finish the turn in the right lane without swinging wide. You may turn right on a solid red light after a complete stop unless a NO TURN ON RED sign is posted, but never on a red arrow.",
+     "bullets": [
+      "Signal about 100 feet ahead.",
+      "Bike lane may be entered within 200 feet of the turn.",
+      "Right on red: full stop first, never on a red arrow."
+     ]
+    },
+    {
+     "heading": "Left turns",
+     "body": "For a left turn, drive close to the center divider or into the left-turn lane and signal about 100 feet ahead. Keep your wheels pointed straight while waiting so a rear-end crash does not push you into oncoming traffic. A left turn on red is allowed only from a one-way street onto another one-way street, after a full stop and when no sign prohibits it.",
+     "bullets": [
+      "Wheels straight while waiting to turn left.",
+      "Left on red: only one-way onto one-way.",
+      "Do not assume an oncoming car with a right signal is turning."
+     ]
+    },
+    {
+     "heading": "Ending in the correct lane",
+     "body": "When turning from a two-way street onto a two-way street, start in the left lane nearest the center and finish in the left lane nearest the center for your direction. When a one-way street with three or more lanes receives your turn, you may finish in any open lane if it is safe.",
+     "bullets": [
+      "Two-way to two-way: center lane to center lane.",
+      "Turning into a multi-lane one-way street: any open lane."
+     ]
+    }
+   ],
+   "key_points": [
+    "Signal at least 100 feet before a turn.",
+    "Right on red only after a complete stop and when no sign forbids it.",
+    "Never turn on a red arrow.",
+    "Left on red only from one-way to one-way.",
+    "Keep wheels straight while waiting to turn left."
+   ],
+   "exam_tips": [
+    "Questions often swap 'red light' and 'red arrow' – a red arrow never allows a turn.",
+    "The 200-foot bike-lane rule and the 100-foot signal rule are easy to mix up."
+   ],
+   "tags": [
+    "turns",
+    "signals"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 6: Navigating the Roads – Turns",
+    "CVC §21453, §22100, §22108"
+   ]
+  },
+  {
+   "id": "ca_rr_03",
+   "category": "Road Rules",
+   "module": "Turns",
+   "order": 0,
+   "title": "U-turns",
+   "minutes": 7,
+   "summary": "Where a U-turn is legal in California and the places where it is never allowed.",
+   "sections": [
+    {
+     "heading": "Where a U-turn is allowed",
+     "body": "Before a U-turn, signal and use the left-turn lane or the far-left lane. A U-turn may be made across a double yellow line, at an intersection on a green light or green arrow unless a NO U-TURN sign is posted, through an opening in the center divider of a divided highway, and in a residence district when no vehicle is approaching within 200 feet.",
+     "bullets": [
+      "Across a single set of double yellow lines.",
+      "At an intersection on green unless posted otherwise.",
+      "Residence district: no vehicle within 200 feet."
+     ]
+    },
+    {
+     "heading": "Where a U-turn is illegal",
+     "body": "A U-turn is illegal where a NO U-TURN sign is posted, at or on a railroad crossing, on a one-way street, in front of a fire station or using its driveway, when you cannot see clearly for 200 feet in each direction, and on a divided highway by crossing a curb, strip of land or two sets of double yellow lines. In a business district a U-turn is allowed only at an intersection or a divider opening.",
+     "bullets": [
+      "Never on a one-way street or at a railroad crossing.",
+      "Never in front of a fire station.",
+      "Need a clear view of 200 feet each way."
+     ]
+    }
+   ],
+   "key_points": [
+    "200 feet of clear view in each direction is required.",
+    "Residence district: no approaching vehicle within 200 feet.",
+    "Business district: only at an intersection or a divider opening.",
+    "Never in front of a fire station or on a one-way street."
+   ],
+   "exam_tips": [
+    "The number 200 appears twice in U-turn rules – both for visibility and for approaching vehicles.",
+    "Business vs. residence district is a common twist in U-turn questions."
+   ],
+   "tags": [
+    "u-turns",
+    "turns"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 6: Navigating the Roads – U-Turns",
+    "CVC §22102, §22103, §22104, §22105"
+   ]
+  },
+  {
+   "id": "ca_rr_04",
+   "category": "Road Rules",
+   "module": "Lane Use",
+   "order": 0,
+   "title": "Choosing and using lanes",
+   "minutes": 9,
+   "summary": "Lane numbering, the center left-turn lane, carpool (HOV) lanes, turnouts and lane rules for slow vehicles.",
+   "sections": [
+    {
+     "heading": "Lane numbering and lane choice",
+     "body": "On a multilane road the far-left lane is the Number 1 lane, followed by Number 2, Number 3 and so on to the right. Use the left lane to pass or turn left and the right lane to enter, exit or pull away from the curb. Trucks with three or more axles and vehicles towing must use the far-right lane or a lane marked for slower vehicles.",
+     "bullets": [
+      "Number 1 lane = far left.",
+      "Right lane: entering and exiting.",
+      "Towing or 3+ axle trucks: far-right lane."
+     ]
+    },
+    {
+     "heading": "Center left-turn lane",
+     "body": "A two-way center left-turn lane is marked on each side by a solid outer line and a broken inner line. It is only for starting or finishing left turns and U-turns where allowed. You may not drive in it for more than 200 feet, and it may never be used as a passing lane or a regular travel lane.",
+     "bullets": [
+      "Enter it within 200 feet of the turn.",
+      "Not a passing lane.",
+      "Both directions share it – watch for oncoming turners."
+     ]
+    },
+    {
+     "heading": "HOV lanes and turnouts",
+     "body": "Carpool (HOV) lanes are marked with a diamond symbol and signs giving the minimum number of occupants and the hours in force. Enter and exit only at designated openings, never across double solid lines. On a two-lane road where passing is unsafe, a slow driver with five or more vehicles following must use a turnout or other safe place to let them pass.",
+     "bullets": [
+      "Diamond symbol = HOV lane.",
+      "Do not cross double solid lines into or out of an HOV lane.",
+      "Five or more vehicles behind you: use a turnout."
+     ]
+    }
+   ],
+   "key_points": [
+    "Number 1 lane is the far-left lane.",
+    "Center left-turn lane: maximum 200 feet.",
+    "HOV lanes: diamond marking, posted occupancy and hours.",
+    "Turnout required with 5 or more vehicles behind on a two-lane road."
+   ],
+   "exam_tips": [
+    "Remember 'five' for turnouts and '200 feet' for the center left-turn lane.",
+    "Double solid white lines next to a carpool lane are a barrier you must never cross."
+   ],
+   "tags": [
+    "lanes",
+    "hov"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 6: Navigating the Roads – Lane Markings, Choosing a Lane, HOV Lanes, Turnouts",
+    "CVC §21460.5, §21655.5, §21656"
+   ]
+  },
+  {
+   "id": "ca_rr_05",
+   "category": "Road Rules",
+   "module": "Lane Use",
+   "order": 0,
+   "title": "Passing, merging and freeways",
+   "minutes": 8,
+   "summary": "When passing is allowed, when it is forbidden, and how to merge onto and exit freeways safely.",
+   "sections": [
+    {
+     "heading": "When not to pass",
+     "body": "Do not pass when approaching a hill or curve where you cannot see oncoming traffic; the hill or curve should be at least one-third of a mile ahead before you start. Do not pass within 100 feet of an intersection, bridge, tunnel, railroad crossing or other hazard, and never leave the paved or main-traveled part of the road to get around another vehicle.",
+     "bullets": [
+      "Hill or curve at least 1/3 mile ahead.",
+      "No passing within 100 feet of intersections, bridges, tunnels, railroad crossings.",
+      "Never pass off the pavement."
+     ]
+    },
+    {
+     "heading": "Passing on the right",
+     "body": "Passing on the right is allowed only on an open highway with two or more lanes in your direction, on a one-way street, or when the driver ahead is turning left and you can pass safely without leaving the pavement. If another vehicle passes you, keep your lane and speed and let it go by.",
+     "bullets": [
+      "Two or more lanes in your direction.",
+      "One-way street.",
+      "Driver ahead turning left."
+     ]
+    },
+    {
+     "heading": "Merging and exiting",
+     "body": "Freeway traffic has the right-of-way, so enter from the on-ramp at or near the speed of traffic and merge into a gap with about three seconds of space. Do not cross solid lines. When exiting, change lanes one at a time and signal about five seconds, roughly 400 feet, before the exit.",
+     "bullets": [
+      "Freeway traffic has the right-of-way.",
+      "Signal about 5 seconds before exiting.",
+      "Cross lanes one at a time."
+     ]
+    }
+   ],
+   "key_points": [
+    "No passing within 100 feet of an intersection, bridge, tunnel or railroad crossing.",
+    "Need 1/3 mile of clear road before a hill or curve.",
+    "Signal 5 seconds before a freeway lane change or exit.",
+    "Freeway traffic has the right-of-way over merging vehicles."
+   ],
+   "exam_tips": [
+    "The test likes the 'pass on the right' exceptions – memorize the three cases.",
+    "Stopping on an on-ramp is a wrong answer unless absolutely necessary."
+   ],
+   "tags": [
+    "passing",
+    "freeways",
+    "merging"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 6: Navigating the Roads – Passing, Merging In and Out of Traffic",
+    "CVC §21752, §21754, §21755"
+   ]
+  },
+  {
+   "id": "ca_rr_06",
+   "category": "Road Rules",
+   "module": "Speed",
+   "order": 0,
+   "title": "Speed limits and the Basic Speed Law",
+   "minutes": 9,
+   "summary": "California's Basic Speed Law, maximum limits and the reduced speed zones that are tested most often.",
+   "sections": [
+    {
+     "heading": "The Basic Speed Law",
+     "body": "California's Basic Speed Law says you may never drive faster than is safe for current conditions, regardless of the posted limit. Traffic, weather, visibility and road surface all matter. A driver going the posted limit in dense fog can still be cited for unsafe speed.",
+     "bullets": [
+      "Never faster than is safe for conditions.",
+      "Applies even below the posted limit."
+     ]
+    },
+    {
+     "heading": "Maximum limits",
+     "body": "Unless posted otherwise, the maximum is 65 mph on most highways and 55 mph on two-lane undivided highways. Caltrans may post 70 mph on some state highways. Vehicles towing a trailer and trucks with three or more axles are limited to 55 mph. Driving so slowly that you block normal traffic is also illegal.",
+     "bullets": [
+      "65 mph: most highways.",
+      "55 mph: two-lane undivided highways and towing.",
+      "70 mph: only where posted."
+     ]
+    },
+    {
+     "heading": "Reduced speed zones",
+     "body": "In business or residence districts the limit is 25 mph unless posted. Near a school the limit is 25 mph within 500 feet while children are outside or crossing, and some school zones are 15 mph. The limit is 15 mph at a blind intersection, in an alley, and within 100 feet of a railroad crossing when you cannot see 400 feet down the tracks in both directions.",
+     "bullets": [
+      "25 mph: business, residential, school zones.",
+      "15 mph: blind intersections, alleys, blind railroad crossings.",
+      "Railroad: 100 feet from crossing, 400 feet of track view."
+     ]
+    }
+   ],
+   "key_points": [
+    "Basic Speed Law: never faster than is safe.",
+    "65 mph default maximum; 70 where posted.",
+    "55 mph on two-lane undivided highways and when towing.",
+    "25 mph in residential/business districts and near schools.",
+    "15 mph at blind intersections, alleys and blind railroad crossings."
+   ],
+   "exam_tips": [
+    "When a question describes bad conditions, the Basic Speed Law usually overrides the posted number.",
+    "Blind intersection = no clear view for the last 100 feet and no signs or signals controlling it."
+   ],
+   "tags": [
+    "speed",
+    "speed limits"
+   ],
+   "sources": [
+    "California Driver Handbook, Section 7: Laws and Rules of the Road – Speed Limits",
+    "California Driver Handbook, Section 8: Safe Driving – Speed",
+    "CVC §22349, §22350, §22352, §22356, §22406"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "ca_rr_01_q01",
+   "lesson_id": "ca_rr_01",
+   "category": "Road Rules",
+   "text": "You and another car reach an uncontrolled intersection at the same moment; the other car is on your right. Who should go first?",
+   "options": [
+    "The car on your right",
+    "You, because you are on the left",
+    "Whichever car is going faster"
+   ],
+   "correct_index": 0,
+   "explanation": "When arrival is simultaneous, the driver on the left yields to the driver on the right.",
+   "rule": "At an intersection without signs or signals, the first vehicle to arrive goes first; on a tie, yield to the vehicle on your right.",
+   "option_notes": [
+    "Correct: on a tie, the vehicle on the right has the right-of-way.",
+    "Wrong: being on the left is exactly the position that must yield.",
+    "Wrong: speed never gives right-of-way and only increases the danger."
+   ],
+   "tip": "Tie at an uncontrolled corner? The car on your RIGHT goes first.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Right-of-Way Rules; CVC §21800",
+   "difficulty": "easy",
+   "tags": [
+    "right-of-way",
+    "intersections"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_01_q02",
+   "lesson_id": "ca_rr_01",
+   "category": "Road Rules",
+   "text": "At a four-way stop, three cars stopped before you did. When may you go?",
+   "options": [
+    "Immediately, if you are going straight and they are turning",
+    "When the car on your left waves you on",
+    "After the cars that stopped before you have gone"
+   ],
+   "correct_index": 2,
+   "explanation": "All-way stops follow arrival order once every vehicle has made a complete stop.",
+   "rule": "At an all-way stop, stop first, then proceed in the order vehicles arrived, yielding to the right on ties.",
+   "option_notes": [
+    "Wrong: going straight gives no priority over vehicles that arrived earlier.",
+    "Wrong: waves are not legal signals and can lead you into a crash.",
+    "Correct: vehicles proceed in the order they stopped."
+   ],
+   "tip": "Four-way stop = take turns in the order you arrived.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Right-of-Way Rules; CVC §21800",
+   "difficulty": "easy",
+   "tags": [
+    "right-of-way",
+    "intersections"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_01_q03",
+   "lesson_id": "ca_rr_01",
+   "category": "Road Rules",
+   "text": "You are on a road that ends at a T-intersection with no signs. A car is approaching on the through road. What must you do?",
+   "options": [
+    "Yield to the vehicle on the through road",
+    "Go first, since you arrived at the corner first",
+    "Go first if the other car is on your left"
+   ],
+   "correct_index": 0,
+   "explanation": "At an uncontrolled T-intersection, traffic on the continuing road has priority.",
+   "rule": "At a T-intersection without STOP or YIELD signs, vehicles on the through road have the right-of-way.",
+   "option_notes": [
+    "Correct: the terminating road yields to the through road.",
+    "Wrong: arrival order does not override the T-intersection rule.",
+    "Wrong: the yield-to-the-right tie rule does not apply to a T-intersection."
+   ],
+   "tip": "At a T, the road that ends yields to the road that continues.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Right-of-Way Rules; CVC §21800",
+   "difficulty": "medium",
+   "tags": [
+    "right-of-way",
+    "intersections"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_01_q04",
+   "lesson_id": "ca_rr_01",
+   "category": "Road Rules",
+   "text": "You are waiting to turn left at a green light. An oncoming car is close and going straight. What should you do?",
+   "options": [
+    "Wait until it passes and the turn is safe",
+    "Turn quickly before it reaches the intersection",
+    "Turn, because a green light protects your turn"
+   ],
+   "correct_index": 0,
+   "explanation": "A driver turning left must yield to oncoming vehicles close enough to be a hazard.",
+   "rule": "Left-turning drivers yield to pedestrians and to approaching vehicles that are close enough to be dangerous.",
+   "option_notes": [
+    "Correct: you yield until the oncoming vehicle has passed.",
+    "Wrong: rushing a left turn in front of close traffic is a classic crash cause.",
+    "Wrong: a solid green ball is not a protected turn; only a green arrow is."
+   ],
+   "tip": "Solid green ≠ green arrow. On a solid green, left-turners yield.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Right-of-Way Rules; CVC §21801",
+   "difficulty": "easy",
+   "tags": [
+    "right-of-way",
+    "intersections"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_01_q05",
+   "lesson_id": "ca_rr_01",
+   "category": "Road Rules",
+   "text": "You are leaving a shopping-center driveway to enter the street. Who has the right-of-way?",
+   "options": [
+    "You do, if you signal first",
+    "Whoever is in the larger vehicle",
+    "Traffic already on the street"
+   ],
+   "correct_index": 2,
+   "explanation": "Drivers entering a road from a driveway, alley or parking lot must yield to vehicles already on it.",
+   "rule": "When entering traffic, yield to vehicles and pedestrians already in the lanes.",
+   "option_notes": [
+    "Wrong: a turn signal shows intent but never creates right-of-way.",
+    "Wrong: vehicle size has nothing to do with right-of-way.",
+    "Correct: vehicles already on the street have priority."
+   ],
+   "tip": "Coming out of a driveway? Everyone already on the road goes first.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Right-of-Way Rules; CVC §21804",
+   "difficulty": "medium",
+   "tags": [
+    "right-of-way",
+    "intersections"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_01_q06",
+   "lesson_id": "ca_rr_01",
+   "category": "Road Rules",
+   "text": "Your light turns green, but traffic ahead is backed up and you could not clear the intersection before the light changes. What should you do?",
+   "options": [
+    "Enter, because the light is green",
+    "Enter slowly and stop in the crosswalk",
+    "Wait until there is room to clear it"
+   ],
+   "correct_index": 2,
+   "explanation": "Entering an intersection you cannot clear before the light turns red is illegal and blocks cross traffic.",
+   "rule": "Do not enter an intersection, even on green, unless you can get completely across before the light turns red.",
+   "option_notes": [
+    "Wrong: a green light does not allow you to block the intersection.",
+    "Wrong: stopping in the crosswalk blocks pedestrians and is also illegal.",
+    "Correct: wait at the limit line until there is space on the other side."
+   ],
+   "tip": "Green means go only if you can get all the way through.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Right-of-Way Rules; CVC §22526",
+   "difficulty": "medium",
+   "tags": [
+    "right-of-way",
+    "intersections"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_01_q07",
+   "lesson_id": "ca_rr_01",
+   "category": "Road Rules",
+   "text": "On a steep, narrow mountain road, you are driving downhill and meet a vehicle coming up. Neither can pass. What should happen?",
+   "options": [
+    "You back up until the uphill vehicle can pass",
+    "The uphill driver backs up to a wider spot",
+    "The vehicle that arrived first goes first"
+   ],
+   "correct_index": 0,
+   "explanation": "On a narrow grade, the vehicle facing uphill has the right-of-way.",
+   "rule": "Where two vehicles cannot pass on a steep road, the downhill vehicle yields by backing up until the uphill vehicle can get by.",
+   "option_notes": [
+    "Correct: the downhill driver yields and backs up.",
+    "Wrong: backing uphill is harder to control, so the law gives the uphill car priority.",
+    "Wrong: arrival order is an intersection rule, not a mountain-road rule."
+   ],
+   "tip": "Mountain roads: UP has the right-of-way; DOWN backs up.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Right-of-Way Rules, Mountain Roads; CVC §21661",
+   "difficulty": "hard",
+   "tags": [
+    "right-of-way",
+    "intersections"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_01_q08",
+   "lesson_id": "ca_rr_01",
+   "category": "Road Rules",
+   "text": "You are approaching a single-lane roundabout. A car is already circulating to your left. What should you do?",
+   "options": [
+    "Enter first, because you are on its right",
+    "Yield to it and enter when there is a safe gap",
+    "Stop inside the circle to let it pass"
+   ],
+   "correct_index": 1,
+   "explanation": "Traffic already in a roundabout has the right-of-way over entering traffic.",
+   "rule": "Slow down at a roundabout, yield to vehicles already circulating, and enter to the right when there is a safe gap.",
+   "option_notes": [
+    "Wrong: the yield-to-the-right tie rule does not apply to roundabout entry.",
+    "Correct: entering traffic yields to circulating traffic.",
+    "Wrong: you must not stop inside a roundabout except to avoid a collision."
+   ],
+   "tip": "Roundabout: those inside the circle go first.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Roundabouts",
+   "difficulty": "medium",
+   "tags": [
+    "right-of-way",
+    "intersections"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_01_q09",
+   "lesson_id": "ca_rr_01",
+   "category": "Road Rules",
+   "text": "You missed your exit while driving in a roundabout. What is the correct action?",
+   "options": [
+    "Stop and back up to the exit",
+    "Cut across the inner lane to reach the exit",
+    "Keep going around the circle to the exit"
+   ],
+   "correct_index": 2,
+   "explanation": "If you miss your exit in a roundabout, continue around until you reach it again.",
+   "rule": "In a roundabout, drive counter-clockwise, do not stop or back up, and go around again if you miss your exit.",
+   "option_notes": [
+    "Wrong: backing up in a roundabout is dangerous and not permitted.",
+    "Wrong: cutting across lanes creates side-impact conflicts with circulating traffic.",
+    "Correct: keep moving and circle around again instead of making a sudden maneuver."
+   ],
+   "tip": "Missed it? Go around again – never stop or reverse.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Roundabouts",
+   "difficulty": "hard",
+   "tags": [
+    "right-of-way",
+    "intersections"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_02_q01",
+   "lesson_id": "ca_rr_02",
+   "category": "Road Rules",
+   "text": "How far before a turn should you begin signaling?",
+   "options": [
+    "About 100 feet",
+    "About 50 feet",
+    "About 200 feet"
+   ],
+   "correct_index": 0,
+   "explanation": "California requires a turn signal during the last 100 feet before turning.",
+   "rule": "Signal at least 100 feet before you turn.",
+   "option_notes": [
+    "Correct: the law calls for a signal during the last 100 feet.",
+    "Wrong: 50 feet is too late to warn drivers behind you.",
+    "Wrong: 200 feet is the bike-lane entry distance, not the signal rule."
+   ],
+   "tip": "100 feet to signal; 200 feet for entering a bike lane.",
+   "source": "California Driver Handbook, Section 5: An Introduction to Driving – Signaling; CVC §22108",
+   "difficulty": "easy",
+   "tags": [
+    "turns",
+    "signals"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_02_q02",
+   "lesson_id": "ca_rr_02",
+   "category": "Road Rules",
+   "text": "The signal shows a solid red light and no sign prohibits turning. May you turn right?",
+   "options": [
+    "Yes, without a full stop, as long as no pedestrians or cross traffic are near",
+    "Yes, after a complete stop and yielding to pedestrians and traffic",
+    "No, right turns on red are never allowed"
+   ],
+   "correct_index": 1,
+   "explanation": "Right on red is legal after stopping fully, unless a sign forbids it.",
+   "rule": "On a solid red light you may turn right after a complete stop at the limit line, yielding to pedestrians and traffic, unless NO TURN ON RED is posted.",
+   "option_notes": [
+    "Wrong: a rolling right turn on red is a violation; a full stop is required.",
+    "Correct: stop, yield, then turn when safe.",
+    "Wrong: California allows right on red unless a sign prohibits it."
+   ],
+   "tip": "Red ball: stop completely, then right turn is allowed if unsigned.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signals; CVC §21453",
+   "difficulty": "easy",
+   "tags": [
+    "turns",
+    "signals"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_02_q03",
+   "lesson_id": "ca_rr_02",
+   "category": "Road Rules",
+   "text": "You are stopped at a red arrow pointing right. Traffic is clear. May you turn right?",
+   "options": [
+    "Yes, after a full stop at the limit line",
+    "Yes, if no pedestrians or bicyclists are waiting to cross",
+    "No, wait for a green light or green arrow"
+   ],
+   "correct_index": 2,
+   "explanation": "A red arrow prohibits turning in the arrow's direction.",
+   "rule": "You may not turn against a red arrow; wait until a green light or green arrow appears.",
+   "option_notes": [
+    "Wrong: the stop-then-turn rule applies to a red ball, not a red arrow.",
+    "Wrong: an empty crosswalk does not override a red arrow.",
+    "Correct: a red arrow means no turn until it changes."
+   ],
+   "tip": "Red ARROW = no turn at all.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Traffic Signals; CVC §21453",
+   "difficulty": "medium",
+   "tags": [
+    "turns",
+    "signals"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_02_q04",
+   "lesson_id": "ca_rr_02",
+   "category": "Road Rules",
+   "text": "When may you legally turn left on a solid red light in California?",
+   "options": [
+    "From a one-way street onto a one-way street, after stopping",
+    "From a two-way street onto a one-way street",
+    "Never; left turns on red are illegal"
+   ],
+   "correct_index": 0,
+   "explanation": "Left on red is permitted only from one one-way street onto another, unless a sign prohibits it.",
+   "rule": "After a complete stop you may turn left on red from a one-way street onto a one-way street, yielding to traffic and pedestrians.",
+   "option_notes": [
+    "Correct: one-way onto one-way, after a full stop, when no sign forbids it.",
+    "Wrong: turning left from a two-way street on red is not allowed.",
+    "Wrong: California does allow one specific left turn on red."
+   ],
+   "tip": "Left on red = one-way to one-way only.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Left Turns; CVC §21453",
+   "difficulty": "hard",
+   "tags": [
+    "turns",
+    "signals"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_02_q05",
+   "lesson_id": "ca_rr_02",
+   "category": "Road Rules",
+   "text": "While waiting in the intersection to turn left, how should your front wheels be pointed?",
+   "options": [
+    "Turned left, ready to go",
+    "Straight ahead",
+    "Turned slightly right"
+   ],
+   "correct_index": 1,
+   "explanation": "Straight wheels keep you from being pushed into oncoming traffic if you are hit from behind.",
+   "rule": "Keep your wheels straight until it is safe to begin the left turn.",
+   "option_notes": [
+    "Wrong: wheels turned left would push you into oncoming traffic in a rear-end crash.",
+    "Correct: straight wheels protect you from being shoved into oncoming lanes.",
+    "Wrong: turned right is not a recommended waiting position and gives no benefit."
+   ],
+   "tip": "Waiting to turn left? Wheels straight until you go.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Left Turns",
+   "difficulty": "medium",
+   "tags": [
+    "turns",
+    "signals"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_02_q06",
+   "lesson_id": "ca_rr_02",
+   "category": "Road Rules",
+   "text": "You plan to turn right and there is a bike lane next to the curb. When may you merge into the bike lane?",
+   "options": [
+    "Not at all; turn from your traffic lane",
+    "Anywhere on the block once you signal",
+    "Within 200 feet of the turn, after checking for bicyclists"
+   ],
+   "correct_index": 2,
+   "explanation": "Drivers may enter a bike lane to turn right when they are within 200 feet of the turn.",
+   "rule": "Before a right turn you may drive in the bike lane no more than 200 feet before the turn, after checking for bicyclists.",
+   "option_notes": [
+    "Wrong: the law expects you to move right, into the bike lane, near the turn.",
+    "Wrong: entering too early means illegally driving in the bike lane.",
+    "Correct: enter it within 200 feet of the turn and yield to cyclists."
+   ],
+   "tip": "Bike lane before a right turn: only in the last 200 feet.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Right Turns; CVC §21209",
+   "difficulty": "medium",
+   "tags": [
+    "turns",
+    "signals"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_02_q07",
+   "lesson_id": "ca_rr_02",
+   "category": "Road Rules",
+   "text": "You turn left from a two-way street onto another two-way street. In which lane should you finish the turn?",
+   "options": [
+    "The left lane closest to the center line",
+    "The right lane, next to the curb, to give oncoming cars room",
+    "Any lane that is open"
+   ],
+   "correct_index": 0,
+   "explanation": "Turns between two-way streets start and finish in the lane nearest the center.",
+   "rule": "From a two-way street to a two-way street, begin in the left lane nearest the middle and end in the left lane nearest the middle for your direction.",
+   "option_notes": [
+    "Correct: finish in the lane nearest the center.",
+    "Wrong: swinging wide to the curb lane cuts across other traffic.",
+    "Wrong: 'any open lane' applies only when turning into a one-way street with several lanes."
+   ],
+   "tip": "Two-way to two-way: inside lane to inside lane.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Examples of Turns",
+   "difficulty": "hard",
+   "tags": [
+    "turns",
+    "signals"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_02_q08",
+   "lesson_id": "ca_rr_02",
+   "category": "Road Rules",
+   "text": "An oncoming car has its right turn signal on as you wait to turn left. What should you do?",
+   "options": [
+    "Turn now, since it is turning right",
+    "Wait until it actually starts its turn",
+    "Flash your lights so it stops"
+   ],
+   "correct_index": 1,
+   "explanation": "A signal shows intent only; the driver may change plans or have forgotten to cancel it.",
+   "rule": "When turning left, do not assume an oncoming vehicle with a right signal is turning; wait until it begins to turn.",
+   "option_notes": [
+    "Wrong: the signal could be left on by mistake.",
+    "Correct: wait for the turn to actually begin.",
+    "Wrong: flashing lights is not a legal right-of-way signal."
+   ],
+   "tip": "Trust actions, not blinkers.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Merging In and Out of Traffic",
+   "difficulty": "easy",
+   "tags": [
+    "turns",
+    "signals"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_02_q09",
+   "lesson_id": "ca_rr_02",
+   "category": "Road Rules",
+   "text": "A dedicated right-turn lane is separated from the main lanes, and the through traffic has a red light. What applies?",
+   "options": [
+    "You must stop and wait for the through traffic's green light",
+    "You may turn without yielding because the lane is separate",
+    "You may turn, following any signal or sign for that lane and yielding to pedestrians"
+   ],
+   "correct_index": 2,
+   "explanation": "A dedicated right-turn lane can flow on red for through traffic, but its own controls and pedestrians must be respected.",
+   "rule": "At a dedicated right-turn lane you may turn even when through traffic has a red light; obey any signal or sign for that lane and yield to pedestrians.",
+   "option_notes": [
+    "Wrong: the through-traffic signal does not control a separate turn lane.",
+    "Wrong: you must always yield to pedestrians in the crosswalk.",
+    "Correct: follow the lane's own controls and yield to people in the crosswalk."
+   ],
+   "tip": "Separate right-turn lane: obey its own sign or light, always yield to walkers.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Right Turns",
+   "difficulty": "medium",
+   "tags": [
+    "turns",
+    "signals"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_03_q01",
+   "lesson_id": "ca_rr_03",
+   "category": "Road Rules",
+   "text": "Where is a U-turn always illegal?",
+   "options": [
+    "On a one-way street",
+    "Across a double yellow line",
+    "At an intersection on a green light"
+   ],
+   "correct_index": 0,
+   "explanation": "U-turns on one-way streets are prohibited.",
+   "rule": "Never make a U-turn on a one-way street, at a railroad crossing or where a NO U-TURN sign is posted.",
+   "option_notes": [
+    "Correct: a U-turn would put you against traffic on a one-way street.",
+    "Wrong: crossing one set of double yellow lines for a U-turn is allowed.",
+    "Wrong: a U-turn on green at an intersection is legal unless a sign prohibits it."
+   ],
+   "tip": "One-way street + U-turn = wrong-way driver.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – U-Turns; CVC §22100.5",
+   "difficulty": "easy",
+   "tags": [
+    "u-turns",
+    "turns"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_03_q02",
+   "lesson_id": "ca_rr_03",
+   "category": "Road Rules",
+   "text": "In a residence district, when may you make a U-turn?",
+   "options": [
+    "Only at an intersection controlled by a signal",
+    "When no vehicle is approaching within 200 feet",
+    "When no vehicle is approaching within 100 feet"
+   ],
+   "correct_index": 1,
+   "explanation": "Residential U-turns are allowed if no vehicle is approaching within 200 feet.",
+   "rule": "In a residence district, a U-turn is legal when no vehicles are approaching within 200 feet, or at an intersection with a signal or sign protecting you.",
+   "option_notes": [
+    "Wrong: a signal is one option, but not the only legal situation.",
+    "Correct: the 200-foot rule applies in residence districts.",
+    "Wrong: 100 feet is too short; the law uses 200 feet."
+   ],
+   "tip": "Residential U-turn: nobody coming within 200 feet.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – U-Turns; CVC §22103",
+   "difficulty": "medium",
+   "tags": [
+    "u-turns",
+    "turns"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_03_q03",
+   "lesson_id": "ca_rr_03",
+   "category": "Road Rules",
+   "text": "How far must you be able to see clearly in each direction to make a U-turn?",
+   "options": [
+    "100 feet",
+    "500 feet",
+    "200 feet"
+   ],
+   "correct_index": 2,
+   "explanation": "U-turns are illegal unless you can see clearly 200 feet in each direction.",
+   "rule": "Do not make a U-turn when you cannot see clearly for 200 feet in each direction, such as near a hill or curve.",
+   "option_notes": [
+    "Wrong: 100 feet is the distance for signaling, not U-turn visibility.",
+    "Wrong: 500 feet is the high-beam dimming distance, not the U-turn rule.",
+    "Correct: 200 feet of clear view each way."
+   ],
+   "tip": "Hill or curve ahead? If you can't see 200 feet, no U-turn.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – U-Turns; CVC §22105",
+   "difficulty": "medium",
+   "tags": [
+    "u-turns",
+    "turns"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_03_q04",
+   "lesson_id": "ca_rr_03",
+   "category": "Road Rules",
+   "text": "Is a U-turn allowed in front of a fire station?",
+   "options": [
+    "No, never",
+    "Yes, if the station doors are closed",
+    "Yes, if you use the station's driveway"
+   ],
+   "correct_index": 0,
+   "explanation": "U-turns in front of a fire station are always prohibited.",
+   "rule": "Never make a U-turn in front of a fire station and never use a fire station driveway to turn around.",
+   "option_notes": [
+    "Correct: the prohibition has no exceptions.",
+    "Wrong: fire engines can exit at any moment, doors closed or not.",
+    "Wrong: using a fire station driveway to turn around is specifically forbidden."
+   ],
+   "tip": "Fire station = no U-turn, no driveway turnaround.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – U-Turns; CVC §22104",
+   "difficulty": "easy",
+   "tags": [
+    "u-turns",
+    "turns"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_03_q05",
+   "lesson_id": "ca_rr_03",
+   "category": "Road Rules",
+   "text": "You are in a business district and want to turn around. Where may you make a U-turn?",
+   "options": [
+    "Mid-block, if traffic is light",
+    "Only at an intersection or through an opening in a divided highway",
+    "Anywhere you can see 200 feet each way"
+   ],
+   "correct_index": 1,
+   "explanation": "In business districts, U-turns are limited to intersections and designated divider openings.",
+   "rule": "In a business district a U-turn may be made only at an intersection, or where a divided highway has an opening for turning, unless signs prohibit it.",
+   "option_notes": [
+    "Wrong: mid-block U-turns are not allowed in business districts.",
+    "Correct: intersections or divider openings only.",
+    "Wrong: the 200-foot view is required, but in a business district location also matters."
+   ],
+   "tip": "Business district: U-turn at the corner, not mid-block.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – U-Turns; CVC §22102",
+   "difficulty": "hard",
+   "tags": [
+    "u-turns",
+    "turns"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_03_q06",
+   "lesson_id": "ca_rr_03",
+   "category": "Road Rules",
+   "text": "On a divided highway, how may you legally make a U-turn?",
+   "options": [
+    "By crossing two sets of double yellow lines when traffic is clear",
+    "By driving over the center curb if it is low",
+    "Through an opening provided in the center divider"
+   ],
+   "correct_index": 2,
+   "explanation": "Divided highways allow U-turns only at designated openings.",
+   "rule": "Do not cross a dividing section, curb, strip of land or two sets of double yellow lines; use an opening in the divider.",
+   "option_notes": [
+    "Wrong: two sets of double yellow lines act as a barrier.",
+    "Wrong: crossing any curb or divider is illegal.",
+    "Correct: use a designated divider opening."
+   ],
+   "tip": "Divided highway: only through the gap.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – U-Turns; CVC §21651",
+   "difficulty": "medium",
+   "tags": [
+    "u-turns",
+    "turns"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_03_q07",
+   "lesson_id": "ca_rr_03",
+   "category": "Road Rules",
+   "text": "May you make a U-turn at a railroad crossing?",
+   "options": [
+    "No, never at or on a railroad crossing",
+    "Yes, if the gates are up",
+    "Yes, if you can see 400 feet down the tracks"
+   ],
+   "correct_index": 0,
+   "explanation": "U-turns at or on railroad crossings are prohibited.",
+   "rule": "Never make a U-turn at or on a railroad crossing.",
+   "option_notes": [
+    "Correct: there is no exception for railroad crossings.",
+    "Wrong: open gates do not make a U-turn there legal.",
+    "Wrong: 400 feet of track view relates to the 15 mph rule, not U-turns."
+   ],
+   "tip": "Tracks are never a turnaround spot.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – U-Turns",
+   "difficulty": "easy",
+   "tags": [
+    "u-turns",
+    "turns"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_03_q08",
+   "lesson_id": "ca_rr_03",
+   "category": "Road Rules",
+   "text": "Before making a U-turn, which lane should you be in?",
+   "options": [
+    "The right lane, so you have more room",
+    "The left-turn lane or far-left lane",
+    "The center lane of three"
+   ],
+   "correct_index": 1,
+   "explanation": "U-turns start from the left-turn lane or the far-left lane after signaling.",
+   "rule": "To make a U-turn, signal and use the left-turn lane or the far-left lane.",
+   "option_notes": [
+    "Wrong: starting from the right lane forces you across all lanes of traffic.",
+    "Correct: start from the left-most position.",
+    "Wrong: the center lane is not the starting lane for a U-turn."
+   ],
+   "tip": "U-turn = a very sharp left turn, so start from the left.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – U-Turns",
+   "difficulty": "medium",
+   "tags": [
+    "u-turns",
+    "turns"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_04_q01",
+   "lesson_id": "ca_rr_04",
+   "category": "Road Rules",
+   "text": "On a freeway with four lanes in your direction, which one is the Number 1 lane?",
+   "options": [
+    "The far-right lane",
+    "The second lane from the right",
+    "The far-left lane"
+   ],
+   "correct_index": 2,
+   "explanation": "Lanes are numbered from the left, so the leftmost (fast) lane is Number 1.",
+   "rule": "The left lane is the Number 1 lane; the lane to its right is Number 2, and so on.",
+   "option_notes": [
+    "Wrong: the right lane has the highest number.",
+    "Wrong: that would be Number 3 on a four-lane roadway.",
+    "Correct: numbering starts at the left."
+   ],
+   "tip": "Number 1 = next to the center divider.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Choosing a Lane",
+   "difficulty": "easy",
+   "tags": [
+    "lanes",
+    "hov"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_04_q02",
+   "lesson_id": "ca_rr_04",
+   "category": "Road Rules",
+   "text": "What is a two-way center left-turn lane used for?",
+   "options": [
+    "Starting or finishing left turns and allowed U-turns",
+    "Passing slow-moving vehicles when the oncoming lane is busy",
+    "Waiting for a parking space"
+   ],
+   "correct_index": 0,
+   "explanation": "The center left-turn lane is reserved for left turns and permitted U-turns.",
+   "rule": "A center left-turn lane may only be used to begin or complete left turns or U-turns; it is not a passing or travel lane.",
+   "option_notes": [
+    "Correct: it is a turning lane only.",
+    "Wrong: using it to pass is illegal and very dangerous.",
+    "Wrong: stopping or waiting there for other reasons is not allowed."
+   ],
+   "tip": "Center lane = turning lane, never a passing lane.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Center Left Turn Lanes; CVC §21460.5",
+   "difficulty": "easy",
+   "tags": [
+    "lanes",
+    "hov"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_04_q03",
+   "lesson_id": "ca_rr_04",
+   "category": "Road Rules",
+   "text": "What is the most you may travel in a center left-turn lane?",
+   "options": [
+    "100 feet",
+    "200 feet",
+    "300 feet"
+   ],
+   "correct_index": 1,
+   "explanation": "Driving in the center left-turn lane is limited to 200 feet.",
+   "rule": "You may not drive more than 200 feet in a two-way center left-turn lane.",
+   "option_notes": [
+    "Wrong: 100 feet is the turn-signal distance.",
+    "Correct: 200 feet is the limit.",
+    "Wrong: 300 feet is the following limit behind emergency vehicles."
+   ],
+   "tip": "Center turn lane: 200 feet max.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Center Left Turn Lanes; CVC §21460.5",
+   "difficulty": "medium",
+   "tags": [
+    "lanes",
+    "hov"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_04_q04",
+   "lesson_id": "ca_rr_04",
+   "category": "Road Rules",
+   "text": "How is a carpool (HOV) lane marked on the pavement?",
+   "options": [
+    "With a large white X",
+    "With a bicycle symbol",
+    "With a diamond symbol"
+   ],
+   "correct_index": 2,
+   "explanation": "HOV lanes use a diamond symbol along with signs and the words Carpool Lane.",
+   "rule": "HOV lanes are marked with a diamond symbol and signs stating the minimum occupancy and the hours of operation.",
+   "option_notes": [
+    "Wrong: an X-shaped marking is associated with railroad crossings.",
+    "Wrong: a bicycle symbol marks bike lanes or shared lanes.",
+    "Correct: the diamond identifies HOV lanes."
+   ],
+   "tip": "Diamond = carpool.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – High-Occupancy Vehicle (HOV) Lanes",
+   "difficulty": "medium",
+   "tags": [
+    "lanes",
+    "hov"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_04_q05",
+   "lesson_id": "ca_rr_04",
+   "category": "Road Rules",
+   "text": "An HOV lane is separated from the other lanes by double solid white lines. How may you enter it?",
+   "options": [
+    "Only at a designated entrance where the line is broken",
+    "Cross the lines when the lane is empty",
+    "Cross the lines if you signal for five seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "Double solid white lines must never be crossed; use marked openings.",
+   "rule": "Do not cross double solid lines to enter or exit an HOV lane; use the designated entrances and exits.",
+   "option_notes": [
+    "Correct: wait for the designated opening.",
+    "Wrong: an empty lane does not make crossing a double solid line legal.",
+    "Wrong: signaling does not permit crossing double solid lines."
+   ],
+   "tip": "Double solid white = wall. Wait for the dashed opening.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Lane Markings, HOV Lanes; CVC §21655.8",
+   "difficulty": "hard",
+   "tags": [
+    "lanes",
+    "hov"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_04_q06",
+   "lesson_id": "ca_rr_04",
+   "category": "Road Rules",
+   "text": "You are driving slowly on a two-lane road where passing is unsafe. When must you use a turnout to let traffic pass?",
+   "options": [
+    "When three or more vehicles are behind you",
+    "When five or more vehicles are behind you",
+    "Only when a driver honks"
+   ],
+   "correct_index": 1,
+   "explanation": "Slow drivers must pull into a turnout when five or more vehicles are lined up behind them.",
+   "rule": "On a two-lane road where passing is unsafe, a slow driver with five or more vehicles following must turn off at a turnout or other safe area.",
+   "option_notes": [
+    "Wrong: three vehicles does not yet trigger the legal duty.",
+    "Correct: five or more following vehicles require you to use a turnout.",
+    "Wrong: the duty depends on the line of traffic, not on horns."
+   ],
+   "tip": "Five behind you? Pull into a turnout.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Turnouts; CVC §21656",
+   "difficulty": "easy",
+   "tags": [
+    "lanes",
+    "hov"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_04_q07",
+   "lesson_id": "ca_rr_04",
+   "category": "Road Rules",
+   "text": "You are towing a trailer on a freeway with marked lanes. Which lane should you use?",
+   "options": [
+    "The Number 1 lane, to stay out of merging traffic",
+    "Any lane, as long as you do not exceed 65 mph",
+    "The far-right lane or a lane marked for slower vehicles"
+   ],
+   "correct_index": 2,
+   "explanation": "Vehicles towing trailers must keep to the right lane or a lane designated for slower vehicles.",
+   "rule": "When towing, drive in the far-right lane or a lane marked for slower vehicles.",
+   "option_notes": [
+    "Wrong: the left lane is for passing and faster traffic.",
+    "Wrong: towing vehicles are limited to 55 mph and to specific lanes.",
+    "Correct: towing vehicles use the right or slow-vehicle lane."
+   ],
+   "tip": "Towing = right lane and 55 mph.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Speed Limits, Towing Vehicles; CVC §21655",
+   "difficulty": "medium",
+   "tags": [
+    "lanes",
+    "hov"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_04_q08",
+   "lesson_id": "ca_rr_04",
+   "category": "Road Rules",
+   "text": "When may a driver legally enter a two-way center left-turn lane?",
+   "options": [
+    "Within 200 feet of where the turn will be made",
+    "Up to 500 feet before the turn",
+    "Only after the vehicle has fully stopped"
+   ],
+   "correct_index": 0,
+   "explanation": "Entering the center turn lane is allowed within 200 feet of the turn.",
+   "rule": "Enter a center left-turn lane within 200 feet of your turn, respecting vehicles already in it and yielding to pedestrians.",
+   "option_notes": [
+    "Correct: 200 feet is the permitted range.",
+    "Wrong: entering 500 feet early means driving in it beyond the legal limit.",
+    "Wrong: you slow and enter it while moving, then stop if needed."
+   ],
+   "tip": "Same 200 feet: entering and driving in the center lane.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Left Turns; CVC §21460.5",
+   "difficulty": "hard",
+   "tags": [
+    "lanes",
+    "hov"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_04_q09",
+   "lesson_id": "ca_rr_04",
+   "category": "Road Rules",
+   "text": "Which lane should you normally use to enter or exit traffic from a curb or shoulder?",
+   "options": [
+    "The left lane",
+    "The right lane",
+    "The center lane"
+   ],
+   "correct_index": 1,
+   "explanation": "The right lane is used for entering or exiting traffic and for pulling away from the curb.",
+   "rule": "Use the right lane to enter or exit traffic or when entering the road from a curb or shoulder.",
+   "option_notes": [
+    "Wrong: the left lane is for passing and left turns.",
+    "Correct: the right lane is the entering/exiting lane.",
+    "Wrong: the center lane is for through traffic."
+   ],
+   "tip": "Curb ↔ right lane.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Choosing a Lane",
+   "difficulty": "medium",
+   "tags": [
+    "lanes",
+    "hov"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_05_q01",
+   "lesson_id": "ca_rr_05",
+   "category": "Road Rules",
+   "text": "You want to pass on a two-lane road near a hill. How far ahead should the hill or curve be before you start to pass?",
+   "options": [
+    "At least 200 feet",
+    "At least one-tenth of a mile",
+    "At least one-third of a mile"
+   ],
+   "correct_index": 2,
+   "explanation": "You need enough space to pass and return; the hill or curve should be at least one-third of a mile ahead.",
+   "rule": "Before passing, make sure any hill or curve is at least one-third of a mile away so you can return to your lane safely.",
+   "option_notes": [
+    "Wrong: 200 feet is far too short at highway speed.",
+    "Wrong: one-tenth of a mile does not give enough room to complete a pass.",
+    "Correct: one-third of a mile is the handbook guideline."
+   ],
+   "tip": "Passing near a hill: 1/3 mile clear or don't go.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Passing",
+   "difficulty": "medium",
+   "tags": [
+    "passing",
+    "freeways",
+    "merging"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_05_q02",
+   "lesson_id": "ca_rr_05",
+   "category": "Road Rules",
+   "text": "Within what distance of an intersection, bridge, tunnel or railroad crossing should you not pass?",
+   "options": [
+    "50 feet",
+    "100 feet",
+    "500 feet"
+   ],
+   "correct_index": 1,
+   "explanation": "Passing within 100 feet of these locations is unsafe and prohibited.",
+   "rule": "Do not pass within 100 feet of an intersection, bridge, tunnel, railroad crossing or other hazard.",
+   "option_notes": [
+    "Wrong: 50 feet is too close and not the stated rule.",
+    "Correct: 100 feet is the rule.",
+    "Wrong: 500 feet is the headlight-dimming distance."
+   ],
+   "tip": "Passing hazard zone: 100 feet.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Passing; CVC §21752",
+   "difficulty": "easy",
+   "tags": [
+    "passing",
+    "freeways",
+    "merging"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_05_q03",
+   "lesson_id": "ca_rr_05",
+   "category": "Road Rules",
+   "text": "When is it legal to pass another vehicle on the right?",
+   "options": [
+    "When the vehicle ahead is turning left and you can pass safely on the pavement",
+    "Whenever the right shoulder is wide and paved",
+    "When the driver ahead is going under the speed limit on a two-lane road"
+   ],
+   "correct_index": 0,
+   "explanation": "Passing on the right is allowed when the driver ahead is turning left, on a one-way street, or on a highway with two or more lanes in your direction.",
+   "rule": "You may pass on the right only on a highway with two or more lanes in your direction, on a one-way street, or when the driver ahead is turning left – and never by driving off the pavement.",
+   "option_notes": [
+    "Correct: a left-turning vehicle may be passed on the right if it is safe.",
+    "Wrong: driving on the shoulder to pass is illegal.",
+    "Wrong: a slow driver on a two-lane road does not create a right to pass on the right."
+   ],
+   "tip": "Shoulder ≠ passing lane.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Passing; CVC §21754, §21755",
+   "difficulty": "medium",
+   "tags": [
+    "passing",
+    "freeways",
+    "merging"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_05_q04",
+   "lesson_id": "ca_rr_05",
+   "category": "Road Rules",
+   "text": "Another car is passing you on a two-lane road. What should you do?",
+   "options": [
+    "Speed up so it cannot cut back in too closely",
+    "Move to the left to block it",
+    "Maintain your lane position and speed"
+   ],
+   "correct_index": 2,
+   "explanation": "Let the passing vehicle get by safely; keep your position and speed.",
+   "rule": "If a vehicle passes you or signals to pass, let it pass and maintain your lane position and speed.",
+   "option_notes": [
+    "Wrong: speeding up traps the passer in the oncoming lane.",
+    "Wrong: blocking a passing vehicle can cause a head-on crash.",
+    "Correct: hold steady and let it complete the pass."
+   ],
+   "tip": "Being passed? Hold steady, let them go.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Being Passed; CVC §21753",
+   "difficulty": "easy",
+   "tags": [
+    "passing",
+    "freeways",
+    "merging"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_05_q05",
+   "lesson_id": "ca_rr_05",
+   "category": "Road Rules",
+   "text": "Who has the right-of-way when you merge onto a freeway from an on-ramp?",
+   "options": [
+    "Traffic already on the freeway",
+    "You, because you are signaling",
+    "The vehicle going faster"
+   ],
+   "correct_index": 0,
+   "explanation": "Freeway traffic has the right-of-way over vehicles merging from a ramp.",
+   "rule": "When entering a highway, merge into a safe gap at or near traffic speed; highway traffic has the right-of-way.",
+   "option_notes": [
+    "Correct: you must find a gap in freeway traffic.",
+    "Wrong: signaling does not give you priority.",
+    "Wrong: speed is not a right-of-way rule."
+   ],
+   "tip": "On-ramp drivers fit in; freeway drivers keep the lane.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Merging In and Out of Traffic",
+   "difficulty": "medium",
+   "tags": [
+    "passing",
+    "freeways",
+    "merging"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_05_q06",
+   "lesson_id": "ca_rr_05",
+   "category": "Road Rules",
+   "text": "How long before a freeway exit should you signal?",
+   "options": [
+    "About 2 seconds (about 150 feet)",
+    "About 5 seconds (about 400 feet)",
+    "About 10 seconds (about 1,000 feet)"
+   ],
+   "correct_index": 1,
+   "explanation": "Signal about five seconds, roughly 400 feet, before you exit.",
+   "rule": "When exiting a highway, signal about five seconds before reaching the exit and slow down on the off-ramp, not on the freeway.",
+   "option_notes": [
+    "Wrong: 2 seconds does not warn following drivers enough.",
+    "Correct: 5 seconds is the handbook guideline.",
+    "Wrong: 10 seconds is longer than needed and is the scanning distance, not the signal rule."
+   ],
+   "tip": "Freeway: 5 seconds of signal before a lane change or exit.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Exiting a Highway",
+   "difficulty": "hard",
+   "tags": [
+    "passing",
+    "freeways",
+    "merging"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_05_q07",
+   "lesson_id": "ca_rr_05",
+   "category": "Road Rules",
+   "text": "When merging onto a highway, how much following space should you leave in front of you?",
+   "options": [
+    "One second",
+    "Six seconds",
+    "Three seconds"
+   ],
+   "correct_index": 2,
+   "explanation": "Merge with about a three-second gap between you and the vehicle ahead.",
+   "rule": "When merging into traffic, leave three seconds of space between you and the vehicle in front.",
+   "option_notes": [
+    "Wrong: one second is tailgating at freeway speed.",
+    "Wrong: six seconds is more than is required in normal conditions.",
+    "Correct: three seconds is the standard gap."
+   ],
+   "tip": "Merge into a 3-second gap.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Merging In and Out of Traffic",
+   "difficulty": "medium",
+   "tags": [
+    "passing",
+    "freeways",
+    "merging"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_05_q08",
+   "lesson_id": "ca_rr_05",
+   "category": "Road Rules",
+   "text": "You need to cross several lanes to reach a freeway exit. What is the right technique?",
+   "options": [
+    "Change lanes one at a time, signaling and checking blind spots each time",
+    "Cross all lanes in one smooth motion",
+    "Cross the lanes at the solid line near the gore point"
+   ],
+   "correct_index": 0,
+   "explanation": "Cross lanes one at a time, checking blind spots for each change.",
+   "rule": "When crossing several lanes, change one lane at a time and check blind spots before each move; never cross solid lines at the exit.",
+   "option_notes": [
+    "Correct: one lane at a time, with a signal and shoulder check each time.",
+    "Wrong: a multi-lane swoop surprises drivers in the middle lanes.",
+    "Wrong: crossing solid lines near an exit is illegal and dangerous."
+   ],
+   "tip": "Missed the exit lane? Take the next exit.",
+   "source": "California Driver Handbook, Section 6: Navigating the Roads – Merging In and Out of Traffic",
+   "difficulty": "hard",
+   "tags": [
+    "passing",
+    "freeways",
+    "merging"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_06_q01",
+   "lesson_id": "ca_rr_06",
+   "category": "Road Rules",
+   "text": "What does California's Basic Speed Law say?",
+   "options": [
+    "You may always drive at the posted limit as long as traffic is moving",
+    "You may never drive faster than is safe for current conditions",
+    "You must always drive at least 10 mph under the limit"
+   ],
+   "correct_index": 1,
+   "explanation": "The Basic Speed Law makes safe speed for conditions the controlling rule.",
+   "rule": "You may never drive faster than is safe for current conditions, regardless of the posted speed limit.",
+   "option_notes": [
+    "Wrong: the posted limit is a maximum, not a guaranteed safe speed.",
+    "Correct: safe speed depends on traffic, weather and road.",
+    "Wrong: there is no fixed 10 mph reduction rule."
+   ],
+   "tip": "Posted limit = maximum, conditions decide.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Speed; CVC §22350",
+   "difficulty": "easy",
+   "tags": [
+    "speed",
+    "speed limits"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_06_q02",
+   "lesson_id": "ca_rr_06",
+   "category": "Road Rules",
+   "text": "Unless otherwise posted, what is the speed limit in a residence district?",
+   "options": [
+    "15 mph",
+    "25 mph",
+    "35 mph"
+   ],
+   "correct_index": 1,
+   "explanation": "Residence and business districts have a 25 mph limit unless signs say otherwise.",
+   "rule": "The speed limit in business or residence districts is 25 mph unless otherwise posted.",
+   "option_notes": [
+    "Wrong: 15 mph is for alleys and blind intersections.",
+    "Correct: 25 mph is the default residential limit.",
+    "Wrong: 35 mph must be posted; it is not the default."
+   ],
+   "tip": "Homes and shops: 25.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Speed Limits; CVC §22352",
+   "difficulty": "easy",
+   "tags": [
+    "speed",
+    "speed limits"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_06_q03",
+   "lesson_id": "ca_rr_06",
+   "category": "Road Rules",
+   "text": "Unless signs say otherwise, what is the maximum speed on a two-lane undivided highway?",
+   "options": [
+    "55 mph",
+    "65 mph",
+    "70 mph"
+   ],
+   "correct_index": 0,
+   "explanation": "Two-lane undivided highways are limited to 55 mph unless a higher speed is posted.",
+   "rule": "Unless posted otherwise, the maximum speed is 55 mph on a two-lane undivided highway and for vehicles towing trailers.",
+   "option_notes": [
+    "Correct: 55 mph applies to two-lane undivided highways.",
+    "Wrong: 65 mph is the default on most other highways.",
+    "Wrong: 70 mph exists only where posted on certain highways."
+   ],
+   "tip": "Two lanes, no divider: 55.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Speed; CVC §22349(b)",
+   "difficulty": "medium",
+   "tags": [
+    "speed",
+    "speed limits"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_06_q04",
+   "lesson_id": "ca_rr_06",
+   "category": "Road Rules",
+   "text": "On which roads may the speed limit be 70 mph?",
+   "options": [
+    "On any freeway at night",
+    "On all divided highways outside of cities",
+    "Only on highways where 70 mph is posted"
+   ],
+   "correct_index": 2,
+   "explanation": "70 mph is allowed only on highways where the state has posted it.",
+   "rule": "The maximum speed on most California highways is 65 mph; it may be 70 mph only where signs post that limit.",
+   "option_notes": [
+    "Wrong: there is no night-time increase.",
+    "Wrong: divided highways default to 65 mph.",
+    "Correct: 70 mph applies only where posted."
+   ],
+   "tip": "70 must be on a sign; otherwise 65.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Speed; CVC §22356",
+   "difficulty": "medium",
+   "tags": [
+    "speed",
+    "speed limits"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_06_q05",
+   "lesson_id": "ca_rr_06",
+   "category": "Road Rules",
+   "text": "What is the speed limit within 500 feet of a school while children are outside or crossing, unless otherwise posted?",
+   "options": [
+    "15 mph",
+    "25 mph",
+    "35 mph"
+   ],
+   "correct_index": 1,
+   "explanation": "School zones are 25 mph when children are present, unless a lower limit is posted.",
+   "rule": "Unless posted otherwise, the limit within 500 feet of a school while children are outside or crossing is 25 mph; some zones are as low as 15 mph.",
+   "option_notes": [
+    "Wrong: 15 mph applies only in school zones posted that low.",
+    "Correct: 25 mph is the standard school-zone limit.",
+    "Wrong: 35 mph is too fast for a school zone with children present."
+   ],
+   "tip": "School + kids outside = 25 (unless signed lower).",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – School Zones; CVC §22352",
+   "difficulty": "easy",
+   "tags": [
+    "speed",
+    "speed limits"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_06_q06",
+   "lesson_id": "ca_rr_06",
+   "category": "Road Rules",
+   "text": "What is the speed limit at a blind intersection where you cannot see 100 feet in either direction during the last 100 feet before crossing?",
+   "options": [
+    "25 mph",
+    "10 mph",
+    "15 mph"
+   ],
+   "correct_index": 2,
+   "explanation": "Blind, uncontrolled intersections have a 15 mph limit.",
+   "rule": "The limit is 15 mph at an intersection without STOP or YIELD signs or signals when your view is blocked for the last 100 feet.",
+   "option_notes": [
+    "Wrong: 25 mph is the residential limit.",
+    "Wrong: 10 mph is the limit for passing a stopped bus at a safety zone.",
+    "Correct: 15 mph is the blind-intersection limit."
+   ],
+   "tip": "Can't see around the corner? 15 mph.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Speed Limits, Blind Intersections; CVC §22352",
+   "difficulty": "medium",
+   "tags": [
+    "speed",
+    "speed limits"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_06_q07",
+   "lesson_id": "ca_rr_06",
+   "category": "Road Rules",
+   "text": "You are within 100 feet of a railroad crossing with no gates, signals or flagger, and you cannot see 400 feet down the tracks in both directions. What is the speed limit?",
+   "options": [
+    "15 mph",
+    "25 mph",
+    "35 mph"
+   ],
+   "correct_index": 0,
+   "explanation": "Blind railroad crossings have a 15 mph limit within 100 feet.",
+   "rule": "The limit is 15 mph within 100 feet of a railroad crossing when you cannot see the tracks for 400 feet in both directions, unless the crossing is controlled by gates, a signal or a flagger.",
+   "option_notes": [
+    "Correct: 15 mph applies at blind crossings.",
+    "Wrong: 25 mph is the residential and school-zone limit.",
+    "Wrong: 35 mph is never a prima facie railroad limit."
+   ],
+   "tip": "Railroad 100/400/15: 100 ft out, 400 ft of track, 15 mph.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Railroad Crossings; CVC §22352",
+   "difficulty": "hard",
+   "tags": [
+    "speed",
+    "speed limits"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_06_q08",
+   "lesson_id": "ca_rr_06",
+   "category": "Road Rules",
+   "text": "What is the speed limit in an alley?",
+   "options": [
+    "10 mph",
+    "15 mph",
+    "25 mph"
+   ],
+   "correct_index": 1,
+   "explanation": "Alleys have a 15 mph limit.",
+   "rule": "The speed limit in any alley is 15 mph.",
+   "option_notes": [
+    "Wrong: 10 mph is not the alley limit.",
+    "Correct: alleys are 15 mph.",
+    "Wrong: 25 mph is the limit for residence districts, not alleys."
+   ],
+   "tip": "Alley = 15.",
+   "source": "California Driver Handbook, Section 7: Laws and Rules of the Road – Alleys; CVC §22352",
+   "difficulty": "medium",
+   "tags": [
+    "speed",
+    "speed limits"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  },
+  {
+   "id": "ca_rr_06_q09",
+   "lesson_id": "ca_rr_06",
+   "category": "Road Rules",
+   "text": "You are driving a pickup towing a trailer on a freeway posted at 65 mph. What is your maximum speed?",
+   "options": [
+    "65 mph",
+    "60 mph",
+    "55 mph"
+   ],
+   "correct_index": 2,
+   "explanation": "Vehicles towing trailers are limited to 55 mph.",
+   "rule": "Any passenger vehicle or truck drawing another vehicle is limited to 55 mph, even where the posted limit is higher.",
+   "option_notes": [
+    "Wrong: the 65 mph sign applies to vehicles not towing.",
+    "Wrong: there is no 60 mph towing rule in California.",
+    "Correct: towing vehicles may not exceed 55 mph."
+   ],
+   "tip": "Trailer behind you? 55 max.",
+   "source": "California Driver Handbook, Section 8: Safe Driving – Speed; CVC §22406",
+   "difficulty": "hard",
+   "tags": [
+    "speed",
+    "speed limits"
+   ],
+   "visual_key": null,
+   "penalty_points": 2
+  }
+ ]
+}
