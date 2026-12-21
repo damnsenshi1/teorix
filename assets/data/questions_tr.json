@@ -10359,5 +10359,724 @@
    "kar zinciri"
   ],
   "visual_key": null
+ },
+ {
+  "id": "tr_ta_deger_01_q01",
+  "lesson_id": "tr_ta_deger_01",
+  "category": "Trafik Adabi",
+  "text": "Önündeki aracın sürücüsünün tereddütlü hareketlerinden acemi olduğunu fark edip ona baskı yapmadan mesafeyi koruyan sürücü hangi değeri göstermektedir?",
+  "options": [
+   "Empati",
+   "Rekabet",
+   "Gösteriş",
+   "Bencillik"
+  ],
+  "correct_index": 0,
+  "explanation": "Empati, diğerinin durumunu anlayıp davranışını buna göre ayarlamaktır.",
+  "rule": "Empati; kendini başka bir yol kullanıcısının yerine koyarak onun durumunu anlamaktır.",
+  "option_notes": [
+   "Doğru. Sürücü kendini acemi sürücünün yerine koymuştur.",
+   "Rekabet duygusu baskı yapmaya yol açar; burada tersi görülür.",
+   "Gösteriş başkalarını etkilemeye yönelik bir davranıştır.",
+   "Bencil sürücü kendi aceleciliğini öne koyardı."
+  ],
+  "tip": "Acemiye sabır = empati.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "easy",
+  "tags": [
+   "empati"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_deger_01_q02",
+  "lesson_id": "tr_ta_deger_01",
+  "category": "Trafik Adabi",
+  "text": "Trafik sıkışıklığında yeşil ışık yanar yanmaz kornaya basan sürücü hangi değeri ihmal etmektedir?",
+  "options": [
+   "Cesaret",
+   "Sabır",
+   "Çalışkanlık",
+   "Tutumluluk"
+  ],
+  "correct_index": 1,
+  "explanation": "Gereksiz korna hem kurala hem adaba aykırıdır.",
+  "rule": "Sabır; sıkışıklık ve beklemelerde öfkelenmeden, başkalarını sıkıştırmadan beklemektir.",
+  "option_notes": [
+   "Durum cesaretle ilgili değildir.",
+   "Doğru. Öndeki araçların harekete geçmesi için birkaç saniye beklemek sabır gerektirir.",
+   "Çalışkanlık bu davranışla ilgili bir değer değildir.",
+   "Tutumluluk ekonomik davranışla ilgilidir."
+  ],
+  "tip": "Yeşil yandı mı? Bir nefes bekle.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı; Karayolları Trafik Yönetmeliği md. 144",
+  "difficulty": "medium",
+  "tags": [
+   "sabır",
+   "korna"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_deger_01_q03",
+  "lesson_id": "tr_ta_deger_01",
+  "category": "Trafik Adabi",
+  "text": "Daralan yolda araçların fermuar gibi sırayla birleşmesine izin veren sürücünün davranışı hangi değerin örneğidir?",
+  "options": [
+   "Rekabet ve üstünlük",
+   "Kayıtsızlık",
+   "Kibir",
+   "Nezaket ve paylaşım"
+  ],
+  "correct_index": 3,
+  "explanation": "Sırayla birleşme trafik akışını hızlandırır.",
+  "rule": "Nezaket; birleşme noktalarında sırayla geçişe izin vermek gibi trafiği rahatlatan davranışlardır.",
+  "option_notes": [
+   "Rekabet duygusu sıranın bozulmasına yol açar.",
+   "Kayıtsız sürücü diğerlerini düşünmez.",
+   "Kibirli davranış yolu tek başına kullanmaya yöneliktir.",
+   "Doğru. Sırayla birleşme yolu adil biçimde paylaşmaktır."
+  ],
+  "tip": "Bir sen, bir ben.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "nezaket",
+   "paylaşım"
+  ],
+  "visual_key": "narrow_both"
+ },
+ {
+  "id": "tr_ta_deger_01_q04",
+  "lesson_id": "tr_ta_deger_01",
+  "category": "Trafik Adabi",
+  "text": "Bir sürücünün kendisine hatalı bir şekilde yol vermeyen başka bir sürücüyü kilometrelerce takip edip hesap sormaya çalışması hakkında doğru değerlendirme hangisidir?",
+  "options": [
+   "Haklı olduğu için kabul edilebilir bir tepkidir",
+   "Hoşgörü eksikliğidir; 2026 düzenlemesiyle saldırı amaçlı takip ağır yaptırıma bağlanmıştır",
+   "Trafik kurallarını öğretmek için gerekli bir davranıştır",
+   "Yalnız trafik boşken sakıncasızdır"
+  ],
+  "correct_index": 1,
+  "explanation": "Hata yapan sürücüyle tartışmak yeni bir kaza riski doğurur.",
+  "rule": "Başka bir sürücüyü saldırmak amacıyla takip etmek yasaktır; hoşgörü, başkasının hatasını kişiselleştirmemeyi gerektirir.",
+  "option_notes": [
+   "Haklı olmak, başkasını tehlikeye atmayı meşru kılmaz.",
+   "Doğru. Takip ederek saldırmaya çalışmak hem adaba hem kanuna aykırıdır.",
+   "Kural denetimi kolluğun görevidir, sürücünün değil.",
+   "Takip ve tartışma her durumda tehlikelidir."
+  ],
+  "tip": "Hatayı bırak, yoluna devam et.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı; 7574 sayılı Kanun md. 10 (KTK md. 46)",
+  "difficulty": "hard",
+  "tags": [
+   "hoşgörü",
+   "saldırganlık"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_deger_01_q05",
+  "lesson_id": "tr_ta_deger_01",
+  "category": "Trafik Adabi",
+  "text": "Kendisine yol veren sürücüye el kaldırarak teşekkür etmek hangi davranışa örnektir?",
+  "options": [
+   "Nezaket",
+   "Gösteriş",
+   "Kural ihlali",
+   "Bencillik"
+  ],
+  "correct_index": 0,
+  "explanation": "Teşekkür gerginliği azaltır ve iş birliğini artırır.",
+  "rule": "Nezaket; yol verildiğinde teşekkür etmek gibi küçük ama trafiği rahatlatan davranışlardır.",
+  "option_notes": [
+   "Doğru. Küçük bir teşekkür trafikte olumlu iletişim kurar.",
+   "Gösteriş dikkat çekmeye yönelik bir davranıştır.",
+   "El kaldırarak teşekkür etmek kural ihlali değildir.",
+   "Teşekkür etmek bencilliğin tersidir."
+  ],
+  "tip": "Teşekkür bedavadır.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "easy",
+  "tags": [
+   "nezaket"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_deger_01_q06",
+  "lesson_id": "tr_ta_deger_01",
+  "category": "Trafik Adabi",
+  "text": "Trafik kurallarına yalnız denetim olduğunda değil, kimse görmediğinde de uyan sürücü hangi değeri taşır?",
+  "options": [
+   "Korku",
+   "Sorumluluk bilinci",
+   "Şans",
+   "Gösteriş"
+  ],
+  "correct_index": 1,
+  "explanation": "Kurallar kamera için değil can güvenliği için vardır.",
+  "rule": "Sorumluluk; kendi davranışının başkalarının can güvenliğini etkilediğini bilerek kurallara gönüllü uymaktır.",
+  "option_notes": [
+   "Ceza korkusu yalnız denetim varken uyuma yol açar.",
+   "Doğru. Kurala gönüllü uyum sorumluluk bilincinin göstergesidir.",
+   "Kurala uyum şansla ilgili değildir.",
+   "Kimse görmezken yapılan davranış gösteriş olamaz."
+  ],
+  "tip": "Kamera yoksa da kural var.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "sorumluluk"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_deger_01_q07",
+  "lesson_id": "tr_ta_deger_01",
+  "category": "Trafik Adabi",
+  "text": "Karşıdan karşıya geçmeye çalışan yaşlı bir yayayı görüp yavaşlayan ve geçmesini bekleyen sürücü hangi değeri göstermektedir?",
+  "options": [
+   "Acelecilik",
+   "Rekabet",
+   "Kayıtsızlık",
+   "Saygı ve empati"
+  ],
+  "correct_index": 3,
+  "explanation": "Yaşlılar ve çocuklar trafikte daha fazla zamana ihtiyaç duyar.",
+  "rule": "Saygı; yayaların ve diğer yol kullanıcılarının yol hakkını tanımaktır.",
+  "option_notes": [
+   "Acelecilik yayayı sıkıştırmaya yol açar.",
+   "Yayayla rekabet söz konusu değildir.",
+   "Yayayı fark edip beklemek kayıtsızlık değildir.",
+   "Doğru. Sürücü yayanın yavaşlığını anlayıp yol hakkına saygı gösterir."
+  ],
+  "tip": "Yavaş yürüyene yavaş sür.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı; Karayolları Trafik Yönetmeliği md. 146",
+  "difficulty": "easy",
+  "tags": [
+   "saygı",
+   "yaya"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ofke_01_q01",
+  "lesson_id": "tr_ta_ofke_01",
+  "category": "Trafik Adabi",
+  "text": "Arkanızdaki sürücü sürekli selektör yaparak sizi rahatsız ediyorsa en doğru davranış hangisidir?",
+  "options": [
+   "Sakin kalıp güvenli olduğunda yol vermek",
+   "Ani fren yaparak ona ders vermek",
+   "Onu geçirmemek için yolun ortasında gitmek",
+   "Camı açıp el-kol hareketiyle karşılık vermek"
+  ],
+  "correct_index": 0,
+  "explanation": "Kışkırtmaya verilen her tepki riski artırır.",
+  "rule": "Kışkırtıcı sürücüyle göz teması kurulmaz, tepki verilmez; gerekiyorsa güvenle yol verilir.",
+  "option_notes": [
+   "Doğru. Tepki vermemek ve yol vermek tartışmanın büyümesini önler.",
+   "Ani fren arkadan çarpmaya ve kavgaya yol açar.",
+   "Yolu kapatmak kural ihlalidir ve gerilimi artırır.",
+   "Karşılık vermek kışkırtmayı büyütür."
+  ],
+  "tip": "Selektöre selektörle değil, sağ sinyalle cevap ver.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "easy",
+  "tags": [
+   "öfke"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ofke_01_q02",
+  "lesson_id": "tr_ta_ofke_01",
+  "category": "Trafik Adabi",
+  "text": "Aşağıdakilerden hangisi trafikte öfkeyi azaltmaya yardımcı bir davranıştır?",
+  "options": [
+   "Geç kalınca kırmızı ışıkları geçerek zamanı telafi etmek",
+   "Trafik sıkışınca sürekli korna çalmak",
+   "Diğer sürücülerin hatalarını kişisel saldırı olarak görmek",
+   "Yola erken çıkıp zaman baskısını azaltmak"
+  ],
+  "correct_index": 3,
+  "explanation": "Zaman baskısı öfkenin en büyük kaynaklarından biridir.",
+  "rule": "Yola erken çıkmak ve rotayı önceden planlamak trafikte stres ve öfkeyi azaltır.",
+  "option_notes": [
+   "Kırmızı ışık ihlali hem tehlikeli hem asli kusurdur.",
+   "Korna öfkeyi artırır ve yasaktır.",
+   "Hataları kişiselleştirmek öfkeyi büyütür.",
+   "Doğru. Acele etmeyen sürücü daha sakin kalır."
+  ],
+  "tip": "Erken çıkan sakin sürer.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "öfke",
+   "planlama"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ofke_01_q03",
+  "lesson_id": "tr_ta_ofke_01",
+  "category": "Trafik Adabi",
+  "text": "Çok öfkeli olduğunu fark eden sürücünün yapması gereken en uygun davranış hangisidir?",
+  "options": [
+   "Hızını artırarak öfkesini atmak",
+   "Sürüşe ara vermeden telefonla tartışmaya devam etmek",
+   "Güvenli bir yerde mola vermek",
+   "Önündeki aracı sıkıştırmak"
+  ],
+  "correct_index": 2,
+  "explanation": "Öfkeli sürücü, alkollü sürücü kadar dikkatsiz olabilir.",
+  "rule": "Yorgun veya çok öfkeli hissedilen durumlarda güvenli bir yerde mola vermek en doğru davranıştır.",
+  "option_notes": [
+   "Hız öfkeyle birleşince kaza riski katlanır.",
+   "Telefon dikkati dağıtır ve öfkeyi canlı tutar.",
+   "Doğru. Mola, öfkenin geçmesine ve dikkatin toparlanmasına fırsat verir.",
+   "Sıkıştırma tehlikeli ve kural dışıdır."
+  ],
+  "tip": "Öfke yükseldiyse kontak kapanır.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "öfke",
+   "mola"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ofke_01_q04",
+  "lesson_id": "tr_ta_ofke_01",
+  "category": "Trafik Adabi",
+  "text": "Trafikte bir tartışma sonrası aracından inip başka bir sürücüye saldırmaya kalkışan kişi için 2026'daki düzenlemeyle getirilen yaptırımlar arasında hangisi yer alır?",
+  "options": [
+   "Yalnız sözlü uyarı yapılması",
+   "Sürücü belgesinin geri alınması ve aracın trafikten men edilmesi",
+   "Yalnız 1 ceza puanı verilmesi ve sözlü uyarı yapılması",
+   "Hiçbir yaptırım uygulanmaması"
+  ],
+  "correct_index": 1,
+  "explanation": "Yaptırımlar şiddetin trafiğe taşınmasını önlemek için ağırlaştırılmıştır.",
+  "rule": "7574 sayılı Kanunla başka sürücüye saldırıya kalkışmak para cezası, sürücü belgesinin geri alınması ve aracın trafikten men edilmesine bağlanmıştır.",
+  "option_notes": [
+   "Düzenleme ağır yaptırımlar öngörür; sözlü uyarıyla sınırlı değildir.",
+   "Doğru. Para cezasının yanında belge geri alma ve araç men yaptırımı vardır.",
+   "Yaptırım ceza puanıyla sınırlı değildir.",
+   "Bu davranış açıkça yaptırıma bağlanmıştır."
+  ],
+  "tip": "Araçtan inen öfke, ehliyeti alır.",
+  "source": "7574 sayılı Kanun md. 10 (KTK md. 46)",
+  "difficulty": "hard",
+  "tags": [
+   "saldırganlık",
+   "yaptırım"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ofke_01_q05",
+  "lesson_id": "tr_ta_ofke_01",
+  "category": "Trafik Adabi",
+  "text": "Aşağıdakilerden hangisi saldırgan sürücülüğün belirtisidir?",
+  "options": [
+   "Yol verene teşekkür etmek",
+   "Öndeki aracı çok yakından takip ederek baskı yapmak",
+   "Şerit değiştirmeden önce zamanında sinyal vermek",
+   "Yaya geçidinde yayaya yol vermek"
+  ],
+  "correct_index": 1,
+  "explanation": "Yakın takip, takip mesafesi kuralının da ihlalidir.",
+  "rule": "Öfkeli sürücü takip mesafesini kısaltır, makas atar, korna ve selektörle baskı yapar.",
+  "option_notes": [
+   "Teşekkür etmek olumlu bir davranıştır.",
+   "Doğru. Yakın takip hem saldırgan hem tehlikelidir.",
+   "Sinyal vermek kurala uygun ve öngörülebilir davranıştır.",
+   "Yayaya yol vermek kuraldır ve saygı göstergesidir."
+  ],
+  "tip": "Tamponuna yapışan sürücü saldırgandır.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı; Karayolları Trafik Yönetmeliği md. 107",
+  "difficulty": "easy",
+  "tags": [
+   "saldırganlık",
+   "takip mesafesi"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ofke_01_q06",
+  "lesson_id": "tr_ta_ofke_01",
+  "category": "Trafik Adabi",
+  "text": "Kendisine hatalı şekilde yol kesen bir sürücüye karşı en sağlıklı düşünce biçimi hangisidir?",
+  "options": [
+   "Herkes hata yapabilir; tepki vermeden güvenli mesafeyi korumalıyım",
+   "Bunu bilerek yaptı, karşılığını vermeliyim",
+   "Onu yakalayıp kural öğretmeliyim",
+   "Ben de ona aynısını yapmalıyım"
+  ],
+  "correct_index": 0,
+  "explanation": "Düşünce biçimi duyguyu, duygu da sürüşü belirler.",
+  "rule": "Başkasının hatası kişisel bir saldırı gibi değil, herkesin yapabileceği bir yanlış olarak görülmelidir.",
+  "option_notes": [
+   "Doğru. Hatayı kişiselleştirmemek öfkeyi önler.",
+   "Hatayı kişisel saldırı gibi görmek tartışmayı başlatır.",
+   "Kural denetimi sürücünün görevi değildir.",
+   "Misilleme yeni bir tehlike doğurur."
+  ],
+  "tip": "Hata onun, sakinlik senin.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "hoşgörü",
+   "öfke"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_iletisim_01_q01",
+  "lesson_id": "tr_ta_iletisim_01",
+  "category": "Trafik Adabi",
+  "text": "Dönüş sinyali ne zaman verilmelidir?",
+  "options": [
+   "Manevra tamamlandıktan sonra",
+   "Yalnız arkada araç varsa, manevra sırasında",
+   "Manevraya başlamadan önce, zamanında",
+   "Hiçbir zaman; yol boşsa gerekmez"
+  ],
+  "correct_index": 2,
+  "explanation": "Öngörülebilir sürücü güvenli sürücüdür.",
+  "rule": "Dönüş ve şerit değiştirmeden önce zamanında sinyal vermek diğer yol kullanıcılarının doğru karar vermesini sağlar.",
+  "option_notes": [
+   "Sonradan verilen sinyal hiçbir şey bildirmez.",
+   "Sinyal her zaman ve manevradan önce verilir.",
+   "Doğru. Sinyal diğerlerine hazırlanma zamanı tanır.",
+   "Görülmeyen bir yaya veya bisikletli olabilir."
+  ],
+  "tip": "Önce sinyal, sonra direksiyon.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı; Karayolları Trafik Yönetmeliği md. 94",
+  "difficulty": "easy",
+  "tags": [
+   "sinyal"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_iletisim_01_q02",
+  "lesson_id": "tr_ta_iletisim_01",
+  "category": "Trafik Adabi",
+  "text": "Dörtlü ikaz lambalarının kullanımıyla ilgili doğru ifade hangisidir?",
+  "options": [
+   "Arıza, kaza veya ani yavaşlama gibi tehlikeleri bildirmek için kullanılır",
+   "Yakıldığında yasak yerlere kısa süre park edilebilir",
+   "Yağmurda seyir boyunca sürekli yakılmalıdır",
+   "Kavşakta düz gideceğini bildirmek için kullanılır"
+  ],
+  "correct_index": 0,
+  "explanation": "Dörtlülerin kötüye kullanımı gerçek tehlike uyarısının değerini düşürür.",
+  "rule": "Dörtlü ikaz lambaları tehlikeyi bildirmek içindir; bozulan araçta önlemler alınana kadar yakılır.",
+  "option_notes": [
+   "Doğru. Dörtlüler tehlike uyarısıdır.",
+   "Dörtlüler park yasağını kaldırmaz.",
+   "Seyir hâlinde gereksiz dörtlü, sinyalleri görünmez kılar.",
+   "Dörtlüler yön değil tehlike bildirir."
+  ],
+  "tip": "Dörtlü = 'dikkat, tehlike var'.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı; Karayolları Trafik Yönetmeliği md. 135",
+  "difficulty": "medium",
+  "tags": [
+   "dörtlü",
+   "iletişim"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_iletisim_01_q03",
+  "lesson_id": "tr_ta_iletisim_01",
+  "category": "Trafik Adabi",
+  "text": "Gece görüşün kısıtlı olduğu bir virajlı yola yaklaşırken varlığınızı karşıdan gelecek sürücülere bildirmek için ne yapılabilir?",
+  "options": [
+   "Uzun ve kesintisiz korna çalınarak viraja girilir",
+   "Yakın ve uzun farlar art arda yakılarak haber verilir",
+   "Farlar söndürülerek yavaşça girilir",
+   "Dörtlüler yakılarak hızla geçilir"
+  ],
+  "correct_index": 1,
+  "explanation": "Işıklı uyarı, gecenin sessizliğini bozmadan iletişim kurar.",
+  "rule": "Geceleri ilerisi görülmeyen kavşak, dönemeç ve tepe üstlerine yaklaşırken yakın ve uzun far art arda yakılarak haber verilir.",
+  "option_notes": [
+   "Gece gereksiz korna gürültüdür; yönetmelik ışıklı uyarıyı öngörür.",
+   "Doğru. Yönetmelik gece görülmeyen virajlarda bunu öngörür.",
+   "Işıksız seyretmek yasak ve çok tehlikelidir.",
+   "Dörtlüler seyir uyarısı değildir."
+  ],
+  "tip": "Gece virajı: selektörle 'buradayım'.",
+  "source": "Karayolları Trafik Yönetmeliği md. 127",
+  "difficulty": "medium",
+  "tags": [
+   "selektör",
+   "gece"
+  ],
+  "visual_key": "dangerous_curve"
+ },
+ {
+  "id": "tr_ta_iletisim_01_q04",
+  "lesson_id": "tr_ta_iletisim_01",
+  "category": "Trafik Adabi",
+  "text": "Yaya geçidine yaklaşırken karşıya geçmek için bekleyen yaya ile göz teması kurmanın faydası nedir?",
+  "options": [
+   "Yayanın geçmekten vazgeçip kaldırımda beklemesini sağlamak",
+   "Sürücünün hızını artırabilmesi",
+   "Yayanın kendisinin görüldüğünü anlayıp güvenle geçmesi",
+   "Yaya geçidinde öncelik kazanmak"
+  ],
+  "correct_index": 2,
+  "explanation": "Görülmediğini düşünen yaya tereddüt eder, tereddüt kazaya yol açabilir.",
+  "rule": "Yayalarla göz teması kurmak iletişimi güçlendirir; işaretli yaya geçitlerinde ilk geçiş hakkı yayanındır.",
+  "option_notes": [
+   "Amaç yayayı durdurmak değil güvenle geçirmektir.",
+   "Göz teması hızlanma gerekçesi olamaz.",
+   "Doğru. Göz teması karşılıklı anlaşmayı sağlar.",
+   "Yaya geçidinde öncelik yayanındır."
+  ],
+  "tip": "Göz göze = güvenle geç.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı; Karayolları Trafik Yönetmeliği md. 146",
+  "difficulty": "easy",
+  "tags": [
+   "yaya",
+   "iletişim"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_iletisim_01_q05",
+  "lesson_id": "tr_ta_iletisim_01",
+  "category": "Trafik Adabi",
+  "text": "Trafik sıkıştığında dörtlüleri yakıp çift sıra 'kısa süreliğine' park eden sürücünün davranışı nasıl değerlendirilir?",
+  "options": [
+   "Dörtlü ikaz lambalarını yaktığı için kurala uygundur",
+   "Hem kural ihlalidir hem de diğer yol kullanıcılarına saygısızlıktır",
+   "5 dakikayı geçmezse kurala uygundur",
+   "Yalnız gece yasaktır"
+  ],
+  "correct_index": 1,
+  "explanation": "Çift sıra park bir şeridi kapatır ve arkadakileri tehlikeli manevraya zorlar.",
+  "rule": "Duraklamış veya park etmiş araçların yol tarafında duraklamak yasaktır; dörtlüler bu yasağı kaldırmaz.",
+  "option_notes": [
+   "Dörtlüler park izni vermez.",
+   "Doğru. Dörtlü yakmak çift sıra park yasağını ortadan kaldırmaz.",
+   "Çift sıra duraklamak bile yasaktır.",
+   "Yasak gece-gündüz geçerlidir."
+  ],
+  "tip": "Dörtlü, çift sırayı aklamaz.",
+  "source": "Karayolları Trafik Yönetmeliği md. 113; MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "hard",
+  "tags": [
+   "dörtlü",
+   "park"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_iletisim_01_q06",
+  "lesson_id": "tr_ta_iletisim_01",
+  "category": "Trafik Adabi",
+  "text": "Selektörün nazik ve kurala uygun kullanımına örnek hangisidir?",
+  "options": [
+   "Geçmeden önce öndeki sürücüyü kısa bir selektörle uyarmak",
+   "Öndeki aracı yoldan çekilmeye zorlamak için sürekli selektör yapmak",
+   "Karşıdan gelen sürücüyü cezalandırmak için uzun far yakmak",
+   "Kavşakta önceliği almak için selektör yapmak"
+  ],
+  "correct_index": 0,
+  "explanation": "Selektör kısa bir 'merhaba, buradayım'dır; baskı aracı değildir.",
+  "rule": "Geçen sürücü gerekirse ses cihazıyla veya kısa-uzun farları ardarda yakarak öndekini uyarır.",
+  "option_notes": [
+   "Doğru. Yönetmelik geçme öncesi kısa-uzun far uyarısına izin verir.",
+   "Sürekli selektör baskı ve saldırganlık göstergesidir.",
+   "Kasıtlı kamaştırma tehlikeli ve yasaktır.",
+   "Selektör geçiş hakkı yaratmaz."
+  ],
+  "tip": "Kısa selektör uyarır, uzun selektör kızdırır.",
+  "source": "Karayolları Trafik Yönetmeliği md. 103; MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "selektör"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_yaya_01_q01",
+  "lesson_id": "tr_ta_yaya_01",
+  "category": "Trafik Adabi",
+  "text": "Bisikletliyi geçmek isteyen sürücünün doğru davranışı hangisidir?",
+  "options": [
+   "Yeterli yanal mesafe bırakarak ve güvenli olduğunda geçmek",
+   "Korna çalıp bisikletlinin banketten gitmesini sağlamak",
+   "Bisikletliye çok yakın geçip hemen önüne kırmak",
+   "Bisikletliyi sağdan geçmek"
+  ],
+  "correct_index": 0,
+  "explanation": "Bisikletli için en büyük tehlikelerden biri yakından geçen araçtır.",
+  "rule": "Bisikletliyi geçerken yeterli yanal mesafe bırakılır ve geçtikten hemen sonra önüne kırılmaz.",
+  "option_notes": [
+   "Doğru. Bisikletli rüzgâr ve çukur nedeniyle yalpalayabilir.",
+   "Korna bisikletliyi ürkütüp düşmesine yol açabilir.",
+   "Yakın geçiş ve önüne kırma çarpmaya yol açar.",
+   "Sağdan geçmek yasaktır ve bisikletliyi sıkıştırır."
+  ],
+  "tip": "Bisikletliye bir kapı boyu mesafe.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı; Karayolları Trafik Yönetmeliği md. 103",
+  "difficulty": "easy",
+  "tags": [
+   "bisiklet",
+   "geçme"
+  ],
+  "visual_key": "bicycle_crossing"
+ },
+ {
+  "id": "tr_ta_yaya_01_q02",
+  "lesson_id": "tr_ta_yaya_01",
+  "category": "Trafik Adabi",
+  "text": "Park ettiği aracın kapısını açmadan önce sürücü neyi kontrol etmelidir?",
+  "options": [
+   "Yakıt seviyesini",
+   "Lastik basıncını",
+   "Arkadan bisikletli veya araç gelip gelmediğini",
+   "Radyonun ve klimanın kapalı olup olmadığını"
+  ],
+  "correct_index": 2,
+  "explanation": "Kapı kazaları özellikle şehir içi bisikletliler için ciddi bir risktir.",
+  "rule": "Araç kapıları trafiği tehlikeye sokacak şekilde açılamaz; açmadan önce arkadan geleneler kontrol edilir.",
+  "option_notes": [
+   "Yakıt seviyesi kapı açmakla ilgili değildir.",
+   "Lastik basıncı kapı güvenliğiyle ilgili değildir.",
+   "Doğru. Aniden açılan kapı bisikletlinin çarpmasına yol açar.",
+   "Radyo kapı açma güvenliğini etkilemez."
+  ],
+  "tip": "Kapıdan önce ayna.",
+  "source": "Karayolları Trafik Yönetmeliği md. 110; MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "kapı açma",
+   "bisiklet"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_yaya_01_q03",
+  "lesson_id": "tr_ta_yaya_01",
+  "category": "Trafik Adabi",
+  "text": "Sağa dönmeden önce sağ aynaya ve omuz üzerinden bakmak özellikle hangi yol kullanıcısını fark etmek için önemlidir?",
+  "options": [
+   "Karşı yönden gelen otobüsü ve kamyonu",
+   "Arka koltuktaki yolcuyu",
+   "Kavşaktaki trafik ışığını",
+   "Sağdan gelen bisikletli veya motosikletliyi"
+  ],
+  "correct_index": 3,
+  "explanation": "Sağa dönen aracın bisikletliyi sıkıştırması sık görülen bir kaza türüdür.",
+  "rule": "Sağa dönüşte yaya ve bisikletlilere geçiş hakkı tanınır; dönmeden önce sağ ayna ve kör nokta kontrol edilir.",
+  "option_notes": [
+   "Karşı yön ön camdan görülür; sağ ayna ile kontrol edilmez.",
+   "Yolcu kontrolü dönüş güvenliğiyle ilgili değildir.",
+   "Trafik ışığı ön camdan görülür, aynadan değil.",
+   "Doğru. Küçük araçlar kör noktada kalabilir."
+  ],
+  "tip": "Sağa dönmeden sağ omuz.",
+  "source": "Karayolları Trafik Yönetmeliği md. 102; MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "kör nokta",
+   "bisiklet"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_yaya_01_q04",
+  "lesson_id": "tr_ta_yaya_01",
+  "category": "Trafik Adabi",
+  "text": "Aracını kaldırıma çıkararak park eden sürücünün davranışı neden yanlıştır?",
+  "options": [
+   "Aracın lastiklerine ve jantlarına zarar verdiği için",
+   "Park ücretini artırdığı için",
+   "Yalnız gece görünmediği için",
+   "Yayaların yolunu kapatıp onları taşıt yoluna inmeye zorladığı için"
+  ],
+  "correct_index": 3,
+  "explanation": "Bebek arabalı, tekerlekli sandalyeli ve yaşlı yayalar en çok etkilenen gruptur.",
+  "rule": "Yaya yollarına, işaretle izin verilmiş yerler dışında park etmek yasaktır.",
+  "option_notes": [
+   "Asıl sorun yaya güvenliğidir.",
+   "Ücret konusu bu davranışın neden yanlış olduğunu açıklamaz.",
+   "Kaldırıma park gece-gündüz yasaktır.",
+   "Doğru. Kaldırım yayalarındır."
+  ],
+  "tip": "Kaldırım yayanın, asfalt aracın.",
+  "source": "Karayolları Trafik Yönetmeliği md. 115; MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "easy",
+  "tags": [
+   "kaldırım",
+   "park"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_yaya_01_q05",
+  "lesson_id": "tr_ta_yaya_01",
+  "category": "Trafik Adabi",
+  "text": "Motosikletlilerin şerit değiştiren otomobillerle çarpışmasının sık görülen nedeni hangisidir?",
+  "options": [
+   "Motosikletlerin her zaman yasal hız sınırının çok altında gitmesi",
+   "Motosikletlerin far kullanmaması zorunluluğu",
+   "Motosikletin küçük olması nedeniyle aynalarda ve kör noktada fark edilmemesi",
+   "Otomobillerin aynasız üretilmesi"
+  ],
+  "correct_index": 2,
+  "explanation": "Omuz üzerinden bakış, aynanın göremediği alanı kontrol eder.",
+  "rule": "Şerit değiştirmeden önce aynalar ve kör nokta kontrol edilir; arkadan gelen araçların geçmesi beklenir.",
+  "option_notes": [
+   "Kazaların temel nedeni hız değil görünürlük ve kontrol eksikliğidir.",
+   "Motosikletlerin far kullanmama zorunluluğu yoktur.",
+   "Doğru. Kör nokta kontrolü yapılmadan şerit değiştirmek bu kazalara yol açar.",
+   "Otomobillerde aynalar zorunludur."
+  ],
+  "tip": "Ayna + omuz = motosikleti gör.",
+  "source": "Karayolları Trafik Yönetmeliği md. 94; MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "hard",
+  "tags": [
+   "motosiklet",
+   "kör nokta"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_yaya_01_q06",
+  "lesson_id": "tr_ta_yaya_01",
+  "category": "Trafik Adabi",
+  "text": "Okul çevresinde, kaldırımda top oynayan çocukları gören sürücü için en doğru davranış hangisidir?",
+  "options": [
+   "Korna çalarak çocukları kaldırımdan uzaklaştırmak",
+   "Çocuklar kaldırımda olduğu için hızını korumak",
+   "Şerit değiştirip hızlanarak bölgeyi bir an önce geçmek",
+   "Hızını azaltıp her an yola çıkabileceklerini düşünerek frene hazır olmak"
+  ],
+  "correct_index": 3,
+  "explanation": "Topun arkasından her zaman bir çocuk gelebilir.",
+  "rule": "Çocukların yola çıkabileceği okul ve oyun alanlarına yaklaşırken hız azaltılır ve dikkat artırılır.",
+  "option_notes": [
+   "Korna çocukları ürkütüp yola koşmalarına yol açabilir.",
+   "Top yola kaçtığında çocuk da arkasından koşabilir.",
+   "Hızlanmak çocuk bölgesinde riski artırır.",
+   "Doğru. Çocuklar hız ve mesafeyi doğru tahmin edemez."
+  ],
+  "tip": "Top görürsen çocuk bekle.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı; KGM Trafik İşaretleri El Kitabı (Okul geçidi/Çocuklar)",
+  "difficulty": "medium",
+  "tags": [
+   "çocuk",
+   "dikkat"
+  ],
+  "visual_key": "children"
  }
 ]

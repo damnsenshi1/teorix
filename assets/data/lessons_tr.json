@@ -2539,5 +2539,191 @@
    "MEB MTSK Araç Tekniği dersi",
    "Karayolları Trafik Yönetmeliği md. 135"
   ]
+ },
+ {
+  "id": "tr_ta_deger_01",
+  "category": "Trafik Adabi",
+  "module": "Trafik Adabı",
+  "order": 56,
+  "title": "Trafikte temel değerler",
+  "minutes": 8,
+  "summary": "Saygı, sorumluluk, empati, sabır ve hoşgörü gibi değerlerin trafikteki somut davranışlara nasıl yansıdığını öğretir.",
+  "sections": [
+   {
+    "heading": "Değerlerden davranışa",
+    "body": "Trafik adabı, kuralların yanında yol kullanıcılarının birbirine karşı tutumunu da kapsar. Saygı; diğer sürücülerin, yayaların ve bisikletlilerin yol hakkını tanımak ve onları küçümsememektir. Sorumluluk; kendi davranışının başkalarının can güvenliğini etkilediğini bilerek hareket etmektir. Empati; kendini başkasının yerine koyabilmektir: yavaş giden yaşlı bir sürücünün, yeni sürücünün veya karşıdan karşıya geçmeye çalışan çocuğun durumunu anlamak buna örnektir.",
+    "bullets": [
+     "Saygı: başkasının yol hakkını tanımak.",
+     "Sorumluluk: sonuçları düşünmek.",
+     "Empati: kendini onun yerine koymak."
+    ]
+   },
+   {
+    "heading": "Sabır, hoşgörü ve nezaket",
+    "body": "Sabır; trafik sıkışıklığında, kırmızı ışıkta veya yavaş araç arkasında öfkelenmeden beklemektir. Hoşgörü; başkasının hatasını kişisel bir saldırı gibi algılamamak, gereksiz tartışmaya girmemektir. Nezaket; yol verildiğinde el kaldırarak teşekkür etmek, birleşme noktalarında sırayla geçişe izin vermek gibi küçük ama trafiği rahatlatan davranışlardır. Bu değerler kuralların gönüllü olarak uygulanmasını kolaylaştırır.",
+    "bullets": [
+     "Sabır: kornaya değil bekleyişe.",
+     "Hoşgörü: hatayı kişiselleştirme.",
+     "Nezaket: teşekkür ve sıra."
+    ]
+   }
+  ],
+  "key_points": [
+   "Empati, kendini diğer yol kullanıcısının yerine koymaktır.",
+   "Hoşgörü, başkasının hatasını kişiselleştirmemektir.",
+   "Nezaket trafiği rahatlatır."
+  ],
+  "exam_tips": [
+   "Değer soruları somut bir davranış üzerinden sorulur; davranışın arkasındaki değeri bul.",
+   "'Haklıyım' diye ısrar etmek hoşgörüye aykırıdır."
+  ],
+  "tags": [
+   "değerler",
+   "empati",
+   "saygı"
+  ],
+  "sources": [
+   "MEB MTSK Trafik Adabı dersi öğretim programı"
+  ]
+ },
+ {
+  "id": "tr_ta_ofke_01",
+  "category": "Trafik Adabi",
+  "module": "Trafik Adabı",
+  "order": 57,
+  "title": "Öfke ve stres yönetimi",
+  "minutes": 8,
+  "summary": "Trafikte öfke ve stresin kaynaklarını, saldırgan sürücülüğün belirtilerini ve sakin kalma yollarını açıklar.",
+  "sections": [
+   {
+    "heading": "Öfkenin kaynakları ve sonuçları",
+    "body": "Trafik sıkışıklığı, zaman baskısı, uykusuzluk, kişisel sorunlar ve diğer sürücülerin hataları öfkeyi tetikleyebilir. Öfkeli sürücü takip mesafesini kısaltır, makas atar, korna ve selektörle baskı yapar, el-kol hareketleri veya hakaretle karşı tarafı kışkırtır. Bu davranışlar dikkatin yoldan uzaklaşmasına ve kaza riskinin artmasına yol açar. Trafikte araçtan inip başka bir sürücüye saldırmaya kalkışmak ve onu takip etmek 2026 yılında ağır para cezası, sürücü belgesinin ve aracın trafikten men edilmesi gibi yaptırımlara bağlanmıştır.",
+    "bullets": [
+     "Tetikleyiciler: acele, yorgunluk, sıkışıklık.",
+     "Belirtiler: yakın takip, makas, korna.",
+     "Araçtan inip saldırı: ağır yaptırım."
+    ]
+   },
+   {
+    "heading": "Sakin kalma yolları",
+    "body": "Yola erken çıkıp zaman baskısını azaltmak, rotayı önceden planlamak, sakinleştirici müzik dinlemek ve derin nefes almak öfkeyi azaltır. Başkasının hatası kişisel bir saldırı gibi değil, herkesin yapabileceği bir yanlış olarak görülmelidir. Kışkırtıcı bir sürücüyle göz teması kurmamak, tepki vermemek ve gerekirse yol vermek tartışmanın büyümesini önler. Yorgun veya çok öfkeli hissedilen durumlarda güvenli bir yerde mola vermek en doğru davranıştır.",
+    "bullets": [
+     "Erken çık, rota planla.",
+     "Kışkırtmaya tepki verme.",
+     "Çok öfkeliysen mola ver."
+    ]
+   }
+  ],
+  "key_points": [
+   "Öfke dikkati dağıtır, kaza riskini artırır.",
+   "Kışkırtıcı sürücüye tepki vermemek en güvenli yoldur.",
+   "Araçtan inip saldırıya kalkışmak ağır yaptırıma bağlanmıştır."
+  ],
+  "exam_tips": [
+   "Doğru cevap çoğunlukla 'tepki vermemek, yol vermek, mola vermek'tir.",
+   "'Ders vermek' içeren davranışlar her zaman yanlıştır."
+  ],
+  "tags": [
+   "öfke",
+   "stres"
+  ],
+  "sources": [
+   "MEB MTSK Trafik Adabı dersi öğretim programı",
+   "7574 sayılı Kanun (2026)"
+  ]
+ },
+ {
+  "id": "tr_ta_iletisim_01",
+  "category": "Trafik Adabi",
+  "module": "Trafik Adabı",
+  "order": 58,
+  "title": "Trafikte iletişim",
+  "minutes": 8,
+  "summary": "Sinyal, korna, selektör, dörtlü ikaz lambası ve göz teması gibi trafik iletişim araçlarının doğru ve nazik kullanımını açıklar.",
+  "sections": [
+   {
+    "heading": "Öngörülebilir olmak",
+    "body": "Trafikte iletişimin temeli öngörülebilirliktir: sürücü niyetini önceden ve açıkça bildirir. Dönüş ve şerit değiştirmeden önce zamanında sinyal vermek, yavaşlarken freni yumuşak kullanmak, yayalarla göz teması kurmak diğerlerinin doğru karar vermesini sağlar. Dönüş sinyalini arkadaki araca 'geç' anlamında kullanmak yanıltıcıdır ve yasaktır. Ani ve işaretsiz manevralar iletişimi koparır, kaza riskini artırır.",
+    "bullets": [
+     "Niyetini önceden bildir.",
+     "Sinyal yalnız kendi manevran içindir.",
+     "Yaya ile göz teması kur."
+    ]
+   },
+   {
+    "heading": "Korna, selektör ve dörtlüler",
+    "body": "Korna yalnız bir tehlikeyi önlemek için kısa ve yerinde kullanılır; kızgınlık, sevinç veya acele bildirmek için kullanılmaz ve yerleşim yerinde havalı korna yasaktır. Selektör; geçiş öncesi uyarıda, gece görülmeyen virajlara yaklaşırken ve karşı sürücüyü bir tehlikeye karşı uyarmada kullanılabilir, ancak baskı aracı olarak kullanılmamalıdır. Dörtlü ikaz lambaları arıza, kaza veya ani yavaşlama gibi tehlikeleri bildirmek içindir; yasak yere park etmeyi meşru kılmaz.",
+    "bullets": [
+     "Korna: yalnız tehlike.",
+     "Selektör: uyarı, baskı değil.",
+     "Dörtlü: tehlike bildirimi, park izni değil."
+    ]
+   }
+  ],
+  "key_points": [
+   "Sinyal manevradan önce ve zamanında verilir.",
+   "Korna yalnız tehlikeyi önlemek için kullanılır.",
+   "Dörtlüler yasak park için kullanılmaz."
+  ],
+  "exam_tips": [
+   "Dörtlü yakıp çift sıra park etmek sık sorulan yanlış davranıştır.",
+   "Dönüş sinyalini 'geç' anlamında kullanmak yasaktır."
+  ],
+  "tags": [
+   "iletişim",
+   "sinyal",
+   "korna"
+  ],
+  "sources": [
+   "MEB MTSK Trafik Adabı dersi öğretim programı",
+   "Karayolları Trafik Yönetmeliği md. 127 ve 144"
+  ]
+ },
+ {
+  "id": "tr_ta_yaya_01",
+  "category": "Trafik Adabi",
+  "module": "Trafik Adabı",
+  "order": 59,
+  "title": "Yaya, bisikletli ve motosikletliye saygı",
+  "minutes": 8,
+  "summary": "Trafiğin korunmasız kullanıcıları olan yaya, bisikletli ve motosikletlilere karşı sürücünün sorumluluklarını açıklar.",
+  "sections": [
+   {
+    "heading": "Korunmasız yol kullanıcıları",
+    "body": "Yayalar, bisikletliler ve motosikletliler çarpışmada araç gövdesinin korumasından yoksundur; bu nedenle düşük hızdaki bir çarpma bile ağır sonuçlar doğurabilir. Sürücü yaya geçitlerinde ve kavşaklarda yayalara yol verir, kaldırımı ve yaya yollarını araçla işgal etmez, su birikintisinden geçerken yayalara su sıçratmamak için yavaşlar. Çocuklar ve yaşlılar mesafeyi ve hızı doğru tahmin edemeyebilir; okul ve park çevrelerinde ekstra dikkat gerekir.",
+    "bullets": [
+     "Korunmasız kullanıcı: yaya, bisikletli, motosikletli.",
+     "Kaldırıma park etme.",
+     "Su sıçratma."
+    ]
+   },
+   {
+    "heading": "Bisikletli ve motosikletli",
+    "body": "Bisikletliyi geçerken yeterli yanal mesafe bırakılır ve geçtikten hemen sonra önüne kırılmaz. Sağa dönmeden önce sağ aynadan ve omuz üzerinden bisikletli ve motosikletli kontrol edilir. Park etmiş araçtan inerken kapı açılmadan önce arkadan bisikletli veya araç gelip gelmediğine bakılır; yönetmelik kapıyı trafiği tehlikeye sokacak şekilde açmayı yasaklar. Motosikletliler küçük oldukları için aynalarda kolayca kaybolabilir; şerit değiştirmeden önce kör nokta kontrol edilmelidir.",
+    "bullets": [
+     "Bisikletliyi geçerken geniş mesafe.",
+     "Kapıyı açmadan önce arkaya bak.",
+     "Kör nokta kontrolü."
+    ]
+   }
+  ],
+  "key_points": [
+   "Korunmasız yol kullanıcılarına karşı ekstra dikkat gerekir.",
+   "Kapı açmadan önce arkadan gelen kontrol edilir.",
+   "Sağa dönerken bisikletliye yol verilir."
+  ],
+  "exam_tips": [
+   "'Bisikletliyi korna çalarak uyar' cevabı genellikle yanlıştır; mesafe ve sabır doğrudur.",
+   "Kaldırıma park, yaya hakkının gaspıdır."
+  ],
+  "tags": [
+   "yaya",
+   "bisiklet",
+   "motosiklet"
+  ],
+  "sources": [
+   "MEB MTSK Trafik Adabı dersi öğretim programı",
+   "Karayolları Trafik Yönetmeliği md. 102, 110, 115, 145, 146"
+  ]
  }
 ]
