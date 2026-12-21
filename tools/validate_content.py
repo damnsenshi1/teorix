@@ -30,6 +30,11 @@ BANNED_STEMS = [
     r"welche aussage .* ist richtig zu",
 ]
 # Obviously absurd distractors the spec forbids.
+# Question text that points at a picture must carry a valid visual_key.
+IMAGE_REFERENCES = [
+    r"görseldeki", r"şekildeki", r"resimdeki", r"levhadan sonra",
+    r"\bthis sign\b", r"\bshown\b", r"dieses (verkehrs)?zeichen", r"\bdit bord\b", r"afgebeeld",
+]
 BANNED_DISTRACTORS = [
     r"kurallar göz ardı edilebilir",
     r"yalnız yeni sürücüler için bağlayıcı",
@@ -52,6 +57,8 @@ def check_pack(pack: str) -> tuple[list[str], list[str], dict]:
     lessons = load(f"lessons_{pack}.json") or []
     questions = load(f"questions_{pack}.json") or []
     lesson_ids = {l.get("id") for l in lessons}
+    signs = load(f"traffic_signs_{pack}.json") or []
+    sign_ids = {s.get("id") for s in signs}
 
     # ---- lessons
     seen_sentences: dict[str, str] = {}
@@ -115,6 +122,11 @@ def check_pack(pack: str) -> tuple[list[str], list[str], dict]:
         for o in opts:
             if any(re.search(p, o.lower()) for p in BANNED_DISTRACTORS):
                 errors.append(f"{qid}: absurd distractor '{o[:50]}'")
+        vk = q.get("visual_key")
+        if vk and vk not in sign_ids:
+            errors.append(f"{qid}: visual_key '{vk}' is not a known sign")
+        if not vk and any(re.search(p, text) for p in IMAGE_REFERENCES):
+            errors.append(f"{qid}: text refers to a picture but visual_key is missing")
         expl = (q.get("explanation") or "").strip()
         if expl and opts[ci].strip() and opts[ci].strip() in expl and len(opts[ci]) > 30:
             warnings.append(f"{qid}: explanation repeats the correct option verbatim")
