@@ -499,7 +499,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
                   Icon(passed ? Icons.verified_rounded : Icons.info_outline_rounded, color: passed ? TxColors.green : TxColors.gold),
                   const SizedBox(width: 10),
                   Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text('${profile.flag} ${profile.localizedCountryName(AppSettingsService.instance.locale)} • ${profile.examAuthority}', style: const TextStyle(fontWeight: FontWeight.w900)),
+                    Text('${profile.flag} ${profile.localizedCountryName(AppSettingsService.instance.locale)} • ${profile.localizedLicenseLabel(AppSettingsService.instance.locale)}', style: const TextStyle(fontWeight: FontWeight.w900)),
                     const SizedBox(height: 4),
                     Text(profile.passRuleSummary(AppSettingsService.instance.locale), style: const TextStyle(color: TxColors.muted, fontSize: 11, height: 1.35)),
                     if (profile.passRuleType == PassRuleType.germanPenalty)
