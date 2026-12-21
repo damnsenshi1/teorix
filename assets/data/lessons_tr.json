@@ -2039,5 +2039,184 @@
    "Sağlık Bakanlığı Temel İlk Yardım Eğitimi (hasta/yaralı taşıma ve trafik kazaları)",
    "Sağlık Bakanlığı İlk Yardım Uygulamaları Beceri Rehberi ve İlk Yardım Eğitim Kitabı (Eylül 2025)"
   ]
+ },
+ {
+  "id": "tr_at_motor_01",
+  "category": "Arac Teknigi",
+  "module": "Motor",
+  "order": 45,
+  "title": "Motorun çalışma prensibi",
+  "minutes": 9,
+  "summary": "Dört zamanlı motorun çalışma sırasını, benzinli ve dizel motorların ateşleme farkını ve temel motor parçalarını açıklar.",
+  "sections": [
+   {
+    "heading": "Dört zaman",
+    "body": "Otomobillerde kullanılan içten yanmalı motorlar çoğunlukla dört zamanlıdır. Emme zamanında piston aşağı inerken silindire hava veya hava-yakıt karışımı alınır; sıkıştırma zamanında piston yukarı çıkarak karışımı sıkıştırır; iş (ateşleme-genişleme) zamanında yanan karışım pistonu aşağı iter ve güç bu zamanda üretilir; egzoz zamanında yanmış gazlar dışarı atılır. Pistonun doğrusal hareketi biyel kolu aracılığıyla krank milinde dönme hareketine çevrilir.",
+    "bullets": [
+     "Emme → sıkıştırma → iş → egzoz.",
+     "Güç yalnız iş zamanında üretilir.",
+     "Krank mili doğrusal hareketi dönmeye çevirir."
+    ]
+   },
+   {
+    "heading": "Benzinli ve dizel",
+    "body": "Benzinli motorda sıkıştırılmış hava-yakıt karışımı buji kıvılcımıyla ateşlenir. Dizel motorda ise yüksek oranda sıkıştırılarak ısınan havanın içine püskürtülen yakıt kendiliğinden tutuşur; bu nedenle dizel motorda buji yoktur. Dizel motorlarda soğuk havada ilk çalıştırmayı kolaylaştırmak için kızdırma bujileri kullanılır; gösterge panelindeki kızdırma lambası sönmeden marş yapılmaması önerilir.",
+    "bullets": [
+     "Benzinli: buji ile ateşleme.",
+     "Dizel: sıkıştırma ile kendiliğinden ateşleme.",
+     "Kızdırma bujisi soğuk çalıştırmaya yardım eder."
+    ]
+   }
+  ],
+  "key_points": [
+   "Dört zaman: emme, sıkıştırma, iş, egzoz.",
+   "Dizel motorda buji yoktur; yakıt sıkıştırılan sıcak havada tutuşur.",
+   "Kızdırma bujisi dizelde soğuk çalıştırma içindir."
+  ],
+  "exam_tips": [
+   "'Gücün üretildiği zaman' sorusunun cevabı iş (ateşleme) zamanıdır.",
+   "Kızdırma bujisini benzinli motorun bujisiyle karıştırma."
+  ],
+  "tags": [
+   "motor",
+   "dört zaman"
+  ],
+  "sources": [
+   "MEB MTSK Araç Tekniği dersi"
+  ]
+ },
+ {
+  "id": "tr_at_sogutma_01",
+  "category": "Arac Teknigi",
+  "module": "Motor",
+  "order": 46,
+  "title": "Soğutma sistemi ve hararet",
+  "minutes": 8,
+  "summary": "Soğutma sisteminin parçalarını, antifrizin görevini, termostatın çalışmasını ve hararet durumunda yapılacakları öğretir.",
+  "sections": [
+   {
+    "heading": "Sistemin parçaları",
+    "body": "Motorun aşırı ısınmasını önleyen sıvı soğutma sistemi; su pompası, radyatör, termostat, fan, hortumlar ve genleşme kabından oluşur. Termostat, motor soğukken soğutma sıvısının radyatöre gitmesini engelleyerek motorun çabuk ısınmasını sağlar; motor çalışma sıcaklığına gelince açılır. Antifriz soğutma sıvısının donmasını ve sistemin paslanmasını önler, kaynama noktasını da yükseltir; bu yüzden yalnız kışın değil yıl boyunca kullanılır.",
+    "bullets": [
+     "Termostat: soğuk motorda radyatör yolunu kapatır.",
+     "Antifriz: donma + paslanmaya karşı, yıl boyu."
+    ]
+   },
+   {
+    "heading": "Hararet olduğunda",
+    "body": "Hararet göstergesi kırmızı bölgeye çıkar veya uyarı lambası yanarsa sürücü güvenli bir yerde durup motoru soğumaya bırakır. Sıcak motorda radyatör veya genleşme kabı kapağı açılmaz; sistem basınç altındadır ve kaynar sıvı fışkırarak yanığa yol açabilir. Soğutma sıvısı seviyesi motor soğukken genleşme kabındaki MIN ve MAX işaretleri arasında olmalıdır. Hararet; sıvı eksikliği, fan veya termostat arızası, kopmuş kayış ya da hortum kaçağı gibi nedenlerden olabilir.",
+    "bullets": [
+     "Sıcak motorda kapak açılmaz.",
+     "Sıvı seviyesi soğukken kontrol edilir.",
+     "Hararette güvenli yerde dur."
+    ]
+   }
+  ],
+  "key_points": [
+   "Antifriz donmayı ve paslanmayı önler.",
+   "Termostat motorun çabuk ısınmasını sağlar.",
+   "Sıcak motorda radyatör kapağı açılmaz."
+  ],
+  "exam_tips": [
+   "'Antifriz yalnız kışın kullanılır' ifadesi yanlıştır.",
+   "Hararette kapağı açıp su eklemek tehlikeli ve yanlış cevaptır."
+  ],
+  "tags": [
+   "soğutma",
+   "antifriz",
+   "hararet"
+  ],
+  "sources": [
+   "MEB MTSK Araç Tekniği dersi"
+  ]
+ },
+ {
+  "id": "tr_at_yaglama_01",
+  "category": "Arac Teknigi",
+  "module": "Motor",
+  "order": 47,
+  "title": "Yağlama sistemi",
+  "minutes": 8,
+  "summary": "Motor yağının görevlerini, yağ seviyesinin doğru ölçülmesini ve yağ basınç uyarı lambası yandığında yapılacakları açıklar.",
+  "sections": [
+   {
+    "heading": "Yağın görevleri",
+    "body": "Motor yağı hareketli parçalar arasındaki sürtünmeyi ve aşınmayı azaltır, parçaların ısısını alarak soğutmaya yardımcı olur, metal ve yanma artıklarını taşıyarak temizler, piston ile silindir arasında sızdırmazlığa katkı sağlar ve paslanmayı önler. Yağ pompası yağı karterden alıp basınçla yağ kanallarına gönderir; yağ filtresi yağdaki kirleri tutar. Yağ ve yağ filtresi, üreticinin belirttiği kilometre veya süre dolduğunda değiştirilir.",
+    "bullets": [
+     "Yağ: azalt (sürtünme), soğut, temizle, sızdırmazlık.",
+     "Filtre yağla birlikte değişir."
+    ]
+   },
+   {
+    "heading": "Seviye ve basınç",
+    "body": "Yağ seviyesi araç düz zemindeyken, motor durdurulup yağın kartere inmesi için bir süre beklendikten sonra yağ çubuğuyla ölçülür; seviye çubuktaki MIN ve MAX işaretleri arasında olmalıdır. Fazla yağ da az yağ kadar zararlıdır. Seyir hâlinde yağ basınç uyarı lambası (kırmızı yağdanlık) yanarsa motor yağlanmıyor demektir: sürücü güvenli bir yerde durup motoru hemen kapatır; motor çalıştırılmaya devam edilirse ağır hasar görür.",
+    "bullets": [
+     "Ölçüm: düz zemin, motor durmuş, beklenmiş.",
+     "Yağ basınç lambası → dur, motoru kapat."
+    ]
+   }
+  ],
+  "key_points": [
+   "Yağ seviyesi düz zeminde ve motor durmuşken ölçülür.",
+   "Yağ basınç lambası seyir hâlinde yanarsa motor hemen durdurulur.",
+   "Yağ filtresi yağla birlikte değiştirilir."
+  ],
+  "exam_tips": [
+   "Kırmızı yağdanlık lambası 'yağ eksik olabilir' değil 'basınç yok' demektir; sürüşe devam edilmez.",
+   "Yağın görevleri arasında 'yakıtı ateşlemek' yoktur."
+  ],
+  "tags": [
+   "yağlama",
+   "motor yağı"
+  ],
+  "sources": [
+   "MEB MTSK Araç Tekniği dersi"
+  ]
+ },
+ {
+  "id": "tr_at_elektrik_01",
+  "category": "Arac Teknigi",
+  "module": "Elektrik ve Yakıt",
+  "order": 48,
+  "title": "Akü, şarj sistemi ve sigortalar",
+  "minutes": 8,
+  "summary": "Akü, alternatör ve sigortaların görevlerini, şarj uyarı lambasını ve akü takviyesinin güvenli yapılışını açıklar.",
+  "sections": [
+   {
+    "heading": "Akü ve şarj",
+    "body": "Akü, motor çalışmadan önce marş motoruna ve elektrikli donanıma enerji sağlar. Motor çalıştıktan sonra elektrik ihtiyacını alternatör (şarj dinamosu) karşılar ve aküyü şarj eder; alternatör genellikle motordan kayışla hareket alır. Seyir hâlinde şarj uyarı lambası (kırmızı akü simgesi) yanarsa akü şarj edilmiyordur; sebep alternatör arızası veya kopmuş kayış olabilir ve kayış koptuysa su pompası da durabileceği için hararet riski doğar.",
+    "bullets": [
+     "Akü: marş ve motor kapalıyken enerji.",
+     "Alternatör: motor çalışırken elektrik üretir.",
+     "Şarj lambası yanarsa kayış/alternatör kontrol."
+    ]
+   },
+   {
+    "heading": "Takviye ve sigorta",
+    "body": "Akü takviyesinde önce kırmızı kablo boş akünün artı (+) kutbuna, sonra dolu akünün artı kutbuna bağlanır; siyah kablo dolu akünün eksi (−) kutbuna, diğer ucu da boş aküsü olan aracın motor gövdesindeki boyasız metal bir noktaya bağlanır. Akü gaz çıkarabildiği için yakınında kıvılcım ve sigaradan kaçınılır. Sigortalar elektrik devrelerini aşırı akıma karşı korur; atan sigorta aynı amper değerinde yenisiyle değiştirilir, tel veya daha yüksek amperli sigorta takılmaz.",
+    "bullets": [
+     "Takviye: + → +, − → motor gövdesi.",
+     "Sigorta aynı amperle değişir.",
+     "Akü yanında kıvılcım yok."
+    ]
+   }
+  ],
+  "key_points": [
+   "Motor çalışırken elektriği alternatör üretir.",
+   "Şarj lambası seyirde yanarsa akü şarj olmuyordur.",
+   "Sigorta aynı amper değeriyle değiştirilir."
+  ],
+  "exam_tips": [
+   "Takviyede eksi kablonun son ucu boş akünün kutbuna değil motor gövdesine bağlanır.",
+   "Sigorta yerine tel takmak yangına yol açar."
+  ],
+  "tags": [
+   "akü",
+   "alternatör",
+   "sigorta"
+  ],
+  "sources": [
+   "MEB MTSK Araç Tekniği dersi"
+  ]
  }
 ]

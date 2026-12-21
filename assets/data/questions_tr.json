@@ -8492,5 +8492,657 @@
    "olay yeri"
   ],
   "visual_key": null
+ },
+ {
+  "id": "tr_at_motor_01_q01",
+  "lesson_id": "tr_at_motor_01",
+  "category": "Arac Teknigi",
+  "text": "Dört zamanlı motorda zamanların doğru sırası hangisidir?",
+  "options": [
+   "Emme – sıkıştırma – iş – egzoz",
+   "Sıkıştırma – emme – egzoz – iş",
+   "Emme – iş – sıkıştırma – egzoz",
+   "Egzoz – iş – emme – sıkıştırma"
+  ],
+  "correct_index": 0,
+  "explanation": "Karışım önce alınır, sıkıştırılır, yakılır, sonra atılır.",
+  "rule": "Dört zamanlı motorda sıra emme, sıkıştırma, iş (ateşleme-genişleme) ve egzozdur.",
+  "option_notes": [
+   "Doğru. Çevrim bu sırayla tekrarlanır.",
+   "Karışım alınmadan sıkıştırılamaz; sıra hatalıdır.",
+   "Karışım sıkıştırılmadan ateşlenmez.",
+   "Bu sıra motorun çalışma mantığına aykırıdır."
+  ],
+  "tip": "Al – sık – yak – at.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "dört zaman"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_motor_01_q02",
+  "lesson_id": "tr_at_motor_01",
+  "category": "Arac Teknigi",
+  "text": "Dört zamanlı motorda güç hangi zamanda üretilir?",
+  "options": [
+   "Emme zamanında",
+   "Sıkıştırma zamanında",
+   "İş (ateşleme-genişleme) zamanında",
+   "Egzoz zamanında"
+  ],
+  "correct_index": 2,
+  "explanation": "Diğer üç zaman, iş zamanında üretilen enerjiyle yürür.",
+  "rule": "Güç, yanan karışımın pistonu aşağı ittiği iş zamanında üretilir.",
+  "option_notes": [
+   "Emme zamanında silindire karışım alınır; güç üretilmez.",
+   "Sıkıştırma zamanında motor enerji harcar.",
+   "Doğru. Yanan karışım pistonu iterek gücü üretir.",
+   "Egzoz zamanında yanmış gazlar dışarı atılır."
+  ],
+  "tip": "İş zamanı işi yapar.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "dört zaman"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_motor_01_q03",
+  "lesson_id": "tr_at_motor_01",
+  "category": "Arac Teknigi",
+  "text": "Dizel motorlarda yakıtın tutuşması nasıl gerçekleşir?",
+  "options": [
+   "Buji kıvılcımıyla",
+   "Silindir kapağındaki kızdırma bujisinin her zamanda sürekli kıvılcım çakmasıyla, tıpkı benzinlideki gibi",
+   "Egzoz gazının yakıtı ısıtmasıyla",
+   "Yüksek oranda sıkıştırılıp ısınan havanın içine püskürtülen yakıtın kendiliğinden tutuşmasıyla"
+  ],
+  "correct_index": 3,
+  "explanation": "Dizelde sıkıştırma oranı benzinliden çok yüksektir.",
+  "rule": "Dizel motorda yakıt, sıkıştırılarak ısınan havanın içine püskürtülür ve kendiliğinden tutuşur.",
+  "option_notes": [
+   "Buji ile ateşleme benzinli motorların özelliğidir.",
+   "Kızdırma bujisi kıvılcım üretmez, yalnız ilk çalıştırmada ısıtma yapar.",
+   "Egzoz gazı ateşleme kaynağı değildir.",
+   "Doğru. Dizel motorlar sıkıştırma ateşlemelidir."
+  ],
+  "tip": "Dizel: sık, ısıt, püskürt.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "dizel"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_motor_01_q04",
+  "lesson_id": "tr_at_motor_01",
+  "category": "Arac Teknigi",
+  "text": "Benzinli motorlarda sıkıştırılmış karışımı ateşleyen parça hangisidir?",
+  "options": [
+   "Buji",
+   "Kızdırma bujisi",
+   "Enjektör",
+   "Termostat"
+  ],
+  "correct_index": 0,
+  "explanation": "Buji arızası motorun tekleme yapmasına yol açar.",
+  "rule": "Benzinli motorda sıkıştırılmış hava-yakıt karışımı buji kıvılcımıyla ateşlenir.",
+  "option_notes": [
+   "Doğru. Buji, elektrik kıvılcımıyla karışımı ateşler.",
+   "Kızdırma bujisi dizel motorlarda soğuk çalıştırmaya yardım eder.",
+   "Enjektör yakıtı püskürtür; ateşlemez.",
+   "Termostat soğutma sisteminin parçasıdır."
+  ],
+  "tip": "Benzin + kıvılcım = buji.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "buji",
+   "ateşleme"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_motor_01_q05",
+  "lesson_id": "tr_at_motor_01",
+  "category": "Arac Teknigi",
+  "text": "Dizel motorlu bir araçta soğuk havada gösterge panelindeki kızdırma lambası yanarken doğru davranış hangisidir?",
+  "options": [
+   "Lamba yanarken art arda uzun süre marş yapmak",
+   "Lamba sönene kadar beklemek, sonra marş yapmak",
+   "Kızdırma lambası yandığında motorun arızalı olduğunu kabul edip çekici çağırmak",
+   "Gaza sonuna kadar basarak marş yapmak"
+  ],
+  "correct_index": 1,
+  "explanation": "Kızdırma süresi dış sıcaklığa göre değişir.",
+  "rule": "Dizel motorlarda kızdırma bujileri soğuk havada ilk çalıştırmayı kolaylaştırır; kızdırma lambası sönmeden marş yapılmaması önerilir.",
+  "option_notes": [
+   "Uzun marş aküyü ve marş motorunu yorar.",
+   "Doğru. Lamba söndüğünde kızdırma bujileri silindirleri yeterince ısıtmıştır.",
+   "Kontak açılınca bir süre yanması normaldir.",
+   "Gaza basmak dizelde ilk çalıştırmayı kolaylaştırmaz."
+  ],
+  "tip": "Kızdırma lambası sönsün, marş sonra.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "hard",
+  "tags": [
+   "kızdırma",
+   "dizel"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_motor_01_q06",
+  "lesson_id": "tr_at_motor_01",
+  "category": "Arac Teknigi",
+  "text": "Pistonun doğrusal (aşağı-yukarı) hareketini dönme hareketine çeviren parça hangisidir?",
+  "options": [
+   "Eksantrik (kam) mili",
+   "Krank mili",
+   "Diferansiyel",
+   "Debriyaj"
+  ],
+  "correct_index": 1,
+  "explanation": "Krank milinin dönüşü volana ve oradan aktarma organlarına iletilir.",
+  "rule": "Pistonun doğrusal hareketi biyel kolu aracılığıyla krank milinde dönme hareketine çevrilir.",
+  "option_notes": [
+   "Eksantrik mili supapları açıp kapatır.",
+   "Doğru. Biyel kolu ile bağlı krank mili dönme hareketi üretir.",
+   "Diferansiyel tekerlekler arasındaki dönüş farkını dengeler.",
+   "Debriyaj motor ile vites kutusu arasındaki bağlantıyı keser/bağlar."
+  ],
+  "tip": "Piston iter, krank döner.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "krank mili"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_sogutma_01_q01",
+  "lesson_id": "tr_at_sogutma_01",
+  "category": "Arac Teknigi",
+  "text": "Soğutma sıvısına antifriz katılmasının amacı nedir?",
+  "options": [
+   "Motor yağının ömrünü uzatıp kirlenmesini önlemek",
+   "Yakıt tasarrufu sağlamak",
+   "Donmayı ve paslanmayı önlemek",
+   "Fren sistemini korumak"
+  ],
+  "correct_index": 2,
+  "explanation": "Antifriz yıl boyunca sistemde kalmalıdır.",
+  "rule": "Antifriz soğutma sıvısının donmasını ve sistemin paslanmasını önler, kaynama noktasını yükseltir.",
+  "option_notes": [
+   "Antifriz yağlama sistemiyle ilgili değildir.",
+   "Antifrizin yakıt tüketimine doğrudan etkisi yoktur.",
+   "Doğru. Antifriz donma noktasını düşürür ve korozyonu önler.",
+   "Fren sisteminde fren hidroliği kullanılır, antifriz değil."
+  ],
+  "tip": "Antifriz = donmaz + paslanmaz.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "antifriz"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_sogutma_01_q02",
+  "lesson_id": "tr_at_sogutma_01",
+  "category": "Arac Teknigi",
+  "text": "Soğutma sisteminde termostatın görevi nedir?",
+  "options": [
+   "Motor yağını soğutmak",
+   "Soğutma sıvısını pompalamak",
+   "Motor soğukken sıvının radyatöre gitmesini engelleyip çabuk ısınmasını sağlamak",
+   "Radyatörün önündeki havayı emip motor bloğuna yönlendirmek"
+  ],
+  "correct_index": 2,
+  "explanation": "Termostat açık kalırsa motor geç ısınır, kapalı kalırsa hararet yapar.",
+  "rule": "Termostat, motor soğukken radyatör yolunu kapatır; motor çalışma sıcaklığına ulaşınca açılır.",
+  "option_notes": [
+   "Termostat soğutma sıvısının akışını düzenler; yağı soğutmaz.",
+   "Sıvıyı su pompası dolaştırır.",
+   "Doğru. Termostat çalışma sıcaklığında açılır.",
+   "Radyatörden hava akışını fan sağlar."
+  ],
+  "tip": "Termostat = soğutmanın kapısı.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "termostat"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_sogutma_01_q03",
+  "lesson_id": "tr_at_sogutma_01",
+  "category": "Arac Teknigi",
+  "text": "Hararet yapmış bir motorda aşağıdakilerden hangisi yapılmamalıdır?",
+  "options": [
+   "Motor sıcakken radyatör kapağını açmak",
+   "Güvenli bir yerde durmak",
+   "Motorun soğumasını beklemek",
+   "Arızanın nedenini servise kontrol ettirmek"
+  ],
+  "correct_index": 0,
+  "explanation": "Soğutma sistemi çalışma sıcaklığında basınç altındadır.",
+  "rule": "Sıcak motorda radyatör veya genleşme kabı kapağı açılmaz.",
+  "option_notes": [
+   "Doğru. Basınçlı kaynar sıvı fışkırarak ağır yanığa yol açabilir.",
+   "Güvenli yerde durmak doğru davranıştır.",
+   "Soğumayı beklemek doğrudur.",
+   "Servis kontrolü doğru bir adımdır."
+  ],
+  "tip": "Sıcak radyatör = kapağa dokunma.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "hararet",
+   "güvenlik"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_sogutma_01_q04",
+  "lesson_id": "tr_at_sogutma_01",
+  "category": "Arac Teknigi",
+  "text": "Soğutma sıvısı seviyesi ne zaman ve nereden kontrol edilir?",
+  "options": [
+   "Motor soğukken genleşme kabındaki MIN-MAX işaretlerinden",
+   "Motor çalışırken radyatör kapağı açılarak",
+   "Uzun yoldan hemen sonra yağ çubuğuyla",
+   "Egzozdan çıkan buhara bakılarak"
+  ],
+  "correct_index": 0,
+  "explanation": "Seviye MIN altına inmişse kaçak araştırılmalıdır.",
+  "rule": "Soğutma sıvısı seviyesi motor soğukken genleşme kabındaki MIN ve MAX işaretleri arasında olmalıdır.",
+  "option_notes": [
+   "Doğru. Soğuk motorda okunan seviye doğrudur ve kapak güvenle açılır.",
+   "Çalışan ve sıcak motorda kapak açmak tehlikelidir.",
+   "Yağ çubuğu motor yağını ölçer; soğutma sıvısını değil.",
+   "Buhar, seviye hakkında güvenilir bilgi vermez."
+  ],
+  "tip": "Soğuk motor, MIN-MAX arası.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "soğutma sıvısı"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_sogutma_01_q05",
+  "lesson_id": "tr_at_sogutma_01",
+  "category": "Arac Teknigi",
+  "text": "Termostatı kapalı konumda arızalanan bir motorda hangi sorun ortaya çıkar?",
+  "options": [
+   "Motor hiçbir zaman ısınmaz",
+   "Yağ basıncı artar",
+   "Motor hararet yapar",
+   "Akü şarj olmaz"
+  ],
+  "correct_index": 2,
+  "explanation": "Kapalı kalan termostat soğutma devresini keser.",
+  "rule": "Termostat motor soğukken radyatör yolunu kapatır; kapalı kalırsa sıvı radyatöre gidemez ve motor aşırı ısınır.",
+  "option_notes": [
+   "Hiç ısınmama, termostatın açık kalması hâlinde görülür.",
+   "Termostat yağ basıncını belirlemez.",
+   "Doğru. Sıvı radyatöre gidemediği için soğutulamaz.",
+   "Şarj sorunu alternatör ve kayışla ilgilidir."
+  ],
+  "tip": "Kapı kapalı kaldıysa içerisi ısınır.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "hard",
+  "tags": [
+   "termostat",
+   "hararet"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_sogutma_01_q06",
+  "lesson_id": "tr_at_sogutma_01",
+  "category": "Arac Teknigi",
+  "text": "Antifriz kullanımı için doğru ifade hangisidir?",
+  "options": [
+   "Yalnız kış aylarında kullanılmalıdır",
+   "Yazın sistemden boşaltılıp yerine yalnız saf su konmalıdır",
+   "Yalnız dizel motorlarda kullanılmalıdır",
+   "Yaz-kış soğutma sisteminde bulunmalıdır"
+  ],
+  "correct_index": 3,
+  "explanation": "Antifriz oranı kullanım kılavuzuna göre ayarlanır.",
+  "rule": "Antifriz donmayı ve paslanmayı önlediğinden yıl boyunca kullanılır.",
+  "option_notes": [
+   "Antifriz yazın da korozyonu önler ve kaynamayı geciktirir.",
+   "Yalnız su paslanmaya ve kireçlenmeye yol açar.",
+   "Antifriz tüm sıvı soğutmalı motorlarda kullanılır.",
+   "Doğru. Antifriz paslanmayı da önlediği için yıl boyu kullanılır."
+  ],
+  "tip": "Antifriz mevsimlik değil, yıllıktır.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "antifriz"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_yaglama_01_q01",
+  "lesson_id": "tr_at_yaglama_01",
+  "category": "Arac Teknigi",
+  "text": "Motor yağı seviyesi hangi koşulda ölçülmelidir?",
+  "options": [
+   "Araç düz zeminde ve motor durdurulup bir süre beklendikten sonra",
+   "Motor çalışırken ve yokuş yukarı park edilmişken",
+   "Uzun yoldan hemen sonra motor kapatılır kapatılmaz",
+   "Araç yan yatık bir kaldırımda dururken"
+  ],
+  "correct_index": 0,
+  "explanation": "Doğru ölçüm, gereksiz yağ eklemeyi veya eksikliği gözden kaçırmayı önler.",
+  "rule": "Yağ seviyesi araç düz zemindeyken, motor durdurulup bir süre beklendikten sonra yağ çubuğuyla ölçülür.",
+  "option_notes": [
+   "Doğru. Yağın kartere inmesi beklenir ve eğim ölçümü bozmaz.",
+   "Çalışan motorda yağ kanallarda dolaşır; ölçüm yanıltıcı olur.",
+   "Yağ henüz kartere inmediği için seviye düşük görünür.",
+   "Eğim yağ seviyesini yanlış gösterir."
+  ],
+  "tip": "Düz zemin, soğuk motor, çubuk.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "yağ seviyesi"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_yaglama_01_q02",
+  "lesson_id": "tr_at_yaglama_01",
+  "category": "Arac Teknigi",
+  "text": "Seyir hâlindeyken yağ basınç uyarı lambası yanarsa sürücü ne yapmalıdır?",
+  "options": [
+   "Güvenli bir yerde durup motoru hemen kapatmalıdır",
+   "En yakın servise kadar yüksek devirde gitmelidir",
+   "Lamba sönene kadar beklemeden yoluna devam etmelidir",
+   "Radyatöre su eklemelidir"
+  ],
+  "correct_index": 0,
+  "explanation": "Kırmızı uyarı lambaları sürüşün durdurulmasını gerektiren arızaları gösterir.",
+  "rule": "Seyir hâlinde yağ basınç lambası yanarsa motor yağlanmıyordur; güvenli yerde durulup motor kapatılır.",
+  "option_notes": [
+   "Doğru. Yağlanmayan motor kısa sürede ağır hasar görür.",
+   "Yüksek devir yağsız motorun hasarını hızlandırır.",
+   "Lambanın uyarısını görmezden gelmek motoru kullanılmaz hâle getirebilir.",
+   "Yağ basıncı soğutma suyuyla ilgili değildir."
+  ],
+  "tip": "Kırmızı yağdanlık = kontak kapat.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "yağ basıncı",
+   "gösterge"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_yaglama_01_q03",
+  "lesson_id": "tr_at_yaglama_01",
+  "category": "Arac Teknigi",
+  "text": "Aşağıdakilerden hangisi motor yağının görevlerinden biri değildir?",
+  "options": [
+   "Sürtünmeyi azaltmak",
+   "Yakıtı ateşlemek",
+   "Motor parçalarını soğutmaya yardım etmek",
+   "Motoru temizlemek"
+  ],
+  "correct_index": 1,
+  "explanation": "Yağ sürtünmeyi azaltır, soğutur, temizler ve sızdırmazlığa yardım eder.",
+  "rule": "Motor yağı sürtünme ve aşınmayı azaltır, soğutmaya yardım eder, temizler, sızdırmazlık sağlar ve paslanmayı önler.",
+  "option_notes": [
+   "Sürtünmeyi azaltmak yağın temel görevidir.",
+   "Doğru. Ateşleme buji veya sıkıştırma ile olur; yağın görevi değildir.",
+   "Yağ parçaların ısısını alır.",
+   "Yağ artıkları taşıyarak temizler."
+  ],
+  "tip": "Yağ ateşlemez, korur.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "motor yağı"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_yaglama_01_q04",
+  "lesson_id": "tr_at_yaglama_01",
+  "category": "Arac Teknigi",
+  "text": "Yağ seviyesinin yağ çubuğundaki MAX işaretinin üzerinde olması hangi sonuca yol açabilir?",
+  "options": [
+   "Motorun daha iyi yağlanıp ömrünün uzamasına",
+   "Yakıt tüketiminin belirgin şekilde azalmasına",
+   "Contalarda sızıntı ve motorda hasar gibi sorunlara",
+   "Soğutma sıvısının donmasının önlenmesine"
+  ],
+  "correct_index": 2,
+  "explanation": "Seviye MIN ile MAX arasında tutulmalıdır.",
+  "rule": "Yağ seviyesi çubuktaki MIN ve MAX işaretleri arasında olmalıdır; fazla yağ da motora zarar verir.",
+  "option_notes": [
+   "Fazla yağ köpürme ve basınç sorunlarına yol açar.",
+   "Fazla yağ tüketimi azaltmaz.",
+   "Doğru. Fazla yağ da az yağ kadar zararlıdır.",
+   "Yağ seviyesi soğutma sıvısını etkilemez."
+  ],
+  "tip": "MAX'ın üstü de tehlike.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "hard",
+  "tags": [
+   "yağ seviyesi"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_yaglama_01_q05",
+  "lesson_id": "tr_at_yaglama_01",
+  "category": "Arac Teknigi",
+  "text": "Motor yağındaki kirleri tutan parça hangisidir?",
+  "options": [
+   "Hava filtresi",
+   "Yakıt filtresi",
+   "Yağ filtresi",
+   "Polen filtresi"
+  ],
+  "correct_index": 2,
+  "explanation": "Kirli filtre yağ dolaşımını zayıflatır.",
+  "rule": "Yağ filtresi yağdaki kirleri tutar; yağ değişiminde birlikte değiştirilir.",
+  "option_notes": [
+   "Hava filtresi motora giren havayı temizler.",
+   "Yakıt filtresi yakıttaki kirleri tutar.",
+   "Doğru. Yağ filtresi kirleri tutar ve yağla birlikte değiştirilir.",
+   "Polen filtresi kabine giren havayı temizler."
+  ],
+  "tip": "Yağın süzgeci yağ filtresi.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "yağ filtresi"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_elektrik_01_q01",
+  "lesson_id": "tr_at_elektrik_01",
+  "category": "Arac Teknigi",
+  "text": "Motor çalışırken aracın elektrik ihtiyacını karşılayan ve aküyü şarj eden parça hangisidir?",
+  "options": [
+   "Marş motoru",
+   "Distribütör",
+   "Bobin",
+   "Alternatör"
+  ],
+  "correct_index": 3,
+  "explanation": "Alternatör motordan kayışla hareket alır.",
+  "rule": "Motor çalıştıktan sonra elektrik ihtiyacını alternatör karşılar ve aküyü şarj eder.",
+  "option_notes": [
+   "Marş motoru motoru çalıştırmak için elektrik tüketir.",
+   "Distribütör eski sistemlerde ateşleme akımını dağıtır; elektrik üretmez.",
+   "Bobin buji için yüksek gerilim üretir; aküyü şarj etmez.",
+   "Doğru. Alternatör motor çalışırken elektrik üretir."
+  ],
+  "tip": "Akü depolar, alternatör üretir.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "alternatör"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_elektrik_01_q02",
+  "lesson_id": "tr_at_elektrik_01",
+  "category": "Arac Teknigi",
+  "text": "Seyir hâlinde şarj (akü simgeli) uyarı lambası yanarsa ne anlaşılır?",
+  "options": [
+   "Akü tam doludur",
+   "Akü şarj edilmiyordur; alternatör veya kayış arızası olabilir",
+   "Motor yağı azalmıştır ve hemen yağ eklenmelidir",
+   "Yakıt bitmek üzeredir"
+  ],
+  "correct_index": 1,
+  "explanation": "Kayış kopmuşsa su pompası da durabileceğinden hararet riski doğar.",
+  "rule": "Şarj uyarı lambasının seyir hâlinde yanması aküyü şarj eden sistemin çalışmadığını gösterir.",
+  "option_notes": [
+   "Dolu akü uyarı lambası yakmaz.",
+   "Doğru. Şarj lambası şarj sisteminin çalışmadığını gösterir.",
+   "Yağ basıncı ayrı bir lamba ile gösterilir.",
+   "Yakıt seviyesi ayrı bir göstergeyle bildirilir."
+  ],
+  "tip": "Akü lambası = şarj yok.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "şarj lambası",
+   "gösterge"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_elektrik_01_q03",
+  "lesson_id": "tr_at_elektrik_01",
+  "category": "Arac Teknigi",
+  "text": "Akü takviyesi yapılırken siyah (eksi) kablonun son ucu nereye bağlanmalıdır?",
+  "options": [
+   "Aküsü boş aracın motor gövdesindeki boyasız metal bir noktaya",
+   "Boş akünün artı kutbuna",
+   "Dolu akünün artı kutbuna, kırmızı kablonun yanına",
+   "Aracın plastik tamponuna"
+  ],
+  "correct_index": 0,
+  "explanation": "Akü hidrojen gazı çıkarabilir; kıvılcım aküden uzakta olmalıdır.",
+  "rule": "Takviyede kırmızı kablo iki akünün artı kutuplarına; siyah kablo dolu akünün eksisine ve boş aküsü olan aracın motor gövdesine bağlanır.",
+  "option_notes": [
+   "Doğru. Böylece akü yakınında kıvılcım oluşması önlenir.",
+   "Eksi kabloyu artı kutba bağlamak kısa devreye yol açar.",
+   "Eksi kablo artı kutba bağlanmaz.",
+   "Plastik iletken değildir; devre tamamlanmaz."
+  ],
+  "tip": "Son bağlantı aküden uzakta, gövdede.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "hard",
+  "tags": [
+   "akü",
+   "takviye"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_elektrik_01_q04",
+  "lesson_id": "tr_at_elektrik_01",
+  "category": "Arac Teknigi",
+  "text": "Atan bir sigortanın yerine ne takılmalıdır?",
+  "options": [
+   "Aynı amper değerinde yeni bir sigorta",
+   "Daha yüksek amperli bir sigorta",
+   "Bir parça tel",
+   "Hiçbir şey; devre sigortasız kullanılabilir"
+  ],
+  "correct_index": 0,
+  "explanation": "Sigortanın tekrar tekrar atması devrede arıza olduğunu gösterir.",
+  "rule": "Sigortalar elektrik devrelerini aşırı akıma karşı korur; atan sigorta aynı değerdeki sigortayla değiştirilir.",
+  "option_notes": [
+   "Doğru. Sigorta devreye uygun değerde olmalıdır.",
+   "Yüksek amperli sigorta devreyi korumaz, kablolar yanabilir.",
+   "Tel aşırı akımda atmaz ve yangına yol açabilir.",
+   "Sigortasız devre aşırı akıma karşı korumasızdır."
+  ],
+  "tip": "Sigorta değişir, değeri değişmez.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "sigorta"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_elektrik_01_q05",
+  "lesson_id": "tr_at_elektrik_01",
+  "category": "Arac Teknigi",
+  "text": "Motor çalışmıyorken marş motoruna enerji sağlayan parça hangisidir?",
+  "options": [
+   "Alternatör",
+   "Radyatör",
+   "Yağ pompası",
+   "Akü"
+  ],
+  "correct_index": 3,
+  "explanation": "Zayıf akü soğuk havada marşı zorlaştırır.",
+  "rule": "Akü, motor çalışmadan önce marş motoruna ve elektrikli donanıma enerji sağlar.",
+  "option_notes": [
+   "Alternatör ancak motor çalışırken elektrik üretir.",
+   "Radyatör soğutma sisteminin parçasıdır.",
+   "Yağ pompası yağı dolaştırır, elektrik sağlamaz.",
+   "Doğru. Akü marş motoruna ve elektrikli donanıma enerji sağlar."
+  ],
+  "tip": "Marşı akü çevirir.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "easy",
+  "tags": [
+   "akü"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_elektrik_01_q06",
+  "lesson_id": "tr_at_elektrik_01",
+  "category": "Arac Teknigi",
+  "text": "Akü ile çalışırken neden kıvılcım ve açık ateşten uzak durulmalıdır?",
+  "options": [
+   "Akü suyu donabileceği için",
+   "Kıvılcım aküyü aşırı ve kontrolsüz biçimde şarj ettiği için",
+   "Kıvılcım alternatörü bozduğu için",
+   "Akü yanıcı gaz çıkarabildiği için patlama riski olduğundan"
+  ],
+  "correct_index": 3,
+  "explanation": "Akü asidi ve gazı ciddi yaralanmalara yol açabilir.",
+  "rule": "Akü yanıcı gaz çıkarabileceği için yakınında kıvılcım, sigara ve açık ateşten kaçınılır.",
+  "option_notes": [
+   "Akünün donması kıvılcımla ilgili değildir.",
+   "Kıvılcım aküyü şarj etmez.",
+   "Asıl risk akü çevresindeki gazın tutuşmasıdır.",
+   "Doğru. Şarj sırasında akü hidrojen gazı çıkarabilir."
+  ],
+  "tip": "Akü yanında ateş yok.",
+  "source": "MEB MTSK Araç Tekniği dersi",
+  "difficulty": "medium",
+  "tags": [
+   "akü",
+   "güvenlik"
+  ],
+  "visual_key": null
  }
 ]
