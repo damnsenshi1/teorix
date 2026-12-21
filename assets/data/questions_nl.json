@@ -4443,5 +4443,882 @@
    "rangorde"
   ],
   "visual_key": null
+ },
+ {
+  "id": "nl_vd_01_q01",
+  "lesson_id": "nl_vd_01",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je hebt je rijbewijs B al acht jaar. Wat is voor jou het maximaal toegestane alcoholgehalte in het bloed?",
+  "options": [
+   "0,5 promille",
+   "0,2 promille",
+   "0,8 promille"
+  ],
+  "correct_index": 0,
+  "explanation": "Voor ervaren bestuurders is de grens 0,5 promille (220 microgram per liter adem).",
+  "rule": "Rijden met meer dan 0,5 mg alcohol per ml bloed of 220 µg per liter uitgeademde lucht is verboden (WVW 1994 art. 8 lid 2).",
+  "option_notes": [
+   "Goed: ervaren bestuurders mogen maximaal 0,5 promille hebben.",
+   "Fout: 0,2 promille is de limiet voor beginnende bestuurders.",
+   "Fout: 0,8 promille is de grens waarboven het CBR bij ervaren bestuurders een maatregel kan opleggen."
+  ],
+  "tip": "Ervaren 0,5 - beginner 0,2.",
+  "source": "WVW 1994 art. 8",
+  "difficulty": "easy",
+  "tags": [
+   "alcohol"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_01_q02",
+  "lesson_id": "nl_vd_01",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je hebt drie jaar geleden je rijbewijs B gehaald. Wat is jouw alcohollimiet in uitgeademde lucht?",
+  "options": [
+   "88 microgram per liter",
+   "220 microgram per liter",
+   "0 microgram per liter"
+  ],
+  "correct_index": 0,
+  "explanation": "Als beginnend bestuurder geldt voor jou 88 µg/l adem, gelijk aan 0,2 promille in het bloed.",
+  "rule": "Voor beginnende bestuurders geldt een limiet van 88 µg alcohol per liter uitgeademde lucht of 0,2 promille (WVW 1994 art. 8 lid 3).",
+  "option_notes": [
+   "Goed: beginners mogen maximaal 88 µg/l hebben.",
+   "Fout: 220 µg/l is de ademlimiet voor ervaren bestuurders.",
+   "Fout: Nederland kent geen absolute nullimiet voor autobestuurders."
+  ],
+  "tip": "88 = beginner, 220 = ervaren.",
+  "source": "WVW 1994 art. 8",
+  "difficulty": "medium",
+  "tags": [
+   "alcohol",
+   "beginnend bestuurder"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_01_q03",
+  "lesson_id": "nl_vd_01",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Iemand haalde met 17 jaar zijn rijbewijs B via begeleid rijden. Hoe lang geldt voor hem de lagere alcohollimiet van 0,2 promille?",
+  "options": [
+   "Tot zijn 18e verjaardag",
+   "7 jaar na het halen van het rijbewijs",
+   "5 jaar na het halen van het rijbewijs"
+  ],
+  "correct_index": 2,
+  "explanation": "Ook wie het B-rijbewijs op 17-jarige leeftijd haalt, is de eerste 5 jaar beginnend bestuurder.",
+  "rule": "De lagere limiet geldt tot 5 jaar na de afgifte van het eerste rijbewijs B, ook als dat vóór het 18e jaar is afgegeven (WVW 1994 art. 8 lid 3).",
+  "option_notes": [
+   "Fout: de begeleidingsperiode eindigt op 18 jaar, de beginnersperiode niet.",
+   "Fout: 7 jaar geldt alleen in een ander geval: een eerste AM- of T-rijbewijs gehaald vóór je 18e.",
+   "Goed: 5 jaar na het halen van het B-rijbewijs."
+  ],
+  "tip": "Eerste B-rijbewijs = 5 jaar beginner, ook met 17.",
+  "source": "WVW 1994 art. 8 lid 3",
+  "difficulty": "hard",
+  "tags": [
+   "alcohol",
+   "begeleid rijden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_01_q04",
+  "lesson_id": "nl_vd_01",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Iemand rijdt auto zonder ooit een rijbewijs te hebben gehaald. Welke alcohollimiet geldt voor hem?",
+  "options": [
+   "0,5 promille, zoals voor iedereen",
+   "Geen limiet, want hij heeft geen rijbewijs",
+   "0,2 promille"
+  ],
+  "correct_index": 2,
+  "explanation": "Voor wie zonder rijbewijs rijdt, geldt dezelfde lage limiet als voor beginnende bestuurders.",
+  "rule": "De limiet van 0,2 promille of 88 µg/l geldt ook voor wie een rijbewijsplichtig voertuig bestuurt zonder rijbewijs (WVW 1994 art. 8 lid 4).",
+  "option_notes": [
+   "Fout: zonder rijbewijs val je niet onder de limiet voor ervaren bestuurders.",
+   "Fout: er geldt wel een limiet, naast de overtreding van rijden zonder rijbewijs.",
+   "Goed: de lage limiet van 0,2 promille."
+  ],
+  "tip": "Geen rijbewijs = beginnerslimiet.",
+  "source": "WVW 1994 art. 8 lid 4",
+  "difficulty": "hard",
+  "tags": [
+   "alcohol"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_01_q05",
+  "lesson_id": "nl_vd_01",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je hebt op een feestje twee glazen wijn gedronken en wilt naar huis rijden. Wat werkt om sneller alcohol kwijt te raken?",
+  "options": [
+   "Niets: je lichaam breekt alcohol langzaam af, je moet wachten of niet rijden",
+   "Sterke koffie drinken",
+   "Flink bewegen of dansen"
+  ],
+  "correct_index": 0,
+  "explanation": "De afbraak van alcohol door de lever gaat in een vrijwel vast tempo. Koffie, frisse lucht of sporten versnellen dat niet.",
+  "rule": "Rijden boven de wettelijke alcohollimiet is verboden (WVW 1994 art. 8); er is geen manier om alcohol sneller af te breken.",
+  "option_notes": [
+   "Goed: alleen tijd helpt; laat de auto staan.",
+   "Fout: koffie maakt je misschien alerter, maar verlaagt je promillage niet.",
+   "Fout: bewegen versnelt de afbraak niet merkbaar."
+  ],
+  "tip": "Alleen tijd haalt alcohol uit je bloed.",
+  "source": "WVW 1994 art. 8",
+  "difficulty": "easy",
+  "tags": [
+   "alcohol"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_01_q06",
+  "lesson_id": "nl_vd_01",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je gebruikt een nieuw medicijn tegen hooikoorts. Hoe weet je of je ermee mag rijden?",
+  "options": [
+   "Medicijnen zonder recept hebben nooit invloed op het rijden",
+   "Je rijdt een proefrondje om te voelen of het gaat",
+   "Je leest de bijsluiter en vraagt het bij twijfel aan je arts of apotheker"
+  ],
+  "correct_index": 2,
+  "explanation": "Sommige medicijnen, ook zonder recept, kunnen slaperigheid veroorzaken. De bijsluiter en de apotheker geven uitsluitsel.",
+  "rule": "Het is verboden een voertuig te besturen onder invloed van een stof die de rijvaardigheid kan verminderen, als je dat weet of redelijkerwijs moet weten (WVW 1994 art. 8 lid 1).",
+  "option_notes": [
+   "Fout: ook vrij verkrijgbare middelen kunnen de rijvaardigheid verminderen.",
+   "Fout: je eigen gevoel is geen betrouwbare maatstaf voor je reactievermogen.",
+   "Goed: bijsluiter lezen en navragen bij twijfel."
+  ],
+  "tip": "Medicijn nieuw? Eerst de bijsluiter.",
+  "source": "WVW 1994 art. 8 lid 1",
+  "difficulty": "easy",
+  "tags": [
+   "medicijnen"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_01_q07",
+  "lesson_id": "nl_vd_01",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Een vriend heeft duidelijk te veel gedronken en vraagt of hij jouw auto mag lenen. Wat zegt de wet hierover?",
+  "options": [
+   "Het is zijn verantwoordelijkheid, niet de jouwe",
+   "Het mag als hij binnen de bebouwde kom blijft",
+   "Je mag hem je auto niet laten besturen"
+  ],
+  "correct_index": 2,
+  "explanation": "Je bent strafbaar als je iemand laat rijden van wie je weet of moet weten dat hij onder invloed is.",
+  "rule": "Het is verboden een motorrijtuig te laten besturen door iemand van wie je weet of redelijkerwijs moet weten dat hij onder invloed is (WVW 1994 art. 8 lid 6).",
+  "option_notes": [
+   "Fout: de wet maakt ook de eigenaar of verstrekker verantwoordelijk.",
+   "Fout: de alcoholregels gelden overal, ook binnen de bebouwde kom.",
+   "Goed: je mag hem niet laten rijden."
+  ],
+  "tip": "Sleutels niet afgeven aan wie gedronken heeft.",
+  "source": "WVW 1994 art. 8 lid 6",
+  "difficulty": "medium",
+  "tags": [
+   "alcohol"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_01_q08",
+  "lesson_id": "nl_vd_01",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je hebt de avond ervoor veel gedronken en bent om 3 uur naar bed gegaan. Om 8 uur wil je naar je werk rijden. Wat is waar?",
+  "options": [
+   "Je kunt 's ochtends nog boven de limiet zitten",
+   "Na een nacht slapen is alcohol altijd weg",
+   "Ontbijten zorgt ervoor dat je weer onder de limiet zit"
+  ],
+  "correct_index": 0,
+  "explanation": "Alcohol wordt langzaam afgebroken. Na veel drinken kun je de volgende ochtend nog alcohol in je bloed hebben.",
+  "rule": "Rijden boven de alcohollimiet is verboden, ongeacht het tijdstip van drinken (WVW 1994 art. 8).",
+  "option_notes": [
+   "Goed: je kunt de volgende ochtend nog onder invloed zijn.",
+   "Fout: slapen versnelt de afbraak niet; na veel drinken is een paar uur slaap niet genoeg.",
+   "Fout: eten na het drinken verlaagt je promillage niet."
+  ],
+  "tip": "Na een zware avond: de ochtend ook laten staan.",
+  "source": "WVW 1994 art. 8",
+  "difficulty": "medium",
+  "tags": [
+   "alcohol"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_01_q09",
+  "lesson_id": "nl_vd_01",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je bent beginnend bestuurder en wordt aangehouden met 0,6 promille. Wat kan het CBR je naast een straf opleggen?",
+  "options": [
+   "Niets, het CBR treedt pas op boven 1,3 promille",
+   "Een educatieve maatregel",
+   "Alleen een waarschuwingsbrief"
+  ],
+  "correct_index": 1,
+  "explanation": "Bij beginners kan het CBR al boven 0,5 promille een educatieve maatregel opleggen.",
+  "rule": "Bij beginnende bestuurders kan het CBR boven 0,5 promille een educatieve maatregel opleggen, bij ervaren bestuurders boven 0,8 promille (Rijksoverheid; WVW 1994 art. 130 e.v.).",
+  "option_notes": [
+   "Fout: 1,3 promille hoort bij de regeling voor herhaalde overtredingen, niet bij de grens voor een maatregel.",
+   "Goed: een educatieve maatregel is mogelijk.",
+   "Fout: er kan meer volgen dan een brief."
+  ],
+  "tip": "Beginner boven 0,5 = CBR in beeld.",
+  "source": "Rijksoverheid: Mag ik met alcohol op deelnemen aan het verkeer?",
+  "difficulty": "hard",
+  "tags": [
+   "alcohol",
+   "CBR-maatregel"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_02_q01",
+  "lesson_id": "nl_vd_02",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je staat voor een rood verkeerslicht en pakt je telefoon om een bericht te lezen. Is dat toegestaan?",
+  "options": [
+   "Ja, je staat stil",
+   "Ja, als je motor uit is",
+   "Nee, ook dan neem je deel aan het verkeer"
+  ],
+  "correct_index": 2,
+  "explanation": "Wachten voor een verkeerslicht of in de file is nog steeds rijden in de zin van de telefoonregel.",
+  "rule": "Het is verboden tijdens het rijden een mobiel elektronisch apparaat vast te houden (RVV 1990 art. 61a); stilstaan voor een verkeerslicht of in de file valt daaronder.",
+  "option_notes": [
+   "Fout: stilstaan in het verkeer telt nog als rijden.",
+   "Fout: een uitgeschakelde motor voor een verkeerslicht verandert niets; je neemt nog deel aan het verkeer.",
+   "Goed: ook bij rood is vasthouden verboden."
+  ],
+  "tip": "Telefoon blijft in de houder of tas tot je geparkeerd staat.",
+  "source": "RVV 1990 art. 61a",
+  "difficulty": "easy",
+  "tags": [
+   "telefoon"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_02_q02",
+  "lesson_id": "nl_vd_02",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Welke handeling is tijdens het rijden verboden volgens de telefoonregel?",
+  "options": [
+   "Handsfree bellen via de auto",
+   "Navigatie volgen op een telefoon in een vaste houder",
+   "Je telefoon in je hand houden om de route te bekijken"
+  ],
+  "correct_index": 2,
+  "explanation": "Het verbod gaat over vasthouden van het apparaat. Handsfree en een vaste houder vallen daar niet onder, al leiden ze wel af.",
+  "rule": "Het is verboden tijdens het rijden een mobiel elektronisch apparaat voor communicatie of informatieverwerking vast te houden (RVV 1990 art. 61a).",
+  "option_notes": [
+   "Fout: handsfree bellen is niet verboden, maar het leidt wel af.",
+   "Fout: een telefoon in een houder is niet vastgehouden.",
+   "Goed: het apparaat vasthouden is verboden."
+  ],
+  "tip": "Het verbod = vasthouden.",
+  "source": "RVV 1990 art. 61a",
+  "difficulty": "medium",
+  "tags": [
+   "telefoon"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_02_q03",
+  "lesson_id": "nl_vd_02",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je rijdt al drie uur op de snelweg, je gaapt veel en je oogleden worden zwaar. Wat is het beste?",
+  "options": [
+   "Op de eerstvolgende parkeerplaats stoppen en rusten of even slapen",
+   "Het raam opendoen en de radio harder zetten",
+   "Een energiedrankje nemen en doorrijden"
+  ],
+  "correct_index": 0,
+  "explanation": "Dit zijn signalen van vermoeidheid. Raam open, muziek of cafeïne helpen hooguit kort; alleen rust en slaap helpen echt.",
+  "rule": "Een bestuurder mag geen gevaar veroorzaken (WVW 1994 art. 5); vermoeidheid verlengt de reactietijd en kan tot microslaap leiden.",
+  "option_notes": [
+   "Goed: stoppen op een parkeerplaats en rusten of slapen.",
+   "Fout: frisse lucht en muziek maskeren vermoeidheid maar lossen hem niet op.",
+   "Fout: cafeïne werkt kort en kan microslaap niet voorkomen."
+  ],
+  "tip": "Gapen = stoppen.",
+  "source": "WVW 1994 art. 5",
+  "difficulty": "easy",
+  "tags": [
+   "vermoeidheid"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_02_q04",
+  "lesson_id": "nl_vd_02",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je hebt een microslaap van 3 seconden terwijl je 100 km/h rijdt. Hoeveel meter leg je ongeveer 'blind' af?",
+  "options": [
+   "Ongeveer 30 meter",
+   "Ongeveer 50 meter",
+   "Ongeveer 85 meter"
+  ],
+  "correct_index": 2,
+  "explanation": "100 km/h is bijna 28 meter per seconde; in 3 seconden is dat ruim 80 meter.",
+  "rule": "Afgelegde afstand = snelheid in m/s × tijd; vermoeid rijden is gevaarlijk (WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: 30 meter leg je al in ongeveer 1 seconde af.",
+   "Fout: 50 meter is minder dan 2 seconden bij 100 km/h.",
+   "Goed: ongeveer 28 m/s × 3 s ≈ 85 meter."
+  ],
+  "tip": "100 km/h ≈ 28 meter per seconde.",
+  "source": "WVW 1994 art. 5",
+  "difficulty": "hard",
+  "tags": [
+   "vermoeidheid",
+   "microslaap"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_02_q05",
+  "lesson_id": "nl_vd_02",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je plant een rit van vijf uur. Hoe vaak plan je als vuistregel een pauze?",
+  "options": [
+   "Ongeveer elke twee uur",
+   "Alleen als je moe wordt",
+   "Eén keer, halverwege na tweeënhalf uur"
+  ],
+  "correct_index": 0,
+  "explanation": "Vermoeidheid sluipt erin voordat je het merkt. Om de twee uur een korte pauze houdt je alert.",
+  "rule": "Een bestuurder mag zich niet zo gedragen dat gevaar ontstaat (WVW 1994 art. 5); regelmatig pauzeren voorkomt vermoeidheid.",
+  "option_notes": [
+   "Goed: ongeveer elke twee uur pauzeren.",
+   "Fout: als je moe bent, is je reactievermogen al verminderd.",
+   "Fout: tweeënhalf uur achter elkaar is langer dan het advies."
+  ],
+  "tip": "Twee uur rijden, kwartier pauze.",
+  "source": "WVW 1994 art. 5",
+  "difficulty": "easy",
+  "tags": [
+   "vermoeidheid",
+   "pauze"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_02_q06",
+  "lesson_id": "nl_vd_02",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je navigatiesysteem moet nog een adres krijgen. Wat is het veiligste?",
+  "options": [
+   "Het adres invoeren bij een rood licht",
+   "Het adres invoeren met één hand terwijl je langzaam rijdt",
+   "Het adres invoeren voordat je vertrekt"
+  ],
+  "correct_index": 2,
+  "explanation": "Elke handeling met een scherm haalt je ogen van de weg. Doe dat voordat je gaat rijden of als je geparkeerd staat.",
+  "rule": "Een mobiel apparaat vasthouden tijdens het rijden is verboden (RVV 1990 art. 61a); gevaar door afleiding is verboden (WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: bij een rood licht neem je nog deel aan het verkeer en ben je afgeleid als het groen wordt.",
+   "Fout: typen tijdens het rijden is levensgevaarlijk.",
+   "Goed: instellen vóór vertrek."
+  ],
+  "tip": "Eerst instellen, dan rijden.",
+  "source": "RVV 1990 art. 61a; WVW 1994 art. 5",
+  "difficulty": "medium",
+  "tags": [
+   "afleiding",
+   "navigatie"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_02_q07",
+  "lesson_id": "nl_vd_02",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je bent erg boos na een ruzie en wilt meteen wegrijden. Wat is verstandig?",
+  "options": [
+   "Hard rijden om stoom af te blazen",
+   "Eerst tot rust komen voordat je gaat rijden",
+   "Rijden maar wel de muziek hard zetten"
+  ],
+  "correct_index": 1,
+  "explanation": "Sterke emoties maken je minder oplettend en meer geneigd tot risico. Tot rust komen voorkomt gevaarlijk rijgedrag.",
+  "rule": "Gedrag dat gevaar of hinder veroorzaakt is verboden (WVW 1994 art. 5).",
+  "option_notes": [
+   "Fout: hard rijden uit boosheid is gevaarlijk en kan strafbaar zijn.",
+   "Goed: eerst tot rust komen voordat je vertrekt.",
+   "Fout: harde muziek maakt je eerder minder alert."
+  ],
+  "tip": "Emotie aan = rijden uit.",
+  "source": "WVW 1994 art. 5",
+  "difficulty": "medium",
+  "tags": [
+   "emoties",
+   "afleiding"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_02_q08",
+  "lesson_id": "nl_vd_02",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Een automobilist rijdt met zijn telefoon in de hand, typt een bericht en slingert over de weg. Onder welke wettelijke bepaling kan dit naast de telefoonregel ook vallen?",
+  "options": [
+   "Zeer gevaarlijk rijgedrag (WVW 1994 art. 5a)",
+   "Parkeerregels (RVV art. 24)",
+   "Inhaalverbod (RVV art. 12)"
+  ],
+  "correct_index": 0,
+  "explanation": "Opzettelijk ernstig in strijd met verkeersregels rijden, waarbij levensgevaar ontstaat, is een misdrijf. Telefoongebruik wordt daarbij uitdrukkelijk genoemd.",
+  "rule": "Het is verboden opzettelijk zodanig verkeersregels te overtreden dat levensgevaar of gevaar voor zwaar lichamelijk letsel ontstaat; hieronder valt ook het vasthouden van een mobiel apparaat (WVW 1994 art. 5a).",
+  "option_notes": [
+   "Goed: art. 5a gaat over zeer gevaarlijk rijgedrag.",
+   "Fout: parkeerregels hebben niets met typen tijdens het rijden te maken.",
+   "Fout: art. 12 gaat over inhalen bij een voetgangersoversteekplaats."
+  ],
+  "tip": "Telefoon + gevaarlijk rijden = mogelijk misdrijf.",
+  "source": "WVW 1994 art. 5a",
+  "difficulty": "hard",
+  "tags": [
+   "telefoon",
+   "zwaar verkeersdelict"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_03_q01",
+  "lesson_id": "nl_vd_03",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je ziet 300 meter voor je een verkeerslicht op rood springen. Wat is het zuinigst?",
+  "options": [
+   "Het gas loslaten en in je versnelling laten uitrollen",
+   "Doorrijden en vlak voor het licht remmen",
+   "Ontkoppelen en in de vrijstand laten rollen"
+  ],
+  "correct_index": 0,
+  "explanation": "Uitrollen in een versnelling gebruikt nauwelijks brandstof, en misschien is het licht weer groen als je er bent.",
+  "rule": "Zuinig rijden: anticiperen en uitrollen in de versnelling; moderne motoren sluiten dan de brandstoftoevoer af.",
+  "option_notes": [
+   "Goed: uitrollen in de versnelling is het zuinigst.",
+   "Fout: doorrijden en hard remmen verspilt brandstof en energie.",
+   "Fout: in de vrijstand gebruikt de motor stationair juist brandstof."
+  ],
+  "tip": "Ver vooruitkijken = minder remmen.",
+  "source": "Het Nieuwe Rijden (zuinige rijstijl); RVV 1990 art. 68",
+  "difficulty": "medium",
+  "tags": [
+   "zuinig rijden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_03_q02",
+  "lesson_id": "nl_vd_03",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Wat is het effect van te zachte banden?",
+  "options": [
+   "Lager verbruik en meer comfort",
+   "Geen effect zolang het profiel goed is",
+   "Hoger verbruik en minder stabiel weggedrag"
+  ],
+  "correct_index": 2,
+  "explanation": "Te zachte banden vervormen meer, wat rolweerstand, verbruik en slijtage verhoogt en de auto instabieler maakt.",
+  "rule": "Controleer de bandenspanning regelmatig volgens het voorschrift van de fabrikant; te zachte banden verhogen verbruik en verminderen veiligheid.",
+  "option_notes": [
+   "Fout: zachte banden verhogen juist het verbruik.",
+   "Fout: ook met goed profiel beïnvloedt de spanning het weggedrag.",
+   "Goed: meer verbruik en minder stabiliteit."
+  ],
+  "tip": "Eens per maand bandenspanning checken.",
+  "source": "Het Nieuwe Rijden; Regeling voertuigen (banden)",
+  "difficulty": "easy",
+  "tags": [
+   "banden",
+   "zuinig rijden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_03_q03",
+  "lesson_id": "nl_vd_03",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Na de vakantie zit er nog een lege dakkoffer op je auto. Waarom haal je die eraf?",
+  "options": [
+   "Omdat hij de luchtweerstand en dus het verbruik verhoogt",
+   "Omdat een dakkoffer verboden is zonder lading",
+   "Omdat je anders niet de garage in kunt"
+  ],
+  "correct_index": 0,
+  "explanation": "Ook een lege dakkoffer vergroot de luchtweerstand, vooral bij hogere snelheden.",
+  "rule": "Zuinig rijden: verminder luchtweerstand en gewicht door onnodige dragers en bagage te verwijderen.",
+  "option_notes": [
+   "Goed: minder luchtweerstand betekent minder verbruik.",
+   "Fout: een lege dakkoffer is niet verboden.",
+   "Fout: dat kan zo zijn, maar de algemene reden is het verbruik."
+  ],
+  "tip": "Wat niet nodig is, gaat eraf.",
+  "source": "Het Nieuwe Rijden (zuinige rijstijl)",
+  "difficulty": "easy",
+  "tags": [
+   "zuinig rijden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_03_q04",
+  "lesson_id": "nl_vd_03",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Waarom verbruikt een auto bij 130 km/h veel meer dan bij 100 km/h?",
+  "options": [
+   "Omdat de motor bij 130 in een lagere versnelling draait",
+   "Omdat de luchtweerstand sterk toeneemt bij hogere snelheid",
+   "Omdat de banden bij hoge snelheid zachter worden"
+  ],
+  "correct_index": 1,
+  "explanation": "De luchtweerstand neemt kwadratisch toe met de snelheid. Een kleine snelheidsverhoging kost daardoor veel extra energie.",
+  "rule": "Hogere snelheid geeft meer luchtweerstand en hoger verbruik; overdag geldt op de meeste autosnelwegen 100 km/h (Rijkswaterstaat).",
+  "option_notes": [
+   "Fout: bij 130 rijd je meestal in de hoogste versnelling.",
+   "Goed: luchtweerstand bepaalt het verbruik bij hoge snelheid.",
+   "Fout: de bandenspanning verandert niet wezenlijk door snelheid."
+  ],
+  "tip": "Harder = veel meer lucht wegduwen.",
+  "source": "Rijkswaterstaat: Maximumsnelheden op auto(snel)wegen",
+  "difficulty": "medium",
+  "tags": [
+   "zuinig rijden",
+   "snelheid"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_03_q05",
+  "lesson_id": "nl_vd_03",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je rijdt met een handgeschakelde benzineauto weg. Wat is zuinig schakelgedrag?",
+  "options": [
+   "Lang doortrekken in elke versnelling",
+   "In de tweede versnelling blijven tot 50 km/h",
+   "Vroeg opschakelen en met lage toerentallen rijden"
+  ],
+  "correct_index": 2,
+  "explanation": "Bij lage toerentallen in een hoge versnelling verbruikt de motor het minst.",
+  "rule": "Zuinig rijden: vlot optrekken en vroeg opschakelen.",
+  "option_notes": [
+   "Fout: hoge toerentallen kosten veel brandstof.",
+   "Fout: lang in een lage versnelling rijden geeft een hoog toerental en verbruik.",
+   "Goed: vroeg opschakelen is zuinig."
+  ],
+  "tip": "Hoe hoger de versnelling, hoe lager het verbruik.",
+  "source": "Het Nieuwe Rijden (zuinige rijstijl)",
+  "difficulty": "easy",
+  "tags": [
+   "schakelen",
+   "zuinig rijden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_03_q06",
+  "lesson_id": "nl_vd_03",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je wacht met je auto vijf minuten op iemand bij een station. Wat doe je met de motor?",
+  "options": [
+   "Uitzetten",
+   "Laten draaien, starten kost meer brandstof",
+   "Laten draaien met de airco aan"
+  ],
+  "correct_index": 0,
+  "explanation": "Stationair draaien verbruikt brandstof en stoot uit zonder dat je rijdt. Bij langer wachten zet je de motor uit.",
+  "rule": "Onnodig stationair laten draaien verspilt brandstof en veroorzaakt onnodige uitstoot en geluid (RVV 1990 art. 57).",
+  "option_notes": [
+   "Goed: motor uit bij wachten.",
+   "Fout: herstarten kost bij moderne auto's minder dan minutenlang stationair draaien.",
+   "Fout: airco aan verhoogt het verbruik nog meer."
+  ],
+  "tip": "Stilstaan = motor uit.",
+  "source": "RVV 1990 art. 57",
+  "difficulty": "medium",
+  "tags": [
+   "stationair",
+   "milieu"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_03_q07",
+  "lesson_id": "nl_vd_03",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je rijdt een oude dieselbestelauto. Bij een stad staat bord C22e met een onderbord dat bepaalde emissieklassen van dieselbestelauto's uitsluit. Wat moet je doen?",
+  "options": [
+   "Nagaan of jouw emissieklasse wordt uitgesloten en zo ja de zone niet inrijden",
+   "Doorrijden, milieuzones gelden alleen voor vrachtauto's",
+   "Alleen 's nachts inrijden"
+  ],
+  "correct_index": 0,
+  "explanation": "De onderborden bij C22e geven aan welke voertuigcategorieën en emissieklassen geweerd worden.",
+  "rule": "Bord C22e met onderbord sluit voertuigen van de aangegeven categorie en emissieklasse uit (RVV 1990 bijlage 1; art. 86d en 86e).",
+  "option_notes": [
+   "Goed: je kijkt welke emissieklasse is uitgesloten.",
+   "Fout: milieuzones kunnen ook gelden voor bestelauto's en personenauto's op diesel.",
+   "Fout: een milieuzone geldt niet alleen overdag, tenzij het onderbord dat aangeeft."
+  ],
+  "tip": "Milieuzone: onderbord = wie mag niet.",
+  "source": "RVV 1990 bijlage 1, bord C22e",
+  "difficulty": "hard",
+  "tags": [
+   "milieuzone"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_03_q08",
+  "lesson_id": "nl_vd_03",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Waarom is soepel afremmen met een elektrische auto extra zuinig?",
+  "options": [
+   "Omdat de remmen dan minder slijten, verder maakt het niets uit",
+   "Omdat de elektromotor bij afremmen energie terugwint in de accu",
+   "Omdat de accu dan afkoelt"
+  ],
+  "correct_index": 1,
+  "explanation": "Bij regeneratief remmen werkt de elektromotor als dynamo. Vroeg en soepel afremmen levert zo energie op.",
+  "rule": "Zuinig rijden met een elektrische auto: anticiperen zodat de auto via regeneratief remmen energie terugwint.",
+  "option_notes": [
+   "Fout: minder slijtage klopt, maar de energieterugwinning is de belangrijkste winst.",
+   "Goed: regeneratief remmen laadt de accu bij.",
+   "Fout: afkoeling van de accu is niet waarom soepel remmen zuinig is."
+  ],
+  "tip": "EV: gas los = laden.",
+  "source": "Het Nieuwe Rijden (elektrisch rijden)",
+  "difficulty": "medium",
+  "tags": [
+   "elektrische auto",
+   "zuinig rijden"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_04_q01",
+  "lesson_id": "nl_vd_04",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je neemt een kind van 8 jaar mee dat 1,28 meter lang is. Wat is verplicht?",
+  "options": [
+   "Alleen de gewone gordel, het kind is ouder dan 6",
+   "Het kind moet voorin zitten",
+   "Een kinderbeveiligingssysteem dat past bij lengte of gewicht"
+  ],
+  "correct_index": 2,
+  "explanation": "Kinderen jonger dan 18 die kleiner zijn dan 1,35 m reizen in een passend kinderzitje of zittingverhoger.",
+  "rule": "Kinderen jonger dan 18 jaar en kleiner dan 1,35 m moeten in een goedgekeurd, passend kinderbeveiligingssysteem worden vervoerd (RVV 1990 art. 59).",
+  "option_notes": [
+   "Fout: leeftijd 6 is geen grens; lengte 1,35 m is bepalend.",
+   "Fout: er is geen plicht om een kind voorin te zetten.",
+   "Goed: kleiner dan 1,35 m = kinderzitje."
+  ],
+  "tip": "Onder 1,35 m = zitje.",
+  "source": "RVV 1990 art. 59",
+  "difficulty": "easy",
+  "tags": [
+   "kinderzitje"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_04_q02",
+  "lesson_id": "nl_vd_04",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je wilt een baby in een autostoeltje tegen de rijrichting in op de voorstoel vervoeren. Wat moet je regelen?",
+  "options": [
+   "De frontale airbag van die stoel uitschakelen",
+   "De stoel zo ver mogelijk naar achteren zetten, verder niets",
+   "Niets, dat is altijd veilig"
+  ],
+  "correct_index": 0,
+  "explanation": "Een airbag die afgaat tegen een achterwaarts gericht zitje kan het kind ernstig verwonden.",
+  "rule": "Een kind mag niet in een achterwaarts gericht kinderbeveiligingssysteem worden vervoerd op een zitplaats met een actieve frontale airbag (RVV 1990 art. 59).",
+  "option_notes": [
+   "Goed: airbag uit bij een zitje tegen de rijrichting in.",
+   "Fout: de stoel naar achteren zetten voorkomt het airbaggevaar niet.",
+   "Fout: met een actieve airbag is het levensgevaarlijk."
+  ],
+  "tip": "Zitje achterstevoren voorin = airbag uit.",
+  "source": "RVV 1990 art. 59",
+  "difficulty": "medium",
+  "tags": [
+   "kinderzitje",
+   "airbag"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_04_q03",
+  "lesson_id": "nl_vd_04",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Wie is verplicht de autogordel te dragen?",
+  "options": [
+   "De bestuurder en alle passagiers op plaatsen met een gordel",
+   "Alleen de bestuurder en de passagier voorin",
+   "Alleen inzittenden buiten de bebouwde kom"
+  ],
+  "correct_index": 0,
+  "explanation": "De gordelplicht geldt voor iedereen in de auto, voor en achter, binnen en buiten de bebouwde kom.",
+  "rule": "Bestuurders en passagiers van motorvoertuigen zijn verplicht de aanwezige autogordel te dragen (RVV 1990 art. 59).",
+  "option_notes": [
+   "Goed: iedereen op een plaats met gordel.",
+   "Fout: ook passagiers achterin moeten de gordel dragen.",
+   "Fout: de gordelplicht geldt overal."
+  ],
+  "tip": "Gordel = iedereen, altijd.",
+  "source": "RVV 1990 art. 59",
+  "difficulty": "easy",
+  "tags": [
+   "gordel"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_04_q04",
+  "lesson_id": "nl_vd_04",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Een kind van 2 jaar moet mee in een oude auto zonder gordels. Mag dat?",
+  "options": [
+   "Ja, als het op schoot zit",
+   "Ja, op de achterbank",
+   "Nee, kinderen onder de 3 mogen niet in een auto zonder gordels"
+  ],
+  "correct_index": 2,
+  "explanation": "Zonder gordels is er geen manier om een kinderzitje vast te zetten; daarom is dit verboden voor kinderen onder 3.",
+  "rule": "Kinderen jonger dan 3 jaar mogen niet worden vervoerd in een motorvoertuig zonder autogordels (RVV 1990 art. 59).",
+  "option_notes": [
+   "Fout: op schoot is een kind bij een botsing niet te houden.",
+   "Fout: ook achterin geldt het verbod.",
+   "Goed: onder 3 jaar mag niet zonder gordels."
+  ],
+  "tip": "Geen gordels = geen kind onder 3.",
+  "source": "RVV 1990 art. 59",
+  "difficulty": "hard",
+  "tags": [
+   "kinderen",
+   "gordel"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_04_q05",
+  "lesson_id": "nl_vd_04",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "De auto voor je trekt bij groen licht niet direct op. Mag je toeteren?",
+  "options": [
+   "Ja, om hem te laten opschieten",
+   "Ja, maar alleen kort",
+   "Nee, de claxon mag alleen om dreigend gevaar af te wenden"
+  ],
+  "correct_index": 2,
+  "explanation": "Geluidssignalen zijn bedoeld om gevaar te voorkomen, niet om iemand op te jagen.",
+  "rule": "Geluids- en lichtsignalen mogen alleen worden gegeven om dreigend gevaar af te wenden (RVV 1990 art. 28).",
+  "option_notes": [
+   "Fout: opjagen is geen reden om te claxonneren.",
+   "Fout: ook een kort signaal is voor dit doel niet toegestaan.",
+   "Goed: alleen bij dreigend gevaar."
+  ],
+  "tip": "Claxon = waarschuwen voor gevaar, niet voor haast.",
+  "source": "RVV 1990 art. 28",
+  "difficulty": "medium",
+  "tags": [
+   "claxon",
+   "sociaal gedrag"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_04_q06",
+  "lesson_id": "nl_vd_04",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Bij werkzaamheden vervalt de linkerrijstrook. De rijen rijden langzaam. Wat is de beste manier om in te voegen?",
+  "options": [
+   "Zo vroeg mogelijk naar rechts, ook als daar een lange rij staat",
+   "Doorrijden tot het einde van de strook en dan om de beurt invoegen (ritsen)",
+   "Links doorrijden en wachten tot iemand je ruim de ruimte geeft"
+  ],
+  "correct_index": 1,
+  "explanation": "Bij langzaam verkeer verloopt het invoegen het vlotst als iedereen de volledige lengte gebruikt en om en om invoegt.",
+  "rule": "Wie invoegt laat het verkeer op de doorgaande rijstrook voorgaan (RVV 1990 art. 54); ritsen is de aanbevolen manier om dat vlot te laten verlopen.",
+  "option_notes": [
+   "Fout: te vroeg invoegen maakt de rij langer en verstoort de doorstroming.",
+   "Goed: ritsen bij het einde van de strook.",
+   "Fout: wachten tot iemand ruim plaats maakt veroorzaakt opstopping."
+  ],
+  "tip": "Rits = om en om, aan het einde.",
+  "source": "RVV 1990 art. 54",
+  "difficulty": "medium",
+  "tags": [
+   "ritsen",
+   "invoegen"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_04_q07",
+  "lesson_id": "nl_vd_04",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je laat 's nachts in een woonwijk je motor hard brullen bij het wegrijden. Welke regel overtreed je?",
+  "options": [
+   "Het verbod op onnodig geluid veroorzaken",
+   "Geen, zolang je onder de 50 km/h blijft",
+   "Alleen de regel over verlichting"
+  ],
+  "correct_index": 0,
+  "explanation": "Bestuurders van motorvoertuigen mogen geen onnodig geluid veroorzaken.",
+  "rule": "Het is verboden met een motorvoertuig, bromfiets of snorfiets onnodig geluid te veroorzaken (RVV 1990 art. 57).",
+  "option_notes": [
+   "Goed: art. 57 verbiedt onnodig geluid.",
+   "Fout: het verbod op onnodig geluid staat los van de snelheid.",
+   "Fout: verlichting heeft hier niets mee te maken."
+  ],
+  "tip": "Lawaai maken zonder reden = overtreding.",
+  "source": "RVV 1990 art. 57",
+  "difficulty": "easy",
+  "tags": [
+   "geluid",
+   "sociaal gedrag"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_04_q08",
+  "lesson_id": "nl_vd_04",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Een bromfietser maakt een fout en snijdt je bijna af. Je hebt hem net kunnen ontwijken. Wat is verstandig gedrag?",
+  "options": [
+   "Hem achtervolgen en aanspreken bij het volgende licht",
+   "Hem met de claxon en grootlicht laten weten dat hij fout zat",
+   "Rustig blijven en je eigen rit veilig vervolgen"
+  ],
+  "correct_index": 2,
+  "explanation": "Reageren op fouten van anderen leidt tot nieuwe gevaarlijke situaties. Defensief rijden betekent kalm blijven.",
+  "rule": "Gedrag dat gevaar of hinder veroorzaakt is verboden (WVW 1994 art. 5); claxon en lichtsignalen alleen om dreigend gevaar af te wenden (RVV 1990 art. 28).",
+  "option_notes": [
+   "Fout: achtervolgen is gevaarlijk en kan als agressief rijgedrag worden gezien.",
+   "Fout: na het gevaar zijn claxon en grootlicht niet meer toegestaan.",
+   "Goed: kalm blijven en veilig doorrijden."
+  ],
+  "tip": "Iedereen maakt fouten; jij blijft kalm.",
+  "source": "WVW 1994 art. 5; RVV 1990 art. 28",
+  "difficulty": "easy",
+  "tags": [
+   "sociaal gedrag",
+   "agressie"
+  ],
+  "visual_key": null
  }
 ]

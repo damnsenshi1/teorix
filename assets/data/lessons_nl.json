@@ -983,5 +983,201 @@
    "RVV 1990 art. 82-84",
    "ANWB: De verkeersregelaar"
   ]
+ },
+ {
+  "id": "nl_vd_01",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "module": "Alcohol, drugs en medicijnen",
+  "order": 21,
+  "title": "Alcohol, drugs en medicijnen",
+  "minutes": 9,
+  "summary": "De wettelijke alcohollimieten voor ervaren en beginnende bestuurders, de regels voor drugs en wat je doet met medicijnen.",
+  "sections": [
+   {
+    "heading": "Alcohollimieten",
+    "body": "Een ervaren bestuurder mag niet rijden met meer dan 0,5 promille alcohol in het bloed of 220 microgram alcohol per liter uitgeademde lucht (WVW 1994 art. 8 lid 2). Voor beginnende bestuurders geldt 0,2 promille of 88 microgram per liter (art. 8 lid 3). Je bent beginnend bestuurder in de eerste 5 jaar na het halen van je eerste rijbewijs; dat geldt ook als je je B-rijbewijs met 17 jaar hebt gehaald. Wie zonder rijbewijs rijdt, valt ook onder de lage limiet. Bij een te hoog promillage kan het CBR een educatieve maatregel opleggen: bij beginners al boven 0,5 promille, bij ervaren bestuurders boven 0,8 promille.",
+    "bullets": [
+     "Ervaren: 0,5 ‰ / 220 µg/l.",
+     "Beginner (eerste 5 jaar): 0,2 ‰ / 88 µg/l."
+    ]
+   },
+   {
+    "heading": "Drugs en medicijnen",
+    "body": "Het is verboden te rijden onder invloed van een stof waarvan je weet of redelijkerwijs moet weten dat die de rijvaardigheid kan verminderen (art. 8 lid 1). Voor een aantal drugs gelden daarnaast wettelijke grenswaarden in het bloed. Ook sommige medicijnen, zoals slaap- en kalmeringsmiddelen of sommige middelen tegen allergie, kunnen je rijvaardigheid verminderen. Lees daarom de bijsluiter en vraag het bij twijfel aan je arts of apotheker. Je mag ook niemand laten rijden van wie je weet dat hij onder invloed is (art. 8 lid 6).",
+    "bullets": [
+     "Rijden onder invloed van drugs is verboden.",
+     "Bijsluiter lezen bij medicijnen.",
+     "Ook verboden: iemand onder invloed laten rijden."
+    ]
+   }
+  ],
+  "key_points": [
+   "Ervaren bestuurder: max. 0,5 promille / 220 µg/l adem (WVW art. 8).",
+   "Beginnend bestuurder: max. 0,2 promille / 88 µg/l adem.",
+   "Beginnend = eerste 5 jaar na je eerste rijbewijs.",
+   "Rijden onder invloed van drugs of rijvaardigheidverminderende medicijnen is verboden.",
+   "Je mag iemand onder invloed niet laten rijden (art. 8 lid 6)."
+  ],
+  "exam_tips": [
+   "Let op de eenheid: promille in bloed of microgram per liter adem.",
+   "Vragen over 2toDrive: ook dan ben je de eerste 5 jaar beginner."
+  ],
+  "tags": [
+   "alcohol",
+   "drugs",
+   "medicijnen"
+  ],
+  "sources": [
+   "WVW 1994 art. 8",
+   "Rijksoverheid: Mag ik met alcohol op deelnemen aan het verkeer?"
+  ]
+ },
+ {
+  "id": "nl_vd_02",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "module": "Vermoeidheid en afleiding",
+  "order": 22,
+  "title": "Vermoeidheid, afleiding en de telefoon",
+  "minutes": 8,
+  "summary": "Waarom vermoeidheid en afleiding gevaarlijk zijn, wat de telefoonregel precies verbiedt en hoe je er verstandig mee omgaat.",
+  "sections": [
+   {
+    "heading": "Telefoon en andere apparaten",
+    "body": "Het is verboden tijdens het rijden een mobiel elektronisch apparaat vast te houden dat kan worden gebruikt voor communicatie of informatieverwerking, zoals een telefoon, tablet of mediaspeler (RVV 1990 art. 61a). Ook stilstaan voor een verkeerslicht of in de file geldt als deelnemen aan het verkeer. Handsfree bellen is niet verboden, maar ook een gesprek leidt je aandacht af. Zet je navigatie in een houder en stel hem in voordat je vertrekt. Zeer gevaarlijk gedrag met een telefoon kan als zwaar verkeersdelict worden vervolgd (WVW 1994 art. 5a).",
+    "bullets": [
+     "Telefoon vasthouden tijdens het rijden: verboden.",
+     "Ook bij rood licht en in de file.",
+     "Handsfree mag, maar leidt ook af."
+    ]
+   },
+   {
+    "heading": "Vermoeidheid",
+    "body": "Vermoeidheid verlengt je reactietijd en kan leiden tot microslaapjes van enkele seconden; bij 100 km/h rijd je dan tientallen meters blind. Signalen zijn gapen, zware oogleden, slingeren en afritten missen. Het enige echte middel is slaap. Neem op lange ritten ongeveer elke twee uur een pauze, en stop direct als je slaperig wordt. Raam open, harde muziek of energiedrank lossen vermoeidheid niet op.",
+    "bullets": [
+     "Pauze ongeveer elke 2 uur.",
+     "Slaperig? Stoppen; alleen slaap helpt."
+    ]
+   }
+  ],
+  "key_points": [
+   "Mobiel apparaat vasthouden tijdens het rijden is verboden (art. 61a).",
+   "Dat geldt ook bij stilstand voor een verkeerslicht of in de file.",
+   "Handsfree is toegestaan maar leidt af.",
+   "Pauze ongeveer elke 2 uur bij lange ritten.",
+   "Alleen slaap helpt tegen vermoeidheid."
+  ],
+  "exam_tips": [
+   "Een telefoon in een houder bedienen is niet hetzelfde als vasthouden, maar afleiding blijft gevaarlijk.",
+   "Vermoeidheidsvragen: koffie of raam open is nooit het beste antwoord."
+  ],
+  "tags": [
+   "afleiding",
+   "telefoon",
+   "vermoeidheid"
+  ],
+  "sources": [
+   "RVV 1990 art. 61a",
+   "WVW 1994 art. 5 en 5a"
+  ]
+ },
+ {
+  "id": "nl_vd_03",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "module": "Milieubewust rijden",
+  "order": 23,
+  "title": "Milieubewust en zuinig rijden",
+  "minutes": 8,
+  "summary": "Met een rustige rijstijl, de juiste bandenspanning en slimme keuzes verbruik je minder brandstof of stroom en stoot je minder uit.",
+  "sections": [
+   {
+    "heading": "Rijstijl",
+    "body": "Zuinig rijden begint met vooruitkijken. Wie anticipeert, hoeft minder te remmen en op te trekken. Schakel vroeg op naar een hogere versnelling en rijd met een constante snelheid. Laat de auto uitrollen in zijn versnelling als je een rood licht of file ziet; moderne motoren gebruiken dan nauwelijks brandstof. Hoe harder je rijdt, hoe meer luchtweerstand en verbruik: op de snelweg scheelt 100 in plaats van 130 km/h veel brandstof. Laat de motor niet onnodig stationair draaien.",
+    "bullets": [
+     "Anticiperen en uitrollen in de versnelling.",
+     "Vroeg opschakelen, constante snelheid."
+    ]
+   },
+   {
+    "heading": "Auto en keuzes",
+    "body": "Te zachte banden vergroten de rolweerstand en het verbruik, en maken de auto minder stabiel; controleer de bandenspanning regelmatig volgens het voorschrift van de fabrikant. Een lege dakkoffer of fietsendrager vergroot de luchtweerstand, dus haal die eraf als je hem niet gebruikt. Overbodige bagage en de airco kosten ook extra energie. In steeds meer steden gelden milieuzones of zero-emissiezones (bord C22e); het onderbord geeft aan welke voertuigen er niet in mogen. Een elektrische auto wint bij afremmen energie terug.",
+    "bullets": [
+     "Bandenspanning regelmatig controleren.",
+     "Dakkoffer eraf als je hem niet gebruikt.",
+     "Milieuzone: bord C22e met onderbord."
+    ]
+   }
+  ],
+  "key_points": [
+   "Anticiperen en uitrollen bespaart brandstof.",
+   "Vroeg opschakelen en constante snelheid.",
+   "Hogere snelheid = meer luchtweerstand en verbruik.",
+   "Juiste bandenspanning verlaagt verbruik en verhoogt veiligheid.",
+   "Milieuzones aangegeven met C22e."
+  ],
+  "exam_tips": [
+   "Het zuinigste antwoord is meestal ook het rustigste en meest anticiperende.",
+   "Uitrollen in de versnelling is zuiniger dan in de vrijstand."
+  ],
+  "tags": [
+   "milieu",
+   "zuinig rijden",
+   "milieuzone"
+  ],
+  "sources": [
+   "RVV 1990 bijlage 1, bord C22e",
+   "RVV 1990 art. 86d",
+   "Rijkswaterstaat: Maximumsnelheden op auto(snel)wegen"
+  ]
+ },
+ {
+  "id": "nl_vd_04",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "module": "Veilig en sociaal gedrag",
+  "order": 24,
+  "title": "Gordel, kinderen en sociaal rijgedrag",
+  "minutes": 8,
+  "summary": "De regels voor gordels, kinderzitjes en helmen, en gedrag dat anderen niet in gevaar brengt of hindert.",
+  "sections": [
+   {
+    "heading": "Gordel en kinderen",
+    "body": "Bestuurder en passagiers dragen de autogordel als die aanwezig is (RVV 1990 art. 59). Kinderen jonger dan 18 jaar die kleiner zijn dan 1,35 meter vervoer je in een goedgekeurd kinderbeveiligingssysteem dat bij hun lengte of gewicht past. Kinderen onder de 3 jaar mogen niet worden vervoerd in een auto zonder gordels. Zet je een kinderzitje tegen de rijrichting in op de voorstoel, dan moet de frontale airbag daar uitgeschakeld zijn. Op bromfietsen, snorfietsen en motoren is een helm verplicht (art. 60).",
+    "bullets": [
+     "Kleiner dan 1,35 m en jonger dan 18: kinderzitje.",
+     "Zitje tegen de rijrichting voorin: airbag uit."
+    ]
+   },
+   {
+    "heading": "Sociaal rijgedrag",
+    "body": "Het is verboden je zo te gedragen dat je gevaar of hinder veroorzaakt (WVW 1994 art. 5). Geluids- en lichtsignalen gebruik je alleen om dreigend gevaar af te wenden (RVV 1990 art. 28), dus niet om iemand op te jagen. Bestuurders van motorvoertuigen mogen geen onnodig geluid veroorzaken (art. 57). Bij een rijstrook die eindigt helpt ritsen: om de beurt invoegen bij het einde van de strook, zodat het verkeer vlot blijft doorstromen. Houd rekening met fouten van anderen en blijf kalm bij agressief gedrag.",
+    "bullets": [
+     "Claxon alleen bij dreigend gevaar.",
+     "Geen onnodig geluid.",
+     "Ritsen: om de beurt invoegen."
+    ]
+   }
+  ],
+  "key_points": [
+   "Gordel verplicht voor bestuurder en passagiers (art. 59).",
+   "Jonger dan 18 en kleiner dan 1,35 m: kinderbeveiligingssysteem.",
+   "Onder 3 jaar niet in een auto zonder gordels.",
+   "Claxon en lichtsignaal alleen om dreigend gevaar af te wenden (art. 28).",
+   "Gevaar of hinder veroorzaken is verboden (WVW art. 5)."
+  ],
+  "exam_tips": [
+   "De 1,35 m-grens komt vaak terug in vragen over kinderen.",
+   "Toeteren om iemand op te jagen is altijd fout."
+  ],
+  "tags": [
+   "gordel",
+   "kinderzitje",
+   "sociaal gedrag"
+  ],
+  "sources": [
+   "RVV 1990 art. 28",
+   "RVV 1990 art. 57",
+   "RVV 1990 art. 59",
+   "RVV 1990 art. 60",
+   "WVW 1994 art. 5"
+  ]
  }
 ]
