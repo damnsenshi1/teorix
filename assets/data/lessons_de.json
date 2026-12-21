@@ -1090,5 +1090,192 @@
    "§ 35h StVZO",
    "§ 53a StVZO"
   ]
+ },
+ {
+  "id": "de_zus_01",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Anhalteweg",
+  "order": 23,
+  "title": "Reaktionsweg, Bremsweg und Anhalteweg berechnen",
+  "minutes": 10,
+  "summary": "Die Faustformeln der Fahrschule für Reaktionsweg, normalen Bremsweg, Gefahrbremsung und Anhalteweg mit Rechenbeispielen.",
+  "sections": [
+   {
+    "heading": "Die Faustformeln",
+    "body": "Der Anhalteweg setzt sich aus Reaktionsweg und Bremsweg zusammen. Für den Reaktionsweg rechnet man (Geschwindigkeit ÷ 10) × 3, das entspricht etwa einer Sekunde Reaktionszeit. Für den normalen Bremsweg rechnet man (Geschwindigkeit ÷ 10) × (Geschwindigkeit ÷ 10). Bei einer Gefahrbremsung halbiert sich dieser Wert ungefähr: (Geschwindigkeit ÷ 10)² ÷ 2. Die Formeln liefern Näherungswerte für trockene Fahrbahn.",
+    "bullets": [
+     "Reaktionsweg = (v/10) × 3",
+     "Bremsweg = (v/10)²",
+     "Gefahrbremsung = (v/10)² ÷ 2"
+    ]
+   },
+   {
+    "heading": "Was die Formeln zeigen",
+    "body": "Der Bremsweg wächst mit dem Quadrat der Geschwindigkeit: Bei doppelter Geschwindigkeit wird er viermal so lang, bei dreifacher neunmal so lang. Der Reaktionsweg wächst dagegen nur linear. Bei 50 km/h beträgt der Anhalteweg mit normaler Bremsung 15 m + 25 m = 40 m, bei 100 km/h 30 m + 100 m = 130 m. Nässe, Schnee, schlechte Reifen und Beladung verlängern den Bremsweg zusätzlich; Müdigkeit oder Ablenkung verlängern den Reaktionsweg.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "50 km/h: Reaktionsweg 15 m, Bremsweg 25 m, Anhalteweg 40 m.",
+   "100 km/h: Reaktionsweg 30 m, Bremsweg 100 m, Anhalteweg 130 m.",
+   "Doppelte Geschwindigkeit = vierfacher Bremsweg."
+  ],
+  "exam_tips": [
+   "Lesen Sie genau, ob nach Reaktionsweg, Bremsweg oder Anhalteweg gefragt ist – alle drei Werte stehen oft als Antworten zur Auswahl.",
+   "Bei „Gefahrbremsung“ den normalen Bremsweg halbieren."
+  ],
+  "tags": [
+   "Anhalteweg",
+   "Bremsweg",
+   "Reaktionsweg",
+   "Rechnen"
+  ],
+  "sources": [
+   "Faustformeln der Fahrschulausbildung (Anhalteweg)",
+   "ADAC: Bremsweg und Anhalteweg berechnen",
+   "§ 3 Abs. 1 StVO"
+  ]
+ },
+ {
+  "id": "de_zus_02",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Anhänger",
+  "order": 24,
+  "title": "Fahrerlaubnis B, B96 und BE – welcher Anhänger ist erlaubt?",
+  "minutes": 10,
+  "summary": "Welche Massen mit Klasse B, mit der Schlüsselzahl 96 und mit Klasse BE gezogen werden dürfen und wo die Werte im Fahrzeugschein stehen.",
+  "sections": [
+   {
+    "heading": "Klasse B",
+    "body": "Mit Klasse B dürfen Kraftfahrzeuge bis 3500 kg zulässiger Gesamtmasse mit höchstens acht Sitzplätzen außer dem Fahrersitz gefahren werden (§ 6 FeV). Dazu darf ein Anhänger bis 750 kg zulässiger Gesamtmasse gezogen werden. Ein schwererer Anhänger ist erlaubt, wenn die zulässige Gesamtmasse der Kombination 3500 kg nicht übersteigt. Entscheidend sind immer die zulässigen Gesamtmassen laut Papieren, nicht das tatsächliche Gewicht.",
+    "bullets": [
+     "Anhänger ≤ 750 kg: immer mit B",
+     "Anhänger > 750 kg: Zug insgesamt ≤ 3500 kg"
+    ]
+   },
+   {
+    "heading": "B96 und BE",
+    "body": "Die Schlüsselzahl 96 erweitert Klasse B auf Fahrzeugkombinationen bis 4250 kg zulässiger Gesamtmasse, wenn der Anhänger mehr als 750 kg hat. Dafür ist eine Fahrerschulung in der Fahrschule nötig, aber keine Prüfung. Mit Klasse BE dürfen Anhänger bis 3500 kg zulässiger Gesamtmasse gezogen werden; dafür ist eine praktische Prüfung erforderlich.",
+    "bullets": []
+   },
+   {
+    "heading": "Anhängelast des Zugfahrzeugs",
+    "body": "Unabhängig von der Fahrerlaubnis darf die vom Hersteller festgelegte Anhängelast nicht überschritten werden. Sie steht in der Zulassungsbescheinigung Teil I (Felder O.1 gebremst und O.2 ungebremst). Ungebremste Anhänger dürfen höchstens halb so schwer sein wie das Leergewicht des Zugfahrzeugs und höchstens 750 kg wiegen.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "B: Anhänger bis 750 kg oder Zug bis 3500 kg.",
+   "B96: Zug bis 4250 kg, Schulung ohne Prüfung.",
+   "BE: Anhänger bis 3500 kg."
+  ],
+  "exam_tips": [
+   "Rechnen Sie immer mit den zulässigen Gesamtmassen beider Fahrzeuge aus den Papieren."
+  ],
+  "tags": [
+   "Anhänger",
+   "Fahrerlaubnis",
+   "B96",
+   "BE"
+  ],
+  "sources": [
+   "§ 6 FeV",
+   "§ 6a FeV",
+   "§ 42 StVZO",
+   "ADAC: Anhängerführerschein B96"
+  ]
+ },
+ {
+  "id": "de_zus_03",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Anhänger",
+  "order": 25,
+  "title": "Fahren mit Anhänger",
+  "minutes": 9,
+  "summary": "Höchstgeschwindigkeiten und Tempo-100-Zulassung, Stützlast, Beladen des Anhängers, Pendeln und Rückwärtsfahren.",
+  "sections": [
+   {
+    "heading": "Geschwindigkeit und Tempo 100",
+    "body": "Pkw mit Anhänger dürfen außerorts und auf Autobahnen höchstens 80 km/h fahren (§ 3 Abs. 3, § 18 Abs. 5 StVO). Auf Autobahnen sind 100 km/h erlaubt, wenn die Voraussetzungen der 9. Ausnahmeverordnung zur StVO erfüllt sind: unter anderem ABS am Zugfahrzeug, bestimmte Massenverhältnisse, eine Eintragung in den Fahrzeugpapieren und die Tempo-100-Plakette am Heck des Anhängers. In Wohnwagen dürfen während der Fahrt keine Personen mitfahren (§ 21 Abs. 1 StVO).",
+    "bullets": []
+   },
+   {
+    "heading": "Stützlast und Beladung",
+    "body": "Die Stützlast ist die Kraft, mit der die Deichsel auf die Anhängerkupplung drückt. Bei Anhängern bis 3,5 t muss sie mindestens 4 % des tatsächlichen Anhängergewichts betragen, mehr als 25 kg sind dafür nicht erforderlich (§ 44 StVZO). Die vom Hersteller angegebene maximale Stützlast für Fahrzeug und Kupplung darf nicht überschritten werden. Schwere Ladung gehört tief und über die Achse des Anhängers.",
+    "bullets": []
+   },
+   {
+    "heading": "Fahrverhalten",
+    "body": "Gespanne haben einen längeren Bremsweg und brauchen in Kurven mehr Platz. Beginnt der Anhänger zu pendeln, bremst man kräftig und hält das Lenkrad gerade, statt gegenzulenken. Beim Rückwärtsfahren lenkt man entgegengesetzt zur gewünschten Richtung des Anhängers. Wenn der Anhänger die Sicht nach hinten verdeckt, sind zusätzliche Außenspiegel notwendig.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Gespann: 80 km/h, mit Tempo-100-Zulassung auf Autobahnen 100 km/h.",
+   "Stützlast mindestens 4 % des Anhängergewichts (max. 25 kg nötig), Höchstwert laut Hersteller.",
+   "Pendeln: bremsen, Lenkrad gerade halten."
+  ],
+  "exam_tips": [
+   "„Im Wohnwagen dürfen Kinder angeschnallt mitfahren“ ist falsch – im Wohnwagen fährt niemand mit."
+  ],
+  "tags": [
+   "Anhänger",
+   "Stützlast",
+   "Gespann",
+   "Tempo 100"
+  ],
+  "sources": [
+   "§ 3 Abs. 3 StVO",
+   "§ 18 Abs. 5 StVO",
+   "9. StVO-Ausnahmeverordnung",
+   "§ 44 StVZO",
+   "§ 21 Abs. 1 StVO",
+   "ADAC: Fahren mit Anhänger"
+  ]
+ },
+ {
+  "id": "de_zus_04",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Ladung",
+  "order": 26,
+  "title": "Ladung, Zuladung und Ladungssicherung",
+  "minutes": 9,
+  "summary": "Wie Ladung gesichert wird, wie weit sie überstehen darf, wie sie gekennzeichnet wird und wie man die zulässige Zuladung berechnet.",
+  "sections": [
+   {
+    "heading": "Ladungssicherung (§ 22 Abs. 1 StVO)",
+    "body": "Die Ladung einschließlich Geräten zur Ladungssicherung ist so zu verstauen und zu sichern, dass sie selbst bei Vollbremsung oder plötzlicher Ausweichbewegung nicht verrutschen, umfallen, hin- und herrollen, herabfallen oder vermeidbaren Lärm erzeugen kann. Am besten ist formschlüssige Sicherung: Ladung lückenlos an die Rückenlehne oder Stirnwand stellen. Schwere Gegenstände gehören nach unten. Für die Ladungssicherung sind sowohl Fahrer als auch Verlader verantwortlich.",
+    "bullets": []
+   },
+   {
+    "heading": "Abmessungen und Kennzeichnung",
+    "body": "Fahrzeug und Ladung dürfen höchstens 2,55 m breit und 4 m hoch sein. Nach vorn darf Ladung bis 2,50 m Höhe nicht über das Fahrzeug hinausragen. Nach hinten darf Ladung bis 1,50 m hinausragen, bei einer Beförderungsstrecke bis 100 km bis 3 m. Ragt sie mehr als 1 m über die Rückstrahler hinaus, ist sie mit einer hellroten Fahne von mindestens 30 × 30 cm, einem Schild oder einem Zylinder kenntlich zu machen; bei Dunkelheit mit roter Leuchte und rotem Rückstrahler.",
+    "bullets": []
+   },
+   {
+    "heading": "Zuladung",
+    "body": "Die zulässige Zuladung ergibt sich aus zulässiger Gesamtmasse minus Leermasse (beides in der Zulassungsbescheinigung Teil I). Fahrer, Mitfahrer, Gepäck, Dachlast und Stützlast zählen zur Zuladung. Die zulässige Dachlast laut Hersteller darf nicht überschritten werden. Überladung verlängert den Bremsweg und verschlechtert das Kurvenverhalten.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Ladung muss Vollbremsung und Ausweichen standhalten.",
+   "Hinten: 1,50 m Überstand (bis 100 km: 3 m); ab 1 m kennzeichnen.",
+   "Zuladung = zulässige Gesamtmasse − Leermasse."
+  ],
+  "exam_tips": [
+   "Die Kennzeichnung beginnt bei mehr als 1 m Überstand – nicht bei 1,5 m."
+  ],
+  "tags": [
+   "Ladung",
+   "Ladungssicherung",
+   "Zuladung"
+  ],
+  "sources": [
+   "§ 22 StVO",
+   "§ 23 Abs. 1 StVO",
+   "§ 34 StVZO",
+   "Zulassungsbescheinigung Teil I"
+  ]
  }
 ]

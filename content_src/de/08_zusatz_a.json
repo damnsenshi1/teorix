@@ -1,0 +1,1094 @@
+{
+ "lessons": [
+  {
+   "id": "de_zus_01",
+   "category": "Klasse B Zusatzstoff",
+   "module": "Anhalteweg",
+   "order": 0,
+   "title": "Reaktionsweg, Bremsweg und Anhalteweg berechnen",
+   "minutes": 10,
+   "summary": "Die Faustformeln der Fahrschule für Reaktionsweg, normalen Bremsweg, Gefahrbremsung und Anhalteweg mit Rechenbeispielen.",
+   "sections": [
+    {
+     "heading": "Die Faustformeln",
+     "body": "Der Anhalteweg setzt sich aus Reaktionsweg und Bremsweg zusammen. Für den Reaktionsweg rechnet man (Geschwindigkeit ÷ 10) × 3, das entspricht etwa einer Sekunde Reaktionszeit. Für den normalen Bremsweg rechnet man (Geschwindigkeit ÷ 10) × (Geschwindigkeit ÷ 10). Bei einer Gefahrbremsung halbiert sich dieser Wert ungefähr: (Geschwindigkeit ÷ 10)² ÷ 2. Die Formeln liefern Näherungswerte für trockene Fahrbahn.",
+     "bullets": [
+      "Reaktionsweg = (v/10) × 3",
+      "Bremsweg = (v/10)²",
+      "Gefahrbremsung = (v/10)² ÷ 2"
+     ]
+    },
+    {
+     "heading": "Was die Formeln zeigen",
+     "body": "Der Bremsweg wächst mit dem Quadrat der Geschwindigkeit: Bei doppelter Geschwindigkeit wird er viermal so lang, bei dreifacher neunmal so lang. Der Reaktionsweg wächst dagegen nur linear. Bei 50 km/h beträgt der Anhalteweg mit normaler Bremsung 15 m + 25 m = 40 m, bei 100 km/h 30 m + 100 m = 130 m. Nässe, Schnee, schlechte Reifen und Beladung verlängern den Bremsweg zusätzlich; Müdigkeit oder Ablenkung verlängern den Reaktionsweg.",
+     "bullets": []
+    }
+   ],
+   "key_points": [
+    "50 km/h: Reaktionsweg 15 m, Bremsweg 25 m, Anhalteweg 40 m.",
+    "100 km/h: Reaktionsweg 30 m, Bremsweg 100 m, Anhalteweg 130 m.",
+    "Doppelte Geschwindigkeit = vierfacher Bremsweg."
+   ],
+   "exam_tips": [
+    "Lesen Sie genau, ob nach Reaktionsweg, Bremsweg oder Anhalteweg gefragt ist – alle drei Werte stehen oft als Antworten zur Auswahl.",
+    "Bei „Gefahrbremsung“ den normalen Bremsweg halbieren."
+   ],
+   "tags": [
+    "Anhalteweg",
+    "Bremsweg",
+    "Reaktionsweg",
+    "Rechnen"
+   ],
+   "sources": [
+    "Faustformeln der Fahrschulausbildung (Anhalteweg)",
+    "ADAC: Bremsweg und Anhalteweg berechnen",
+    "§ 3 Abs. 1 StVO"
+   ]
+  },
+  {
+   "id": "de_zus_02",
+   "category": "Klasse B Zusatzstoff",
+   "module": "Anhänger",
+   "order": 0,
+   "title": "Fahrerlaubnis B, B96 und BE – welcher Anhänger ist erlaubt?",
+   "minutes": 10,
+   "summary": "Welche Massen mit Klasse B, mit der Schlüsselzahl 96 und mit Klasse BE gezogen werden dürfen und wo die Werte im Fahrzeugschein stehen.",
+   "sections": [
+    {
+     "heading": "Klasse B",
+     "body": "Mit Klasse B dürfen Kraftfahrzeuge bis 3500 kg zulässiger Gesamtmasse mit höchstens acht Sitzplätzen außer dem Fahrersitz gefahren werden (§ 6 FeV). Dazu darf ein Anhänger bis 750 kg zulässiger Gesamtmasse gezogen werden. Ein schwererer Anhänger ist erlaubt, wenn die zulässige Gesamtmasse der Kombination 3500 kg nicht übersteigt. Entscheidend sind immer die zulässigen Gesamtmassen laut Papieren, nicht das tatsächliche Gewicht.",
+     "bullets": [
+      "Anhänger ≤ 750 kg: immer mit B",
+      "Anhänger > 750 kg: Zug insgesamt ≤ 3500 kg"
+     ]
+    },
+    {
+     "heading": "B96 und BE",
+     "body": "Die Schlüsselzahl 96 erweitert Klasse B auf Fahrzeugkombinationen bis 4250 kg zulässiger Gesamtmasse, wenn der Anhänger mehr als 750 kg hat. Dafür ist eine Fahrerschulung in der Fahrschule nötig, aber keine Prüfung. Mit Klasse BE dürfen Anhänger bis 3500 kg zulässiger Gesamtmasse gezogen werden; dafür ist eine praktische Prüfung erforderlich.",
+     "bullets": []
+    },
+    {
+     "heading": "Anhängelast des Zugfahrzeugs",
+     "body": "Unabhängig von der Fahrerlaubnis darf die vom Hersteller festgelegte Anhängelast nicht überschritten werden. Sie steht in der Zulassungsbescheinigung Teil I (Felder O.1 gebremst und O.2 ungebremst). Ungebremste Anhänger dürfen höchstens halb so schwer sein wie das Leergewicht des Zugfahrzeugs und höchstens 750 kg wiegen.",
+     "bullets": []
+    }
+   ],
+   "key_points": [
+    "B: Anhänger bis 750 kg oder Zug bis 3500 kg.",
+    "B96: Zug bis 4250 kg, Schulung ohne Prüfung.",
+    "BE: Anhänger bis 3500 kg."
+   ],
+   "exam_tips": [
+    "Rechnen Sie immer mit den zulässigen Gesamtmassen beider Fahrzeuge aus den Papieren."
+   ],
+   "tags": [
+    "Anhänger",
+    "Fahrerlaubnis",
+    "B96",
+    "BE"
+   ],
+   "sources": [
+    "§ 6 FeV",
+    "§ 6a FeV",
+    "§ 42 StVZO",
+    "ADAC: Anhängerführerschein B96"
+   ]
+  },
+  {
+   "id": "de_zus_03",
+   "category": "Klasse B Zusatzstoff",
+   "module": "Anhänger",
+   "order": 0,
+   "title": "Fahren mit Anhänger",
+   "minutes": 9,
+   "summary": "Höchstgeschwindigkeiten und Tempo-100-Zulassung, Stützlast, Beladen des Anhängers, Pendeln und Rückwärtsfahren.",
+   "sections": [
+    {
+     "heading": "Geschwindigkeit und Tempo 100",
+     "body": "Pkw mit Anhänger dürfen außerorts und auf Autobahnen höchstens 80 km/h fahren (§ 3 Abs. 3, § 18 Abs. 5 StVO). Auf Autobahnen sind 100 km/h erlaubt, wenn die Voraussetzungen der 9. Ausnahmeverordnung zur StVO erfüllt sind: unter anderem ABS am Zugfahrzeug, bestimmte Massenverhältnisse, eine Eintragung in den Fahrzeugpapieren und die Tempo-100-Plakette am Heck des Anhängers. In Wohnwagen dürfen während der Fahrt keine Personen mitfahren (§ 21 Abs. 1 StVO).",
+     "bullets": []
+    },
+    {
+     "heading": "Stützlast und Beladung",
+     "body": "Die Stützlast ist die Kraft, mit der die Deichsel auf die Anhängerkupplung drückt. Bei Anhängern bis 3,5 t muss sie mindestens 4 % des tatsächlichen Anhängergewichts betragen, mehr als 25 kg sind dafür nicht erforderlich (§ 44 StVZO). Die vom Hersteller angegebene maximale Stützlast für Fahrzeug und Kupplung darf nicht überschritten werden. Schwere Ladung gehört tief und über die Achse des Anhängers.",
+     "bullets": []
+    },
+    {
+     "heading": "Fahrverhalten",
+     "body": "Gespanne haben einen längeren Bremsweg und brauchen in Kurven mehr Platz. Beginnt der Anhänger zu pendeln, bremst man kräftig und hält das Lenkrad gerade, statt gegenzulenken. Beim Rückwärtsfahren lenkt man entgegengesetzt zur gewünschten Richtung des Anhängers. Wenn der Anhänger die Sicht nach hinten verdeckt, sind zusätzliche Außenspiegel notwendig.",
+     "bullets": []
+    }
+   ],
+   "key_points": [
+    "Gespann: 80 km/h, mit Tempo-100-Zulassung auf Autobahnen 100 km/h.",
+    "Stützlast mindestens 4 % des Anhängergewichts (max. 25 kg nötig), Höchstwert laut Hersteller.",
+    "Pendeln: bremsen, Lenkrad gerade halten."
+   ],
+   "exam_tips": [
+    "„Im Wohnwagen dürfen Kinder angeschnallt mitfahren“ ist falsch – im Wohnwagen fährt niemand mit."
+   ],
+   "tags": [
+    "Anhänger",
+    "Stützlast",
+    "Gespann",
+    "Tempo 100"
+   ],
+   "sources": [
+    "§ 3 Abs. 3 StVO",
+    "§ 18 Abs. 5 StVO",
+    "9. StVO-Ausnahmeverordnung",
+    "§ 44 StVZO",
+    "§ 21 Abs. 1 StVO",
+    "ADAC: Fahren mit Anhänger"
+   ]
+  },
+  {
+   "id": "de_zus_04",
+   "category": "Klasse B Zusatzstoff",
+   "module": "Ladung",
+   "order": 0,
+   "title": "Ladung, Zuladung und Ladungssicherung",
+   "minutes": 9,
+   "summary": "Wie Ladung gesichert wird, wie weit sie überstehen darf, wie sie gekennzeichnet wird und wie man die zulässige Zuladung berechnet.",
+   "sections": [
+    {
+     "heading": "Ladungssicherung (§ 22 Abs. 1 StVO)",
+     "body": "Die Ladung einschließlich Geräten zur Ladungssicherung ist so zu verstauen und zu sichern, dass sie selbst bei Vollbremsung oder plötzlicher Ausweichbewegung nicht verrutschen, umfallen, hin- und herrollen, herabfallen oder vermeidbaren Lärm erzeugen kann. Am besten ist formschlüssige Sicherung: Ladung lückenlos an die Rückenlehne oder Stirnwand stellen. Schwere Gegenstände gehören nach unten. Für die Ladungssicherung sind sowohl Fahrer als auch Verlader verantwortlich.",
+     "bullets": []
+    },
+    {
+     "heading": "Abmessungen und Kennzeichnung",
+     "body": "Fahrzeug und Ladung dürfen höchstens 2,55 m breit und 4 m hoch sein. Nach vorn darf Ladung bis 2,50 m Höhe nicht über das Fahrzeug hinausragen. Nach hinten darf Ladung bis 1,50 m hinausragen, bei einer Beförderungsstrecke bis 100 km bis 3 m. Ragt sie mehr als 1 m über die Rückstrahler hinaus, ist sie mit einer hellroten Fahne von mindestens 30 × 30 cm, einem Schild oder einem Zylinder kenntlich zu machen; bei Dunkelheit mit roter Leuchte und rotem Rückstrahler.",
+     "bullets": []
+    },
+    {
+     "heading": "Zuladung",
+     "body": "Die zulässige Zuladung ergibt sich aus zulässiger Gesamtmasse minus Leermasse (beides in der Zulassungsbescheinigung Teil I). Fahrer, Mitfahrer, Gepäck, Dachlast und Stützlast zählen zur Zuladung. Die zulässige Dachlast laut Hersteller darf nicht überschritten werden. Überladung verlängert den Bremsweg und verschlechtert das Kurvenverhalten.",
+     "bullets": []
+    }
+   ],
+   "key_points": [
+    "Ladung muss Vollbremsung und Ausweichen standhalten.",
+    "Hinten: 1,50 m Überstand (bis 100 km: 3 m); ab 1 m kennzeichnen.",
+    "Zuladung = zulässige Gesamtmasse − Leermasse."
+   ],
+   "exam_tips": [
+    "Die Kennzeichnung beginnt bei mehr als 1 m Überstand – nicht bei 1,5 m."
+   ],
+   "tags": [
+    "Ladung",
+    "Ladungssicherung",
+    "Zuladung"
+   ],
+   "sources": [
+    "§ 22 StVO",
+    "§ 23 Abs. 1 StVO",
+    "§ 34 StVZO",
+    "Zulassungsbescheinigung Teil I"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "de_zus_01_q01",
+   "lesson_id": "de_zus_01",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Wie lang ist nach der Faustformel der Reaktionsweg bei 50 km/h?",
+   "options": [
+    "5 m",
+    "25 m",
+    "15 m",
+    "40 m"
+   ],
+   "correct_index": 2,
+   "explanation": "Reaktionsweg = (v ÷ 10) × 3, also 5 × 3 = 15 m.",
+   "rule": "Faustformel Reaktionsweg: (Geschwindigkeit in km/h ÷ 10) × 3.",
+   "option_notes": [
+    "Falsch. Das wäre nur v ÷ 10, ohne Multiplikation mit 3.",
+    "Falsch. 25 m ist der normale Bremsweg bei 50 km/h.",
+    "Richtig. (50 ÷ 10) × 3 = 15 m.",
+    "Falsch. 40 m ist der gesamte Anhalteweg bei 50 km/h."
+   ],
+   "tip": "Zehntel mal drei.",
+   "source": "Faustformel der Fahrschulausbildung; ADAC",
+   "difficulty": "easy",
+   "tags": [
+    "Reaktionsweg"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_01_q02",
+   "lesson_id": "de_zus_01",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Wie lang ist der normale Bremsweg bei 70 km/h nach der Faustformel?",
+   "options": [
+    "49 m",
+    "21 m",
+    "35 m",
+    "70 m"
+   ],
+   "correct_index": 0,
+   "explanation": "Bremsweg = (v ÷ 10)², also 7 × 7 = 49 m.",
+   "rule": "Faustformel normaler Bremsweg: (Geschwindigkeit ÷ 10) × (Geschwindigkeit ÷ 10).",
+   "option_notes": [
+    "Richtig. (70 ÷ 10)² = 7 × 7 = 49 m.",
+    "Falsch. 21 m ist der Reaktionsweg bei 70 km/h.",
+    "Falsch. Das wäre etwa der halbierte Wert, also eine Gefahrbremsung.",
+    "Falsch. 70 m ist der Anhalteweg (21 m + 49 m)."
+   ],
+   "tip": "Zehntel mal Zehntel.",
+   "source": "Faustformel der Fahrschulausbildung; ADAC",
+   "difficulty": "easy",
+   "tags": [
+    "Bremsweg"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_01_q03",
+   "lesson_id": "de_zus_01",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Wie lang ist der Anhalteweg bei 100 km/h mit normaler Bremsung nach den Faustformeln?",
+   "options": [
+    "100 m",
+    "80 m",
+    "60 m",
+    "130 m"
+   ],
+   "correct_index": 3,
+   "explanation": "Anhalteweg = Reaktionsweg (30 m) + Bremsweg (100 m) = 130 m.",
+   "rule": "Anhalteweg = Reaktionsweg + Bremsweg; bei 100 km/h: (10 × 3) + (10 × 10).",
+   "option_notes": [
+    "Falsch. 100 m ist nur der Bremsweg; der Reaktionsweg fehlt.",
+    "Falsch. 80 m ergibt sich bei einer Gefahrbremsung (30 m + 50 m).",
+    "Falsch. Dieser Wert ist viel zu niedrig.",
+    "Richtig. 30 m Reaktionsweg + 100 m Bremsweg = 130 m."
+   ],
+   "tip": "Anhalteweg = beides addieren.",
+   "source": "Faustformel der Fahrschulausbildung; ADAC",
+   "difficulty": "medium",
+   "tags": [
+    "Anhalteweg"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_zus_01_q04",
+   "lesson_id": "de_zus_01",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Wie lang ist der Anhalteweg bei 50 km/h, wenn Sie eine Gefahrbremsung durchführen?",
+   "options": [
+    "15 m",
+    "27,5 m",
+    "25 m",
+    "40 m"
+   ],
+   "correct_index": 1,
+   "explanation": "Gefahrbremsweg = 25 ÷ 2 = 12,5 m; plus 15 m Reaktionsweg ergibt 27,5 m.",
+   "rule": "Bremsweg bei Gefahrbremsung: (v ÷ 10)² ÷ 2; Anhalteweg = Reaktionsweg + Bremsweg.",
+   "option_notes": [
+    "Falsch. 15 m ist nur der Reaktionsweg.",
+    "Richtig. 15 m Reaktionsweg + 12,5 m Gefahrbremsweg.",
+    "Falsch. 25 m wäre der normale Bremsweg ohne Reaktionsweg.",
+    "Falsch. 40 m ist der Anhalteweg bei normaler Bremsung."
+   ],
+   "tip": "Gefahr = Bremsweg halbieren, Reaktionsweg bleibt.",
+   "source": "Faustformel der Fahrschulausbildung; ADAC",
+   "difficulty": "medium",
+   "tags": [
+    "Gefahrbremsung"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_zus_01_q05",
+   "lesson_id": "de_zus_01",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Sie erhöhen die Geschwindigkeit von 40 km/h auf 80 km/h. Wie verändert sich der Bremsweg?",
+   "options": [
+    "Er verdoppelt sich",
+    "Er vervierfacht sich",
+    "Er verdreifacht sich"
+   ],
+   "correct_index": 1,
+   "explanation": "Doppelte Geschwindigkeit bedeutet vierfachen Bremsweg, weil die Geschwindigkeit quadratisch eingeht.",
+   "rule": "Der Bremsweg wächst mit dem Quadrat der Geschwindigkeit: (40/10)² = 16 m, (80/10)² = 64 m.",
+   "option_notes": [
+    "Falsch. Verdoppeln würde nur der Reaktionsweg.",
+    "Richtig. Von 16 m auf 64 m – das Vierfache.",
+    "Falsch. Der Bremsweg wächst quadratisch, nicht um das Dreifache."
+   ],
+   "tip": "Doppelt so schnell – viermal so weit bremsen.",
+   "source": "Faustformel der Fahrschulausbildung; ADAC",
+   "difficulty": "medium",
+   "tags": [
+    "Bremsweg",
+    "Verdopplung"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_01_q06",
+   "lesson_id": "de_zus_01",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Wie verändert sich der Reaktionsweg, wenn sich die Geschwindigkeit verdoppelt?",
+   "options": [
+    "Er vervierfacht sich",
+    "Er bleibt gleich, weil die Reaktionszeit gleich bleibt",
+    "Er verdoppelt sich"
+   ],
+   "correct_index": 2,
+   "explanation": "Reaktionsweg = (v ÷ 10) × 3 – er wächst proportional zur Geschwindigkeit.",
+   "rule": "Der Reaktionsweg ist der in der Reaktionszeit zurückgelegte Weg und wächst linear mit der Geschwindigkeit.",
+   "option_notes": [
+    "Falsch. Das gilt für den Bremsweg, nicht für den Reaktionsweg.",
+    "Falsch. Gleiche Zeit bei doppeltem Tempo bedeutet doppelte Strecke.",
+    "Richtig. Der Reaktionsweg wächst linear mit der Geschwindigkeit."
+   ],
+   "tip": "Reaktionsweg linear, Bremsweg quadratisch.",
+   "source": "Faustformel der Fahrschulausbildung; ADAC",
+   "difficulty": "hard",
+   "tags": [
+    "Reaktionsweg",
+    "Verdopplung"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_01_q07",
+   "lesson_id": "de_zus_01",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Wie lang ist der Anhalteweg bei 80 km/h mit normaler Bremsung?",
+   "options": [
+    "64 m",
+    "56 m",
+    "88 m",
+    "24 m"
+   ],
+   "correct_index": 2,
+   "explanation": "Reaktionsweg 8 × 3 = 24 m, Bremsweg 8 × 8 = 64 m, zusammen 88 m.",
+   "rule": "Anhalteweg = (v/10) × 3 + (v/10)².",
+   "option_notes": [
+    "Falsch. 64 m ist nur der Bremsweg.",
+    "Falsch. Das ergibt sich bei einer Gefahrbremsung (24 m + 32 m).",
+    "Richtig. 24 m + 64 m = 88 m.",
+    "Falsch. 24 m ist der Reaktionsweg."
+   ],
+   "tip": "80 km/h: 24 + 64.",
+   "source": "Faustformel der Fahrschulausbildung; ADAC",
+   "difficulty": "hard",
+   "tags": [
+    "Anhalteweg",
+    "Rechnen"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_01_q08",
+   "lesson_id": "de_zus_01",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Welcher Umstand verlängert den Reaktionsweg, nicht aber den Bremsweg?",
+   "options": [
+    "Ablenkung des Fahrers",
+    "Nasse Fahrbahn",
+    "Abgefahrene Reifen",
+    "Schwere Beladung"
+   ],
+   "correct_index": 0,
+   "explanation": "Der Reaktionsweg hängt vom Fahrer ab, der Bremsweg von Fahrzeug, Reifen und Fahrbahn.",
+   "rule": "Reaktionsweg = Weg während der Reaktionszeit; diese wird durch Ablenkung, Alkohol, Müdigkeit verlängert (§ 3 Abs. 1 StVO: Fähigkeiten des Fahrers berücksichtigen).",
+   "option_notes": [
+    "Richtig. Sie verzögern die Reaktion, nicht die Bremswirkung.",
+    "Falsch. Nässe verlängert den Bremsweg, nicht den Reaktionsweg.",
+    "Falsch. Schlechte Reifen verlängern den Bremsweg.",
+    "Falsch. Zusätzliches Gewicht verlängert den Bremsweg."
+   ],
+   "tip": "Kopf = Reaktionsweg; Reifen und Straße = Bremsweg.",
+   "source": "§ 3 Abs. 1 StVO; ADAC",
+   "difficulty": "hard",
+   "tags": [
+    "Reaktionsweg",
+    "Einflüsse"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_zus_02_q01",
+   "lesson_id": "de_zus_02",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Welche Anhänger dürfen Sie mit Klasse B immer ziehen, unabhängig von der Masse des Zugfahrzeugs (bis 3500 kg)?",
+   "options": [
+    "Anhänger bis 750 kg zulässiger Gesamtmasse",
+    "Anhänger bis 3500 kg zulässiger Gesamtmasse",
+    "Anhänger bis 1000 kg zulässiger Gesamtmasse"
+   ],
+   "correct_index": 0,
+   "explanation": "Ein Anhänger bis 750 kg ist mit Klasse B stets erlaubt.",
+   "rule": "Klasse B schließt Anhänger mit einer zulässigen Gesamtmasse von nicht mehr als 750 kg ein (§ 6 Abs. 1 FeV).",
+   "option_notes": [
+    "Richtig. Leichte Anhänger sind in Klasse B eingeschlossen.",
+    "Falsch. Dafür ist Klasse BE erforderlich.",
+    "Falsch. Die Grenze für leichte Anhänger liegt bei 750 kg."
+   ],
+   "tip": "750 kg = leichter Anhänger.",
+   "source": "§ 6 Abs. 1 FeV",
+   "difficulty": "easy",
+   "tags": [
+    "Anhänger",
+    "Klasse B"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_zus_02_q02",
+   "lesson_id": "de_zus_02",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Ihr Pkw hat 1900 kg zulässige Gesamtmasse, der Anhänger 1400 kg. Reicht Klasse B?",
+   "options": [
+    "Nein, Anhänger über 750 kg erfordern immer Klasse BE",
+    "Ja, die Kombination liegt mit 3300 kg unter 3500 kg",
+    "Nein, dafür ist die Schlüsselzahl 96 nötig"
+   ],
+   "correct_index": 1,
+   "explanation": "1900 kg + 1400 kg = 3300 kg ≤ 3500 kg – Klasse B genügt.",
+   "rule": "Mit Klasse B dürfen auch Anhänger über 750 kg gezogen werden, sofern die zulässige Gesamtmasse der Kombination 3500 kg nicht übersteigt (§ 6 Abs. 1 FeV).",
+   "option_notes": [
+    "Falsch. Bis 3500 kg Zuggesamtmasse reicht Klasse B.",
+    "Richtig. Ein Anhänger über 750 kg ist erlaubt, wenn der Zug 3500 kg nicht übersteigt.",
+    "Falsch. B96 braucht man erst ab mehr als 3500 kg Zuggesamtmasse."
+   ],
+   "tip": "Beide zGM addieren – bis 3500 kg ist es B.",
+   "source": "§ 6 Abs. 1 FeV",
+   "difficulty": "medium",
+   "tags": [
+    "Anhänger",
+    "Rechnen"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_zus_02_q03",
+   "lesson_id": "de_zus_02",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Ihr Pkw hat 2200 kg, der Wohnwagen 1800 kg zulässige Gesamtmasse. Welche Fahrerlaubnis brauchen Sie mindestens?",
+   "options": [
+    "Klasse B",
+    "Klasse C1",
+    "Klasse B mit Schlüsselzahl 96"
+   ],
+   "correct_index": 2,
+   "explanation": "2200 + 1800 = 4000 kg – über 3500 kg, aber unter 4250 kg: B96 genügt.",
+   "rule": "Mit der Schlüsselzahl 96 dürfen Fahrzeugkombinationen aus einem Fahrzeug der Klasse B und einem Anhänger über 750 kg bis 4250 kg zulässiger Gesamtmasse geführt werden (§ 6a FeV, Anlage 9 FeV).",
+   "option_notes": [
+    "Falsch. Die Kombination mit 4000 kg überschreitet 3500 kg.",
+    "Falsch. C1 ist für Lkw zwischen 3,5 und 7,5 t gedacht, nicht für dieses Gespann.",
+    "Richtig. B96 erlaubt Kombinationen bis 4250 kg."
+   ],
+   "tip": "3500 bis 4250 = B96.",
+   "source": "§ 6a FeV; ADAC: B96",
+   "difficulty": "medium",
+   "tags": [
+    "B96"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_zus_02_q04",
+   "lesson_id": "de_zus_02",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Welche Anhänger dürfen Sie mit Klasse BE ziehen?",
+   "options": [
+    "Anhänger bis 3500 kg zulässiger Gesamtmasse",
+    "Anhänger jeder Masse, solange das Zugfahrzeug sie ziehen darf",
+    "Anhänger bis 4250 kg"
+   ],
+   "correct_index": 0,
+   "explanation": "Klasse BE erlaubt Anhänger bis 3500 kg hinter einem Fahrzeug der Klasse B.",
+   "rule": "Klasse BE: Fahrzeugkombinationen aus einem Zugfahrzeug der Klasse B und einem Anhänger mit einer zulässigen Gesamtmasse von nicht mehr als 3500 kg (§ 6 Abs. 1 FeV).",
+   "option_notes": [
+    "Richtig. Das ist die Grenze der Klasse BE.",
+    "Falsch. Auch BE hat eine Obergrenze für den Anhänger.",
+    "Falsch. 4250 kg ist die Grenze der Kombination bei B96, nicht der Anhänger bei BE."
+   ],
+   "tip": "BE = Anhänger bis 3,5 t.",
+   "source": "§ 6 Abs. 1 FeV",
+   "difficulty": "medium",
+   "tags": [
+    "BE"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_02_q05",
+   "lesson_id": "de_zus_02",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Was ist für den Erwerb der Schlüsselzahl 96 erforderlich?",
+   "options": [
+    "Eine theoretische und praktische Prüfung beim TÜV oder bei der DEKRA",
+    "Eine Fahrerschulung in der Fahrschule",
+    "Nur ein Antrag bei der Führerscheinstelle"
+   ],
+   "correct_index": 1,
+   "explanation": "B96 wird nach einer Schulung mit Theorie- und Praxisteil eingetragen, ohne Prüfung.",
+   "rule": "Die Fahrerlaubnis der Klasse B mit Schlüsselzahl 96 setzt eine Fahrerschulung voraus; eine Prüfung findet nicht statt (§ 6a FeV).",
+   "option_notes": [
+    "Falsch. B96 erfordert keine Prüfung.",
+    "Richtig. Nach der Schulung wird die Schlüsselzahl eingetragen.",
+    "Falsch. Ohne Fahrerschulung wird die Schlüsselzahl nicht eingetragen."
+   ],
+   "tip": "B96 = Schulung, BE = Prüfung.",
+   "source": "§ 6a FeV; ADAC: B96",
+   "difficulty": "medium",
+   "tags": [
+    "B96",
+    "Ausbildung"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_zus_02_q06",
+   "lesson_id": "de_zus_02",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Wo finden Sie die zulässige Anhängelast Ihres Pkw?",
+   "options": [
+    "Auf dem Typenschild des Anhängers",
+    "Im Führerschein",
+    "Im Fahrzeugschein (Felder O.1/O.2)"
+   ],
+   "correct_index": 2,
+   "explanation": "Die Anhängelast steht im Fahrzeugschein in den Feldern O.1 (gebremst) und O.2 (ungebremst).",
+   "rule": "Die zulässige Anhängelast des Zugfahrzeugs darf nicht überschritten werden (§ 42 StVZO); sie ist in der Zulassungsbescheinigung Teil I eingetragen.",
+   "option_notes": [
+    "Falsch. Dort stehen die Daten des Anhängers, nicht die Anhängelast des Zugfahrzeugs.",
+    "Falsch. Der Führerschein zeigt die Fahrerlaubnisklassen, nicht die Fahrzeugdaten.",
+    "Richtig. Dort stehen gebremste und ungebremste Anhängelast."
+   ],
+   "tip": "O.1 gebremst, O.2 ungebremst.",
+   "source": "§ 42 StVZO; Zulassungsbescheinigung Teil I",
+   "difficulty": "hard",
+   "tags": [
+    "Anhängelast"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_02_q07",
+   "lesson_id": "de_zus_02",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Ihr Pkw hat eine Leermasse von 1200 kg. Wie schwer darf ein ungebremster Anhänger höchstens sein?",
+   "options": [
+    "600 kg",
+    "750 kg",
+    "1200 kg"
+   ],
+   "correct_index": 0,
+   "explanation": "Ungebremste Anhänger: höchstens halbe Leermasse des Zugfahrzeugs, maximal 750 kg – hier 600 kg.",
+   "rule": "Die Anhängelast ungebremster Anhänger darf die Hälfte der Leermasse des Zugfahrzeugs, höchstens jedoch 750 kg, nicht übersteigen (§ 42 Abs. 2 StVZO).",
+   "option_notes": [
+    "Richtig. Höchstens die Hälfte der Leermasse, also 600 kg.",
+    "Falsch. 750 kg ist die absolute Obergrenze, hier begrenzt aber die halbe Leermasse.",
+    "Falsch. Ungebremste Anhänger dürfen nicht so schwer sein wie das Zugfahrzeug."
+   ],
+   "tip": "Ungebremst: halbe Leermasse, max. 750.",
+   "source": "§ 42 Abs. 2 StVZO",
+   "difficulty": "hard",
+   "tags": [
+    "Ungebremster Anhänger"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_02_q08",
+   "lesson_id": "de_zus_02",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Ihr Kleintransporter hat 3500 kg zulässige Gesamtmasse. Welchen Anhänger dürfen Sie mit Klasse B (ohne Schlüsselzahl 96) ziehen?",
+   "options": [
+    "Gar keinen, weil das Fahrzeug schon 3500 kg hat",
+    "Einen Anhänger bis 750 kg",
+    "Einen Anhänger bis 1000 kg"
+   ],
+   "correct_index": 1,
+   "explanation": "Bei 3500 kg Zugfahrzeug ist mit Klasse B nur ein Anhänger bis 750 kg zulässig.",
+   "rule": "Klasse B: Anhänger bis 750 kg oder Kombination bis 3500 kg (§ 6 Abs. 1 FeV).",
+   "option_notes": [
+    "Falsch. Anhänger bis 750 kg sind in Klasse B immer eingeschlossen.",
+    "Richtig. Ein schwererer Anhänger würde den Zug über 3500 kg bringen.",
+    "Falsch. Über 750 kg muss die Kombination unter 3500 kg bleiben – das ist hier unmöglich."
+   ],
+   "tip": "Zugfahrzeug 3,5 t = nur leichter Anhänger.",
+   "source": "§ 6 Abs. 1 FeV",
+   "difficulty": "hard",
+   "tags": [
+    "Anhänger",
+    "Rechnen"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_zus_03_q01",
+   "lesson_id": "de_zus_03",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Unter welchen Voraussetzungen darf ein Pkw-Gespann auf der Autobahn 100 km/h fahren?",
+   "options": [
+    "Wenn der Anhänger leer ist",
+    "Wenn der Fahrer seit mindestens fünf Jahren die Fahrerlaubnis besitzt",
+    "Mit eingetragener Zulassung und Plakette"
+   ],
+   "correct_index": 2,
+   "explanation": "Tempo 100 setzt Eintragung in den Papieren, Plakette und technische Voraussetzungen voraus.",
+   "rule": "Pkw mit Anhänger dürfen auf Autobahnen 100 km/h fahren, wenn u. a. das Zugfahrzeug ABS hat, bestimmte Massenverhältnisse eingehalten sind, die 100 km/h in den Papieren eingetragen sind und die Tempo-100-Plakette angebracht ist (§ 1 der 9. StVO-Ausnahmeverordnung).",
+   "option_notes": [
+    "Falsch. Der Beladungszustand allein begründet keine Tempo-100-Erlaubnis.",
+    "Falsch. Die Erfahrung des Fahrers ist keine Voraussetzung.",
+    "Richtig. Dazu kommen technische Voraussetzungen wie ABS."
+   ],
+   "tip": "Ohne Plakette keine 100.",
+   "source": "§ 1 der 9. Ausnahmeverordnung zur StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Tempo 100",
+    "Anhänger"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_03_q02",
+   "lesson_id": "de_zus_03",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Wie schnell darf ein Pkw mit Anhänger auf einer Landstraße außerorts höchstens fahren?",
+   "options": [
+    "80 km/h",
+    "60 km/h",
+    "100 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "Für Pkw mit Anhänger gilt außerorts eine Höchstgeschwindigkeit von 80 km/h.",
+   "rule": "Außerorts gilt für Pkw mit Anhänger eine Höchstgeschwindigkeit von 80 km/h (§ 3 Abs. 3 Nr. 2a StVO).",
+   "option_notes": [
+    "Richtig. Außerorts gilt für Pkw mit Anhänger 80 km/h.",
+    "Falsch. 60 km/h gelten etwa für Lkw über 7,5 t.",
+    "Falsch. 100 km/h sind Pkw ohne Anhänger vorbehalten bzw. Gespannen mit Zulassung auf Autobahnen."
+   ],
+   "tip": "Gespann auf der Landstraße = 80.",
+   "source": "§ 3 Abs. 3 Nr. 2a StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Anhänger",
+    "Geschwindigkeit"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_03_q03",
+   "lesson_id": "de_zus_03",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Dürfen während der Fahrt Personen im Wohnwagen mitfahren?",
+   "options": [
+    "Ja, wenn sie angeschnallt sind",
+    "Nein, das ist verboten",
+    "Ja, aber nur Erwachsene"
+   ],
+   "correct_index": 1,
+   "explanation": "In Wohnwagen hinter Kraftfahrzeugen dürfen keine Personen mitfahren.",
+   "rule": "Es ist verboten, Personen in Wohnwagen hinter Kraftfahrzeugen mitzunehmen (§ 21 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Personen dürfen in Wohnwagen hinter Kraftfahrzeugen überhaupt nicht befördert werden.",
+    "Richtig. § 21 Abs. 1 StVO verbietet die Mitnahme in Wohnwagen.",
+    "Falsch. Das Verbot gilt für alle Personen, unabhängig vom Alter."
+   ],
+   "tip": "Wohnwagen = leer von Menschen.",
+   "source": "§ 21 Abs. 1 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Wohnwagen",
+    "Personen"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_zus_03_q04",
+   "lesson_id": "de_zus_03",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Ihr beladener Anhänger wiegt tatsächlich 500 kg. Welche Mindeststützlast ist vorgeschrieben?",
+   "options": [
+    "10 kg",
+    "50 kg",
+    "75 kg",
+    "20 kg"
+   ],
+   "correct_index": 3,
+   "explanation": "Die Mindeststützlast beträgt 4 % des tatsächlichen Gewichts: 500 kg × 0,04 = 20 kg.",
+   "rule": "Die Stützlast darf nicht weniger als 4 % des tatsächlichen Gesamtgewichts des Anhängers betragen; sie braucht nicht mehr als 25 kg zu betragen (§ 44 Abs. 3 StVZO).",
+   "option_notes": [
+    "Falsch. 10 kg sind nur 2 % von 500 kg.",
+    "Falsch. 50 kg sind 10 % – das ist nicht die Mindestvorgabe.",
+    "Falsch. Das ist ein häufiger Höchstwert von Kupplungen, keine Mindeststützlast.",
+    "Richtig. 4 % von 500 kg ergeben 20 kg."
+   ],
+   "tip": "4 %, aber nie mehr als 25 kg nötig.",
+   "source": "§ 44 Abs. 3 StVZO",
+   "difficulty": "medium",
+   "tags": [
+    "Stützlast"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_03_q05",
+   "lesson_id": "de_zus_03",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Was begrenzt die maximal zulässige Stützlast Ihres Gespanns?",
+   "options": [
+    "Nur das Gewicht des Anhängers",
+    "Die Mindeststützlast von 25 kg",
+    "Der kleinere Herstellerwert"
+   ],
+   "correct_index": 2,
+   "explanation": "Maßgeblich ist der kleinere der vom Hersteller freigegebenen Werte.",
+   "rule": "Die vom Hersteller festgelegten Stützlasten von Zugfahrzeug und Kupplung dürfen nicht überschritten werden (§ 44 StVZO, Betriebsanleitung).",
+   "option_notes": [
+    "Falsch. Der Höchstwert ergibt sich aus den Angaben für Fahrzeug und Kupplung.",
+    "Falsch. 25 kg ist die Untergrenze, die nicht mehr überschritten werden muss.",
+    "Richtig. Keiner der beiden Werte darf überschritten werden."
+   ],
+   "tip": "Kleinster Wert gewinnt.",
+   "source": "§ 44 StVZO; ADAC: Stützlast",
+   "difficulty": "hard",
+   "tags": [
+    "Stützlast",
+    "Höchstwert"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_03_q06",
+   "lesson_id": "de_zus_03",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Ihr Anhänger beginnt bei Tempo 80 auf der Autobahn stark zu pendeln. Wie reagieren Sie?",
+   "options": [
+    "Kräftig bremsen und das Lenkrad gerade halten",
+    "Gas geben, um das Gespann zu strecken",
+    "Kräftig gegenlenken, um den Anhänger einzufangen"
+   ],
+   "correct_index": 0,
+   "explanation": "Bremsen mit geradem Lenkrad beruhigt das Gespann am wirkungsvollsten.",
+   "rule": "Bei Pendelbewegungen des Anhängers wird empfohlen, kräftig zu bremsen und nicht gegenzulenken (ADAC); die Geschwindigkeit ist Fahrzeug und Ladung anzupassen (§ 3 Abs. 1 StVO).",
+   "option_notes": [
+    "Richtig. So wird das Gespann stabilisiert.",
+    "Falsch. Beschleunigen verstärkt das Pendeln bei höherer Geschwindigkeit meist.",
+    "Falsch. Gegenlenken schaukelt das Pendeln oft weiter auf."
+   ],
+   "tip": "Pendeln = bremsen, nicht lenken.",
+   "source": "ADAC: Fahren mit Anhänger; § 3 Abs. 1 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Anhänger",
+    "Pendeln"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_zus_03_q07",
+   "lesson_id": "de_zus_03",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Sie wollen mit einem Anhänger rückwärts nach rechts in eine Einfahrt fahren. Wie lenken Sie zu Beginn?",
+   "options": [
+    "Nach rechts, wie ohne Anhänger",
+    "Zunächst nach links",
+    "Gar nicht, der Anhänger folgt von selbst"
+   ],
+   "correct_index": 1,
+   "explanation": "Beim Rückwärtsfahren mit Anhänger wird zunächst entgegengesetzt gelenkt.",
+   "rule": "Beim Rückwärtsfahren muss eine Gefährdung anderer ausgeschlossen sein; notfalls einweisen lassen (§ 9 Abs. 5 StVO). Der Anhänger reagiert entgegengesetzt zum Lenkeinschlag.",
+   "option_notes": [
+    "Falsch. Der Anhänger schwenkt dann nach links aus.",
+    "Richtig. Der Anhänger bewegt sich entgegengesetzt zum Lenkeinschlag.",
+    "Falsch. Ohne Lenkkorrektur läuft der Anhänger aus der Spur."
+   ],
+   "tip": "Hand unten am Lenkrad: in die Richtung drehen, in die der Anhänger soll.",
+   "source": "§ 9 Abs. 5 StVO; ADAC: Rangieren mit Anhänger",
+   "difficulty": "hard",
+   "tags": [
+    "Anhänger",
+    "Rückwärtsfahren"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_zus_03_q08",
+   "lesson_id": "de_zus_03",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Ihr Wohnwagen ist breiter als das Zugfahrzeug und verdeckt die Sicht nach hinten. Was müssen Sie tun?",
+   "options": [
+    "Nur über den Innenspiegel nach hinten schauen",
+    "Beim Fahrstreifenwechsel einfach länger blinken",
+    "Zusätzliche Außenspiegel anbringen"
+   ],
+   "correct_index": 2,
+   "explanation": "Verdeckt der Anhänger die Sicht, sind Zusatzspiegel Pflicht.",
+   "rule": "Kraftfahrzeuge müssen Spiegel haben, die dem Fahrer die Beobachtung der Fahrbahn nach hinten ermöglichen, auch beim Mitführen von Anhängern (§ 56 StVZO).",
+   "option_notes": [
+    "Falsch. Der Innenspiegel zeigt bei einem Wohnwagen meist nur dessen Front.",
+    "Falsch. Längeres Blinken ersetzt nicht die erforderliche Sicht.",
+    "Richtig. Die Sicht nach hinten muss gewährleistet sein."
+   ],
+   "tip": "Breiter Anhänger = Spiegelverlängerung.",
+   "source": "§ 56 StVZO",
+   "difficulty": "hard",
+   "tags": [
+    "Anhänger",
+    "Spiegel"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_04_q01",
+   "lesson_id": "de_zus_04",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Wie muss Ladung im Pkw gesichert sein?",
+   "options": [
+    "Sicher auch bei Vollbremsung",
+    "So, dass sie bei normaler Fahrt nicht verrutscht",
+    "Nur bei Fahrten auf der Autobahn"
+   ],
+   "correct_index": 0,
+   "explanation": "Die Sicherung muss für Extremsituationen ausgelegt sein, nicht nur für ruhige Fahrt.",
+   "rule": "Die Ladung ist so zu verstauen und zu sichern, dass sie selbst bei Vollbremsung oder plötzlicher Ausweichbewegung nicht verrutschen, umfallen, hin- und herrollen oder herabfallen kann (§ 22 Abs. 1 StVO).",
+   "option_notes": [
+    "Richtig. So verlangt es § 22 Abs. 1 StVO.",
+    "Falsch. Die Sicherung muss auch bei Vollbremsung und Ausweichen halten.",
+    "Falsch. Die Pflicht gilt bei jeder Fahrt."
+   ],
+   "tip": "Sicherung für den Notfall, nicht für den Normalfall.",
+   "source": "§ 22 Abs. 1 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Ladungssicherung"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_zus_04_q02",
+   "lesson_id": "de_zus_04",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Wie weit darf Ladung bei einer Fahrt über 150 km nach hinten über das Fahrzeug hinausragen?",
+   "options": [
+    "1,00 m",
+    "1,50 m",
+    "3,00 m"
+   ],
+   "correct_index": 1,
+   "explanation": "Bei Strecken über 100 km darf Ladung höchstens 1,50 m nach hinten hinausragen.",
+   "rule": "Ladung darf bis 1,50 m nach hinten hinausragen; bei einer Beförderung über eine Wegstrecke bis zu 100 km bis zu 3 m (§ 22 Abs. 4 StVO).",
+   "option_notes": [
+    "Falsch. Ab 1 m beginnt nur die Kennzeichnungspflicht.",
+    "Richtig. Ohne die 100-km-Ausnahme gilt 1,50 m.",
+    "Falsch. 3 m sind nur bei Beförderungsstrecken bis 100 km erlaubt."
+   ],
+   "tip": "1,5 m normal, 3 m bis 100 km.",
+   "source": "§ 22 Abs. 4 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Ladung",
+    "Überstand"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_04_q03",
+   "lesson_id": "de_zus_04",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Ab welchem Überstand nach hinten muss Ladung gekennzeichnet werden?",
+   "options": [
+    "Ab 0,5 m",
+    "Ab mehr als 1 m",
+    "Ab 1,5 m",
+    "Erst ab 3 m"
+   ],
+   "correct_index": 1,
+   "explanation": "Ragt Ladung mehr als 1 m über die Rückstrahler hinaus, muss sie kenntlich gemacht werden.",
+   "rule": "Ragt das äußerste Ende der Ladung mehr als 1 m über die Rückstrahler hinaus, ist es kenntlich zu machen, z. B. mit einer hellroten Fahne von mindestens 30 × 30 cm (§ 22 Abs. 4 StVO).",
+   "option_notes": [
+    "Falsch. Unter 1 m besteht keine Kennzeichnungspflicht.",
+    "Richtig. Dann ist eine rote Fahne, ein Schild oder ein Zylinder nötig.",
+    "Falsch. 1,5 m ist der zulässige Höchstüberstand, nicht der Beginn der Kennzeichnung.",
+    "Falsch. 3 m ist der Höchstüberstand bei Kurzstrecken."
+   ],
+   "tip": "Mehr als 1 m = Fahne dran.",
+   "source": "§ 22 Abs. 4 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Ladung",
+    "Kennzeichnung"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_04_q04",
+   "lesson_id": "de_zus_04",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Womit kennzeichnen Sie bei Tageslicht eine Ladung, die 1,2 m nach hinten übersteht?",
+   "options": [
+    "Mit einem weißen Tuch",
+    "Mit dem Warndreieck an der Ladung",
+    "Mit hellroter Fahne, 30 × 30 cm"
+   ],
+   "correct_index": 2,
+   "explanation": "Die Kennzeichnung erfolgt mit einer hellroten Fahne, einem Schild oder einem Zylinder.",
+   "rule": "Kenntlich zu machen ist mit einer hellroten, nicht unter 30 × 30 cm großen, durch eine Querstange auseinandergehaltenen Fahne, einem Schild oder einem Zylinder (§ 22 Abs. 4 StVO).",
+   "option_notes": [
+    "Falsch. Vorgeschrieben ist eine hellrote Kennzeichnung.",
+    "Falsch. Das Warndreieck ist für Pannen und Unfälle bestimmt.",
+    "Richtig. Alternativ ein gleich großes Schild oder ein roter Zylinder."
+   ],
+   "tip": "Hellrot, 30 × 30.",
+   "source": "§ 22 Abs. 4 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Ladung",
+    "Kennzeichnung"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_zus_04_q05",
+   "lesson_id": "de_zus_04",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Wie berechnen Sie die zulässige Zuladung Ihres Pkw?",
+   "options": [
+    "Zulässige Gesamtmasse minus Leermasse",
+    "Leermasse plus zulässige Gesamtmasse",
+    "Zulässige Anhängelast minus Dachlast"
+   ],
+   "correct_index": 0,
+   "explanation": "Zuladung = zulässige Gesamtmasse − Leermasse.",
+   "rule": "Die zulässige Gesamtmasse darf nicht überschritten werden (§ 34 StVZO); Zuladung ist die Differenz zur Leermasse (Werte in der Zulassungsbescheinigung Teil I).",
+   "option_notes": [
+    "Richtig. Die Differenz ist die zulässige Zuladung.",
+    "Falsch. Die Summe ergibt keine sinnvolle Größe.",
+    "Falsch. Anhängelast und Dachlast sind andere Werte."
+   ],
+   "tip": "Gesamt minus leer = Zuladung.",
+   "source": "§ 34 StVZO; Zulassungsbescheinigung Teil I",
+   "difficulty": "easy",
+   "tags": [
+    "Zuladung"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_zus_04_q06",
+   "lesson_id": "de_zus_04",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Zulässige Gesamtmasse 1900 kg, Leermasse (mit Fahrer) 1450 kg. Sie laden 4 Mitfahrer à 80 kg. Wie viel Gepäck dürfen Sie noch zuladen?",
+   "options": [
+    "450 kg",
+    "130 kg",
+    "320 kg"
+   ],
+   "correct_index": 1,
+   "explanation": "Zuladung 1900 − 1450 = 450 kg; abzüglich 320 kg Personen bleiben 130 kg.",
+   "rule": "Die zulässige Gesamtmasse darf nicht überschritten werden (§ 34 StVZO); Personen und Gepäck zählen zur Zuladung.",
+   "option_notes": [
+    "Falsch. 450 kg ist die gesamte Zuladung – die Mitfahrer sind noch nicht abgezogen.",
+    "Richtig. 450 kg − 320 kg = 130 kg.",
+    "Falsch. 320 kg wiegen die Mitfahrer, das ist nicht die Restzuladung."
+   ],
+   "tip": "Erst Zuladung berechnen, dann alles abziehen.",
+   "source": "§ 34 StVZO",
+   "difficulty": "hard",
+   "tags": [
+    "Zuladung",
+    "Rechnen"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_04_q07",
+   "lesson_id": "de_zus_04",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Wie verstauen Sie schwere und leichte Gegenstände im Kofferraum am sichersten?",
+   "options": [
+    "Schwere Gegenstände oben, damit sie die leichten festhalten",
+    "Schwere Gegenstände möglichst weit hinten an der Heckklappe",
+    "Schwere Gegenstände unten und direkt an der Rückenlehne"
+   ],
+   "correct_index": 2,
+   "explanation": "Schweres gehört nach unten und formschlüssig an die Rückenlehne.",
+   "rule": "Ladung ist so zu verstauen, dass sie bei Vollbremsung und Ausweichen sicher bleibt; anerkannte Regeln der Technik sind zu beachten (§ 22 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Schwere Teile oben erhöhen den Schwerpunkt und können herabfallen.",
+    "Falsch. Dort können sie bei einem Aufprall nicht abgestützt werden.",
+    "Richtig. Das senkt den Schwerpunkt und ermöglicht formschlüssige Sicherung."
+   ],
+   "tip": "Schwer nach unten, nach vorn an die Lehne.",
+   "source": "§ 22 Abs. 1 StVO",
+   "difficulty": "hard",
+   "tags": [
+    "Ladung",
+    "Schwerpunkt"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_zus_04_q08",
+   "lesson_id": "de_zus_04",
+   "category": "Klasse B Zusatzstoff",
+   "text": "Sie transportieren auf dem Dachträger lange Bretter in 1,8 m Höhe. Dürfen sie nach vorn über das Fahrzeug hinausragen?",
+   "options": [
+    "Nein, unter 2,50 m Höhe nicht",
+    "Ja, bis zu 50 cm",
+    "Ja, bis zu 1,5 m"
+   ],
+   "correct_index": 0,
+   "explanation": "Bis 2,50 m Höhe darf Ladung nicht über das Fahrzeug nach vorn hinausragen.",
+   "rule": "Nach vorn darf die Ladung bis zu einer Höhe von 2,50 m nicht über das Fahrzeug hinausragen; darüber bis 50 cm (§ 22 Abs. 3 StVO).",
+   "option_notes": [
+    "Richtig. Die Bretter müssen vorn bündig enden.",
+    "Falsch. 50 cm nach vorn sind nur bei Ladung über 2,50 m Höhe zulässig.",
+    "Falsch. 1,5 m betrifft den Überstand nach hinten."
+   ],
+   "tip": "Nach vorn unten nichts überstehen lassen.",
+   "source": "§ 22 Abs. 3 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Ladung",
+    "Nach vorn"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  }
+ ]
+}
