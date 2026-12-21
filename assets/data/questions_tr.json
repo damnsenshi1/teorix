@@ -6578,7 +6578,7 @@
   "explanation": "Bebekte derinlik göğüs ön-arka çapının yaklaşık üçte biridir.",
   "rule": "Bebekte göğüs basısı derinliği yaklaşık 4 cm'dir.",
   "option_notes": [
-   "2 cm yetersiz kalır.",
+   "2 cm bebekte bile yetersiz bir derinliktir.",
    "Doğru. Bebekte bası derinliği yaklaşık 4 cm'dir.",
    "Yaklaşık 5 cm çocuklar için önerilen derinliktir.",
    "6 cm yetişkinde üst sınırdır; bebekte aşırıdır."
@@ -6725,7 +6725,7 @@
    "Bebek pedleri düşük enerji verir; 8 yaş üstü için yetersizdir.",
    "OED çocuklarda da kullanılabilir.",
    "Doğru. 8 yaşından büyüklerde yetişkin pedleri kullanılır.",
-   "OED iki pedle çalışır."
+   "OED, kalbi arasına alan iki pedle çalışır."
   ],
   "tip": "Sekizden büyükse yetişkin pedi.",
   "source": "Sağlık Bakanlığı temel yaşam desteği eğitim içeriği; ERC Temel Yaşam Desteği kılavuzu",
