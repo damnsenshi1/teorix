@@ -11828,5 +11828,606 @@
    "aday sürücü"
   ],
   "visual_key": null
+ },
+ {
+  "id": "tr_otoyol_01_q01",
+  "lesson_id": "tr_otoyol_01",
+  "category": "Trafik ve Cevre",
+  "text": "Aşağıdakilerden hangisi otoyola giremez?",
+  "options": [
+   "Hususi otomobil ve kamyonet",
+   "Lastik tekerlekli traktör",
+   "Otobüs",
+   "Kamyon"
+  ],
+  "correct_index": 1,
+  "explanation": "Otoyol yüksek hızlı motorlu taşıtlar içindir.",
+  "rule": "Lastik tekerlekli traktörler ve motorsuz taşıtlar otoyola giremez.",
+  "option_notes": [
+   "Otomobil otoyolu kullanabilir.",
+   "Doğru. Traktörlerin otoyola girmesi yasaktır.",
+   "Otobüs otoyolu kullanabilir.",
+   "Kamyon otoyolu kullanabilir."
+  ],
+  "tip": "Traktör otoyola çıkmaz.",
+  "source": "Karayolları Trafik Yönetmeliği md. 100",
+  "difficulty": "easy",
+  "tags": [
+   "otoyol",
+   "traktör"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_otoyol_01_q02",
+  "lesson_id": "tr_otoyol_01",
+  "category": "Trafik ve Cevre",
+  "text": "Otoyolda kamyon için azami hız, aksine işaret yoksa kaç km/sa'tir?",
+  "options": [
+   "80",
+   "85",
+   "90",
+   "100"
+  ],
+  "correct_index": 2,
+  "explanation": "Ağır yük taşıyan araçlar en düşük otoyol sınırına tabidir.",
+  "rule": "Kamyon ve çekiciler için azami hız otoyolda 90 km/sa'tir.",
+  "option_notes": [
+   "80 km/sa kamyonun iki yönlü yoldaki sınırıdır.",
+   "85 km/sa kamyonun bölünmüş yoldaki sınırıdır.",
+   "Doğru. Kamyon ve çekiciler için otoyol sınırı 90 km/sa'tir.",
+   "100 km/sa otobüs ve minibüsün otoyol sınırıdır."
+  ],
+  "tip": "Kamyon: 50-80-85-90.",
+  "source": "Karayolları Trafik Yönetmeliği md. 100",
+  "difficulty": "medium",
+  "tags": [
+   "otoyol",
+   "kamyon"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_otoyol_01_q03",
+  "lesson_id": "tr_otoyol_01",
+  "category": "Trafik ve Cevre",
+  "text": "Otoyolda bir yolcunun inmesi için taşıt yolu kenarında kısa süre duraklamak hakkında doğru bilgi hangisidir?",
+  "options": [
+   "Dörtlü ikaz lambaları yakılırsa serbesttir",
+   "5 dakikayı geçmezse serbesttir",
+   "Zorunlu hâller dışında yasaktır",
+   "Gece serbesttir"
+  ],
+  "correct_index": 2,
+  "explanation": "Otoyolda duran araç, yüksek hızla gelen araçlar için büyük bir engeldir.",
+  "rule": "Zorunlu hâller dışında yerleşim yerleri dışındaki karayollarında taşıt yolu üzerinde duraklamak yasaktır.",
+  "option_notes": [
+   "Dörtlüler duraklama yasağını kaldırmaz.",
+   "5 dakika duraklamanın bekleme süresidir; yasak olan yerde uygulanmaz.",
+   "Doğru. Otoyolda taşıt yolu üzerinde duraklamak yasaktır.",
+   "Gece görüş kısaldığından risk daha da büyüktür."
+  ],
+  "tip": "Otoyol durak değildir.",
+  "source": "Karayolları Trafik Yönetmeliği md. 113",
+  "difficulty": "medium",
+  "tags": [
+   "otoyol",
+   "duraklama"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_otoyol_01_q04",
+  "lesson_id": "tr_otoyol_01",
+  "category": "Trafik ve Cevre",
+  "text": "Yayaların otoyola girmesiyle ilgili kural hangisidir?",
+  "options": [
+   "Yayalar banketten yürüyebilir",
+   "Yayalar yalnız gündüz girebilir",
+   "Yayalar otoyola giremez",
+   "Yayalar yaya geçidinden geçebilir"
+  ],
+  "correct_index": 2,
+  "explanation": "Otoyolda karşıya geçmek için üst veya alt geçitler kullanılır.",
+  "rule": "Otoyola yaya, hayvan ve motorsuz araçlar giremez.",
+  "option_notes": [
+   "Otoyolda yaya yürümesi yasaktır.",
+   "Yasak gece-gündüz geçerlidir.",
+   "Doğru. Otoyol yaya, hayvan ve motorsuz araçlara kapalıdır.",
+   "Otoyolda hemzemin yaya geçidi bulunmaz."
+  ],
+  "tip": "Otoyolda yürüyen yok.",
+  "source": "Karayolları Trafik Yönetmeliği md. 3",
+  "difficulty": "easy",
+  "tags": [
+   "otoyol",
+   "yaya"
+  ],
+  "visual_key": "motorway"
+ },
+ {
+  "id": "tr_otoyol_01_q05",
+  "lesson_id": "tr_otoyol_01",
+  "category": "Trafik ve Cevre",
+  "text": "Görseldeki üzeri çizili otoyol levhası neyi bildirir?",
+  "options": [
+   "Otoyol kurallarının sona erdiğini",
+   "Otoyolun başladığını",
+   "Otoyolda çalışma olduğunu",
+   "Bu yönden otoyola girişin yasak olduğunu"
+  ],
+  "correct_index": 0,
+  "explanation": "Otoyol sonundan itibaren levhalar veya genel kurallar geçerli olur.",
+  "rule": "Otoyol sonu levhası, otoyol kurallarının sona erdiğini bildirir.",
+  "option_notes": [
+   "Doğru. Üzeri çizili otoyol levhası otoyolun bittiğini gösterir.",
+   "Otoyol başlangıcı levhasında çapraz çizgi bulunmaz.",
+   "Yol çalışması üçgen uyarı levhasıyla gösterilir.",
+   "Giriş yasağı kırmızı daire levhalarla gösterilir."
+  ],
+  "tip": "Çizik otoyol = otoyol bitti.",
+  "source": "KGM Trafik İşaretleri El Kitabı",
+  "difficulty": "hard",
+  "tags": [
+   "otoyol"
+  ],
+  "visual_key": "end_motorway"
+ },
+ {
+  "id": "tr_otoyol_01_q06",
+  "lesson_id": "tr_otoyol_01",
+  "category": "Trafik ve Cevre",
+  "text": "Motorlu bisikletin (moped) otoyola girmesiyle ilgili kural hangisidir?",
+  "options": [
+   "En sağ şeritte 45 km/sa ile girebilir",
+   "Gündüz girebilir",
+   "Kask takılıysa girebilir",
+   "Giremez"
+  ],
+  "correct_index": 3,
+  "explanation": "Mopedin düşük azami hızı otoyolun asgari hız mantığıyla uyuşmaz.",
+  "rule": "Motorlu bisikletler ve motorsuz bisikletler otoyola giremez.",
+  "option_notes": [
+   "45 km/sa diğer yollar içindir; otoyolda moped bulunamaz.",
+   "Gündüz-gece ayrımı yoktur.",
+   "Kask zorunluluğu otoyola giriş hakkı vermez.",
+   "Doğru. Hız tablosunda motorlu bisikletler için otoyol 'giremez' olarak belirtilmiştir."
+  ],
+  "tip": "Moped otoyolda olmaz.",
+  "source": "Karayolları Trafik Yönetmeliği md. 100",
+  "difficulty": "medium",
+  "tags": [
+   "otoyol",
+   "moped"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_yaya_kural_01_q01",
+  "lesson_id": "tr_yaya_kural_01",
+  "category": "Trafik ve Cevre",
+  "text": "Yaya yolu ve banketi bulunmayan bir yolda yayalar nereden yürümelidir?",
+  "options": [
+   "Taşıt yolunun en sağ kenarından, trafikle aynı yönde ve arkası dönük",
+   "Taşıt yolunun ortasından",
+   "Hangi kenar boşsa oradan",
+   "Taşıt yolunun en sol kenarından, karşıdan gelen trafiği görerek"
+  ],
+  "correct_index": 3,
+  "explanation": "Karşıdan gelen aracı gören yaya zamanında kenara çekilebilir.",
+  "rule": "Yaya yolu olmayan yollarda banket, banket de yoksa taşıt yolunun en sol kenarı kullanılır.",
+  "option_notes": [
+   "Bu durumda arkadan gelen araçlar görülemez.",
+   "Yolun ortası taşıtlara aittir ve çok tehlikelidir.",
+   "Kural, karşıdan gelen trafiği görmeyi esas alır.",
+   "Doğru. Yaya kendisine doğru gelen aracı görebilmelidir."
+  ],
+  "tip": "Yaya yolda solda yürür.",
+  "source": "2918 sayılı KTK md. 68",
+  "difficulty": "medium",
+  "tags": [
+   "yaya"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_yaya_kural_01_q02",
+  "lesson_id": "tr_yaya_kural_01",
+  "category": "Trafik ve Cevre",
+  "text": "Işıklı yaya geçidinde yaya figürlü ışık kırmızı yanarken yaya ne yapmalıdır?",
+  "options": [
+   "Araç yoksa hızla geçmelidir",
+   "Koşarak geçmelidir",
+   "Karşıya geçmeden beklemelidir",
+   "Sürücülere el sallayarak geçmelidir"
+  ],
+  "correct_index": 2,
+  "explanation": "Işıklı geçitte yaya da ışığa uymak zorundadır.",
+  "rule": "Yaya figürlü yeşil ve kırmızı ışıklar yayalara yolun açık veya kapalı olduğunu gösterir.",
+  "option_notes": [
+   "Araç görünmese de kırmızı yaya ışığında geçilmez.",
+   "Koşmak düşme ve çarpılma riskini artırır.",
+   "Doğru. Kırmızı yaya ışığı yolun yayalara kapalı olduğunu bildirir.",
+   "El sallamak ışığın anlamını değiştirmez."
+  ],
+  "tip": "Kırmızı adam = bekle.",
+  "source": "Trafik İşaretleri Hakkında Yönetmelik md. 9",
+  "difficulty": "easy",
+  "tags": [
+   "yaya",
+   "ışıklı işaret"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_yaya_kural_01_q03",
+  "lesson_id": "tr_yaya_kural_01",
+  "category": "Trafik ve Cevre",
+  "text": "Yakında yaya geçidi bulunmayan bir yerde karşıya geçecek yaya nasıl davranmalıdır?",
+  "options": [
+   "Park etmiş araçların arasından aniden çıkmalıdır",
+   "Yola çapraz yürüyerek geçmelidir",
+   "Trafiği kontrol edip güvenli olduğunda en kısa yoldan, yola dik geçmelidir",
+   "Virajın hemen sonrasından geçmelidir"
+  ],
+  "correct_index": 2,
+  "explanation": "Yolda geçirilen her saniye risktir.",
+  "rule": "Yayalar geçit yoksa trafiği kontrol ederek, güvenli olduğunda en kısa yoldan karşıya geçer.",
+  "option_notes": [
+   "Park etmiş araçların arkasından çıkan yaya görülemez.",
+   "Çapraz geçiş yolda kalma süresini uzatır.",
+   "Doğru. Dik ve kısa geçiş yolda kalınan süreyi azaltır.",
+   "Viraj sonrası sürücülerin yayayı görmesi zordur."
+  ],
+  "tip": "Bak – bekle – dik geç.",
+  "source": "2918 sayılı KTK md. 68",
+  "difficulty": "medium",
+  "tags": [
+   "yaya",
+   "karşıya geçiş"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_yaya_kural_01_q04",
+  "lesson_id": "tr_yaya_kural_01",
+  "category": "Trafik ve Cevre",
+  "text": "Gece aydınlatması olmayan bir köy yolunda yürüyen yaya için en uygun davranış hangisidir?",
+  "options": [
+   "Yolun sağ kenarından, koyu renk giysiyle yürümek",
+   "Yolun sol kenarından, açık renk veya yansıtıcı giysiyle yürümek",
+   "Yolun ortasından el feneri olmadan yürümek",
+   "Kulaklıkla müzik dinleyerek yürümek"
+  ],
+  "correct_index": 1,
+  "explanation": "Sürücü, koyu giysili yayayı çok kısa mesafeden fark eder.",
+  "rule": "Yaya yolu bulunmayan yerlerde taşıt yolunun en sol kenarı kullanılır; gece görünürlük artırılmalıdır.",
+  "option_notes": [
+   "Koyu giysi görünürlüğü azaltır; arkadan gelen de görülmez.",
+   "Doğru. Hem karşıdan geleni görür hem de görünür olur.",
+   "Yolun ortası taşıtlara aittir.",
+   "Kulaklık yaklaşan aracın sesini duymayı engeller."
+  ],
+  "tip": "Gece yaya: sol kenar, açık renk.",
+  "source": "2918 sayılı KTK md. 68; MEB MTSK Trafik ve Çevre Bilgisi dersi",
+  "difficulty": "hard",
+  "tags": [
+   "yaya",
+   "gece"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_yaya_kural_01_q05",
+  "lesson_id": "tr_yaya_kural_01",
+  "category": "Trafik ve Cevre",
+  "text": "Yürüyüş kolu (tören veya yürüyüş grubu) yol üzerinde ilerlerken bir yayanın kolun arasından geçmesi hakkında doğru bilgi hangisidir?",
+  "options": [
+   "Yasaktır",
+   "Acelesi varsa serbesttir",
+   "Kol yavaşsa serbesttir",
+   "Yalnız çocuklar için serbesttir"
+  ],
+  "correct_index": 0,
+  "explanation": "Kolun düzeni bozulursa düşme ve çarpışma yaşanabilir.",
+  "rule": "Yürüyüş kolları arasından geçmek yasaktır.",
+  "option_notes": [
+   "Doğru. Yürüyüş kolları arasından geçmek yasaktır.",
+   "Acele etmek yürüyüş kolu yasağını kaldırmaz.",
+   "Kolun hızı yasağı değiştirmez.",
+   "Yasak herkes için geçerlidir."
+  ],
+  "tip": "Kolu bölme.",
+  "source": "Karayolları Trafik Yönetmeliği md. 146",
+  "difficulty": "easy",
+  "tags": [
+   "yaya"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_bisiklet_01_q01",
+  "lesson_id": "tr_bisiklet_01",
+  "category": "Trafik ve Cevre",
+  "text": "Görseldeki levhanın bulunduğu yolu kimler kullanmalıdır?",
+  "options": [
+   "Bisikletliler",
+   "Yayalar",
+   "Motosikletliler",
+   "Otomobiller"
+  ],
+  "correct_index": 0,
+  "explanation": "Bisiklet yolu varsa bisikletlinin bu yolu kullanması zorunludur.",
+  "rule": "Bisiklet yolu levhası, yolun veya yol bölümünün bisikletlilere ayrıldığını bildiren mecburiyet levhasıdır.",
+  "option_notes": [
+   "Doğru. Bu mavi daire levha bisiklet yolunu gösterir.",
+   "Yaya yolu farklı bir levhayla gösterilir.",
+   "Motosikletler bisiklet yolunu kullanamaz.",
+   "Otomobiller bisiklet yoluna giremez."
+  ],
+  "tip": "Mavi daire + bisiklet = bisiklet yolu.",
+  "source": "KGM Trafik İşaretleri El Kitabı; 2918 sayılı KTK md. 66",
+  "difficulty": "easy",
+  "tags": [
+   "bisiklet yolu"
+  ],
+  "visual_key": "bicycle_path"
+ },
+ {
+  "id": "tr_bisiklet_01_q02",
+  "lesson_id": "tr_bisiklet_01",
+  "category": "Trafik ve Cevre",
+  "text": "Bisikletlinin yokuş çıkarken bir kamyonun arkasına tutunarak gitmesi hakkında doğru bilgi hangisidir?",
+  "options": [
+   "Yasaktır",
+   "Yalnız yokuşta serbesttir",
+   "Kask takılıysa serbesttir",
+   "Kamyon yavaşsa serbesttir"
+  ],
+  "correct_index": 0,
+  "explanation": "Tutunan bisikletli, araç fren yaptığında altına girebilir.",
+  "rule": "Bisiklet ve motosiklet sürücülerinin başka bir araca tutunarak gitmesi yasaktır.",
+  "option_notes": [
+   "Doğru. Başka bir araca tutunarak çekilmek yasaktır.",
+   "Kuralda yokuş için bir istisna yoktur.",
+   "Kask bu tehlikeli davranışı meşru kılmaz.",
+   "Araç hızı yasağı değiştirmez."
+  ],
+  "tip": "Kamyona tutunma.",
+  "source": "2918 sayılı KTK md. 66",
+  "difficulty": "medium",
+  "tags": [
+   "bisiklet"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_bisiklet_01_q03",
+  "lesson_id": "tr_bisiklet_01",
+  "category": "Trafik ve Cevre",
+  "text": "Yerleşim yeri içinde motorlu bisiklet (moped) için azami hız, aksine işaret yoksa kaç km/sa'tir?",
+  "options": [
+   "20",
+   "30",
+   "45",
+   "50"
+  ],
+  "correct_index": 1,
+  "explanation": "Moped, motosikletten farklı ve daha düşük sınırlara tabidir.",
+  "rule": "Motorlu bisiklet ve bisikletler için azami hız yerleşim yeri içinde 30 km/sa'tir; otoyola giremezler.",
+  "option_notes": [
+   "20 km/sa traktör ve iş makinelerinin yerleşim yeri sınırıdır.",
+   "Doğru. Motorlu bisiklet ve bisiklet için yerleşim yeri içinde sınır 30 km/sa'tir.",
+   "45 km/sa motorlu bisikletin şehirlerarası yollardaki sınırıdır.",
+   "50 km/sa otomobil ve motosikletin yerleşim yeri sınırıdır."
+  ],
+  "tip": "Moped şehirde 30.",
+  "source": "Karayolları Trafik Yönetmeliği md. 100",
+  "difficulty": "medium",
+  "tags": [
+   "moped",
+   "hız sınırı"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_bisiklet_01_q04",
+  "lesson_id": "tr_bisiklet_01",
+  "category": "Trafik ve Cevre",
+  "text": "Motosiklet ve bisikletle yaya yolunda (kaldırımda) gitmek hakkında doğru bilgi hangisidir?",
+  "options": [
+   "Trafik yoğunsa serbesttir",
+   "Yasaktır ve idari para cezası gerektirir",
+   "Yavaş ve dikkatli gidilirse serbesttir",
+   "Yalnız gece serbesttir"
+  ],
+  "correct_index": 1,
+  "explanation": "Kaldırımdaki yaya, arkasından gelen motosikleti beklemez.",
+  "rule": "Motosiklet ve bisikletle yaya yollarında gitmek yasaktır ve idari para cezası gerektirir.",
+  "option_notes": [
+   "Yoğunluk kaldırımda gitmeye izin vermez.",
+   "Doğru. 2026 düzenlemesiyle bu davranış ayrıca cezaya bağlanmıştır.",
+   "Hız yasağı değiştirmez; kaldırım yayalarındır.",
+   "Kaldırım yasağı saat gözetmez."
+  ],
+  "tip": "Kaldırımda iki teker yok.",
+  "source": "7574 sayılı Kanun md. 10 (KTK md. 46)",
+  "difficulty": "easy",
+  "tags": [
+   "motosiklet",
+   "kaldırım"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_bisiklet_01_q05",
+  "lesson_id": "tr_bisiklet_01",
+  "category": "Trafik ve Cevre",
+  "text": "Kavşakta sola dönmeden önce karşıdan gelen bir motosikleti fark eden sürücü için doğru değerlendirme hangisidir?",
+  "options": [
+   "Motosiklet sanıldığından daha hızlı ve yakın olabileceği için ona yol verilmelidir",
+   "Motosiklet küçük olduğu için önce dönülebilir",
+   "Korna çalarak motosikleti durdurmak gerekir",
+   "Motosiklet için geçiş hakkı kuralları geçerli değildir"
+  ],
+  "correct_index": 0,
+  "explanation": "Sola dönerken motosikletle çarpışma en sık görülen kaza türlerindendir.",
+  "rule": "Dönüş yapan sürücüler doğru geçen araçlara geçiş hakkı verir; motosikletin hızı ve uzaklığı yanıltıcı olabilir.",
+  "option_notes": [
+   "Doğru. Küçük araçların hız ve uzaklığı yanıltıcıdır.",
+   "Araç büyüklüğü geçiş hakkını belirlemez; dönen, düz gidene yol verir.",
+   "Korna geçiş hakkı yaratmaz.",
+   "Motosiklet de motorlu araçtır, aynı kurallar geçerlidir."
+  ],
+  "tip": "Motosiklet göründüğünden yakındır.",
+  "source": "Karayolları Trafik Yönetmeliği md. 102 ve 109; MEB MTSK Trafik ve Çevre Bilgisi dersi",
+  "difficulty": "hard",
+  "tags": [
+   "motosiklet",
+   "sola dönüş"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_sistem_01_q01",
+  "lesson_id": "tr_sistem_01",
+  "category": "Trafik ve Cevre",
+  "text": "Trafik kazalarında kusurun en büyük payı hangi unsura aittir?",
+  "options": [
+   "Yol kusurlarına",
+   "Araç arızalarına",
+   "Hava koşullarına",
+   "Sürücülere"
+  ],
+  "correct_index": 3,
+  "explanation": "İnsan faktörü kazaların hem nedeni hem de çözümüdür.",
+  "rule": "Trafik kazalarında kusurun en büyük payı sürücülere aittir.",
+  "option_notes": [
+   "Yol kusurlarının payı küçüktür.",
+   "Araç kusurlarının payı küçüktür.",
+   "Hava koşulları risk yaratır ama kusur çoğunlukla sürücünün koşullara uymamasındadır.",
+   "Doğru. Kaza istatistiklerinde kusurun büyük çoğunluğu sürücü kusurudur."
+  ],
+  "tip": "Kazaların çoğu direksiyonun arkasında başlar.",
+  "source": "TÜİK Karayolu Trafik Kaza İstatistikleri; MEB MTSK Trafik ve Çevre Bilgisi dersi",
+  "difficulty": "easy",
+  "tags": [
+   "kaza nedenleri"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_sistem_01_q02",
+  "lesson_id": "tr_sistem_01",
+  "category": "Trafik ve Cevre",
+  "text": "Trafik sistemini oluşturan temel unsurlar hangisinde doğru verilmiştir?",
+  "options": [
+   "Yalnız sürücü ve araç",
+   "Yalnız trafik polisi ve işaretler",
+   "Yakıt, motor ve lastik",
+   "İnsan, araç ve yol-çevre"
+  ],
+  "correct_index": 3,
+  "explanation": "Unsurlardan biri aksarsa sistemin tamamı etkilenir.",
+  "rule": "Trafik; insan (sürücü, yolcu, yaya), araç ve yol-çevre unsurlarından oluşan bir sistemdir.",
+  "option_notes": [
+   "Yaya, yolcu, yol ve çevre de sistemin parçasıdır.",
+   "Denetim ve işaretler sistemin yalnız bir bölümüdür.",
+   "Bunlar aracın parçalarıdır, trafik sisteminin unsurları değildir.",
+   "Doğru. Trafik bu üç unsurun etkileşimiyle oluşur."
+  ],
+  "tip": "İnsan – Araç – Yol.",
+  "source": "MEB MTSK Trafik ve Çevre Bilgisi dersi",
+  "difficulty": "medium",
+  "tags": [
+   "trafik sistemi"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_sistem_01_q03",
+  "lesson_id": "tr_sistem_01",
+  "category": "Trafik ve Cevre",
+  "text": "Aşağıdakilerden hangisi trafik kazalarına yol açan sürücü kusurlarından biridir?",
+  "options": [
+   "Takip mesafesini korumamak",
+   "Yolda çukur bulunması",
+   "Lastikte fabrikadan gelen bir üretim hatası",
+   "Ani bastıran sis"
+  ],
+  "correct_index": 0,
+  "explanation": "Arkadan çarpmak asli kusur hâlleri arasındadır.",
+  "rule": "Hız kurallarına uymamak, takip mesafesini korumamak ve geçiş önceliğine uymamak en sık görülen sürücü kusurlarıdır.",
+  "option_notes": [
+   "Doğru. Yakın takip arkadan çarpmaların başlıca nedenidir.",
+   "Yoldaki çukur sürücü değil yol kusurudur.",
+   "Üretim hatası sürücü değil araç kusurudur.",
+   "Sis bir çevre koşuludur; kusur ona uymamaktır."
+  ],
+  "tip": "Mesafe yoksa güvenlik yok.",
+  "source": "MEB MTSK Trafik ve Çevre Bilgisi dersi; Karayolları Trafik Yönetmeliği md. 107 ve 157",
+  "difficulty": "medium",
+  "tags": [
+   "kaza nedenleri",
+   "takip mesafesi"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_sistem_01_q04",
+  "lesson_id": "tr_sistem_01",
+  "category": "Trafik ve Cevre",
+  "text": "Bakımsız frenleri olan bir araçla kaygan yolda yorgun bir sürücünün yaptığı kazada sistem açısından doğru değerlendirme hangisidir?",
+  "options": [
+   "Kazanın tek nedeni kaygan yoldur",
+   "Araç, yol-çevre ve insan unsurlarının üçü de kazaya katkıda bulunmuştur",
+   "Kazanın tek nedeni araçtır",
+   "Sürücünün hiçbir payı yoktur"
+  ],
+  "correct_index": 1,
+  "explanation": "Kazalar çoğu zaman birden fazla etkenin birleşmesiyle olur.",
+  "rule": "Trafik sisteminin bir unsurundaki aksaklık bütün sistemi etkiler; kazalar çoğunlukla birden çok etkenin sonucudur.",
+  "option_notes": [
+   "Kaygan yol bir etkendir, ancak bakımsız fren ve yorgunluk da katkı sağlar.",
+   "Doğru. Bu örnekte sistemin üç unsuru da aksamıştır.",
+   "Sürücü yorgunluğu ve yol durumu da etkendir.",
+   "Yorgun sürmek ve koşullara uymamak sürücünün sorumluluğundadır."
+  ],
+  "tip": "Kaza zinciri birden çok halkadan oluşur.",
+  "source": "MEB MTSK Trafik ve Çevre Bilgisi dersi",
+  "difficulty": "hard",
+  "tags": [
+   "trafik sistemi",
+   "kaza nedenleri"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_sistem_01_q05",
+  "lesson_id": "tr_sistem_01",
+  "category": "Trafik ve Cevre",
+  "text": "Kazaları önlemenin en etkili yolu hangisidir?",
+  "options": [
+   "Yalnız daha geniş yollar yapılması",
+   "Sürücülerin bilgi, beceri ve tutum olarak iyi yetiştirilmesi",
+   "Araçların daha güçlü ve hızlı motorlarla üretilmesi",
+   "Trafik işaretlerinin kaldırılması"
+  ],
+  "correct_index": 1,
+  "explanation": "İyi sürücü, kuralı bilen ve ona gönülden uyandır.",
+  "rule": "Kusurun en büyük payı sürücülere ait olduğundan sürücü eğitimi kazaları önlemenin en etkili yoludur.",
+  "option_notes": [
+   "Geniş yol tek başına sürücü hatalarını önlemez.",
+   "Doğru. Kusurun çoğu sürücüden kaynaklandığı için eğitim en etkili önlemdir.",
+   "Motor gücü güvenliği artırmaz.",
+   "İşaretler güvenliğin temel araçlarındandır."
+  ],
+  "tip": "Eğitimli sürücü = güvenli yol.",
+  "source": "MEB MTSK Trafik ve Çevre Bilgisi dersi",
+  "difficulty": "easy",
+  "tags": [
+   "kaza önleme"
+  ],
+  "visual_key": null
  }
 ]

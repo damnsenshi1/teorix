@@ -2912,5 +2912,185 @@
   "sources": [
    "MEB MTSK Trafik Adabı dersi öğretim programı"
   ]
+ },
+ {
+  "id": "tr_otoyol_01",
+  "category": "Trafik ve Cevre",
+  "module": "Otoyol ve Özel Yollar",
+  "order": 64,
+  "title": "Otoyolda sürüş",
+  "minutes": 9,
+  "summary": "Otoyola hangi araçların girebileceğini, otoyoldaki hız ve asgari hız kurallarını ve otoyolda duraklama yasağını öğretir.",
+  "sections": [
+   {
+    "heading": "Otoyol kimin yolu?",
+    "body": "Otoyol (erişme kontrollü karayolu), esas olarak transit trafiğe ayrılmış, giriş ve çıkışı yalnız belirli yerlerden yapılan bir yoldur. Yayalar, hayvanlar ve motorsuz taşıtlar otoyola giremez; lastik tekerlekli traktörler ile motorlu bisikletler (moped) de otoyola alınmaz. İş makineleri yolun sorumlu kuruluşundan izin almadan otoyola giremez. Otoyolun başlangıcı ve sonu özel levhalarla gösterilir; otoyol başlangıcı levhasından itibaren otoyol kuralları uygulanır.",
+    "bullets": [
+     "Otoyola giremez: yaya, hayvan, motorsuz taşıt, traktör, moped.",
+     "Giriş-çıkış yalnız bağlantı yollarından."
+    ]
+   },
+   {
+    "heading": "Hız ve duraklama",
+    "body": "Aksine işaret yoksa otoyolda otomobil için azami hız 120 km/sa, otobüs ve minibüs için 100 km/sa, kamyon ve çekici için 90 km/sa'tir. Zorunlu hâller dışında otoyolda asgari hız 40 km/sa'tir; çok yavaş gitmek de hızlı akan trafikle tehlikeli hız farkı yaratır. Zorunlu hâller dışında yerleşim yeri dışındaki karayollarında, dolayısıyla otoyolda taşıt yolu üzerinde duraklamak ve park etmek yasaktır. Arıza durumunda araç mümkün olduğunca yolun dışına alınır, dörtlüler yakılır ve reflektör konur.",
+    "bullets": [
+     "Otoyol: otomobil 120, otobüs 100, kamyon 90 km/sa.",
+     "Asgari hız 40 km/sa.",
+     "Otoyolda duraklama ve park yasak."
+    ]
+   }
+  ],
+  "key_points": [
+   "Yaya, hayvan, motorsuz taşıt ve traktör otoyola giremez.",
+   "Otoyolda asgari hız 40 km/sa'tir.",
+   "Otoyolda kamyon için azami hız 90 km/sa'tir."
+  ],
+  "exam_tips": [
+   "Otoyolda motorlu bisiklet (moped) de bulunamaz.",
+   "Otoyolda duraklama ancak zorunlu hâlde (arıza vb.) olur."
+  ],
+  "tags": [
+   "otoyol"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 3 ve 100",
+   "Karayolları Trafik Yönetmeliği md. 113 ve 115"
+  ]
+ },
+ {
+  "id": "tr_yaya_kural_01",
+  "category": "Trafik ve Cevre",
+  "module": "Otoyol ve Özel Yollar",
+  "order": 65,
+  "title": "Yayaların uyacağı kurallar",
+  "minutes": 8,
+  "summary": "Yayaların yaya yolu, banket ve taşıt yolunu kullanma kurallarını, karşıya geçişte uyacakları kuralları açıklar.",
+  "sections": [
+   {
+    "heading": "Yaya nereden yürür?",
+    "body": "Yayalar yaya yolunu (kaldırımı) kullanır. Yaya yolu bulunmayan yerlerde banketten, banket de yoksa taşıt yolunun en sol kenarından, karşıdan gelen trafiği görecek şekilde yürünür. Böylece yaya kendisine doğru gelen aracı görür ve gerekirse kenara çekilebilir. Gece ışıksız yollarda yürüyen yayaların açık renk veya yansıtıcı giysiler giymesi görünürlüğü artırır.",
+    "bullets": [
+     "Kaldırım → banket → taşıt yolunun en sol kenarı.",
+     "Karşıdan gelen trafiği görerek yürü.",
+     "Gece yansıtıcı giy."
+    ]
+   },
+   {
+    "heading": "Karşıya geçiş",
+    "body": "Yayalar karşıya geçerken yakında yaya geçidi, alt-üst geçit veya kavşak varsa bunları kullanır; ışıklı yaya geçitlerinde yaya figürlü ışığa uyar. Geçit yoksa trafiğin durumunu kontrol ederek, güvenli olduğunda ve en kısa yoldan, yola dik doğrultuda geçer. Duran araçların veya virajın arkasından aniden yola çıkmak sürücülerin yayayı görmesini engeller. Yürüyüş kolları arasından geçmek yasaktır.",
+    "bullets": [
+     "Varsa geçit kullan.",
+     "Geçit yoksa en kısa yoldan, dik geç.",
+     "Park etmiş araç arkasından fırlama."
+    ]
+   }
+  ],
+  "key_points": [
+   "Kaldırım yoksa banket, o da yoksa taşıt yolunun en sol kenarı kullanılır.",
+   "Yaya, ışıklı geçitte yaya figürlü ışığa uyar.",
+   "Karşıya en kısa yoldan, dik açıyla geçilir."
+  ],
+  "exam_tips": [
+   "Yaya yolun solundan yürür ki karşıdan gelen aracı görsün.",
+   "Yaya kırmızı yaya ışığında geçmez; sürücü de yayaya dikkat eder."
+  ],
+  "tags": [
+   "yaya"
+  ],
+  "sources": [
+   "2918 sayılı KTK md. 68",
+   "Trafik İşaretleri Hakkında Yönetmelik md. 9",
+   "Karayolları Trafik Yönetmeliği md. 146"
+  ]
+ },
+ {
+  "id": "tr_bisiklet_01",
+  "category": "Trafik ve Cevre",
+  "module": "Otoyol ve Özel Yollar",
+  "order": 66,
+  "title": "Bisiklet ve motosiklet kullanımı",
+  "minutes": 8,
+  "summary": "Bisiklet ve motosiklet sürücülerinin uyması gereken temel kuralları ve otomobil sürücülerinin onlara karşı yükümlülüklerini açıklar.",
+  "sections": [
+   {
+    "heading": "Bisiklet ve motosiklet kuralları",
+    "body": "Bisiklet, motorlu bisiklet ve motosiklet sürücüleri bisiklet yolu varsa bu yolu kullanır; başka bir araca tutunarak çekilmek, iki elini birden direksiyondan çekmek ve yaya yollarında sürmek yasaktır. 2026 değişikliğiyle motosiklet ve bisikletle yaya yollarında gitmek ayrıca idari para cezasına bağlanmıştır. Motosiklette kask ve gözlük kullanımı da zorunludur. Motorlu bisikletler ve bisikletler için yerleşim yeri içinde azami hız 30 km/sa'tir.",
+    "bullets": [
+     "Bisiklet yolu varsa orası.",
+     "Araca tutunarak gitmek yasak.",
+     "Yaya yolunda motosiklet/bisiklet yasak."
+    ]
+   },
+   {
+    "heading": "Sürücülerin dikkat etmesi gerekenler",
+    "body": "Otomobil sürücüsü bisiklet yolu ve bisiklet geçidi levhalarını gördüğünde bisikletlilere karşı dikkatini artırır. Bisikletliler çukur, rüzgâr veya park etmiş araçlar nedeniyle aniden yön değiştirebilir; bu nedenle geçerken yeterli yanal mesafe bırakılır. Motosikletler küçük oldukları için hızları ve uzaklıkları yanlış tahmin edilebilir; kavşaklarda dönüş yaparken motosikletin sanıldığından daha yakın olabileceği hesaba katılmalıdır.",
+    "bullets": [
+     "Bisiklet levhalarında dikkat artır.",
+     "Motosikletin hızı ve uzaklığı yanıltıcıdır."
+    ]
+   }
+  ],
+  "key_points": [
+   "Bisiklet yolu varsa bisikletli bu yolu kullanır.",
+   "Başka araca tutunarak gitmek yasaktır.",
+   "Motorlu bisiklet ve bisiklet için şehir içi azami hız 30 km/sa'tir."
+  ],
+  "exam_tips": [
+   "'Bisiklet yolu levhası' mavi daire mecburiyet levhasıdır.",
+   "Yaya yolunda motosiklet sürmek 2026'da cezaya bağlanmıştır."
+  ],
+  "tags": [
+   "bisiklet",
+   "motosiklet"
+  ],
+  "sources": [
+   "2918 sayılı KTK md. 66",
+   "Karayolları Trafik Yönetmeliği md. 100 ve 150",
+   "7574 sayılı Kanun (KTK md. 46)"
+  ]
+ },
+ {
+  "id": "tr_sistem_01",
+  "category": "Trafik ve Cevre",
+  "module": "Trafik Kavramları",
+  "order": 67,
+  "title": "Trafik sistemi ve kaza nedenleri",
+  "minutes": 8,
+  "summary": "Trafik sistemini oluşturan insan, araç ve yol-çevre unsurlarını ve trafik kazalarının nedenleri arasında insan faktörünün yerini açıklar.",
+  "sections": [
+   {
+    "heading": "Trafik sisteminin unsurları",
+    "body": "Trafik; insan (sürücü, yolcu, yaya), araç ve yol-çevre unsurlarından oluşan bir sistemdir. Bu unsurlardan birindeki aksaklık bütün sistemi etkiler: bakımsız fren, kaygan yol veya yorgun sürücü tek başına kazaya yol açabilir. Güvenli trafik için sürücünün eğitimli ve dikkatli olması, aracın bakımlı ve muayeneli olması, yolun ise uygun şekilde işaretlenmiş olması gerekir.",
+    "bullets": [
+     "İnsan + araç + yol/çevre.",
+     "Bir halkadaki hata tüm zinciri etkiler."
+    ]
+   },
+   {
+    "heading": "Kazaların nedenleri",
+    "body": "Türkiye'de ve dünyada trafik kazalarında kusurun en büyük payı sürücülerdedir; hız kurallarına uymamak, takip mesafesini korumamak, geçiş önceliğine uymamak ve dikkatsizlik en sık görülen sürücü kusurlarıdır. Yaya kusurları, araç arızaları ve yol kusurları daha küçük paylara sahiptir. Bu nedenle sürücünün bilgi, beceri ve tutum olarak hazırlanması kazaları önlemenin en etkili yoludur.",
+    "bullets": [
+     "Kusurun en büyük payı sürücülerde.",
+     "Hız, takip mesafesi, öncelik ihlali başlıca nedenler."
+    ]
+   }
+  ],
+  "key_points": [
+   "Trafik sistemi insan, araç ve yol-çevreden oluşur.",
+   "Kazalarda en büyük kusur payı sürücülerindir.",
+   "Hız ve takip mesafesi ihlalleri başlıca kaza nedenlerindendir."
+  ],
+  "exam_tips": [
+   "'Kazaların en büyük nedeni' sorusunun cevabı insan (sürücü) faktörüdür.",
+   "Araç ve yol kusurları vardır ama payları küçüktür."
+  ],
+  "tags": [
+   "trafik sistemi",
+   "kaza nedenleri"
+  ],
+  "sources": [
+   "MEB MTSK Trafik ve Çevre Bilgisi dersi",
+   "TÜİK Karayolu Trafik Kaza İstatistikleri (kusur dağılımı)"
+  ]
  }
 ]
