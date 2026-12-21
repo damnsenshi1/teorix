@@ -3363,7 +3363,7 @@
   "text": "Öndeki aracı geçmek isteyen sürücü geçmeyi hangi taraftan yapmalıdır?",
   "options": [
    "Soldaki şeritten",
-   "Sağdaki şeritten",
+   "Sağdaki şeritten, yol müsaitse",
    "Banketten",
    "Trafik durumuna göre sağdan veya soldan, fark etmez"
   ],
@@ -3390,7 +3390,7 @@
   "category": "Trafik ve Cevre",
   "text": "Aşağıdaki durumların hangisinde öndeki aracı sağdan geçmek serbesttir?",
   "options": [
-   "Öndeki araç sol şeritte yavaş gittiğinde",
+   "Öndeki araç sol şeritte hız sınırının altında yavaş gittiğinde",
    "Sol şeritte trafik yoğun olduğunda",
    "Öndeki araç selektör yaparak izin verdiğinde",
    "Öndeki araç sola dönüş işareti verip yavaşladığında"
@@ -3419,7 +3419,7 @@
   "category": "Trafik ve Cevre",
   "text": "Geçme sırasında sürücü sağ şeride ne zaman geri dönmelidir?",
   "options": [
-   "Geçilen aracın yanına gelir gelmez",
+   "Geçilen aracın yanına gelir gelmez, sağ sinyal vererek hemen",
    "Geçilen araç iç dikiz aynasında görününce, sağ sinyal vererek",
    "Geçilen aracı 5 metre geçince, işaret vermeden",
    "Karşıdan araç gelene kadar sol şeritte kalarak"
@@ -3447,7 +3447,7 @@
   "category": "Trafik ve Cevre",
   "text": "Geçmeye başlamadan önce sürücünün kontrol etmesi gereken durumlardan biri hangisidir?",
   "options": [
-   "Öndeki aracın hızının en az 60 km/sa olması",
+   "Öndeki aracın hızının yerleşim dışında en az 60 km/sa olması",
    "Yolun en az üç şeritli olması",
    "Arkadan gelen bir aracın kendisini geçmeye başlamamış olması",
    "Öndeki aracın sağ sinyal vermiş olması"
@@ -3477,7 +3477,7 @@
   "options": [
    "Gerekirse ses cihazıyla veya kısa-uzun farları art arda yakarak",
    "Dörtlü ikaz lambalarını yakarak",
-   "Sürekli uzun far yakarak",
+   "Arkasından sürekli uzun far yakarak ve yaklaşarak",
    "Öndeki aracın çok yakınına sokularak"
   ],
   "correct_index": 0,
@@ -3534,7 +3534,7 @@
   "text": "Yolun ortasından geçen tramvay hattında ilerleyen tramvayı geçmek isteyen sürücü için kural nedir?",
   "options": [
    "Tramvayı yalnız soldan geçebilir",
-   "Tramvay hiçbir şekilde geçilemez",
+   "Tramvay hareket hâlindeyken hiçbir şekilde geçilemez",
    "Tramvayı sağdan geçebilir",
    "Tramvay durakta değilse korna çalarak geçebilir"
   ],
@@ -3562,7 +3562,7 @@
   "category": "Trafik ve Cevre",
   "text": "Aşağıdaki yerlerin hangisinde öndeki aracı geçmek yasaktır?",
   "options": [
-   "Kesik çizgili, düz ve görüşü açık yolda",
+   "Kesik çizgili, düz ve her iki yönde görüşü açık yolda",
    "Gidişe ayrılmış çok şeritli yolda",
    "Görüşün yetersiz olduğu tepe üstünde",
    "Geçme yasağı sonu levhasından sonra"
@@ -3593,7 +3593,7 @@
   "options": [
    "Geçmek yasaktır",
    "Tünel aydınlatılmışsa geçmek serbesttir",
-   "Karşıdan araç yoksa geçmek serbesttir",
+   "Karşıdan gelen araç görünmüyorsa geçmek serbesttir",
    "Yalnız ağır taşıtları geçmek serbesttir"
   ],
   "correct_index": 0,
@@ -3792,7 +3792,7 @@
   "category": "Trafik ve Cevre",
   "text": "Dar eğimli yolda karşılaşmada, yokuş yukarı çıkan araç manevra yapamayacak durumdaysa ne yapılır?",
   "options": [
-   "Çıkan araç geri vitesle yokuş aşağı iner",
+   "Çıkan araç geri vitesle kontrollü biçimde yokuş aşağı iner",
    "İki araç da görevli gelene kadar bekler",
    "Çıkan araç banketten geçer",
    "İnen araç geri gider"
@@ -3849,7 +3849,7 @@
   "category": "Trafik ve Cevre",
   "text": "İki yönlü bir yolda karşıdan gelen araçla karşılaşmayı zorlaştıran bir engel varsa sürücü ne yapar?",
   "options": [
-   "Sol şeride geçerek engeli hızla aşar",
+   "Sol şeride geçerek engeli hızla ve dikkatle aşar",
    "Yer açar, sağa yanaşır, gerekirse durur",
    "Uzun far yakarak karşıdakini durdurur",
    "Korna çalarak önceliği kendine alır"
@@ -3861,7 +3861,7 @@
    "Karşıdan araç gelirken sol şeride geçmek çarpışma riskidir.",
    "Doğru. Karşılaşmayı kolaylaştırmak iki sürücünün de görevidir.",
    "Uzun far karşıdaki sürücüyü kamaştırır ve yasaktır.",
-   "Korna öncelik yaratmaz."
+   "Korna geçiş önceliği yaratmaz, yalnız uyarı içindir."
   ],
   "tip": "Darlıkta herkes biraz sağa.",
   "source": "Karayolları Trafik Yönetmeliği md. 106",
@@ -3906,7 +3906,7 @@
   "category": "Trafik ve Cevre",
   "text": "Dar bir yolda, aksini gösteren işaret yoksa bisikletli ile otomobil karşılaştığında kim kime geçiş kolaylığı sağlar?",
   "options": [
-   "Otomobil bisikletliye",
+   "Otomobil, bisikletli savunmasız olduğu için bisikletliye",
    "Yokuş aşağı gelen, diğerine",
    "Bisikletli (motorsuz araç) otomobile",
    "Sağdan gelen, soldakine"
