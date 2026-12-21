@@ -190,7 +190,7 @@
    "explanation": "The supervisor must have held a full licence for the vehicle type for at least three years.",
    "rule": "The supervisor must have held a full EC/EEA licence for that type of vehicle for at least three years.",
    "option_notes": [
-    "One year is too short, so this option is wrong.",
+    "One year is not enough: the supervisor must have held a full licence for that type of vehicle for at least three years.",
     "Correct: annex 3 requires three years.",
     "Five years is more than the law requires.",
     "Ten years is not the requirement."
@@ -221,10 +221,10 @@
    "explanation": "You must pass your practical test within 2 years of passing the theory test, or retake it.",
    "rule": "The theory test pass certificate number lasts for 2 years.",
    "option_notes": [
-    "Six months is too short, so this option is wrong.",
+    "Six months is too short. A theory test pass certificate stays valid for two years before the practical test must be passed.",
     "One year is not the period.",
     "Correct: GOV.UK says the pass certificate lasts 2 years.",
-    "Five years is too long, so this option is wrong."
+    "Five years is too long. If you have not passed the practical test within two years, you must retake the theory test."
    ],
    "tip": "Theory pass: two years.",
    "source": "GOV.UK – Theory test: pass mark and result",
@@ -409,7 +409,7 @@
    "option_notes": [
     "One year applies to some vehicle types, not ordinary cars.",
     "Correct: cars must normally pass an MOT three years from first registration.",
-    "Five years is too late, so this option is wrong.",
+    "Five years is too late. A car needs its first MOT three years after first registration, then every year.",
     "Ten years is far too late."
    ],
    "tip": "Three years, then yearly.",

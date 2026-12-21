@@ -310,7 +310,7 @@
    "option_notes": [
     "Hazard lights should be switched on.",
     "Use a phone to get help rather than relying on passers-by.",
-    "Keep your seat belt on, so this option is wrong.",
+    "Unfastening the belt removes your protection if another vehicle hits you. Disabled drivers who cannot get out should stay belted in.",
     "Correct: rule 279 gives this advice."
    ],
    "tip": "Can't get out – belt on, hazards on, 999.",
@@ -558,7 +558,7 @@
    "option_notes": [
     "Seven days is for producing your insurance certificate.",
     "Correct: rule 286 says within 24 hours.",
-    "The limit is 24 hours, so this option is wrong.",
+    "48 hours is too long. If you did not exchange details at the scene, report the collision as soon as possible and within 24 hours.",
     "The duty applies whenever details were not exchanged."
    ],
    "tip": "No details given? Police within 24 hours.",
@@ -590,7 +590,7 @@
     "24 hours is the deadline for reporting the collision.",
     "3 days is not the legal period.",
     "Correct: rule 287 says produce it within seven days.",
-    "14 days is too long, so this option is wrong."
+    "14 days is too long. When someone is injured, the insurance certificate must be produced to the police within seven days."
    ],
    "tip": "Report 24 hours, produce 7 days.",
    "source": "Highway Code rule 287",
@@ -712,7 +712,7 @@
    "rule": "Press down hard and fast, about twice a second.",
    "option_notes": [
     "Too slow to be effective.",
-    "Slower than recommended, so this option is wrong.",
+    "Once a second is about half the recommended speed. Compressions should be hard and fast, about twice a second.",
     "Far too fast to be effective.",
     "Correct: annex 7 says about twice a second."
    ],
@@ -742,8 +742,8 @@
    "explanation": "Cool the burn with plenty of clean, cool water for at least 20 minutes.",
    "rule": "Cool the burn for at least 20 minutes with plenty of clean, cool water.",
    "option_notes": [
-    "Far too short, so this option is wrong.",
-    "Still too short, so this option is wrong.",
+    "Two minutes does not cool the tissue enough. Burns should be cooled with clean, cool water for at least 20 minutes.",
+    "Five minutes is still too short. The Highway Code advises cooling a burn for at least 20 minutes.",
     "Correct: annex 7 says at least 20 minutes.",
     "This is not a guideline in the Code."
    ],
@@ -804,7 +804,7 @@
    "explanation": "Lifting the chin forward opens the airway.",
    "rule": "Open the casualty's airway by placing your fingers under their chin and lifting it forward.",
    "option_notes": [
-    "This closes the airway, so this option is wrong.",
+    "Tilting the head onto the chest can block the airway. Lift the chin forward with your fingers to open it instead.",
     "A pillow can bend the neck and block the airway.",
     "Correct: annex 7 describes this method.",
     "Lying face down is not how you open the airway."
@@ -838,7 +838,7 @@
     "Children need less force, not more.",
     "Correct: annex 7 gives this advice for children.",
     "The throat is never the compression point.",
-    "The rate remains fast, so this option is wrong."
+    "The compression rate for a child is the same, about twice a second. What changes is using one hand and pressing less deeply."
    ],
    "tip": "Child: one hand, less depth.",
    "source": "Highway Code annex 7",
