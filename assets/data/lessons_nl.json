@@ -593,5 +593,196 @@
    "RVV 1990 art. 54",
    "RVV 1990 bijlage 1, borden F7 en J21"
   ]
+ },
+ {
+  "id": "nl_vv_01",
+  "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
+  "module": "Afstand en remweg",
+  "order": 13,
+  "title": "Afstand houden en stopafstand",
+  "minutes": 9,
+  "summary": "Hoe stopafstand is opgebouwd, waarom snelheid de remweg kwadratisch beïnvloedt en hoeveel afstand je houdt tot je voorganger.",
+  "sections": [
+   {
+    "heading": "Reactieafstand en remweg",
+    "body": "Je stopafstand bestaat uit de reactieafstand (de afstand die je aflegt voordat je remt) en de remweg (de afstand tijdens het remmen). Bij een reactietijd van ongeveer één seconde leg je bij 50 km/h al bijna 14 meter af voordat je remt. De remweg groeit met het kwadraat van de snelheid: rijd je twee keer zo hard, dan wordt je remweg ongeveer vier keer zo lang. Op een nat of glad wegdek is de remweg nog veel langer.",
+    "bullets": [
+     "Stopafstand = reactieafstand + remweg.",
+     "Dubbele snelheid ≈ viervoudige remweg."
+    ]
+   },
+   {
+    "heading": "Volgafstand",
+    "body": "De wet vraagt dat je altijd kunt stoppen binnen de afstand die je kunt overzien en die vrij is (RVV 1990 art. 19). Als vuistregel houd je bij droog weer minstens twee seconden afstand tot je voorganger: kies een vast punt en tel als je voorganger het passeert. Bij regen, mist of gladheid vergroot je die afstand flink. Bumperkleven is gevaarlijk en kan zelfs als zwaar verkeersdelict worden gezien (WVW 1994 art. 5a).",
+    "bullets": [
+     "Twee seconden bij droog weer, meer bij nat of glad.",
+     "Bumperkleven: gevaarlijk en strafbaar."
+    ]
+   }
+  ],
+  "key_points": [
+   "Stopafstand = reactieafstand + remweg.",
+   "Reactietijd ongeveer 1 seconde.",
+   "Remweg neemt kwadratisch toe met de snelheid.",
+   "Minimaal 2 seconden volgafstand bij droog weer.",
+   "Altijd kunnen stoppen binnen de vrije zichtafstand (art. 19)."
+  ],
+  "exam_tips": [
+   "Rekenvragen over remweg gaan vaak over verdubbelen van de snelheid.",
+   "Bij slecht weer is het antwoord bijna altijd: meer afstand en lagere snelheid."
+  ],
+  "tags": [
+   "remweg",
+   "volgafstand",
+   "snelheid"
+  ],
+  "sources": [
+   "RVV 1990 art. 19",
+   "WVW 1994 art. 5 en 5a"
+  ]
+ },
+ {
+  "id": "nl_vv_02",
+  "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
+  "module": "Verlichting en zicht",
+  "order": 14,
+  "title": "Verlichting en zicht",
+  "minutes": 8,
+  "summary": "Wanneer dimlicht verplicht is, wanneer grootlicht verboden is en wanneer je mistlampen voor en achter mag gebruiken.",
+  "sections": [
+   {
+    "heading": "Dimlicht en grootlicht",
+    "body": "Bij nacht voer je dimlicht, en overdag ook als het zicht ernstig wordt belemmerd (RVV 1990 art. 32). Grootlicht in plaats van dimlicht mag niet overdag, niet als je tegenliggers verblindt en niet als je dicht achter een ander voertuig rijdt. Het achterlicht brandt altijd samen met de verlichting voor. Dagrijlicht mag bij dag, maar niet tegelijk met ander licht aan de voorkant (art. 41). Let op: bij veel auto's brandt met dagrijlicht het achterlicht niet.",
+    "bullets": [
+     "Nacht of slecht zicht: dimlicht.",
+     "Grootlicht uit bij tegenliggers en voorgangers."
+    ]
+   },
+   {
+    "heading": "Mistlicht",
+    "body": "Mistlicht vóór mag je gebruiken bij mist, sneeuwval of regen die het zicht ernstig beperkt (art. 34 lid 1). Het mistachterlicht mag alleen bij mist of sneeuwval waarbij het zicht minder dan 50 meter is (art. 34 lid 2). Bij regen mag het mistachterlicht dus niet aan, omdat het achterliggers verblindt en remlichten minder opvallen. Word je zelf verblind door een tegenligger, kijk dan naar de rechterkant van de weg en ga langzamer rijden.",
+    "bullets": [
+     "Mistachterlicht: alleen mist of sneeuw en zicht < 50 m.",
+     "Verblind? Kijk naar de rechterwegrand."
+    ]
+   }
+  ],
+  "key_points": [
+   "Dimlicht bij nacht en bij ernstig beperkt zicht overdag (art. 32).",
+   "Grootlicht niet bij tegenliggers, voorgangers of overdag.",
+   "Mistlicht voor: mist, sneeuw of regen met ernstig beperkt zicht (art. 34).",
+   "Mistachterlicht: alleen bij mist of sneeuwval en zicht minder dan 50 m.",
+   "Dagrijlicht niet samen met ander licht voor (art. 41)."
+  ],
+  "exam_tips": [
+   "Regen + mistachterlicht = fout antwoord.",
+   "Let op het verschil tussen mistlicht vóór en mistachterlicht."
+  ],
+  "tags": [
+   "verlichting",
+   "mist",
+   "zicht"
+  ],
+  "sources": [
+   "RVV 1990 art. 32",
+   "RVV 1990 art. 34",
+   "RVV 1990 art. 41"
+  ]
+ },
+ {
+  "id": "nl_vv_03",
+  "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
+  "module": "Pech en ongeval",
+  "order": 15,
+  "title": "Pech, ongeval en slippen",
+  "minutes": 9,
+  "summary": "Wat je doet bij pech of een ongeval, wanneer je een gevarendriehoek plaatst en hoe je reageert bij aquaplaning en slippen.",
+  "sections": [
+   {
+    "heading": "Pech en ongeval",
+    "body": "Krijg je pech op de autosnelweg, rijd dan zo mogelijk door naar een parkeerplaats of tankstation; lukt dat niet, dan zet je de auto ver rechts op de vluchtstrook. Stap rechts uit en wacht achter de vangrail (Rijkswaterstaat). Vormt een stilstaand voertuig een gevaar omdat naderend verkeer het niet tijdig kan zien, dan plaats je een gevarendriehoek op ongeveer 30 meter, tenzij je alarmlichten knipperen (RVV 1990 art. 58). Na een ongeval met schade of letsel mag je niet doorrijden zonder je identiteit bekend te maken (WVW 1994 art. 7). Bij ernstig letsel bel je 112.",
+    "bullets": [
+     "Snelweg: rechts uitstappen, achter de vangrail.",
+     "Gevarendriehoek ~30 m, niet nodig met alarmlichten aan.",
+     "Niet doorrijden na een ongeval."
+    ]
+   },
+   {
+    "heading": "Aquaplaning en slippen",
+    "body": "Bij aquaplaning rijden je banden op een laagje water en verlies je grip: je stuur voelt plotseling licht aan. Laat het gas los, houd het stuur recht en rem niet hard totdat je weer grip hebt. Raak je in een slip, kijk en stuur dan in de richting waar je naartoe wilt. Moderne auto's hebben ABS: bij een noodstop rem je vol en blijf je doorsturen. Voorkomen is beter: snelheid aanpassen bij regen, plassen en gladheid, en banden met voldoende profiel.",
+    "bullets": [
+     "Aquaplaning: gas los, stuur recht.",
+     "ABS: vol remmen en sturen tegelijk."
+    ]
+   }
+  ],
+  "key_points": [
+   "Pech op de snelweg: vluchtstrook, rechts uitstappen, achter de vangrail.",
+   "Gevarendriehoek op ongeveer 30 m; niet verplicht als de alarmlichten knipperen (art. 58).",
+   "Doorrijden na een ongeval is strafbaar (WVW art. 7).",
+   "Aquaplaning: gas los, stuur recht, niet hard remmen.",
+   "Met ABS: vol remmen en blijven sturen."
+  ],
+  "exam_tips": [
+   "Bij aquaplaning is 'hard remmen' altijd fout.",
+   "Onthoud 30 meter voor de gevarendriehoek."
+  ],
+  "tags": [
+   "pech",
+   "ongeval",
+   "aquaplaning"
+  ],
+  "sources": [
+   "RVV 1990 art. 58",
+   "WVW 1994 art. 7",
+   "Rijkswaterstaat: Ongeval en pech"
+  ]
+ },
+ {
+  "id": "nl_vv_04",
+  "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
+  "module": "Gevaarherkenning",
+  "order": 16,
+  "title": "Gevaarherkenning in de praktijk",
+  "minutes": 10,
+  "summary": "Oefen met beschreven verkeerssituaties: kies tussen remmen, gas loslaten of niets doen, zoals in het gevaarherkenningsdeel van het examen.",
+  "sections": [
+   {
+    "heading": "Drie reacties",
+    "body": "Bij gevaarherkenning beoordeel je een situatie terwijl je rijdt. Remmen kies je als er direct gevaar is: je moet snelheid verminderen om een botsing te voorkomen. Gas loslaten kies je als er een mogelijk gevaar is dat zich nog kan ontwikkelen, zoals een fietser die misschien gaat afslaan. Niets doen kies je als de situatie veilig is en je met de huidige snelheid verder kunt. Je rijdt in deze oefeningen steeds met de toegestane snelheid, tenzij anders vermeld.",
+    "bullets": [
+     "Direct gevaar: remmen.",
+     "Mogelijk gevaar: gas loslaten.",
+     "Geen gevaar: niets."
+    ]
+   },
+   {
+    "heading": "Waar let je op?",
+    "body": "Kijk ver vooruit en zoek signalen: een bal die de weg op rolt, een fietser die over zijn schouder kijkt, remlichten verderop, een bus die bij een halte staat, een portier dat opengaat, of een voetganger met zijn telefoon bij de zebra. Let op de dode hoek van vrachtauto's en op verkeer dat zich niet aan de regels houdt. Hoe eerder je een gevaar herkent, hoe rustiger je kunt reageren.",
+    "bullets": [
+     "Zoek signalen vóór het gevaar.",
+     "Remlichten verderop = vroeg gas los."
+    ]
+   }
+  ],
+  "key_points": [
+   "Remmen bij direct gevaar.",
+   "Gas loslaten bij een mogelijk of zich ontwikkelend gevaar.",
+   "Niets doen als de situatie veilig is.",
+   "Signalen: rollende bal, schouderblik, remlichten, openslaand portier."
+  ],
+  "exam_tips": [
+   "Remmen is niet altijd het veiligste antwoord: onnodig remmen kan een kop-staartbotsing veroorzaken.",
+   "Vraag je af: moet ik nu snelheid minderen om een botsing te voorkomen?"
+  ],
+  "tags": [
+   "gevaarherkenning",
+   "anticiperen"
+  ],
+  "sources": [
+   "RVV 1990 art. 19",
+   "WVW 1994 art. 5",
+   "CBR: theorie-examen auto (gevaarherkenning als onderdeel van het examen)"
+  ]
  }
 ]
