@@ -2725,5 +2725,192 @@
    "MEB MTSK Trafik Adabı dersi öğretim programı",
    "Karayolları Trafik Yönetmeliği md. 102, 110, 115, 145, 146"
   ]
+ },
+ {
+  "id": "tr_ta_dikkat_01",
+  "category": "Trafik Adabi",
+  "module": "Trafik Adabı",
+  "order": 60,
+  "title": "Dikkat, yorgunluk ve sürüşe hazır olmak",
+  "minutes": 8,
+  "summary": "Yorgunluk, uykusuzluk, alkol, ilaç ve telefon gibi dikkat dağıtıcıların sürüşe etkisini ve sürücünün bu konudaki sorumluluğunu açıklar.",
+  "sections": [
+   {
+    "heading": "Sürüşe hazır olmak",
+    "body": "Sürücü direksiyona geçmeden önce kendini sürüşe hazır olup olmadığı yönünden değerlendirmelidir. Uykusuzluk ve yorgunluk tepki süresini uzatır, dikkat süresini kısaltır ve kısa süreli uyku kaçırmalarına (mikro uyku) yol açar. Esneme, göz kapaklarının ağırlaşması, şeritten kayma ve son kilometreleri hatırlayamama yorgunluk belirtileridir; bu durumda güvenli bir yerde mola verilmeli, gerekiyorsa uyunmalıdır. Uyku hâli yapan ilaçlar ve alkol de algıyı ve karar vermeyi bozar.",
+    "bullets": [
+     "Esneme, şeritten kayma = mola zamanı.",
+     "Uyku hâli yapan ilaçla sürme.",
+     "Alkol tepkiyi yavaşlatır."
+    ]
+   },
+   {
+    "heading": "Dikkat dağıtıcılar",
+    "body": "Telefonla mesajlaşmak, navigasyonu seyir hâlinde ayarlamak, yemek yemek ve arka koltuktaki yolcularla uzun süre ilgilenmek dikkati yoldan uzaklaştırır. Birkaç saniyelik bakış bile, otoyol hızında onlarca metrenin 'kör' gidilmesi demektir. Telefonu elde tutarak kullanmak yasaktır; navigasyon ve müzik sürüşten önce ayarlanmalıdır. Yolcular da sürücünün dikkatini dağıtmamakla sorumludur.",
+    "bullets": [
+     "Telefon elde = yasak.",
+     "Navigasyonu yola çıkmadan ayarla.",
+     "Birkaç saniye bakış = onlarca metre kör sürüş."
+    ]
+   }
+  ],
+  "key_points": [
+   "Yorgunluk belirtisinde güvenli yerde mola verilir.",
+   "Uyku hâli yapan ilaç alan kişi araç kullanmamalıdır.",
+   "Navigasyon ve müzik yola çıkmadan ayarlanır."
+  ],
+  "exam_tips": [
+   "Yorgunlukta 'camı açıp müziği açmak' kalıcı çözüm değildir; doğru cevap moladır.",
+   "Telefon sorularında elde tutma ölçütünü hatırla."
+  ],
+  "tags": [
+   "yorgunluk",
+   "dikkat",
+   "telefon"
+  ],
+  "sources": [
+   "MEB MTSK Trafik Adabı dersi öğretim programı",
+   "Karayolları Trafik Yönetmeliği md. 97 ve 145"
+  ]
+ },
+ {
+  "id": "tr_ta_ozel_01",
+  "category": "Trafik Adabi",
+  "module": "Trafik Adabı",
+  "order": 61,
+  "title": "Engelliler, acil araçlar ve kaza yerinde davranış",
+  "minutes": 8,
+  "summary": "Engelli yol kullanıcılarına, geçiş üstünlüğü olan araçlara ve kaza yerinde bulunan sürücülerin davranışlarına ilişkin adabı açıklar.",
+  "sections": [
+   {
+    "heading": "Engelli yol kullanıcıları",
+    "body": "Engelliler için ayrılmış park yerleri, rampalar ve hissedilebilir yüzeyler onların bağımsız hareket edebilmesi içindir; bu alanları işgal etmek hem yasak hem de büyük bir saygısızlıktır. Beyaz baston taşıyan veya rehber köpekle yürüyen görme engelliyi gören sürücü yavaşlar, gerekirse durur ve geçişini tamamlamasını bekler. Tekerlekli sandalye kullanan bir yayanın kaldırımdan inmesi zaman alabilir; korna ile acele ettirilmez.",
+    "bullets": [
+     "Engelli park yeri kısa süreliğine bile işgal edilmez.",
+     "Beyaz baston: yavaşla, bekle.",
+     "Rampa önüne park etme."
+    ]
+   },
+   {
+    "heading": "Acil araçlar ve kaza yeri",
+    "body": "Ambulans, itfaiye veya polis aracının sesli ve ışıklı uyarısını duyan sürücü güvenli biçimde yol açar; ambulansın arkasına takılarak trafikten hızlı çıkmaya çalışmaz. Bir kaza yerinin yanından geçerken yavaşlayıp merakla bakmak (kaza turizmi) arkada zincirleme kazalara yol açabilir ve yardım ekiplerinin işini zorlaştırır. Kaza yerinde fotoğraf veya video çekip paylaşmak yaralıların kişilik haklarını ihlal eder; yardım edilemiyorsa 112 aranır ve yol açık bırakılır. Uzun kuyruklarda acil araçlar için şeritler arasında boşluk bırakmak hayat kurtarabilir.",
+    "bullets": [
+     "Ambulansı takip etme.",
+     "Kaza yerinde merakla yavaşlama.",
+     "Kaza görüntüsü paylaşma."
+    ]
+   }
+  ],
+  "key_points": [
+   "Engelli park yeri ve rampaları işgal edilmez.",
+   "Ambulansa yol verilir, arkasına takılınmaz.",
+   "Kaza yerinde merakla yavaşlamak ikinci kazalara yol açar."
+  ],
+  "exam_tips": [
+   "Kaza yerinde 'fotoğraf çekip paylaşmak' her zaman yanlış cevaptır.",
+   "Acil araç sorularında doğru cevap 'güvenle yol aç'tır."
+  ],
+  "tags": [
+   "engelli",
+   "geçiş üstünlüğü",
+   "kaza yeri"
+  ],
+  "sources": [
+   "MEB MTSK Trafik Adabı dersi öğretim programı",
+   "Karayolları Trafik Yönetmeliği md. 105, 115 ve 146"
+  ]
+ },
+ {
+  "id": "tr_ta_toplum_01",
+  "category": "Trafik Adabi",
+  "module": "Trafik Adabı",
+  "order": 62,
+  "title": "Topluma ve çevreye saygı",
+  "minutes": 7,
+  "summary": "Gürültü, çöp, gösteriş amaçlı sürüş, düğün konvoyları ve park davranışları gibi konularda topluma ve çevreye saygıyı açıklar.",
+  "sections": [
+   {
+    "heading": "Gürültü ve çöp",
+    "body": "Gece saatlerinde yüksek sesle müzik dinlemek, gereksiz korna çalmak ve değiştirilmiş egzozla gürültü yapmak çevrede yaşayanları rahatsız eder ve yasaklanmıştır. Araçtan yola çöp veya sigara izmariti atmak çevreyi kirletir, orman yangınlarına yol açabilir ve yasaktır. Su birikintilerinden geçerken yayalara su sıçratmamak da topluma saygının bir parçasıdır.",
+    "bullets": [
+     "Gereksiz korna ve yüksek müzik yok.",
+     "Araçtan çöp atma.",
+     "Su sıçratma."
+    ]
+   },
+   {
+    "heading": "Gösteriş ve konvoy",
+    "body": "Drift gibi akrobatik hareketler, ani patinajlar ve yarış amaçlı sürüş hem sürücünün hem çevredekilerin hayatını tehlikeye atar; 2026 değişikliğiyle bu tür davranışlar sürücü belgesinin ve aracın trafikten men edilmesi gibi ağır yaptırımlara bağlanmıştır. Düğün veya kutlama konvoylarıyla yolu kapatmak, trafiği engellemek ve tehlikeli manevralar yapmak da ağır idari para cezası gerektirir. Gerçek nezaket, kendi mutluluğunu kutlarken başkalarının yolunu ve güvenliğini kısıtlamamaktır.",
+    "bullets": [
+     "Drift ve yarış: ağır yaptırım.",
+     "Konvoyla yol kapatma yasak.",
+     "Kutlama başkasının güvenliği pahasına olmaz."
+    ]
+   }
+  ],
+  "key_points": [
+   "Araçtan yola çöp ve izmarit atmak yasaktır.",
+   "Drift ve yarış ağır yaptırımlara bağlanmıştır.",
+   "Konvoyla trafiği engellemek yasaktır."
+  ],
+  "exam_tips": [
+   "Gösteriş amaçlı sürüş soruları kesinlikle 'yanlış davranış' olarak sorulur.",
+   "Gürültü kirliliği de çevre kirliliğidir."
+  ],
+  "tags": [
+   "toplum",
+   "çevre",
+   "gösteriş"
+  ],
+  "sources": [
+   "MEB MTSK Trafik Adabı dersi öğretim programı",
+   "Karayolları Trafik Yönetmeliği md. 144 ve 145",
+   "7574 sayılı Kanun (2026) md. 10, 20 ve 22"
+  ]
+ },
+ {
+  "id": "tr_ta_ornek_01",
+  "category": "Trafik Adabi",
+  "module": "Trafik Adabı",
+  "order": 63,
+  "title": "Kurallara uyum ve örnek sürücü olmak",
+  "minutes": 7,
+  "summary": "Kurallara gönüllü uyumun önemini, çocuklara ve yeni sürücülere örnek olmayı ve 'haklı olmak' ile 'güvenli olmak' arasındaki farkı açıklar.",
+  "sections": [
+   {
+    "heading": "Gönüllü uyum",
+    "body": "Trafik kuralları yalnız ceza korkusuyla değil, herkesin can güvenliği için uygulanmalıdır. Kameraların veya polisin olmadığı yerde hız sınırını aşmak, kırmızı ışıkta geçmek ya da emniyet kemerini takmamak; kuralların kendini değil başkalarını bağladığı yanılgısından doğar. Gönüllü uyum gösteren sürücü öngörülebilir olur ve diğer yol kullanıcılarının güvenini kazanır.",
+    "bullets": [
+     "Kural kamera için değil hayat için.",
+     "Gönüllü uyum öngörülebilirlik sağlar."
+    ]
+   },
+   {
+    "heading": "Örnek olmak ve savunmalı sürüş",
+    "body": "Çocuklar trafik davranışlarını büyüklerini izleyerek öğrenir: kemer takan, yaya geçidinde duran ve sakin kalan bir ebeveyn en etkili trafik eğitimini verir. Savunmalı sürüş, başkalarının hata yapabileceğini öngörerek mesafe ve hız ayarlamaktır. Geçiş hakkı sizde olsa bile, karşı taraf yol vermiyorsa ısrar etmek yerine kazayı önlemek gerekir: 'haklı' olmak, kazada yaralanmayı önlemez.",
+    "bullets": [
+     "Çocuklar seni kopyalar.",
+     "Başkası hata yapabilir: savunmalı sür.",
+     "Hak değil can önemlidir."
+    ]
+   }
+  ],
+  "key_points": [
+   "Kurallara kimse görmese de uyulur.",
+   "Çocuklar büyüklerinin trafik davranışını örnek alır.",
+   "Geçiş hakkı sende olsa da kazayı önlemek önceliklidir."
+  ],
+  "exam_tips": [
+   "Savunmalı sürüş sorularında doğru cevap, başkasının hatasına karşı önlem almaktır.",
+   "'Hakkımı kullanırım' tutumu yanlış cevaptır."
+  ],
+  "tags": [
+   "kurallara uyum",
+   "örnek olma",
+   "savunmalı sürüş"
+  ],
+  "sources": [
+   "MEB MTSK Trafik Adabı dersi öğretim programı"
+  ]
  }
 ]

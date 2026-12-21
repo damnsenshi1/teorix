@@ -11078,5 +11078,755 @@
    "dikkat"
   ],
   "visual_key": "children"
+ },
+ {
+  "id": "tr_ta_dikkat_01_q01",
+  "lesson_id": "tr_ta_dikkat_01",
+  "category": "Trafik Adabi",
+  "text": "Uzun yolda sık sık esnediğini ve göz kapaklarının ağırlaştığını fark eden sürücü ne yapmalıdır?",
+  "options": [
+   "Camı açıp müziğin sesini yükselterek yoluna devam etmelidir",
+   "Güvenli bir yerde mola verip dinlenmelidir",
+   "Hızını artırıp hedefe bir an önce varmalıdır",
+   "Bir an gözlerini kapatıp dinlenerek sürmeye devam etmelidir"
+  ],
+  "correct_index": 1,
+  "explanation": "Mikro uyku birkaç saniye sürse de bu sürede araç onlarca metre ilerler.",
+  "rule": "Yorgunluk belirtileri görüldüğünde güvenli bir yerde mola verilmeli, gerekiyorsa uyunmalıdır.",
+  "option_notes": [
+   "Bu önlemler geçicidir; mikro uyku riskini ortadan kaldırmaz.",
+   "Doğru. Yorgunluğun tek gerçek çözümü dinlenmedir.",
+   "Yorgun sürücünün hızlanması kaza riskini katlar.",
+   "Seyir hâlinde göz kapamak ölümcül olabilir."
+  ],
+  "tip": "Esnedin mi? Dinlen.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "easy",
+  "tags": [
+   "yorgunluk"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_dikkat_01_q02",
+  "lesson_id": "tr_ta_dikkat_01",
+  "category": "Trafik Adabi",
+  "text": "Seyir hâlinde navigasyon cihazına adres girmek neden tehlikelidir?",
+  "options": [
+   "Navigasyon cihazı aracın frenini etkilediği için",
+   "Navigasyon kullanmak her durumda yasak olduğu için",
+   "Cihazın pili hızla bittiği için",
+   "Dikkat yoldan uzaklaştığı için birkaç saniyede onlarca metre kör gidilir"
+  ],
+  "correct_index": 3,
+  "explanation": "Navigasyon yola çıkmadan ayarlanmalıdır.",
+  "rule": "Telefon, navigasyon gibi cihazlarla seyir hâlinde uğraşmak dikkati dağıtır; bu ayarlar yola çıkmadan yapılır.",
+  "option_notes": [
+   "Navigasyon fren sistemini etkilemez.",
+   "Navigasyon kullanımı yasak değildir; seyirde elle ayarlamak tehlikelidir.",
+   "Pil durumu güvenlik riskini açıklamaz.",
+   "Doğru. Gözün yoldan ayrıldığı her saniye risklidir."
+  ],
+  "tip": "Adresi park hâlinde gir.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "dikkat",
+   "navigasyon"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_dikkat_01_q03",
+  "lesson_id": "tr_ta_dikkat_01",
+  "category": "Trafik Adabi",
+  "text": "Doktorunun 'uyku hâli yapabilir' dediği bir ilacı kullanan kişinin doğru davranışı hangisidir?",
+  "options": [
+   "Bol kahve içip araç kullanmak",
+   "İlacın etkisi geçene kadar araç kullanmamak",
+   "Yalnız şehir içinde kısa mesafe araç kullanmak",
+   "İlacı bırakıp hekime danışmadan araç kullanmak"
+  ],
+  "correct_index": 1,
+  "explanation": "İlaç prospektüsündeki uyarılar sürücüler için de geçerlidir.",
+  "rule": "Uyuşturucu veya uyarıcı madde almış ya da algısı ilaçla etkilenmiş kişilerin güvenle araç kullanması mümkün değildir.",
+  "option_notes": [
+   "Kahve ilacın etkisini güvenilir biçimde ortadan kaldırmaz.",
+   "Doğru. Uyku hâli tepki süresini uzatır.",
+   "Kısa mesafe de risklidir; dikkat kaybı her yerde tehlikelidir.",
+   "İlacı kendi başına bırakmak sağlık açısından risklidir."
+  ],
+  "tip": "Uyku yapan ilaç = direksiyon yok.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı; Karayolları Trafik Yönetmeliği md. 97",
+  "difficulty": "medium",
+  "tags": [
+   "ilaç",
+   "dikkat"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_dikkat_01_q04",
+  "lesson_id": "tr_ta_dikkat_01",
+  "category": "Trafik Adabi",
+  "text": "Aşağıdakilerden hangisi yorgunluğa bağlı mikro uykunun belirtisidir?",
+  "options": [
+   "Gösterge panelindeki hız göstergesinin ve kilometre sayacının çalışmaması",
+   "Son birkaç kilometreyi hatırlayamamak ve şeritten kaymak",
+   "Lastik basıncının düşmesi ve aracın çekmesi",
+   "Trafik ışıklarının yanıp sönmesi"
+  ],
+  "correct_index": 1,
+  "explanation": "Mikro uyku sürücünün fark etmediği birkaç saniyelik uykudur.",
+  "rule": "Esneme, göz kapaklarının ağırlaşması, şeritten kayma ve son kilometreleri hatırlayamama yorgunluk belirtileridir.",
+  "option_notes": [
+   "Bu bir araç arızasıdır, sürücü belirtisi değildir.",
+   "Doğru. Bunlar dikkatin kısa süreli kaybolduğunu gösterir.",
+   "Bu da araçla ilgili bir sorundur.",
+   "Bu yol düzeniyle ilgilidir, sürücüyle değil."
+  ],
+  "tip": "Hatırlamıyorsan uyumuşsundur.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "hard",
+  "tags": [
+   "yorgunluk",
+   "mikro uyku"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_dikkat_01_q05",
+  "lesson_id": "tr_ta_dikkat_01",
+  "category": "Trafik Adabi",
+  "text": "Yolculuk sırasında yolcuların sürücüye karşı sorumluluğu hangisidir?",
+  "options": [
+   "Sürücüyü hızlı gitmesi için cesaretlendirmek",
+   "Sürücünün dikkatini dağıtmamak",
+   "Sürücüyle sürekli tartışarak uyanık tutmak",
+   "Sürücünün telefonunu ona uzatıp mesajları okutmak"
+  ],
+  "correct_index": 1,
+  "explanation": "İyi bir yolcu, sürücünün dikkatini korur ve gerekirse mola önerir.",
+  "rule": "Yolcular sürücünün dikkatini dağıtacak davranışlardan kaçınmakla sorumludur.",
+  "option_notes": [
+   "Hıza teşvik riski artırır.",
+   "Doğru. Yolcular da güvenli sürüşün parçasıdır.",
+   "Tartışma öfke ve dikkat dağınıklığı yaratır.",
+   "Mesaj okumak dikkati yoldan alır."
+  ],
+  "tip": "İyi yolcu sessiz yardımcıdır.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "easy",
+  "tags": [
+   "yolcu",
+   "dikkat"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_dikkat_01_q06",
+  "lesson_id": "tr_ta_dikkat_01",
+  "category": "Trafik Adabi",
+  "text": "Birkaç kadeh içki içtiğini ancak 'kendini iyi hissettiğini' söyleyen bir arkadaşınız araç kullanmak istiyor. Doğru davranış hangisidir?",
+  "options": [
+   "Kendini iyi hissettiğini söylediği için araç kullanmasına hiç karışmamak",
+   "Araç kullanmasına engel olup başka bir ulaşım yolu önermek",
+   "Yalnız yavaş sürmesini tembihleyip izin vermek",
+   "Kahve içirip hemen yola çıkmasını sağlamak"
+  ],
+  "correct_index": 1,
+  "explanation": "Alkol özgüveni artırırken yeteneği azaltır.",
+  "rule": "Alkollü araç kullanmak yasal sınırlarla düzenlenmiştir; alkol dikkat, tepki ve muhakemeyi bozar.",
+  "option_notes": [
+   "Alkollü kişinin kendi değerlendirmesi güvenilir değildir.",
+   "Doğru. Alkol, kişi fark etmese de tepki ve muhakemeyi bozar.",
+   "Yavaş sürmek alkolün etkisini ortadan kaldırmaz.",
+   "Kahve kandaki alkolü düşürmez."
+  ],
+  "tip": "İçen sürmez, arkadaşı sürdürmez.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı; Karayolları Trafik Yönetmeliği md. 97",
+  "difficulty": "medium",
+  "tags": [
+   "alkol",
+   "sorumluluk"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_dikkat_01_q07",
+  "lesson_id": "tr_ta_dikkat_01",
+  "category": "Trafik Adabi",
+  "text": "Saatte 90 km hızla giden bir aracın sürücüsü telefonuna 2 saniye bakarsa araç bu sürede yaklaşık ne kadar yol alır?",
+  "options": [
+   "Yaklaşık 5 metre",
+   "Yaklaşık 15 metre",
+   "Yaklaşık 50 metre",
+   "Yaklaşık 180 metre"
+  ],
+  "correct_index": 2,
+  "explanation": "Km/sa değerini 3,6'ya bölmek metre/saniye değerini verir.",
+  "rule": "Dikkatin yoldan ayrıldığı her saniye, araç hızına bağlı olarak onlarca metre kör sürüş demektir.",
+  "option_notes": [
+   "5 metre çok düşük bir tahmindir; saniyede 25 metre gidilir.",
+   "15 metre gerçek mesafenin çok altındadır.",
+   "Doğru. 90 km/sa ≈ 25 m/sn; 2 saniyede ≈ 50 m.",
+   "180 metre bu süre için fazla yüksek bir tahmindir."
+  ],
+  "tip": "90 km/sa = saniyede 25 metre.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı; MEB MTSK Trafik ve Çevre Bilgisi (durma mesafesi)",
+  "difficulty": "hard",
+  "tags": [
+   "dikkat",
+   "telefon"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ozel_01_q01",
+  "lesson_id": "tr_ta_ozel_01",
+  "category": "Trafik Adabi",
+  "text": "Engelliler için ayrılmış park yerine 'iki dakikalığına' park etmek nasıl değerlendirilir?",
+  "options": [
+   "İki dakikayı geçmezse ve araçta biri beklerse serbesttir",
+   "Dörtlü yakılırsa serbesttir",
+   "Yasaktır ve engelli bireylerin hakkını gasp eder",
+   "Otopark doluysa serbesttir"
+  ],
+  "correct_index": 2,
+  "explanation": "O iki dakikada gelen engelli bir sürücü park edemeyebilir.",
+  "rule": "Engellilere ayrılmış park yerleri, parketmenin yasak olduğu yerler arasındadır.",
+  "option_notes": [
+   "Yönetmelikte böyle bir istisna yoktur.",
+   "Dörtlüler park yasağını kaldırmaz.",
+   "Doğru. Süre ne olursa olsun engelli park yeri işgal edilmez.",
+   "Otoparkın dolu olması işgali haklı kılmaz."
+  ],
+  "tip": "Senin iki dakikan, onun bütün günü.",
+  "source": "Karayolları Trafik Yönetmeliği md. 115; MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "easy",
+  "tags": [
+   "engelli",
+   "park"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ozel_01_q02",
+  "lesson_id": "tr_ta_ozel_01",
+  "category": "Trafik Adabi",
+  "text": "Ambulansa yol verildikten sonra boşalan şeritten ambulansın hemen arkasına takılıp hızla ilerlemek hakkında doğru değerlendirme hangisidir?",
+  "options": [
+   "Tehlikeli ve yanlıştır; ambulans aniden durabilir ve diğer araçlar yeniden yola girer",
+   "Trafiği hızlandırdığı için doğrudur",
+   "Ambulans izin verdiği için serbesttir",
+   "Yalnız şehir içinde yasaktır"
+  ],
+  "correct_index": 0,
+  "explanation": "Geçiş üstünlüğü aracın göreviyle sınırlıdır, onu izleyene geçmez.",
+  "rule": "Geçiş üstünlüğü yalnız görev sırasındaki belirli araçlara tanınır; bu araçları takip etmek diğer sürücülere bir hak sağlamaz.",
+  "option_notes": [
+   "Doğru. Geçiş üstünlüğü yalnız görevdeki araca aittir.",
+   "Ambulansı takip etmek yeni bir risk oluşturur.",
+   "Ambulansın açtığı yol onu takip edenlere geçiş hakkı vermez.",
+   "Bu davranış her yerde tehlikelidir."
+  ],
+  "tip": "Ambulansın yolu ambulansındır.",
+  "source": "Karayolları Trafik Yönetmeliği md. 3 ve 105; MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "geçiş üstünlüğü",
+   "ambulans"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ozel_01_q03",
+  "lesson_id": "tr_ta_ozel_01",
+  "category": "Trafik Adabi",
+  "text": "Karşı yöndeki bir kazanın yanından geçerken yavaşlayıp merakla bakmak neden yanlıştır?",
+  "options": [
+   "Arkadan gelen araçlarla zincirleme kazaya yol açabileceği için",
+   "Kaza yerinde hız sınırı otomatik olarak arttığı için",
+   "Kazaya karışan sürücüler bunu istemediği için",
+   "Yolun karşı yönü görülmediği için"
+  ],
+  "correct_index": 0,
+  "explanation": "Kaza yerine bakarken kendi önündeki trafiği kaçırırsın.",
+  "rule": "Kaza yerinin yanından geçerken merakla yavaşlamak zincirleme kazalara yol açabilir ve yardım ekiplerini zorlaştırır.",
+  "option_notes": [
+   "Doğru. Ani yavaşlama ve dikkat dağınıklığı yeni kazalar doğurur.",
+   "Kaza yerinde hız sınırı artmaz.",
+   "Asıl sorun güvenlik riskidir.",
+   "Görülebilmesi tam da merak riskini doğurur."
+  ],
+  "tip": "Kaza turizmi yeni kaza üretir.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "kaza yeri",
+   "dikkat"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ozel_01_q04",
+  "lesson_id": "tr_ta_ozel_01",
+  "category": "Trafik Adabi",
+  "text": "Kaza yerinde yaralıların fotoğrafını çekip sosyal medyada paylaşmak hakkında doğru ifade hangisidir?",
+  "options": [
+   "Kazanın kayda geçmesi için gereklidir",
+   "Yardım edemeyen herkesin görevidir",
+   "Yaralı izin vermişse her durumda serbesttir",
+   "Yaralıların kişilik haklarını ihlal eder ve yardımı geciktirebilir"
+  ],
+  "correct_index": 3,
+  "explanation": "Kaza yerinde telefon yalnız 112'yi aramak için kullanılmalıdır.",
+  "rule": "Kaza yerinde fotoğraf veya video çekip paylaşmak yaralıların kişilik haklarını ihlal eder; yardım edilemiyorsa 112 aranır.",
+  "option_notes": [
+   "Kayıt işini kolluk ve yetkililer yapar.",
+   "Yardım edemeyen kişi 112'yi arar ve yolu açık bırakır.",
+   "Yaralı çoğu zaman izin verecek durumda değildir; öncelik yardımdır.",
+   "Doğru. Bu davranış hem etik dışıdır hem de yardımı zorlaştırır."
+  ],
+  "tip": "Telefonu kameraya değil 112'ye ver.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "hard",
+  "tags": [
+   "kaza yeri",
+   "etik"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ozel_01_q05",
+  "lesson_id": "tr_ta_ozel_01",
+  "category": "Trafik Adabi",
+  "text": "Tekerlekli sandalye kullanan bir yaya kaldırım rampasından yaya geçidine inerken sürücü ne yapmalıdır?",
+  "options": [
+   "Korna çalarak hızlanmasını istemek",
+   "Yayanın önünden hızla geçmek",
+   "Durup yayanın geçişini sabırla beklemek",
+   "Selektör yaparak kaldırımda biraz daha beklemesini istemek"
+  ],
+  "correct_index": 2,
+  "explanation": "Engelli yaya daha fazla zamana ihtiyaç duyabilir.",
+  "rule": "Yaya geçitlerinde yayalara ilk geçiş hakkı verilir; engelli yayalara karşı ekstra sabır gösterilir.",
+  "option_notes": [
+   "Korna yayayı strese sokar ve yasaktır.",
+   "Yayanın önünü kesmek yaya hakkının ihlalidir.",
+   "Doğru. Yaya geçidinde öncelik yayanındır.",
+   "Yayayı geçişten vazgeçirmeye çalışmak yanlıştır."
+  ],
+  "tip": "Tekerlekli sandalyeye tam saygı.",
+  "source": "Karayolları Trafik Yönetmeliği md. 146; MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "easy",
+  "tags": [
+   "engelli",
+   "yaya"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ozel_01_q06",
+  "lesson_id": "tr_ta_ozel_01",
+  "category": "Trafik Adabi",
+  "text": "Otoyolda uzun bir kuyrukta beklerken acil araçlar için yapılabilecek en yararlı davranış hangisidir?",
+  "options": [
+   "Şeritler arasında acil araçların geçebileceği bir boşluk bırakmak",
+   "Araçtan inip kuyruğun önüne yürüyerek bakmak",
+   "Emniyet şeridinden yavaşça ilerleyerek kuyruktan bir an önce çıkmak",
+   "Araçlar arasındaki boşluğu tamamen kapatmak"
+  ],
+  "correct_index": 0,
+  "explanation": "Acil araçların birkaç dakika erken ulaşması hayat kurtarabilir.",
+  "rule": "Sürücüler geçiş üstünlüğü olan araçların ışıklı ve sesli uyarısında yol açar; kuyrukta acil araç koridoru bırakmak bunu kolaylaştırır.",
+  "option_notes": [
+   "Doğru. Boşluk, ambulans ve itfaiyenin olay yerine hızla ulaşmasını sağlar.",
+   "Otoyolda yaya olarak dolaşmak tehlikelidir.",
+   "Emniyet şeridini işgal etmek acil araçların yolunu kapatır.",
+   "Boşluğu kapatmak acil araçların geçişini engeller."
+  ],
+  "tip": "Kuyrukta bile yol açık kalsın.",
+  "source": "Karayolları Trafik Yönetmeliği md. 105; MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "geçiş üstünlüğü",
+   "otoyol"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ozel_01_q07",
+  "lesson_id": "tr_ta_ozel_01",
+  "category": "Trafik Adabi",
+  "text": "Görme engelli bir yaya beyaz bastonuyla karşıya geçmeye başladığında ışık sürücüye yeşil yanmaya başlarsa doğru davranış hangisidir?",
+  "options": [
+   "Yeşil yandığı için korna çalıp harekete geçmek",
+   "Yayanın arkasından dolaşarak geçmek",
+   "Yayanın geçişini tamamlamasını bekleyip sonra hareket etmek",
+   "Işık yeşil olduğu için yayayı durdurmak üzere selektör yapmak"
+  ],
+  "correct_index": 2,
+  "explanation": "Görme engelli yayanın trafiği görerek tepki vermesi beklenemez.",
+  "rule": "Beyaz baston taşıyan görme engelliler taşıt yolunda ise sürücüler yavaşlar, gerekirse durur.",
+  "option_notes": [
+   "Korna yayayı şaşırtır; yayaya çarpma riski doğar.",
+   "Yayanın hareketini tahmin etmek zordur; beklemek gerekir.",
+   "Doğru. Görme engelli yaya taşıt yolundaysa sürücü yavaşlar, gerekirse durur.",
+   "Görme engelli yaya selektörü göremez."
+  ],
+  "tip": "Beyaz baston yoldaysa yeşil bekler.",
+  "source": "Karayolları Trafik Yönetmeliği md. 146",
+  "difficulty": "hard",
+  "tags": [
+   "engelli",
+   "görme engelli"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_toplum_01_q01",
+  "lesson_id": "tr_ta_toplum_01",
+  "category": "Trafik Adabi",
+  "text": "Gece yarısı bir mahallede aracın camları açık şekilde yüksek sesle müzik dinlemek hakkında doğru ifade hangisidir?",
+  "options": [
+   "Kimseye zararı olmadığı için serbesttir",
+   "Yalnız hafta sonları serbesttir",
+   "Sürücünün dikkatini artırdığı için önerilir",
+   "Çevredekileri rahatsız eden ve gürültü kirliliği yaratan bir davranıştır"
+  ],
+  "correct_index": 3,
+  "explanation": "Sürücünün özgürlüğü başkalarının huzurunun başladığı yerde biter.",
+  "rule": "Gereksiz ses ve gürültü çıkarmak, çevrede yaşayanları rahatsız eden bir davranıştır.",
+  "option_notes": [
+   "Gürültü uykusuzluk ve strese yol açar.",
+   "Gürültünün verdiği rahatsızlık gün ayırmaz.",
+   "Yüksek ses sürücünün çevresel sesleri duymasını da engeller.",
+   "Doğru. Gürültü toplum sağlığını olumsuz etkiler."
+  ],
+  "tip": "Müzik senin, sessizlik mahallenin.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "easy",
+  "tags": [
+   "gürültü"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_toplum_01_q02",
+  "lesson_id": "tr_ta_toplum_01",
+  "category": "Trafik Adabi",
+  "text": "Düğün konvoyuyla yolu kapatıp araçları durdurmak hakkında doğru bilgi hangisidir?",
+  "options": [
+   "Yasaktır ve ağır idari para cezası gerektirir",
+   "Gelenek olduğu ve kısa sürdüğü için serbesttir",
+   "Dörtlüler yakılırsa serbesttir",
+   "Yalnız gündüz serbesttir"
+  ],
+  "correct_index": 0,
+  "explanation": "Kapatılan yolda bir ambulans veya hasta bekleyebilir.",
+  "rule": "Trafiği engelleyen veya tehlikeye sokan konvoylar yasaktır ve ağır idari para cezası gerektirir.",
+  "option_notes": [
+   "Doğru. Trafiği engelleyen konvoylar 2026'da ağır yaptırıma bağlanmıştır.",
+   "Gelenek, başkalarının güvenliğini tehlikeye atmayı meşru kılmaz.",
+   "Dörtlüler yol kapatma iznini vermez.",
+   "Saatten bağımsız olarak yasaktır."
+  ],
+  "tip": "Mutluluğunu yolu kapatmadan kutla.",
+  "source": "7574 sayılı Kanun md. 10 (KTK md. 46); MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "konvoy"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_toplum_01_q03",
+  "lesson_id": "tr_ta_toplum_01",
+  "category": "Trafik Adabi",
+  "text": "Karayolunda drift ve akrobatik hareketler yapan sürücü hakkında 2026 düzenlemesiyle getirilen yaptırımlardan biri hangisidir?",
+  "options": [
+   "Yalnız sözlü uyarı",
+   "Yalnız ceza puanı yazılması",
+   "Sürücü belgesinin geri alınması ve aracın trafikten men edilmesi",
+   "Kimseye çarpmadıysa ve kimse zarar görmediyse hiçbir yaptırım yoktur"
+  ],
+  "correct_index": 2,
+  "explanation": "Gösteriş amaçlı sürüş çevredekileri de tehlikeye atar.",
+  "rule": "7574 sayılı Kanunla drift ve akrobatik hareketler para cezası, sürücü belgesinin geri alınması ve aracın trafikten men edilmesine bağlanmıştır.",
+  "option_notes": [
+   "Yaptırım sözlü uyarıyla sınırlı değildir.",
+   "Ceza puanının yanında belge ve araç yaptırımı vardır.",
+   "Doğru. Drift ve akrobatik hareketler belge geri alma ve araç men yaptırımına bağlanmıştır.",
+   "Yaptırım için kaza olması gerekmez; davranışın kendisi yaptırım kapsamındadır."
+  ],
+  "tip": "Drift = ehliyet ve araç emanet.",
+  "source": "7574 sayılı Kanun (2026)",
+  "difficulty": "hard",
+  "tags": [
+   "drift",
+   "yaptırım"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_toplum_01_q04",
+  "lesson_id": "tr_ta_toplum_01",
+  "category": "Trafik Adabi",
+  "text": "Seyir hâlinde araçtan yola sigara izmariti atan sürücünün davranışı neden yanlıştır?",
+  "options": [
+   "Çevreyi kirletir ve yangına yol açabilir",
+   "Yolun asfaltını erittiği için",
+   "Aracın yakıt tüketimini ve egzoz emisyonunu artırdığı için",
+   "Yalnız şehir içinde yasak olduğu için"
+  ],
+  "correct_index": 0,
+  "explanation": "Pek çok orman yangını yol kenarından başlar.",
+  "rule": "Araçlardan yola sigara izmariti ve benzeri maddeler atmak yasaktır.",
+  "option_notes": [
+   "Doğru. Yol kenarındaki kuru otlar izmaritle kolayca tutuşabilir.",
+   "Asıl sorun çevre kirliliği ve yangın riskidir.",
+   "İzmarit atmak yakıt tüketimini etkilemez.",
+   "Yasak her yerde geçerlidir."
+  ],
+  "tip": "İzmarit küllüğe, çöp çöpe.",
+  "source": "Karayolları Trafik Yönetmeliği md. 145",
+  "difficulty": "easy",
+  "tags": [
+   "çevre",
+   "izmarit"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_toplum_01_q05",
+  "lesson_id": "tr_ta_toplum_01",
+  "category": "Trafik Adabi",
+  "text": "Trafik ihlallerini teşvik eden görüntüleri sosyal medyada övgüyle paylaşmak hakkında 2026'daki düzenleme ne getirmiştir?",
+  "options": [
+   "Bu tür paylaşımlar idari para cezası gerektiren bir yasak kapsamına alınmıştır",
+   "Bu paylaşımlar teşvik edilmektedir",
+   "Yalnız televizyon kanalları için yasaktır",
+   "Hiçbir düzenleme yapılmamıştır"
+  ],
+  "correct_index": 0,
+  "explanation": "Kötü örnek, özellikle genç sürücüler için tehlikeli bir modeldir.",
+  "rule": "Trafik ihlallerini özendiren görüntülerin medyada veya sosyal ağlarda övgüyle paylaşılması yasaklanmış ve idari para cezasına bağlanmıştır.",
+  "option_notes": [
+   "Doğru. Trafik ihlallerini özendiren paylaşımlar yasaklanmıştır.",
+   "Düzenleme tam tersine bu paylaşımları yasaklar.",
+   "Yasak sosyal medya paylaşımlarını da kapsar.",
+   "7574 sayılı Kanunla Ek madde olarak düzenlenmiştir."
+  ],
+  "tip": "İhlali paylaşma, kuralı paylaş.",
+  "source": "7574 sayılı Kanun (KTK Ek md. 20)",
+  "difficulty": "medium",
+  "tags": [
+   "sosyal medya",
+   "örnek olma"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_toplum_01_q06",
+  "lesson_id": "tr_ta_toplum_01",
+  "category": "Trafik Adabi",
+  "text": "Aşağıdakilerden hangisi trafikte topluma saygı gösteren bir davranıştır?",
+  "options": [
+   "Gece mahallede uzun süre ve tekrar tekrar korna çalmak",
+   "Kaldırıma park edip dörtlüleri yakmak",
+   "Kutlama için yolu konvoyla kapatmak",
+   "Su birikintisinden geçerken yavaşlayıp yayalara su sıçratmamak"
+  ],
+  "correct_index": 3,
+  "explanation": "Saygı, kuralın da ötesinde başkasını düşünmektir.",
+  "rule": "Yayalara ve diğer araçlara su, çamur sıçratmak yasaktır.",
+  "option_notes": [
+   "Gereksiz korna çevreyi rahatsız eder.",
+   "Kaldırım işgali yaya hakkını gasp eder.",
+   "Konvoyla yolu kapatmak yasaktır ve ağır cezalıdır.",
+   "Doğru. Küçük bir yavaşlama yayayı ıslanmaktan korur."
+  ],
+  "tip": "Birikinti varsa ayak gazdan çekilir.",
+  "source": "Karayolları Trafik Yönetmeliği md. 145; MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "easy",
+  "tags": [
+   "saygı",
+   "yaya"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ornek_01_q01",
+  "lesson_id": "tr_ta_ornek_01",
+  "category": "Trafik Adabi",
+  "text": "Arabada çocuğu olan bir sürücünün emniyet kemerini her yolculukta takması çocuk üzerinde nasıl bir etki yapar?",
+  "options": [
+   "Çocuğun trafikten korkmasına yol açar",
+   "Hiçbir etkisi yoktur",
+   "Çocuğun kemersiz yolculuk yapmasını teşvik eder",
+   "Çocuğa kemer takmanın doğal bir alışkanlık olduğunu öğretir"
+  ],
+  "correct_index": 3,
+  "explanation": "En iyi trafik dersi örnek davranıştır.",
+  "rule": "Çocuklar trafik davranışlarını büyüklerini izleyerek öğrenir; kemer takan ebeveyn etkili bir örnektir.",
+  "option_notes": [
+   "Kemer takmak korku değil güvenlik alışkanlığı kazandırır.",
+   "Çocuklar gözlemledikleri davranışları taklit eder.",
+   "Bu, tam tersi bir sonuçtur.",
+   "Doğru. Çocuklar trafik davranışını büyüklerden öğrenir."
+  ],
+  "tip": "Sen takarsan o da takar.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "easy",
+  "tags": [
+   "örnek olma",
+   "emniyet kemeri"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ornek_01_q02",
+  "lesson_id": "tr_ta_ornek_01",
+  "category": "Trafik Adabi",
+  "text": "Geçiş hakkı sizdeyken kavşağa giren ve size yol vermeyecek gibi görünen bir sürücü fark ettiğinizde doğru davranış hangisidir?",
+  "options": [
+   "Hak bende olduğu için hızımı koruyarak geçmek",
+   "Korna çalıp hızlanarak önce geçmek",
+   "Uzun far yakıp korna çalarak diğer sürücüyü durmaya zorlamak",
+   "Yavaşlayıp gerekirse durarak çarpışmayı önlemek"
+  ],
+  "correct_index": 3,
+  "explanation": "Kazada kusursuz taraf olmak da yaralanmayı engellemez.",
+  "rule": "Savunmalı sürüş, başkalarının hata yapabileceğini öngörerek hız ve mesafeyi ayarlamaktır.",
+  "option_notes": [
+   "Haklı olmak çarpışmanın sonuçlarını ortadan kaldırmaz.",
+   "Hızlanmak çarpışma şiddetini artırır.",
+   "Baskı kurmak kazayı önlemez.",
+   "Doğru. Savunmalı sürüş başkasının hatasına karşı önlem almayı gerektirir."
+  ],
+  "tip": "Haklı ama yaralı olma.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "savunmalı sürüş",
+   "geçiş hakkı"
+  ],
+  "visual_key": "crossroads"
+ },
+ {
+  "id": "tr_ta_ornek_01_q03",
+  "lesson_id": "tr_ta_ornek_01",
+  "category": "Trafik Adabi",
+  "text": "Gece, hiç araç olmayan bir kavşakta kırmızı ışıkta bekleyen sürücünün davranışı hangi tutumu yansıtır?",
+  "options": [
+   "Gereksiz çekingenlik",
+   "Trafik kurallarını tam bilmemekten kaynaklanan eksiklik",
+   "Kurallara gönüllü uyum ve sorumluluk",
+   "Zaman israfı"
+  ],
+  "correct_index": 2,
+  "explanation": "Boş görünen kavşakta bile beklenmedik bir yaya veya araç çıkabilir.",
+  "rule": "Kırmızı ışık yolun kapalı olduğunu bildirir; aksine işaret yoksa hiçbir yöne hareket edilemez.",
+  "option_notes": [
+   "Kırmızı ışıkta beklemek zorunludur, çekingenlik değildir.",
+   "Bu davranış kuralı bilen ve uygulayan sürücüye aittir.",
+   "Doğru. Kural, denetim olsun olmasın uygulanır.",
+   "Kırmızıda geçmek ise asli kusur sayılan ciddi bir ihlaldir."
+  ],
+  "tip": "Kırmızı gece de kırmızı.",
+  "source": "Trafik İşaretleri Hakkında Yönetmelik md. 9; MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "kurallara uyum",
+   "kırmızı ışık"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ornek_01_q04",
+  "lesson_id": "tr_ta_ornek_01",
+  "category": "Trafik Adabi",
+  "text": "Savunmalı sürüşün temel ilkesi hangisidir?",
+  "options": [
+   "Diğer yol kullanıcılarının hata yapabileceğini öngörmek",
+   "Her durumda geçiş hakkını sonuna kadar ve ödün vermeden kullanmak",
+   "Trafikte en hızlı araç olmak",
+   "Diğer sürücüleri korna ile uyarmak"
+  ],
+  "correct_index": 0,
+  "explanation": "Savunmalı sürüş 'karşı taraf hata yaparsa ne yaparım?' sorusuyla başlar.",
+  "rule": "Savunmalı sürüş, başkalarının hata yapabileceğini öngörerek mesafe ve hız ayarlamaktır.",
+  "option_notes": [
+   "Doğru. Savunmalı sürücü olası hatalara karşı mesafe ve hız ayarlar.",
+   "Hakkı ısrarla kullanmak kazayı önlemez.",
+   "Hız savunmalı sürüşle bağdaşmaz.",
+   "Korna yalnız tehlike anında kullanılır."
+  ],
+  "tip": "Herkes hata yapabilir, sen hazırlıklı ol.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "easy",
+  "tags": [
+   "savunmalı sürüş"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ornek_01_q05",
+  "lesson_id": "tr_ta_ornek_01",
+  "category": "Trafik Adabi",
+  "text": "Hız kameralarının bulunduğu kesimde yavaşlayıp kameradan sonra yeniden hızlanan sürücünün davranışı nasıl değerlendirilir?",
+  "options": [
+   "Kurallara yalnız ceza korkusuyla uyduğunu gösterir ve güvenliği tehlikeye atar",
+   "Akıllıca bir sürüş tekniğidir",
+   "Kamera olmayan yerde hız sınırı geçerli olmadığı için kurala uygundur",
+   "Yakıt tasarrufu sağladığı için önerilir"
+  ],
+  "correct_index": 0,
+  "explanation": "Kamera bir hatırlatıcıdır; kural her metrede geçerlidir.",
+  "rule": "Trafik kurallarına yalnız denetim olduğunda değil, her zaman gönüllü olarak uyulmalıdır.",
+  "option_notes": [
+   "Doğru. Hız sınırı kameradan sonra da geçerlidir.",
+   "Sınırın aşılması her yerde tehlikelidir.",
+   "Hız sınırı levha veya genel kuralla her yerde geçerlidir.",
+   "Ani yavaşlama-hızlanma tüketimi artırır."
+  ],
+  "tip": "Kamera bitti, kural bitmedi.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı; Karayolları Trafik Yönetmeliği md. 100",
+  "difficulty": "hard",
+  "tags": [
+   "kurallara uyum",
+   "hız"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_ornek_01_q06",
+  "lesson_id": "tr_ta_ornek_01",
+  "category": "Trafik Adabi",
+  "text": "Yeni ehliyet almış bir arkadaşına 'kurallar acemiler içindir, tecrübeli sürücü esnetebilir' diyen kişinin tutumu hakkında doğru değerlendirme hangisidir?",
+  "options": [
+   "Doğrudur; tecrübeli sürücüler kuralları esnetebilir",
+   "Yanlıştır; kurallar tecrübeden bağımsız olarak herkes için geçerlidir",
+   "Yalnız şehir içinde doğrudur",
+   "Yalnız gece doğrudur"
+  ],
+  "correct_index": 1,
+  "explanation": "Aşırı özgüven, tecrübeli sürücülerde de kaza nedenidir.",
+  "rule": "Trafik kuralları tüm sürücüler için geçerlidir; kurallara gönüllü uyum güvenli trafiğin temelidir.",
+  "option_notes": [
+   "Mevzuat tecrübeye göre istisna tanımaz.",
+   "Doğru. Tecrübe kurala uymama gerekçesi olamaz.",
+   "Kurallar her yerde geçerlidir.",
+   "Gece de kurallar aynen geçerlidir."
+  ],
+  "tip": "Tecrübe kuralı silmez.",
+  "source": "MEB MTSK Trafik Adabı dersi öğretim programı",
+  "difficulty": "medium",
+  "tags": [
+   "kurallara uyum",
+   "aday sürücü"
+  ],
+  "visual_key": null
  }
 ]
