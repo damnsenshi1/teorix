@@ -1,0 +1,958 @@
+{
+ "lessons": [
+  {
+   "id": "tr_hiz_01",
+   "category": "Trafik ve Cevre",
+   "module": "Hız ve Mesafe",
+   "order": 0,
+   "title": "Yasal hız sınırları",
+   "minutes": 10,
+   "summary": "Otomobil ve diğer araç türleri için yerleşim yeri içi, iki yönlü yol, bölünmüş yol ve otoyol hız sınırlarını, römorklu araç ve asgari hız kurallarını öğretir.",
+   "sections": [
+    {
+     "heading": "Otomobil için sınırlar",
+     "body": "Aksine bir işaret yoksa otomobil (M1) için azami hız yerleşim yeri içinde 50 km/sa, yerleşim yeri dışındaki iki yönlü (bölünmemiş) yolda 90 km/sa, bölünmüş yolda 110 km/sa, otoyolda 120 km/sa'tir. Yetkili makamlar, uygun yollarda levha ile bu sınırları artırabilir: yerleşim yerlerinde ana yollarda il trafik komisyonu veya UKOME kararıyla, bazı otoyol kesimlerinde ise otomobiller için levhayla 130–140 km/sa'e kadar sınır uygulanabilir. Levhadaki değer her zaman genel sınırdan önce gelir.",
+     "bullets": [
+      "Otomobil: 50 / 90 / 110 / 120 km/sa.",
+      "Levha varsa levhadaki sınır geçerlidir."
+     ]
+    },
+    {
+     "heading": "Diğer araçlar, römork ve asgari hız",
+     "body": "Otobüs ve minibüs için sınırlar 50 / 80 / 90 / 100 km/sa, kamyon ve çekici için 50 / 80 / 85 / 90 km/sa, kamyonet için 50 / 80 / 85 / 95 km/sa, motosiklet (L3) için 50 / 80 / 90 / 100 km/sa'tir (sıra: yerleşim içi, iki yönlü yol, bölünmüş yol, otoyol). Römorklu veya yarı römorklu araçların azami hızı, aynı cins römorksuz aracın sınırından 10 km/sa düşüktür. Zorunlu hâller dışında asgari hız şehirlerarası yollarda 15 km/sa, otoyollarda 40 km/sa'tir.",
+     "bullets": [
+      "Römork takılırsa sınır 10 km/sa düşer.",
+      "Otoyolda asgari hız 40 km/sa."
+     ]
+    }
+   ],
+   "key_points": [
+    "Otomobil: yerleşim içi 50, iki yönlü yol 90, bölünmüş yol 110, otoyol 120 km/sa.",
+    "Römorklu araç: aynı cins araçtan 10 km/sa düşük.",
+    "Otoyolda asgari hız 40 km/sa."
+   ],
+   "exam_tips": [
+    "Bölünmüş yol (110) ile otoyol (120) sınırını karıştırma.",
+    "Otobüsün otoyol sınırı (100) otomobilin bölünmüş yol sınırıyla (110) karıştırılır."
+   ],
+   "tags": [
+    "hız sınırı"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 100"
+   ]
+  },
+  {
+   "id": "tr_hiz_02",
+   "category": "Trafik ve Cevre",
+   "module": "Hız ve Mesafe",
+   "order": 0,
+   "title": "Hızın yol ve hava şartlarına uyarlanması",
+   "minutes": 8,
+   "summary": "Yasal sınırın altında kalmanın yetmediği durumları; kavşak, viraj, tepe üstü, yaya geçidi, yağış ve sis gibi koşullarda hızın nasıl ayarlanacağını anlatır.",
+   "sections": [
+    {
+     "heading": "Sınır bir tavandır",
+     "body": "Yönetmelikteki hız sınırları en iyi koşullar için konulmuş tavan değerlerdir. Sürücü; aracının yük ve teknik durumunu, görüş uzaklığını, hava, yol ve trafik durumunu dikkate alarak hızını, önündeki yolu görebildiği mesafe içinde güvenle durabileceği bir değere indirmek zorundadır. Bu nedenle sınırın altında gidilse bile koşullara uymayan hız kusurlu davranış sayılabilir.",
+     "bullets": [
+      "Sınırın altında olmak her zaman yeterli değildir.",
+      "Görebildiğin mesafede durabilmelisin."
+     ]
+    },
+    {
+     "heading": "Hızın azaltılması gereken yerler",
+     "body": "Kavşaklara, yaya ve okul geçitlerine, demiryolu geçitlerine, dönemeçlere, tepe üstlerine ve yol çalışmalarına yaklaşırken hız azaltılır. Yağmur, kar, buzlanma ve sis gibi koşullarda yolun tutunma özelliği ve görüş azaldığından hem hız düşürülür hem de takip mesafesi artırılır. Okul, hastane ve yaya yoğunluğu olan bölgelerde dikkat en üst düzeye çıkarılır.",
+     "bullets": [
+      "Kavşak, viraj, tepe, geçit: yavaşla.",
+      "Islak/buzlu yol: hız ↓, mesafe ↑."
+     ]
+    }
+   ],
+   "key_points": [
+    "Hız sınırı tavandır; koşullar kötüyse daha yavaş gidilir.",
+    "Görüş mesafesi içinde durabilecek hızla gidilir.",
+    "Kavşak, viraj, tepe üstü ve geçitlere yaklaşırken yavaşlanır."
+   ],
+   "exam_tips": [
+    "'Sınırın altındaydım' savunması koşullara uymayan hızda geçerli değildir.",
+    "Sis sorularında doğru cevap genellikle 'hızı azalt, mesafeyi artır, yakın far/sis ışığı'dır."
+   ],
+   "tags": [
+    "hız",
+    "hava koşulları"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 101",
+    "2918 sayılı KTK md. 52"
+   ]
+  },
+  {
+   "id": "tr_hiz_03",
+   "category": "Trafik ve Cevre",
+   "module": "Hız ve Mesafe",
+   "order": 0,
+   "title": "Takip mesafesi ve durma mesafesi",
+   "minutes": 9,
+   "summary": "Hızın yarısı kadar metre ve 2 saniye kurallarını, tehlikeli madde taşıyan araçların takip mesafesini ve durma mesafesini oluşturan intikal ve fren mesafesini açıklar.",
+   "sections": [
+    {
+     "heading": "Takip mesafesi kuralı",
+     "body": "Sürücüler, önlerindeki aracı güvenli ve gerekli bir mesafeden izlemek zorundadır. Yönetmeliğe göre bu mesafe, aracın km/sa cinsinden hızının en az yarısı kadar metredir; örneğin 90 km/sa hızda en az 45 metre bırakılır. Alternatif olarak, takip eden aracın 2 saniyede kat edeceği yol kadar mesafe de kullanılabilir: öndeki araç sabit bir noktayı geçtiğinde saymaya başlanır, iki saniye dolmadan o noktaya varılıyorsa çok yakın takip ediliyordur. Tehlikeli madde taşıyan araçlar yerleşim yeri dışında diğer araçları en az 50 metre geriden izler.",
+     "bullets": [
+      "Mesafe (m) ≥ hız (km/sa) ÷ 2.",
+      "2 saniye kuralı.",
+      "Tehlikeli madde: yerleşim dışında en az 50 m."
+     ]
+    },
+    {
+     "heading": "Durma mesafesi",
+     "body": "Durma mesafesi; sürücünün tehlikeyi algılayıp frene basana kadar geçen sürede aracın aldığı yol (intikal veya reaksiyon mesafesi) ile frene basıldıktan sonra aracın durana kadar aldığı yolun (fren mesafesi) toplamıdır. Yorgunluk, alkol ve dikkat dağınıklığı intikal süresini uzatır. Fren mesafesi ise hızın karesiyle artar; hız iki katına çıktığında fren mesafesi yaklaşık dört katına çıkar. Islak, karlı veya buzlu yolda fren mesafesi ayrıca uzar.",
+     "bullets": [
+      "Durma = intikal + fren mesafesi.",
+      "Hız 2 katı → fren mesafesi ≈ 4 katı."
+     ]
+    }
+   ],
+   "key_points": [
+    "Takip mesafesi en az hızın yarısı kadar metredir.",
+    "2 saniye kuralı her hızda kullanılabilir.",
+    "Fren mesafesi hızın karesiyle artar."
+   ],
+   "exam_tips": [
+    "Soruda hız verilip metre isteniyorsa ikiye böl.",
+    "İntikal mesafesini fren mesafesiyle karıştırma: biri frene basmadan önce, diğeri sonra."
+   ],
+   "tags": [
+    "takip mesafesi",
+    "durma mesafesi"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 107",
+    "MEB MTSK Trafik ve Çevre Bilgisi (durma mesafesi)"
+   ]
+  },
+  {
+   "id": "tr_hiz_04",
+   "category": "Trafik ve Cevre",
+   "module": "Hız ve Mesafe",
+   "order": 0,
+   "title": "Şerit kullanımı",
+   "minutes": 8,
+   "summary": "Trafiğin sağdan akması ilkesini, hıza uygun şerit seçimini ve şerit değiştirmeyle ilgili yasakları açıklar.",
+   "sections": [
+    {
+     "heading": "Sağdan akan trafik",
+     "body": "Türkiye'de trafik sağdan akar. Durum elverdiği sürece araçlar yolun en sağından, çok şeritli yollarda ise hızına uygun şeritten gider. Motosiklet, otomobil, kamyonet, minibüs ve otobüs dışındaki araçlar (örneğin kamyon, traktör) geçme ve dönme dışında en sağ şeridi izler. Şerit değiştirmeden önce arkadan gelen ve geçmekte olan araçların geçmesi beklenir; işaret vermeden şerit değiştirmek yasaktır.",
+     "bullets": [
+      "Trafik sağdan akar.",
+      "Yavaş ve ağır araçlar en sağ şeritte."
+     ]
+    },
+    {
+     "heading": "Şerit yasakları",
+     "body": "Mecbur olmadıkça şerit değiştirmek, iki şeridi birden kullanmak, kavşaklara yaklaşırken (yerleşim yerinde 30 m, dışında 150 m) ve kavşak içinde şerit değiştirmek, işaret vermeden şerit değiştirmek, bölünmüş yollarda karşı yön şeridine girmek ve iki yönlü üç şeritli yollarda en sol şeride girmek yasaktır. Sık şerit değiştirerek araçların arasından 'makas atmak' ağır yaptırımlara bağlanmış tehlikeli bir davranıştır.",
+     "bullets": [
+      "İki şeridi aynı anda kullanma.",
+      "İki yönlü üç şeritli yolda en sol şerit yasak.",
+      "Makas atma: ağır ihlal."
+     ]
+    }
+   ],
+   "key_points": [
+    "Trafik sağdan akar; hıza uygun şerit seçilir.",
+    "İki yönlü üç şeritli yolda en sol şeride girilmez.",
+    "İşaret vermeden şerit değiştirilmez."
+   ],
+   "exam_tips": [
+    "İki yönlü üç şeritli yolda orta şerit geçme içindir, sol şerit karşı yönündür.",
+    "Kamyon ve traktör gibi araçlar en sağ şeridi kullanır."
+   ],
+   "tags": [
+    "şerit"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 94",
+    "7574 sayılı Kanun (KTK md. 46 değişikliği)"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "tr_hiz_01_q01",
+   "lesson_id": "tr_hiz_01",
+   "category": "Trafik ve Cevre",
+   "text": "Aksine bir işaret yoksa yerleşim yeri içinde otomobil için azami hız kaç km/sa'tir?",
+   "options": [
+    "30",
+    "50",
+    "60",
+    "70"
+   ],
+   "correct_index": 1,
+   "explanation": "Şehir içi genel sınır tüm motorlu araçlar için 50 km/sa'tir.",
+   "rule": "Yerleşim yerleri içinde otomobiller için azami hız, aksine işaret yoksa 50 km/sa'tir.",
+   "option_notes": [
+    "30 km/sa okul bölgesi gibi yerlerde levhayla konabilir; genel sınır değildir.",
+    "Doğru. Yerleşim yeri içinde otomobil için genel sınır 50 km/sa'tir.",
+    "60 km/sa yerleşim yeri için genel bir sınır değildir.",
+    "70 km/sa ancak levhayla belirlenmiş yollarda uygulanabilir."
+   ],
+   "tip": "Şehirde 'elli'yi aşma.",
+   "source": "Karayolları Trafik Yönetmeliği md. 100",
+   "difficulty": "easy",
+   "tags": [
+    "hız sınırı",
+    "yerleşim yeri"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_01_q02",
+   "lesson_id": "tr_hiz_01",
+   "category": "Trafik ve Cevre",
+   "text": "Yerleşim yeri dışındaki iki yönlü (bölünmemiş) karayolunda otomobil için azami hız kaç km/sa'tir?",
+   "options": [
+    "80",
+    "90",
+    "100",
+    "110"
+   ],
+   "correct_index": 1,
+   "explanation": "Ortasında ayırıcı olmayan şehirlerarası yolda otomobil 90 km/sa ile sınırlıdır.",
+   "rule": "Otomobil için şehirlerarası iki yönlü karayolunda azami hız 90 km/sa'tir.",
+   "option_notes": [
+    "80 km/sa bu yol türünde otobüs ve kamyon sınırıdır.",
+    "Doğru. İki yönlü şehirlerarası yolda otomobil sınırı 90 km/sa'tir.",
+    "100 km/sa otobüsün otoyol sınırıdır.",
+    "110 km/sa bölünmüş yolun sınırıdır."
+   ],
+   "tip": "Karşıdan araç geliyorsa 90.",
+   "source": "Karayolları Trafik Yönetmeliği md. 100",
+   "difficulty": "easy",
+   "tags": [
+    "hız sınırı"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_01_q03",
+   "lesson_id": "tr_hiz_01",
+   "category": "Trafik ve Cevre",
+   "text": "Bölünmüş yolda otomobil için azami hız kaç km/sa'tir?",
+   "options": [
+    "90",
+    "100",
+    "110",
+    "120"
+   ],
+   "correct_index": 2,
+   "explanation": "Bölünmüş yol, otoyol değildir; sınırı 110 km/sa'tir.",
+   "rule": "Otomobil için bölünmüş yolda azami hız 110 km/sa'tir.",
+   "option_notes": [
+    "90 km/sa iki yönlü bölünmemiş yolun sınırıdır.",
+    "100 km/sa otobüs ve motosikletin otoyol sınırıdır.",
+    "Doğru. Bölünmüş yolda otomobil sınırı 110 km/sa'tir.",
+    "120 km/sa otoyol sınırıdır."
+   ],
+   "tip": "Ortada ayırıcı varsa 110, otoyolsa 120.",
+   "source": "Karayolları Trafik Yönetmeliği md. 100",
+   "difficulty": "medium",
+   "tags": [
+    "hız sınırı",
+    "bölünmüş yol"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_01_q04",
+   "lesson_id": "tr_hiz_01",
+   "category": "Trafik ve Cevre",
+   "text": "Otoyolda, levha ile farklı bir sınır gösterilmemişse otomobil için azami hız kaç km/sa'tir?",
+   "options": [
+    "110",
+    "120",
+    "130",
+    "140"
+   ],
+   "correct_index": 1,
+   "explanation": "Genel otoyol sınırı 120'dir; daha yükseği ancak levhayla mümkündür.",
+   "rule": "Otomobil için otoyolda azami hız 120 km/sa'tir; bazı otoyol kesimlerinde levha ile daha yüksek sınır konabilir.",
+   "option_notes": [
+    "110 km/sa bölünmüş yolun sınırıdır.",
+    "Doğru. Otoyolda otomobil sınırı 120 km/sa'tir.",
+    "130 km/sa yalnız levhayla izin verilen otoyol kesimlerinde uygulanır.",
+    "140 km/sa yalnız özel olarak levhalandırılmış bazı otoyol kesimlerinde geçerlidir."
+   ],
+   "tip": "Otoyol 120; 130–140 görüyorsan levhada görürsün.",
+   "source": "Karayolları Trafik Yönetmeliği md. 100",
+   "difficulty": "medium",
+   "tags": [
+    "hız sınırı",
+    "otoyol"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_01_q05",
+   "lesson_id": "tr_hiz_01",
+   "category": "Trafik ve Cevre",
+   "text": "Otoyolda otobüs için azami hız kaç km/sa'tir?",
+   "options": [
+    "90",
+    "100",
+    "110",
+    "120"
+   ],
+   "correct_index": 1,
+   "explanation": "Yolcu taşıyan büyük araçlar otomobilden 20 km/sa daha düşük otoyol sınırına tabidir.",
+   "rule": "Otobüs ve minibüs için azami hız yerleşim içinde 50, iki yönlü yolda 80, bölünmüş yolda 90, otoyolda 100 km/sa'tir.",
+   "option_notes": [
+    "90 km/sa otobüsün bölünmüş yoldaki sınırıdır.",
+    "Doğru. Otobüs ve minibüs için otoyol sınırı 100 km/sa'tir.",
+    "110 km/sa otomobilin bölünmüş yol sınırıdır.",
+    "120 km/sa otomobilin otoyol sınırıdır."
+   ],
+   "tip": "Otobüs: 50-80-90-100, dörtlü merdiven.",
+   "source": "Karayolları Trafik Yönetmeliği md. 100",
+   "difficulty": "medium",
+   "tags": [
+    "hız sınırı",
+    "otobüs"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_01_q06",
+   "lesson_id": "tr_hiz_01",
+   "category": "Trafik ve Cevre",
+   "text": "Bölünmüş yolda otomobil için sınır 110 km/sa iken, aynı yolda römork çeken bir otomobil en fazla kaç km/sa ile gidebilir?",
+   "options": [
+    "90",
+    "100",
+    "105",
+    "110"
+   ],
+   "correct_index": 1,
+   "explanation": "Römork aracın frenleme ve savrulma davranışını kötüleştirdiği için sınır düşürülür.",
+   "rule": "Römorklu veya yarı römorklu araçlarda azami hız, aynı cins römorksuz araçtan 10 km/sa düşüktür.",
+   "option_notes": [
+    "90 km/sa için 20 km/sa indirim gerekir; yönetmelikteki indirim 10 km/sa'tir.",
+    "Doğru. Römorklu araçta sınır, aynı cins araçtan 10 km/sa düşüktür.",
+    "Yönetmelikte 5 km/sa'lik bir indirim öngörülmemiştir.",
+    "Römork takılınca sınır aynı kalmaz, 10 km/sa düşer."
+   ],
+   "tip": "Römork = eksi 10.",
+   "source": "Karayolları Trafik Yönetmeliği md. 100",
+   "difficulty": "hard",
+   "tags": [
+    "hız sınırı",
+    "römork"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_01_q07",
+   "lesson_id": "tr_hiz_01",
+   "category": "Trafik ve Cevre",
+   "text": "Zorunlu hâller dışında otoyolda uyulması gereken asgari hız kaç km/sa'tir?",
+   "options": [
+    "15",
+    "30",
+    "40",
+    "60"
+   ],
+   "correct_index": 2,
+   "explanation": "Otoyolda çok yavaş gitmek de hızlı araçlarla aradaki farkı artırarak tehlike yaratır.",
+   "rule": "Zorunlu hâller dışında asgari hız şehirlerarası yollarda 15 km/sa, otoyollarda 40 km/sa'tir.",
+   "option_notes": [
+    "15 km/sa şehirlerarası yollardaki asgari hızdır.",
+    "30 km/sa için yönetmelikte genel bir asgari hız belirlenmemiştir.",
+    "Doğru. Otoyolda asgari hız 40 km/sa'tir.",
+    "60 km/sa otoyol için genel asgari hız değildir."
+   ],
+   "tip": "Otoyol: en az 40.",
+   "source": "Karayolları Trafik Yönetmeliği md. 100",
+   "difficulty": "medium",
+   "tags": [
+    "asgari hız",
+    "otoyol"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_01_q08",
+   "lesson_id": "tr_hiz_01",
+   "category": "Trafik ve Cevre",
+   "text": "Yerleşim yeri içinde kamyon için azami hız, aksine işaret yoksa kaç km/sa'tir?",
+   "options": [
+    "30",
+    "40",
+    "50",
+    "80"
+   ],
+   "correct_index": 2,
+   "explanation": "Şehir içi sınır araç türüne göre değişmez; tehlikeli madde taşıyanlar gibi özel durumlar hariç 50 km/sa'tir.",
+   "rule": "Kamyon ve çekiciler için azami hız yerleşim içinde 50, iki yönlü yolda 80, bölünmüş yolda 85, otoyolda 90 km/sa'tir.",
+   "option_notes": [
+    "30 km/sa, tehlikeli madde taşıyan araçların yerleşim yeri içindeki sınırıdır.",
+    "40 km/sa kamyon için yerleşim yeri sınırı değildir.",
+    "Doğru. Yerleşim yeri içinde otomobil, otobüs ve kamyon için genel sınır 50 km/sa'tir.",
+    "80 km/sa kamyonun iki yönlü şehirlerarası yoldaki sınırıdır."
+   ],
+   "tip": "Şehirde büyük-küçük herkes 50.",
+   "source": "Karayolları Trafik Yönetmeliği md. 100",
+   "difficulty": "hard",
+   "tags": [
+    "hız sınırı",
+    "kamyon"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_02_q01",
+   "lesson_id": "tr_hiz_02",
+   "category": "Trafik ve Cevre",
+   "text": "Yoğun siste, hız sınırı 90 km/sa olan bir yolda görüş mesafesi 40 metreye düşmüştür. Doğru davranış hangisidir?",
+   "options": [
+    "Hız sınırı 90 olduğu için 90 km/sa ile devam etmek",
+    "Görebildiğim mesafe içinde durabileceğim bir hıza inmek",
+    "Uzun farları yakarak hızımı korumak",
+    "Öndeki aracın stop lambalarını yakından takip etmek"
+   ],
+   "correct_index": 1,
+   "explanation": "Siste hız, görüş mesafesine göre ayarlanır.",
+   "rule": "Sürücüler hızlarını görüş, hava, yol ve trafik durumunun gerektirdiği şartlara uydurmak zorundadır.",
+   "option_notes": [
+    "Sınır iyi koşullar içindir; siste aynı hız durma mesafesini görüşün ötesine taşır.",
+    "Doğru. Hız, görüş mesafesi içinde güvenle durulabilecek değere indirilir.",
+    "Siste uzun far ışığı geri yansıtarak görüşü daha da azaltır.",
+    "Yakın takip, öndeki araç durduğunda çarpışmaya yol açar."
+   ],
+   "tip": "Göremediğin yere hızla girme.",
+   "source": "Karayolları Trafik Yönetmeliği md. 101; KTK md. 52",
+   "difficulty": "medium",
+   "tags": [
+    "hız",
+    "sis"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_02_q02",
+   "lesson_id": "tr_hiz_02",
+   "category": "Trafik ve Cevre",
+   "text": "Aşağıdaki yerlerin hangisine yaklaşırken hızın azaltılması gerekir?",
+   "options": [
+    "Düz ve görüşü açık bir otoyol kesimine",
+    "Bölünmüş yolun başladığı yere",
+    "Geçme yasağının bittiği yere",
+    "Görüşün yetersiz olduğu tepe üstüne"
+   ],
+   "correct_index": 3,
+   "explanation": "Kavşak, viraj, tepe üstü ve geçitler hızın azaltılması gereken tipik yerlerdir.",
+   "rule": "Sürücüler kavşaklara, tepe üstlerine, dönemeçlere ve geçitlere yaklaşırken hızlarını azaltmak zorundadır.",
+   "option_notes": [
+    "Düz ve açık yol, özel bir hız azaltma gerektirmez.",
+    "Bölünmüş yol başlangıcı, sınırın artabileceği bir yerdir; zorunlu yavaşlama gerektirmez.",
+    "Geçme yasağının bitmesi yavaşlamayı gerektirmez.",
+    "Doğru. Tepe üstünde ileriyi görmek mümkün değildir; hız azaltılır."
+   ],
+   "tip": "Görmediğin yere hız taşıma.",
+   "source": "2918 sayılı KTK md. 52; Karayolları Trafik Yönetmeliği md. 101",
+   "difficulty": "easy",
+   "tags": [
+    "hız",
+    "tepe üstü"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_02_q03",
+   "lesson_id": "tr_hiz_02",
+   "category": "Trafik ve Cevre",
+   "text": "Yağmur yeni başladığında yolun özellikle kaygan olmasının nedeni nedir?",
+   "options": [
+    "Yağmurun yol yüzeyindeki toz ve yağ ile karışıp kaygan bir tabaka oluşturması",
+    "Lastik basıncının yağmurla birlikte hemen düşmesi",
+    "Fren sisteminin ıslandığında tamamen devre dışı kalması",
+    "Yol çizgilerinin yağmurda kaybolması"
+   ],
+   "correct_index": 0,
+   "explanation": "İlk yağmurda yol, uzun süre yağan yağmura göre daha kaygandır.",
+   "rule": "Sürücü hızını yolun ve havanın durumuna uydurmak zorundadır; ıslak ve kaygan yolda hız azaltılır.",
+   "option_notes": [
+    "Doğru. İlk yağmur yoldaki kir ve yağı yüzeye çıkarır.",
+    "Yağmur lastik basıncını değiştirmez.",
+    "Fren etkinliği azalabilir ama sistem devre dışı kalmaz.",
+    "Çizgilerin görünürlüğü azalabilir ama kayganlığın nedeni bu değildir."
+   ],
+   "tip": "İlk damla = en kaygan an.",
+   "source": "Karayolları Trafik Yönetmeliği md. 101; MEB MTSK Trafik ve Çevre Bilgisi",
+   "difficulty": "medium",
+   "tags": [
+    "yağmur",
+    "kaygan yol"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_02_q04",
+   "lesson_id": "tr_hiz_02",
+   "category": "Trafik ve Cevre",
+   "text": "Hız sınırı 50 km/sa olan bir okul önünde, çocukların kaldırımda koştuğu bir anda 45 km/sa ile giden sürücü için doğru değerlendirme hangisidir?",
+   "options": [
+    "Sınırın altında olsa da koşullara göre hızını daha da azaltmalıdır",
+    "Sınırın altında olduğu için hiçbir sorumluluğu yoktur",
+    "Kornaya basarak çocukları uyarıp aynı hızla geçmelidir",
+    "Şerit değiştirerek çocuklardan uzaklaşıp hızlanmalıdır"
+   ],
+   "correct_index": 0,
+   "explanation": "Hız sınırı bir izin değil, en üst sınırdır.",
+   "rule": "Sürücüler, yasal sınırlar içinde de olsa, hızlarını yaya ve trafik durumunun gerektirdiği şartlara uydurmak zorundadır.",
+   "option_notes": [
+    "Doğru. Hız, yalnız sınıra değil anlık trafik ve yaya durumuna göre ayarlanır.",
+    "Koşullara uymayan hız, sınırın altında olsa da kusur sayılabilir.",
+    "Korna çocukları ürkütüp yola fırlamalarına yol açabilir.",
+    "Çocukların yakınında hızlanmak riski artırır."
+   ],
+   "tip": "Okul önünde hız göstergesine değil çocuğa bak.",
+   "source": "2918 sayılı KTK md. 52",
+   "difficulty": "hard",
+   "tags": [
+    "hız",
+    "okul"
+   ],
+   "visual_key": "children"
+  },
+  {
+   "id": "tr_hiz_02_q05",
+   "lesson_id": "tr_hiz_02",
+   "category": "Trafik ve Cevre",
+   "text": "Gece, aydınlatılmamış bir yolda yakın farla seyreden sürücünün hızı nasıl olmalıdır?",
+   "options": [
+    "Farların aydınlattığı mesafe içinde durabileceği bir hız",
+    "Gündüz kullandığı hızla aynı",
+    "Yasal sınırın 10 km/sa üzerinde, çünkü yol boştur",
+    "Farlarını sürekli uzun yakabildiği için sınırda"
+   ],
+   "correct_index": 0,
+   "explanation": "Gece sürüşte 'görüş mesafesi = far mesafesi' kabul edilir.",
+   "rule": "Sürücüler hızlarını görüş durumunun gerektirdiği şartlara uydurmak zorundadır.",
+   "option_notes": [
+    "Doğru. Görüş mesafesi gece farların erimiyle sınırlıdır.",
+    "Gece görüş mesafesi kısaldığı için gündüz hızı güvenli olmayabilir.",
+    "Boş yol sınırın aşılmasına izin vermez.",
+    "Uzun far karşılaşmalarda ve takipte kullanılamaz; hız buna göre ayarlanmalıdır."
+   ],
+   "tip": "Farın bittiği yerde duramıyorsan hızlısın.",
+   "source": "Karayolları Trafik Yönetmeliği md. 101 ve 127",
+   "difficulty": "medium",
+   "tags": [
+    "hız",
+    "gece"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_02_q06",
+   "lesson_id": "tr_hiz_02",
+   "category": "Trafik ve Cevre",
+   "text": "Yolda buzlanma tehlikesi olan bir kesimde aşağıdakilerden hangisi yapılmalıdır?",
+   "options": [
+    "Motoru yüksek devirde tutarak hızla geçmek",
+    "Takip mesafesini kısaltmak",
+    "Hızı azaltmak ve ani fren-direksiyon hareketlerinden kaçınmak",
+    "El frenini sürekli hafifçe çekili tutmak"
+   ],
+   "correct_index": 2,
+   "explanation": "Buzlu yolda fren mesafesi kat kat uzar.",
+   "rule": "Sürücüler hızlarını yolun durumuna uydurmak zorundadır; kaygan ve buzlu yolda ani manevradan kaçınılır.",
+   "option_notes": [
+    "Yüksek devir ve hız buzda patinaj riskini artırır.",
+    "Buzda durma mesafesi uzadığı için takip mesafesi artırılmalıdır.",
+    "Doğru. Buzda tutunma azdır; yumuşak ve yavaş sürüş gerekir.",
+    "El freni arka tekerlekleri kilitleyip savrulmaya yol açabilir."
+   ],
+   "tip": "Buzda her hareket yavaş çekimde.",
+   "source": "Karayolları Trafik Yönetmeliği md. 101",
+   "difficulty": "easy",
+   "tags": [
+    "buzlanma",
+    "kaygan yol"
+   ],
+   "visual_key": "slippery"
+  },
+  {
+   "id": "tr_hiz_03_q01",
+   "lesson_id": "tr_hiz_03",
+   "category": "Trafik ve Cevre",
+   "text": "80 km/sa hızla giden bir otomobil sürücüsü önündeki aracı en az kaç metre geriden izlemelidir?",
+   "options": [
+    "20",
+    "40",
+    "60",
+    "80"
+   ],
+   "correct_index": 1,
+   "explanation": "Takip mesafesi = hızın yarısı kadar metre.",
+   "rule": "Takip mesafesi, aracın km/sa cinsinden hızının en az yarısı kadar metredir.",
+   "option_notes": [
+    "20 metre hızın dörtte biridir; yönetmelik yarısını ister.",
+    "Doğru. Hızın yarısı: 80 ÷ 2 = 40 metre.",
+    "60 metre güvenlidir ama sorulan asgari mesafe 40 metredir.",
+    "Hız kadar metre kuralı yoktur; hızın yarısı kadar metre bırakılır."
+   ],
+   "tip": "Hızı ikiye böl, metreyi bul.",
+   "source": "Karayolları Trafik Yönetmeliği md. 107",
+   "difficulty": "easy",
+   "tags": [
+    "takip mesafesi"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_03_q02",
+   "lesson_id": "tr_hiz_03",
+   "category": "Trafik ve Cevre",
+   "text": "Yönetmelikte takip mesafesi için hız-metre kuralına alternatif olarak hangi ölçüt verilmiştir?",
+   "options": [
+    "Takip eden aracın 2 saniyede kat edeceği yol",
+    "Takip eden aracın 1 saniyede kat edeceği yol",
+    "Öndeki aracın uzunluğunun iki katı",
+    "Her koşulda sabit 30 metre"
+   ],
+   "correct_index": 0,
+   "explanation": "2 saniye kuralı hız göstergesine bakmadan mesafe ölçmeyi sağlar.",
+   "rule": "Takip mesafesi, takip eden aracın 2 saniyede katedeceği yol kadar da olabilir.",
+   "option_notes": [
+    "Doğru. 2 saniye kuralı yönetmelikte alternatif ölçüttür.",
+    "1 saniye çok kısadır; yönetmelik 2 saniye öngörür.",
+    "Araç boyu ölçütü mevzuatta yer almaz.",
+    "Sabit bir metre değeri hızla birlikte değişen ihtiyacı karşılamaz."
+   ],
+   "tip": "'Bin bir, bin iki' de; noktaya ondan önce varma.",
+   "source": "Karayolları Trafik Yönetmeliği md. 107",
+   "difficulty": "medium",
+   "tags": [
+    "takip mesafesi",
+    "2 saniye"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_03_q03",
+   "lesson_id": "tr_hiz_03",
+   "category": "Trafik ve Cevre",
+   "text": "Tehlikeli madde taşıyan bir araç yerleşim yeri dışında diğer araçları en az kaç metre mesafeden takip etmek zorundadır?",
+   "options": [
+    "30",
+    "50",
+    "100",
+    "150"
+   ],
+   "correct_index": 1,
+   "explanation": "Tehlikeli madde taşıyan araçlar için hızdan bağımsız bir alt sınır vardır.",
+   "rule": "Tehlikeli madde taşıyan araçlar yerleşim yerleri dışında diğer araçları en az 50 metre mesafeden takip etmek zorundadır.",
+   "option_notes": [
+    "30 metre, bozulan aracın uyarı reflektörü için öngörülen mesafelerden biridir.",
+    "Doğru. Tehlikeli madde taşıyan araçlar yerleşim dışında en az 50 m mesafe bırakır.",
+    "100 metre, yerleşim dışında kavşak çevresindeki duraklama yasağı mesafesidir.",
+    "150 metre, uyarı işaretlerinin görülebilmesi gereken mesafedir."
+   ],
+   "tip": "Tehlike taşıyan 50 metre geride.",
+   "source": "Karayolları Trafik Yönetmeliği md. 107",
+   "difficulty": "hard",
+   "tags": [
+    "takip mesafesi",
+    "tehlikeli madde"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_03_q04",
+   "lesson_id": "tr_hiz_03",
+   "category": "Trafik ve Cevre",
+   "text": "Durma mesafesi hangi iki mesafenin toplamıdır?",
+   "options": [
+    "Takip mesafesi ile fren mesafesinin",
+    "İntikal (reaksiyon) mesafesi ile fren mesafesinin",
+    "Görüş mesafesi ile takip mesafesinin",
+    "Fren mesafesi ile kayma (patinaj) mesafesinin"
+   ],
+   "correct_index": 1,
+   "explanation": "Durma mesafesi, sürücü faktörü (intikal) ve araç faktörü (fren) birlikte düşünülerek hesaplanır.",
+   "rule": "Durma mesafesi = intikal (reaksiyon) mesafesi + fren mesafesi.",
+   "option_notes": [
+    "Takip mesafesi öndeki araçla aradaki boşluktur; durma mesafesinin parçası değildir.",
+    "Doğru. Tehlikeyi algılayıp frene basana kadar alınan yol ile fren yolu toplanır.",
+    "Görüş mesafesi ne kadar ileriyi gördüğünüzdür; durma mesafesinin bileşeni değildir.",
+    "Kayma fren mesafesinin bir parçası olabilir; algılama süresi atlanmıştır."
+   ],
+   "tip": "Önce beyin, sonra fren: ikisini topla.",
+   "source": "MEB MTSK Trafik ve Çevre Bilgisi",
+   "difficulty": "medium",
+   "tags": [
+    "durma mesafesi"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_03_q05",
+   "lesson_id": "tr_hiz_03",
+   "category": "Trafik ve Cevre",
+   "text": "Diğer koşullar aynı kalmak şartıyla bir aracın hızı 40 km/sa'ten 80 km/sa'e çıkarılırsa fren mesafesi yaklaşık nasıl değişir?",
+   "options": [
+    "Yaklaşık iki katına çıkar",
+    "Değişmez",
+    "Yaklaşık dört katına çıkar",
+    "Yaklaşık sekiz katına çıkar"
+   ],
+   "correct_index": 2,
+   "explanation": "Hareket enerjisi hızın karesiyle büyüdüğü için fren mesafesi de karesel artar.",
+   "rule": "Fren mesafesi hızın karesiyle orantılıdır; hız iki katına çıkınca fren mesafesi yaklaşık dört katına çıkar.",
+   "option_notes": [
+    "Fren mesafesi hızla doğru orantılı değil, hızın karesiyle artar.",
+    "Hız arttıkça hareket enerjisi ve fren mesafesi büyür.",
+    "Doğru. Fren mesafesi hızın karesiyle artar: 2² = 4.",
+    "Sekiz kat, hızın küpüyle artış varsayımıdır; doğru değildir."
+   ],
+   "tip": "İki kat hız, dört kat fren yolu.",
+   "source": "MEB MTSK Trafik ve Çevre Bilgisi (durma mesafesi)",
+   "difficulty": "hard",
+   "tags": [
+    "fren mesafesi"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_03_q06",
+   "lesson_id": "tr_hiz_03",
+   "category": "Trafik ve Cevre",
+   "text": "Aşağıdakilerden hangisi sürücünün intikal (reaksiyon) süresini uzatır?",
+   "options": [
+    "Yorgunluk ve uykusuzluk",
+    "Lastik basıncının doğru ayarlanması",
+    "Yolun kuru olması",
+    "Aracın ABS'li olması"
+   ],
+   "correct_index": 0,
+   "explanation": "İntikal süresi sürücüye bağlıdır: yorgunluk, alkol, ilaç ve dikkat dağınıklığı uzatır.",
+   "rule": "İntikal mesafesi, sürücünün tehlikeyi algılayıp frene basmasına kadar geçen sürede aracın aldığı yoldur.",
+   "option_notes": [
+    "Doğru. Yorgun sürücü tehlikeyi geç algılar ve frene geç basar.",
+    "Lastik basıncı fren mesafesini etkiler; sürücünün algılama süresini değil.",
+    "Yol durumu fren mesafesini etkiler, intikal süresini değil.",
+    "ABS fren sırasında direksiyon hâkimiyetini korur; algılama süresini değiştirmez."
+   ],
+   "tip": "İntikal = sürücünün tepki hızı.",
+   "source": "MEB MTSK Trafik ve Çevre Bilgisi",
+   "difficulty": "medium",
+   "tags": [
+    "intikal",
+    "yorgunluk"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_03_q07",
+   "lesson_id": "tr_hiz_03",
+   "category": "Trafik ve Cevre",
+   "text": "Islak yolda takip mesafesi için doğru davranış hangisidir?",
+   "options": [
+    "Mesafeyi kısaltıp öndeki aracın izinden gitmek",
+    "Kuru yoldaki mesafeyle aynı mesafeyi korumak",
+    "Sadece gece mesafeyi artırmak",
+    "Kuru yoldakinden daha uzun mesafe bırakmak"
+   ],
+   "correct_index": 3,
+   "explanation": "Yönetmelikteki değer asgari değerdir; kötü koşulda artırılır.",
+   "rule": "Takip mesafesi asgari bir değerdir; yol ve hava koşulları kötüleştiğinde artırılmalıdır.",
+   "option_notes": [
+    "Yakın takip, öndeki araç fren yaptığında çarpışmaya yol açar.",
+    "Yağışta fren mesafesi uzadığından aynı mesafe yetersiz kalabilir.",
+    "Islaklık gündüz de fren mesafesini uzatır.",
+    "Doğru. Islak yolda fren mesafesi uzadığı için mesafe artırılır."
+   ],
+   "tip": "Yol ıslaksa saymaya '3'e kadar devam et.",
+   "source": "Karayolları Trafik Yönetmeliği md. 107; md. 101",
+   "difficulty": "easy",
+   "tags": [
+    "takip mesafesi",
+    "yağmur"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_04_q01",
+   "lesson_id": "tr_hiz_04",
+   "category": "Trafik ve Cevre",
+   "text": "Şerit değiştirmeden önce sürücü ne yapmalıdır?",
+   "options": [
+    "Önce şeridi değiştirip sonra işaret vermeli",
+    "Korna çalarak arkadaki aracı yavaşlatmalı",
+    "Aynalardan kontrol edip işaret vermeli, arkadan gelenin geçmesini beklemeli",
+    "İşaret vermeden hızla geçmeli"
+   ],
+   "correct_index": 2,
+   "explanation": "İşaret, niyeti önceden bildirmek içindir.",
+   "rule": "Şerit değiştirmeden önce arkadan gelen araçların geçmesi beklenir; işaret vermeden şerit değiştirmek yasaktır.",
+   "option_notes": [
+    "İşaret manevradan önce verilir; sonradan verilen işaret anlamsızdır.",
+    "Korna şerit değiştirme için kullanılmaz.",
+    "Doğru. Kontrol, işaret ve bekleme şerit değiştirmenin üç adımıdır.",
+    "İşaret vermeden şerit değiştirmek yasaktır."
+   ],
+   "tip": "Ayna – sinyal – omuz üstü – manevra.",
+   "source": "Karayolları Trafik Yönetmeliği md. 94",
+   "difficulty": "easy",
+   "tags": [
+    "şerit değiştirme"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_04_q02",
+   "lesson_id": "tr_hiz_04",
+   "category": "Trafik ve Cevre",
+   "text": "İki yönlü, üç şeritli bir yolda en sol şeridin kullanımıyla ilgili kural nedir?",
+   "options": [
+    "Geçme yaparken en sol şerit kullanılır",
+    "En sol şeride girmek yasaktır",
+    "Yalnız hafif taşıtlar kullanabilir",
+    "Gece serbestçe kullanılabilir"
+   ],
+   "correct_index": 1,
+   "explanation": "Üç şeritli iki yönlü yolda ortadaki şerit iki yön için ortak geçme şerididir.",
+   "rule": "İki yönlü üç şeritli yollarda en soldaki şeride girmek yasaktır.",
+   "option_notes": [
+    "Geçme orta şeritten yapılır; en sol şerit karşı yönün şerididir.",
+    "Doğru. İki yönlü üç şeritli yolda en sol şerit karşı yön trafiğine aittir.",
+    "Araç türüne göre bir istisna yoktur.",
+    "Gece-gündüz farkı yoktur; yasak sürekli geçerlidir."
+   ],
+   "tip": "Üç şerit iki yön: sol şerit karşı tarafın.",
+   "source": "Karayolları Trafik Yönetmeliği md. 94",
+   "difficulty": "medium",
+   "tags": [
+    "şerit",
+    "iki yönlü yol"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_04_q03",
+   "lesson_id": "tr_hiz_04",
+   "category": "Trafik ve Cevre",
+   "text": "Çok şeritli bir yolda kamyon sürücüsü geçme veya dönme yapmıyorsa hangi şeridi kullanmalıdır?",
+   "options": [
+    "Orta şeridi",
+    "En sağ şeridi",
+    "En sol şeridi",
+    "Trafiğin en az olduğu şeridi"
+   ],
+   "correct_index": 1,
+   "explanation": "Ağır ve yavaş araçların sağda kalması trafik akışını düzenler.",
+   "rule": "Motosiklet, otomobil, kamyonet, minibüs ve otobüs dışındaki araçlar, geçme ve dönme dışında en sağ şeridi izler.",
+   "option_notes": [
+    "Orta şerit kamyon için ancak geçme veya dönme sırasında kullanılabilir.",
+    "Doğru. Otomobil, motosiklet, kamyonet, minibüs ve otobüs dışındaki araçlar en sağ şeridi izler.",
+    "Sol şerit geçme ve hızlı araçlar içindir.",
+    "Şerit seçimi boşluğa göre değil araç türü ve hıza göre yapılır."
+   ],
+   "tip": "Ağır olan sağda.",
+   "source": "Karayolları Trafik Yönetmeliği md. 94",
+   "difficulty": "medium",
+   "tags": [
+    "şerit",
+    "kamyon"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_04_q04",
+   "lesson_id": "tr_hiz_04",
+   "category": "Trafik ve Cevre",
+   "text": "Aşağıdakilerden hangisi şerit kullanımıyla ilgili yasaklardan biridir?",
+   "options": [
+    "Hızına uygun şeritte ilerlemek",
+    "Sağa dönmeden önce sağ şeride geçmek",
+    "İki şeridi birden kullanarak ilerlemek",
+    "Geçme bittikten sonra sağ şeride dönmek"
+   ],
+   "correct_index": 2,
+   "explanation": "İki şeridi kullanan araç her iki şeritteki trafiği de tehlikeye atar.",
+   "rule": "Mecbur olmadıkça şerit değiştirmek ve iki şeridi birden kullanmak yasaktır.",
+   "option_notes": [
+    "Hıza uygun şerit seçmek kuralın kendisidir.",
+    "Dönüşten önce uygun şeride girmek doğrudur.",
+    "Doğru. Aracın iki şeridi aynı anda işgal etmesi yasaktır.",
+    "Geçmeden sonra sağa dönmek kurala uygundur."
+   ],
+   "tip": "Bir araç, bir şerit.",
+   "source": "Karayolları Trafik Yönetmeliği md. 94",
+   "difficulty": "easy",
+   "tags": [
+    "şerit"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_04_q05",
+   "lesson_id": "tr_hiz_04",
+   "category": "Trafik ve Cevre",
+   "text": "Bölünmüş bir yolda, yolu kısaltmak için karşı yön şeridine girmekle ilgili doğru bilgi hangisidir?",
+   "options": [
+    "Kısa mesafe için dörtlüleri yakarak girilebilir",
+    "Gece trafik azken girilebilir",
+    "Bölünmüş yollarda karşı yön şeridine girmek yasaktır ve 2026'da yaptırımı ağırlaştırılmıştır",
+    "Banket kenarından gidilirse girilebilir"
+   ],
+   "correct_index": 2,
+   "explanation": "Bölünmüş yolda ters yöne girmek kafa kafaya çarpışmanın başlıca nedenlerindendir.",
+   "rule": "Bölünmüş yollarda karşı yön şeridine girmek yasaktır.",
+   "option_notes": [
+    "Dörtlü ikaz lambaları ters yönde gitmeyi meşru kılmaz.",
+    "Yasak saat gözetmez; gece görüş kısıtlı olduğundan risk daha da büyür.",
+    "Doğru. Bu davranış hem yönetmelikte yasaktır hem de 7574 sayılı Kanunla ağır yaptırıma bağlanmıştır.",
+    "Karşı yön şeridinin kenarı da karşı yön şerididir."
+   ],
+   "tip": "Ayırıcının öbür tarafı senin yolun değil.",
+   "source": "Karayolları Trafik Yönetmeliği md. 94; 7574 sayılı Kanun md. 10 (KTK md. 46)",
+   "difficulty": "hard",
+   "tags": [
+    "şerit",
+    "bölünmüş yol"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_hiz_04_q06",
+   "lesson_id": "tr_hiz_04",
+   "category": "Trafik ve Cevre",
+   "text": "Çok şeritli bir yolda sürekli şerit değiştirerek araçların arasından hızla sıyrılmak (makas atmak) için doğru ifade hangisidir?",
+   "options": [
+    "Sinyal verildiği sürece serbesttir",
+    "Hız sınırı aşılmıyorsa serbesttir",
+    "Yasaktır; ani şerit değişiklikleri zincirleme kazalara yol açar",
+    "Yalnız otoyolda serbesttir"
+   ],
+   "correct_index": 2,
+   "explanation": "Makas atma, diğer sürücülerin tahmin edemeyeceği manevralarla kaza riskini katlar.",
+   "rule": "Mecbur olmadıkça şerit değiştirmek yasaktır; trafiği tehlikeye sokacak şekilde şerit değiştirmek ağır yaptırıma tabidir.",
+   "option_notes": [
+    "Sinyal vermek, gereksiz ve sık şerit değiştirmeyi meşru kılmaz.",
+    "Hız sınırı içinde kalmak, tehlikeli şerit değiştirmeyi hukuka uygun hâle getirmez.",
+    "Doğru. Mecbur olmadıkça şerit değiştirmek yasaktır; makas atma ayrıca ağır yaptırıma bağlanmıştır.",
+    "Otoyol dahil tüm yollarda mecbur olmadıkça şerit değiştirilmez."
+   ],
+   "tip": "Şeridini seç ve orada kal.",
+   "source": "Karayolları Trafik Yönetmeliği md. 94; 7574 sayılı Kanun md. 10 (KTK md. 46)",
+   "difficulty": "medium",
+   "tags": [
+    "makas atma",
+    "şerit"
+   ],
+   "visual_key": null
+  }
+ ]
+}

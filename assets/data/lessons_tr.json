@@ -569,5 +569,314 @@
    "2918 sayılı KTK md. 74",
    "7574 sayılı Kanun (2026)"
   ]
+ },
+ {
+  "id": "tr_hiz_01",
+  "category": "Trafik ve Cevre",
+  "module": "Hız ve Mesafe",
+  "order": 13,
+  "title": "Yasal hız sınırları",
+  "minutes": 10,
+  "summary": "Otomobil ve diğer araç türleri için yerleşim yeri içi, iki yönlü yol, bölünmüş yol ve otoyol hız sınırlarını, römorklu araç ve asgari hız kurallarını öğretir.",
+  "sections": [
+   {
+    "heading": "Otomobil için sınırlar",
+    "body": "Aksine bir işaret yoksa otomobil (M1) için azami hız yerleşim yeri içinde 50 km/sa, yerleşim yeri dışındaki iki yönlü (bölünmemiş) yolda 90 km/sa, bölünmüş yolda 110 km/sa, otoyolda 120 km/sa'tir. Yetkili makamlar, uygun yollarda levha ile bu sınırları artırabilir: yerleşim yerlerinde ana yollarda il trafik komisyonu veya UKOME kararıyla, bazı otoyol kesimlerinde ise otomobiller için levhayla 130–140 km/sa'e kadar sınır uygulanabilir. Levhadaki değer her zaman genel sınırdan önce gelir.",
+    "bullets": [
+     "Otomobil: 50 / 90 / 110 / 120 km/sa.",
+     "Levha varsa levhadaki sınır geçerlidir."
+    ]
+   },
+   {
+    "heading": "Diğer araçlar, römork ve asgari hız",
+    "body": "Otobüs ve minibüs için sınırlar 50 / 80 / 90 / 100 km/sa, kamyon ve çekici için 50 / 80 / 85 / 90 km/sa, kamyonet için 50 / 80 / 85 / 95 km/sa, motosiklet (L3) için 50 / 80 / 90 / 100 km/sa'tir (sıra: yerleşim içi, iki yönlü yol, bölünmüş yol, otoyol). Römorklu veya yarı römorklu araçların azami hızı, aynı cins römorksuz aracın sınırından 10 km/sa düşüktür. Zorunlu hâller dışında asgari hız şehirlerarası yollarda 15 km/sa, otoyollarda 40 km/sa'tir.",
+    "bullets": [
+     "Römork takılırsa sınır 10 km/sa düşer.",
+     "Otoyolda asgari hız 40 km/sa."
+    ]
+   }
+  ],
+  "key_points": [
+   "Otomobil: yerleşim içi 50, iki yönlü yol 90, bölünmüş yol 110, otoyol 120 km/sa.",
+   "Römorklu araç: aynı cins araçtan 10 km/sa düşük.",
+   "Otoyolda asgari hız 40 km/sa."
+  ],
+  "exam_tips": [
+   "Bölünmüş yol (110) ile otoyol (120) sınırını karıştırma.",
+   "Otobüsün otoyol sınırı (100) otomobilin bölünmüş yol sınırıyla (110) karıştırılır."
+  ],
+  "tags": [
+   "hız sınırı"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 100"
+  ]
+ },
+ {
+  "id": "tr_hiz_02",
+  "category": "Trafik ve Cevre",
+  "module": "Hız ve Mesafe",
+  "order": 14,
+  "title": "Hızın yol ve hava şartlarına uyarlanması",
+  "minutes": 8,
+  "summary": "Yasal sınırın altında kalmanın yetmediği durumları; kavşak, viraj, tepe üstü, yaya geçidi, yağış ve sis gibi koşullarda hızın nasıl ayarlanacağını anlatır.",
+  "sections": [
+   {
+    "heading": "Sınır bir tavandır",
+    "body": "Yönetmelikteki hız sınırları en iyi koşullar için konulmuş tavan değerlerdir. Sürücü; aracının yük ve teknik durumunu, görüş uzaklığını, hava, yol ve trafik durumunu dikkate alarak hızını, önündeki yolu görebildiği mesafe içinde güvenle durabileceği bir değere indirmek zorundadır. Bu nedenle sınırın altında gidilse bile koşullara uymayan hız kusurlu davranış sayılabilir.",
+    "bullets": [
+     "Sınırın altında olmak her zaman yeterli değildir.",
+     "Görebildiğin mesafede durabilmelisin."
+    ]
+   },
+   {
+    "heading": "Hızın azaltılması gereken yerler",
+    "body": "Kavşaklara, yaya ve okul geçitlerine, demiryolu geçitlerine, dönemeçlere, tepe üstlerine ve yol çalışmalarına yaklaşırken hız azaltılır. Yağmur, kar, buzlanma ve sis gibi koşullarda yolun tutunma özelliği ve görüş azaldığından hem hız düşürülür hem de takip mesafesi artırılır. Okul, hastane ve yaya yoğunluğu olan bölgelerde dikkat en üst düzeye çıkarılır.",
+    "bullets": [
+     "Kavşak, viraj, tepe, geçit: yavaşla.",
+     "Islak/buzlu yol: hız ↓, mesafe ↑."
+    ]
+   }
+  ],
+  "key_points": [
+   "Hız sınırı tavandır; koşullar kötüyse daha yavaş gidilir.",
+   "Görüş mesafesi içinde durabilecek hızla gidilir.",
+   "Kavşak, viraj, tepe üstü ve geçitlere yaklaşırken yavaşlanır."
+  ],
+  "exam_tips": [
+   "'Sınırın altındaydım' savunması koşullara uymayan hızda geçerli değildir.",
+   "Sis sorularında doğru cevap genellikle 'hızı azalt, mesafeyi artır, yakın far/sis ışığı'dır."
+  ],
+  "tags": [
+   "hız",
+   "hava koşulları"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 101",
+   "2918 sayılı KTK md. 52"
+  ]
+ },
+ {
+  "id": "tr_hiz_03",
+  "category": "Trafik ve Cevre",
+  "module": "Hız ve Mesafe",
+  "order": 15,
+  "title": "Takip mesafesi ve durma mesafesi",
+  "minutes": 9,
+  "summary": "Hızın yarısı kadar metre ve 2 saniye kurallarını, tehlikeli madde taşıyan araçların takip mesafesini ve durma mesafesini oluşturan intikal ve fren mesafesini açıklar.",
+  "sections": [
+   {
+    "heading": "Takip mesafesi kuralı",
+    "body": "Sürücüler, önlerindeki aracı güvenli ve gerekli bir mesafeden izlemek zorundadır. Yönetmeliğe göre bu mesafe, aracın km/sa cinsinden hızının en az yarısı kadar metredir; örneğin 90 km/sa hızda en az 45 metre bırakılır. Alternatif olarak, takip eden aracın 2 saniyede kat edeceği yol kadar mesafe de kullanılabilir: öndeki araç sabit bir noktayı geçtiğinde saymaya başlanır, iki saniye dolmadan o noktaya varılıyorsa çok yakın takip ediliyordur. Tehlikeli madde taşıyan araçlar yerleşim yeri dışında diğer araçları en az 50 metre geriden izler.",
+    "bullets": [
+     "Mesafe (m) ≥ hız (km/sa) ÷ 2.",
+     "2 saniye kuralı.",
+     "Tehlikeli madde: yerleşim dışında en az 50 m."
+    ]
+   },
+   {
+    "heading": "Durma mesafesi",
+    "body": "Durma mesafesi; sürücünün tehlikeyi algılayıp frene basana kadar geçen sürede aracın aldığı yol (intikal veya reaksiyon mesafesi) ile frene basıldıktan sonra aracın durana kadar aldığı yolun (fren mesafesi) toplamıdır. Yorgunluk, alkol ve dikkat dağınıklığı intikal süresini uzatır. Fren mesafesi ise hızın karesiyle artar; hız iki katına çıktığında fren mesafesi yaklaşık dört katına çıkar. Islak, karlı veya buzlu yolda fren mesafesi ayrıca uzar.",
+    "bullets": [
+     "Durma = intikal + fren mesafesi.",
+     "Hız 2 katı → fren mesafesi ≈ 4 katı."
+    ]
+   }
+  ],
+  "key_points": [
+   "Takip mesafesi en az hızın yarısı kadar metredir.",
+   "2 saniye kuralı her hızda kullanılabilir.",
+   "Fren mesafesi hızın karesiyle artar."
+  ],
+  "exam_tips": [
+   "Soruda hız verilip metre isteniyorsa ikiye böl.",
+   "İntikal mesafesini fren mesafesiyle karıştırma: biri frene basmadan önce, diğeri sonra."
+  ],
+  "tags": [
+   "takip mesafesi",
+   "durma mesafesi"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 107",
+   "MEB MTSK Trafik ve Çevre Bilgisi (durma mesafesi)"
+  ]
+ },
+ {
+  "id": "tr_hiz_04",
+  "category": "Trafik ve Cevre",
+  "module": "Hız ve Mesafe",
+  "order": 16,
+  "title": "Şerit kullanımı",
+  "minutes": 8,
+  "summary": "Trafiğin sağdan akması ilkesini, hıza uygun şerit seçimini ve şerit değiştirmeyle ilgili yasakları açıklar.",
+  "sections": [
+   {
+    "heading": "Sağdan akan trafik",
+    "body": "Türkiye'de trafik sağdan akar. Durum elverdiği sürece araçlar yolun en sağından, çok şeritli yollarda ise hızına uygun şeritten gider. Motosiklet, otomobil, kamyonet, minibüs ve otobüs dışındaki araçlar (örneğin kamyon, traktör) geçme ve dönme dışında en sağ şeridi izler. Şerit değiştirmeden önce arkadan gelen ve geçmekte olan araçların geçmesi beklenir; işaret vermeden şerit değiştirmek yasaktır.",
+    "bullets": [
+     "Trafik sağdan akar.",
+     "Yavaş ve ağır araçlar en sağ şeritte."
+    ]
+   },
+   {
+    "heading": "Şerit yasakları",
+    "body": "Mecbur olmadıkça şerit değiştirmek, iki şeridi birden kullanmak, kavşaklara yaklaşırken (yerleşim yerinde 30 m, dışında 150 m) ve kavşak içinde şerit değiştirmek, işaret vermeden şerit değiştirmek, bölünmüş yollarda karşı yön şeridine girmek ve iki yönlü üç şeritli yollarda en sol şeride girmek yasaktır. Sık şerit değiştirerek araçların arasından 'makas atmak' ağır yaptırımlara bağlanmış tehlikeli bir davranıştır.",
+    "bullets": [
+     "İki şeridi aynı anda kullanma.",
+     "İki yönlü üç şeritli yolda en sol şerit yasak.",
+     "Makas atma: ağır ihlal."
+    ]
+   }
+  ],
+  "key_points": [
+   "Trafik sağdan akar; hıza uygun şerit seçilir.",
+   "İki yönlü üç şeritli yolda en sol şeride girilmez.",
+   "İşaret vermeden şerit değiştirilmez."
+  ],
+  "exam_tips": [
+   "İki yönlü üç şeritli yolda orta şerit geçme içindir, sol şerit karşı yönündür.",
+   "Kamyon ve traktör gibi araçlar en sağ şeridi kullanır."
+  ],
+  "tags": [
+   "şerit"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 94",
+   "7574 sayılı Kanun (KTK md. 46 değişikliği)"
+  ]
+ },
+ {
+  "id": "tr_gecme_01",
+  "category": "Trafik ve Cevre",
+  "module": "Geçme ve Karşılaşma",
+  "order": 17,
+  "title": "Geçme (sollama) kuralları",
+  "minutes": 10,
+  "summary": "Öndeki aracı geçmeden önce yapılacak kontrolleri, geçmenin adımlarını ve sağdan geçmenin istisnai olarak serbest olduğu durumları öğretir.",
+  "sections": [
+   {
+    "heading": "Geçmeden önce kontrol",
+    "body": "Önündeki aracı geçmek isteyen sürücü; arkasından gelen bir aracın kendisini geçmeye başlamamış olmasını, öndeki aracın da başka bir aracı geçmek için işaret vermemiş olmasını ve gireceği şeridin karşıdan gelenler dahil yeterli mesafede görüşe açık ve boş olmasını sağlamak zorundadır. Bu üç koşuldan biri yoksa geçmeye başlanmaz. Geçme her zaman soldaki şeritten yapılır.",
+    "bullets": [
+     "Arkadan geçen var mı?",
+     "Öndeki başkasını geçiyor mu?",
+     "Sol şerit görüşe açık ve boş mu?"
+    ]
+   },
+   {
+    "heading": "Geçmenin adımları ve sağdan geçme",
+    "body": "Geçecek sürücü gerekirse ses cihazıyla veya kısa-uzun farları art arda yakarak öndekini uyarır, sol dönüş lambasıyla işaret verir, takip mesafesi kadar geriden sol şeride geçer, geçilen araç iç dikiz aynasında görününceye kadar ilerler ve sağ dönüş lambasıyla işaret vererek sağ şeride döner. Sağdan geçmek yasaktır; ancak sola dönüş işareti verip yavaşlayan veya bekleyen aracı, yolun ortasındaki tramvayı ve görevi gereği solda bulunan geçiş üstünlüğüne sahip aracı sağdan geçmek serbesttir. Gidişe ayrılmış çok şeritli yolda şerit değiştirmeden daha hızlı gitmek geçme sayılmaz.",
+    "bullets": [
+     "Sol sinyal → sol şerit → aynada görünce sağ sinyal → sağ şerit.",
+     "Sağdan geçme yalnız istisnai hâllerde."
+    ]
+   }
+  ],
+  "key_points": [
+   "Geçme soldan yapılır.",
+   "Sola dönmek için bekleyen araç sağdan geçilebilir.",
+   "Geçilen araç iç dikiz aynasında görününce sağa dönülür."
+  ],
+  "exam_tips": [
+   "'Sağdan geçme' sorularında istisnaları ezberle: sola dönen araç, tramvay, görevli geçiş üstünlüklü araç.",
+   "Uyarı için ses cihazı veya kısa-uzun far kullanılabilir; sürekli uzun far değil."
+  ],
+  "tags": [
+   "geçme",
+   "sollama"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 103",
+   "2918 sayılı KTK md. 54"
+  ]
+ },
+ {
+  "id": "tr_gecme_02",
+  "category": "Trafik ve Cevre",
+  "module": "Geçme ve Karşılaşma",
+  "order": 18,
+  "title": "Geçmenin yasak olduğu yerler ve geçilen sürücü",
+  "minutes": 9,
+  "summary": "Geçmenin yasak olduğu yerleri ve geçilmekte olan aracın sürücüsünün yükümlülüklerini açıklar.",
+  "sections": [
+   {
+    "heading": "Geçmenin yasak olduğu yerler",
+    "body": "Trafik işaretiyle yasaklanmış yerlerde; görüşün yetersiz olduğu tepe üstleri ve dönemeçlerde; yaya ve okul geçitlerine yaklaşırken; kavşaklarda, demiryolu geçitlerinde ve bunlara yaklaşırken; her yön için tek şeridi bulunan iki yönlü köprü ve tünellerde öndeki aracı geçmek yasaktır. Bu yerlerin ortak noktası, karşıdan gelen ya da yoldan çıkan bir yol kullanıcısını zamanında görememe veya ona kaçacak alan bulamama riskidir.",
+    "bullets": [
+     "Tepe üstü ve dönemeç.",
+     "Yaya/okul geçidi yaklaşımı.",
+     "Kavşak ve demiryolu geçidi.",
+     "Tek şeritli iki yönlü köprü ve tünel."
+    ]
+   },
+   {
+    "heading": "Geçilen aracın sürücüsü",
+    "body": "Geçiş işareti alan sürücü, iki yönlü yollarda sağ kenara yaklaşır ve hızını artırmaz. Dörtten fazla şeritli veya bölünmüş yolda bulunduğu şeridi korur. Yol dar veya trafik yoğunsa aracını elverdiği ölçüde sağa alır, yavaşlar, gerekirse durur. Kurallara uygun geçmek isteyene yol vermemek ve kendisi geçilirken öndeki aracı geçmeye ya da sola dönmeye kalkışmak yasaktır.",
+    "bullets": [
+     "Geçilirken hızlanma.",
+     "Sağa yanaş, yol ver."
+    ]
+   }
+  ],
+  "key_points": [
+   "Tepe üstü, dönemeç, kavşak, geçitler ve tek şeritli köprü/tünelde geçme yasaktır.",
+   "Geçilen sürücü hızını artırmaz.",
+   "Geçilirken başka aracı geçmeye kalkışılmaz."
+  ],
+  "exam_tips": [
+   "'Yaklaşırken' kelimesine dikkat: yaya geçidine ve kavşağa yaklaşırken de geçme yasaktır.",
+   "Geçilen sürücünün 'hızlanması' en sık sorulan yanlış davranıştır."
+  ],
+  "tags": [
+   "geçme yasağı"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 104",
+   "Karayolları Trafik Yönetmeliği md. 105"
+  ]
+ },
+ {
+  "id": "tr_gecme_03",
+  "category": "Trafik ve Cevre",
+  "module": "Geçme ve Karşılaşma",
+  "order": 19,
+  "title": "Karşılaşma, dar ve eğimli yollar",
+  "minutes": 8,
+  "summary": "İki yönlü yolda karşılaşmanın zorlaştığı durumlarda, dar ve eğimli yollarda kimin yol vereceğini açıklar.",
+  "sections": [
+   {
+    "heading": "Karşılaşmada yer açmak",
+    "body": "İki yönlü yolda karşılaşmayı zorlaştıran bir durum varsa her sürücü yer açar, sağa yanaşır ve gerekirse durur. Karşılaşmalarda uzun farlar kullanılmaz, yakın farlara geçilir. Dar yolda aksini gösteren bir işaret yoksa motorsuz araçlar motorlu araçlara yol verir; motorlu araçlar arasında ise yönetmelikteki sıraya göre geçiş kolaylığı sağlanır.",
+    "bullets": [
+     "Karşılaşmada sağa yanaş, gerekirse dur.",
+     "Dar yolda motorsuz → motorluya yol verir."
+    ]
+   },
+   {
+    "heading": "Eğimli yolda karşılaşma",
+    "body": "Eğimli bir yolda iki aracın yan yana geçmesi zor veya imkânsızsa, inen araç varsa sığınma cebine girer, yoksa sağa yanaşıp durur ve çıkan araca yol verir; çünkü yokuş çıkan aracın yeniden kalkış yapması zordur. Çıkan araç manevra yapamayacak durumdaysa inen araç geri gider. Eğimli yolda motoru durdurup vitesi boşa almak yasaktır; inişte, çıkışta kullanılacak vitesle inilir.",
+    "bullets": [
+     "Eğimli dar yolda inen, çıkana yol verir.",
+     "İnişte boşta inmek yasak."
+    ]
+   }
+  ],
+  "key_points": [
+   "Dar eğimli yolda yokuş aşağı inen araç yol verir.",
+   "İnişte vites boşa alınmaz, motor durdurulmaz.",
+   "Karşılaşmada yakın far kullanılır."
+  ],
+  "exam_tips": [
+   "'Kim yol verir' sorusunda yokuş yukarı çıkan aracın kalkış güçlüğünü hatırla.",
+   "Sığınma cebi varsa inen araç oraya girer."
+  ],
+  "tags": [
+   "karşılaşma",
+   "eğimli yol"
+  ],
+  "sources": [
+   "Karayolları Trafik Yönetmeliği md. 106",
+   "Karayolları Trafik Yönetmeliği md. 127"
+  ]
  }
 ]
