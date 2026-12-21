@@ -5841,5 +5841,869 @@
   ],
   "visual_key": null,
   "penalty_points": 4
+ },
+ {
+  "id": "de_zus_05_q01",
+  "lesson_id": "de_zus_05",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Bis wann muss ein Kind im Pkw grundsätzlich in einem Kindersitz gesichert werden?",
+  "options": [
+   "Bis zum 6. Geburtstag",
+   "Bis 12 Jahre, wenn unter 150 cm",
+   "Bis es 135 cm groß ist, unabhängig vom Alter"
+  ],
+  "correct_index": 1,
+  "explanation": "Kindersitzpflicht besteht für Kinder unter 12 Jahren, die kleiner als 150 cm sind.",
+  "rule": "Kinder bis zum vollendeten 12. Lebensjahr, die kleiner als 150 cm sind, dürfen nur mit geeigneten Rückhalteeinrichtungen befördert werden (§ 21 Abs. 1a StVO).",
+  "option_notes": [
+   "Falsch. Die Altersgrenze liegt deutlich höher.",
+   "Richtig. Beide Grenzen sind maßgeblich.",
+   "Falsch. Die Größengrenze liegt bei 150 cm."
+  ],
+  "tip": "12 Jahre oder 150 cm – was zuerst erreicht wird.",
+  "source": "§ 21 Abs. 1a StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Kindersitz",
+   "Pflicht"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_zus_05_q02",
+  "lesson_id": "de_zus_05",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Sie wollen eine Babyschale (rückwärtsgerichtet) auf dem Beifahrersitz befestigen. Was ist Voraussetzung?",
+  "options": [
+   "Der Beifahrersitz muss ganz nach hinten geschoben werden",
+   "Das Kind muss mindestens ein Jahr alt sein",
+   "Der Beifahrer-Airbag muss deaktiviert sein"
+  ],
+  "correct_index": 2,
+  "explanation": "Rückwärtsgerichtete Kindersitze vor einem aktiven Airbag sind verboten.",
+  "rule": "Rückwärtsgerichtete Kinderrückhalteeinrichtungen dürfen nicht auf Sitzen angebracht werden, vor denen ein betriebsbereiter Front-Airbag eingebaut ist (§ 35a Abs. 8 StVZO).",
+  "option_notes": [
+   "Falsch. Auch ganz hinten bleibt die Gefahr durch den Airbag.",
+   "Falsch. Das Alter ändert nichts an der Gefahr durch den Airbag.",
+   "Richtig. Ein auslösender Airbag würde die Schale mit großer Wucht treffen."
+  ],
+  "tip": "Babyschale vorn = Airbag aus.",
+  "source": "§ 35a Abs. 8 StVZO",
+  "difficulty": "medium",
+  "tags": [
+   "Kindersitz",
+   "Airbag"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_zus_05_q03",
+  "lesson_id": "de_zus_05",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Auf der Rückbank sind bereits zwei Kindersitze befestigt; für einen dritten ist kein Platz. Wie darf ein vierjähriges Kind auf dem mittleren Platz mitfahren?",
+  "options": [
+   "Mit dem normalen Gurt (ab 3 Jahren)",
+   "Gar nicht, ohne Kindersitz ist die Mitnahme immer verboten",
+   "Auf dem Schoß eines Erwachsenen"
+  ],
+  "correct_index": 0,
+  "explanation": "Kinder ab drei Jahren dürfen auf Rücksitzen mit dem Gurt gesichert werden, wenn kein weiterer Kindersitz Platz findet.",
+  "rule": "Ab dem vollendeten dritten Lebensjahr dürfen Kinder auf Rücksitzen mit den vorgeschriebenen Sicherheitsgurten gesichert werden, wenn wegen anderer Rückhalteeinrichtungen keine weitere befestigt werden kann (§ 21 Abs. 1a StVO).",
+  "option_notes": [
+   "Richtig. Ab drei Jahren ist diese Ausnahme zulässig.",
+   "Falsch. Für diesen Fall sieht § 21 Abs. 1a StVO eine Ausnahme vor.",
+   "Falsch. Kinder auf dem Schoß sind nie zulässig und lebensgefährlich."
+  ],
+  "tip": "Ab 3 Jahren hinten mit Gurt, wenn kein Platz für den Sitz.",
+  "source": "§ 21 Abs. 1a StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Kinder",
+   "Rücksitz"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_05_q04",
+  "lesson_id": "de_zus_05",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Wer muss während der Fahrt den Sicherheitsgurt anlegen?",
+  "options": [
+   "Nur der Fahrer und der Beifahrer vorn",
+   "Alle Insassen mit Gurtplatz",
+   "Nur Insassen außerorts und auf Autobahnen"
+  ],
+  "correct_index": 1,
+  "explanation": "Gurtpflicht besteht für alle Insassen auf Plätzen mit vorgeschriebenen Gurten, vorn wie hinten.",
+  "rule": "Vorgeschriebene Sicherheitsgurte müssen während der Fahrt angelegt sein (§ 21a Abs. 1 StVO).",
+  "option_notes": [
+   "Falsch. Die Gurtpflicht gilt auf allen Sitzen mit vorgeschriebenen Gurten.",
+   "Richtig. Auch hinten besteht Gurtpflicht.",
+   "Falsch. Die Gurtpflicht gilt auch innerorts."
+  ],
+  "tip": "Jeder Platz, jede Fahrt: anschnallen.",
+  "source": "§ 21a Abs. 1 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Gurtpflicht"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_05_q05",
+  "lesson_id": "de_zus_05",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Ihr Pkw hat fünf Sitzplätze mit Gurten. Dürfen Sie sechs Personen mitnehmen, wenn ein Kind auf der Rückbank dazwischen sitzt?",
+  "options": [
+   "Ja, Kinder zählen nicht als Person",
+   "Ja, auf Kurzstrecken innerorts",
+   "Nein, nur so viele wie Gurtplätze"
+  ],
+  "correct_index": 2,
+  "explanation": "Die Zahl der Mitfahrer ist auf die Zahl der Sitzplätze mit Gurten begrenzt.",
+  "rule": "Es dürfen nicht mehr Personen befördert werden, als mit Sicherheitsgurten ausgerüstete Sitzplätze vorhanden sind (§ 21 Abs. 1 StVO).",
+  "option_notes": [
+   "Falsch. Jedes Kind zählt und braucht einen eigenen Platz.",
+   "Falsch. Eine Ausnahme für Kurzstrecken gibt es nicht.",
+   "Richtig. Sechs Personen bei fünf Gurtplätzen sind unzulässig."
+  ],
+  "tip": "Ein Gurt pro Person.",
+  "source": "§ 21 Abs. 1 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Personenzahl"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_zus_05_q06",
+  "lesson_id": "de_zus_05",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Wie stellen Sie die Kopfstütze richtig ein?",
+  "options": [
+   "Oberkante mindestens auf Augenhöhe, besser auf Höhe des Scheitels",
+   "So tief wie möglich, damit sie den Nacken stützt",
+   "Möglichst weit vom Kopf entfernt, damit sie beim Fahren nicht stört"
+  ],
+  "correct_index": 0,
+  "explanation": "Hoch und nah am Kopf schützt die Kopfstütze vor Schleudertrauma.",
+  "rule": "Die Kopfstütze ist so einzustellen, dass ihre Oberkante mindestens auf Augenhöhe, möglichst auf Scheitelhöhe liegt und der Abstand zum Kopf gering ist (ADAC).",
+  "option_notes": [
+   "Richtig. So fängt sie den Kopf beim Aufprall auf.",
+   "Falsch. Zu tief wirkt sie bei einem Heckaufprall wie ein Hebel und erhöht die Verletzungsgefahr.",
+   "Falsch. Großer Abstand verlängert den Weg des Kopfes und erhöht das Risiko eines Schleudertraumas."
+  ],
+  "tip": "Kopfstütze = Scheitelhöhe, nah am Kopf.",
+  "source": "ADAC: Kopfstütze richtig einstellen",
+  "difficulty": "medium",
+  "tags": [
+   "Kopfstütze"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_zus_05_q07",
+  "lesson_id": "de_zus_05",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Darf auf der Ladefläche eines Pick-ups eine Person während einer Fahrt auf der Landstraße mitfahren?",
+  "options": [
+   "Ja, wenn sie sich gut festhält",
+   "Nein, das ist verboten",
+   "Ja, bei höchstens 50 km/h"
+  ],
+  "correct_index": 1,
+  "explanation": "Personen auf Ladeflächen sind ungeschützt; die Mitnahme ist grundsätzlich untersagt.",
+  "rule": "Die Mitnahme von Personen auf der Ladefläche oder in Laderäumen von Kfz ist verboten, ausgenommen bei notwendigen Arbeiten dort oder Fahrten innerhalb von Baustellen (§ 21 Abs. 2 StVO).",
+  "option_notes": [
+   "Falsch. Festhalten ersetzt keinen Sitzplatz mit Gurt.",
+   "Richtig. Ausnahmen gelten nur für Arbeiten auf der Ladefläche oder Baustellenverkehr.",
+   "Falsch. Eine geschwindigkeitsabhängige Ausnahme gibt es nicht."
+  ],
+  "tip": "Ladefläche ist kein Sitzplatz.",
+  "source": "§ 21 Abs. 2 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Ladefläche"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_05_q08",
+  "lesson_id": "de_zus_05",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Wie muss ein Dreipunktgurt richtig angelegt sein?",
+  "options": [
+   "Schultergurt unter dem Arm, damit er nicht am Hals scheuert",
+   "Locker anliegend mit einer Handbreit Luft",
+   "Straff, Becken tief, Schulter mittig"
+  ],
+  "correct_index": 2,
+  "explanation": "Ein straff und richtig verlaufender Gurt hält den Körper früh zurück.",
+  "rule": "Vorgeschriebene Sicherheitsgurte müssen während der Fahrt angelegt sein (§ 21a StVO); richtiges Anlegen: straff, Becken tief, Schulter mittig (ADAC).",
+  "option_notes": [
+   "Falsch. Unter dem Arm kann der Gurt beim Aufprall die Rippen und inneren Organe verletzen.",
+   "Falsch. Ein lockerer Gurt verlängert den Weg des Körpers beim Aufprall.",
+   "Richtig. So verteilt der Gurt die Kräfte auf das Skelett."
+  ],
+  "tip": "Gurtlose vermeiden – dicke Jacken öffnen.",
+  "source": "§ 21a StVO; ADAC",
+  "difficulty": "hard",
+  "tags": [
+   "Gurt",
+   "Anlegen"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_06_q01",
+  "lesson_id": "de_zus_06",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Ihr Pkw wird auf der Autobahn nach einer Panne von einem Bekannten abgeschleppt. Wo müssen Sie die Autobahn verlassen?",
+  "options": [
+   "An der nächsten Ausfahrt",
+   "Am nächsten Parkplatz",
+   "Erst am Ziel, wenn es über die Autobahn schneller ist"
+  ],
+  "correct_index": 0,
+  "explanation": "Beim Abschleppen auf der Autobahn muss diese an der nächsten Ausfahrt verlassen werden.",
+  "rule": "Beim Abschleppen eines auf der Autobahn liegengebliebenen Fahrzeugs ist die Autobahn bei der nächsten Ausfahrt zu verlassen (§ 15a Abs. 1 StVO).",
+  "option_notes": [
+   "Richtig. So verlangt es § 15a Abs. 1 StVO.",
+   "Falsch. Ein Parkplatz ist keine Ausfahrt; vorgeschrieben ist das Verlassen der Autobahn.",
+   "Falsch. Das Weiterfahren über die Autobahn ist beim Abschleppen nicht erlaubt."
+  ],
+  "tip": "Abschleppen = runter an der nächsten Ausfahrt.",
+  "source": "§ 15a Abs. 1 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Abschleppen",
+   "Autobahn"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_06_q02",
+  "lesson_id": "de_zus_06",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Ihr Auto ist auf einer Landstraße liegengeblieben. Dürfen Sie sich über die Autobahn zur Werkstatt abschleppen lassen?",
+  "options": [
+   "Ja, wenn das Abschleppseil kürzer als 5 m ist",
+   "Nein, das ist verboten",
+   "Ja, wenn beide Fahrzeuge Warnblinklicht einschalten"
+  ],
+  "correct_index": 1,
+  "explanation": "Abgeschleppte Fahrzeuge dürfen nicht auf die Autobahn gebracht werden.",
+  "rule": "Beim Abschleppen eines außerhalb der Autobahn liegengebliebenen Fahrzeugs darf nicht in die Autobahn eingefahren werden (§ 15a Abs. 2 StVO).",
+  "option_notes": [
+   "Falsch. Die Seillänge ändert nichts am Einfahrverbot.",
+   "Richtig. Das verbietet § 15a Abs. 2 StVO.",
+   "Falsch. Warnblinklicht ist ohnehin Pflicht, erlaubt aber nicht das Einfahren."
+  ],
+  "tip": "Außerhalb liegengeblieben = Autobahn tabu.",
+  "source": "§ 15a Abs. 2 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Abschleppen",
+   "Autobahn einfahren"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_06_q03",
+  "lesson_id": "de_zus_06",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Welche Beleuchtung schalten Sie beim Abschleppen ein?",
+  "options": [
+   "Nur das gezogene Fahrzeug schaltet das Warnblinklicht ein",
+   "Bei beiden Fahrzeugen die Nebelschlussleuchte",
+   "Bei beiden Fahrzeugen das Warnblinklicht"
+  ],
+  "correct_index": 2,
+  "explanation": "Während des Abschleppens blinken beide Fahrzeuge mit Warnblinklicht.",
+  "rule": "Während des Abschleppens haben beide Fahrzeuge Warnblinklicht einzuschalten (§ 15a Abs. 3 StVO).",
+  "option_notes": [
+   "Falsch. Beide Fahrzeuge müssen das Warnblinklicht einschalten.",
+   "Falsch. Die Nebelschlussleuchte ist nur bei Nebel unter 50 m Sicht erlaubt.",
+   "Richtig. So erkennen andere den Abschleppvorgang."
+  ],
+  "tip": "Abschleppen = vier Blinker an beiden Autos.",
+  "source": "§ 15a Abs. 3 StVO",
+  "difficulty": "easy",
+  "tags": [
+   "Abschleppen",
+   "Warnblinklicht"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_06_q04",
+  "lesson_id": "de_zus_06",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Wie groß darf der Abstand zwischen ziehendem und gezogenem Fahrzeug beim Abschleppen höchstens sein?",
+  "options": [
+   "3 m",
+   "8 m",
+   "5 m",
+   "10 m"
+  ],
+  "correct_index": 2,
+  "explanation": "Mit Abschleppseil oder -stange darf der lichte Abstand höchstens 5 m betragen.",
+  "rule": "Beim Abschleppen darf der lichte Abstand vom ziehenden zum gezogenen Fahrzeug nicht mehr als 5 m betragen (§ 43 Abs. 3 StVZO).",
+  "option_notes": [
+   "Falsch. 3 m sind kein gesetzlicher Höchstwert, sondern zu knapp gerechnet.",
+   "Falsch. 8 m überschreiten den zulässigen Abstand.",
+   "Richtig. Der lichte Abstand darf nicht mehr als 5 m betragen.",
+   "Falsch. Ein so langes Seil ist beim Abschleppen nicht zulässig."
+  ],
+  "tip": "Abschleppseil: maximal 5 m.",
+  "source": "§ 43 Abs. 3 StVZO",
+  "difficulty": "medium",
+  "tags": [
+   "Abschleppseil",
+   "Abstand"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_06_q05",
+  "lesson_id": "de_zus_06",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Wie machen Sie ein Abschleppseil für andere Verkehrsteilnehmer erkennbar?",
+  "options": [
+   "Zum Beispiel mit einem roten Lappen am Seil",
+   "Mit dem Warndreieck, das am Seil befestigt wird",
+   "Gar nicht, das Warnblinklicht reicht aus"
+  ],
+  "correct_index": 0,
+  "explanation": "Abschleppseile und -stangen sind ausreichend kenntlich zu machen, etwa mit einem roten Tuch.",
+  "rule": "Abschleppstangen und Abschleppseile sind ausreichend erkennbar zu machen, z. B. durch einen roten Lappen (§ 43 Abs. 3 StVZO).",
+  "option_notes": [
+   "Richtig. Das Seil muss ausreichend erkennbar sein.",
+   "Falsch. Das Warndreieck ist für die Absicherung von Gefahrenstellen vorgesehen.",
+   "Falsch. Das Seil selbst muss zusätzlich erkennbar gemacht werden."
+  ],
+  "tip": "Rotes Tuch ans Seil.",
+  "source": "§ 43 Abs. 3 StVZO",
+  "difficulty": "medium",
+  "tags": [
+   "Abschleppseil",
+   "Kennzeichnung"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_zus_06_q06",
+  "lesson_id": "de_zus_06",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Sie sitzen im abgeschleppten Pkw, dessen Motor nicht läuft. Was müssen Sie beachten?",
+  "options": [
+   "Zündung ausschalten, um die Batterie zu schonen",
+   "Zündung an, kräftiger bremsen und lenken",
+   "Den Gang einlegen, damit das Fahrzeug stabil läuft"
+  ],
+  "correct_index": 1,
+  "explanation": "Zündung an, Leerlauf, und mit deutlich mehr Kraft lenken und bremsen.",
+  "rule": "Beim Abschleppen ist die Zündung des gezogenen Fahrzeugs einzuschalten (Lenkradschloss, Blinker, Bremslicht); ohne laufenden Motor sind Lenkung und Bremse schwergängig (ADAC).",
+  "option_notes": [
+   "Falsch. Bei ausgeschalteter Zündung kann das Lenkradschloss einrasten.",
+   "Richtig. Ohne Motor fehlen Bremskraftverstärker und Servolenkung.",
+   "Falsch. Mit eingelegtem Gang würde der Motor mitgeschleppt und blockieren."
+  ],
+  "tip": "Zündung an, Leerlauf, kräftig treten.",
+  "source": "ADAC: Abschleppen",
+  "difficulty": "hard",
+  "tags": [
+   "Abschleppen",
+   "Gezogenes Fahrzeug"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_06_q07",
+  "lesson_id": "de_zus_06",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Darf ein liegengebliebenes Motorrad mit einem Seil hinter einem Pkw abgeschleppt werden?",
+  "options": [
+   "Ja, wenn der Fahrer einen Helm trägt",
+   "Ja, bei höchstens 25 km/h",
+   "Nein, Krafträder dürfen nicht abgeschleppt werden"
+  ],
+  "correct_index": 2,
+  "explanation": "Krafträder sind vom Abschleppen ausgeschlossen, weil sie am Seil leicht umkippen.",
+  "rule": "Krafträder dürfen nicht abgeschleppt werden (§ 15a Abs. 4 StVO).",
+  "option_notes": [
+   "Falsch. Der Helm ändert nichts am Verbot.",
+   "Falsch. Es gibt keine geschwindigkeitsabhängige Ausnahme.",
+   "Richtig. Sie werden auf einem Anhänger oder Transporter befördert."
+  ],
+  "tip": "Motorrad = aufladen, nicht ziehen.",
+  "source": "§ 15a Abs. 4 StVO",
+  "difficulty": "hard",
+  "tags": [
+   "Abschleppen",
+   "Kraftrad"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_zus_06_q08",
+  "lesson_id": "de_zus_06",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Wie verhält sich der Fahrer des ziehenden Fahrzeugs beim Abschleppen am besten?",
+  "options": [
+   "Sanft anfahren, gleichmäßig fahren und frühzeitig bremsen",
+   "Zügig beschleunigen, damit das Seil schnell straff wird",
+   "Kurz vor Kreuzungen stark bremsen, damit der Hintermann aufmerksam bleibt"
+  ],
+  "correct_index": 0,
+  "explanation": "Gleichmäßiges, vorausschauendes Fahren verhindert ein durchhängendes oder reißendes Seil.",
+  "rule": "Beim Abschleppen ist ruckfreies, vorausschauendes Fahren mit straffem Seil erforderlich (ADAC); niemand darf gefährdet werden (§ 1 Abs. 2 StVO).",
+  "option_notes": [
+   "Richtig. So bleibt das Seil straff und das gezogene Fahrzeug fährt nicht auf.",
+   "Falsch. Ruckartiges Anfahren kann das Seil reißen lassen.",
+   "Falsch. Starkes Bremsen kann zum Auffahren des gezogenen Fahrzeugs führen."
+  ],
+  "tip": "Sanft ziehen, früh bremsen.",
+  "source": "ADAC: Abschleppen; § 1 Abs. 2 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Abschleppen",
+   "Fahrtechnik"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_zus_07_q01",
+  "lesson_id": "de_zus_07",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Wie lange dauert die Probezeit nach dem ersten Erwerb der Fahrerlaubnis?",
+  "options": [
+   "Zwei Jahre",
+   "Ein Jahr",
+   "Drei Jahre",
+   "Vier Jahre"
+  ],
+  "correct_index": 0,
+  "explanation": "Die reguläre Probezeit beträgt zwei Jahre.",
+  "rule": "Die Probezeit dauert zwei Jahre vom Zeitpunkt der Erteilung an (§ 2a Abs. 1 StVG).",
+  "option_notes": [
+   "Richtig. § 2a StVG nennt zwei Jahre.",
+   "Falsch. Die Probezeit dauert länger als ein Jahr.",
+   "Falsch. Drei Jahre sind keine gesetzliche Probezeitdauer.",
+   "Falsch. Vier Jahre gelten erst nach einer Verlängerung."
+  ],
+  "tip": "Probezeit = 2, verlängert = 4.",
+  "source": "§ 2a Abs. 1 StVG",
+  "difficulty": "easy",
+  "tags": [
+   "Probezeit",
+   "Dauer"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_07_q02",
+  "lesson_id": "de_zus_07",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Eine Fahranfängerin begeht in der Probezeit zwei weniger schwerwiegende (B-)Verstöße. Was folgt?",
+  "options": [
+   "Nichts, nur A-Verstöße haben Folgen",
+   "Aufbauseminar und Verlängerung der Probezeit um zwei Jahre",
+   "Sofortiger Entzug der Fahrerlaubnis"
+  ],
+  "correct_index": 1,
+  "explanation": "Ein A- oder zwei B-Verstöße führen zum Aufbauseminar und zur Verlängerung der Probezeit.",
+  "rule": "Begeht der Inhaber einer Fahrerlaubnis auf Probe eine schwerwiegende oder zwei weniger schwerwiegende Zuwiderhandlungen, wird die Teilnahme an einem Aufbauseminar angeordnet; die Probezeit verlängert sich um zwei Jahre (§ 2a Abs. 2 und 2a StVG).",
+  "option_notes": [
+   "Falsch. Auch zwei B-Verstöße lösen Maßnahmen aus.",
+   "Richtig. Zwei B-Verstöße stehen einem A-Verstoß gleich.",
+   "Falsch. Der Entzug ist erst die letzte Stufe."
+  ],
+  "tip": "1 A = 2 B = Seminar.",
+  "source": "§ 2a Abs. 2 und 2a StVG",
+  "difficulty": "medium",
+  "tags": [
+   "Probezeit",
+   "B-Verstöße"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_zus_07_q03",
+  "lesson_id": "de_zus_07",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Nach dem Aufbauseminar begeht ein Fahranfänger in der Probezeit erneut einen A-Verstoß. Was folgt?",
+  "options": [
+   "Ein zweites Aufbauseminar",
+   "Die Probezeit beginnt von vorn",
+   "Verwarnung und Beratungsempfehlung"
+  ],
+  "correct_index": 2,
+  "explanation": "Zweite Stufe: Verwarnung und Empfehlung einer verkehrspsychologischen Beratung innerhalb von zwei Monaten.",
+  "rule": "Nach Teilnahme am Aufbauseminar wird bei einer weiteren schwerwiegenden oder zwei weiteren weniger schwerwiegenden Zuwiderhandlungen schriftlich verwarnt und eine verkehrspsychologische Beratung innerhalb von zwei Monaten nahegelegt (§ 2a Abs. 2 Nr. 2 StVG).",
+  "option_notes": [
+   "Falsch. Ein zweites Seminar ist in dieser Stufe nicht vorgesehen.",
+   "Falsch. Ein Neubeginn der Probezeit ist nicht vorgesehen.",
+   "Richtig. Das ist die zweite Stufe."
+  ],
+  "tip": "Seminar – Verwarnung – Entzug.",
+  "source": "§ 2a Abs. 2 Nr. 2 StVG",
+  "difficulty": "medium",
+  "tags": [
+   "Probezeit",
+   "Zweite Stufe"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_07_q04",
+  "lesson_id": "de_zus_07",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Bei wie vielen Punkten im Fahreignungsregister wird die Fahrerlaubnis entzogen?",
+  "options": [
+   "6 Punkte",
+   "10 Punkte",
+   "18 Punkte",
+   "8 Punkte"
+  ],
+  "correct_index": 3,
+  "explanation": "Mit 8 Punkten wird die Fahrerlaubnis entzogen.",
+  "rule": "Ergeben sich 8 oder mehr Punkte, gilt der Inhaber als ungeeignet; die Fahrerlaubnis ist zu entziehen (§ 4 Abs. 5 Nr. 3 StVG).",
+  "option_notes": [
+   "Falsch. Bei 6 oder 7 Punkten wird man verwarnt.",
+   "Falsch. Die Grenze liegt niedriger.",
+   "Falsch. 18 Punkte waren die Grenze des alten Systems bis 2014.",
+   "Richtig. Ab 8 Punkten gilt man als ungeeignet."
+  ],
+  "tip": "8 = weg.",
+  "source": "§ 4 Abs. 5 StVG",
+  "difficulty": "easy",
+  "tags": [
+   "Punkte",
+   "Entzug"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_zus_07_q05",
+  "lesson_id": "de_zus_07",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Welche Maßnahme folgt bei 4 oder 5 Punkten im Fahreignungsregister?",
+  "options": [
+   "Eine schriftliche Ermahnung",
+   "Eine Verwarnung mit Pflicht zur MPU",
+   "Der Entzug der Fahrerlaubnis"
+  ],
+  "correct_index": 0,
+  "explanation": "4–5 Punkte: Ermahnung; 6–7 Punkte: Verwarnung; 8 Punkte: Entzug.",
+  "rule": "Ergeben sich 4 oder 5 Punkte, ist der Inhaber schriftlich zu ermahnen (§ 4 Abs. 5 Nr. 1 StVG).",
+  "option_notes": [
+   "Richtig. Das ist die erste Maßnahmenstufe.",
+   "Falsch. Die Verwarnung kommt erst bei 6 oder 7 Punkten, eine MPU ist hier nicht vorgesehen.",
+   "Falsch. Der Entzug erfolgt erst bei 8 Punkten."
+  ],
+  "tip": "4–5 ermahnt, 6–7 verwarnt.",
+  "source": "§ 4 Abs. 5 StVG",
+  "difficulty": "medium",
+  "tags": [
+   "Punkte",
+   "Stufen"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_zus_07_q06",
+  "lesson_id": "de_zus_07",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Wann können Sie durch ein freiwilliges Fahreignungsseminar einen Punkt abbauen?",
+  "options": [
+   "Bei jedem Punktestand, beliebig oft",
+   "Bei 1 bis 5 Punkten, höchstens einmal in fünf Jahren",
+   "Nur bei 6 oder 7 Punkten"
+  ],
+  "correct_index": 1,
+  "explanation": "Ein freiwilliges Fahreignungsseminar bringt bei 1–5 Punkten einen Punkt Abzug, alle fünf Jahre einmal.",
+  "rule": "Bei einem Stand von 1 bis 5 Punkten wird nach freiwilliger Teilnahme an einem Fahreignungsseminar ein Punkt abgezogen; dies ist nur einmal innerhalb von fünf Jahren möglich (§ 4 Abs. 7 StVG).",
+  "option_notes": [
+   "Falsch. Der Abzug ist an einen Punktestand und eine Frist gebunden.",
+   "Richtig. Dann wird ein Punkt abgezogen.",
+   "Falsch. In dieser Stufe ist kein Punktabzug durch das Seminar mehr möglich."
+  ],
+  "tip": "Seminar = minus 1, nur bis 5 Punkte.",
+  "source": "§ 4 Abs. 7 StVG",
+  "difficulty": "hard",
+  "tags": [
+   "Fahreignungsseminar"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_zus_07_q07",
+  "lesson_id": "de_zus_07",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Welche Voraussetzung muss eine Begleitperson beim begleiteten Fahren ab 17 erfüllen?",
+  "options": [
+   "Mindestens 25 Jahre alt und seit drei Jahren Klasse B",
+   "Mindestens 21 Jahre alt und ohne Punkte in Flensburg",
+   "Ab 30 Jahre, 5 Jahre Klasse B"
+  ],
+  "correct_index": 2,
+  "explanation": "Begleiter müssen mindestens 30 sein, fünf Jahre Klasse B haben und dürfen höchstens einen Punkt haben.",
+  "rule": "Die Begleitperson muss das 30. Lebensjahr vollendet haben, mindestens seit fünf Jahren die Klasse B besitzen und darf im Fahreignungsregister mit nicht mehr als einem Punkt belastet sein (§ 48a Abs. 5 FeV).",
+  "option_notes": [
+   "Falsch. Gefordert sind 30 Jahre und fünf Jahre Fahrerlaubnis.",
+   "Falsch. Das Mindestalter liegt bei 30 Jahren; ein Punkt ist erlaubt.",
+   "Richtig. Außerdem höchstens ein Punkt in Flensburg."
+  ],
+  "tip": "30 – 5 – 1.",
+  "source": "§ 48a FeV",
+  "difficulty": "medium",
+  "tags": [
+   "BF17",
+   "Begleitperson"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_07_q08",
+  "lesson_id": "de_zus_07",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Ab welchem Alkoholwert darf eine Begleitperson beim begleiteten Fahren nicht mehr begleiten?",
+  "options": [
+   "Ab 0,5 Promille bzw. 0,25 mg/l Atemalkohol",
+   "Ab 0,0 Promille, Begleiter dürfen gar nichts trinken",
+   "Ab 1,1 Promille"
+  ],
+  "correct_index": 0,
+  "explanation": "Begleitpersonen dürfen nicht 0,5 ‰ oder mehr bzw. 0,25 mg/l oder mehr haben.",
+  "rule": "Die Begleitperson darf nicht begleiten, wenn sie 0,25 mg/l oder mehr Alkohol in der Atemluft oder 0,5 Promille oder mehr im Blut hat (§ 48a FeV).",
+  "option_notes": [
+   "Richtig. Das entspricht der Grenze des § 24a StVG.",
+   "Falsch. Für Begleiter gilt kein absolutes Alkoholverbot.",
+   "Falsch. Dieser Wert ist viel zu hoch."
+  ],
+  "tip": "Begleiter: wie Erwachsene – unter 0,5.",
+  "source": "§ 48a FeV",
+  "difficulty": "hard",
+  "tags": [
+   "BF17",
+   "Alkohol Begleiter"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_08_q01",
+  "lesson_id": "de_zus_08",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Welche Dokumente müssen Sie bei einer Fahrt mit Ihrem Pkw mitführen?",
+  "options": [
+   "Führerschein und Zulassungsbescheinigung Teil II",
+   "Führerschein und Zulassungsbescheinigung Teil I",
+   "Nur den Personalausweis"
+  ],
+  "correct_index": 1,
+  "explanation": "Mitzuführen sind Führerschein und Fahrzeugschein (Zulassungsbescheinigung Teil I).",
+  "rule": "Der Führerschein ist beim Führen von Kraftfahrzeugen mitzuführen (§ 4 Abs. 2 FeV); die Zulassungsbescheinigung Teil I ist vom Fahrer mitzuführen (§ 11 FZV).",
+  "option_notes": [
+   "Falsch. Teil II (Fahrzeugbrief) muss nicht mitgeführt werden und gehört nach Hause.",
+   "Richtig. Beide sind auf Verlangen auszuhändigen.",
+   "Falsch. Der Personalausweis ersetzt weder Führerschein noch Fahrzeugschein."
+  ],
+  "tip": "Teil I ins Auto, Teil II in die Schublade.",
+  "source": "§ 4 Abs. 2 FeV; § 11 FZV",
+  "difficulty": "easy",
+  "tags": [
+   "Papiere",
+   "Mitführen"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_zus_08_q02",
+  "lesson_id": "de_zus_08",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Warum sollte die Zulassungsbescheinigung Teil II nicht im Auto aufbewahrt werden?",
+  "options": [
+   "Weil sie bei Kontrollen beschlagnahmt werden kann",
+   "Weil sie durch Hitze im Auto ungültig wird",
+   "Sie würde Dieben den Verkauf erleichtern"
+  ],
+  "correct_index": 2,
+  "explanation": "Der Fahrzeugbrief wird für Verkauf und Ummeldung gebraucht – im Auto würde er Dieben helfen.",
+  "rule": "Nur die Zulassungsbescheinigung Teil I ist mitzuführen (§ 11 FZV); Teil II dient dem Nachweis der Verfügungsberechtigung und ist sicher aufzubewahren.",
+  "option_notes": [
+   "Falsch. Das ist nicht der Grund; sie wird bei Kontrollen gar nicht verlangt.",
+   "Falsch. Hitze macht das Dokument nicht ungültig.",
+   "Richtig. Sie gehört sicher nach Hause."
+  ],
+  "tip": "Brief zu Hause, Schein im Auto.",
+  "source": "§ 11 FZV; § 12 FZV",
+  "difficulty": "medium",
+  "tags": [
+   "Fahrzeugbrief"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_zus_08_q03",
+  "lesson_id": "de_zus_08",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Welche Schäden deckt die Kfz-Haftpflichtversicherung?",
+  "options": [
+   "Schäden, die Sie anderen zufügen",
+   "Schäden am eigenen Fahrzeug nach einem selbst verschuldeten Unfall",
+   "Diebstahl des eigenen Fahrzeugs"
+  ],
+  "correct_index": 0,
+  "explanation": "Die Haftpflicht schützt die Geschädigten – also andere Verkehrsteilnehmer.",
+  "rule": "Der Halter eines Kraftfahrzeugs ist verpflichtet, eine Haftpflichtversicherung zur Deckung der durch den Gebrauch des Fahrzeugs verursachten Personen-, Sach- und sonstigen Vermögensschäden abzuschließen (§ 1 PflVG).",
+  "option_notes": [
+   "Richtig. Dafür ist die Haftpflicht gesetzlich vorgeschrieben.",
+   "Falsch. Das deckt die Vollkaskoversicherung.",
+   "Falsch. Diebstahl ist Sache der Teilkaskoversicherung."
+  ],
+  "tip": "Haftpflicht = für die anderen.",
+  "source": "§ 1 Pflichtversicherungsgesetz (PflVG)",
+  "difficulty": "easy",
+  "tags": [
+   "Haftpflichtversicherung"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_08_q04",
+  "lesson_id": "de_zus_08",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Ein Halter überlässt sein Auto einem Bekannten, obwohl er weiß, dass dieser keine Fahrerlaubnis hat. Was gilt für den Halter?",
+  "options": [
+   "Nichts, verantwortlich ist allein der Fahrer",
+   "Er macht sich strafbar",
+   "Nur ein Verwarnungsgeld"
+  ],
+  "correct_index": 1,
+  "explanation": "Wer als Halter das Fahren ohne Fahrerlaubnis anordnet oder zulässt, wird wie der Fahrer bestraft.",
+  "rule": "Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer als Halter eines Kfz anordnet oder zulässt, dass jemand das Fahrzeug ohne die erforderliche Fahrerlaubnis führt (§ 21 Abs. 1 Nr. 2 StVG).",
+  "option_notes": [
+   "Falsch. Auch der Halter macht sich strafbar.",
+   "Richtig. Das Zulassen des Fahrens ohne Fahrerlaubnis ist eine Straftat.",
+   "Falsch. Es handelt sich nicht um eine geringfügige Ordnungswidrigkeit."
+  ],
+  "tip": "Schlüssel nur an Leute mit Führerschein.",
+  "source": "§ 21 Abs. 1 StVG",
+  "difficulty": "medium",
+  "tags": [
+   "Fahren ohne Fahrerlaubnis"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_zus_08_q05",
+  "lesson_id": "de_zus_08",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Ihr Kennzeichen ist durch Schnee und Schmutz kaum lesbar. Was müssen Sie tun?",
+  "options": [
+   "Nichts, bei Winterwetter wird das toleriert",
+   "Ein Foto des Kennzeichens hinter die Windschutzscheibe legen",
+   "Das Kennzeichen vor der Fahrt reinigen"
+  ],
+  "correct_index": 2,
+  "explanation": "Kennzeichen müssen jederzeit gut lesbar sein.",
+  "rule": "Kennzeichen dürfen nicht verdeckt oder verschmutzt sein (§ 10 Abs. 2 FZV); vorgeschriebene Beleuchtung darf nicht verdeckt oder verschmutzt sein (§ 17 Abs. 1 StVO).",
+  "option_notes": [
+   "Falsch. Kennzeichen müssen auch im Winter lesbar sein.",
+   "Falsch. Das ist kein Ersatz für ein lesbares Kennzeichen.",
+   "Richtig. Kennzeichen dürfen nicht verdeckt oder verschmutzt sein."
+  ],
+  "tip": "Vor der Fahrt: Scheiben, Lichter und Schilder frei.",
+  "source": "§ 10 FZV; § 17 Abs. 1 StVO",
+  "difficulty": "medium",
+  "tags": [
+   "Kennzeichen"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_zus_08_q06",
+  "lesson_id": "de_zus_08",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Wer ist dafür verantwortlich, dass ein Pkw rechtzeitig zur Hauptuntersuchung vorgeführt wird?",
+  "options": [
+   "Der Halter des Fahrzeugs",
+   "Die Werkstatt, die das Fahrzeug zuletzt gewartet hat",
+   "Die Zulassungsstelle, die zur HU einlädt"
+  ],
+  "correct_index": 0,
+  "explanation": "Der Halter muss sein Fahrzeug fristgerecht zur Hauptuntersuchung bringen.",
+  "rule": "Die Halter von zulassungspflichtigen Fahrzeugen haben ihre Fahrzeuge auf ihre Kosten in regelmäßigen Zeitabständen untersuchen zu lassen (§ 29 Abs. 1 StVZO).",
+  "option_notes": [
+   "Richtig. Er muss das Fahrzeug fristgerecht vorführen.",
+   "Falsch. Die Werkstatt hat keine gesetzliche Vorführpflicht.",
+   "Falsch. Eine Einladung durch die Behörde gibt es nicht."
+  ],
+  "tip": "Plakette prüfen ist Halterpflicht.",
+  "source": "§ 29 Abs. 1 StVZO",
+  "difficulty": "hard",
+  "tags": [
+   "Halter",
+   "Hauptuntersuchung"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_08_q07",
+  "lesson_id": "de_zus_08",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Sie verursachen selbst einen Unfall und Ihr eigenes Auto wird stark beschädigt. Welche Versicherung kann den Schaden am eigenen Auto übernehmen?",
+  "options": [
+   "Die Kfz-Haftpflichtversicherung",
+   "Eine Vollkaskoversicherung",
+   "Die Teilkaskoversicherung"
+  ],
+  "correct_index": 1,
+  "explanation": "Selbst verschuldete Unfallschäden am eigenen Auto übernimmt nur die freiwillige Vollkasko.",
+  "rule": "Pflicht ist nur die Haftpflichtversicherung (§ 1 PflVG); Kaskoversicherungen sind freiwillig und decken Schäden am eigenen Fahrzeug.",
+  "option_notes": [
+   "Falsch. Die Haftpflicht reguliert nur die Schäden des Unfallgegners.",
+   "Richtig. Sie deckt auch selbst verschuldete Schäden am eigenen Fahrzeug.",
+   "Falsch. Teilkasko deckt z. B. Diebstahl, Glasbruch oder Wildschäden, keine selbst verschuldeten Unfälle."
+  ],
+  "tip": "Haftpflicht: andere. Teilkasko: Natur/Diebstahl. Vollkasko: selbst verschuldet.",
+  "source": "§ 1 PflVG",
+  "difficulty": "hard",
+  "tags": [
+   "Kasko"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
  }
 ]

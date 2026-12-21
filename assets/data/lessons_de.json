@@ -1277,5 +1277,179 @@
    "§ 34 StVZO",
    "Zulassungsbescheinigung Teil I"
   ]
+ },
+ {
+  "id": "de_zus_05",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Insassen",
+  "order": 27,
+  "title": "Gurte, Kindersitze und Airbag",
+  "minutes": 8,
+  "summary": "Gurtpflicht, Kindersicherung nach Alter und Größe, Kindersitz und Airbag sowie die richtige Sitz- und Kopfstützeneinstellung.",
+  "sections": [
+   {
+    "heading": "Gurtpflicht und Sitzplätze",
+    "body": "Vorgeschriebene Sicherheitsgurte müssen während der Fahrt angelegt sein (§ 21a StVO). Es dürfen nicht mehr Personen befördert werden, als Sitzplätze mit Sicherheitsgurten vorhanden sind (§ 21 Abs. 1 StVO). Auf Ladeflächen und in Laderäumen dürfen grundsätzlich keine Personen mitfahren. Der Gurt muss straff anliegen, der Beckengurt tief über dem Becken verlaufen. Die Oberkante der Kopfstütze sollte mindestens auf Augenhöhe, besser auf Scheitelhöhe liegen.",
+    "bullets": []
+   },
+   {
+    "heading": "Kinder",
+    "body": "Kinder unter 12 Jahren, die kleiner als 150 cm sind, dürfen nur in einer für sie geeigneten, amtlich genehmigten Kinderrückhalteeinrichtung mitfahren (§ 21 Abs. 1a StVO). Kinder ab drei Jahren dürfen auf Rücksitzen mit dem normalen Gurt gesichert werden, wenn wegen anderer Kindersitze kein weiterer befestigt werden kann. Verantwortlich ist der Fahrer. Rückwärtsgerichtete Kindersitze dürfen auf dem Beifahrersitz nur verwendet werden, wenn der Front-Airbag dort deaktiviert ist (§ 35a Abs. 8 StVZO), denn der auslösende Airbag würde den Sitz mit großer Wucht treffen.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Kinder unter 12 Jahren und unter 150 cm: geeigneter Kindersitz.",
+   "Rückwärtsgerichteter Kindersitz vorn nur bei deaktiviertem Airbag.",
+   "Nicht mehr Personen als Sitzplätze mit Gurt."
+  ],
+  "exam_tips": [
+   "Beide Bedingungen zählen: unter 12 Jahren UND kleiner als 150 cm – wer 150 cm erreicht hat, braucht keinen Kindersitz mehr."
+  ],
+  "tags": [
+   "Gurt",
+   "Kindersitz",
+   "Airbag",
+   "Insassen"
+  ],
+  "sources": [
+   "§ 21 StVO",
+   "§ 21a StVO",
+   "§ 35a Abs. 8 StVZO",
+   "ADAC: Kopfstütze richtig einstellen"
+  ]
+ },
+ {
+  "id": "de_zus_06",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Abschleppen",
+  "order": 28,
+  "title": "Abschleppen",
+  "minutes": 8,
+  "summary": "Regeln für das Abschleppen liegengebliebener Fahrzeuge, Abschleppseil und -stange und das Verhalten im gezogenen Fahrzeug.",
+  "sections": [
+   {
+    "heading": "Regeln nach § 15a StVO",
+    "body": "Beim Abschleppen eines auf der Autobahn liegengebliebenen Fahrzeugs ist die Autobahn bei der nächsten Ausfahrt zu verlassen. Beim Abschleppen eines außerhalb der Autobahn liegengebliebenen Fahrzeugs darf nicht in die Autobahn eingefahren werden. Während des Abschleppens haben beide Fahrzeuge Warnblinklicht einzuschalten. Krafträder dürfen nicht abgeschleppt werden.",
+    "bullets": [
+     "Autobahn: nächste Ausfahrt raus",
+     "Beide Fahrzeuge: Warnblinklicht"
+    ]
+   },
+   {
+    "heading": "Seil, Stange und Fahrtechnik",
+    "body": "Der lichte Abstand zwischen ziehendem und gezogenem Fahrzeug darf beim Abschleppen nicht mehr als 5 m betragen; Seil oder Stange müssen ausreichend erkennbar gemacht werden, etwa durch einen roten Lappen (§ 43 Abs. 3 StVZO). Im gezogenen Fahrzeug wird die Zündung eingeschaltet, damit das Lenkradschloss nicht einrastet und Blinker sowie Bremslichter funktionieren. Ohne laufenden Motor sind Lenkung und Bremse deutlich schwergängiger. Das Seil sollte stets straff gehalten werden; beide Fahrer vereinbaren vorher Zeichen. Fahrzeuge mit Automatikgetriebe dürfen nur nach Herstellerangaben abgeschleppt werden.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Abschleppseil: höchstens 5 m Abstand, gut kenntlich machen.",
+   "Autobahn beim Abschleppen an der nächsten Ausfahrt verlassen.",
+   "Beide Fahrzeuge schalten Warnblinklicht ein."
+  ],
+  "exam_tips": [
+   "Ein abgeschlepptes Fahrzeug darf nie auf die Autobahn gebracht werden – auch nicht für eine Ausfahrt weiter."
+  ],
+  "tags": [
+   "Abschleppen",
+   "Panne",
+   "Abschleppseil"
+  ],
+  "sources": [
+   "§ 15a StVO",
+   "§ 43 Abs. 3 StVZO",
+   "ADAC: Abschleppen"
+  ]
+ },
+ {
+  "id": "de_zus_07",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Fahrerlaubnis",
+  "order": 29,
+  "title": "Probezeit, Punkte und begleitetes Fahren",
+  "minutes": 9,
+  "summary": "Dauer und Maßnahmen der Probezeit, das Punktesystem in Flensburg und die Regeln für das begleitete Fahren ab 17.",
+  "sections": [
+   {
+    "heading": "Probezeit (§ 2a StVG)",
+    "body": "Die Fahrerlaubnis wird beim ersten Erwerb auf Probe erteilt; die Probezeit dauert zwei Jahre. Begeht man einen schwerwiegenden (A-) oder zwei weniger schwerwiegende (B-)Verstöße, wird ein Aufbauseminar angeordnet und die Probezeit verlängert sich um zwei Jahre. Bei einem weiteren solchen Verstoß folgen eine schriftliche Verwarnung und die Empfehlung einer verkehrspsychologischen Beratung innerhalb von zwei Monaten; beim nächsten Verstoß wird die Fahrerlaubnis entzogen. Wer das angeordnete Seminar nicht besucht, verliert die Fahrerlaubnis.",
+    "bullets": []
+   },
+   {
+    "heading": "Fahreignungs-Bewertungssystem (§ 4 StVG)",
+    "body": "Verkehrsverstöße werden mit Punkten im Fahreignungsregister in Flensburg bewertet. Bei 4 oder 5 Punkten wird man ermahnt, bei 6 oder 7 verwarnt, bei 8 Punkten wird die Fahrerlaubnis entzogen. Wer bei 1 bis 5 Punkten freiwillig ein Fahreignungsseminar besucht, bekommt einen Punkt abgezogen – höchstens einmal in fünf Jahren.",
+    "bullets": []
+   },
+   {
+    "heading": "Begleitetes Fahren ab 17 (§ 48a FeV)",
+    "body": "Ab 17 darf man mit der Prüfungsbescheinigung in Begleitung fahren. Die Begleitperson muss mindestens 30 Jahre alt sein, seit mindestens fünf Jahren die Klasse B besitzen und darf höchstens einen Punkt im Fahreignungsregister haben. Sie darf nicht begleiten, wenn sie 0,5 Promille bzw. 0,25 mg/l Atemalkohol oder mehr hat oder unter Drogen- bzw. THC-Einfluss steht. Die Prüfungsbescheinigung gilt bis drei Monate nach dem 18. Geburtstag.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Probezeit 2 Jahre; Verlängerung auf 4 Jahre bei Aufbauseminar.",
+   "4–5 Punkte Ermahnung, 6–7 Verwarnung, 8 Entzug.",
+   "BF17-Begleiter: mind. 30 Jahre, 5 Jahre Klasse B, max. 1 Punkt, unter 0,5 ‰."
+  ],
+  "exam_tips": [
+   "Ein A-Verstoß genügt für das Aufbauseminar, von B-Verstößen braucht es zwei."
+  ],
+  "tags": [
+   "Probezeit",
+   "Punkte",
+   "BF17",
+   "Fahrerlaubnis"
+  ],
+  "sources": [
+   "§ 2a StVG",
+   "§ 4 StVG",
+   "§ 48a FeV",
+   "Anlage 12 FeV"
+  ]
+ },
+ {
+  "id": "de_zus_08",
+  "category": "Klasse B Zusatzstoff",
+  "module": "Fahrerlaubnis",
+  "order": 30,
+  "title": "Fahrzeugpapiere, Versicherung und Halterpflichten",
+  "minutes": 8,
+  "summary": "Welche Dokumente beim Fahren mitgeführt werden müssen, welche Pflichten der Halter hat und warum die Haftpflichtversicherung Pflicht ist.",
+  "sections": [
+   {
+    "heading": "Dokumente beim Fahren",
+    "body": "Wer ein Kraftfahrzeug führt, muss den Führerschein mitführen und zuständigen Personen auf Verlangen aushändigen (§ 4 Abs. 2 FeV). Ebenso ist die Zulassungsbescheinigung Teil I (Fahrzeugschein) mitzuführen (§ 11 FZV). Die Zulassungsbescheinigung Teil II (Fahrzeugbrief) gehört dagegen nicht ins Auto, sondern sicher nach Hause, weil sie das Eigentum dokumentiert und bei Diebstahl den Weiterverkauf erleichtert.",
+    "bullets": [
+     "Mitführen: Führerschein, Zulassungsbescheinigung Teil I",
+     "Zu Hause: Zulassungsbescheinigung Teil II"
+    ]
+   },
+   {
+    "heading": "Pflichten des Halters",
+    "body": "Für jedes zugelassene Fahrzeug muss eine Kfz-Haftpflichtversicherung bestehen (§ 1 PflVG). Sie zahlt Schäden, die anderen durch den Betrieb des Fahrzeugs entstehen; Schäden am eigenen Auto deckt erst eine Kaskoversicherung. Der Halter muss das Fahrzeug fristgerecht zur Hauptuntersuchung vorführen. Er darf nicht anordnen oder zulassen, dass jemand ohne die erforderliche Fahrerlaubnis sein Fahrzeug führt – das ist wie das Fahren ohne Fahrerlaubnis eine Straftat (§ 21 StVG). Kennzeichen müssen stets gut lesbar sein.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Führerschein und Fahrzeugschein immer mitführen.",
+   "Kfz-Haftpflichtversicherung ist Pflicht und deckt Schäden Dritter.",
+   "Fahren ohne Fahrerlaubnis und Zulassen durch den Halter sind Straftaten."
+  ],
+  "exam_tips": [
+   "Haftpflicht = Schäden anderer; Kasko = eigenes Auto. Diese Verwechslung ist eine klassische Falle."
+  ],
+  "tags": [
+   "Fahrzeugpapiere",
+   "Versicherung",
+   "Halter"
+  ],
+  "sources": [
+   "§ 4 Abs. 2 FeV",
+   "§ 11 FZV",
+   "§ 1 PflVG",
+   "§ 21 StVG",
+   "§ 29 StVZO",
+   "§ 10 FZV"
+  ]
  }
 ]
