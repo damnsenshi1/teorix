@@ -1,0 +1,897 @@
+{
+ "lessons": [
+  {
+   "id": "tr_iy_kanama_01",
+   "category": "Ilk Yardim",
+   "module": "Kanamalar ve Şok",
+   "order": 0,
+   "title": "Kanama türleri ve dış kanamada ilk yardım",
+   "minutes": 9,
+   "summary": "Atardamar, toplardamar ve kılcal damar kanamalarını ayırt etmeyi; doğrudan baskı, turnike, burun ve kulak kanamasında ilk yardımı öğretir.",
+   "sections": [
+    {
+     "heading": "Kanama türleri ve doğrudan baskı",
+     "body": "Atardamar kanaması açık kırmızı renkte ve kalp atımıyla fışkırır; en tehlikeli kanamadır. Toplardamar kanaması koyu kırmızı renkte, yavaş ve düzenli akar. Kılcal damar kanaması sızıntı şeklindedir ve en sık görülen türdür. Dış kanamada ilk yardımcı eldiven giyer ve yaraya temiz bir bezle en az 5 dakika doğrudan baskı uygular. İlk bez kanla ıslanırsa kaldırılmaz, üzerine yeni bez eklenir; ardından basınçlı bandajla sabitlenir.",
+     "bullets": [
+      "Atardamar: açık kırmızı, fışkırır.",
+      "Toplardamar: koyu, sızar gibi akar.",
+      "Islanan bezi kaldırma, üstüne ekle."
+     ]
+    },
+    {
+     "heading": "Turnike, burun ve kulak kanaması",
+     "body": "Turnike; baskı ve basınçlı bandajla durmayan, hayatı tehdit eden kol veya bacak kanamasında ya da uzuv kopmasında uygulanır. 5–10 cm genişliğinde esnemeyen malzeme kullanılır, ip veya tel kullanılmaz; kol veya uyluğa, yara ile gövde arasına, eklem üzerine gelmeyecek şekilde bağlanır, üzeri açık bırakılır ve uygulama saati yazılır. Sağlık ekibi gelene kadar gevşetilmez. Burun kanamasında kişi oturtulur, başı hafifçe öne eğilir ve burun kanatları 10–15 dakika sıkılır; 15 dakikada durmazsa 112 aranır. Kulaktan kan gelmesi ciddi kafa yaralanmasını düşündürür; kulak tıkanmaz.",
+     "bullets": [
+      "Turnike: kol/uyluk, saat yaz, gevşetme.",
+      "Burun: baş öne, kanatları 10–15 dk sık.",
+      "Kulaktan kan: tıkama, 112."
+     ]
+    }
+   ],
+   "key_points": [
+    "Atardamar kanaması açık kırmızı ve fışkırır şekildedir.",
+    "Kanla ıslanan bez kaldırılmaz, üstüne yenisi konur.",
+    "Burun kanamasında baş öne eğilir.",
+    "Turnike uygulama saati not edilir."
+   ],
+   "exam_tips": [
+    "Burun kanamasında 'başı geriye yatırmak' en yaygın yanlış cevaptır.",
+    "Turnike ön kol veya baldıra değil, üst kol veya uyluğa uygulanır."
+   ],
+   "tags": [
+    "kanama",
+    "turnike"
+   ],
+   "sources": [
+    "Sağlık Bakanlığı kanamalarda ilk yardım eğitim içeriği"
+   ]
+  },
+  {
+   "id": "tr_iy_sok_01",
+   "category": "Ilk Yardim",
+   "module": "Kanamalar ve Şok",
+   "order": 0,
+   "title": "Şok ve göğüs ağrısı",
+   "minutes": 8,
+   "summary": "Şokun belirtilerini ve ilk yardımını, kalp krizi şüphesinde göğüs ağrısı olan kişiye yaklaşımı açıklar.",
+   "sections": [
+    {
+     "heading": "Şok",
+     "body": "Şok, dolaşım bozukluğu nedeniyle dokuların ihtiyaç duyduğu oksijenin karşılanamamasıdır ve hayatı tehdit eder. Kanama, sıvı kaybı, kalp krizi ve ağır alerjik reaksiyon başlıca nedenlerdir. Belirtiler: hızlı ve zayıf nabız; soğuk, solgun, nemli cilt; dudak ve tırnaklarda morarma; hızlı ve yüzeysel solunum; bilinç düzeyinde azalma, susuzluk hissi. İlk yardımda 112 aranır, kişi düz zeminde sırtüstü yatırılır, dış kanama durdurulur, sıkan giysiler gevşetilir, üzeri örtülür ve ağızdan hiçbir şey verilmez. Yaralanma veya kalp krizi şüphesinde bacaklar kaldırılmaz.",
+     "bullets": [
+      "Nabız hızlı-zayıf, cilt soğuk-nemli.",
+      "Yiyecek-içecek yok.",
+      "Bilinç ve solunumu 2–3 dakikada bir kontrol et."
+     ]
+    },
+    {
+     "heading": "Göğüs ağrısı",
+     "body": "Ani göğüs ağrısında ilk akla gelmesi gereken kalp krizidir. Göğüste baskı veya sıkışma, ağrının omuz, kol, boyun, çene veya sırta yayılması, terleme, nefes darlığı ve bulantı tipik belirtilerdir. İlk yardımcı hemen 112'yi arar, kişiyi rahat edeceği yarı oturur pozisyona getirir, hareket etmemesini ister, sıkan giysileri gevşetir ve güven verir; kişinin reçeteli ilacı varsa almasına yardım eder. Bilinç kaybolur ve solunum durursa TYD başlatılır.",
+     "bullets": [
+      "Göğüs ağrısı = önce kalp krizi düşün.",
+      "Yarı oturur pozisyon, hareket ettirme.",
+      "112'yi hemen ara."
+     ]
+    }
+   ],
+   "key_points": [
+    "Şokta nabız hızlı ve zayıf, cilt soğuk ve nemlidir.",
+    "Şoktaki kişiye ağızdan bir şey verilmez.",
+    "Göğüs ağrısında kişi yarı oturur pozisyonda dinlendirilir."
+   ],
+   "exam_tips": [
+    "Kalp krizi şüphesinde bacak kaldırmak yanlıştır.",
+    "Şokta üşümemesi için üstü örtülür ama aşırı ısıtılmaz."
+   ],
+   "tags": [
+    "şok",
+    "kalp krizi"
+   ],
+   "sources": [
+    "Sağlık Bakanlığı İlk Yardım Eğitimi: Şok ve göğüs ağrılarında ilk yardım modülü"
+   ]
+  },
+  {
+   "id": "tr_iy_yara_01",
+   "category": "Ilk Yardim",
+   "module": "Yaralanmalar",
+   "order": 0,
+   "title": "Baş, omurga, göğüs ve karın yaralanmaları",
+   "minutes": 9,
+   "summary": "Baş ve omurga yaralanmasında hareketsizliği, açık göğüs yarasında ve karın organları dışarı çıkmış yaralanmada yapılacakları, saplanmış cisim ve diş kopmasını açıklar.",
+   "sections": [
+    {
+     "heading": "Baş ve omurga",
+     "body": "Baş veya boyun yaralanmasından şüphelenilen kişi bulunduğu pozisyonda hareketsiz tutulur; yalnız hemen tehlike varsa taşınır. Baş ve boyun sabitlenir, sıkan giysiler gevşetilir. Bilinci kapalı ama solunumu olan yaralı baş-boyun-gövde ekseni korunarak derlenme pozisyonuna alınır. Kafa darbesinden sonra iyi görünen kişide bile ciddi beyin hasarı gelişebilir; bu kişi mutlaka sağlık kuruluşuna götürülür. Saplanmış cisimler hiçbir zaman çıkarılmaz, temiz bez rulolarıyla sabitlenir.",
+     "bullets": [
+      "Omurga şüphesi: hareket ettirme.",
+      "Saplanan cismi çıkarma, sabitle.",
+      "Kafa darbesi sonrası 'iyiyim' yeterli değil."
+     ]
+    },
+    {
+     "heading": "Göğüs, karın ve diş",
+     "body": "Kapalı göğüs yaralanmasında kişi yaralı tarafa doğru eğik, yarı oturur pozisyonda tutulur. Açık göğüs yarasında dış kanama doğrudan baskıyla kontrol edilir, yara açık bırakılır veya hava geçiren temiz bir bezle gevşekçe örtülür. Delici karın yaralanmasında dışarı çıkmış organlara dokunulmaz ve içeri itilmez; nemli temiz bezle, üzerine streç film konarak örtülür, mümkünse dizler bükülür ve ağızdan su dahil hiçbir şey verilmez. Kopan diş kökünden tutulmaz, temizlenmez; süt, tükürük veya streç film içinde diş hekimine götürülür.",
+     "bullets": [
+      "Açık göğüs: yarı oturur, yarayı kapatma.",
+      "Dışarı çıkan organ: içeri itme, nemli bezle ört.",
+      "Kopan diş: kökünden tutma, sütte taşı."
+     ]
+    }
+   ],
+   "key_points": [
+    "Omurga yaralanması şüphesinde yaralı hareket ettirilmez.",
+    "Saplanmış cisim çıkarılmaz.",
+    "Karından dışarı çıkan organlar içeri itilmez, nemli bezle örtülür."
+   ],
+   "exam_tips": [
+    "'Cismi çıkar' içeren şıklar hep yanlıştır.",
+    "Karın yaralanmasında su vermek de yasaktır."
+   ],
+   "tags": [
+    "baş yaralanması",
+    "omurga",
+    "göğüs",
+    "karın"
+   ],
+   "sources": [
+    "Sağlık Bakanlığı İlk Yardım Eğitimi: Yaralanmalarda ilk yardım modülü"
+   ]
+  },
+  {
+   "id": "tr_iy_kirik_01",
+   "category": "Ilk Yardim",
+   "module": "Yaralanmalar",
+   "order": 0,
+   "title": "Kırık, çıkık ve burkulma",
+   "minutes": 8,
+   "summary": "Açık ve kapalı kırığı, kırık-çıkık-burkulmada ilk yardımı, atel ve buz uygulamasının kurallarını öğretir.",
+   "sections": [
+    {
+     "heading": "Kırık",
+     "body": "Kırık, kemikte oluşan kırılma veya çatlamadır. Kapalı kırıkta cilt sağlamdır; açık kırıkta cilt bütünlüğü bozulmuştur, kemik görülebilir ve enfeksiyon riski yüksektir. Belirtiler ağrı, hassasiyet, hareket kaybı, şekil bozukluğu, şişlik ve morarmadır; uyluk ve leğen kemiği kırıklarında şok gelişebilir. Kırıktan emin olunamıyorsa kırık varmış gibi davranılır. Şekil bozukluğu düzeltilmeye çalışılmaz, kırık bölgeye sert bastırılmaz, bölge atel veya bandajla sabitlenir ve atel altındaki dolaşım kontrol edilir. Yaralıya su dahil hiçbir şey verilmez.",
+     "bullets": [
+      "Emin değilsen kırık kabul et.",
+      "Şekli düzeltme, sabitle.",
+      "Atel altında dolaşımı kontrol et."
+     ]
+    },
+    {
+     "heading": "Çıkık ve burkulma",
+     "body": "Çıkık, eklemi oluşturan kemiklerin yer değiştirmesidir; kapalı kırıktan ayırt etmek zor olduğundan şüphede kırık kabul edilir. Çıkan eklem yerine oturtulmaya çalışılmaz, bulunduğu konumda sabit tutulur. Burkulmada eklem bağları, zorlanmada kas lifleri yaralanmıştır. Bu yaralanmalarda buz bir beze sarılarak, doğrudan cilde değdirilmeden ve 20 dakikayı geçmeden uygulanır; masaj ve sıcak uygulama yapılmaz, yaralı bölge dinlendirilir.",
+     "bullets": [
+      "Çıkığı yerine oturtma.",
+      "Buz bezle, en fazla 20 dakika.",
+      "Masaj ve sıcak uygulama yok."
+     ]
+    }
+   ],
+   "key_points": [
+    "Kırık şüphesinde kırık varmış gibi davranılır.",
+    "Çıkık yerine oturtulmaz.",
+    "Buz en fazla 20 dakika ve bezle uygulanır."
+   ],
+   "exam_tips": [
+    "'Kemiği yerine oturt' şıkları her zaman yanlıştır.",
+    "Burkulmada sıcak uygulama ve masaj yanlış cevaptır."
+   ],
+   "tags": [
+    "kırık",
+    "çıkık",
+    "burkulma"
+   ],
+   "sources": [
+    "Sağlık Bakanlığı İlk Yardım Eğitimi: Kırık, çıkık ve burkulmalarda ilk yardım modülü"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "tr_iy_kanama_01_q01",
+   "lesson_id": "tr_iy_kanama_01",
+   "category": "Ilk Yardim",
+   "text": "Açık kırmızı renkte ve kalp atımıyla uyumlu olarak fışkıran kanama hangi türdür?",
+   "options": [
+    "Atardamar kanaması",
+    "Toplardamar kanaması",
+    "Kılcal damar kanaması",
+    "İç kanama"
+   ],
+   "correct_index": 0,
+   "explanation": "Fışkırma, kalbin pompaladığı basınçlı kanın göstergesidir.",
+   "rule": "Atardamar kanaması açık kırmızı renkte, kalp atımlarıyla fışkırır ve en tehlikeli kanamadır.",
+   "option_notes": [
+    "Doğru. Atardamar kanı oksijenden zengin, açık kırmızıdır ve fışkırır.",
+    "Toplardamar kanaması koyu renklidir ve düzenli akar.",
+    "Kılcal kanama sızıntı şeklindedir.",
+    "İç kanama vücut içinde olur; dışarıdan fışkırma görülmez."
+   ],
+   "tip": "Fışkırıyorsa atardamar.",
+   "source": "Sağlık Bakanlığı kanamalarda ilk yardım eğitim içeriği",
+   "difficulty": "easy",
+   "tags": [
+    "kanama türleri"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_kanama_01_q02",
+   "lesson_id": "tr_iy_kanama_01",
+   "category": "Ilk Yardim",
+   "text": "Dış kanamaya bastırılan bez kanla ıslandığında ne yapılmalıdır?",
+   "options": [
+    "Islak bez çıkarılıp yerine kuru bez konmalıdır",
+    "Bez kaldırılmadan üzerine yeni bir bez eklenmelidir",
+    "Baskı bırakılıp yaranın hava alması sağlanmalıdır",
+    "Yara suyla yıkanıp kurulanmalıdır"
+   ],
+   "correct_index": 1,
+   "explanation": "Pıhtıyı korumak için bezler üst üste eklenir.",
+   "rule": "İlk bez kanla ıslanırsa kaldırılmadan üzerine yenisi konur ve baskıya devam edilir.",
+   "option_notes": [
+    "Bezi kaldırmak pıhtıyı koparır ve kanamayı artırır.",
+    "Doğru. İlk bezi kaldırmak oluşmaya başlayan pıhtıyı bozar.",
+    "Baskıyı bırakmak kanamanın sürmesine yol açar.",
+    "Aktif kanamada önce kanama durdurulur."
+   ],
+   "tip": "Bez üstüne bez, asla altından çekme.",
+   "source": "Sağlık Bakanlığı kanamalarda ilk yardım eğitim içeriği",
+   "difficulty": "medium",
+   "tags": [
+    "kanama",
+    "baskı"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_kanama_01_q03",
+   "lesson_id": "tr_iy_kanama_01",
+   "category": "Ilk Yardim",
+   "text": "Burun kanamasında doğru ilk yardım uygulaması hangisidir?",
+   "options": [
+    "Oturtup başı hafifçe öne eğerek burun kanatlarını sıkmak",
+    "Sırtüstü yatırıp başı geriye doğru yatırmak",
+    "Burnu sık sık sümkürterek pıhtıları temizlemek",
+    "Burun deliklerine pamuk tıkayıp kişiyi yürütmek"
+   ],
+   "correct_index": 0,
+   "explanation": "Öne eğik baş, kanın boğaza akmasını önler.",
+   "rule": "Burun kanamasında kişi oturtulur, baş hafif öne eğilir ve burun kanatları 10–15 dakika sıkılır.",
+   "option_notes": [
+    "Doğru. Böylece kan yutulmaz ve baskıyla kanama durur.",
+    "Başı geriye yatırmak kanın yutulmasına ve kusmaya yol açar.",
+    "Sümkürmek pıhtıyı bozar ve kanamayı artırır.",
+    "Rehberde tampon uygulaması önerilmez."
+   ],
+   "tip": "Burun kanarsa baş öne.",
+   "source": "Sağlık Bakanlığı kanamalarda ilk yardım eğitim içeriği",
+   "difficulty": "medium",
+   "tags": [
+    "burun kanaması"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_kanama_01_q04",
+   "lesson_id": "tr_iy_kanama_01",
+   "category": "Ilk Yardim",
+   "text": "Burun kanatlarına baskı uygulanmasına rağmen kanama kaç dakikada durmazsa 112 aranmalıdır?",
+   "options": [
+    "2 dakika",
+    "5 dakika",
+    "15 dakika",
+    "60 dakika"
+   ],
+   "correct_index": 2,
+   "explanation": "Uzun süren burun kanaması altta yatan ciddi bir soruna işaret edebilir.",
+   "rule": "Burun kanaması 15 dakikalık baskıya rağmen durmazsa 112 aranır.",
+   "option_notes": [
+    "2 dakika baskının etkisini görmek için çok kısadır.",
+    "5 dakika, rehberdeki 10–15 dakikalık baskı süresinin altındadır.",
+    "Doğru. 15 dakikalık baskıya rağmen süren burun kanamasında 112 aranır.",
+    "Bir saat beklemek ciddi kan kaybına yol açabilir."
+   ],
+   "tip": "On beş dakika sınırı.",
+   "source": "Sağlık Bakanlığı kanamalarda ilk yardım eğitim içeriği",
+   "difficulty": "medium",
+   "tags": [
+    "burun kanaması"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_kanama_01_q05",
+   "lesson_id": "tr_iy_kanama_01",
+   "category": "Ilk Yardim",
+   "text": "Turnike uygulamasıyla ilgili doğru bilgi hangisidir?",
+   "options": [
+    "İnce ip veya tel kullanılarak sıkıca bağlanır",
+    "Uygulama saati yazılır ve sağlık ekibi gelene kadar gevşetilmez",
+    "Her kanamada ilk olarak turnike uygulanır",
+    "Ön kola veya baldıra, eklemin tam üzerine bağlanır"
+   ],
+   "correct_index": 1,
+   "explanation": "Turnike son çaredir ama gerektiğinde hayat kurtarır.",
+   "rule": "Turnike üzeri açık bırakılır, 'T' işareti ve saati yazılır; sağlık ekibi gelene kadar gevşetilmez.",
+   "option_notes": [
+    "İp ve tel dokuları keser; 5–10 cm genişliğinde malzeme kullanılır.",
+    "Doğru. Saat bilgisi tedavi için önemlidir; gevşetmek kanamayı yeniden başlatır.",
+    "İlk tercih doğrudan baskıdır; turnike baskıyla durmayan hayati kanamada kullanılır.",
+    "Turnike üst kol veya uyluğa, eklem dışında uygulanır."
+   ],
+   "tip": "Turnike + saat + dokunma.",
+   "source": "Sağlık Bakanlığı kanamalarda ilk yardım eğitim içeriği",
+   "difficulty": "hard",
+   "tags": [
+    "turnike"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_kanama_01_q06",
+   "lesson_id": "tr_iy_kanama_01",
+   "category": "Ilk Yardim",
+   "text": "Kulağından kan gelen, bilinci açık bir kaza yaralısına ne yapılmalıdır?",
+   "options": [
+    "Kulağa pamuk tıkanarak kanama durdurulur",
+    "Kulak tıkanmadan temiz bezle örtülür ve 112 aranır",
+    "Kulak suyla yıkanarak temizlenir",
+    "Başı sert şekilde sallanarak kanın akması sağlanır"
+   ],
+   "correct_index": 1,
+   "explanation": "Kulak kanaması kafa tabanı kırığının belirtisi olabilir.",
+   "rule": "Kulak kanamasında kulak tıkanmadan temiz bezlerle örtülür ve 112 aranır.",
+   "option_notes": [
+    "Kulağı tıkamak kafa içi basıncı artırabilir; tıkama yapılmaz.",
+    "Doğru. Kulaktan kan ciddi kafa yaralanmasını düşündürür.",
+    "Yıkamak enfeksiyon riskini artırır ve önerilmez.",
+    "Baş ve boyun hareketi omurga yaralanmasını ağırlaştırır."
+   ],
+   "tip": "Kulaktan kan = kafada sorun, kulağı tıkama.",
+   "source": "Sağlık Bakanlığı kanamalarda ilk yardım eğitim içeriği; Sağlık Bakanlığı İlk Yardım Eğitimi: Yaralanmalarda ilk yardım modülü",
+   "difficulty": "hard",
+   "tags": [
+    "kulak kanaması",
+    "kafa"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_kanama_01_q07",
+   "lesson_id": "tr_iy_kanama_01",
+   "category": "Ilk Yardim",
+   "text": "Kopan bir parmağın sağlık kuruluşuna götürülmesi için doğru saklama yöntemi hangisidir?",
+   "options": [
+    "Doğrudan buzun içine gömülür",
+    "Temiz beze sarılıp poşete konur, poşet buzlu suya yerleştirilir",
+    "Bol suyla yıkanıp açıkta bırakılır",
+    "Alkollü bir sıvının içine konur"
+   ],
+   "correct_index": 1,
+   "explanation": "Amaç parçayı soğuk ama donmadan korumaktır.",
+   "rule": "Kopan parça yıkanmadan temiz gazlı beze sarılıp su geçirmez poşete konur; bu poşet su ve buz bulunan ikinci kaba yerleştirilir.",
+   "option_notes": [
+    "Buzla doğrudan temas dokuyu dondurup bozar.",
+    "Doğru. Parça buzla doğrudan temas etmeden soğuk tutulur.",
+    "Parça yıkanmaz ve açıkta bırakılmaz.",
+    "Alkol dokuya zarar verir."
+   ],
+   "tip": "Parça poşette, poşet buzda.",
+   "source": "Sağlık Bakanlığı kanamalarda ilk yardım eğitim içeriği",
+   "difficulty": "medium",
+   "tags": [
+    "uzuv kopması"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_sok_01_q01",
+   "lesson_id": "tr_iy_sok_01",
+   "category": "Ilk Yardim",
+   "text": "Aşağıdakilerden hangisi şok belirtisidir?",
+   "options": [
+    "Hızlı ve zayıf nabız, soğuk ve nemli cilt",
+    "Yavaş ve güçlü nabız, sıcak ve kuru cilt",
+    "Yüzde kızarma ve aşırı enerji",
+    "Normal nabız ve pembe tırnaklar"
+   ],
+   "correct_index": 0,
+   "explanation": "Vücut kan kaybını telafi etmek için kalbi hızlandırır ve deriden kanı çeker.",
+   "rule": "Şokta nabız hızlı ve zayıf; cilt soğuk, solgun ve nemli; solunum hızlı ve yüzeyseldir.",
+   "option_notes": [
+    "Doğru. Şokta dolaşım bozulduğu için nabız hızlanır ve cilt soğur.",
+    "Bu tablo şokla uyumlu değildir; sıcak-kuru cilt sıcak çarpmasında görülür.",
+    "Şokta cilt solgundur ve kişi halsizdir.",
+    "Şokta tırnak ve dudaklarda morarma görülür."
+   ],
+   "tip": "Soğuk, solgun, nemli, hızlı = şok.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Şok ve göğüs ağrılarında ilk yardım modülü",
+   "difficulty": "easy",
+   "tags": [
+    "şok"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_sok_01_q02",
+   "lesson_id": "tr_iy_sok_01",
+   "category": "Ilk Yardim",
+   "text": "Şoktaki bir kişiye ilk yardımda aşağıdakilerden hangisi yapılmamalıdır?",
+   "options": [
+    "Üzerini örterek ısı kaybını önlemek",
+    "Sıkan giysilerini gevşetmek",
+    "Susadığını söylediği için su içirmek",
+    "Bilinç ve solunumunu düzenli aralıklarla kontrol etmek"
+   ],
+   "correct_index": 2,
+   "explanation": "Şoktaki kişi ameliyat gerektirebilir ve kusma riski taşır.",
+   "rule": "Şokta yiyecek ve içecek verilmez; bilinç ve yaşam bulguları 2–3 dakikada bir kontrol edilir.",
+   "option_notes": [
+    "Isı kaybını önlemek şokta doğru bir uygulamadır.",
+    "Sıkan giysileri gevşetmek dolaşımı kolaylaştırır.",
+    "Doğru. Şoktaki kişiye yiyecek ve içecek verilmez.",
+    "Düzenli kontrol, kötüleşmeyi erken fark ettirir."
+   ],
+   "tip": "Şokta ağızdan sıfır.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Şok ve göğüs ağrılarında ilk yardım modülü",
+   "difficulty": "medium",
+   "tags": [
+    "şok"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_sok_01_q03",
+   "lesson_id": "tr_iy_sok_01",
+   "category": "Ilk Yardim",
+   "text": "Kalp krizi şüphesi olan ve şok belirtileri gösteren kişide bacakların kaldırılmasıyla ilgili doğru bilgi hangisidir?",
+   "options": [
+    "Bacaklar mutlaka 90 derece kaldırılır",
+    "Yalnız baş aşağıda olacak şekilde kaldırılır",
+    "Bacaklar kaldırılıp sıcak su torbasıyla ısıtılır",
+    "Bacaklar kaldırılmaz"
+   ],
+   "correct_index": 3,
+   "explanation": "Bacakları kaldırmak kalbe dönen kanı artırır; zayıf kalp bunu kaldıramayabilir.",
+   "rule": "Şokta yaralanma veya kalp krizi şüphesi varsa bacaklar kaldırılmaz.",
+   "option_notes": [
+    "Kalp krizinde bacak kaldırmak zorlanan kalbe ek yük bindirir.",
+    "Kalp krizinde baş aşağı pozisyon solunumu zorlaştırır.",
+    "Kalp krizinde bacak kaldırma önerilmez.",
+    "Doğru. Yaralanma veya kalp krizi şüphesinde bacaklar kaldırılmaz."
+   ],
+   "tip": "Kalp yorgunsa bacak yerde.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Şok ve göğüs ağrılarında ilk yardım modülü",
+   "difficulty": "hard",
+   "tags": [
+    "şok",
+    "kalp krizi"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_sok_01_q04",
+   "lesson_id": "tr_iy_sok_01",
+   "category": "Ilk Yardim",
+   "text": "Ani göğüs ağrısı çeken ve bilinci açık bir kişiye hangi pozisyon verilir?",
+   "options": [
+    "Yüzüstü yatış",
+    "Baş aşağı, bacaklar yukarıda yatış",
+    "Ayakta yürütme",
+    "Yarı oturur pozisyon"
+   ],
+   "correct_index": 3,
+   "explanation": "Kalp krizi şüphesinde kişi hareket ettirilmez, dinlendirilir.",
+   "rule": "Göğüs ağrısı olan kişi rahat ettiği yarı oturur pozisyonda oturtulur ve hareket etmemesi istenir.",
+   "option_notes": [
+    "Yüzüstü yatış nefes almayı zorlaştırır.",
+    "Bu pozisyon kalbe yük bindirir.",
+    "Hareket kalbin oksijen ihtiyacını artırır.",
+    "Doğru. Bu pozisyon solunumu kolaylaştırır ve kalbin yükünü azaltır."
+   ],
+   "tip": "Göğüs ağrısı: yarı otur, kımıldama.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Şok ve göğüs ağrılarında ilk yardım modülü",
+   "difficulty": "medium",
+   "tags": [
+    "göğüs ağrısı"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_sok_01_q05",
+   "lesson_id": "tr_iy_sok_01",
+   "category": "Ilk Yardim",
+   "text": "Ani başlayan ve sol kola yayılan göğüs ağrısında ilk yapılacak iş hangisidir?",
+   "options": [
+    "Kişiyi yürüyüş yaptırarak rahatlatmak",
+    "Ağrının kendiliğinden geçmesi için birkaç saat beklemek",
+    "112'yi aramak",
+    "Kişiye ağır bir yemek yedirmek"
+   ],
+   "correct_index": 2,
+   "explanation": "Kalp krizi belirtilerinde gecikme ölüm riskini artırır.",
+   "rule": "Ani göğüs ağrısında öncelikle 112 aranır.",
+   "option_notes": [
+    "Yürümek kalbin yükünü artırır.",
+    "Beklemek kalp kasında kalıcı hasara yol açar.",
+    "Doğru. Kalp krizinde zaman kalp kasıdır; hemen 112 aranır.",
+    "Yemek yedirmek kalbe yük bindirir ve kusma riskini artırır."
+   ],
+   "tip": "Göğüs sıkışırsa önce telefon.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Şok ve göğüs ağrılarında ilk yardım modülü",
+   "difficulty": "easy",
+   "tags": [
+    "göğüs ağrısı",
+    "112"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_sok_01_q06",
+   "lesson_id": "tr_iy_sok_01",
+   "category": "Ilk Yardim",
+   "text": "Şoktaki bilinci açık yaralının bilinç ve yaşam bulguları hangi sıklıkla kontrol edilmelidir?",
+   "options": [
+    "2–3 dakikada bir",
+    "Saatte bir",
+    "Yalnız ambulans geldiğinde",
+    "Kontrol gerekmez"
+   ],
+   "correct_index": 0,
+   "explanation": "Şok dinamik bir durumdur; bilinç ve solunum her an değişebilir.",
+   "rule": "Şokta bilinç ve yaşam bulguları 2–3 dakikada bir kontrol edilir; bilinç kapanırsa derlenme pozisyonu verilir.",
+   "option_notes": [
+    "Doğru. Rehber şokta bu sıklıkta kontrol önerir.",
+    "Saatte bir kontrol hızlı kötüleşmeyi kaçırır.",
+    "Ambulansa kadar kontrol sürdürülür.",
+    "Şok hızla kötüleşebilir; izlem şarttır."
+   ],
+   "tip": "Şokta gözün hastadan ayrılmasın.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Şok ve göğüs ağrılarında ilk yardım modülü",
+   "difficulty": "hard",
+   "tags": [
+    "şok"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_yara_01_q01",
+   "lesson_id": "tr_iy_yara_01",
+   "category": "Ilk Yardim",
+   "text": "Boyun omurlarında yaralanma şüphesi olan, bilinci açık bir kaza yaralısına ne yapılmalıdır?",
+   "options": [
+    "Bulunduğu pozisyonda hareketsiz tutulmalı, baş ve boyun sabitlenmelidir",
+    "Hemen ayağa kaldırılıp yürütülmelidir",
+    "Başı öne arkaya hareket ettirilerek ağrı yeri bulunmalıdır",
+    "Oturtulup sırtı sıvazlanarak rahatlatılmalıdır"
+   ],
+   "correct_index": 0,
+   "explanation": "Omurga şüphesinde en iyi ilk yardım hareketsizliktir.",
+   "rule": "Boyun ve omurga yaralanmalarında yaralı bulunduğu pozisyonda hareketsiz tutulur; yalnız hemen tehlike varsa taşınır.",
+   "option_notes": [
+    "Doğru. Gereksiz hareket omurilik hasarına yol açabilir.",
+    "Yürütmek omurilik hasarını kalıcı hâle getirebilir.",
+    "Baş hareketleri omurgaya zarar verir.",
+    "Oturtmak omurgayı yükler; hareketsizlik esastır."
+   ],
+   "tip": "Omurga şüphesi = kıpırdatma.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Yaralanmalarda ilk yardım modülü",
+   "difficulty": "easy",
+   "tags": [
+    "omurga"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_yara_01_q02",
+   "lesson_id": "tr_iy_yara_01",
+   "category": "Ilk Yardim",
+   "text": "Bacağına metal bir çubuk saplanmış yaralıya ne yapılmalıdır?",
+   "options": [
+    "Çubuk hızla çekilip yara bastırılmalıdır",
+    "Çubuk çıkarılmadan, etrafı rulo bezlerle desteklenerek sabitlenmelidir",
+    "Çubuk döndürülerek yavaşça dışarı alınmalıdır",
+    "Çubuğun dışta kalan kısmı kesilip yara kapatılmalıdır"
+   ],
+   "correct_index": 1,
+   "explanation": "Saplanmış cismi yalnız sağlık ekibi hastane şartlarında çıkarır.",
+   "rule": "Saplanmış bir cisim kesinlikle çıkarılmaz; temiz bez rulolarıyla yerinde sabitlenir.",
+   "option_notes": [
+    "Çubuğu çekmek ciddi kanamaya ve doku hasarına yol açar.",
+    "Doğru. Saplanan cisim tıkaç görevi görür; çıkarılırsa kanama artar.",
+    "Döndürmek dokuya daha çok zarar verir.",
+    "Kesme sırasında cisim hareket eder ve hasarı artırır."
+   ],
+   "tip": "Saplanan kalır, etrafı sarılır.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Yaralanmalarda ilk yardım modülü",
+   "difficulty": "medium",
+   "tags": [
+    "saplanmış cisim"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_yara_01_q03",
+   "lesson_id": "tr_iy_yara_01",
+   "category": "Ilk Yardim",
+   "text": "Karın bölgesinden delici bir yaralanmayla bağırsakları dışarı çıkmış bir yaralıya yapılacak uygulama hangisidir?",
+   "options": [
+    "Organlar dikkatlice karın içine geri yerleştirilir",
+    "Organlar içeri itilmeden nemli temiz bezle örtülür",
+    "Organların üzerine kuru pamuk bastırılır",
+    "Yaralıya ağrısını azaltmak için su içirilir"
+   ],
+   "correct_index": 1,
+   "explanation": "Nemli örtü organların kurumasını önler.",
+   "rule": "Dışarı çıkan organlara dokunulmaz, içeri itilmez; nemli temiz bezle, ardından streç film veya folyo ile örtülüp bandajlanır.",
+   "option_notes": [
+    "İçeri itmek enfeksiyona ve organ hasarına yol açar.",
+    "Doğru. Organlar nemli bezle, üzerine streç film konarak örtülür.",
+    "Kuru pamuk organlara yapışır ve zarar verir.",
+    "Karın yaralanmasında su dahil hiçbir şey verilmez."
+   ],
+   "tip": "Dışarıdaysa dışarıda kalsın, nemli örtülsün.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Yaralanmalarda ilk yardım modülü",
+   "difficulty": "hard",
+   "tags": [
+    "karın yaralanması"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_yara_01_q04",
+   "lesson_id": "tr_iy_yara_01",
+   "category": "Ilk Yardim",
+   "text": "Açık göğüs yarası olan, bilinci açık yaralı hangi pozisyonda tutulmalıdır?",
+   "options": [
+    "Baş aşağı pozisyonda",
+    "Yarı oturur pozisyonda",
+    "Yüzüstü, göğsü yere bastırılarak",
+    "Ayakta, yürüyerek"
+   ],
+   "correct_index": 1,
+   "explanation": "Göğüs yaralanmalarında solunum rahatlığı önceliklidir.",
+   "rule": "Açık göğüs yaralanmasında yaralı yarı oturur pozisyonda ve sakin tutulur; yara gevşekçe örtülür.",
+   "option_notes": [
+    "Baş aşağı pozisyon nefes almayı zorlaştırır.",
+    "Doğru. Yarı oturur pozisyon nefes almayı kolaylaştırır.",
+    "Göğse baskı solunumu engeller.",
+    "Hareket kanamayı ve nefes darlığını artırır."
+   ],
+   "tip": "Göğüs yarası: yarı otur.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Yaralanmalarda ilk yardım modülü",
+   "difficulty": "medium",
+   "tags": [
+    "göğüs yaralanması"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_yara_01_q05",
+   "lesson_id": "tr_iy_yara_01",
+   "category": "Ilk Yardim",
+   "text": "Kafasını çarpan ve kısa süre sonra 'iyiyim' diyen kişi için doğru yaklaşım hangisidir?",
+   "options": [
+    "İyi göründüğü için hiçbir şey yapılmasına gerek yoktur",
+    "Uyuması sağlanıp sabaha kadar beklenmelidir",
+    "Ciddi beyin hasarı gelişebileceği için sağlık kuruluşuna götürülmelidir",
+    "Ağrı kesici verilip araç kullanmasına izin verilmelidir"
+   ],
+   "correct_index": 2,
+   "explanation": "Kafa yaralanmalarında 'iyi görünmek' güvenilir bir ölçüt değildir.",
+   "rule": "Kafaya darbe alan kişi iyi görünse bile ciddi beyin hasarı olabilir; sağlık kuruluşuna götürülmelidir.",
+   "option_notes": [
+    "Kafa içi kanama saatler sonra belirti verebilir.",
+    "Uyku, kötüleşmenin fark edilmesini geciktirir.",
+    "Doğru. Kafa darbesinden sonra belirtiler gecikebilir.",
+    "İlaç vermek ilk yardımcının görevi değildir ve araç kullanmak risklidir."
+   ],
+   "tip": "Kafa darbesi = doktor kontrolü.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Yaralanmalarda ilk yardım modülü",
+   "difficulty": "easy",
+   "tags": [
+    "baş yaralanması"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_yara_01_q06",
+   "lesson_id": "tr_iy_yara_01",
+   "category": "Ilk Yardim",
+   "text": "Darbeyle yerinden çıkan bir dişin sağlık kuruluşuna götürülmesi için doğru davranış hangisidir?",
+   "options": [
+    "Kökünü fırçalayıp iyice temizlemek",
+    "Peçeteye sarıp kuru olarak taşımak",
+    "Alkolle dezenfekte etmek",
+    "Kökünden tutmadan süt veya tükürük içinde taşımak"
+   ],
+   "correct_index": 3,
+   "explanation": "Diş kökündeki canlı doku, nemli ortamda korunursa diş yeniden tutunabilir.",
+   "rule": "Kopan diş kökünden tutulmaz ve temizlenmez; streç film, tükürük, süt veya yumurta akı içinde diş hekimine götürülür.",
+   "option_notes": [
+    "Kökü temizlemek yeniden tutunmayı sağlayan dokuyu bozar.",
+    "Kuru ortam kök hücrelerini öldürür.",
+    "Alkol kök dokusuna zarar verir.",
+    "Doğru. Diş kökü korunarak nemli ortamda taşınır."
+   ],
+   "tip": "Diş sütte, el kökte değil.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Yaralanmalarda ilk yardım modülü",
+   "difficulty": "hard",
+   "tags": [
+    "diş"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_kirik_01_q01",
+   "lesson_id": "tr_iy_kirik_01",
+   "category": "Ilk Yardim",
+   "text": "Kemiğin deriyi delerek dışarı çıktığı kırık türü hangisidir?",
+   "options": [
+    "Kapalı kırık",
+    "Burkulma",
+    "Açık kırık",
+    "Zorlanma"
+   ],
+   "correct_index": 2,
+   "explanation": "Açık kırıkta enfeksiyon riski yüksektir.",
+   "rule": "Açık kırıkta cilt sağlam değildir, kemik veya parçaları görülebilir.",
+   "option_notes": [
+    "Kapalı kırıkta cilt sağlamdır.",
+    "Burkulma eklem bağlarının yaralanmasıdır; kemik kırılmaz.",
+    "Doğru. Açık kırıkta cilt bütünlüğü bozulmuştur.",
+    "Zorlanma kas liflerinin yaralanmasıdır."
+   ],
+   "tip": "Deri açıksa kırık da açık.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Kırık, çıkık ve burkulmalarda ilk yardım modülü",
+   "difficulty": "easy",
+   "tags": [
+    "kırık"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_kirik_01_q02",
+   "lesson_id": "tr_iy_kirik_01",
+   "category": "Ilk Yardim",
+   "text": "Kolunda şekil bozukluğu olan ve kırık şüphesi bulunan yaralıya ne yapılmalıdır?",
+   "options": [
+    "Kol çekilerek kemik yerine oturtulmalıdır",
+    "Kola masaj yapılarak ağrı azaltılmalıdır",
+    "Kol sıcak suya batırılmalıdır",
+    "Şekil bozukluğu düzeltilmeden kol sabitlenmelidir"
+   ],
+   "correct_index": 3,
+   "explanation": "Amaç kırık uçlarının hareketini önlemektir.",
+   "rule": "Kırıkta şekil bozukluğu düzeltilmeye çalışılmaz; yaralı bölge bandaj veya atelle sabitlenir.",
+   "option_notes": [
+    "Kemiği oturtmaya çalışmak damar ve sinirlere zarar verir.",
+    "Masaj kırık uçlarını hareket ettirir.",
+    "Sıcak uygulama şişliği artırır.",
+    "Doğru. Kırık bölge bulunduğu şekliyle atel veya askıyla sabitlenir."
+   ],
+   "tip": "Kırığı düzeltme, kıpırdatma.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Kırık, çıkık ve burkulmalarda ilk yardım modülü",
+   "difficulty": "medium",
+   "tags": [
+    "kırık",
+    "atel"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_kirik_01_q03",
+   "lesson_id": "tr_iy_kirik_01",
+   "category": "Ilk Yardim",
+   "text": "Çıkık şüphesi olan bir omuz eklemine ilk yardımda ne yapılır?",
+   "options": [
+    "Kol sertçe çekilerek eklem yerine oturtulur",
+    "Eklem ileri geri hareket ettirilerek kontrol edilir",
+    "Sıcak kompres uygulanıp masaj yapılır",
+    "Eklem bulunduğu konumda sabitlenir, yerine oturtulmaz"
+   ],
+   "correct_index": 3,
+   "explanation": "Çıkık ile kırık ayırt edilemeyebilir; bu yüzden müdahale sabitlemeyle sınırlıdır.",
+   "rule": "Çıkıkta eklem hareket ettirilmez, yardım gelene kadar sabit tutulur; yerine oturtulmaya çalışılmaz.",
+   "option_notes": [
+    "Bu işlem yalnız sağlık personelince yapılır.",
+    "Hareket ağrıyı ve hasarı artırır.",
+    "Sıcak ve masaj şişliği artırır.",
+    "Doğru. Yerine oturtma girişimi ek hasara yol açar."
+   ],
+   "tip": "Çıkığı doktor takar.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Kırık, çıkık ve burkulmalarda ilk yardım modülü",
+   "difficulty": "medium",
+   "tags": [
+    "çıkık"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_kirik_01_q04",
+   "lesson_id": "tr_iy_kirik_01",
+   "category": "Ilk Yardim",
+   "text": "Burkulan ayak bileğine buz uygulamasıyla ilgili doğru bilgi hangisidir?",
+   "options": [
+    "Doğrudan cilde, saatlerce uygulanır",
+    "Bir beze sarılarak ve en fazla 20 dakika uygulanır",
+    "Buz yerine sıcak su torbası konur",
+    "Buzla birlikte bölgeye masaj yapılır"
+   ],
+   "correct_index": 1,
+   "explanation": "Soğuk uygulama şişliği ve ağrıyı azaltır; aşırısı dokuya zarar verir.",
+   "rule": "Buz bezle sarılarak uygulanır, doğrudan cilde temas ettirilmez ve 20 dakikadan fazla uygulanmaz.",
+   "option_notes": [
+    "Doğrudan ve uzun süreli buz soğuk yanığına yol açar.",
+    "Doğru. Buz cilde doğrudan değmez ve süre 20 dakikayı geçmez.",
+    "Sıcak uygulama şişliği artırır.",
+    "Burkulmada masaj yapılmaz."
+   ],
+   "tip": "Buz bezde, süre 20.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Kırık, çıkık ve burkulmalarda ilk yardım modülü",
+   "difficulty": "hard",
+   "tags": [
+    "burkulma",
+    "buz"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_kirik_01_q05",
+   "lesson_id": "tr_iy_kirik_01",
+   "category": "Ilk Yardim",
+   "text": "Atel uygulandıktan sonra ön kolun 10 dakikada bir kontrol edilmesinin amacı nedir?",
+   "options": [
+    "Kırığın kaynayıp kaynamadığını görmek",
+    "Ateli her kontrolde çıkarıp yeniden bağlamak",
+    "Kola masaj yapma zamanını belirlemek",
+    "Dolaşımın bozulup bozulmadığını (solukluk, morarma, uyuşma) anlamak"
+   ],
+   "correct_index": 3,
+   "explanation": "Solukluk, soğukluk, morarma ve uyuşma dolaşım bozukluğunun işaretidir.",
+   "rule": "Atel ve bandaj altındaki dolaşım kontrol edilir; el ve parmaklar solukluk, soğukluk, morarma ve uyuşma yönünden izlenir.",
+   "option_notes": [
+    "Kırık dakikalar içinde kaynamaz.",
+    "Ateli sürekli çıkarmak kırığı hareket ettirir.",
+    "Kırıkta masaj yapılmaz.",
+    "Doğru. Sıkı atel dolaşımı engelleyebilir."
+   ],
+   "tip": "Atel sıkıysa parmak morarır.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Kırık, çıkık ve burkulmalarda ilk yardım modülü",
+   "difficulty": "medium",
+   "tags": [
+    "atel",
+    "dolaşım"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_iy_kirik_01_q06",
+   "lesson_id": "tr_iy_kirik_01",
+   "category": "Ilk Yardim",
+   "text": "Kemiğin kırık olup olmadığından emin olunamıyorsa ilk yardımcı nasıl davranmalıdır?",
+   "options": [
+    "Bölgeyi zorlayarak hareket ettirip kontrol etmelidir",
+    "Kırık yokmuş gibi yaralıyı yürütmelidir",
+    "Kırık varmış gibi davranmalıdır",
+    "Röntgen çekilene kadar hiçbir şey yapmamalıdır"
+   ],
+   "correct_index": 2,
+   "explanation": "Fazla önlem, eksik önlemden her zaman daha güvenlidir.",
+   "rule": "Kemiğin kırılıp kırılmadığından emin değilseniz kırık kabul edin.",
+   "option_notes": [
+    "Zorlamak var olan kırığı ağırlaştırır.",
+    "Yürütmek kırığı yerinden oynatabilir.",
+    "Doğru. Şüphede kırık kabul edilip sabitleme yapılır.",
+    "İlk yardımcı sabitleme yaparak hasarı önler."
+   ],
+   "tip": "Şüphe varsa kırık var.",
+   "source": "Sağlık Bakanlığı İlk Yardım Eğitimi: Kırık, çıkık ve burkulmalarda ilk yardım modülü",
+   "difficulty": "easy",
+   "tags": [
+    "kırık"
+   ],
+   "visual_key": null
+  }
+ ]
+}
