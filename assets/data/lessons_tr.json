@@ -1256,5 +1256,99 @@
    "Araç Muayene İstasyonlarının Açılması, İşletilmesi ve Araç Muayenesi Hakkında Yönetmelik md. 14",
    "7574 sayılı Kanun md. 12 (KTK md. 48)"
   ]
+ },
+ {
+  "id": "tr_cevre_01",
+  "category": "Trafik ve Cevre",
+  "module": "Trafik ve Çevre",
+  "order": 28,
+  "title": "Taşıtların çevreye etkileri",
+  "minutes": 8,
+  "summary": "Egzoz gazlarının içerdiği zararlı maddeleri, gürültü kirliliğini ve atık yağ, akü ve lastik gibi taşıt atıklarının doğru yönetimini açıklar.",
+  "sections": [
+   {
+    "heading": "Egzoz gazları ve hava kirliliği",
+    "body": "Taşıtlar hava kirliliğinin önemli kaynaklarındandır. Egzoz gazında renksiz ve kokusuz olduğu için özellikle kapalı ortamda tehlikeli olan karbonmonoksit, asit yağmurlarına ve solunum sorunlarına yol açan azot oksitler, yanmamış hidrokarbonlar ve özellikle dizel motorlarda görülen partikül maddeler bulunur. Katalitik konvertör bu gazların bir kısmını daha az zararlı gazlara dönüştürür. Kapalı garajda motoru çalışır hâlde bırakmak karbonmonoksit zehirlenmesine yol açabilir.",
+    "bullets": [
+     "Karbonmonoksit: renksiz, kokusuz, zehirli.",
+     "Katalitik konvertör zararlı gazları azaltır.",
+     "Kapalı garajda motor çalıştırma."
+    ]
+   },
+   {
+    "heading": "Gürültü ve taşıt atıkları",
+    "body": "Gereksiz korna, değiştirilmiş veya delik egzoz ve yüksek sesle müzik gürültü kirliliği yaratır; gürültü insanlarda stres, uykusuzluk ve dikkat kaybına yol açar. Kullanılmış motor yağı toprağa, kanalizasyona veya suya dökülmez, yetkili toplama noktalarına (servis, akaryakıt istasyonu) teslim edilir. Ömrünü tamamlamış akü ve lastikler de çöpe atılmaz, satıcılara veya lisanslı toplama noktalarına verilir; araçtan yola çöp ve sigara izmariti atmak yasaktır.",
+    "bullets": [
+     "Atık yağ yetkili noktaya.",
+     "Akü ve lastik çöpe değil, geri dönüşüme.",
+     "Yola izmarit atmak yasak."
+    ]
+   }
+  ],
+  "key_points": [
+   "Egzozdaki karbonmonoksit renksiz ve kokusuzdur.",
+   "Atık motor yağı yetkili toplama noktasına verilir.",
+   "Gereksiz korna ve değiştirilmiş egzoz gürültü kirliliğidir."
+  ],
+  "exam_tips": [
+   "Çevre sorularında doğru cevap genellikle 'geri dönüşüm / yetkili nokta' içerir.",
+   "Katalitik konvertörün işlevi egzoz gazlarını temizlemektir."
+  ],
+  "tags": [
+   "çevre",
+   "egzoz",
+   "atık"
+  ],
+  "sources": [
+   "MEB MTSK Trafik ve Çevre Bilgisi dersi (çevre kirliliği)",
+   "2872 sayılı Çevre Kanunu",
+   "Karayolları Trafik Yönetmeliği md. 144 ve 145"
+  ]
+ },
+ {
+  "id": "tr_cevre_02",
+  "category": "Trafik ve Cevre",
+  "module": "Trafik ve Çevre",
+  "order": 29,
+  "title": "Ekonomik ve çevreci sürüş",
+  "minutes": 8,
+  "summary": "Yakıt tüketimini ve emisyonu azaltan sürüş alışkanlıklarını; lastik basıncı, vites, rölanti, yük ve hız yönetimini öğretir.",
+  "sections": [
+   {
+    "heading": "Sürüş alışkanlıkları",
+    "body": "Ani kalkış ve sert frenden kaçınmak, trafiği önceden okuyarak akıcı sürmek ve sabit hızla gitmek yakıt tüketimini belirgin biçimde azaltır. Motoru gereksiz yere yüksek devirde çalıştırmamak, uygun zamanda üst vitese geçmek ve uzun beklemelerde motoru rölantide bırakmamak da tasarruf sağlar. Hız arttıkça hava direnci hızla büyüdüğünden yüksek hızlar yakıt tüketimini önemli ölçüde artırır.",
+    "bullets": [
+     "Yumuşak kalkış, erken üst vites.",
+     "Uzun beklemede motoru kapat.",
+     "Yüksek hız = yüksek tüketim."
+    ]
+   },
+   {
+    "heading": "Araç bakımı ve yük",
+    "body": "Düşük lastik basıncı yuvarlanma direncini artırır, yakıt tüketimini yükseltir ve lastiğin erken aşınmasına yol açar; basınç lastikler soğukken ve üretici değerlerine göre kontrol edilir. Bagajda gereksiz yük taşımak ve kullanılmayan tavan bagajını sökmemek tüketimi artırır. Hava filtresi, buji ve motor yağı gibi bakımların zamanında yapılması yanmayı iyileştirir ve emisyonu düşürür. Klima da motora ek yük bindirir; gereksiz kullanılmamalıdır.",
+    "bullets": [
+     "Lastik basıncı düşükse tüketim artar.",
+     "Gereksiz yük ve tavan bagajı tüketimi artırır.",
+     "Zamanında bakım = temiz egzoz."
+    ]
+   }
+  ],
+  "key_points": [
+   "Ani hızlanma ve sert fren yakıt tüketimini artırır.",
+   "Düşük lastik basıncı tüketimi artırır.",
+   "Gereksiz yük ve tavan bagajı tüketimi artırır."
+  ],
+  "exam_tips": [
+   "Ekonomik sürüş sorularında 'akıcı, öngörülü, sabit hız' cevabı aranır.",
+   "Lastik basıncı soğukken ölçülür."
+  ],
+  "tags": [
+   "ekonomik sürüş",
+   "yakıt"
+  ],
+  "sources": [
+   "MEB MTSK Trafik ve Çevre Bilgisi dersi (çevre kirliliği)",
+   "MEB MTSK Araç Tekniği dersi (lastikler)"
+  ]
  }
 ]
