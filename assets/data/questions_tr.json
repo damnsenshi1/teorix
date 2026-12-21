@@ -6971,7 +6971,7 @@
   "options": [
    "Islak bez çıkarılıp yerine kuru bez konmalıdır",
    "Bez kaldırılmadan üzerine yeni bir bez eklenmelidir",
-   "Baskı bırakılıp yaranın hava alması sağlanmalıdır",
+   "Baskı tamamen bırakılıp yaranın bir süre hava alması sağlanmalıdır",
    "Yara suyla yıkanıp kurulanmalıdır"
   ],
   "correct_index": 1,
@@ -7001,7 +7001,7 @@
    "Oturtup başı hafifçe öne eğerek burun kanatlarını sıkmak",
    "Sırtüstü yatırıp başı geriye doğru yatırmak",
    "Burnu sık sık sümkürterek pıhtıları temizlemek",
-   "Burun deliklerine pamuk tıkayıp kişiyi yürütmek"
+   "Burun deliklerine pamuk tıkayıp kişiyi biraz yürüterek rahatlatmak"
   ],
   "correct_index": 0,
   "explanation": "Öne eğik baş, kanın boğaza akmasını önler.",
@@ -7140,7 +7140,7 @@
   "text": "Aşağıdakilerden hangisi şok belirtisidir?",
   "options": [
    "Hızlı ve zayıf nabız, soğuk ve nemli cilt",
-   "Yavaş ve güçlü nabız, sıcak ve kuru cilt",
+   "Yavaş ve güçlü nabız, sıcak, kırmızı ve kuru cilt",
    "Yüzde kızarma ve aşırı enerji",
    "Normal nabız ve pembe tırnaklar"
   ],
@@ -7449,7 +7449,7 @@
   "category": "Ilk Yardim",
   "text": "Darbeyle yerinden çıkan bir dişin sağlık kuruluşuna götürülmesi için doğru davranış hangisidir?",
   "options": [
-   "Kökünü fırçalayıp iyice temizlemek",
+   "Kökünü diş fırçasıyla fırçalayıp iyice temizlemek",
    "Peçeteye sarıp kuru olarak taşımak",
    "Alkolle dezenfekte etmek",
    "Kökünden tutmadan süt veya tükürük içinde taşımak"
@@ -7505,7 +7505,7 @@
   "category": "Ilk Yardim",
   "text": "Kolunda şekil bozukluğu olan ve kırık şüphesi bulunan yaralıya ne yapılmalıdır?",
   "options": [
-   "Kol çekilerek kemik yerine oturtulmalıdır",
+   "Kol hafifçe çekilerek kemik hemen yerine oturtulmalıdır",
    "Kola masaj yapılarak ağrı azaltılmalıdır",
    "Kol sıcak suya batırılmalıdır",
    "Şekil bozukluğu düzeltilmeden kol sabitlenmelidir"
@@ -7535,7 +7535,7 @@
   "text": "Çıkık şüphesi olan bir omuz eklemine ilk yardımda ne yapılır?",
   "options": [
    "Kol sertçe çekilerek eklem yerine oturtulur",
-   "Eklem ileri geri hareket ettirilerek kontrol edilir",
+   "Eklem ileri geri hareket ettirilerek hareket açıklığı kontrol edilir",
    "Sıcak kompres uygulanıp masaj yapılır",
    "Eklem bulunduğu konumda sabitlenir, yerine oturtulmaz"
   ],
@@ -7565,7 +7565,7 @@
    "Doğrudan cilde, saatlerce uygulanır",
    "Bir beze sarılarak ve en fazla 20 dakika uygulanır",
    "Buz yerine sıcak su torbası konur",
-   "Buzla birlikte bölgeye masaj yapılır"
+   "Buzla birlikte bölgeye dairesel hareketlerle masaj yapılır"
   ],
   "correct_index": 1,
   "explanation": "Soğuk uygulama şişliği ve ağrıyı azaltır; aşırısı dokuya zarar verir.",
@@ -7602,7 +7602,7 @@
   "option_notes": [
    "Kırık dakikalar içinde kaynamaz.",
    "Ateli sürekli çıkarmak kırığı hareket ettirir.",
-   "Kırıkta masaj yapılmaz.",
+   "Kırıkta masaj yapılmaz; kırık uçları hareket eder.",
    "Doğru. Sıkı atel dolaşımı engelleyebilir."
   ],
   "tip": "Atel sıkıysa parmak morarır.",
