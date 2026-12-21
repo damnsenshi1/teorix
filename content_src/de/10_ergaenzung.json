@@ -1,0 +1,540 @@
+{
+ "lessons": [
+  {
+   "id": "de_gef_04",
+   "category": "Gefahrenlehre",
+   "module": "Verkehrsteilnehmer",
+   "order": 0,
+   "title": "Lkw, Motorräder, Straßenbahnen und der tote Winkel",
+   "minutes": 8,
+   "summary": "Gefahren durch große Fahrzeuge und tote Winkel, die Einschätzung von Motorrädern und das Verhalten an Straßenbahnhaltestellen.",
+   "sections": [
+    {
+     "heading": "Toter Winkel",
+     "body": "Jedes Fahrzeug hat Bereiche, die der Fahrer weder direkt noch über die Spiegel sieht. Beim Pkw liegt der tote Winkel schräg hinten links und rechts – deshalb gehört vor jedem Fahrstreifenwechsel und Abbiegen der Schulterblick dazu. Bei Lkw und Bussen sind die toten Winkel viel größer, besonders rechts neben dem Fahrerhaus. Lkw über 3,5 t dürfen innerorts nur mit Schrittgeschwindigkeit rechts abbiegen, wenn mit geradeaus fahrendem Radverkehr oder Fußgängern zu rechnen ist (§ 9 Abs. 6 StVO).",
+     "bullets": [
+      "Neben einem Lkw nicht im toten Winkel verweilen",
+      "Schulterblick vor jedem Spurwechsel"
+     ]
+    },
+    {
+     "heading": "Motorräder und Straßenbahnen",
+     "body": "Motorräder sind schmal und werden leicht übersehen; ihre Geschwindigkeit und Entfernung werden oft unterschätzt. Beim Überholen von Lkw und auf Brücken kann Seitenwind das Auto versetzen – Lenkrad fest halten und Tempo anpassen. Halten Straßenbahnen an Haltestellen ohne Haltestelleninsel, darf rechts nur mit Schrittgeschwindigkeit und so vorbeigefahren werden, dass Ein- und Aussteigende nicht gefährdet werden; notfalls muss man warten (§ 20 Abs. 2 StVO).",
+     "bullets": []
+    }
+   ],
+   "key_points": [
+    "Schulterblick deckt den toten Winkel des Pkw ab.",
+    "Lkw über 3,5 t: innerorts Rechtsabbiegen mit Schrittgeschwindigkeit, wenn mit Rad- oder Fußverkehr zu rechnen ist.",
+    "Straßenbahn an Haltestelle mit Fahrgästen: rechts nur Schrittgeschwindigkeit."
+   ],
+   "exam_tips": [
+    "In Bildfragen mit Lkw und Radfahrern ist fast immer der tote Winkel das Thema."
+   ],
+   "tags": [
+    "Toter Winkel",
+    "Lkw",
+    "Motorrad",
+    "Straßenbahn"
+   ],
+   "sources": [
+    "§ 9 Abs. 6 StVO",
+    "§ 20 Abs. 2 StVO",
+    "§ 7 Abs. 5 StVO"
+   ]
+  },
+  {
+   "id": "de_bes_04",
+   "category": "Besondere Situationen",
+   "module": "Notfälle im Verkehr",
+   "order": 0,
+   "title": "Nachtfahrt, Tunnel und Baustellen",
+   "minutes": 8,
+   "summary": "Richtiges Verhalten bei Blendung und Dunkelheit, im Tunnel und in Baustellen mit gelben Markierungen.",
+   "sections": [
+    {
+     "heading": "Dunkelheit und Blendung",
+     "body": "Bei Dunkelheit reicht das Abblendlicht nur eine begrenzte Strecke weit; die Geschwindigkeit muss so gewählt werden, dass man innerhalb der beleuchteten Strecke halten kann (§ 3 Abs. 1 StVO). Fußgänger in dunkler Kleidung sind sehr spät zu erkennen. Wird man vom Gegenverkehr geblendet, richtet man den Blick auf den rechten Fahrbahnrand und verringert die Geschwindigkeit. Gegen Blendung von hinten hilft der abblendbare Innenspiegel.",
+     "bullets": []
+    },
+    {
+     "heading": "Tunnel",
+     "body": "Im Tunnel (Zeichen 327) ist Abblendlicht zu benutzen, auch wenn der Tunnel beleuchtet ist; Wenden ist verboten. Bei einer Panne oder einem Notfall nutzt man nur Nothalte- oder Pannenbuchten. Im Stau Abstand halten und bei längerem Stillstand den Motor abstellen.",
+     "bullets": []
+    },
+    {
+     "heading": "Baustellen",
+     "body": "In Baustellen gelten oft gelbe Markierungen. Sind gelbe Markierungen vorhanden, gehen sie den weißen vor; die weißen Linien sind dann nicht mehr maßgeblich. Fahrstreifen sind in Baustellen schmaler, deshalb ist besondere Aufmerksamkeit nötig, und angeordnete Höchstgeschwindigkeiten sind streng einzuhalten.",
+     "bullets": []
+    }
+   ],
+   "key_points": [
+    "Bei Blendung: Blick an den rechten Fahrbahnrand, langsamer werden.",
+    "Im Tunnel Abblendlicht, Wenden verboten.",
+    "Gelbe Markierungen gehen weißen vor."
+   ],
+   "exam_tips": [
+    "Nicht in das Licht des Gegenverkehrs schauen – Fragen dazu zielen auf den Blick nach rechts."
+   ],
+   "tags": [
+    "Nacht",
+    "Blendung",
+    "Tunnel",
+    "Baustelle"
+   ],
+   "sources": [
+    "§ 3 Abs. 1 StVO",
+    "§ 17 StVO",
+    "Anlage 3 StVO, Zeichen 327",
+    "Anlage 2 StVO, Abschnitt 9 (Markierungen)"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "de_gef_04_q01",
+   "lesson_id": "de_gef_04",
+   "category": "Gefahrenlehre",
+   "text": "Wie überprüfen Sie vor einem Fahrstreifenwechsel den toten Winkel Ihres Pkw?",
+   "options": [
+    "Durch einen längeren Blick in den Innenspiegel",
+    "Durch einen Schulterblick",
+    "Durch Blinken, damit andere ausweichen"
+   ],
+   "correct_index": 1,
+   "explanation": "Der tote Winkel schräg hinten wird nur mit dem Schulterblick erfasst.",
+   "rule": "Ein Fahrstreifenwechsel ist nur zulässig, wenn eine Gefährdung anderer ausgeschlossen ist (§ 7 Abs. 5 StVO) – dazu gehört der Schulterblick.",
+   "option_notes": [
+    "Falsch. Der Innenspiegel erfasst den toten Winkel seitlich hinten nicht.",
+    "Richtig. Nur der Blick über die Schulter zeigt den Bereich neben dem Heck.",
+    "Falsch. Blinken kündigt an, ersetzt aber keine Beobachtung."
+   ],
+   "tip": "Spiegel, Blinker, Schulterblick.",
+   "source": "§ 7 Abs. 5 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Toter Winkel",
+    "Schulterblick"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_gef_04_q02",
+   "lesson_id": "de_gef_04",
+   "category": "Gefahrenlehre",
+   "text": "Sie fahren mit dem Fahrrad an einer roten Ampel rechts neben einem Lkw, der rechts blinkt. Was ist am sichersten?",
+   "options": [
+    "Neben dem Fahrerhaus warten, damit der Fahrer Sie sieht",
+    "Bei Grün schnell vor dem Lkw losfahren",
+    "Hinter dem Lkw warten, bis er abgebogen ist"
+   ],
+   "correct_index": 2,
+   "explanation": "Wer hinter dem Lkw bleibt, ist außerhalb seines toten Winkels.",
+   "rule": "Lkw-Fahrer müssen beim Abbiegen Radfahrer durchlassen (§ 9 Abs. 3 StVO), sehen sie im toten Winkel aber womöglich nicht; innerorts gilt für Lkw über 3,5 t Schrittgeschwindigkeit (§ 9 Abs. 6 StVO).",
+   "option_notes": [
+    "Falsch. Gerade rechts neben dem Fahrerhaus liegt der große tote Winkel.",
+    "Falsch. Der Fahrer kann Sie trotzdem übersehen, während er anfährt und abbiegt.",
+    "Richtig. Dort sind Sie außerhalb des toten Winkels."
+   ],
+   "tip": "Am Lkw: hinten bleiben, nicht daneben.",
+   "source": "§ 9 Abs. 3 und 6 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Lkw",
+    "Toter Winkel"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_gef_04_q03",
+   "lesson_id": "de_gef_04",
+   "category": "Gefahrenlehre",
+   "text": "Mit welcher Geschwindigkeit dürfen Lkw über 3,5 t innerorts rechts abbiegen, wenn mit Radfahrern zu rechnen ist?",
+   "options": [
+    "Mit Schrittgeschwindigkeit",
+    "Höchstens 20 km/h",
+    "Höchstens 30 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "Lkw über 3,5 t müssen innerorts beim Rechtsabbiegen Schrittgeschwindigkeit fahren, wenn mit Rad- oder Fußverkehr zu rechnen ist.",
+   "rule": "Wer ein Kfz über 3,5 t zulässiger Gesamtmasse innerorts führt, muss beim Rechtsabbiegen Schrittgeschwindigkeit fahren, wenn auf oder neben der Fahrbahn mit geradeaus fahrendem Radverkehr oder Fußgängern zu rechnen ist (§ 9 Abs. 6 StVO).",
+   "option_notes": [
+    "Richtig. So bleibt Zeit, Radfahrer und Fußgänger zu erkennen.",
+    "Falsch. 20 km/h sind zu schnell; vorgeschrieben ist Schrittgeschwindigkeit.",
+    "Falsch. 30 km/h entsprechen keiner Abbiegeregel."
+   ],
+   "tip": "Lkw rechts ab innerorts = Schritt.",
+   "source": "§ 9 Abs. 6 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Lkw",
+    "Rechtsabbiegen"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_gef_04_q04",
+   "lesson_id": "de_gef_04",
+   "category": "Gefahrenlehre",
+   "text": "Warum werden entgegenkommende Motorräder an Kreuzungen besonders häufig übersehen?",
+   "options": [
+    "Weil Motorräder kein Licht haben müssen",
+    "Sie sind schmal und schwer einzuschätzen",
+    "Weil Motorräder immer Vorfahrt haben"
+   ],
+   "correct_index": 1,
+   "explanation": "Die schmale Silhouette lässt Motorräder weiter weg und langsamer erscheinen, als sie sind.",
+   "rule": "Linksabbieger müssen entgegenkommende Fahrzeuge durchfahren lassen (§ 9 Abs. 4 StVO); Kraftradfahrer fahren auch am Tag mit Licht (§ 17 Abs. 2a StVO).",
+   "option_notes": [
+    "Falsch. Motorräder müssen auch am Tag mit Licht fahren.",
+    "Richtig. Deshalb beim Abbiegen genau hinsehen.",
+    "Falsch. Für Motorräder gelten dieselben Vorfahrtregeln wie für andere."
+   ],
+   "tip": "Zweimal hinschauen – Motorräder sind näher, als sie wirken.",
+   "source": "§ 9 Abs. 4 StVO; § 17 Abs. 2a StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Motorrad"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_gef_04_q05",
+   "lesson_id": "de_gef_04",
+   "category": "Gefahrenlehre",
+   "text": "Sie überholen bei starkem Wind einen Lkw. Womit müssen Sie rechnen, wenn Sie am Lkw vorbei sind?",
+   "options": [
+    "Mit stärkerem Rückenwind, der Sie beschleunigt",
+    "Mit nichts, Seitenwind wirkt nur auf Motorräder",
+    "Mit einem plötzlichen Seitenwindstoß"
+   ],
+   "correct_index": 2,
+   "explanation": "Wenn der Windschatten des Lkw endet, trifft der Seitenwind schlagartig auf das Auto.",
+   "rule": "Die Geschwindigkeit ist den Wetterverhältnissen anzupassen (§ 3 Abs. 1 StVO); bei Seitenwind Lenkrad fest halten.",
+   "option_notes": [
+    "Falsch. Nicht der Rückenwind, sondern der seitliche Windstoß ist das Problem.",
+    "Falsch. Auch Pkw, besonders hohe oder mit Dachbox, werden versetzt.",
+    "Richtig. Der Windschatten des Lkw endet abrupt."
+   ],
+   "tip": "Ende des Lkw = Windstoß.",
+   "source": "§ 3 Abs. 1 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Seitenwind"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_gef_04_q06",
+   "lesson_id": "de_gef_04",
+   "category": "Gefahrenlehre",
+   "text": "Eine Straßenbahn hält an einer Haltestelle ohne Insel, Fahrgäste steigen auf der Fahrbahnseite aus. Wie verhalten Sie sich?",
+   "options": [
+    "Rechts in Schrittgeschwindigkeit, notfalls warten",
+    "Links an der Straßenbahn vorbeifahren",
+    "Mit normaler Geschwindigkeit rechts vorbeifahren und hupen"
+   ],
+   "correct_index": 0,
+   "explanation": "An haltenden Straßenbahnen mit ein- oder aussteigenden Fahrgästen: Schrittgeschwindigkeit, notfalls warten.",
+   "rule": "An Omnibussen des Linienverkehrs, Straßenbahnen und gekennzeichneten Schulbussen, die an Haltestellen halten, darf rechts nur mit Schrittgeschwindigkeit und nur in einem solchen Abstand vorbeigefahren werden, dass eine Gefährdung von Fahrgästen ausgeschlossen ist; wenn nötig, muss gewartet werden (§ 20 Abs. 2 StVO).",
+   "option_notes": [
+    "Richtig. Ein- und Aussteigende dürfen nicht gefährdet werden.",
+    "Falsch. Schienenfahrzeuge werden grundsätzlich rechts überholt, und links kommt Gegenverkehr.",
+    "Falsch. Das gefährdet die Fahrgäste auf der Fahrbahn."
+   ],
+   "tip": "Fahrgäste auf der Straße = Schritttempo oder stehen.",
+   "source": "§ 20 Abs. 2 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Straßenbahn",
+    "Haltestelle"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_gef_04_q07",
+   "lesson_id": "de_gef_04",
+   "category": "Gefahrenlehre",
+   "text": "Warum sollten Sie hinter einem Lkw einen größeren Abstand halten?",
+   "options": [
+    "Weil Lkw häufiger als Pkw ohne Grund bremsen",
+    "Weil Sie dann mehr von der Straße vor dem Lkw sehen",
+    "Weil der Lkw sonst seine Rückfahrkamera nicht nutzen kann"
+   ],
+   "correct_index": 1,
+   "explanation": "Mehr Abstand verbessert die Sicht an großen Fahrzeugen vorbei und verschafft Reaktionszeit.",
+   "rule": "Der Abstand muss so groß sein, dass auch bei plötzlichem Bremsen gehalten werden kann (§ 4 Abs. 1 StVO); Sicht ist Voraussetzung für Fahren auf Sicht (§ 3 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Das ist kein zutreffender Grund; Lkw bremsen nicht grundloser als Pkw.",
+    "Richtig. Mit Abstand verbessert sich die Sicht nach vorn.",
+    "Falsch. Das ist für die Fahrt ohne Bedeutung."
+   ],
+   "tip": "Großer Vordermann = großer Abstand.",
+   "source": "§ 4 Abs. 1 StVO; § 3 Abs. 1 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Lkw",
+    "Abstand"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_gef_04_q08",
+   "lesson_id": "de_gef_04",
+   "category": "Gefahrenlehre",
+   "text": "Was müssen Sie beim Überholen eines langen Lkw auf einer Landstraße besonders bedenken?",
+   "options": [
+    "Dass Lkw nie schneller als 60 km/h fahren",
+    "Dass der Lkw-Fahrer Platz machen muss",
+    "Dass der Überholweg viel länger ist"
+   ],
+   "correct_index": 2,
+   "explanation": "Ein langer Lkw verlängert den Überholweg und damit die nötige freie Sicht.",
+   "rule": "Überholen darf nur, wer übersehen kann, dass während des ganzen Überholvorgangs jede Behinderung des Gegenverkehrs ausgeschlossen ist (§ 5 Abs. 2 StVO).",
+   "option_notes": [
+    "Falsch. Leichtere Lkw dürfen außerorts 80 km/h fahren.",
+    "Falsch. Der Überholte muss nur nicht beschleunigen, aber nicht ausweichen.",
+    "Richtig. Dafür braucht man eine entsprechend lange freie Strecke."
+   ],
+   "tip": "Langer Lkw = lange freie Strecke nötig.",
+   "source": "§ 5 Abs. 2 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Lkw",
+    "Überholen"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_bes_04_q01",
+   "lesson_id": "de_bes_04",
+   "category": "Besondere Situationen",
+   "text": "Sie werden nachts von einem entgegenkommenden Fahrzeug stark geblendet. Wie reagieren Sie?",
+   "options": [
+    "Zum rechten Rand schauen, langsamer fahren",
+    "Selbst das Fernlicht einschalten, damit der andere abblendet",
+    "Die Augen kurz schließen, bis das Fahrzeug vorbei ist"
+   ],
+   "correct_index": 0,
+   "explanation": "Bei Blendung hilft der Blick zum rechten Rand und eine geringere Geschwindigkeit.",
+   "rule": "Die Geschwindigkeit ist den Sichtverhältnissen anzupassen (§ 3 Abs. 1 StVO); andere dürfen nicht geblendet werden (§ 17 Abs. 2 StVO).",
+   "option_notes": [
+    "Richtig. So behalten Sie die Spur und gewinnen Zeit.",
+    "Falsch. Gegenblenden gefährdet beide Fahrer.",
+    "Falsch. Mit geschlossenen Augen fährt man blind."
+   ],
+   "tip": "Geblendet? Rechts schauen, Fuß vom Gas.",
+   "source": "§ 3 Abs. 1 StVO; § 17 Abs. 2 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Blendung"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_bes_04_q02",
+   "lesson_id": "de_bes_04",
+   "category": "Besondere Situationen",
+   "text": "Wie schnell dürfen Sie nachts auf einer unbeleuchteten Landstraße mit Abblendlicht fahren?",
+   "options": [
+    "Immer 100 km/h, weil das erlaubt ist",
+    "So, dass Sie im Lichtkegel anhalten können",
+    "Höchstens 50 km/h, wie innerorts"
+   ],
+   "correct_index": 1,
+   "explanation": "Bei Dunkelheit begrenzt die Reichweite des Lichts die sichere Geschwindigkeit.",
+   "rule": "Es darf nur so schnell gefahren werden, dass innerhalb der übersehbaren Strecke gehalten werden kann (§ 3 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Das Tempolimit gilt nur, wenn auch die Sicht dazu passt.",
+    "Richtig. Das ist Fahren auf Sicht bei Nacht.",
+    "Falsch. Eine feste 50-km/h-Grenze gilt nachts außerorts nicht."
+   ],
+   "tip": "Nachts: Anhalteweg innerhalb des Lichtkegels.",
+   "source": "§ 3 Abs. 1 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Nacht",
+    "Abblendlicht"
+   ],
+   "visual_key": null,
+   "penalty_points": 5
+  },
+  {
+   "id": "de_bes_04_q03",
+   "lesson_id": "de_bes_04",
+   "category": "Besondere Situationen",
+   "text": "Warum sind Fußgänger nachts besonders gefährdet?",
+   "options": [
+    "Weil sie nachts keine Vorrechte am Zebrastreifen haben",
+    "Weil Fußgänger nachts auf der Fahrbahn gehen müssen",
+    "Dunkel gekleidet sieht man sie spät"
+   ],
+   "correct_index": 2,
+   "explanation": "Dunkel gekleidete Fußgänger werden im Abblendlicht oft erst auf kurze Distanz erkannt.",
+   "rule": "Die Geschwindigkeit ist den Sichtverhältnissen anzupassen (§ 3 Abs. 1 StVO); Fußgänger am Überweg haben immer Vorrang (§ 26 StVO).",
+   "option_notes": [
+    "Falsch. Der Vorrang am Fußgängerüberweg gilt auch nachts.",
+    "Falsch. Auch nachts gilt die Gehwegpflicht, wo ein Gehweg vorhanden ist.",
+    "Richtig. Deshalb langsamer fahren und aufmerksam sein."
+   ],
+   "tip": "Dunkle Kleidung = später Erkennen.",
+   "source": "§ 3 Abs. 1 StVO; § 26 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Fußgänger",
+    "Dunkelheit"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_bes_04_q04",
+   "lesson_id": "de_bes_04",
+   "category": "Besondere Situationen",
+   "text": "Ein nachfolgendes Fahrzeug blendet Sie über den Innenspiegel. Was hilft?",
+   "options": [
+    "Den Innenspiegel abblenden",
+    "Bremsen, damit der Hintermann Abstand hält",
+    "Die Nebelschlussleuchte einschalten, um zurückzublenden"
+   ],
+   "correct_index": 0,
+   "explanation": "Der Innenspiegel lässt sich abblenden; viele Spiegel tun das automatisch.",
+   "rule": "Nebelschlussleuchten dürfen nur bei Sicht unter 50 m durch Nebel benutzt werden (§ 17 Abs. 3 StVO); starkes Bremsen ohne zwingenden Grund ist verboten (§ 4 Abs. 1 StVO).",
+   "option_notes": [
+    "Richtig. Die Abblendstellung reduziert die Blendung deutlich.",
+    "Falsch. Grundloses Bremsen ist verboten und gefährlich.",
+    "Falsch. Die Nebelschlussleuchte ist nur bei Nebel unter 50 m Sicht erlaubt."
+   ],
+   "tip": "Hinten blendet's – Spiegel kippen.",
+   "source": "§ 17 Abs. 3 StVO; § 4 Abs. 1 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Innenspiegel",
+    "Blendung"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_bes_04_q05",
+   "lesson_id": "de_bes_04",
+   "category": "Besondere Situationen",
+   "text": "Sie fahren tagsüber in einen hell beleuchteten Tunnel (Zeichen 327). Welches Licht ist vorgeschrieben?",
+   "options": [
+    "Kein Licht, weil der Tunnel beleuchtet ist",
+    "Abblendlicht",
+    "Nur das Tagfahrlicht"
+   ],
+   "correct_index": 1,
+   "explanation": "In Tunneln gilt Abblendlichtpflicht, damit das Fahrzeug vorn und hinten erkennbar ist.",
+   "rule": "Zeichen 327 (Tunnel): Wer einen Tunnel durchfährt, muss Abblendlicht benutzen; Wenden ist verboten (Anlage 3 StVO).",
+   "option_notes": [
+    "Falsch. Im Tunnel ist Abblendlicht auch bei Beleuchtung Pflicht.",
+    "Richtig. Im Tunnel ist Abblendlicht zu benutzen.",
+    "Falsch. Tagfahrlicht reicht im Tunnel nicht aus, weil es hinten nicht leuchtet."
+   ],
+   "tip": "Tunnel = Abblendlicht, egal wie hell.",
+   "source": "Anlage 3 StVO, Zeichen 327",
+   "difficulty": "easy",
+   "tags": [
+    "Tunnel",
+    "Licht"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_bes_04_q06",
+   "lesson_id": "de_bes_04",
+   "category": "Besondere Situationen",
+   "text": "Ihr Auto hat im Tunnel eine Panne. Wo halten Sie?",
+   "options": [
+    "Mitten auf dem Fahrstreifen, damit alle Sie sehen",
+    "Am nächsten Notausgang direkt auf der Fahrbahn",
+    "In einer Pannen- oder Nothaltebucht, wenn erreichbar"
+   ],
+   "correct_index": 2,
+   "explanation": "Bei einer Panne im Tunnel nutzt man vorhandene Pannen- und Nothaltebuchten.",
+   "rule": "Im Falle eines Notfalls oder einer Panne sollen im Tunnel nur vorhandene Nothalte- und Pannenbuchten genutzt werden (Anlage 3 StVO, Zeichen 327); das Fahrzeug ist zu sichern (§ 15 StVO).",
+   "option_notes": [
+    "Falsch. Das blockiert den Tunnel und ist gefährlich.",
+    "Falsch. Notausgänge sind für Personen, nicht als Halteplatz.",
+    "Richtig. Nur diese Buchten sind für Notfälle vorgesehen."
+   ],
+   "tip": "Tunnelpanne = Bucht suchen.",
+   "source": "Anlage 3 StVO, Zeichen 327; § 15 StVO",
+   "difficulty": "medium",
+   "tags": [
+    "Tunnel",
+    "Panne"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  },
+  {
+   "id": "de_bes_04_q07",
+   "lesson_id": "de_bes_04",
+   "category": "Besondere Situationen",
+   "text": "In einer Baustelle sind weiße und gelbe Fahrstreifenmarkierungen zu sehen. Welche gelten?",
+   "options": [
+    "Die gelben",
+    "Die weißen, weil sie dauerhaft sind",
+    "Beide, Sie wählen die günstigere"
+   ],
+   "correct_index": 0,
+   "explanation": "Gelbe Markierungen haben Vorrang; weiße sind dann ungültig.",
+   "rule": "Gelbe Markierungen heben weiße Markierungen auf (Anlage 2 StVO, Abschnitt 9, Erläuterungen zu den Markierungen).",
+   "option_notes": [
+    "Richtig. Gelbe Markierungen heben die weißen auf.",
+    "Falsch. Gelbe Baustellenmarkierungen gehen den weißen vor.",
+    "Falsch. Es gilt eindeutig die gelbe Markierung."
+   ],
+   "tip": "Gelb schlägt Weiß.",
+   "source": "Anlage 2 StVO, Abschnitt 9",
+   "difficulty": "easy",
+   "tags": [
+    "Baustelle",
+    "Markierung"
+   ],
+   "visual_key": null,
+   "penalty_points": 4
+  },
+  {
+   "id": "de_bes_04_q08",
+   "lesson_id": "de_bes_04",
+   "category": "Besondere Situationen",
+   "text": "Sie fahren auf der Autobahn durch eine Baustelle mit verengten Fahrstreifen. Was ist richtig?",
+   "options": [
+    "Auf dem linken schmalen Streifen Lkw überholen, so schnell es geht",
+    "Tempolimit einhalten und Spur halten",
+    "Die Geschwindigkeitsbegrenzung ignorieren, wenn keine Arbeiter zu sehen sind"
+   ],
+   "correct_index": 1,
+   "explanation": "Baustellen verlangen besondere Aufmerksamkeit und das Einhalten der Tempolimits.",
+   "rule": "Die durch Zeichen 274 angeordnete Höchstgeschwindigkeit darf nicht überschritten werden (Anlage 2 StVO); die Geschwindigkeit ist den Straßenverhältnissen anzupassen (§ 3 Abs. 1 StVO).",
+   "option_notes": [
+    "Falsch. Schmale Streifen neben Lkw erfordern besondere Vorsicht, nicht Eile.",
+    "Richtig. In Baustellen ist wenig Platz für Fehler.",
+    "Falsch. Zeichen gelten unabhängig davon, ob gearbeitet wird."
+   ],
+   "tip": "Baustelle = Tempo runter, Spur halten.",
+   "source": "Anlage 2 StVO, Zeichen 274; § 3 Abs. 1 StVO",
+   "difficulty": "easy",
+   "tags": [
+    "Baustelle",
+    "Verhalten"
+   ],
+   "visual_key": null,
+   "penalty_points": 3
+  }
+ ]
+}

@@ -1451,5 +1451,94 @@
    "§ 29 StVZO",
    "§ 10 FZV"
   ]
+ },
+ {
+  "id": "de_gef_04",
+  "category": "Gefahrenlehre",
+  "module": "Verkehrsteilnehmer",
+  "order": 31,
+  "title": "Lkw, Motorräder, Straßenbahnen und der tote Winkel",
+  "minutes": 8,
+  "summary": "Gefahren durch große Fahrzeuge und tote Winkel, die Einschätzung von Motorrädern und das Verhalten an Straßenbahnhaltestellen.",
+  "sections": [
+   {
+    "heading": "Toter Winkel",
+    "body": "Jedes Fahrzeug hat Bereiche, die der Fahrer weder direkt noch über die Spiegel sieht. Beim Pkw liegt der tote Winkel schräg hinten links und rechts – deshalb gehört vor jedem Fahrstreifenwechsel und Abbiegen der Schulterblick dazu. Bei Lkw und Bussen sind die toten Winkel viel größer, besonders rechts neben dem Fahrerhaus. Lkw über 3,5 t dürfen innerorts nur mit Schrittgeschwindigkeit rechts abbiegen, wenn mit geradeaus fahrendem Radverkehr oder Fußgängern zu rechnen ist (§ 9 Abs. 6 StVO).",
+    "bullets": [
+     "Neben einem Lkw nicht im toten Winkel verweilen",
+     "Schulterblick vor jedem Spurwechsel"
+    ]
+   },
+   {
+    "heading": "Motorräder und Straßenbahnen",
+    "body": "Motorräder sind schmal und werden leicht übersehen; ihre Geschwindigkeit und Entfernung werden oft unterschätzt. Beim Überholen von Lkw und auf Brücken kann Seitenwind das Auto versetzen – Lenkrad fest halten und Tempo anpassen. Halten Straßenbahnen an Haltestellen ohne Haltestelleninsel, darf rechts nur mit Schrittgeschwindigkeit und so vorbeigefahren werden, dass Ein- und Aussteigende nicht gefährdet werden; notfalls muss man warten (§ 20 Abs. 2 StVO).",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Schulterblick deckt den toten Winkel des Pkw ab.",
+   "Lkw über 3,5 t: innerorts Rechtsabbiegen mit Schrittgeschwindigkeit, wenn mit Rad- oder Fußverkehr zu rechnen ist.",
+   "Straßenbahn an Haltestelle mit Fahrgästen: rechts nur Schrittgeschwindigkeit."
+  ],
+  "exam_tips": [
+   "In Bildfragen mit Lkw und Radfahrern ist fast immer der tote Winkel das Thema."
+  ],
+  "tags": [
+   "Toter Winkel",
+   "Lkw",
+   "Motorrad",
+   "Straßenbahn"
+  ],
+  "sources": [
+   "§ 9 Abs. 6 StVO",
+   "§ 20 Abs. 2 StVO",
+   "§ 7 Abs. 5 StVO"
+  ]
+ },
+ {
+  "id": "de_bes_04",
+  "category": "Besondere Situationen",
+  "module": "Notfälle im Verkehr",
+  "order": 32,
+  "title": "Nachtfahrt, Tunnel und Baustellen",
+  "minutes": 8,
+  "summary": "Richtiges Verhalten bei Blendung und Dunkelheit, im Tunnel und in Baustellen mit gelben Markierungen.",
+  "sections": [
+   {
+    "heading": "Dunkelheit und Blendung",
+    "body": "Bei Dunkelheit reicht das Abblendlicht nur eine begrenzte Strecke weit; die Geschwindigkeit muss so gewählt werden, dass man innerhalb der beleuchteten Strecke halten kann (§ 3 Abs. 1 StVO). Fußgänger in dunkler Kleidung sind sehr spät zu erkennen. Wird man vom Gegenverkehr geblendet, richtet man den Blick auf den rechten Fahrbahnrand und verringert die Geschwindigkeit. Gegen Blendung von hinten hilft der abblendbare Innenspiegel.",
+    "bullets": []
+   },
+   {
+    "heading": "Tunnel",
+    "body": "Im Tunnel (Zeichen 327) ist Abblendlicht zu benutzen, auch wenn der Tunnel beleuchtet ist; Wenden ist verboten. Bei einer Panne oder einem Notfall nutzt man nur Nothalte- oder Pannenbuchten. Im Stau Abstand halten und bei längerem Stillstand den Motor abstellen.",
+    "bullets": []
+   },
+   {
+    "heading": "Baustellen",
+    "body": "In Baustellen gelten oft gelbe Markierungen. Sind gelbe Markierungen vorhanden, gehen sie den weißen vor; die weißen Linien sind dann nicht mehr maßgeblich. Fahrstreifen sind in Baustellen schmaler, deshalb ist besondere Aufmerksamkeit nötig, und angeordnete Höchstgeschwindigkeiten sind streng einzuhalten.",
+    "bullets": []
+   }
+  ],
+  "key_points": [
+   "Bei Blendung: Blick an den rechten Fahrbahnrand, langsamer werden.",
+   "Im Tunnel Abblendlicht, Wenden verboten.",
+   "Gelbe Markierungen gehen weißen vor."
+  ],
+  "exam_tips": [
+   "Nicht in das Licht des Gegenverkehrs schauen – Fragen dazu zielen auf den Blick nach rechts."
+  ],
+  "tags": [
+   "Nacht",
+   "Blendung",
+   "Tunnel",
+   "Baustelle"
+  ],
+  "sources": [
+   "§ 3 Abs. 1 StVO",
+   "§ 17 StVO",
+   "Anlage 3 StVO, Zeichen 327",
+   "Anlage 2 StVO, Abschnitt 9 (Markierungen)"
+  ]
  }
 ]
