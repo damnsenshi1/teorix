@@ -1,0 +1,1182 @@
+{
+ "lessons": [
+  {
+   "id": "tr_isik_01",
+   "category": "Trafik ve Cevre",
+   "module": "Işıklar ve Sürücü Davranışı",
+   "order": 0,
+   "title": "Farlar, korna ve telefon",
+   "minutes": 9,
+   "summary": "Uzun ve yakın farların ne zaman kullanılacağını, yasak ışık kullanımlarını, korna ve cep telefonu kurallarını öğretir.",
+   "sections": [
+    {
+     "heading": "Uzun ve yakın far",
+     "body": "Uzun farlar yerleşim yeri dışında geceleri ve yeterince aydınlatılmamış tünellere girerken kullanılır; ancak karşı yönden gelen sürücüyü kamaştıracak durumlarda uzun far yasaktır. Yakın farlar; karşılaşmalarda, aydınlatmanın yeterli olduğu yerlerde, öndeki araç yakından izlenirken, geçme sırasında yan yana gelinceye kadar ve gündüz sisli veya yağışlı havada kullanılır. Seyir sırasında kuyruk lambaları farlarla veya sis ışıklarıyla birlikte yakılır.",
+     "bullets": [
+      "Yerleşim dışı gece: uzun far.",
+      "Karşılaşma ve yakın takip: yakın far.",
+      "Sis/yağış: gündüz de yakın far."
+     ]
+    },
+    {
+     "heading": "Yasak ışık kullanımları, korna ve telefon",
+     "body": "Dönüş ışığını 'geç' anlamında kullanmak, yalnız park lambası veya yalnız sis ışığıyla seyretmek, karşılaşmada ışıkları söndürmek ve sis ışıklarını gereksiz kullanmak yasaktır. Geceleri ilerisi görülmeyen kavşak, dönemeç ve tepe üstlerine yaklaşırken yakın ve uzun far art arda yakılarak haber verilir. Ses cihazı (korna) yalnız tehlikeyi önlemek için kullanılır; yerleşim yerlerinde havalı korna kullanmak yasaktır. Seyir hâlinde cep telefonunu elde tutarak kullanmak yasaktır; elle tutulmadan, araç sistemiyle kullanım bu yasağın kapsamında değildir. 2026'daki değişiklikle tekrarlanan telefon ihlallerine sürücü belgesinin geri alınması yaptırımı eklenmiştir.",
+     "bullets": [
+      "Sis ışığını gereksiz yakma.",
+      "Korna: yalnız tehlike uyarısı.",
+      "Telefonu elde tutma."
+     ]
+    }
+   ],
+   "key_points": [
+    "Karşılaşmada uzun far yasaktır.",
+    "Yalnız park lambasıyla seyredilmez.",
+    "Şehir içinde havalı korna yasaktır.",
+    "Seyir hâlinde telefon elde tutulamaz."
+   ],
+   "exam_tips": [
+    "Gündüz sis ve yağışta da yakın far yakılır.",
+    "Dönüş sinyaliyle arkadakine 'geç' demek yasaktır."
+   ],
+   "tags": [
+    "far",
+    "korna",
+    "telefon"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 127",
+    "Karayolları Trafik Yönetmeliği md. 144 ve 145",
+    "7574 sayılı Kanun (KTK md. 73 değişikliği)"
+   ]
+  },
+  {
+   "id": "tr_guvenlik_01",
+   "category": "Trafik ve Cevre",
+   "module": "Işıklar ve Sürücü Davranışı",
+   "order": 0,
+   "title": "Emniyet kemeri, çocuk koltuğu ve kask",
+   "minutes": 8,
+   "summary": "Emniyet kemeri zorunluluğunu, çocukların araçta güvenli taşınmasını ve motosiklette koruyucu başlık kuralını açıklar.",
+   "sections": [
+    {
+     "heading": "Emniyet kemeri",
+     "body": "Otomobil, kamyonet, minibüs, otobüs, kamyon gibi araçlarda emniyet kemeri takmak zorunludur. Geri giderken veya park ederken 25 km/sa'i geçmeyen hızda seyreden sürücüler kemer takmak zorunda değildir. Emniyet kemeri kaza anında vücudun öne savrulmasını ve araçtan fırlamayı önler; hava yastığı ancak kemerle birlikte etkilidir. 2026 değişikliğiyle bir yıl içinde dört ve daha fazla kemer ihlali sürücü belgesinin geri alınmasına bağlanmıştır.",
+     "bullets": [
+      "Kemer ön ve arka koltukta takılır.",
+      "Geri giderken/park ederken 25 km/sa altında muafiyet."
+     ]
+    },
+    {
+     "heading": "Çocuklar ve motosiklet",
+     "body": "Boyu 150 cm'den kısa ve 36 kg'dan hafif çocuklar ağırlıklarına uygun çocuk bağlama sistemiyle taşınır; boyu 135 cm'den uzun çocuklar ön koltukta oturmamak şartıyla emniyet kemeri kullanabilir. Çocuk bağlama sistemi bulunmayan araçlarda 3 yaşından küçük çocuk taşınamaz. Hava yastığı devrede olan ön koltukta yüzü arkaya dönük çocuk koltuğu kullanılamaz ve 10 yaşından küçük çocukların sürücü yanındaki ön koltukta taşınması yasaktır. Motosiklet sürücüsü koruma başlığı ve gözlüğü, yolcusu koruma başlığı kullanır.",
+     "bullets": [
+      "Hava yastığı açıksa ön koltukta ters çocuk koltuğu yok.",
+      "10 yaş altı ön koltukta yok.",
+      "Motosiklette kask zorunlu."
+     ]
+    }
+   ],
+   "key_points": [
+    "Emniyet kemeri tüm koltuklarda takılır.",
+    "Hava yastığı açık ön koltuğa yüzü arkaya dönük çocuk koltuğu konmaz.",
+    "10 yaşından küçük çocuk ön koltukta taşınmaz."
+   ],
+   "exam_tips": [
+    "'Kısa mesafe' kemer takmamak için gerekçe değildir.",
+    "Çocuk soruları: 3 yaş, 10 yaş, 135 cm, 150 cm/36 kg değerlerine dikkat."
+   ],
+   "tags": [
+    "emniyet kemeri",
+    "çocuk",
+    "kask"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 150 ve Geçici md. 4",
+    "7574 sayılı Kanun md. 26 (KTK md. 78)"
+   ]
+  },
+  {
+   "id": "tr_kaza_01",
+   "category": "Trafik ve Cevre",
+   "module": "Işıklar ve Sürücü Davranışı",
+   "order": 0,
+   "title": "Trafik kazasında sürücünün yükümlülükleri",
+   "minutes": 9,
+   "summary": "Kazaya karışan sürücünün olay yerinde yapması gerekenleri, maddi hasarlı kazada tutanak düzenlemeyi ve asli kusur hâllerini açıklar.",
+   "sections": [
+    {
+     "heading": "Olay yerinde yapılacaklar",
+     "body": "Kazaya karışan, yaralanmamış veya hafif yaralı sürücü trafiği tehlikeye sokmadan hemen durur, uyarı işareti veya reflektör koyar, kaza yerindeki durumu, izleri ve delilleri değiştirmez. İstendiğinde kimlik, adres, sürücü ve trafik belgeleri ile sigorta bilgilerini diğer tarafa verir. Yaralılara ilk yardım yapılmasını sağlar, olayı zabıtaya veya sağlık kuruluşuna bildirir. Ölümlü veya yaralanmalı kazada izin almadan olay yerinden ayrılmak 2026 değişikliğiyle hapis cezası gerektiren bir suç olarak düzenlenmiştir.",
+     "bullets": [
+      "Dur, işaretle, delil bozma.",
+      "Belgeleri göster, yaralıya yardım et, bildir.",
+      "Yaralanmalı kazada olay yerini terk etme."
+     ]
+    },
+    {
+     "heading": "Maddi hasarlı kaza ve kusur",
+     "body": "Yalnız maddi hasarlı kazalarda taraflar anlaşırsa 'Maddi Hasarlı Trafik Kazası Tespit Tutanağı'nı birlikte düzenleyip, fotoğraf çektikten sonra araçları trafik dışına çıkararak olay yerinden ayrılabilir. Sürücü belgesi olmaması, zorunlu sigortanın bulunmaması, alkol veya uyuşturucu şüphesi ya da kamu aracının karışması gibi durumlarda tutanağı trafik zabıtası düzenler. Kırmızı ışıkta geçmek, arkadan çarpmak ve kavşakta geçiş önceliğine uymamak gibi hâller asli kusur sayılır.",
+     "bullets": [
+      "Maddi hasarda anlaşma varsa tutanak + fotoğraf + yolu aç.",
+      "Arkadan çarpma asli kusurdur."
+     ]
+    }
+   ],
+   "key_points": [
+    "Kazada önce dur, olay yerini işaretle ve delilleri koru.",
+    "Maddi hasarlı kazada taraflar tutanakla ayrılabilir.",
+    "Arkadan çarpan sürücü asli kusurludur."
+   ],
+   "exam_tips": [
+    "Maddi hasarlı kazada araçları yolda bırakıp trafiği kilitlemek yanlış davranıştır.",
+    "Yaralı varsa tutanak değil 112 ve kolluk."
+   ],
+   "tags": [
+    "kaza",
+    "tutanak",
+    "kusur"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 152, 153, 156, 157",
+    "2918 sayılı KTK md. 81-82",
+    "7574 sayılı Kanun md. 27 (KTK md. 81)"
+   ]
+  },
+  {
+   "id": "tr_belge_01",
+   "category": "Trafik ve Cevre",
+   "module": "Belgeler ve Yaptırımlar",
+   "order": 0,
+   "title": "Sürücü belgesi sınıfları ve aday sürücülük",
+   "minutes": 9,
+   "summary": "B sınıfı sürücü belgesiyle hangi araçların kullanılabileceğini, yaş ve geçerlilik sürelerini ve aday sürücülük kurallarını öğretir.",
+   "sections": [
+    {
+     "heading": "B sınıfı ve yaş şartları",
+     "body": "B sınıfı sürücü belgesiyle otomobil ve kamyonet kullanılır; B sınıfı sahipleri azami yüklü ağırlığı 750 kg'a kadar olan hafif römorku da çekebilir. Daha ağır römorklu birleşik araçlar için BE sınıfı gerekir. B sınıfı için asgari yaş 18'dir; M, A1 ve B1 sınıfları 16 yaşında, C ve D1 sınıfları 21, D sınıfı 24 yaşında alınabilir. M, A1, A2, A, B1, B, BE, F ve G sınıfı belgeler 10 yıl, C ve D grubundaki belgeler 5 yıl geçerlidir.",
+     "bullets": [
+      "B: otomobil + kamyonet, 18 yaş.",
+      "Hafif römork: en çok 750 kg.",
+      "B belgesi 10 yıl geçerli."
+     ]
+    },
+    {
+     "heading": "Aday sürücü",
+     "body": "Sürücü belgesini ilk kez alanlar ile belgesi iptal edildikten sonra yeniden alanlar, belgenin alındığı tarihten itibaren iki yıl süreyle aday sürücü sayılır. Bu sürede 75 ceza puanını aşmak, geçici geri alma gerektiren bir ihlal yapmak veya araç cinsine bakılmaksızın 0,20 promilin üzerinde alkollü araç kullanmak aday sürücü belgesinin iptaline yol açar. Belgesi iptal edilen kişi sürücü kursuna yeniden katılıp sınavları geçmeden ve psikoteknik değerlendirme ile psikiyatri muayenesi raporu almadan yeniden belge alamaz.",
+     "bullets": [
+      "Aday sürücülük: 2 yıl.",
+      "75 ceza puanı → iptal.",
+      "Aday için alkol sınırı 0,20 promil."
+     ]
+    }
+   ],
+   "key_points": [
+    "B sınıfı en erken 18 yaşında alınır.",
+    "B sınıfı belgeyle 750 kg'a kadar römork çekilebilir.",
+    "Aday sürücülük 2 yıldır; 75 puan veya 0,20 promil üstü alkol iptal sebebidir."
+   ],
+   "exam_tips": [
+    "Aday sürücü alkol sınırı (0,20) ile hususi otomobil sınırı (0,50) sık karıştırılır.",
+    "Belge geçerlilik süresi: B için 10 yıl."
+   ],
+   "tags": [
+    "sürücü belgesi",
+    "aday sürücü"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 75, 76, 86, 87",
+    "2918 sayılı KTK Ek md. 17 (7590 sayılı Kanunla değişik, 2026)"
+   ]
+  },
+  {
+   "id": "tr_belge_02",
+   "category": "Trafik ve Cevre",
+   "module": "Belgeler ve Yaptırımlar",
+   "order": 0,
+   "title": "Alkol, ceza puanı, sigorta ve muayene",
+   "minutes": 9,
+   "summary": "Alkol sınırlarını, ceza puanı sistemini, zorunlu mali sorumluluk sigortasını ve hususi otomobillerin muayene sürelerini açıklar.",
+   "sections": [
+    {
+     "heading": "Alkol ve uyuşturucu",
+     "body": "Uyuşturucu veya uyarıcı madde almış kişilerin araç sürmesi yasaktır. Kanındaki alkol miktarı 0,50 promilin üzerinde olan hususi otomobil sürücüleri ile 0,20 promilin üzerinde olan diğer araç sürücüleri araç süremez. 1,00 promilin üzerinde alkollü olduğu tespit edilen sürücüler adli işlem için zabıtaya teslim edilir; 1,00 promilin altında olsa bile alkol etkisiyle güvenli sürüş yapamayacağı tutanakla tespit edilen sürücü için de aynı işlem uygulanır. Uyuşturucu kullanımı sürücü belgesinin iptaline, alkol testini reddetmek uzun süreli geri almaya yol açar.",
+     "bullets": [
+      "Hususi otomobil: 0,50 promil.",
+      "Diğer araçlar: 0,20 promil.",
+      "1,00 promil üstü: adli işlem."
+     ]
+    },
+    {
+     "heading": "Ceza puanı, sigorta ve muayene",
+     "body": "Ceza puanı sisteminde bir yıl içinde 100 puanı dolduran sürücünün belgesi ilk seferde 2 ay geri alınır ve sürücü eğitime katılır; aynı yıl içinde ikinci kez dolduranın belgesi 4 ay geri alınır, üçüncü kez dolduranın belgesi iptal edilir. Karayolunda motorlu araç kullanmak için zorunlu karayolu taşımacılığı mali sorumluluk (trafik) sigortası yaptırılmış olması gerekir. Hususi otomobillerin ilk muayenesi aracın üçüncü yaşı sonunda, sonrakiler her iki yılda bir yapılır.",
+     "bullets": [
+      "100 puan / 1 yıl → 2 ay geri alma.",
+      "Zorunlu trafik sigortası şart.",
+      "Hususi otomobil muayenesi: ilk 3 yıl, sonra 2 yılda bir."
+     ]
+    }
+   ],
+   "key_points": [
+    "Hususi otomobil sürücüsü için alkol sınırı 0,50 promildir.",
+    "Bir yılda 100 ceza puanı ilk seferde 2 ay geri alma demektir.",
+    "Hususi otomobil ilk 3 yaş sonunda, sonra 2 yılda bir muayene edilir."
+   ],
+   "exam_tips": [
+    "0,20 promil 'diğer araçlar' ve aday sürücüler içindir.",
+    "Para cezası tutarları her yıl değiştiği için tutar ezberleme; kural ve eşikleri öğren."
+   ],
+   "tags": [
+    "alkol",
+    "ceza puanı",
+    "sigorta",
+    "muayene"
+   ],
+   "sources": [
+    "Karayolları Trafik Yönetmeliği md. 97",
+    "2918 sayılı KTK md. 48, 91 ve 118",
+    "Araç Muayene İstasyonlarının Açılması, İşletilmesi ve Araç Muayenesi Hakkında Yönetmelik md. 14",
+    "7574 sayılı Kanun md. 12 (KTK md. 48)"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "tr_isik_01_q01",
+   "lesson_id": "tr_isik_01",
+   "category": "Trafik ve Cevre",
+   "text": "Yerleşim yeri dışında gece seyrederken karşıdan bir araç geldiğinde hangi farlar kullanılmalıdır?",
+   "options": [
+    "Yakın farlar",
+    "Uzun farlar",
+    "Yalnız sis farları",
+    "Yalnız park lambaları"
+   ],
+   "correct_index": 0,
+   "explanation": "Karşılaşmada amaç karşıdakini kamaştırmadan görmektir.",
+   "rule": "Yakın farlar karşılaşmalarda kullanılır; karşı yönden geleni kamaştıracak durumda uzun far yasaktır.",
+   "option_notes": [
+    "Doğru. Karşılaşmalarda yakın far kullanılır.",
+    "Uzun far karşıdaki sürücüyü kamaştırır ve karşılaşmada yasaktır.",
+    "Yalnız sis ışığıyla seyretmek yasaktır.",
+    "Yalnız park lambasıyla seyretmek yasaktır."
+   ],
+   "tip": "Karşıdan ışık = kısa far.",
+   "source": "Karayolları Trafik Yönetmeliği md. 127",
+   "difficulty": "easy",
+   "tags": [
+    "far",
+    "karşılaşma"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isik_01_q02",
+   "lesson_id": "tr_isik_01",
+   "category": "Trafik ve Cevre",
+   "text": "Gündüz yoğun yağmurda seyreden sürücü farlarını nasıl kullanmalıdır?",
+   "options": [
+    "Gündüz olduğu için hiçbir ışık yakmamalıdır",
+    "Uzun farları yakmalıdır",
+    "Yalnız dörtlü ikaz lambalarını yakarak ilerlemelidir",
+    "Yakın farları yakmalıdır"
+   ],
+   "correct_index": 3,
+   "explanation": "Yağmurda yakın far hem görmeyi hem görünmeyi sağlar.",
+   "rule": "Yakın farlar gündüz sisli veya yağışlı havalarda kullanılır.",
+   "option_notes": [
+    "Yağışta görünür olmak için gündüz de yakın far gerekir.",
+    "Uzun far yağmur damlalarından yansıyarak görüşü bozar ve karşıdakini kamaştırır.",
+    "Dörtlüler seyir ışığı değildir; durma veya tehlike uyarısıdır.",
+    "Doğru. Gündüz sisli veya yağışlı havada yakın farlar kullanılır."
+   ],
+   "tip": "Silecek çalışıyorsa far da yansın.",
+   "source": "Karayolları Trafik Yönetmeliği md. 127",
+   "difficulty": "medium",
+   "tags": [
+    "far",
+    "yağmur"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isik_01_q03",
+   "lesson_id": "tr_isik_01",
+   "category": "Trafik ve Cevre",
+   "text": "Aşağıdaki ışık kullanımlarından hangisi yasaktır?",
+   "options": [
+    "Öndeki aracı yakından izlerken yakın far kullanmak",
+    "Aydınlatılmamış tünele girerken uzun far kullanmak",
+    "Kör virajda gece far yakıp söndürerek haber vermek",
+    "Dönüş ışığını arkadaki araca 'geç' anlamında kullanmak"
+   ],
+   "correct_index": 3,
+   "explanation": "Sinyalin yanlış amaçla kullanılması arkadaki sürücüyü tehlikeli bir geçmeye yöneltebilir.",
+   "rule": "Dönüş ışığının 'geç' anlamında kullanılması yasaktır.",
+   "option_notes": [
+    "Yakın takipte yakın far kullanmak kurala uygundur.",
+    "Yeterince aydınlatılmamış tünelde uzun far kullanılır.",
+    "Görülmeyen dönemeçlerde yakın-uzun far art arda yakılarak haber verilir.",
+    "Doğru. Dönüş ışığı yalnız dönüş ve şerit değiştirme niyetini bildirir."
+   ],
+   "tip": "Sinyal yalnız senin niyetini anlatır.",
+   "source": "Karayolları Trafik Yönetmeliği md. 127",
+   "difficulty": "medium",
+   "tags": [
+    "far",
+    "sinyal"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isik_01_q04",
+   "lesson_id": "tr_isik_01",
+   "category": "Trafik ve Cevre",
+   "text": "Sis farlarının (sis ışıklarının) kullanımıyla ilgili doğru bilgi hangisidir?",
+   "options": [
+    "Gereksiz kullanılmaları ve yalnız sis ışığıyla seyretmek yasaktır",
+    "Gece şehir içinde sürekli yakılmaları zorunludur",
+    "Yakın farların yerine her zaman kullanılabilirler",
+    "Karşılaşmalarda yakılmaları zorunludur"
+   ],
+   "correct_index": 0,
+   "explanation": "Sis ışıkları gereksiz yakıldığında diğer sürücüleri rahatsız eder.",
+   "rule": "Yalnız sis ışıklarıyla seyretmek ve sis ışıklarını gereksiz kullanmak yasaktır.",
+   "option_notes": [
+    "Doğru. Sis ışıkları ancak gerektiğinde ve diğer ışıklarla birlikte kullanılır.",
+    "Şehir içinde gereksiz sis ışığı kullanımı yasaktır.",
+    "Yalnız sis ışığıyla seyretmek yasaktır.",
+    "Karşılaşmada yakın far kullanılır; sis ışığı zorunlu değildir."
+   ],
+   "tip": "Sis yoksa sis lambası da yok.",
+   "source": "Karayolları Trafik Yönetmeliği md. 127",
+   "difficulty": "hard",
+   "tags": [
+    "sis ışığı"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isik_01_q05",
+   "lesson_id": "tr_isik_01",
+   "category": "Trafik ve Cevre",
+   "text": "Korna (ses cihazı) hangi amaçla kullanılabilir?",
+   "options": [
+    "Trafik sıkışıklığında öndekileri hızlandırmak için",
+    "Bir tehlikeyi önlemek için uyarı amacıyla",
+    "Düğün ve kutlamalarda sevinç göstermek için",
+    "Kırmızı ışıkta bekleyen araca yeşil yandığını hatırlatmak için"
+   ],
+   "correct_index": 1,
+   "explanation": "Gereksiz korna gürültü kirliliği yaratır ve diğer sürücüleri gerer.",
+   "rule": "Ses cihazları yalnız tehlikeyi önlemek amacıyla kullanılır; yerleşim yerlerinde havalı korna kullanmak yasaktır.",
+   "option_notes": [
+    "Sıkışıklıkta korna çalmak gereksiz ve yasaktır.",
+    "Doğru. Ses cihazı yalnız tehlikeyi önlemek için kullanılır.",
+    "Gereksiz korna gürültü kirliliğidir ve yasaktır.",
+    "Bu durum tehlike önleme sayılmaz."
+   ],
+   "tip": "Korna bir alarm, sohbet aracı değil.",
+   "source": "Karayolları Trafik Yönetmeliği md. 144",
+   "difficulty": "easy",
+   "tags": [
+    "korna"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isik_01_q06",
+   "lesson_id": "tr_isik_01",
+   "category": "Trafik ve Cevre",
+   "text": "Seyir hâlinde cep telefonu kullanımına ilişkin kural hangisidir?",
+   "options": [
+    "Kırmızı ışıkta beklerken mesaj yazmak serbesttir",
+    "Telefonu elde tutarak kullanmak yasaktır; elle tutulmadan araç sistemiyle kullanım yasak kapsamında değildir",
+    "Yalnız şehirlerarası yolda yasaktır",
+    "Hız 30 km/sa'in altındaysa elde tutarak konuşmak serbesttir"
+   ],
+   "correct_index": 1,
+   "explanation": "Telefon dikkat dağıtıcıların başında gelir; 2026'da tekrarlanan ihlaller için ehliyet geri alma eklenmiştir.",
+   "rule": "Sürücülerin seyir hâlinde cep veya araç telefonunu elde tutarak kullanması yasaktır.",
+   "option_notes": [
+    "Trafikte bekleme de seyir sayılır; telefon elde tutulamaz.",
+    "Doğru. Yasağın ölçütü cihazın elde tutulmasıdır.",
+    "Yasak tüm karayollarında geçerlidir.",
+    "Mevzuatta böyle bir hız istisnası yoktur."
+   ],
+   "tip": "Telefon elinde, kaza önünde.",
+   "source": "Karayolları Trafik Yönetmeliği md. 145; 7574 sayılı Kanun md. 25 (KTK md. 73)",
+   "difficulty": "medium",
+   "tags": [
+    "telefon"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isik_01_q07",
+   "lesson_id": "tr_isik_01",
+   "category": "Trafik ve Cevre",
+   "text": "Yağmurlu havada yoldaki su birikintisinden geçerken kaldırımdaki yayalara su sıçratmak hakkında doğru ifade hangisidir?",
+   "options": [
+    "Yağmurda kaçınılmaz olduğu için serbesttir",
+    "Yalnız okul önlerinde yasaktır",
+    "Yayalar kaldırımdaysa sorun değildir",
+    "Yasaktır; sürücü yavaşlayarak su sıçratmamaya dikkat etmelidir"
+   ],
+   "correct_index": 3,
+   "explanation": "Su sıçratmak hem kural ihlali hem de saygısızlıktır.",
+   "rule": "Yayalara ve diğer araçlara su, çamur sıçratmak yasaktır.",
+   "option_notes": [
+    "Hız azaltılarak su sıçratmak önlenebilir; bu yüzden yasaktır.",
+    "Yasak her yerde geçerlidir.",
+    "Su sıçratma yasağı tam da kaldırımdaki yayaları korur.",
+    "Doğru. Su ve çamur sıçratmak yönetmelikte yasaklanmıştır."
+   ],
+   "tip": "Su birikintisi görünce ayağını kaldır.",
+   "source": "Karayolları Trafik Yönetmeliği md. 145",
+   "difficulty": "medium",
+   "tags": [
+    "yaya",
+    "saygı"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_guvenlik_01_q01",
+   "lesson_id": "tr_guvenlik_01",
+   "category": "Trafik ve Cevre",
+   "text": "Emniyet kemerinin kaza anındaki temel faydası nedir?",
+   "options": [
+    "Aracın fren mesafesini kısaltmak",
+    "Hava yastığının yerini tamamen almak",
+    "Sürücünün daha hızlı tepki vermesini sağlamak",
+    "Vücudun öne savrulmasını ve araçtan fırlamayı önlemek"
+   ],
+   "correct_index": 3,
+   "explanation": "Kemersiz yolcu, düşük hızda bile ön konsola veya cama çarpar.",
+   "rule": "M1, M2, M3, N1, N2, N3 sınıfı araçlarda emniyet kemeri takılması zorunludur.",
+   "option_notes": [
+    "Kemer fren mesafesini etkilemez.",
+    "Kemer ve hava yastığı birlikte çalışır; biri diğerinin yerini tutmaz.",
+    "Kemer tepki süresini değiştirmez.",
+    "Doğru. Kemer bedeni koltukta tutar."
+   ],
+   "tip": "Kemer, bedenini koltuğa bağlayan hayat ipidir.",
+   "source": "Karayolları Trafik Yönetmeliği md. 150 ve Geçici md. 4",
+   "difficulty": "easy",
+   "tags": [
+    "emniyet kemeri"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_guvenlik_01_q02",
+   "lesson_id": "tr_guvenlik_01",
+   "category": "Trafik ve Cevre",
+   "text": "Emniyet kemeri takma zorunluluğu hangi durumda aranmaz?",
+   "options": [
+    "Geri giderken veya park ederken 25 km/sa'i geçmeyen hızda",
+    "Şehir içinde kısa mesafeli yolculukta",
+    "Arka koltukta oturan yetişkin yolcuda",
+    "Hava yastığı bulunan araçta"
+   ],
+   "correct_index": 0,
+   "explanation": "Muafiyet yalnız çok düşük hızdaki park ve geri manevrası içindir.",
+   "rule": "Geri giderken veya park ederken 25 km/sa'i geçmeyen hızla seyreden sürücüler emniyet kemeri takmak zorunda değildir.",
+   "option_notes": [
+    "Doğru. Yönetmelik bu manevralar için muafiyet tanır.",
+    "Kısa mesafe muafiyet sebebi değildir.",
+    "Arka koltukta da kemer takılır.",
+    "Hava yastığı kemerin yerini tutmaz."
+   ],
+   "tip": "Muafiyet yalnız park manevrasında.",
+   "source": "Karayolları Trafik Yönetmeliği md. 150 ve Geçici md. 4",
+   "difficulty": "medium",
+   "tags": [
+    "emniyet kemeri"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_guvenlik_01_q03",
+   "lesson_id": "tr_guvenlik_01",
+   "category": "Trafik ve Cevre",
+   "text": "Hava yastığı devrede olan ön yolcu koltuğuna yüzü arkaya dönük bebek koltuğu takmakla ilgili kural hangisidir?",
+   "options": [
+    "Yasaktır; açılan hava yastığı bebeğe ağır zarar verebilir",
+    "Kemerle sabitlenirse serbesttir",
+    "Bebek 1 yaşından büyükse serbesttir",
+    "Kısa yolculuklarda serbesttir"
+   ],
+   "correct_index": 0,
+   "explanation": "Hava yastığı koltuğun sırtına çok büyük kuvvetle çarpar.",
+   "rule": "Hava yastığı devre dışı bırakılmadıkça ön yolcu koltuğunda yüzü geriye dönük çocuk koltuğu kullanılamaz.",
+   "option_notes": [
+    "Doğru. Hava yastığı açıkken bu koltukta ters çocuk koltuğu kullanılamaz.",
+    "Kemerle sabitlemek hava yastığının darbesini önlemez.",
+    "Yaş, hava yastığının tehlikesini ortadan kaldırmaz.",
+    "Yolculuğun süresi yasağı değiştirmez."
+   ],
+   "tip": "Hava yastığı açık = ön koltukta ters bebek koltuğu yok.",
+   "source": "Karayolları Trafik Yönetmeliği md. 150 ve Geçici md. 4",
+   "difficulty": "hard",
+   "tags": [
+    "çocuk koltuğu",
+    "hava yastığı"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_guvenlik_01_q04",
+   "lesson_id": "tr_guvenlik_01",
+   "category": "Trafik ve Cevre",
+   "text": "Yönetmeliğe göre kaç yaşından küçük çocukların sürücü yanındaki ön koltukta taşınması yasaktır?",
+   "options": [
+    "3",
+    "6",
+    "8",
+    "10"
+   ],
+   "correct_index": 3,
+   "explanation": "Ön koltuk, çarpışmada çocuk için en riskli konumdur.",
+   "rule": "10 yaşından küçük çocukların sürücü yanındaki ön koltukta taşınması yasaktır.",
+   "option_notes": [
+    "3 yaş, çocuk bağlama sistemi olmayan araçlardaki taşıma sınırıdır.",
+    "6 yaş yönetmelikte ön koltuk için belirlenen değer değildir.",
+    "8 yaş, OED ped seçiminde kullanılan bir sınırdır; ön koltuk kuralı değildir.",
+    "Doğru. 10 yaşından küçük çocuklar ön koltukta taşınamaz."
+   ],
+   "tip": "On yaşına kadar arka koltuk.",
+   "source": "Karayolları Trafik Yönetmeliği md. 150 ve Geçici md. 4",
+   "difficulty": "medium",
+   "tags": [
+    "çocuk"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_guvenlik_01_q05",
+   "lesson_id": "tr_guvenlik_01",
+   "category": "Trafik ve Cevre",
+   "text": "Çocuk bağlama sistemi bulunmayan bir otomobilde hangi yaştaki çocuk taşınamaz?",
+   "options": [
+    "3 yaşından küçük",
+    "5 yaşından küçük",
+    "10 yaşından küçük",
+    "12 yaşından küçük"
+   ],
+   "correct_index": 0,
+   "explanation": "Küçük çocuk yetişkin kemeriyle korunamaz.",
+   "rule": "Çocuk bağlama sistemi olmayan araçlarda 3 yaşından küçük çocuk taşınamaz.",
+   "option_notes": [
+    "Doğru. Çocuk bağlama sistemi olmayan araçta 3 yaşından küçük çocuk taşınamaz.",
+    "5 yaş yönetmelikteki sınır değildir.",
+    "10 yaş ön koltuk yasağıdır; araçta taşınma yasağı değildir.",
+    "12 yaş yönetmelikte bu amaçla geçmez."
+   ],
+   "tip": "Koltuk yoksa üç yaş altı yok.",
+   "source": "Karayolları Trafik Yönetmeliği md. 150 ve Geçici md. 4",
+   "difficulty": "hard",
+   "tags": [
+    "çocuk"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_guvenlik_01_q06",
+   "lesson_id": "tr_guvenlik_01",
+   "category": "Trafik ve Cevre",
+   "text": "Motosiklet sürücüsü için hangi koruyucu donanım zorunludur?",
+   "options": [
+    "Yalnız reflektörlü yelek",
+    "Yalnız eldiven",
+    "Koruma başlığı (kask) ve koruma gözlüğü",
+    "Hiçbir donanım zorunlu değildir"
+   ],
+   "correct_index": 2,
+   "explanation": "Motosiklet kazalarında ölümlerin başlıca nedeni baş yaralanmasıdır.",
+   "rule": "Motosiklet ve motorlu bisiklette sürücü için koruma başlığı ve koruma gözlüğü, yolcu için koruma başlığı zorunludur.",
+   "option_notes": [
+    "Yelek faydalıdır ama zorunlu donanım kask ve gözlüktür.",
+    "Eldiven önerilir; zorunlu donanım listesinde kask ve gözlük vardır.",
+    "Doğru. Motosiklet sürücüsü için kask ve gözlük zorunludur.",
+    "Kask ve gözlük zorunludur."
+   ],
+   "tip": "Motora binmeden kaskı tak.",
+   "source": "Karayolları Trafik Yönetmeliği md. 150 ve Geçici md. 4",
+   "difficulty": "easy",
+   "tags": [
+    "kask",
+    "motosiklet"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kaza_01_q01",
+   "lesson_id": "tr_kaza_01",
+   "category": "Trafik ve Cevre",
+   "text": "Yalnız maddi hasarlı bir kazada anlaşan sürücüler ne yapabilir?",
+   "options": [
+    "Polis gelene kadar araçları yerinde bırakmak zorundadır",
+    "Hiçbir belge düzenlemeden ayrılmalıdır",
+    "Araçları onarıma götürdükten sonra kaza yerine dönmelidir",
+    "Kaza tespit tutanağını birlikte düzenleyip olay yerinden ayrılabilir"
+   ],
+   "correct_index": 3,
+   "explanation": "Maddi hasarlı kazada amaç, trafiği aksatmadan tespiti yapmaktır.",
+   "rule": "Yalnız maddi hasarlı kazalarda taraflar anlaşırsa Maddi Hasarlı Trafik Kazası Tespit Tutanağı düzenleyip olay yerinden ayrılabilir.",
+   "option_notes": [
+    "Anlaşmalı maddi hasarlı kazada polis beklemek zorunlu değildir.",
+    "Tutanak düzenlenmeden ayrılmak hak kaybına yol açar.",
+    "Böyle bir yükümlülük yoktur.",
+    "Doğru. Taraflar anlaşırsa tutanakla ayrılabilir."
+   ],
+   "tip": "Hasar varsa tutanak, yara varsa 112.",
+   "source": "Karayolları Trafik Yönetmeliği md. 156",
+   "difficulty": "easy",
+   "tags": [
+    "kaza",
+    "tutanak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kaza_01_q02",
+   "lesson_id": "tr_kaza_01",
+   "category": "Trafik ve Cevre",
+   "text": "Kazaya karışan ve yaralanmamış sürücünün ilk yapması gereken hangisidir?",
+   "options": [
+    "Trafiği tehlikeye sokmadan durup kaza yerini işaretlemek",
+    "Araçları hemen çekip izleri silmek",
+    "Kusurlu olmadığını düşünüyorsa yoluna devam etmek",
+    "Sigorta şirketini aramak için olay yerinden uzaklaşmak"
+   ],
+   "correct_index": 0,
+   "explanation": "İkinci kazayı önlemek için olay yerinin işaretlenmesi ilk adımdır.",
+   "rule": "Kazaya karışan sürücüler trafik için tehlike oluşturmayacak şekilde hemen durur ve uyarı işareti koyar.",
+   "option_notes": [
+    "Doğru. Önce durulur, uyarı işareti konur.",
+    "Delilleri değiştirmek yasaktır; maddi hasarda tutanaktan sonra yol açılır.",
+    "Kusur durumu olay yerinden ayrılma hakkı vermez.",
+    "Önce olay yeri güvenliği sağlanır."
+   ],
+   "tip": "Dur – işaretle – yardım et – bildir.",
+   "source": "Karayolları Trafik Yönetmeliği md. 152",
+   "difficulty": "medium",
+   "tags": [
+    "kaza"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kaza_01_q03",
+   "lesson_id": "tr_kaza_01",
+   "category": "Trafik ve Cevre",
+   "text": "Aşağıdaki durumların hangisinde maddi hasarlı kaza tutanağını taraflar değil trafik zabıtası düzenler?",
+   "options": [
+    "Sürücülerden birinin alkollü olduğundan şüphelenildiğinde",
+    "İki sürücü de belgeli ve sigortalı olup kusurda anlaştığında",
+    "Kaza gündüz meydana geldiğinde",
+    "Hasar yalnız tampondaysa"
+   ],
+   "correct_index": 0,
+   "explanation": "Belgesizlik, sigortasızlık, alkol şüphesi ve kamu aracı gibi durumlar zabıta tespitini gerektirir.",
+   "rule": "Alkol veya uyuşturucu şüphesi, sürücü belgesi veya zorunlu sigorta bulunmaması gibi hâllerde tutanağı trafik zabıtası düzenler.",
+   "option_notes": [
+    "Doğru. Alkol şüphesinde tutanağı zabıta düzenler.",
+    "Bu, tarafların tutanak düzenleyebildiği tipik durumdur.",
+    "Kazanın saati tutanak yetkisini değiştirmez.",
+    "Hasarın yeri değil, kazanın niteliği belirleyicidir."
+   ],
+   "tip": "Şüphe varsa polis yazar.",
+   "source": "Karayolları Trafik Yönetmeliği md. 156",
+   "difficulty": "medium",
+   "tags": [
+    "kaza",
+    "tutanak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kaza_01_q04",
+   "lesson_id": "tr_kaza_01",
+   "category": "Trafik ve Cevre",
+   "text": "Aşağıdakilerden hangisi kazada asli kusur sayılan hâllerdendir?",
+   "options": [
+    "Kurallara uygun park etmiş araca çarpılmış olmak",
+    "Yeşil ışıkta kavşağa girmek",
+    "Aynı yönde giden araca arkadan çarpmak",
+    "Geçiş üstünlüğü olan araca yol açmak"
+   ],
+   "correct_index": 2,
+   "explanation": "Arkadan çarpan sürücü genellikle takip mesafesine uymamış demektir.",
+   "rule": "Kırmızı ışıkta geçmek, arkadan çarpmak, kavşakta geçiş önceliğine uymamak gibi hâller asli kusur sayılır.",
+   "option_notes": [
+    "Çarpılan, kurala uygun park etmişse kusurlu sayılmaz.",
+    "Yeşil ışıkta kavşağa girmek kurala uygundur.",
+    "Doğru. Arkadan çarpma asli kusur hâllerindendir.",
+    "Yol açmak yükümlülüktür, kusur değildir."
+   ],
+   "tip": "Arkadan vuran öndeyi suçlayamaz.",
+   "source": "Karayolları Trafik Yönetmeliği md. 157; KTK md. 84",
+   "difficulty": "hard",
+   "tags": [
+    "kusur"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kaza_01_q05",
+   "lesson_id": "tr_kaza_01",
+   "category": "Trafik ve Cevre",
+   "text": "Ölümlü veya yaralanmalı bir kazaya karışan sürücünün yetkililerden izin almadan olay yerinden ayrılması hakkında doğru bilgi hangisidir?",
+   "options": [
+    "Yaralıyı başkası hastaneye götürdüyse serbesttir",
+    "Kusursuz olduğunu düşünüyorsa serbesttir",
+    "Yalnız idari para cezası gerektirir",
+    "Yasaktır ve 2026 değişikliğiyle hapis cezası gerektiren suç hâline getirilmiştir"
+   ],
+   "correct_index": 3,
+   "explanation": "Yaralanmalı kazada olay yerini terk etmek hem hukuki hem ahlaki ağır bir ihlaldir.",
+   "rule": "Ölümlü veya yaralanmalı kazaya karışan sürücü, yaralıya yardım edip olayı bildirmeli ve izin almadan olay yerinden ayrılmamalıdır.",
+   "option_notes": [
+    "Sürücünün olay yerindeki yükümlülükleri devam eder.",
+    "Kusur değerlendirmesi kolluğa aittir; sürücü ayrılamaz.",
+    "Yaptırım para cezasıyla sınırlı değildir.",
+    "Doğru. 7574 sayılı Kanun bu davranışı hapis ve belge geri alma yaptırımına bağlamıştır."
+   ],
+   "tip": "Yaralı varsa sen de oradasın.",
+   "source": "7574 sayılı Kanun md. 27 (KTK md. 81); Karayolları Trafik Yönetmeliği md. 152",
+   "difficulty": "hard",
+   "tags": [
+    "kaza",
+    "olay yeri"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_kaza_01_q06",
+   "lesson_id": "tr_kaza_01",
+   "category": "Trafik ve Cevre",
+   "text": "Trafik kazası tespit tutanağında aşağıdakilerden hangisi yazılmaz?",
+   "options": [
+    "Kazanın yeri ve zamanı",
+    "Tarafların kusur oranları",
+    "Taraf araçların bilgileri",
+    "Hangi kuralın ihlal edildiği"
+   ],
+   "correct_index": 1,
+   "explanation": "Kusur oranını tutanak değil, sigorta ve yargı süreçleri belirler.",
+   "rule": "Trafik kazası tespit tutanağında kusur oranı belirtilmez; hangi kuralın ihlal edildiği yazılır.",
+   "option_notes": [
+    "Yer ve zaman tutanağın temel bilgileridir.",
+    "Doğru. Tutanakta kusur oranı belirtilmez, ihlal edilen kural yazılır.",
+    "Araç bilgileri tutanağa yazılır.",
+    "İhlal edilen kural tutanağa yazılır."
+   ],
+   "tip": "Tutanak kuralı yazar, yüzdeyi değil.",
+   "source": "Karayolları Trafik Yönetmeliği md. 156",
+   "difficulty": "medium",
+   "tags": [
+    "tutanak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_belge_01_q01",
+   "lesson_id": "tr_belge_01",
+   "category": "Trafik ve Cevre",
+   "text": "B sınıfı sürücü belgesiyle aşağıdaki araçlardan hangisi kullanılabilir?",
+   "options": [
+    "Otobüs",
+    "7.500 kg'lık kamyon",
+    "Kamyonet",
+    "Lastik tekerlekli traktör"
+   ],
+   "correct_index": 2,
+   "explanation": "B sınıfı; azami yüklü ağırlığı 3.500 kg'a kadar olan otomobil ve kamyonetleri kapsar.",
+   "rule": "B sınıfı sürücü belgesi otomobil ve kamyonet kullanma yetkisi verir.",
+   "option_notes": [
+    "Otobüs için D sınıfı gerekir.",
+    "3.500–7.500 kg arası kamyon için C1 sınıfı gerekir.",
+    "Doğru. B sınıfı otomobil ve kamyonet kullanma yetkisi verir.",
+    "Traktör için F sınıfı belge gerekir."
+   ],
+   "tip": "B = binek + kamyonet.",
+   "source": "Karayolları Trafik Yönetmeliği md. 75",
+   "difficulty": "easy",
+   "tags": [
+    "sürücü belgesi"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_belge_01_q02",
+   "lesson_id": "tr_belge_01",
+   "category": "Trafik ve Cevre",
+   "text": "B sınıfı sürücü belgesi en erken kaç yaşında alınabilir?",
+   "options": [
+    "16",
+    "17",
+    "18",
+    "21"
+   ],
+   "correct_index": 2,
+   "explanation": "Otomobil ehliyeti için reşit olma yaşı esas alınır.",
+   "rule": "A2, B, BE, C1, C1E, F ve G sınıfı belgeler için 18 yaşını doldurmak gerekir.",
+   "option_notes": [
+    "16 yaş M, A1 ve B1 sınıfları içindir.",
+    "17 yaş Türkiye'de B sınıfı için geçerli bir sınır değildir.",
+    "Doğru. B sınıfı için asgari yaş 18'dir.",
+    "21 yaş C ve D1 sınıfları içindir."
+   ],
+   "tip": "B için on sekiz.",
+   "source": "Karayolları Trafik Yönetmeliği md. 76",
+   "difficulty": "medium",
+   "tags": [
+    "sürücü belgesi",
+    "yaş"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_belge_01_q03",
+   "lesson_id": "tr_belge_01",
+   "category": "Trafik ve Cevre",
+   "text": "B sınıfı sürücü belgesine sahip biri, ek bir sınıf almadan azami yüklü ağırlığı en fazla kaç kg olan hafif römork çekebilir?",
+   "options": [
+    "500",
+    "600",
+    "750",
+    "3.500"
+   ],
+   "correct_index": 2,
+   "explanation": "Daha ağır römorklar için BE sınıfı alınmalıdır.",
+   "rule": "B, C, C1, D ve D1 sınıfı sahipleri azami yüklü ağırlığı 750 kg'a kadar olan hafif römork çekebilir.",
+   "option_notes": [
+    "500 kg yönetmelikteki sınır değildir; sınır daha yüksektir.",
+    "600 kg yönetmelikte geçen bir değer değildir.",
+    "Doğru. B sınıfı ile 750 kg'a kadar hafif römork çekilebilir.",
+    "3.500 kg'a kadar römork için BE sınıfı gerekir."
+   ],
+   "tip": "Hafif römork: 750.",
+   "source": "Karayolları Trafik Yönetmeliği md. 86",
+   "difficulty": "medium",
+   "tags": [
+    "römork",
+    "sürücü belgesi"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_belge_01_q04",
+   "lesson_id": "tr_belge_01",
+   "category": "Trafik ve Cevre",
+   "text": "Sürücü belgesini ilk kez alan kişi kaç yıl süreyle aday sürücü sayılır?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "correct_index": 1,
+   "explanation": "Aday sürücülük, deneyimsiz sürücüler için sıkı denetim dönemidir.",
+   "rule": "Sürücü belgesini ilk kez alanlar, belgenin alındığı tarihten itibaren iki yıl süreyle aday sürücü sayılır.",
+   "option_notes": [
+    "1 yıl aday sürücülük süresi değildir.",
+    "Doğru. Aday sürücülük belgenin alındığı tarihten itibaren 2 yıldır.",
+    "3 yıl özel otomobilin ilk muayene süresidir.",
+    "5 yıl C ve D grubu belgelerin geçerlilik süresidir."
+   ],
+   "tip": "İlk iki yıl: deneme süresi.",
+   "source": "2918 sayılı KTK Ek md. 17",
+   "difficulty": "easy",
+   "tags": [
+    "aday sürücü"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_belge_01_q05",
+   "lesson_id": "tr_belge_01",
+   "category": "Trafik ve Cevre",
+   "text": "Aday sürücü belgesinin iptaline yol açan alkol sınırı nedir?",
+   "options": [
+    "0,50 promilin üzeri",
+    "Araç cinsine bakılmaksızın 0,20 promilin üzeri",
+    "1,00 promilin üzeri",
+    "Yalnız ticari araçta 0,20 promilin üzeri"
+   ],
+   "correct_index": 1,
+   "explanation": "Deneyimsiz sürücüler için alkol eşiği çok daha düşüktür.",
+   "rule": "Aday sürücülerin araç cinsine bakılmaksızın 0,20 promilin üzerinde alkollü araç kullandığının tespiti belge iptal sebebidir.",
+   "option_notes": [
+    "0,50 promil hususi otomobil sürücüleri için genel sınırdır.",
+    "Doğru. 7590 sayılı Kanunla bu eşik doğrudan kanuna yazılmıştır.",
+    "1,00 promil adli işlem eşiğidir.",
+    "Aday sürücüde eşik araç cinsine bakılmaksızın uygulanır."
+   ],
+   "tip": "Aday = 0,20.",
+   "source": "2918 sayılı KTK Ek md. 17 (7590 sayılı Kanun, 2026)",
+   "difficulty": "hard",
+   "tags": [
+    "aday sürücü",
+    "alkol"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_belge_01_q06",
+   "lesson_id": "tr_belge_01",
+   "category": "Trafik ve Cevre",
+   "text": "Aday sürücülük süresinde kaç ceza puanının aşılması belgenin iptaline yol açar?",
+   "options": [
+    "50",
+    "75",
+    "90",
+    "100"
+   ],
+   "correct_index": 1,
+   "explanation": "Aday sürücülere normal sürücülerden daha düşük puan eşiği uygulanır.",
+   "rule": "Aday sürücülük süresi içinde 75 ceza puanının aşılması sürücü belgesinin iptaline neden olur.",
+   "option_notes": [
+    "50 puan iptal eşiği değildir.",
+    "Doğru. Aday sürücünün 75 ceza puanını aşması iptal sebebidir.",
+    "90 puan mevzuatta tanımlanmış bir eşik değildir.",
+    "100 puan aday olmayan sürücüler için geri alma eşiğidir."
+   ],
+   "tip": "Aday 75, diğerleri 100.",
+   "source": "2918 sayılı KTK Ek md. 17",
+   "difficulty": "medium",
+   "tags": [
+    "aday sürücü",
+    "ceza puanı"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_belge_01_q07",
+   "lesson_id": "tr_belge_01",
+   "category": "Trafik ve Cevre",
+   "text": "B sınıfı sürücü belgesinin geçerlilik süresi kaç yıldır?",
+   "options": [
+    "5",
+    "8",
+    "10",
+    "Süresiz"
+   ],
+   "correct_index": 2,
+   "explanation": "Süre dolunca belge yenilenir; sağlık şartları kontrol edilir.",
+   "rule": "M, A1, A2, A, B1, B, BE, F ve G sınıfı sürücü belgeleri 10 yıl geçerlidir.",
+   "option_notes": [
+    "5 yıl C ve D grubu belgeler içindir.",
+    "8 yıl mevzuatta geçen bir süre değildir.",
+    "Doğru. B sınıfı belge 10 yıl geçerlidir.",
+    "Yeni tip sürücü belgeleri süreli düzenlenir."
+   ],
+   "tip": "B belgesi on yılda bir yenilenir.",
+   "source": "Karayolları Trafik Yönetmeliği md. 87",
+   "difficulty": "medium",
+   "tags": [
+    "sürücü belgesi"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_belge_02_q01",
+   "lesson_id": "tr_belge_02",
+   "category": "Trafik ve Cevre",
+   "text": "Hususi otomobil sürücüsü için kandaki alkol sınırı kaç promildir?",
+   "options": [
+    "0,00",
+    "0,20",
+    "0,50",
+    "1,00"
+   ],
+   "correct_index": 2,
+   "explanation": "0,50 promil üst sınırdır; az da olsa alkol dikkat ve tepkiyi bozar.",
+   "rule": "Kanındaki alkol miktarı 0,50 promilin üzerinde olan hususi otomobil sürücülerinin araç sürmesi yasaktır.",
+   "option_notes": [
+    "Sıfır tolerans hususi otomobil için genel kural değildir.",
+    "0,20 promil diğer araç sürücüleri ve aday sürücüler içindir.",
+    "Doğru. Hususi otomobil sürücüleri 0,50 promilin üzerinde araç süremez.",
+    "1,00 promil adli işlem eşiğidir; sürüş sınırı değildir."
+   ],
+   "tip": "Hususi otomobil: yarım promil.",
+   "source": "Karayolları Trafik Yönetmeliği md. 97",
+   "difficulty": "easy",
+   "tags": [
+    "alkol"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_belge_02_q02",
+   "lesson_id": "tr_belge_02",
+   "category": "Trafik ve Cevre",
+   "text": "Ticari bir minibüsün sürücüsü için yönetmelikteki alkol sınırı kaç promildir?",
+   "options": [
+    "0,10",
+    "0,20",
+    "0,50",
+    "0,80"
+   ],
+   "correct_index": 1,
+   "explanation": "Yolcu ve yük taşıyan araçların sürücülerine daha sıkı sınır uygulanır.",
+   "rule": "Kanındaki alkol 0,20 promilin üzerinde olan hususi otomobil dışındaki araç sürücülerinin araç sürmesi yasaktır.",
+   "option_notes": [
+    "0,10 promil yönetmelikte yer alan bir sınır değildir.",
+    "Doğru. Hususi otomobil dışındaki araç sürücüleri için sınır 0,20 promildir.",
+    "0,50 promil yalnız hususi otomobil sürücüleri içindir.",
+    "0,80 promil Türkiye'de geçerli bir sınır değildir."
+   ],
+   "tip": "Hususi değilse 0,20.",
+   "source": "Karayolları Trafik Yönetmeliği md. 97",
+   "difficulty": "medium",
+   "tags": [
+    "alkol",
+    "ticari araç"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_belge_02_q03",
+   "lesson_id": "tr_belge_02",
+   "category": "Trafik ve Cevre",
+   "text": "Kanında 1,00 promilin üzerinde alkol tespit edilen sürücü hakkında ne yapılır?",
+   "options": [
+    "Yalnız uyarılıp yoluna devam ettirilir",
+    "Adli işlem için mahallî zabıtaya teslim edilir",
+    "Aracını bir yakını alana kadar beklemesi istenir, başka işlem yapılmaz",
+    "Yalnız ceza puanı uygulanır"
+   ],
+   "correct_index": 1,
+   "explanation": "1,00 promil üzerindeki sürücü trafik güvenliğini tehlikeye atma suçu kapsamında değerlendirilir.",
+   "rule": "Alkol ölçümünde 1,00 promilin üzerinde olduğu tespit edilen sürücüler adli işlem için mahallî zabıtaya teslim edilir.",
+   "option_notes": [
+    "Bu seviye uyarıyla geçiştirilemez; adli süreç başlar.",
+    "Doğru. 1,00 promil üstü adli işlem gerektirir.",
+    "İdari ve adli işlemler ayrıca uygulanır.",
+    "Ceza puanı tek başına uygulanmaz; adli işlem yapılır."
+   ],
+   "tip": "Bir promil üstü = adliye.",
+   "source": "Karayolları Trafik Yönetmeliği md. 97",
+   "difficulty": "hard",
+   "tags": [
+    "alkol"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_belge_02_q04",
+   "lesson_id": "tr_belge_02",
+   "category": "Trafik ve Cevre",
+   "text": "Ceza puanı sisteminde bir yıl içinde kaç puan dolduran sürücünün belgesi geri alınır?",
+   "options": [
+    "50",
+    "75",
+    "90",
+    "100"
+   ],
+   "correct_index": 3,
+   "explanation": "Puanlar ihlal türüne göre işlenir; bir yıl içinde 100'e ulaşınca yaptırım başlar.",
+   "rule": "Bir yıl içinde 100 ceza puanını dolduran sürücünün belgesi ilk seferde 2 ay süreyle geri alınır.",
+   "option_notes": [
+    "50 puan belge geri alma eşiği değildir.",
+    "75 puan aday sürücülerin iptal eşiğidir.",
+    "90 puan mevzuatta tanımlı bir eşik değildir.",
+    "Doğru. Bir yılda 100 puanı dolduran sürücünün belgesi geri alınır."
+   ],
+   "tip": "Yüz puan = ehliyet emanette.",
+   "source": "2918 sayılı KTK md. 118",
+   "difficulty": "medium",
+   "tags": [
+    "ceza puanı"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_belge_02_q05",
+   "lesson_id": "tr_belge_02",
+   "category": "Trafik ve Cevre",
+   "text": "Bir yıl içinde ilk kez 100 ceza puanını dolduran sürücünün sürücü belgesi ne kadar süre geri alınır?",
+   "options": [
+    "1 ay",
+    "2 ay",
+    "4 ay",
+    "Süresiz iptal"
+   ],
+   "correct_index": 1,
+   "explanation": "Tekrarlayan ihlallerde süre artar, sonunda iptal gelir.",
+   "rule": "100 ceza puanını ilk kez dolduranın belgesi 2 ay, ikinci kez dolduranın 4 ay geri alınır; üçüncüde iptal edilir.",
+   "option_notes": [
+    "1 ay yönetmelikte bu durum için öngörülmez.",
+    "Doğru. İlk seferde belge 2 ay geri alınır ve sürücü eğitime alınır.",
+    "4 ay aynı yıl içinde ikinci kez doldurma hâlidir.",
+    "İptal, aynı yıl içinde üçüncü kez doldurmada uygulanır."
+   ],
+   "tip": "2 – 4 – iptal.",
+   "source": "2918 sayılı KTK md. 118",
+   "difficulty": "hard",
+   "tags": [
+    "ceza puanı"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_belge_02_q06",
+   "lesson_id": "tr_belge_02",
+   "category": "Trafik ve Cevre",
+   "text": "Karayolunda motorlu araç kullanabilmek için hangi sigortanın yaptırılmış olması zorunludur?",
+   "options": [
+    "Kasko sigortası",
+    "Ferdi kaza sigortası",
+    "Hayat sigortası",
+    "Zorunlu mali sorumluluk (trafik) sigortası"
+   ],
+   "correct_index": 3,
+   "explanation": "Trafik sigortası, aracın üçüncü kişilere verdiği zararları karşılar.",
+   "rule": "Motorlu araç işletenlerin zorunlu mali sorumluluk sigortası yaptırması zorunludur.",
+   "option_notes": [
+    "Kasko isteğe bağlıdır; aracın kendi hasarını karşılar.",
+    "Ferdi kaza sigortası sürücü için zorunlu değildir.",
+    "Hayat sigortası araç kullanımıyla ilgili bir zorunluluk değildir.",
+    "Doğru. Trafik sigortası kanunen zorunludur."
+   ],
+   "tip": "Trafiğe çıkmanın bileti trafik sigortası.",
+   "source": "2918 sayılı KTK md. 91",
+   "difficulty": "easy",
+   "tags": [
+    "sigorta"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_belge_02_q07",
+   "lesson_id": "tr_belge_02",
+   "category": "Trafik ve Cevre",
+   "text": "Hususi otomobillerin periyodik muayenesi ne zaman yapılır?",
+   "options": [
+    "Her yıl",
+    "İlk üç yaşı sonunda, sonra her iki yılda bir",
+    "İlk beş yaşı sonunda, sonra her yıl",
+    "Yalnız satış sırasında"
+   ],
+   "correct_index": 1,
+   "explanation": "Muayene; fren, far, lastik ve emisyon gibi güvenlik unsurlarını kontrol eder.",
+   "rule": "Hususi ve resmî otomobiller ilk üç yaş sonunda ve devamında her iki yılda bir muayene edilir.",
+   "option_notes": [
+    "Yıllık muayene ticari ve diğer araçlar içindir.",
+    "Doğru. Yönetmelik hususi otomobiller için bu süreyi öngörür.",
+    "Hususi otomobil için beş yıllık ilk süre yoktur.",
+    "Muayene periyodiktir; satışa bağlı değildir."
+   ],
+   "tip": "3 + 2 + 2 …",
+   "source": "Araç Muayene İstasyonlarının Açılması, İşletilmesi ve Araç Muayenesi Hakkında Yönetmelik md. 14",
+   "difficulty": "medium",
+   "tags": [
+    "muayene"
+   ],
+   "visual_key": null
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "lessons": [
+  {
+   "id": "tr_cevre_01",
+   "category": "Trafik ve Cevre",
+   "module": "Trafik ve Çevre",
+   "order": 0,
+   "title": "Taşıtların çevreye etkileri",
+   "minutes": 8,
+   "summary": "Egzoz gazlarının içerdiği zararlı maddeleri, gürültü kirliliğini ve atık yağ, akü ve lastik gibi taşıt atıklarının doğru yönetimini açıklar.",
+   "sections": [
+    {
+     "heading": "Egzoz gazları ve hava kirliliği",
+     "body": "Taşıtlar hava kirliliğinin önemli kaynaklarındandır. Egzoz gazında renksiz ve kokusuz olduğu için özellikle kapalı ortamda tehlikeli olan karbonmonoksit, asit yağmurlarına ve solunum sorunlarına yol açan azot oksitler, yanmamış hidrokarbonlar ve özellikle dizel motorlarda görülen partikül maddeler bulunur. Katalitik konvertör bu gazların bir kısmını daha az zararlı gazlara dönüştürür. Kapalı garajda motoru çalışır hâlde bırakmak karbonmonoksit zehirlenmesine yol açabilir.",
+     "bullets": [
+      "Karbonmonoksit: renksiz, kokusuz, zehirli.",
+      "Katalitik konvertör zararlı gazları azaltır.",
+      "Kapalı garajda motor çalıştırma."
+     ]
+    },
+    {
+     "heading": "Gürültü ve taşıt atıkları",
+     "body": "Gereksiz korna, değiştirilmiş veya delik egzoz ve yüksek sesle müzik gürültü kirliliği yaratır; gürültü insanlarda stres, uykusuzluk ve dikkat kaybına yol açar. Kullanılmış motor yağı toprağa, kanalizasyona veya suya dökülmez, yetkili toplama noktalarına (servis, akaryakıt istasyonu) teslim edilir. Ömrünü tamamlamış akü ve lastikler de çöpe atılmaz, satıcılara veya lisanslı toplama noktalarına verilir; araçtan yola çöp ve sigara izmariti atmak yasaktır.",
+     "bullets": [
+      "Atık yağ yetkili noktaya.",
+      "Akü ve lastik çöpe değil, geri dönüşüme.",
+      "Yola izmarit atmak yasak."
+     ]
+    }
+   ],
+   "key_points": [
+    "Egzozdaki karbonmonoksit renksiz ve kokusuzdur.",
+    "Atık motor yağı yetkili toplama noktasına verilir.",
+    "Gereksiz korna ve değiştirilmiş egzoz gürültü kirliliğidir."
+   ],
+   "exam_tips": [
+    "Çevre sorularında doğru cevap genellikle 'geri dönüşüm / yetkili nokta' içerir.",
+    "Katalitik konvertörün işlevi egzoz gazlarını temizlemektir."
+   ],
+   "tags": [
+    "çevre",
+    "egzoz",
+    "atık"
+   ],
+   "sources": [
+    "MEB MTSK Trafik ve Çevre Bilgisi dersi (çevre kirliliği)",
+    "2872 sayılı Çevre Kanunu",
+    "Karayolları Trafik Yönetmeliği md. 144 ve 145"
+   ]
+  },
+  {
+   "id": "tr_cevre_02",
+   "category": "Trafik ve Cevre",
+   "module": "Trafik ve Çevre",
+   "order": 0,
+   "title": "Ekonomik ve çevreci sürüş",
+   "minutes": 8,
+   "summary": "Yakıt tüketimini ve emisyonu azaltan sürüş alışkanlıklarını; lastik basıncı, vites, rölanti, yük ve hız yönetimini öğretir.",
+   "sections": [
+    {
+     "heading": "Sürüş alışkanlıkları",
+     "body": "Ani kalkış ve sert frenden kaçınmak, trafiği önceden okuyarak akıcı sürmek ve sabit hızla gitmek yakıt tüketimini belirgin biçimde azaltır. Motoru gereksiz yere yüksek devirde çalıştırmamak, uygun zamanda üst vitese geçmek ve uzun beklemelerde motoru rölantide bırakmamak da tasarruf sağlar. Hız arttıkça hava direnci hızla büyüdüğünden yüksek hızlar yakıt tüketimini önemli ölçüde artırır.",
+     "bullets": [
+      "Yumuşak kalkış, erken üst vites.",
+      "Uzun beklemede motoru kapat.",
+      "Yüksek hız = yüksek tüketim."
+     ]
+    },
+    {
+     "heading": "Araç bakımı ve yük",
+     "body": "Düşük lastik basıncı yuvarlanma direncini artırır, yakıt tüketimini yükseltir ve lastiğin erken aşınmasına yol açar; basınç lastikler soğukken ve üretici değerlerine göre kontrol edilir. Bagajda gereksiz yük taşımak ve kullanılmayan tavan bagajını sökmemek tüketimi artırır. Hava filtresi, buji ve motor yağı gibi bakımların zamanında yapılması yanmayı iyileştirir ve emisyonu düşürür. Klima da motora ek yük bindirir; gereksiz kullanılmamalıdır.",
+     "bullets": [
+      "Lastik basıncı düşükse tüketim artar.",
+      "Gereksiz yük ve tavan bagajı tüketimi artırır.",
+      "Zamanında bakım = temiz egzoz."
+     ]
+    }
+   ],
+   "key_points": [
+    "Ani hızlanma ve sert fren yakıt tüketimini artırır.",
+    "Düşük lastik basıncı tüketimi artırır.",
+    "Gereksiz yük ve tavan bagajı tüketimi artırır."
+   ],
+   "exam_tips": [
+    "Ekonomik sürüş sorularında 'akıcı, öngörülü, sabit hız' cevabı aranır.",
+    "Lastik basıncı soğukken ölçülür."
+   ],
+   "tags": [
+    "ekonomik sürüş",
+    "yakıt"
+   ],
+   "sources": [
+    "MEB MTSK Trafik ve Çevre Bilgisi dersi (çevre kirliliği)",
+    "MEB MTSK Araç Tekniği dersi (lastikler)"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "tr_cevre_01_q01",
+   "lesson_id": "tr_cevre_01",
+   "category": "Trafik ve Cevre",
+   "text": "Araç egzozundan çıkan ve renksiz, kokusuz olduğu için özellikle kapalı ortamlarda fark edilmeden zehirlenmeye yol açan gaz hangisidir?",
+   "options": [
+    "Oksijen",
+    "Karbonmonoksit",
+    "Su buharı",
+    "Azot (nitrojen)"
+   ],
+   "correct_index": 1,
+   "explanation": "Karbonmonoksit kandaki oksijen taşınmasını engeller.",
+   "rule": "Egzoz gazındaki karbonmonoksit renksiz, kokusuz ve zehirlidir; kapalı garajda motor çalıştırılmamalıdır.",
+   "option_notes": [
+    "Oksijen zehirli bir egzoz gazı değildir.",
+    "Doğru. Karbonmonoksit renksiz ve kokusuzdur; kapalı ortamda ölümcüldür.",
+    "Su buharı yanmanın zararsız ürünüdür.",
+    "Havanın büyük kısmını oluşturan azot zehirleyici değildir; zararlı olan azot oksitlerdir."
+   ],
+   "tip": "Görünmeyen, kokmayan katil: CO.",
+   "source": "MEB MTSK Trafik ve Çevre Bilgisi dersi (çevre kirliliği)",
+   "difficulty": "easy",
+   "tags": [
+    "egzoz",
+    "karbonmonoksit"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_cevre_01_q02",
+   "lesson_id": "tr_cevre_01",
+   "category": "Trafik ve Cevre",
+   "text": "Kullanılmış motor yağı nasıl bertaraf edilmelidir?",
+   "options": [
+    "Yetkili toplama noktasına veya servise teslim edilerek",
+    "Toprağa dökülerek",
+    "Kanalizasyona dökülerek",
+    "Evsel çöple birlikte atılarak"
+   ],
+   "correct_index": 0,
+   "explanation": "Az miktarda atık yağ bile çok büyük miktarda suyu kirletebilir.",
+   "rule": "Atık motor yağları çevreye verilmeden yetkili toplama noktalarına teslim edilir.",
+   "option_notes": [
+    "Doğru. Atık yağ lisanslı toplama sistemine verilir.",
+    "Toprağa dökülen yağ yeraltı sularını kirletir.",
+    "Kanalizasyona dökülen yağ arıtmayı bozar ve suları kirletir.",
+    "Atık yağ tehlikeli atıktır; evsel çöpe atılmaz."
+   ],
+   "tip": "Yağ değişti mi? Eskisi servise kalsın.",
+   "source": "MEB MTSK Trafik ve Çevre Bilgisi dersi (çevre kirliliği); Atık Yağların Yönetimi mevzuatı",
+   "difficulty": "medium",
+   "tags": [
+    "atık yağ"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_cevre_01_q03",
+   "lesson_id": "tr_cevre_01",
+   "category": "Trafik ve Cevre",
+   "text": "Egzoz sistemindeki katalitik konvertörün görevi nedir?",
+   "options": [
+    "Motor gücünü artırmak",
+    "Egzoz sesini artırmak",
+    "Zararlı egzoz gazlarının bir kısmını daha az zararlı gazlara dönüştürmek",
+    "Yakıtı ön ısıtmak"
+   ],
+   "correct_index": 2,
+   "explanation": "Katalitik konvertör hasar görürse emisyon değerleri yükselir.",
+   "rule": "Katalitik konvertör, egzoz gazındaki zararlı bileşenleri kimyasal tepkimeyle daha az zararlı gazlara dönüştürür.",
+   "option_notes": [
+    "Katalitik konvertörün amacı güç artırmak değildir.",
+    "Egzoz sesini azaltan parça susturucudur.",
+    "Doğru. Katalitik konvertör emisyonu azaltır.",
+    "Katalitik konvertör yakıtla değil egzoz gazıyla çalışır."
+   ],
+   "tip": "Katalizör = egzoz filtresi gibi temizleyici.",
+   "source": "MEB MTSK Trafik ve Çevre Bilgisi dersi (çevre kirliliği)",
+   "difficulty": "medium",
+   "tags": [
+    "katalitik konvertör",
+    "egzoz"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_cevre_01_q04",
+   "lesson_id": "tr_cevre_01",
+   "category": "Trafik ve Cevre",
+   "text": "Aşağıdakilerden hangisi trafikte gürültü kirliliğine yol açan bir davranıştır?",
+   "options": [
+    "Lastik basıncını düzenli kontrol etmek",
+    "Aracı düzenli muayeneye götürmek",
+    "Trafikte sabit hızla gitmek",
+    "Gereksiz yere korna çalmak"
+   ],
+   "correct_index": 3,
+   "explanation": "Korna yalnız tehlikeyi önlemek için kullanılır.",
+   "rule": "Ses cihazları yalnız tehlikeyi önlemek amacıyla kullanılır.",
+   "option_notes": [
+    "Lastik bakımı gürültüyü artırmaz.",
+    "Muayene egzoz ve gürültü kusurlarını tespit eder.",
+    "Sabit hız gürültüyü ve yakıt tüketimini azaltır.",
+    "Doğru. Gereksiz korna gürültü kirliliğidir ve yasaktır."
+   ],
+   "tip": "Korna gürültü değil uyarı aracıdır.",
+   "source": "Karayolları Trafik Yönetmeliği md. 144",
+   "difficulty": "easy",
+   "tags": [
+    "gürültü",
+    "korna"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_cevre_01_q05",
+   "lesson_id": "tr_cevre_01",
+   "category": "Trafik ve Cevre",
+   "text": "Ömrünü tamamlamış araç aküsü için doğru davranış hangisidir?",
+   "options": [
+    "Evsel çöp konteynerine atmak",
+    "İçindeki asidi lavaboya boşaltıp kasayı atmak",
+    "Toprağa gömmek",
+    "Satıcıya veya lisanslı toplama noktasına teslim etmek"
+   ],
+   "correct_index": 3,
+   "explanation": "Kurşun ve sülfürik asit insan sağlığı ve çevre için çok zararlıdır.",
+   "rule": "Atık akümülatörler evsel atıklarla karıştırılmaz; satıcılara veya yetkili toplama noktalarına teslim edilir.",
+   "option_notes": [
+    "Akü tehlikeli atıktır; çöpe atılırsa kurşun ve asit çevreye karışır.",
+    "Asidi dökmek hem tehlikeli hem çevreye zararlıdır.",
+    "Gömülen akü toprağı ve yeraltı suyunu kirletir.",
+    "Doğru. Akü kurşun ve asit içerir; geri dönüşüme verilir."
+   ],
+   "tip": "Eski akü = tehlikeli atık.",
+   "source": "MEB MTSK Trafik ve Çevre Bilgisi dersi (çevre kirliliği); Atık Pil ve Akümülatörlerin Kontrolü mevzuatı",
+   "difficulty": "hard",
+   "tags": [
+    "akü",
+    "atık"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_cevre_01_q06",
+   "lesson_id": "tr_cevre_01",
+   "category": "Trafik ve Cevre",
+   "text": "Seyir hâlindeki araçtan yola sigara izmariti veya çöp atmak hakkında doğru bilgi hangisidir?",
+   "options": [
+    "Yerleşim yeri dışında serbesttir",
+    "İzmarit söndürülmüşse serbesttir",
+    "Yasaktır; hem çevreyi kirletir hem de yangına yol açabilir",
+    "Yalnız otoyolda yasaktır"
+   ],
+   "correct_index": 2,
+   "explanation": "Yaz aylarında yol kenarına atılan izmarit orman yangını başlatabilir.",
+   "rule": "Araçlardan yola sigara izmariti ve benzeri maddeler atmak yasaktır.",
+   "option_notes": [
+    "Yasak her yerde geçerlidir; orman yangınlarının nedenlerinden biridir.",
+    "Söndürülmüş izmarit de çevre kirliliğidir.",
+    "Doğru. Yönetmelik araçtan izmarit ve çöp atmayı yasaklar.",
+    "Yasak tüm karayollarında geçerlidir."
+   ],
+   "tip": "Küllük arabada, yol değil.",
+   "source": "Karayolları Trafik Yönetmeliği md. 145",
+   "difficulty": "medium",
+   "tags": [
+    "çevre",
+    "izmarit"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_cevre_02_q01",
+   "lesson_id": "tr_cevre_02",
+   "category": "Trafik ve Cevre",
+   "text": "Aşağıdakilerden hangisi yakıt tüketimini azaltır?",
+   "options": [
+    "Trafiği önceden okuyarak sabit ve akıcı sürmek",
+    "Her kalkışta motoru yüksek devire çıkarmak",
+    "Lastik basıncını üretici değerinin altında tutmak",
+    "Bagajda sürekli gereksiz yük taşımak"
+   ],
+   "correct_index": 0,
+   "explanation": "Her sert frenleme, harcanmış yakıtın ısıya dönüşmesi demektir.",
+   "rule": "Akıcı ve öngörülü sürüş, ani hızlanma ve frenden kaçınmak yakıt tüketimini ve emisyonu azaltır.",
+   "option_notes": [
+    "Doğru. Gereksiz hızlanma ve frenleme azalır.",
+    "Yüksek devir yakıt tüketimini artırır.",
+    "Düşük basınç yuvarlanma direncini ve tüketimi artırır.",
+    "Fazla ağırlık tüketimi artırır."
+   ],
+   "tip": "Gaza ve frene kibar davran.",
+   "source": "MEB MTSK Trafik ve Çevre Bilgisi dersi (çevre kirliliği)",
+   "difficulty": "easy",
+   "tags": [
+    "ekonomik sürüş"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_cevre_02_q02",
+   "lesson_id": "tr_cevre_02",
+   "category": "Trafik ve Cevre",
+   "text": "Lastik basıncı üretici değerinin altında olan bir araçta aşağıdakilerden hangisi görülür?",
+   "options": [
+    "Yakıt tüketimi azalır",
+    "Fren mesafesi kısalır",
+    "Yakıt tüketimi artar ve lastik erken aşınır",
+    "Lastik ömrü uzar"
+   ],
+   "correct_index": 2,
+   "explanation": "Basınç ayda en az bir kez ve uzun yol öncesinde kontrol edilmelidir.",
+   "rule": "Lastik basıncının üretici değerinde tutulması yakıt ekonomisi, yol tutuşu ve lastik ömrü için gereklidir.",
+   "option_notes": [
+    "Düşük basınç tüketimi azaltmaz, artırır.",
+    "Yanlış basınç yol tutuşu ve frenlemeyi olumsuz etkiler.",
+    "Doğru. Düşük basınç yuvarlanma direncini artırır.",
+    "Düşük basınçta lastiğin kenarları aşırı aşınır, ömür kısalır."
+   ],
+   "tip": "Az hava = çok yakıt.",
+   "source": "MEB MTSK Araç Tekniği dersi (lastikler)",
+   "difficulty": "medium",
+   "tags": [
+    "lastik basıncı",
+    "yakıt"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_cevre_02_q03",
+   "lesson_id": "tr_cevre_02",
+   "category": "Trafik ve Cevre",
+   "text": "Uzun süre beklenecek bir yerde (örneğin kapalı demiryolu geçidinde) motorun çalışır bırakılması nasıl değerlendirilir?",
+   "options": [
+    "Motorun ömrünü uzatır",
+    "Gereksiz yakıt tüketimine ve hava kirliliğine yol açar",
+    "Yakıt tasarrufu sağlar",
+    "Egzoz emisyonunu sıfırlar"
+   ],
+   "correct_index": 1,
+   "explanation": "Rölanti, kilometre başına en verimsiz çalışma biçimidir.",
+   "rule": "Gereksiz rölanti çalışması yakıt tüketimini ve egzoz emisyonunu artırır.",
+   "option_notes": [
+    "Uzun rölanti motor ömrüne katkı sağlamaz.",
+    "Doğru. Uzun beklemelerde rölanti boşa yakıt ve emisyon demektir.",
+    "Rölantide araç yol almadan yakıt harcar.",
+    "Çalışan motor her zaman egzoz gazı üretir."
+   ],
+   "tip": "Uzun bekleme = kontağı kapat.",
+   "source": "MEB MTSK Trafik ve Çevre Bilgisi dersi (çevre kirliliği)",
+   "difficulty": "medium",
+   "tags": [
+    "rölanti",
+    "çevre"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_cevre_02_q04",
+   "lesson_id": "tr_cevre_02",
+   "category": "Trafik ve Cevre",
+   "text": "Otoyolda hızın 90 km/sa'ten 120 km/sa'e çıkarılması yakıt tüketimini nasıl etkiler?",
+   "options": [
+    "Hava direnci hızla büyüdüğü için tüketim belirgin şekilde artar",
+    "Varış süresi kısaldığı için toplam tüketim azalır",
+    "Üst viteste gidildiği için değişmez",
+    "Motor daha verimli çalıştığı için yarıya iner"
+   ],
+   "correct_index": 0,
+   "explanation": "Hava direnci yaklaşık olarak hızın karesiyle artar.",
+   "rule": "Yüksek hızda hava direnci arttığından yakıt tüketimi ve emisyon artar.",
+   "option_notes": [
+    "Doğru. Hava direnci hızla birlikte hızla artar.",
+    "Süre kısalsa da kilometre başına tüketim daha fazla artar.",
+    "Vites yüksek olsa da hava direnci tüketimi artırır.",
+    "Yüksek hızda tüketim azalmaz, artar."
+   ],
+   "tip": "Hız ibresi sağa, yakıt ibresi sola.",
+   "source": "MEB MTSK Trafik ve Çevre Bilgisi dersi (çevre kirliliği)",
+   "difficulty": "hard",
+   "tags": [
+    "hız",
+    "yakıt"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_cevre_02_q05",
+   "lesson_id": "tr_cevre_02",
+   "category": "Trafik ve Cevre",
+   "text": "Kullanılmayan tavan bagajını araç üzerinde bırakmanın sonucu nedir?",
+   "options": [
+    "Aracın yol tutuşunu iyileştirir",
+    "Yakıt tüketimini azaltır",
+    "Hava direncini artırarak yakıt tüketimini yükseltir",
+    "Hiçbir etkisi yoktur"
+   ],
+   "correct_index": 2,
+   "explanation": "Gereksiz aparat ve yük, yakıt ve emisyon artışı demektir.",
+   "rule": "Araçta gereksiz yük ve kullanılmayan tavan bagajı taşımak yakıt tüketimini artırır.",
+   "option_notes": [
+    "Tavandaki ağırlık ağırlık merkezini yükseltir, yol tutuşu iyileşmez.",
+    "Ek direnç ve ağırlık tüketimi artırır.",
+    "Doğru. Tavan bagajı aerodinamiği bozar.",
+    "Özellikle yüksek hızda belirgin ek tüketime yol açar."
+   ],
+   "tip": "Kullanmıyorsan sök.",
+   "source": "MEB MTSK Trafik ve Çevre Bilgisi dersi (çevre kirliliği)",
+   "difficulty": "easy",
+   "tags": [
+    "ekonomik sürüş"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_cevre_02_q06",
+   "lesson_id": "tr_cevre_02",
+   "category": "Trafik ve Cevre",
+   "text": "Ekonomik sürüş açısından vites kullanımında doğru olan hangisidir?",
+   "options": [
+    "Her viteste motoru en yüksek devire kadar çevirmek",
+    "Hızlanırken sürekli birinci viteste kalmak",
+    "Yokuş inişlerinde vitesi boşa almak",
+    "Motoru zorlamadan uygun devirde üst vitese geçmek"
+   ],
+   "correct_index": 3,
+   "explanation": "Doğru vites, motorun verimli devir aralığında çalışmasını sağlar.",
+   "rule": "Uygun vites ve düşük-orta devirde sürüş yakıt tüketimini azaltır; eğimli yolda vites boşa alınmaz.",
+   "option_notes": [
+    "Yüksek devir yakıtı boşa harcar.",
+    "Düşük viteste uzun süre gitmek tüketimi artırır.",
+    "Boşta inmek yasaktır ve motor freninden yararlanılamaz.",
+    "Doğru. Gereksiz yüksek devirde gitmek tüketimi artırır."
+   ],
+   "tip": "Motor bağırıyorsa vites büyüt.",
+   "source": "MEB MTSK Trafik ve Çevre Bilgisi dersi (çevre kirliliği); Karayolları Trafik Yönetmeliği md. 106",
+   "difficulty": "medium",
+   "tags": [
+    "vites",
+    "ekonomik sürüş"
+   ],
+   "visual_key": null
+  }
+ ]
+}

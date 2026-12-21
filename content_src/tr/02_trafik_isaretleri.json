@@ -1,0 +1,1626 @@
+{
+ "lessons": [
+  {
+   "id": "tr_isaret_01",
+   "category": "Trafik ve Cevre",
+   "module": "Trafik İşaretleri",
+   "order": 0,
+   "title": "Levha grupları, şekil ve renkler",
+   "minutes": 9,
+   "summary": "Trafik işaret levhalarının beş grubunu ve her grubun şekil-renk dilini öğretir; böylece hiç görmediğin bir levhanın türünü de tanıyabilirsin.",
+   "sections": [
+    {
+     "heading": "Beş levha grubu",
+     "body": "Trafik İşaretleri Hakkında Yönetmelik levhaları gruplara ayırır: tehlike uyarı levhaları (T) yol kullanıcılarını ileride bulunan tehlikelere karşı uyarır; trafik tanzim levhaları (TT) yasaklama, kısıtlama ve mecburiyetleri bildirir; bilgi levhaları (B) yol, yerleşim yeri ve hizmet tesisleri hakkında bilgi verir; duraklama ve park levhaları (P) bu konudaki düzenlemeleri gösterir; otoyol işaretleri ise erişme kontrollü yollarda kullanılır.",
+     "bullets": [
+      "T: tehlike uyarı",
+      "TT: trafik tanzim",
+      "B: bilgi",
+      "P: duraklama ve park"
+     ]
+    },
+    {
+     "heading": "Şekil ve renk dili",
+     "body": "Tehlike uyarı levhaları kırmızı kenarlı, beyaz zeminli eşkenar üçgen biçimindedir ve içindeki siyah sembol tehlikenin türünü gösterir. Yasaklayıcı ve kısıtlayıcı tanzim levhaları kırmızı çerçeveli dairedir; mecburiyet bildiren levhalar mavi zeminli dairedir. DUR levhası sekizgen, YOL VER levhası ise ucu aşağı bakan ters üçgendir; bu iki biçim yalnız bu levhalara ayrılmıştır. Bilgi levhaları genellikle mavi zeminli kare veya dikdörtgendir.",
+     "bullets": [
+      "Üçgen + kırmızı kenar = uyarı",
+      "Kırmızı çerçeveli daire = yasak",
+      "Mavi daire = mecburiyet",
+      "Sekizgen = DUR, ters üçgen = YOL VER"
+     ]
+    }
+   ],
+   "key_points": [
+    "Levha grupları: T, TT, B, P ve otoyol işaretleri.",
+    "Mavi daire emir, kırmızı çerçeveli daire yasak bildirir.",
+    "DUR ve YOL VER levhaları şekilleriyle tek başına tanınır."
+   ],
+   "exam_tips": [
+    "Sorularda şekil verilip grup sorulur: önce şekle bak.",
+    "Mavi zeminli daireyi 'bilgi' levhası sanma; mavi daire mecburiyettir."
+   ],
+   "tags": [
+    "levha",
+    "işaret grupları"
+   ],
+   "sources": [
+    "Trafik İşaretleri Hakkında Yönetmelik md. 8",
+    "KGM Trafik İşaretleri El Kitabı"
+   ]
+  },
+  {
+   "id": "tr_isaret_02",
+   "category": "Trafik ve Cevre",
+   "module": "Trafik İşaretleri",
+   "order": 0,
+   "title": "Tehlike uyarı levhaları",
+   "minutes": 10,
+   "summary": "Kaygan yol, daralan yol, okul geçidi, demiryolu geçidi, tehlikeli eğim gibi tehlike uyarı levhalarının anlamını ve sürücüden beklenen davranışı açıklar.",
+   "sections": [
+    {
+     "heading": "Uyarı levhası ne ister?",
+     "body": "Tehlike uyarı levhası bir yasak koymaz; sürücüye ileride hızını ve dikkatini ayarlamasını gerektiren bir durum bulunduğunu haber verir. Bu levhayı gören sürücü hızını azaltır, takip mesafesini artırır ve tehlikeye hazırlıklı olur. Örneğin kaygan yol levhasında ani fren ve ani direksiyondan kaçınılır; yandan rüzgâr levhasında direksiyon sıkı tutulur.",
+     "bullets": [
+      "Uyarı levhası: hız azalt, dikkat artır.",
+      "Kaygan yolda ani manevra yok."
+     ]
+    },
+    {
+     "heading": "Sık sorulan uyarı levhaları",
+     "body": "Çocuklar levhası okul veya oyun alanı çevresini; hayvanlar geçebilir levhası evcil veya yabani hayvan çıkabilecek kesimi; daralan yol levhaları yolun hangi taraftan daraldığını; iki yönlü trafik levhası tek yönlü kesimden sonra karşı yönden de araç geleceğini gösterir. Kontrollü demiryolu geçidi levhası bariyerli, kontrolsüz demiryolu geçidi levhası bariyersiz geçide yaklaşıldığını bildirir; kontrolsüz geçitte sürücü makul mesafede durup tren gelmediğinden emin olduktan sonra geçer.",
+     "bullets": [
+      "Bariyerli geçit: kontrollü.",
+      "Bariyersiz geçit: kontrolsüz, dur-bak-geç."
+     ]
+    }
+   ],
+   "key_points": [
+    "Uyarı levhaları tehlikeden önce konur; görünce hemen yavaşla.",
+    "Kontrolsüz demiryolu geçidinde dur ve tren gelmediğinden emin ol.",
+    "İki yönlü trafik levhası: karşıdan araç gelecek."
+   ],
+   "exam_tips": [
+    "Görselli sorularda sembolün ayrıntısına bak: tren mi bariyer mi, sağdan mı soldan mı daralma?",
+    "'Yolda çalışma' levhasında hız azaltılır, şerit daralmasına hazırlanılır."
+   ],
+   "tags": [
+    "tehlike uyarı",
+    "levha"
+   ],
+   "sources": [
+    "KGM Trafik İşaretleri El Kitabı",
+    "Trafik İşaretleri Hakkında Yönetmelik md. 8",
+    "Karayolları Trafik Yönetmeliği md. 148"
+   ]
+  },
+  {
+   "id": "tr_isaret_03",
+   "category": "Trafik ve Cevre",
+   "module": "Trafik İşaretleri",
+   "order": 0,
+   "title": "Yasaklayıcı ve kısıtlayıcı levhalar",
+   "minutes": 10,
+   "summary": "DUR, girişi olmayan yol, taşıt trafiğine kapalı yol, geçme yasağı, dönüş yasakları ve hız sınırı gibi yasaklayıcı levhaları açıklar.",
+   "sections": [
+    {
+     "heading": "Giriş yasakları",
+     "body": "Kırmızı daire içinde beyaz yatay bant bulunan levha 'girişi olmayan yol' anlamındadır: o yönden hiçbir aracın girmemesi gerekir, genellikle karşı yönden gelen tek yönlü yolun girişine konur. İçi boş, kırmızı çerçeveli beyaz daire ise 'taşıt trafiğine kapalı yol' anlamındadır; her iki yönden de taşıt giremez. Motorlu taşıt giremez, kamyon giremez, bisiklet giremez gibi levhalar yasağı yalnız simgelenen araç türüne uygular.",
+     "bullets": [
+      "Beyaz bantlı kırmızı daire: bu yönden giriş yok.",
+      "Boş beyaz daire: taşıtlara tamamen kapalı."
+     ]
+    },
+    {
+     "heading": "Geçme, dönüş ve hız yasakları",
+     "body": "Öndeki taşıtı geçmek yasaktır levhası, levhadan itibaren geçme yasağının başladığını bildirir; yasak, 'geçme yasağı sonu' levhasına kadar sürer. Sola dönülmez, sağa dönülmez ve U dönüşü yapılmaz levhaları ilgili manevrayı yasaklar. Azami hız levhasındaki sayı, o kesimde aşılmaması gereken hızı km/sa olarak gösterir. Mavi zeminli daire içinde sayı bulunan levha ise asgari hız levhasıdır ve bu hızın altına inilmemesini ister.",
+     "bullets": [
+      "Kırmızı çerçeveli sayı = azami hız.",
+      "Mavi zeminli sayı = asgari hız.",
+      "Yasak, 'sonu' levhasıyla biter."
+     ]
+    }
+   ],
+   "key_points": [
+    "Girişi olmayan yol ile taşıt trafiğine kapalı yol farklıdır.",
+    "Azami hız kırmızı çerçeveli, asgari hız mavi zeminli dairedir.",
+    "Geçme yasağı, sonu levhasına kadar devam eder."
+   ],
+   "exam_tips": [
+    "Boş beyaz daire ile beyaz bantlı kırmızı daire en çok karıştırılan ikilidir.",
+    "Asgari hız levhasını azami hız sanma: renk farkına bak."
+   ],
+   "tags": [
+    "yasak levhası",
+    "tanzim"
+   ],
+   "sources": [
+    "KGM Trafik İşaretleri El Kitabı",
+    "Trafik İşaretleri Hakkında Yönetmelik md. 8"
+   ]
+  },
+  {
+   "id": "tr_isaret_04",
+   "category": "Trafik ve Cevre",
+   "module": "Trafik İşaretleri",
+   "order": 0,
+   "title": "Mecburiyet, bilgi ve park levhaları",
+   "minutes": 9,
+   "summary": "Mecburi yön, ada etrafında dönünüz, ana yol, tek yönlü yol, çıkmaz yol, otoyol ile park ve duraklama levhalarının anlamlarını öğretir.",
+   "sections": [
+    {
+     "heading": "Mecburiyet levhaları",
+     "body": "Mavi zeminli daire biçimindeki mecburiyet levhaları sürücüye bir davranışı zorunlu kılar. İleri mecburi yön levhasında yalnız düz gidilir; sağa mecburi yön levhasında sağa dönülür. Sağdan gidiniz levhası, engel veya adanın sağından geçilmesini ister. Ada etrafında dönünüz levhası dönel kavşakta okların gösterdiği yönde hareket edilmesini ister. Bisiklet yolu levhası, yolun bisikletlilere ayrıldığını bildirir.",
+     "bullets": [
+      "Mavi daire + ok: o yöne gitmek zorunlu.",
+      "Sağdan gidiniz: engelin sağından geç."
+     ]
+    },
+    {
+     "heading": "Bilgi ve park levhaları",
+     "body": "Sarı-beyaz eşkenar dörtgen ana yol levhası, üzerinde bulunulan yolun öncelikli olduğunu bildirir; üzeri çizili olanı ana yolun sonunu gösterir. Tek yönlü yol levhası trafiğin yalnız okun yönünde aktığını, çıkmaz yol levhası ise yolun ileride devam etmediğini anlatır. Mavi zemin üzerinde tek kırmızı çapraz çizgi park yasağını, kırmızı çarpı (çift çapraz) ise hem duraklama hem park yasağını bildirir. Beyaz P harfli mavi levha park yerini gösterir.",
+     "bullets": [
+      "Tek çapraz: park yasak (duraklama serbest).",
+      "Çift çapraz (çarpı): duraklama ve park yasak.",
+      "Ana yol levhası: öncelik sende."
+     ]
+    }
+   ],
+   "key_points": [
+    "Ana yol levhası öncelik verir, ana yol sonu levhası önceliği bitirir.",
+    "Tek çizgili park levhası park, çarpılı levha duraklama + park yasağıdır.",
+    "Mecburi yön levhaları mavi dairedir."
+   ],
+   "exam_tips": [
+    "Park yasağı ile duraklama-park yasağı levhaları sınavda mutlaka çıkar: çizgi sayısını say.",
+    "Tek yönlü yol (bilgi, dikdörtgen) ile ileri mecburi yön (daire) karıştırılır."
+   ],
+   "tags": [
+    "mecburiyet",
+    "bilgi levhası",
+    "park levhası"
+   ],
+   "sources": [
+    "KGM Trafik İşaretleri El Kitabı",
+    "Trafik İşaretleri Hakkında Yönetmelik md. 8"
+   ]
+  },
+  {
+   "id": "tr_isaret_05",
+   "category": "Trafik ve Cevre",
+   "module": "Trafik İşaretleri",
+   "order": 0,
+   "title": "Işıklı trafik işaretleri",
+   "minutes": 9,
+   "summary": "Kırmızı, sarı, yeşil, kırmızı-sarı birlikte, yanıp sönen sarı ve yanıp sönen kırmızı ışıkların ve oklu ışıkların anlamlarını yönetmeliğe göre açıklar.",
+   "sections": [
+    {
+     "heading": "Sabit ışıklar",
+     "body": "Kırmızı ışık yolun kapalı olduğunu bildirir ve aksine bir işaret yoksa hiçbir yöne hareket edilemez. Yeşil ışık yolun açık olduğunu gösterir; durmadan geçilir, dönüş yapılacaksa manevraya başlanır. Yeşilden sonra yanan sarı ışık yolun kapanacağını bildirir: emniyetle duramayacak kadar yaklaşmış sürücü geçer, diğerleri yaya geçidini işgal etmeden durur. Sarı ışık kırmızıyla birlikte yanıyorsa yolun açılmak üzere olduğunu gösterir; sürücüler hazırlanır ama yeşil yanmadan hareket etmez.",
+     "bullets": [
+      "Kırmızı: mutlak dur.",
+      "Sarı (yeşilden sonra): dur; çok yakınsan geç.",
+      "Kırmızı + sarı: hazırlan."
+     ]
+    },
+    {
+     "heading": "Yanıp sönen ve oklu ışıklar",
+     "body": "Yanıp sönen sarı ışık, yol ver levhası gibi yavaş ve dikkatli geçilmesi gerektiğini bildirir. Yanıp sönen kırmızı ışık DUR levhası anlamındadır: sürücü tamamen durur, yol açık görüldükten sonra hareket eder. Oklu ışıklar dönüşleri düzenler; ok yönüne dönecek sürücü oklu ışığın yeşil yanmasını bekler. Yayalar için yaya figürlü kırmızı ve yeşil ışıklar kullanılır.",
+     "bullets": [
+      "Yanıp sönen sarı = yol ver.",
+      "Yanıp sönen kırmızı = DUR levhası.",
+      "Oklu yeşil yanmadan oka dönülmez."
+     ]
+    }
+   ],
+   "key_points": [
+    "Yanıp sönen kırmızı ışık DUR, yanıp sönen sarı ışık YOL VER anlamındadır.",
+    "Sarı ışıkta yaya geçidini işgal etmeden durulur.",
+    "Kırmızı-sarı birlikte yanarken hareket edilmez."
+   ],
+   "exam_tips": [
+    "Sınavda en çok 'yanıp sönen' ışıklar karıştırılır.",
+    "Sarı ışık 'hızlan, yetiş' demek değildir."
+   ],
+   "tags": [
+    "ışıklı işaret",
+    "trafik lambası"
+   ],
+   "sources": [
+    "Trafik İşaretleri Hakkında Yönetmelik md. 9"
+   ]
+  },
+  {
+   "id": "tr_isaret_06",
+   "category": "Trafik ve Cevre",
+   "module": "Trafik İşaretleri",
+   "order": 0,
+   "title": "Yer işaretlemeleri ve görevli işaretleri",
+   "minutes": 10,
+   "summary": "Yol çizgilerinin anlamını, trafik görevlisinin kol ve düdük işaretlerini ve işaretler arasındaki uyma önceliğini açıklar.",
+   "sections": [
+    {
+     "heading": "Yol çizgileri",
+     "body": "Kesik çizgi, kurallara uyulmak şartıyla üzerinden geçilebileceğini gösterir. Devamlı çizgi ise soldaki şeride geçilemeyeceğini ve üzerinden gidilemeyeceğini bildirir. Kesik ve devamlı çizgi yan yana ise sürücü kendi aracına en yakın çizginin anlamına göre hareket eder. Yan yana iki devamlı çizgi ayırıcı anlamındadır; karşı yöne ayrılmış kısma geçilemez. Şerit çizgileri ve yaya geçitleri beyazdır, gerektiğinde sarı boya da kullanılabilir.",
+     "bullets": [
+      "Kesik: geçilebilir.",
+      "Devamlı: geçilemez.",
+      "Kesik + devamlı: sana yakın olana uy.",
+      "Çift devamlı: ayırıcı gibi."
+     ]
+    },
+    {
+     "heading": "Görevli işaretleri ve öncelik sırası",
+     "body": "Sürücüler önce trafiği yöneten görevlinin işaretlerine, sonra ışıklı ve sesli işaretlere, ardından işaret levhalarına, yer işaretlemelerine ve diğer kurallara uyar. Kolunu dik olarak yukarı kaldıran görevli, kavşağa yeni girmiş ve kavşak içindeki sürücüler dışında herkes için DUR anlamı verir. Kollarını yana yatay uzatan görevli, kol doğrultusunu kesen yönlerden gelenleri durdurur, kol doğrultusundan gelenlere yol açar. Kısa düdük dikkat uyarısı, uzun düdük DUR anlamındadır.",
+     "bullets": [
+      "Öncelik: görevli > ışık > levha > yer işareti > kural.",
+      "Kol yukarı: kavşakta olmayan herkes durur.",
+      "Uzun düdük: DUR."
+     ]
+    }
+   ],
+   "key_points": [
+    "Görevli, ışıklı işarete göre önceliklidir.",
+    "Devamlı çizgi geçilmez; kesik çizgi kurala uyarak geçilir.",
+    "Kesik + devamlı çizgide araca yakın çizgi esas alınır."
+   ],
+   "exam_tips": [
+    "'Işık yeşil ama görevli dur diyor' sorusunda görevliye uyulur.",
+    "Çizgi sorularında hangi çizginin sürücüye yakın olduğuna dikkat et."
+   ],
+   "tags": [
+    "yer işareti",
+    "görevli",
+    "öncelik"
+   ],
+   "sources": [
+    "Trafik İşaretleri Hakkında Yönetmelik md. 10",
+    "Karayolları Trafik Yönetmeliği md. 95 ve 96"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "tr_isaret_01_q01",
+   "lesson_id": "tr_isaret_01",
+   "category": "Trafik ve Cevre",
+   "text": "Kırmızı kenarlı, beyaz zeminli eşkenar üçgen biçimindeki levhalar hangi gruba aittir?",
+   "options": [
+    "Trafik tanzim levhaları",
+    "Bilgi levhaları",
+    "Tehlike uyarı levhaları",
+    "Duraklama ve park levhaları"
+   ],
+   "correct_index": 2,
+   "explanation": "Üçgen ve kırmızı kenar, ileride bir tehlike olduğunu anlatan uyarı levhasının işaretidir.",
+   "rule": "Tehlike uyarı levhaları, yol kullanıcılarını ilerideki tehlikelere karşı uyarır ve kırmızı kenarlı üçgen biçimindedir.",
+   "option_notes": [
+    "Tanzim levhaları genellikle dairedir; üçgen biçim uyarı grubunu gösterir.",
+    "Bilgi levhaları çoğunlukla mavi zeminli kare veya dikdörtgendir.",
+    "Doğru. Tehlike uyarı levhaları kırmızı kenarlı üçgendir.",
+    "Park levhaları daire veya kare biçimindedir; üçgen kullanılmaz."
+   ],
+   "tip": "Üçgen = 'dikkat, ileride bir şey var'.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 8; KGM Trafik İşaretleri El Kitabı",
+   "difficulty": "easy",
+   "tags": [
+    "tehlike uyarı",
+    "şekil"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_01_q02",
+   "lesson_id": "tr_isaret_01",
+   "category": "Trafik ve Cevre",
+   "text": "Mavi zeminli, daire biçimli ve içinde beyaz ok bulunan levha hangi anlamı taşır?",
+   "options": [
+    "Bu yönde gitmenin yasak olduğunu bildirir",
+    "Bir hizmet tesisini gösterir",
+    "Bir mecburiyeti (zorunlu yönü) bildirir",
+    "İleride tehlike olduğunu bildirir"
+   ],
+   "correct_index": 2,
+   "explanation": "Mavi zeminli daire levhalar sürücüye bir şeyi yapmasını emreder.",
+   "rule": "Mecburiyet levhaları mavi zeminli dairedir ve gösterilen yönde gitme gibi zorunlulukları bildirir.",
+   "option_notes": [
+    "Yasak levhaları kırmızı çerçeveli dairedir; mavi zemin yasak değil emir bildirir.",
+    "Hizmet tesisleri bilgi levhalarıyla gösterilir; bunlar daire değil dikdörtgendir.",
+    "Doğru. Mavi daire mecburiyet levhasıdır; ok, zorunlu yönü gösterir.",
+    "Tehlike uyarısı üçgen levhalarla yapılır."
+   ],
+   "tip": "Mavi daire = 'bunu yap'; kırmızı çerçeve = 'bunu yapma'.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 8; KGM Trafik İşaretleri El Kitabı",
+   "difficulty": "easy",
+   "tags": [
+    "mecburiyet",
+    "şekil"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_01_q03",
+   "lesson_id": "tr_isaret_01",
+   "category": "Trafik ve Cevre",
+   "text": "Trafik levhaları arasında sekizgen biçim yalnızca hangi levhada kullanılır?",
+   "options": [
+    "YOL VER",
+    "Girişi olmayan yol",
+    "DUR",
+    "Ana yol"
+   ],
+   "correct_index": 2,
+   "explanation": "Sekizgen biçim, levha kirli veya karlı olsa da tanınabilsin diye DUR levhasına ayrılmıştır.",
+   "rule": "DUR levhası kırmızı zeminli sekizgendir; sürücü durma çizgisinde tamamen durur ve yol açıksa geçer.",
+   "option_notes": [
+    "YOL VER levhası ucu aşağı bakan ters üçgendir.",
+    "Bu levha kırmızı daire içinde beyaz yatay banttır.",
+    "Doğru. Sekizgen biçim yalnız DUR levhasına aittir.",
+    "Ana yol levhası sarı-beyaz eşkenar dörtgen (baklava) biçimindedir."
+   ],
+   "tip": "Sekiz köşe = DUR, başka anlamı yok.",
+   "source": "KGM Trafik İşaretleri El Kitabı (TT-2 DUR)",
+   "difficulty": "easy",
+   "tags": [
+    "dur",
+    "şekil"
+   ],
+   "visual_key": "stop"
+  },
+  {
+   "id": "tr_isaret_01_q04",
+   "lesson_id": "tr_isaret_01",
+   "category": "Trafik ve Cevre",
+   "text": "Ucu aşağı bakan, kırmızı kenarlı ters üçgen levhayı gören sürücü ne yapmalıdır?",
+   "options": [
+    "Her durumda tam durup ardından geçmelidir",
+    "Kavşağa öncelikli olarak girmelidir",
+    "Yalnız yayalara yol vermelidir",
+    "Yavaşlamalı, gerekirse durmalı ve geçiş hakkı olan trafiğe yol vermelidir"
+   ],
+   "correct_index": 3,
+   "explanation": "YOL VER levhası tali yoldan gelen sürücüye öncelikli trafiğe yol vermesini emreder.",
+   "rule": "YOL VER levhasında sürücü yavaşlar, gerekiyorsa durur ve kavşaktaki öncelikli araçlara geçiş hakkı verir.",
+   "option_notes": [
+    "Her durumda tam duruş DUR levhasının kuralıdır; YOL VER'de yol boşsa durmadan geçilebilir.",
+    "Ters üçgen, önceliğin karşı tarafta olduğunu gösterir.",
+    "Levha, öncelikli yoldaki araçlara da yol verilmesini ister.",
+    "Doğru. YOL VER levhası tam duruşu her zaman şart koşmaz; yol vermeyi şart koşar."
+   ],
+   "tip": "Ters üçgen: 'önce onlar'. Durmak gerekirse dur, gerekmezse yavaşça geç.",
+   "source": "KGM Trafik İşaretleri El Kitabı (TT-1 YOL VER); Karayolları Trafik Yönetmeliği md. 109",
+   "difficulty": "medium",
+   "tags": [
+    "yol ver",
+    "kavşak"
+   ],
+   "visual_key": "yield"
+  },
+  {
+   "id": "tr_isaret_01_q05",
+   "lesson_id": "tr_isaret_01",
+   "category": "Trafik ve Cevre",
+   "text": "Kırmızı çerçeveli, beyaz zeminli daire levhalar genel olarak neyi bildirir?",
+   "options": [
+    "Uyulması zorunlu bir yönü veya davranışı",
+    "Bir yasaklama veya kısıtlamayı",
+    "İlerideki bir tehlikeyi",
+    "Yol üzerindeki bir tesisi"
+   ],
+   "correct_index": 1,
+   "explanation": "Kırmızı çerçeve 'yasak' rengidir; hız sınırı, geçme yasağı gibi levhalar bu gruptadır.",
+   "rule": "Trafik tanzim levhalarının yasaklayıcı ve kısıtlayıcı olanları kırmızı çerçeveli dairedir.",
+   "option_notes": [
+    "Zorunluluk mavi zeminli daire ile gösterilir.",
+    "Doğru. Kırmızı çerçeveli daireler yasaklayıcı-kısıtlayıcı tanzim levhalarıdır.",
+    "Tehlike, kırmızı kenarlı üçgenle bildirilir.",
+    "Tesisler mavi dikdörtgen bilgi levhalarıyla gösterilir."
+   ],
+   "tip": "Kırmızı halka = yasak bölgesi.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 8; KGM Trafik İşaretleri El Kitabı",
+   "difficulty": "medium",
+   "tags": [
+    "yasak",
+    "şekil"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_01_q06",
+   "lesson_id": "tr_isaret_01",
+   "category": "Trafik ve Cevre",
+   "text": "Duraklama ve park düzenlemelerini gösteren levhalar hangi grup kısaltmasıyla anılır?",
+   "options": [
+    "P",
+    "T",
+    "TT",
+    "B"
+   ],
+   "correct_index": 0,
+   "explanation": "Yönetmelik duraklama ve park düzenlemelerini ayrı bir grupta (P) toplar.",
+   "rule": "Levha grupları: tehlike uyarı (T), trafik tanzim (TT), bilgi (B), duraklama ve park (P) ile otoyol işaretleri.",
+   "option_notes": [
+    "Doğru. Duraklama ve park levhaları P grubundadır.",
+    "T grubu tehlike uyarı levhalarıdır.",
+    "TT grubu trafik tanzim levhalarıdır.",
+    "B grubu bilgi levhalarıdır."
+   ],
+   "tip": "P = Park.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 8",
+   "difficulty": "medium",
+   "tags": [
+    "park",
+    "işaret grupları"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_01_q07",
+   "lesson_id": "tr_isaret_01",
+   "category": "Trafik ve Cevre",
+   "text": "Yol, yerleşim yerleri ve hizmet tesisleri hakkında bilgi veren levhalar hangi gruptadır?",
+   "options": [
+    "Bilgi levhaları (B)",
+    "Trafik tanzim levhaları (TT)",
+    "Tehlike uyarı levhaları (T)",
+    "Duraklama ve park levhaları (P)"
+   ],
+   "correct_index": 0,
+   "explanation": "Hastane, akaryakıt, yerleşim yeri adı gibi bilgiler B grubundadır.",
+   "rule": "Bilgi levhaları; yol, yerleşim yerleri ve hizmet birimleri hakkında bilgi vermek amacıyla konur.",
+   "option_notes": [
+    "Doğru. Yönetmelik bu levhaları bilgi grubu olarak tanımlar.",
+    "Tanzim levhaları yasak, kısıtlama ve mecburiyet bildirir; bilgi vermekle sınırlı değildir.",
+    "Uyarı levhaları tehlike bildirir; tesis veya yerleşim yeri tanıtmaz.",
+    "P grubu yalnız duraklama ve park düzenlemesini gösterir."
+   ],
+   "tip": "Bilgi levhası emretmez, yasaklamaz; sadece söyler.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 8",
+   "difficulty": "hard",
+   "tags": [
+    "bilgi levhası"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_02_q01",
+   "lesson_id": "tr_isaret_02",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levha ileride hangi durumun bulunduğunu bildirir?",
+   "options": [
+    "Yol yüzeyinin kaygan olabileceğini",
+    "Yol yüzeyinin bozuk ve kasisli olduğunu",
+    "Tehlikeli bir viraj bulunduğunu",
+    "Yola taş düşebileceğini"
+   ],
+   "correct_index": 0,
+   "explanation": "Kaygan yol levhasında ani fren ve ani direksiyon hareketinden kaçınılır, hız azaltılır.",
+   "rule": "Kaygan yol levhası, yol yüzeyinin kaygan olabileceğini bildiren tehlike uyarı levhasıdır.",
+   "option_notes": [
+    "Doğru. Bu levha kaygan yol uyarısıdır.",
+    "Bozuk yol için ayrı bir levha kullanılır; bu levha kayma tehlikesini anlatır.",
+    "Viraj levhasında yolun kıvrımı gösterilir; burada kayan araç sembolü vardır.",
+    "Taş düşmesi levhasında yamaçtan düşen taş sembolü bulunur."
+   ],
+   "tip": "Arkasında zikzak iz bırakan araç = kaygan yol.",
+   "source": "KGM Trafik İşaretleri El Kitabı (T-12 Kaygan yol)",
+   "difficulty": "easy",
+   "tags": [
+    "kaygan yol",
+    "uyarı"
+   ],
+   "visual_key": "slippery"
+  },
+  {
+   "id": "tr_isaret_02_q02",
+   "lesson_id": "tr_isaret_02",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki uyarı levhasını gören sürücü özellikle neye hazırlıklı olmalıdır?",
+   "options": [
+    "Önünde bir yaya geçidi bulunduğu için durmak zorunda olduğuna",
+    "Bisiklet yolunun başladığına",
+    "Yola aniden çocukların çıkabileceğine",
+    "Yayaların giremeyeceği bir kesime"
+   ],
+   "correct_index": 2,
+   "explanation": "Çocuklar levhası, okul veya oyun alanı yakınında hızın düşürülmesini ve dikkatin artırılmasını gerektirir.",
+   "rule": "Çocuklar levhası okul, oyun alanı gibi çocukların yola çıkabileceği kesimlere yaklaşıldığını bildirir.",
+   "option_notes": [
+    "Levha durmayı emretmez; dikkat ve yavaşlama ister.",
+    "Bisiklet yolu mavi daire mecburiyet levhasıyla gösterilir.",
+    "Doğru. Çocuklar levhası okul ve oyun alanlarının yakınına konur.",
+    "Yaya giremez levhası kırmızı çerçeveli yasak levhasıdır."
+   ],
+   "tip": "Çocuk görünmez, ama her an çıkar: ayağın frene hazır olsun.",
+   "source": "KGM Trafik İşaretleri El Kitabı (Okul geçidi / Çocuklar)",
+   "difficulty": "easy",
+   "tags": [
+    "çocuk",
+    "uyarı"
+   ],
+   "visual_key": "children"
+  },
+  {
+   "id": "tr_isaret_02_q03",
+   "lesson_id": "tr_isaret_02",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levha neyi bildirir?",
+   "options": [
+    "Yolun sağ taraftan daralacağını",
+    "Yolun sol taraftan daralacağını",
+    "Yolun iki taraftan daralacağını",
+    "İleride sağa keskin viraj bulunduğunu"
+   ],
+   "correct_index": 0,
+   "explanation": "Daralan yol levhasında hangi kenarın içe kıvrıldığına bakılır.",
+   "rule": "Sağdan daralan yol levhası, yolun ileride sağ tarafından daraldığını bildirir; sürücü buna göre şerit ve hızını ayarlar.",
+   "option_notes": [
+    "Doğru. Sağ kenar çizgisinin içe kıvrılması sağdan daralmayı gösterir.",
+    "Soldan daralmada sol kenar çizgisi içe kıvrılır.",
+    "İki taraftan daralmada her iki kenar çizgisi de içe kıvrılır.",
+    "Viraj levhasında yol kavis olarak çizilir; kenar daralması gösterilmez."
+   ],
+   "tip": "Kıvrılan çizgi hangi taraftaysa daralma oradandır.",
+   "source": "KGM Trafik İşaretleri El Kitabı (T-5b Sağdan daralan yol)",
+   "difficulty": "medium",
+   "tags": [
+    "daralan yol",
+    "uyarı"
+   ],
+   "visual_key": "narrow_right"
+  },
+  {
+   "id": "tr_isaret_02_q04",
+   "lesson_id": "tr_isaret_02",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levhayı gördükten sonra sürücüden beklenen davranış hangisidir?",
+   "options": [
+    "Geçme yasağı başladığı için hiçbir koşulda sollamamak",
+    "Karşı yönden de araç gelebileceğini bilerek sağdan gitmek",
+    "Tek yönlü yola girildiği için sol şeridi de serbestçe kullanmak",
+    "Kavşağa yaklaşıldığı için sağdan gelene yol vermek"
+   ],
+   "correct_index": 1,
+   "explanation": "İki yönlü trafik levhası, tek yönlü kesimden sonra iki yönlü yola geçildiğini haber verir.",
+   "rule": "İki yönlü trafik levhası, karşı yönden gelen trafiğin bulunduğunu bildirir.",
+   "option_notes": [
+    "Bu levha tek başına geçme yasağı koymaz; geçme yasağı ayrı levhayla bildirilir.",
+    "Doğru. İki yönlü trafik levhası karşı yön trafiğinin başladığını bildirir.",
+    "Tam tersi: levha tek yönlü kesimin bittiğini, karşı yönden araç geleceğini bildirir.",
+    "Kavşak yaklaşımı ayrı levhalarla gösterilir."
+   ],
+   "tip": "Zıt yönlü iki ok = karşıdan da gelen var.",
+   "source": "KGM Trafik İşaretleri El Kitabı (T-18 İki yönlü trafik)",
+   "difficulty": "medium",
+   "tags": [
+    "iki yönlü trafik",
+    "uyarı"
+   ],
+   "visual_key": "two_way"
+  },
+  {
+   "id": "tr_isaret_02_q05",
+   "lesson_id": "tr_isaret_02",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levha hangi tür demiryolu geçidine yaklaşıldığını bildirir?",
+   "options": [
+    "Bariyerli (kontrollü) demiryolu geçidine",
+    "Tramvay hattının başladığına",
+    "Bariyersiz (kontrolsüz) demiryolu geçidine",
+    "Demiryolu köprüsünün altından geçileceğine"
+   ],
+   "correct_index": 2,
+   "explanation": "Kontrolsüz geçitte bariyer olmadığı için sürücü kendi gözüyle kontrol yapmak zorundadır.",
+   "rule": "Kontrolsüz demiryolu geçitlerinde sürücüler makul bir mesafede durur, hiçbir demiryolu aracının gelmediğinden emin olduktan sonra geçer.",
+   "option_notes": [
+    "Kontrollü geçit levhasında bariyer/çit sembolü bulunur.",
+    "Tramvay için ayrı levha kullanılır; bu levha demiryolu geçidini anlatır.",
+    "Doğru. Lokomotif sembolü kontrolsüz geçidi gösterir.",
+    "Alt geçit bir yükseklik sınırıyla bildirilir; bu levha hemzemin geçidi gösterir."
+   ],
+   "tip": "Tren resmi = bariyer yok = gözün bariyerin olsun.",
+   "source": "KGM Trafik İşaretleri El Kitabı; Karayolları Trafik Yönetmeliği md. 148",
+   "difficulty": "medium",
+   "tags": [
+    "demiryolu",
+    "uyarı"
+   ],
+   "visual_key": "railway_no_barrier"
+  },
+  {
+   "id": "tr_isaret_02_q06",
+   "lesson_id": "tr_isaret_02",
+   "category": "Trafik ve Cevre",
+   "text": "Bariyerli demiryolu geçidinde bariyerler inmekteyken sürücü ne yapmalıdır?",
+   "options": [
+    "Bariyerler tamamen inmeden hızla geçmelidir",
+    "Geçide girmemeli, durup bariyerlerin açılmasını beklemelidir",
+    "Tren görünmüyorsa yavaşça geçebilir",
+    "Kornaya basarak dikkat çekip geçmelidir"
+   ],
+   "correct_index": 1,
+   "explanation": "Kontrollü geçitte bariyer ve ışıklı/sesli DUR uyarısı kesin bir durma emridir.",
+   "rule": "Kontrollü demiryolu geçitlerinde ışıklı veya sesli DUR emrine uymamak ve bariyerler inmiş ya da inmekteyken geçide girmek yasaktır.",
+   "option_notes": [
+    "Bariyerin inmeye başlaması geçidin kapanmakta olduğunu gösterir; hızlanarak geçmek yasaktır.",
+    "Doğru. Bariyerler inerken veya inmişken geçide girmek yasaktır.",
+    "Kontrollü geçitte bariyer ve ışıklı işarete uymak zorunludur; tren görünmese de girilmez.",
+    "Korna, kurala aykırı geçişi meşru kılmaz."
+   ],
+   "tip": "Bariyer hareket ediyorsa sen etme.",
+   "source": "Karayolları Trafik Yönetmeliği md. 148",
+   "difficulty": "hard",
+   "tags": [
+    "demiryolu",
+    "bariyer"
+   ],
+   "visual_key": "railway_barrier"
+  },
+  {
+   "id": "tr_isaret_02_q07",
+   "lesson_id": "tr_isaret_02",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levhayı gören sürücü öncelikle hangi riske karşı hazırlıklı olmalıdır?",
+   "options": [
+    "Yolun buzlanmasına",
+    "Kuvvetli yan rüzgârın aracı savurmasına",
+    "Yola taş düşmesine",
+    "Havaalanı yakınında alçak uçan uçaklara"
+   ],
+   "correct_index": 1,
+   "explanation": "Yandan rüzgâr; köprü, viyadük ve açık arazilerde aracı yana iter; hız azaltılıp direksiyon sıkı tutulur.",
+   "rule": "Yandan rüzgâr levhası, kuvvetli yan rüzgâr tehlikesi bulunan kesimi bildirir.",
+   "option_notes": [
+    "Buzlanma için kar tanesi sembollü uyarı kullanılır.",
+    "Doğru. Rüzgâr tulumu sembolü yandan rüzgâr uyarısıdır.",
+    "Taş düşmesi levhasında yamaçtan düşen taşlar gösterilir.",
+    "Bu levhada uçak değil rüzgâr tulumu bulunur."
+   ],
+   "tip": "Bayrak gibi şişen tulum = yan rüzgâr.",
+   "source": "KGM Trafik İşaretleri El Kitabı (Yandan rüzgâr)",
+   "difficulty": "medium",
+   "tags": [
+    "rüzgâr",
+    "uyarı"
+   ],
+   "visual_key": "crosswind"
+  },
+  {
+   "id": "tr_isaret_02_q08",
+   "lesson_id": "tr_isaret_02",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levha ileride ne olduğunu bildirir?",
+   "options": [
+    "Yaya geçidi bulunduğunu",
+    "Yolun trafiğe kapalı olduğunu",
+    "Gevşek malzemeli yol olduğunu",
+    "Yolda çalışma bulunduğunu"
+   ],
+   "correct_index": 3,
+   "explanation": "Yol çalışmasında hız azaltılır, işaretlere ve görevlilere uyulur, şerit daralmasına hazırlanılır.",
+   "rule": "Yolda çalışma levhası, ileride yol yapım veya bakım çalışması bulunduğunu bildirir.",
+   "option_notes": [
+    "Yaya geçidi uyarısında yürüyen yaya ve çizgiler gösterilir.",
+    "Trafiğe kapalı yol kırmızı çerçeveli boş daire ile gösterilir.",
+    "Gevşek malzeme levhasında tekerlekten sıçrayan taşlar çizilir.",
+    "Doğru. Kürek kullanan işçi sembolü yol çalışmasını gösterir."
+   ],
+   "tip": "Kürekli adam = işçi var, yavaşla.",
+   "source": "KGM Trafik İşaretleri El Kitabı (Yolda çalışma)",
+   "difficulty": "medium",
+   "tags": [
+    "yol çalışması",
+    "uyarı"
+   ],
+   "visual_key": "road_work"
+  },
+  {
+   "id": "tr_isaret_02_q09",
+   "lesson_id": "tr_isaret_02",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levha, ilerideki hangi tehlikeyi bildirir?",
+   "options": [
+    "Tehlikeli eğimli çıkış",
+    "Tehlikeli eğimli iniş",
+    "Kasisli yol",
+    "Rıhtım veya nehir kenarı"
+   ],
+   "correct_index": 1,
+   "explanation": "Dik inişte motor freninden yararlanmak için uygun (küçük) vitese geçilir, fren sürekli kullanılmaz.",
+   "rule": "Tehlikeli eğim levhası dik iniş bulunduğunu bildirir; inişte, çıkışta kullanılacak vitesle inilmesi gerekir.",
+   "option_notes": [
+    "Çıkış levhasında eğim yukarı doğru çizilir.",
+    "Doğru. Aşağı inen eğim ve yüzde değeri tehlikeli inişi gösterir.",
+    "Kasis levhasında yol yüzeyindeki tümsekler çizilir.",
+    "Rıhtım levhasında suya düşen araç gösterilir."
+   ],
+   "tip": "Eğim aşağıysa vites de aşağı.",
+   "source": "KGM Trafik İşaretleri El Kitabı; Karayolları Trafik Yönetmeliği md. 106",
+   "difficulty": "hard",
+   "tags": [
+    "eğim",
+    "uyarı"
+   ],
+   "visual_key": "steep_down"
+  },
+  {
+   "id": "tr_isaret_03_q01",
+   "lesson_id": "tr_isaret_03",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levhanın konulduğu yola giriş için doğru davranış hangisidir?",
+   "options": [
+    "Yalnız motorlu taşıtlar bu yönden girmemelidir",
+    "Duraklamadan geçilmelidir",
+    "Bu yönden hiçbir araçla girilmemelidir",
+    "Önce durup yol boşsa girilmelidir"
+   ],
+   "correct_index": 2,
+   "explanation": "Beyaz yatay bantlı kırmızı daire, karşı yönden gelen tek yönlü yolun girişine konur.",
+   "rule": "Girişi olmayan yol levhası, o yönden araç girişinin yasak olduğunu bildirir.",
+   "option_notes": [
+    "Bu levha tüm araçlar için geçerlidir; yalnız motorlu taşıtlar için ayrı levha vardır.",
+    "Duraklama yasağı mavi zeminli kırmızı çaprazlı levhayla gösterilir.",
+    "Doğru. 'Girişi olmayan yol' levhası o yönden girişi yasaklar.",
+    "Durup kontrol etmek DUR levhasının kuralıdır; bu levhada giriş hiç yoktur."
+   ],
+   "tip": "Kırmızı daire + beyaz bant = 'kapı kapalı'.",
+   "source": "KGM Trafik İşaretleri El Kitabı (TT-3 Girişi olmayan yol)",
+   "difficulty": "easy",
+   "tags": [
+    "giriş yasağı"
+   ],
+   "visual_key": "no_entry"
+  },
+  {
+   "id": "tr_isaret_03_q02",
+   "lesson_id": "tr_isaret_03",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki içi boş, kırmızı çerçeveli beyaz daire levha neyi bildirir?",
+   "options": [
+    "Yalnız o yönden girişin yasak olduğunu",
+    "Yolun her iki yönden de taşıt trafiğine kapalı olduğunu",
+    "Hız sınırının sona erdiğini",
+    "Park etmenin yasak olduğunu"
+   ],
+   "correct_index": 1,
+   "explanation": "Kırmızı çerçeveli boş daire, yolun taşıtlara tamamen kapalı olduğunu anlatır.",
+   "rule": "Taşıt trafiğine kapalı yol levhası, yolun her iki yönden taşıt trafiğine kapalı olduğunu bildirir.",
+   "option_notes": [
+    "Tek yönden giriş yasağı beyaz bantlı kırmızı daireyle gösterilir.",
+    "Doğru. Taşıt trafiğine kapalı yol levhası tüm taşıtlar için geçerlidir.",
+    "Sınırların sonu levhası gri çapraz çizgili beyaz dairedir.",
+    "Park yasağı mavi zemin üzerinde tek kırmızı çaprazlı levhadır."
+   ],
+   "tip": "İçi boş = içine hiçbir taşıt sığmaz.",
+   "source": "KGM Trafik İşaretleri El Kitabı (Taşıt trafiğine kapalı yol)",
+   "difficulty": "medium",
+   "tags": [
+    "giriş yasağı"
+   ],
+   "visual_key": "closed_vehicles"
+  },
+  {
+   "id": "tr_isaret_03_q03",
+   "lesson_id": "tr_isaret_03",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levhanın getirdiği yasak nerede sona erer?",
+   "options": [
+    "İlk kavşakta kendiliğinden",
+    "Levhadan 100 metre sonra",
+    "Yerleşim yeri tabelasında",
+    "Geçme yasağı sonu levhasının bulunduğu yerde"
+   ],
+   "correct_index": 3,
+   "explanation": "Öndeki taşıtı geçmek yasaktır levhası yasağı başlatır; bitişi ayrı levhayla bildirilir.",
+   "rule": "Geçme yasağı levhası, yasağın başladığını; geçme yasağı sonu levhası ise bittiğini bildirir.",
+   "option_notes": [
+    "Kavşakta geçme zaten yasaktır ama levhanın yasağı ayrıca sonu levhasıyla biter.",
+    "Mevzuatta böyle sabit bir mesafe yoktur.",
+    "Yerleşim yeri tabelası hız düzenini değiştirir; geçme yasağını kaldırmaz.",
+    "Doğru. Geçme yasağı, sonu levhasına kadar devam eder."
+   ],
+   "tip": "Başlatan levha varsa bitiren levha da vardır.",
+   "source": "KGM Trafik İşaretleri El Kitabı; Karayolları Trafik Yönetmeliği md. 104",
+   "difficulty": "medium",
+   "tags": [
+    "geçme yasağı"
+   ],
+   "visual_key": "no_overtaking"
+  },
+  {
+   "id": "tr_isaret_03_q04",
+   "lesson_id": "tr_isaret_03",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki çapraz çizgili levha neyi bildirir?",
+   "options": [
+    "Geçme yasağının başladığını",
+    "İki yönlü trafiğin başladığını",
+    "Öndeki taşıtı geçme yasağının sona erdiğini",
+    "Bütün yasakların sona erdiğini"
+   ],
+   "correct_index": 2,
+   "explanation": "Üzerinden çapraz çizgi geçen levhalar bir yasağın sonunu bildirir.",
+   "rule": "Geçme yasağı sonu levhası, öndeki taşıtı geçme yasağının sona erdiğini bildirir.",
+   "option_notes": [
+    "Yasağın başlangıcı kırmızı çerçeveli, kırmızı-siyah araçlı levhadır.",
+    "İki yönlü trafik üçgen uyarı levhasıyla gösterilir.",
+    "Doğru. Gri çapraz çizgili levha geçme yasağının bittiğini gösterir.",
+    "Tüm yasakların sonu levhasında araç sembolü bulunmaz."
+   ],
+   "tip": "Çizilmiş yasak = bitmiş yasak.",
+   "source": "KGM Trafik İşaretleri El Kitabı",
+   "difficulty": "easy",
+   "tags": [
+    "geçme yasağı"
+   ],
+   "visual_key": "end_no_overtaking"
+  },
+  {
+   "id": "tr_isaret_03_q05",
+   "lesson_id": "tr_isaret_03",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki mavi zeminli, üzerinde sayı bulunan daire levha neyi bildirir?",
+   "options": [
+    "Belirtilen hızın altına inilmemesi gerektiğini",
+    "Belirtilen hızın hiçbir durumda aşılmaması gerektiğini",
+    "Tavsiye edilen hızı",
+    "Hız sınırının sona erdiğini"
+   ],
+   "correct_index": 0,
+   "explanation": "Mavi daire bir mecburiyettir; içindeki sayı uyulması zorunlu en düşük hızı gösterir.",
+   "rule": "Asgari hız levhası, gösterilen hızın altında gidilmemesi gerektiğini bildirir.",
+   "option_notes": [
+    "Doğru. Mavi daire içindeki sayı asgari hızdır.",
+    "Azami hız levhası kırmızı çerçeveli beyaz dairedir.",
+    "Tavsiye hız levhaları dikdörtgen bilgi levhasıdır; bu bir mecburiyettir.",
+    "Sınır sonu levhasında sayı çapraz çizgiyle iptal edilir."
+   ],
+   "tip": "Mavi = mecbur: en az bu kadar hızlı git.",
+   "source": "KGM Trafik İşaretleri El Kitabı",
+   "difficulty": "medium",
+   "tags": [
+    "asgari hız"
+   ],
+   "visual_key": "min_speed"
+  },
+  {
+   "id": "tr_isaret_03_q06",
+   "lesson_id": "tr_isaret_03",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levhanın bulunduğu kesimde otomobil en fazla hangi hızla sürülebilir?",
+   "options": [
+    "30 km/sa",
+    "50 km/sa",
+    "30 km/sa'ten az olmamak üzere istenen hız",
+    "Levha yalnız ağır taşıtlar için geçerli olduğundan 50 km/sa"
+   ],
+   "correct_index": 0,
+   "explanation": "Levha ile konulan hız sınırı, genel hız sınırından önce gelir.",
+   "rule": "Azami hız sınırlaması levhası, gösterilen hızın aşılmaması gerektiğini bildirir.",
+   "option_notes": [
+    "Doğru. Kırmızı çerçeveli daire içindeki 30, azami hızı gösterir.",
+    "50 km/sa yerleşim yeri içindeki genel sınırdır; levha daha düşük bir sınır koyar.",
+    "Bu asgari hız levhasının anlamıdır; kırmızı çerçeve azami hız bildirir.",
+    "Levha üzerinde araç türü belirtilmemişse tüm araçlar için geçerlidir."
+   ],
+   "tip": "Kırmızı çember içindeki sayı tavandır.",
+   "source": "KGM Trafik İşaretleri El Kitabı; Karayolları Trafik Yönetmeliği md. 100",
+   "difficulty": "easy",
+   "tags": [
+    "hız sınırı"
+   ],
+   "visual_key": "speed30"
+  },
+  {
+   "id": "tr_isaret_03_q07",
+   "lesson_id": "tr_isaret_03",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levhanın bulunduğu kavşakta sürücü hangi manevrayı yapamaz?",
+   "options": [
+    "Sağa dönüş",
+    "Düz devam etme",
+    "Sola dönüş",
+    "Kavşakta yavaşlama"
+   ],
+   "correct_index": 2,
+   "explanation": "Üzeri kırmızı çizgiyle çizilmiş ok, o yöne dönüşün yasak olduğunu gösterir.",
+   "rule": "Sola dönülmez levhası, levhanın bulunduğu yerden sola dönüşün yasak olduğunu bildirir.",
+   "option_notes": [
+    "Sağa dönüş yasağında ok sağa kıvrılır.",
+    "Düz gitme yasaklanmamıştır.",
+    "Doğru. Sola kıvrılan okun üzeri çizili olduğu için sola dönülmez.",
+    "Yavaşlamak her kavşakta zaten gereklidir; yasak değildir."
+   ],
+   "tip": "Çizik ok hangi yöne bakıyorsa o yön kapalı.",
+   "source": "KGM Trafik İşaretleri El Kitabı",
+   "difficulty": "medium",
+   "tags": [
+    "dönüş yasağı"
+   ],
+   "visual_key": "no_left"
+  },
+  {
+   "id": "tr_isaret_03_q08",
+   "lesson_id": "tr_isaret_03",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levha konulmuş bir yolda aşağıdakilerden hangisi kurala aykırıdır?",
+   "options": [
+    "Otomobille bu yola girmek",
+    "Motosikletle bu yola girmek",
+    "Bisikletle bu yola girmek",
+    "Kamyonla bu yola girmek"
+   ],
+   "correct_index": 3,
+   "explanation": "Yasak levhasındaki araç sembolü yasağın hangi araç türüne uygulandığını gösterir.",
+   "rule": "Kamyon giremez levhası, kamyonların bu yola girmesinin yasak olduğunu bildirir.",
+   "option_notes": [
+    "Levha yalnız simgelenen araç türünü (kamyon) yasaklar.",
+    "Motosiklet için ayrı bir yasak levhası vardır; bu levha onu kapsamaz.",
+    "Bisiklet girişi ayrı bir levhayla yasaklanır.",
+    "Doğru. Kamyon giremez levhası kamyonların girişini yasaklar."
+   ],
+   "tip": "Levhada hangi araç varsa yasak onadır.",
+   "source": "KGM Trafik İşaretleri El Kitabı",
+   "difficulty": "hard",
+   "tags": [
+    "giriş yasağı",
+    "kamyon"
+   ],
+   "visual_key": "no_truck"
+  },
+  {
+   "id": "tr_isaret_04_q01",
+   "lesson_id": "tr_isaret_04",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levhanın bulunduğu yerde aşağıdakilerden hangisi yasaktır?",
+   "options": [
+    "Yolcu indirmek için kısa süre duraklamak",
+    "Kırmızı ışıkta durmak",
+    "Bu yoldan geçmek",
+    "Park etmek"
+   ],
+   "correct_index": 3,
+   "explanation": "Park yasağı levhasında duraklama serbesttir, araç bırakılamaz.",
+   "rule": "Park etmek yasaktır levhası; mavi zemin, kırmızı çerçeve ve tek kırmızı çapraz çizgiden oluşur.",
+   "option_notes": [
+    "Tek çaprazlı levha duraklamayı yasaklamaz; yalnız parkı yasaklar.",
+    "Durma trafik zorunluluğudur; hiçbir park levhası onu yasaklamaz.",
+    "Levha geçişi değil aracın bırakılmasını düzenler.",
+    "Doğru. Tek kırmızı çapraz çizgili mavi levha park yasağını bildirir."
+   ],
+   "tip": "Tek çizgi = tek yasak (park).",
+   "source": "KGM Trafik İşaretleri El Kitabı (P grubu)",
+   "difficulty": "easy",
+   "tags": [
+    "park yasağı"
+   ],
+   "visual_key": "no_parking"
+  },
+  {
+   "id": "tr_isaret_04_q02",
+   "lesson_id": "tr_isaret_04",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki çarpı işaretli levhanın bulunduğu yerde yolcu indirmek için durmak mümkün müdür?",
+   "options": [
+    "Evet; levha yalnız parkı yasaklar",
+    "Hayır; bu levha hem duraklamayı hem parkı yasaklar",
+    "Evet; 5 dakikayı geçmemek şartıyla",
+    "Yalnız taksiler için evet"
+   ],
+   "correct_index": 1,
+   "explanation": "Kırmızı çarpı levhası en kapsamlı park levhasıdır: ne duraklama ne park.",
+   "rule": "Duraklamak ve park etmek yasaktır levhası, levhanın bulunduğu kesimde duraklamayı da parkı da yasaklar.",
+   "option_notes": [
+    "Yalnız parkı yasaklayan levhada tek çapraz çizgi bulunur.",
+    "Doğru. Çift çapraz levhada duraklamak da yasaktır.",
+    "5 dakika duraklama tanımındaki bekleme sınırıdır; burada duraklama tamamen yasaktır.",
+    "Levha araç türü ayırmaz; ek levha yoksa herkes için geçerlidir."
+   ],
+   "tip": "Çarpı = ikisi de yasak.",
+   "source": "KGM Trafik İşaretleri El Kitabı (P grubu)",
+   "difficulty": "medium",
+   "tags": [
+    "duraklama yasağı"
+   ],
+   "visual_key": "no_stop"
+  },
+  {
+   "id": "tr_isaret_04_q03",
+   "lesson_id": "tr_isaret_04",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levha sürücüye ne bildirir?",
+   "options": [
+    "Bulunduğu yolun ana yol (öncelikli yol) olduğunu",
+    "Kavşakta yol vermesi gerektiğini",
+    "Tehlikeli ve kontrolsüz bir kavşağa yaklaşıldığını",
+    "Yolun ileride daraldığını"
+   ],
+   "correct_index": 0,
+   "explanation": "Ana yol levhası, kavşaklarda tali yoldan gelenlerin size yol vereceğini bildirir.",
+   "rule": "Ana yol levhası, üzerinde bulunulan yolun öncelikli yol olduğunu bildirir.",
+   "option_notes": [
+    "Doğru. Sarı-beyaz eşkenar dörtgen ana yol levhasıdır.",
+    "Yol verme ters üçgen levhayla bildirilir.",
+    "Kavşak uyarısı üçgen levhalarla yapılır.",
+    "Daralma üçgen uyarı levhasıyla gösterilir."
+   ],
+   "tip": "Sarı baklava = yol senin.",
+   "source": "KGM Trafik İşaretleri El Kitabı",
+   "difficulty": "easy",
+   "tags": [
+    "ana yol"
+   ],
+   "visual_key": "priority_road"
+  },
+  {
+   "id": "tr_isaret_04_q04",
+   "lesson_id": "tr_isaret_04",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levhadan sonra sürücünün kavşaklardaki durumu ne olur?",
+   "options": [
+    "Önceliği devam eder",
+    "Her kavşakta tam durmak zorundadır",
+    "Bütün yasaklar kalkar",
+    "Ana yol önceliği biter; kavşaklarda genel geçiş kurallarına göre hareket edilir"
+   ],
+   "correct_index": 3,
+   "explanation": "Ana yol sonu levhasından sonra öncelik, kavşaktaki levha veya genel kurallara göre belirlenir.",
+   "rule": "Ana yol sonu levhası, öncelikli yol durumunun sona erdiğini bildirir.",
+   "option_notes": [
+    "Üzeri çizili ana yol levhası önceliğin sona erdiğini gösterir.",
+    "Tam durma zorunluluğu yalnız DUR levhası veya ışıkla doğar.",
+    "Tüm yasakların sonu ayrı bir levhadır.",
+    "Doğru. Ana yol sonu levhası önceliğin bittiğini bildirir."
+   ],
+   "tip": "Çizik baklava = ayrıcalık bitti.",
+   "source": "KGM Trafik İşaretleri El Kitabı; Karayolları Trafik Yönetmeliği md. 109",
+   "difficulty": "medium",
+   "tags": [
+    "ana yol"
+   ],
+   "visual_key": "end_priority"
+  },
+  {
+   "id": "tr_isaret_04_q05",
+   "lesson_id": "tr_isaret_04",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levha hangi davranışı zorunlu kılar?",
+   "options": [
+    "Sağa dönmeyi",
+    "Engelin veya adanın sağından geçmeyi",
+    "Sağ şeritte park etmeyi",
+    "Sağdaki araca yol vermeyi"
+   ],
+   "correct_index": 1,
+   "explanation": "Sağdan gidiniz levhası genellikle ayırıcı, ada veya engel başlarına konur.",
+   "rule": "Sağdan gidiniz levhası, engel veya adanın sağından geçilmesi gerektiğini bildirir.",
+   "option_notes": [
+    "Sağa dönüş mecburiyetinde ok sağa kıvrılır; bu levha engelin sağından geçmeyi ister.",
+    "Doğru. Aşağı-sağa bakan ok sağdan gidilmesini emreder.",
+    "Levha park ile ilgili değildir.",
+    "Yol verme ters üçgen ile gösterilir."
+   ],
+   "tip": "Çapraz aşağı ok = engelin yanından kay.",
+   "source": "KGM Trafik İşaretleri El Kitabı",
+   "difficulty": "easy",
+   "tags": [
+    "mecburi yön"
+   ],
+   "visual_key": "keep_right"
+  },
+  {
+   "id": "tr_isaret_04_q06",
+   "lesson_id": "tr_isaret_04",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki mavi zeminli dikdörtgen levha neyi bildirir?",
+   "options": [
+    "Trafiğin yalnız okun gösterdiği yönde aktığını",
+    "Kavşakta yalnız ileri gitmenin zorunlu olduğunu",
+    "Otoyolun başladığını",
+    "Yolun çıkmaz olduğunu"
+   ],
+   "correct_index": 0,
+   "explanation": "Tek yönlü yolda karşı yönden araç gelmez; ters yönde girmek yasaktır.",
+   "rule": "Tek yönlü yol levhası, trafiğin yalnız gösterilen yönde aktığını bildirir.",
+   "option_notes": [
+    "Doğru. Bu tek yönlü yol bilgi levhasıdır.",
+    "İleri mecburi yön levhası daire biçimindedir; bu dikdörtgen bilgi levhasıdır.",
+    "Otoyol levhasında köprülü yol sembolü bulunur.",
+    "Çıkmaz yol levhasında T biçimli kırmızı uçlu sembol vardır."
+   ],
+   "tip": "Dikdörtgen ok bilgi verir, daire ok emir verir.",
+   "source": "KGM Trafik İşaretleri El Kitabı",
+   "difficulty": "medium",
+   "tags": [
+    "tek yönlü yol"
+   ],
+   "visual_key": "one_way"
+  },
+  {
+   "id": "tr_isaret_04_q07",
+   "lesson_id": "tr_isaret_04",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levhanın gösterdiği yola giren sürücü hangi kurallara uymaya başlar?",
+   "options": [
+    "Yerleşim yeri içi hız sınırlarına",
+    "Otoyol kurallarına; yaya, hayvan ve motorsuz araçlar bu yola giremez",
+    "Tali yol kurallarına",
+    "Yalnız park yasağına"
+   ],
+   "correct_index": 1,
+   "explanation": "Otoyolda yaya, hayvan ve motorsuz taşıtlar bulunamaz; giriş-çıkış yalnız belirli yerlerden yapılır.",
+   "rule": "Otoyol; transit trafiğe ayrılmış, yaya, hayvan ve motorsuz araçların giremediği, erişme kontrollü karayoludur.",
+   "option_notes": [
+    "Otoyolda yerleşim yeri sınırı değil otoyol sınırları uygulanır.",
+    "Doğru. Otoyol başlangıcı levhası erişme kontrollü yol kurallarını başlatır.",
+    "Otoyol tali yol değildir; transit trafiğe ayrılmış özel bir yoldur.",
+    "Levha bütün otoyol düzenini başlatır, yalnız park yasağı getirmez."
+   ],
+   "tip": "Otoyol levhası = sadece izinli motorlu taşıtlar.",
+   "source": "Karayolları Trafik Yönetmeliği md. 3; KGM Trafik İşaretleri El Kitabı",
+   "difficulty": "hard",
+   "tags": [
+    "otoyol"
+   ],
+   "visual_key": "motorway"
+  },
+  {
+   "id": "tr_isaret_04_q08",
+   "lesson_id": "tr_isaret_04",
+   "category": "Trafik ve Cevre",
+   "text": "Görseldeki levhayı gören sürücü ne bilmelidir?",
+   "options": [
+    "Yolun trafiğe kapalı olduğunu",
+    "İleride T kavşak bulunduğunu",
+    "Park yerine gelindiğini",
+    "Yolun ileride devam etmediğini, çıkışı olmadığını"
+   ],
+   "correct_index": 3,
+   "explanation": "Çıkmaz yola girmek yasak değildir; ancak dönüş için manevra gerekeceği bilinmelidir.",
+   "rule": "Çıkmaz yol levhası, yolun ileride devam etmediğini bildiren bilgi levhasıdır.",
+   "option_notes": [
+    "Kapalı yol kırmızı çerçeveli boş daireyle gösterilir; çıkmaz yola girmek serbesttir.",
+    "Levhadaki T biçimi kavşağı değil yolun sonlandığını anlatır.",
+    "Park yeri beyaz P harfiyle gösterilir.",
+    "Doğru. Çıkmaz yol levhası yolun bir yere bağlanmadan bittiğini gösterir."
+   ],
+   "tip": "Kırmızı uçlu T = yol burada biter.",
+   "source": "KGM Trafik İşaretleri El Kitabı",
+   "difficulty": "medium",
+   "tags": [
+    "çıkmaz yol"
+   ],
+   "visual_key": "dead_end"
+  },
+  {
+   "id": "tr_isaret_05_q01",
+   "lesson_id": "tr_isaret_05",
+   "category": "Trafik ve Cevre",
+   "text": "Trafik ışıklarında kırmızı ile sarı ışık birlikte yandığında sürücü ne yapmalıdır?",
+   "options": [
+    "Hemen harekete geçmelidir",
+    "Yalnız sağa dönüş yapabilir",
+    "Kavşağı boşaltmak için hemen hızlanmalıdır",
+    "Durmaya devam edip harekete hazırlanmalıdır"
+   ],
+   "correct_index": 3,
+   "explanation": "Kırmızı ve sarı birlikte yanıyorsa yeşil gelmek üzeredir; ancak hareket yeşille başlar.",
+   "rule": "Sarı ışık kırmızı ile birlikte yanarsa yolun açılmak üzere olduğunu gösterir ve bekleyen sürücülerin hazırlanmasını ister.",
+   "option_notes": [
+    "Hareket için yeşil ışık beklenmelidir; kırmızı hâlâ yanmaktadır.",
+    "Kırmızı-sarı ışık hiçbir yöne dönüş izni vermez.",
+    "Bu ışık durumu bekleyen sürücülere yöneliktir; hızlanma gerektirmez.",
+    "Doğru. Kırmızı-sarı birlikte, yolun açılmak üzere olduğunu bildirir; yeşil beklenir."
+   ],
+   "tip": "Kırmızı + sarı = 'vitesi hazırla, ayağını kaldırma'.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 9",
+   "difficulty": "easy",
+   "tags": [
+    "ışıklı işaret"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_05_q02",
+   "lesson_id": "tr_isaret_05",
+   "category": "Trafik ve Cevre",
+   "text": "Bir kavşakta sürekli yanıp sönen kırmızı ışık hangi levhanın anlamını taşır?",
+   "options": [
+    "YOL VER levhasının",
+    "Girişi olmayan yol levhasının",
+    "Kontrolsüz kavşak uyarı levhasının",
+    "DUR levhasının"
+   ],
+   "correct_index": 3,
+   "explanation": "Yanıp sönen kırmızı ışık tam duruş ister; yol açık görüldükten sonra harekete izin verir.",
+   "rule": "Yanıp sönen kırmızı ışık DUR levhası anlamındadır; yol açık görüldükten sonra hareket edilir.",
+   "option_notes": [
+    "Yol ver anlamını yanıp sönen sarı ışık taşır.",
+    "Yanıp sönen kırmızı girişi yasaklamaz; durup kontrol ettikten sonra geçişe izin verir.",
+    "Uyarı levhası durma zorunluluğu getirmez; yanıp sönen kırmızı getirir.",
+    "Doğru. Yanıp sönen kırmızı ışıkta tam durulur, yol açıksa geçilir."
+   ],
+   "tip": "Kırmızı her hâliyle önce durdurur.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 9",
+   "difficulty": "medium",
+   "tags": [
+    "ışıklı işaret",
+    "dur"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_05_q03",
+   "lesson_id": "tr_isaret_05",
+   "category": "Trafik ve Cevre",
+   "text": "Yanıp sönen sarı ışığın bulunduğu bir kavşakta doğru davranış hangisidir?",
+   "options": [
+    "Yavaşlayıp dikkatle ve geçiş hakkı kurallarına uyarak geçmek",
+    "Her durumda tam durmak",
+    "Işık arızalı olduğu için öncelikle geçmek",
+    "Yeşil yanana kadar beklemek"
+   ],
+   "correct_index": 0,
+   "explanation": "Yanıp sönen sarı, genellikle gece veya düşük trafikte kullanılır ve dikkatli geçiş ister.",
+   "rule": "Yanıp sönen sarı ışık, yol ver levhası gibi yavaş ve dikkatli geçilmesi gerektiğini bildirir.",
+   "option_notes": [
+    "Doğru. Yanıp sönen sarı ışık yol ver anlamındadır.",
+    "Her durumda tam duruş yanıp sönen kırmızının kuralıdır.",
+    "Yanıp sönen sarı bir arıza değil, bilinçli bir uyarı düzenidir; öncelik vermez.",
+    "Yanıp sönen sarıda yeşil beklenmez; dikkatle geçilir."
+   ],
+   "tip": "Sarı yanıp sönüyorsa 'yol ver', kırmızı yanıp sönüyorsa 'dur'.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 9",
+   "difficulty": "medium",
+   "tags": [
+    "ışıklı işaret",
+    "yol ver"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_05_q04",
+   "lesson_id": "tr_isaret_05",
+   "category": "Trafik ve Cevre",
+   "text": "Yeşil ışık sarıya döndüğünde kavşağa emniyetle duramayacak kadar yaklaşmış sürücü ne yapmalıdır?",
+   "options": [
+    "Kavşağın ortasında ani fren yaparak durmalıdır",
+    "Geri giderek durma çizgisine dönmelidir",
+    "Hızlanıp kırmızı yanmadan önce birkaç araç daha geçirmelidir",
+    "Dikkatle geçişini tamamlamalıdır"
+   ],
+   "correct_index": 3,
+   "explanation": "Sarı ışık durma uyarısıdır; yalnız güvenle duramayacak kadar yakın olan sürücü geçer.",
+   "rule": "Yeşilden sonra yanan sarı ışık yolun kapanacağını bildirir; emniyetle durulamayacak kadar yaklaşılmışsa geçilir.",
+   "option_notes": [
+    "Ani fren arkadan çarpma riskini artırır; yönetmelik bu durumda geçişe izin verir.",
+    "Kavşak yaklaşımında geri gitmek ciddi bir tehlikedir ve kurala aykırıdır.",
+    "Sarı ışık hızlanma izni değildir; yalnız duramayacak sürücüye geçiş imkânı tanır.",
+    "Doğru. Emniyetle durulamayacak kadar yaklaşılmışsa geçilir."
+   ],
+   "tip": "Sarı: 'durabiliyorsan dur'.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 9",
+   "difficulty": "medium",
+   "tags": [
+    "ışıklı işaret",
+    "sarı ışık"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_05_q05",
+   "lesson_id": "tr_isaret_05",
+   "category": "Trafik ve Cevre",
+   "text": "Sarı ışıkta duran sürücünün aracını nerede durdurması gerekir?",
+   "options": [
+    "Yaya geçidini işgal etmeden, geçitten önce",
+    "Yaya geçidinin tam üzerinde",
+    "Kavşak ortak alanının içinde",
+    "Durma çizgisini geçtikten hemen sonra, kavşak girişinde"
+   ],
+   "correct_index": 0,
+   "explanation": "Durulan yer, yaya geçidinden ve kavşaktan önce olmalıdır.",
+   "rule": "Sarı ışıkta emniyetle durabilecek sürücü yaya geçidini işgal etmeden durur.",
+   "option_notes": [
+    "Doğru. Sarı ışıkta duran araç yaya geçidini kapatmamalıdır.",
+    "Yaya geçidinde durmak yayaların geçişini engeller.",
+    "Kavşak içinde durmak trafiği kilitler.",
+    "Durma çizgisi aşılmadan durulmalıdır."
+   ],
+   "tip": "Çizgiler yayanındır: ön tamponun zebraya değmesin.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 9",
+   "difficulty": "hard",
+   "tags": [
+    "ışıklı işaret",
+    "yaya geçidi"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_05_q06",
+   "lesson_id": "tr_isaret_05",
+   "category": "Trafik ve Cevre",
+   "text": "Bir kavşakta düz yön için yeşil ışık yanarken sola dönüş için ayrı oklu ışık kırmızı yanıyorsa sola dönmek isteyen sürücü ne yapmalıdır?",
+   "options": [
+    "Düz yön yeşil olduğu için dönebilir",
+    "Karşıdan araç yoksa dönebilir",
+    "Sola dönüş oku yeşil yanana kadar beklemelidir",
+    "Dörtlüleri yakarak dönebilir"
+   ],
+   "correct_index": 2,
+   "explanation": "Oklu ışıklar dönüşleri ayrı ayrı düzenler.",
+   "rule": "Işıklı oklar dönüşleri düzenler; ok yönüne dönecek sürücüler oklu ışığın yeşil yanmasını bekler.",
+   "option_notes": [
+    "Ayrı oklu ışık varsa dönüş için o ışığa uyulur.",
+    "Oklu ışık kırmızıyken karşı yön boş olsa da dönülmez.",
+    "Doğru. Ok yönüne dönecek sürücü oklu ışığın yeşil yanmasını bekler.",
+    "Dörtlü ikaz lambası ışıklı işarete aykırı manevrayı meşru kılmaz."
+   ],
+   "tip": "Kendi okuna bak, komşu ışığa değil.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 9",
+   "difficulty": "medium",
+   "tags": [
+    "ışıklı işaret",
+    "dönüş"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_05_q07",
+   "lesson_id": "tr_isaret_05",
+   "category": "Trafik ve Cevre",
+   "text": "Trafik ışığı kırmızı yanarken sürücünün yükümlülüğü nedir?",
+   "options": [
+    "Sağa dönüş yapabilmek için yavaşlamak",
+    "Karşıdan araç gelmiyorsa geçmek",
+    "Yayaları kontrol ettikten sonra geçmek",
+    "Aksine bir işaret yoksa hiçbir yöne hareket etmeden durmak"
+   ],
+   "correct_index": 3,
+   "explanation": "Kırmızı ışıkta geçmek asli kusur sayılan ağır bir ihlaldir.",
+   "rule": "Kırmızı ışık yolun kapalı olduğunu bildirir; aksine bir işaret yoksa hiçbir yöne hareket edilemez.",
+   "option_notes": [
+    "Kırmızıda sağa dönüş, ancak ayrı bir işaretle izin verilmişse mümkündür.",
+    "Kırmızı ışık trafik durumuna bakılmaksızın durmayı gerektirir.",
+    "Yaya olmaması kırmızı ışığı geçmeye izin vermez.",
+    "Doğru. Kırmızı ışık yolun kapalı olduğunu ve mutlak duruşu bildirir."
+   ],
+   "tip": "Kırmızı = duvar.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 9; Karayolları Trafik Yönetmeliği md. 157",
+   "difficulty": "easy",
+   "tags": [
+    "ışıklı işaret",
+    "kırmızı ışık"
+   ],
+   "visual_key": "traffic_lights"
+  },
+  {
+   "id": "tr_isaret_06_q01",
+   "lesson_id": "tr_isaret_06",
+   "category": "Trafik ve Cevre",
+   "text": "Trafik ışığı yeşil yanarken kavşaktaki trafik polisi kolunu kaldırarak durmanızı işaret ediyor. Ne yapmalısınız?",
+   "options": [
+    "Polisin işaretine uyup durmalıyım",
+    "Yeşil ışık yandığı için kavşaktan geçmeliyim",
+    "Korna çalıp polisi uyarmalıyım",
+    "Yavaşlayıp dikkatle geçmeliyim"
+   ],
+   "correct_index": 0,
+   "explanation": "Uyma önceliği sırası görevli işaretiyle başlar.",
+   "rule": "Sürücüler önce trafiği yöneten görevlilerin uyarılarına, sonra ışıklı ve sesli işaretlere, sonra levhalara uyar.",
+   "option_notes": [
+    "Doğru. Görevlinin işareti ışıklı işaretten önce gelir.",
+    "Işık ile görevli çelişirse görevliye uyulur.",
+    "Korna bu durumda kurala aykırı ve gereksiz bir uyarıdır.",
+    "Görevlinin DUR işareti yavaş geçişe izin vermez."
+   ],
+   "tip": "Canlı görevli her zaman lambayı yener.",
+   "source": "Karayolları Trafik Yönetmeliği md. 95",
+   "difficulty": "easy",
+   "tags": [
+    "görevli",
+    "öncelik"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_06_q02",
+   "lesson_id": "tr_isaret_06",
+   "category": "Trafik ve Cevre",
+   "text": "İşaretlere uyma önceliği sırası hangisinde doğru verilmiştir?",
+   "options": [
+    "Işıklı işaret → görevli → levha → yer işaretlemesi",
+    "Görevli → ışıklı işaret → levha → yer işaretlemesi",
+    "Levha → ışıklı işaret → görevli → yer işaretlemesi",
+    "Yer işaretlemesi → levha → ışıklı işaret → görevli"
+   ],
+   "correct_index": 1,
+   "explanation": "En hareketli ve güncel bilgi en önceliklidir: görevli, sonra ışık, sonra levha, sonra çizgi.",
+   "rule": "Uyma önceliği: trafik görevlisi, ışıklı ve sesli işaretler, işaret levhaları, yer işaretlemeleri ve diğer kurallar.",
+   "option_notes": [
+    "Görevlinin işareti ışıklı işaretten önce gelir.",
+    "Doğru. Yönetmelikteki öncelik sırası budur.",
+    "Levha, görevli ve ışıktan sonra gelir.",
+    "Bu sıra yönetmelikteki sıranın tamamen tersidir."
+   ],
+   "tip": "İnsan > ışık > tabela > boya.",
+   "source": "Karayolları Trafik Yönetmeliği md. 95",
+   "difficulty": "medium",
+   "tags": [
+    "öncelik"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_06_q03",
+   "lesson_id": "tr_isaret_06",
+   "category": "Trafik ve Cevre",
+   "text": "Kavşakta trafik görevlisi kollarını yana doğru yatay olarak uzatmıştır. Görevlinin önünden (yüzünün baktığı yönden) gelen sürücü için bu ne anlama gelir?",
+   "options": [
+    "Durmalıdır",
+    "Geçebilir",
+    "Yalnız sağa dönebilir",
+    "Yavaşlayıp dikkatle geçebilir"
+   ],
+   "correct_index": 0,
+   "explanation": "Yana açılmış kollar bir 'duvar' gibidir: önden ve arkadan gelenleri durdurur.",
+   "rule": "Görevlinin kollarını yatay olarak yana uzatması, kol doğrultusunu kesen yönlerden gelenler için DUR, kol doğrultusundan gelenler için geç anlamındadır.",
+   "option_notes": [
+    "Doğru. Kol doğrultusunu kesen yönlerden (önden ve arkadan) gelenler için anlamı DUR'dur.",
+    "Geçiş izni yalnız kol doğrultusundan (sağdan ve soldan) gelenlere verilir.",
+    "Görevli böyle bir kısmi izin vermemektedir.",
+    "Kolları yana açık görevlinin önü kapalıdır."
+   ],
+   "tip": "Göğsünü ve sırtını gördüğün görevli durdurur; kolunun ucundan gelen geçer.",
+   "source": "Karayolları Trafik Yönetmeliği md. 96",
+   "difficulty": "medium",
+   "tags": [
+    "görevli"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_06_q04",
+   "lesson_id": "tr_isaret_06",
+   "category": "Trafik ve Cevre",
+   "text": "Trafik görevlisi kavşakta kolunu dik olarak yukarı kaldırdığında, o anda kavşağın içinde bulunan sürücü ne yapmalıdır?",
+   "options": [
+    "Kavşağın ortasında durmalıdır",
+    "Kavşağı terk ederek geçişini tamamlamalıdır",
+    "Geri giderek kavşaktan çıkmalıdır",
+    "Görevli indirene kadar motoru durdurmalıdır"
+   ],
+   "correct_index": 1,
+   "explanation": "Kol yukarı işareti 'dikkat, yol kapanıyor' anlamı taşır; kavşaktaki araçlar kavşağı boşaltır.",
+   "rule": "Görevlinin kolunu dik olarak yukarı kaldırması, kavşağa yeni giren ve kavşak içindeki sürücüler dışında tüm sürücüler için DUR anlamına gelir.",
+   "option_notes": [
+    "Kavşakta durmak trafiği kilitler; kavşak içindeki sürücü kavşağı boşaltır.",
+    "Doğru. Kol yukarı işareti kavşak içindekiler dışında herkes için DUR anlamındadır.",
+    "Kavşakta geri gitmek tehlikelidir; doğru davranış kavşağı terk etmektir.",
+    "Bu işaret kavşak içindeki sürücüyü durdurmaz."
+   ],
+   "tip": "Kol yukarı: içerideyse çık, dışarıdaysa bekle.",
+   "source": "Karayolları Trafik Yönetmeliği md. 96",
+   "difficulty": "hard",
+   "tags": [
+    "görevli",
+    "kavşak"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_06_q05",
+   "lesson_id": "tr_isaret_06",
+   "category": "Trafik ve Cevre",
+   "text": "Trafik görevlisinin uzun süreli düdük çalması ne anlama gelir?",
+   "options": [
+    "DUR",
+    "Dikkat",
+    "Hızlan",
+    "Şerit değiştir"
+   ],
+   "correct_index": 0,
+   "explanation": "Kısa düdük uyarır, uzun düdük durdurur.",
+   "rule": "Görevlinin kısa düdüğü uyarı, uzun düdüğü DUR anlamındadır.",
+   "option_notes": [
+    "Doğru. Uzun düdük DUR anlamındadır.",
+    "Dikkat uyarısı kısa düdükle verilir.",
+    "Görevli düdükle hızlanma emri vermez.",
+    "Düdüğün böyle bir anlamı yoktur."
+   ],
+   "tip": "Uzun ses = uzun duruş.",
+   "source": "Karayolları Trafik Yönetmeliği md. 96",
+   "difficulty": "easy",
+   "tags": [
+    "görevli",
+    "düdük"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_06_q06",
+   "lesson_id": "tr_isaret_06",
+   "category": "Trafik ve Cevre",
+   "text": "Şeritleri ayıran çizgi devamlı (kesintisiz) ise sürücü ne yapamaz?",
+   "options": [
+    "Kendi şeridinde kalarak hızını artıramaz",
+    "Çizgiyi geçerek soldaki şeride geçemez",
+    "Sağa yanaşamaz",
+    "Farlarını kullanamaz"
+   ],
+   "correct_index": 1,
+   "explanation": "Devamlı çizgi bir duvar gibi düşünülmelidir: üzerinden geçilmez.",
+   "rule": "Devamlı çizgi ile ayrılmış şeritlerde soldaki şeride geçilemez ve çizgi üzerinden gidilemez.",
+   "option_notes": [
+    "Devamlı çizgi hızla ilgili değil şerit değiştirmeyle ilgilidir.",
+    "Doğru. Devamlı çizgi geçilemez ve üzerinden gidilemez.",
+    "Devamlı çizgi sağa yanaşmayı yasaklamaz.",
+    "Çizgilerin ışık kullanımıyla ilgisi yoktur."
+   ],
+   "tip": "Düz çizgi = duvar, kesik çizgi = kapı.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 10",
+   "difficulty": "easy",
+   "tags": [
+    "yol çizgisi"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_06_q07",
+   "lesson_id": "tr_isaret_06",
+   "category": "Trafik ve Cevre",
+   "text": "Kendi şeridiniz tarafında kesik, karşı tarafta devamlı çizgi bulunan çift çizgili bir yolda geçme yapmak için çizgiyi geçmeniz mümkün müdür?",
+   "options": [
+    "Hayır; çizgilerden biri devamlı olduğu için hiçbir zaman geçilemez",
+    "Yalnız gece geçilebilir",
+    "Yalnız ağır taşıtlar geçebilir",
+    "Evet; araca en yakın çizgi kesik olduğu için kurallara uyarak geçilebilir"
+   ],
+   "correct_index": 3,
+   "explanation": "Kesik + devamlı çizgide hangi çizginin sizin şeridinize daha yakın olduğu belirleyicidir.",
+   "rule": "Kesik ve devamlı çizgi yan yana ise sürücüler araçlarına en yakın çizginin anlamına göre hareket eder.",
+   "option_notes": [
+    "Devamlı çizgi karşı taraftaki sürücüyü bağlar; size yakın çizgi kesiktir.",
+    "Çizgilerin anlamı gündüz-gece değişmez.",
+    "Çizgi kuralı araç türüne göre değişmez.",
+    "Doğru. Yan yana çizgilerde araca en yakın çizginin anlamına uyulur."
+   ],
+   "tip": "Sana bakan çizgi kesikse yol açık, düzse kapalı.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 10",
+   "difficulty": "medium",
+   "tags": [
+    "yol çizgisi",
+    "geçme"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_isaret_06_q08",
+   "lesson_id": "tr_isaret_06",
+   "category": "Trafik ve Cevre",
+   "text": "Taşıt yolunun ortasında yan yana iki devamlı çizgi bulunması hangi anlama gelir?",
+   "options": [
+    "Kurallara uyarak geçilebilir",
+    "Yalnız sola dönüş için geçilebilir",
+    "Ayırıcı gibi kabul edilir; karşı yön kısmına geçilemez",
+    "Park yasağını gösterir"
+   ],
+   "correct_index": 2,
+   "explanation": "Çift devamlı çizgi, yol ortasında beton ayırıcı varmış gibi davranmayı gerektirir.",
+   "rule": "Yan yana iki devamlı çizgi ayırıcı anlamındadır; karşı yön için ayrılmış kısma geçilemez.",
+   "option_notes": [
+    "Kurallara uyarak geçilebilen çizgi kesik çizgidir.",
+    "Çift devamlı çizgi dönüş için de geçilemez.",
+    "Doğru. Çift devamlı çizgi fiziksel ayırıcı anlamındadır.",
+    "Park yasağı kenar çizgileri ve levhalarla gösterilir."
+   ],
+   "tip": "Çift düz çizgi = boya ile yapılmış refüj.",
+   "source": "Trafik İşaretleri Hakkında Yönetmelik md. 10",
+   "difficulty": "hard",
+   "tags": [
+    "yol çizgisi",
+    "ayırıcı"
+   ],
+   "visual_key": null
+  }
+ ]
+}

@@ -1,0 +1,436 @@
+{
+ "lessons": [
+  {
+   "id": "tr_at_yakit_01",
+   "category": "Arac Teknigi",
+   "module": "Elektrik ve Yakıt",
+   "order": 0,
+   "title": "Yakıt, hava ve egzoz sistemi",
+   "minutes": 8,
+   "summary": "Yakıt ve hava filtrelerinin görevini, enjektör ve susturucuyu, egzoz dumanının renginden çıkarılabilecek arıza ipuçlarını açıklar.",
+   "sections": [
+    {
+     "heading": "Yakıt ve hava",
+     "body": "Yakıt deposundaki yakıt, yakıt pompası ile motora gönderilir; yakıt filtresi yakıttaki kir ve su gibi yabancı maddeleri tutar. Enjektörler yakıtı ince zerrecikler hâlinde emme manifolduna veya doğrudan silindire püskürtür. Hava filtresi motora giren havadaki toz ve kiri tutar; tıkanmış hava filtresi motorun yeterli hava alamamasına, güç kaybına ve yakıt tüketiminin artmasına yol açar. Filtreler bakım takvimine göre değiştirilir.",
+     "bullets": [
+      "Yakıt filtresi: yakıttaki kir ve su.",
+      "Hava filtresi tıkalı: güç kaybı, tüketim artışı.",
+      "Enjektör: yakıtı püskürtür."
+     ]
+    },
+    {
+     "heading": "Egzoz ve duman rengi",
+     "body": "Egzoz sistemi yanmış gazları motordan uzaklaştırır; susturucu egzoz sesini azaltır, katalitik konvertör zararlı gazları dönüştürür. Egzozdan çıkan dumanın rengi arıza hakkında ipucu verir: mavimsi duman motorun yağ yaktığını, yoğun siyah duman yakıtın tam yanmadığını (zengin karışım), motor ısındıktan sonra da devam eden yoğun beyaz duman ise yanma odasına soğutma sıvısı girdiğini düşündürür. Soğuk havada ilk çalıştırmada görülen ince beyaz buhar ise yoğuşan su buharıdır ve normaldir.",
+     "bullets": [
+      "Mavi duman: yağ yakma.",
+      "Siyah duman: tam yanmama.",
+      "Sürekli yoğun beyaz: soğutma sıvısı yanıyor olabilir."
+     ]
+    }
+   ],
+   "key_points": [
+    "Tıkalı hava filtresi güç kaybı ve fazla yakıt tüketimine yol açar.",
+    "Susturucu egzoz sesini azaltır.",
+    "Mavi egzoz dumanı motorun yağ yaktığını gösterir."
+   ],
+   "exam_tips": [
+    "Duman rengi soruları: mavi-yağ, siyah-yakıt, beyaz-su.",
+    "Soğuk sabahlardaki ince buhar arıza değildir."
+   ],
+   "tags": [
+    "yakıt",
+    "hava filtresi",
+    "egzoz"
+   ],
+   "sources": [
+    "MEB MTSK Araç Tekniği dersi"
+   ]
+  },
+  {
+   "id": "tr_at_pratik_01",
+   "category": "Arac Teknigi",
+   "module": "Gösterge ve Bakım",
+   "order": 0,
+   "title": "Lastik değiştirme, zincir ve yol kenarı pratikleri",
+   "minutes": 8,
+   "summary": "Patlayan lastiğin güvenle değiştirilmesini, kar zincirinin hangi tekerleklere takılacağını ve yol kenarında arıza anında yapılacakları açıklar.",
+   "sections": [
+    {
+     "heading": "Lastik değiştirme",
+     "body": "Lastik patladığında direksiyon sıkı tutulur, ani fren yapılmadan araç yavaşça yol dışına alınır. Araç düz ve sağlam bir zemine park edilir, el freni çekilir, vites takılır, dörtlü ikaz lambaları yakılır ve reflektör yerleştirilir. Bijonlar araç henüz kriko ile kaldırılmadan, tekerlek yerdeyken biraz gevşetilir; sonra araç kriko ile kaldırılır, tekerlek değiştirilir ve bijonlar çapraz sırayla sıkılır. Kriko yalnız üreticinin belirttiği kaldırma noktalarına yerleştirilir ve kriko ile kaldırılmış aracın altına girilmez.",
+     "bullets": [
+      "Bijonları tekerlek yerdeyken gevşet.",
+      "Bijonları çapraz sık.",
+      "Kriko üstündeki aracın altına girme."
+     ]
+    },
+    {
+     "heading": "Kar zinciri ve kış hazırlığı",
+     "body": "Kar zinciri tahrik (çekiş) tekerleklerine takılır: önden çekişli araçta ön, arkadan itişli araçta arka tekerleklere. Zincirli araçla düşük hızda gidilir ve karsız zeminde zincir çıkarılır. Kışa girmeden önce antifriz oranı, akü durumu, silecekler ve cam suyunun donmaya karşı katkısı kontrol edilir; kış lastikleri soğuk havada yolda daha iyi tutunur.",
+     "bullets": [
+      "Zincir tahrik tekerleğine.",
+      "Zincirle yavaş git.",
+      "Kış öncesi: antifriz, akü, silecek."
+     ]
+    }
+   ],
+   "key_points": [
+    "Bijonlar tekerlek yerdeyken gevşetilir.",
+    "Kar zinciri çekiş yapan tekerleklere takılır.",
+    "Kriko ile kaldırılmış aracın altına girilmez."
+   ],
+   "exam_tips": [
+    "Önden çekişli araçta zincir arkaya takılmaz.",
+    "Lastik patladığında ani fren yanlış cevaptır."
+   ],
+   "tags": [
+    "lastik değiştirme",
+    "kar zinciri"
+   ],
+   "sources": [
+    "MEB MTSK Araç Tekniği dersi",
+    "Karayolları Trafik Yönetmeliği md. 135"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "tr_at_yakit_01_q01",
+   "lesson_id": "tr_at_yakit_01",
+   "category": "Arac Teknigi",
+   "text": "Motora giren havadaki toz ve kiri tutan parça hangisidir?",
+   "options": [
+    "Yağ filtresi",
+    "Hava filtresi",
+    "Yakıt filtresi",
+    "Susturucu"
+   ],
+   "correct_index": 1,
+   "explanation": "Tozlu yollarda hava filtresi daha sık kontrol edilmelidir.",
+   "rule": "Hava filtresi motora giren havadaki toz ve kiri tutar.",
+   "option_notes": [
+    "Yağ filtresi motor yağını temizler.",
+    "Doğru. Hava filtresi motora temiz hava girmesini sağlar.",
+    "Yakıt filtresi yakıttaki kirleri tutar.",
+    "Susturucu egzoz sesini azaltır."
+   ],
+   "tip": "Motorun maskesi hava filtresi.",
+   "source": "MEB MTSK Araç Tekniği dersi",
+   "difficulty": "easy",
+   "tags": [
+    "hava filtresi"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_at_yakit_01_q02",
+   "lesson_id": "tr_at_yakit_01",
+   "category": "Arac Teknigi",
+   "text": "Hava filtresi tıkanmış bir araçta hangi belirti görülür?",
+   "options": [
+    "Fren pedalının boşa gitmesi ve sertleşmesi",
+    "Direksiyonun bir tarafa çekmesi ve titremesi",
+    "Güç kaybı ve yakıt tüketiminde artış",
+    "Akünün aşırı şarj olması ve ısınması"
+   ],
+   "correct_index": 2,
+   "explanation": "Filtre değişimi ucuz, ihmal edilmesi pahalıdır.",
+   "rule": "Tıkanmış hava filtresi motorun yeterli hava alamamasına, güç kaybına ve yakıt tüketiminin artmasına yol açar.",
+   "option_notes": [
+    "Fren pedalı sorunları fren sistemiyle ilgilidir.",
+    "Direksiyon çekmesi rot ayarı veya lastikle ilgilidir.",
+    "Doğru. Motor yeterli hava alamayınca verimi düşer.",
+    "Hava filtresi şarj sistemini etkilemez."
+   ],
+   "tip": "Nefes alamayan motor çok yakar.",
+   "source": "MEB MTSK Araç Tekniği dersi",
+   "difficulty": "medium",
+   "tags": [
+    "hava filtresi"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_at_yakit_01_q03",
+   "lesson_id": "tr_at_yakit_01",
+   "category": "Arac Teknigi",
+   "text": "Egzoz sisteminde sesi azaltan parça hangisidir?",
+   "options": [
+    "Radyatör",
+    "Susturucu",
+    "Alternatör",
+    "Termostat"
+   ],
+   "correct_index": 1,
+   "explanation": "Delik veya değiştirilmiş susturucu gürültü kirliliğine yol açar.",
+   "rule": "Egzoz sistemi yanmış gazları uzaklaştırır; susturucu egzoz sesini azaltır.",
+   "option_notes": [
+    "Radyatör soğutma sisteminin parçasıdır.",
+    "Doğru. Susturucu egzoz gazlarının çıkardığı sesi azaltır.",
+    "Alternatör elektrik üretir.",
+    "Termostat soğutma sıvısı akışını düzenler."
+   ],
+   "tip": "Susturucu = egzozun sessizlik düğmesi.",
+   "source": "MEB MTSK Araç Tekniği dersi",
+   "difficulty": "easy",
+   "tags": [
+    "susturucu",
+    "egzoz"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_at_yakit_01_q04",
+   "lesson_id": "tr_at_yakit_01",
+   "category": "Arac Teknigi",
+   "text": "Motor ısındıktan sonra da egzozdan sürekli mavimsi duman çıkıyorsa olası neden hangisidir?",
+   "options": [
+    "Soğuk havada su buharının yoğuşması",
+    "Yakıt deposunun tam dolu olması",
+    "Lastik basıncının düşük olması",
+    "Motorun yağ yakması"
+   ],
+   "correct_index": 3,
+   "explanation": "Mavi duman genellikle segman veya supap keçesi aşınmasına işaret eder.",
+   "rule": "Mavimsi egzoz dumanı motorun yağ yaktığını düşündürür.",
+   "option_notes": [
+    "Yoğuşma buharı beyaz ve incedir, motor ısınınca kaybolur.",
+    "Depo doluluğu duman rengini etkilemez.",
+    "Lastik basıncı egzoz dumanını etkilemez.",
+    "Doğru. Yanma odasına giren yağ mavimsi duman oluşturur."
+   ],
+   "tip": "Mavi duman = yanan yağ.",
+   "source": "MEB MTSK Araç Tekniği dersi",
+   "difficulty": "hard",
+   "tags": [
+    "egzoz dumanı"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_at_yakit_01_q05",
+   "lesson_id": "tr_at_yakit_01",
+   "category": "Arac Teknigi",
+   "text": "Egzozdan yoğun siyah duman çıkması neyi gösterir?",
+   "options": [
+    "Soğutma sıvısının tamamen bittiğini",
+    "Motor yağının çok temiz olduğunu",
+    "Yakıtın tam yanmadığını",
+    "Fren hidroliğinin eksildiğini"
+   ],
+   "correct_index": 2,
+   "explanation": "Siyah duman hem yakıt israfı hem hava kirliliği demektir.",
+   "rule": "Yoğun siyah egzoz dumanı yakıtın tam yanmadığını (zengin karışım) gösterir.",
+   "option_notes": [
+    "Soğutma sıvısı yanması beyaz dumanla ilişkilidir.",
+    "Yağ temizliği duman rengiyle anlaşılmaz.",
+    "Doğru. Fazla yakıt veya yetersiz hava siyah dumana yol açar.",
+    "Fren hidroliği egzozla ilgili değildir."
+   ],
+   "tip": "Siyah duman = yanmamış yakıt.",
+   "source": "MEB MTSK Araç Tekniği dersi",
+   "difficulty": "medium",
+   "tags": [
+    "egzoz dumanı"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_at_yakit_01_q06",
+   "lesson_id": "tr_at_yakit_01",
+   "category": "Arac Teknigi",
+   "text": "Yakıt filtresinin görevi nedir?",
+   "options": [
+    "Yakıtı ateşlemek",
+    "Motora giden havayı temizlemek",
+    "Egzoz gazını soğutmak",
+    "Yakıttaki kir ve suyu tutmak"
+   ],
+   "correct_index": 3,
+   "explanation": "Kirli yakıt enjektör arızalarının başlıca nedenidir.",
+   "rule": "Yakıt filtresi yakıttaki kir ve su gibi yabancı maddeleri tutar.",
+   "option_notes": [
+    "Ateşleme buji veya sıkıştırma ile olur.",
+    "Bu hava filtresinin görevidir.",
+    "Yakıt filtresi egzozla ilgili değildir.",
+    "Doğru. Temiz yakıt enjektörleri ve motoru korur."
+   ],
+   "tip": "Yakıt da süzülür.",
+   "source": "MEB MTSK Araç Tekniği dersi",
+   "difficulty": "easy",
+   "tags": [
+    "yakıt filtresi"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_at_pratik_01_q01",
+   "lesson_id": "tr_at_pratik_01",
+   "category": "Arac Teknigi",
+   "text": "Lastik değiştirirken bijonlar ne zaman gevşetilmeye başlanmalıdır?",
+   "options": [
+    "Araç kriko ile tamamen kaldırıldıktan sonra",
+    "Yedek lastik takıldıktan sonra",
+    "Araç kriko ile kaldırılmadan önce, tekerlek yerdeyken",
+    "Araç çalışır ve vitesteyken"
+   ],
+   "correct_index": 2,
+   "explanation": "Krikodaki araca kuvvet uygulamak kaymaya yol açabilir.",
+   "rule": "Bijonlar araç kriko ile kaldırılmadan, tekerlek yerdeyken biraz gevşetilir; sonra araç kaldırılır.",
+   "option_notes": [
+    "Havadaki tekerlek döner, bijon gevşetilemez ve araç krikodan düşebilir.",
+    "Bu sıra işlemin mantığına aykırıdır.",
+    "Doğru. Tekerlek yerdeyken dönmez ve bijon kolayca gevşer.",
+    "Motor çalışırken tekerlek değiştirmek tehlikelidir."
+   ],
+   "tip": "Önce gevşet, sonra kaldır.",
+   "source": "MEB MTSK Araç Tekniği dersi",
+   "difficulty": "medium",
+   "tags": [
+    "lastik değiştirme"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_at_pratik_01_q02",
+   "lesson_id": "tr_at_pratik_01",
+   "category": "Arac Teknigi",
+   "text": "Önden çekişli bir otomobilde kar zinciri hangi tekerleklere takılır?",
+   "options": [
+    "Arka tekerleklere",
+    "Ön tekerleklere",
+    "Yalnız sağ taraftaki tekerleklere",
+    "Yedek lastiğe"
+   ],
+   "correct_index": 1,
+   "explanation": "Çekiş tekerleği hangisiyse zincir oraya.",
+   "rule": "Kar zinciri tahrik tekerleklerine takılır; önden çekişli araçta ön, arkadan itişli araçta arka tekerleklere.",
+   "option_notes": [
+    "Arka tekerlekler önden çekişli araçta çekiş yapmaz.",
+    "Doğru. Zincir çekiş yapan tekerleklere takılır.",
+    "Zincir aynı akstaki iki tekerleğe birlikte takılır.",
+    "Zincir yedek lastiğe takılmaz."
+   ],
+   "tip": "Zincir motorun çektiği tekerleğe.",
+   "source": "MEB MTSK Araç Tekniği dersi",
+   "difficulty": "easy",
+   "tags": [
+    "kar zinciri"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_at_pratik_01_q03",
+   "lesson_id": "tr_at_pratik_01",
+   "category": "Arac Teknigi",
+   "text": "Seyir hâlinde ön lastik patlarsa sürücü ne yapmalıdır?",
+   "options": [
+    "Direksiyonu sıkı tutup ani fren yapmadan yavaşça yol kenarına çekmelidir",
+    "Hemen sert fren yapıp olduğu yerde durmalıdır",
+    "Gaza basarak en yakın servise kadar gitmelidir",
+    "Direksiyonu bırakıp aracın kendiliğinden durmasını beklemelidir"
+   ],
+   "correct_index": 0,
+   "explanation": "Patlak lastik aracı o tarafa çeker; sıkı tutulan direksiyon yönü korur.",
+   "rule": "Lastik patladığında direksiyon sıkı tutulur, ani fren yapılmadan araç yavaşça yol dışına alınır.",
+   "option_notes": [
+    "Doğru. Ani fren aracın savrulmasına yol açabilir.",
+    "Ani fren patlak lastikte savrulmaya neden olur.",
+    "Patlak lastikle hızlı gitmek kontrol kaybına yol açar.",
+    "Direksiyonu bırakmak araç kontrolünü kaybettirir."
+   ],
+   "tip": "Patlakta sakin eller, yumuşak ayak.",
+   "source": "MEB MTSK Araç Tekniği dersi",
+   "difficulty": "medium",
+   "tags": [
+    "lastik patlaması"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_at_pratik_01_q04",
+   "lesson_id": "tr_at_pratik_01",
+   "category": "Arac Teknigi",
+   "text": "Kriko ile kaldırılmış bir araçla ilgili doğru güvenlik kuralı hangisidir?",
+   "options": [
+    "Kriko herhangi bir gövde noktasına yerleştirilebilir",
+    "Kaldırılmış aracın içinde yolcular bekleyebilir",
+    "Eğimli zeminde kriko daha güvenlidir",
+    "Aracın altına kesinlikle girilmez"
+   ],
+   "correct_index": 3,
+   "explanation": "Kriko yalnız tekerlek değiştirmek içindir, aracın altında çalışmak için değildir.",
+   "rule": "Kriko üreticinin belirttiği noktalara, düz ve sağlam zeminde yerleştirilir; kriko ile kaldırılmış aracın altına girilmez.",
+   "option_notes": [
+    "Kriko yalnız üreticinin belirttiği kaldırma noktalarına konur.",
+    "İçerideki hareket krikonun kaymasına yol açabilir.",
+    "Kriko düz ve sağlam zeminde kullanılır.",
+    "Doğru. Kriko kayarsa araç düşer ve ölümcül yaralanmaya yol açar."
+   ],
+   "tip": "Krikodaki araç = altına girme.",
+   "source": "MEB MTSK Araç Tekniği dersi",
+   "difficulty": "hard",
+   "tags": [
+    "kriko",
+    "güvenlik"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_at_pratik_01_q05",
+   "lesson_id": "tr_at_pratik_01",
+   "category": "Arac Teknigi",
+   "text": "Yeni takılan tekerleğin bijonları hangi sırayla sıkılmalıdır?",
+   "options": [
+    "Saat yönünde yan yana sırayla",
+    "Çapraz sırayla",
+    "Yalnız bir bijonu sıkıp diğerlerini gevşek bırakarak",
+    "Rastgele bir sırayla"
+   ],
+   "correct_index": 1,
+   "explanation": "Bir süre sürdükten sonra bijon sıkılığı yeniden kontrol edilmelidir.",
+   "rule": "Tekerlek değiştirildikten sonra bijonlar çapraz sırayla sıkılır.",
+   "option_notes": [
+    "Yan yana sıkmak jantın eğik oturmasına yol açabilir.",
+    "Doğru. Çapraz sıkma jantın göbeğe düzgün oturmasını sağlar.",
+    "Gevşek bijonlar tekerleğin çıkmasına yol açar.",
+    "Rastgele sıkma düzgün oturmayı garanti etmez."
+   ],
+   "tip": "Yıldız gibi çapraz sık.",
+   "source": "MEB MTSK Araç Tekniği dersi",
+   "difficulty": "medium",
+   "tags": [
+    "lastik değiştirme"
+   ],
+   "visual_key": null
+  },
+  {
+   "id": "tr_at_pratik_01_q06",
+   "lesson_id": "tr_at_pratik_01",
+   "category": "Arac Teknigi",
+   "text": "Kar zinciri takılı bir araçla nasıl sürülmelidir?",
+   "options": [
+    "Yüksek hızla, zincir her zeminde takılı kalarak",
+    "Zincir takılıyken ani frenlemeler yaparak",
+    "Düşük hızla ve karsız zeminde zincir çıkarılarak",
+    "Zincir yalnız tek tekerleğe takılarak"
+   ],
+   "correct_index": 2,
+   "explanation": "Zincir karda tutunma sağlar ama sürüş hızını sınırlar.",
+   "rule": "Zincirli araçla düşük hızda gidilir ve karsız zeminde zincir çıkarılır.",
+   "option_notes": [
+    "Kuru zeminde ve yüksek hızda zincir kopabilir, araca zarar verir.",
+    "Ani fren zincirli araçta da savrulmaya yol açar.",
+    "Doğru. Zincir yüksek hıza ve kuru asfalta uygun değildir.",
+    "Zincir aynı akstaki iki tekerleğe takılır."
+   ],
+   "tip": "Zincir = yavaş sürüş.",
+   "source": "MEB MTSK Araç Tekniği dersi",
+   "difficulty": "easy",
+   "tags": [
+    "kar zinciri"
+   ],
+   "visual_key": null
+  }
+ ]
+}
