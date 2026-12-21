@@ -1716,5 +1716,147 @@
    "Highway Code – Light signals controlling traffic",
    "Highway Code rules 175, 176"
   ]
+ },
+ {
+  "id": "gb_doc_01",
+  "category": "Documents",
+  "module": "Licences and learners",
+  "order": 38,
+  "title": "Driving licences, learners and new drivers",
+  "minutes": 9,
+  "summary": "What learner drivers and their supervisors must have, how long a theory test pass lasts and the special 6-point rule for new drivers.",
+  "sections": [
+   {
+    "heading": "Learners and supervisors",
+    "body": "You must have a valid driving licence for the category of vehicle you are driving. A learner driver must be supervised by someone who is at least 21 years old and has held a full licence for that type of vehicle for at least three years (Highway Code annex 3). Any vehicle driven by a learner must display red L plates (in Wales, red D plates may be used instead) at the front and rear. Learners may drive on motorways only with an approved driving instructor in a car fitted with dual controls (rule 253). A theory test pass certificate lasts 2 years: you must pass the practical driving test within that time or take the theory test again.",
+    "bullets": [
+     "Supervisor: aged 21 or over, full licence for 3 years.",
+     "Theory test pass valid for 2 years."
+    ]
+   },
+   {
+    "heading": "New drivers",
+    "body": "For the first 2 years after passing the practical test you are on probation. If you build up 6 or more penalty points within those 2 years, your licence will be revoked: you must apply for a new provisional licence and pass both the theory and practical tests again. Because some single offences carry 6 points – such as using a hand-held phone while driving or driving without insurance – one offence can be enough to lose your licence.",
+    "bullets": [
+     "6 points within 2 years of passing = licence revoked.",
+     "New drivers may display a 'new driver' plate (rule 217)."
+    ]
+   }
+  ],
+  "key_points": [
+   "Supervisor must be at least 21 and have held a full licence for 3 years.",
+   "L plates (or D plates in Wales) front and rear.",
+   "Theory pass valid 2 years.",
+   "New drivers: 6 points in 2 years = licence revoked."
+  ],
+  "exam_tips": [
+   "Supervisor questions mix up ages (18, 21, 25) and years (1, 3, 5) – remember 21 and 3.",
+   "Revocation means retaking BOTH tests."
+  ],
+  "tags": [
+   "documents",
+   "licence",
+   "learner drivers",
+   "new drivers"
+  ],
+  "sources": [
+   "Highway Code annex 3 – Motor vehicle documentation and learner driver requirements",
+   "GOV.UK – Penalty points: new drivers; Theory test: pass mark and result"
+  ]
+ },
+ {
+  "id": "gb_doc_02",
+  "category": "Documents",
+  "module": "Vehicle documents",
+  "order": 39,
+  "title": "MOT, vehicle tax, SORN and insurance",
+  "minutes": 9,
+  "summary": "When a car needs its first MOT, what vehicle tax and SORN mean, the minimum legal insurance and the penalties for driving without these.",
+  "sections": [
+   {
+    "heading": "MOT and vehicle tax",
+    "body": "Cars must normally pass an MOT test three years from the date of first registration, and every year after that (annex 3). An MOT lasts a year; you can get one up to a month (minus a day) before it runs out and keep the same renewal date. You can be fined up to £1,000 for driving without a valid MOT, but you may drive to a pre-booked MOT test. Vehicles first registered or manufactured over 40 years ago are generally exempt unless substantially changed. Vehicle Excise Duty (vehicle tax) must be paid on all vehicles used or kept on public roads. If you keep a vehicle off the road and untaxed, you must make a Statutory Off Road Notification (SORN); it is an offence not to.",
+    "bullets": [
+     "First MOT: 3 years from registration, then yearly.",
+     "SORN: vehicle kept off the road and untaxed."
+    ]
+   },
+   {
+    "heading": "Insurance",
+    "body": "You must have motor insurance to drive your vehicle on UK roads. Third-party insurance is the minimum cover required by law: it covers injury or damage to other people and their property, but not your own vehicle or yourself (annex 3). Driving without insurance can lead to a fixed penalty of £300 and 6 penalty points; if the case goes to court the fine is unlimited and you could be disqualified. The police can also seize, and in some cases destroy, an uninsured vehicle.",
+    "bullets": [
+     "Third party = legal minimum.",
+     "No insurance: £300 fixed penalty and 6 points."
+    ]
+   }
+  ],
+  "key_points": [
+   "First MOT at 3 years, then every year.",
+   "Up to £1,000 fine for no valid MOT.",
+   "Third-party insurance is the legal minimum.",
+   "No insurance: £300 and 6 points; unlimited fine in court."
+  ],
+  "exam_tips": [
+   "Don't confuse MOT (roadworthiness) with tax (VED) and insurance.",
+   "Third party covers others – not your own car."
+  ],
+  "tags": [
+   "documents",
+   "MOT",
+   "insurance",
+   "vehicle tax",
+   "SORN"
+  ],
+  "sources": [
+   "Highway Code annex 3",
+   "GOV.UK – Getting an MOT; Driving without insurance"
+  ]
+ },
+ {
+  "id": "gb_doc_03",
+  "category": "Documents",
+  "module": "Penalties",
+  "order": 40,
+  "title": "Penalty points, fines and disqualification",
+  "minutes": 8,
+  "summary": "How penalty points build up, how long they stay on your record, and the standard penalties for speeding, phone use, seat belts and insurance offences.",
+  "sections": [
+   {
+    "heading": "Points and totting up",
+    "body": "Penalty points (endorsements) are added to your driving record when you are convicted of certain motoring offences. You can be disqualified from driving if you build up 12 or more penalty points within a period of 3 years ('totting up'). Endorsements must stay on your driving record for 4 or 11 years, depending on the offence. New drivers are subject to the stricter 6-point rule during their first 2 years.",
+    "bullets": [
+     "12 points in 3 years: disqualification.",
+     "Points stay on the record for 4 or 11 years."
+    ]
+   },
+   {
+    "heading": "Common penalties",
+    "body": "The minimum penalty for speeding is a £100 fine and 3 penalty points; you may be offered a speed awareness course instead if eligible and you have not been on one in the past 3 years. Using a hand-held phone while driving carries 6 points and a £200 fine. Not wearing a seat belt when required can lead to a fine of up to £500. Driving without insurance can lead to a £300 fixed penalty and 6 points. Breaking a Highway Code rule marked 'MUST' is a criminal offence; other rules can be used as evidence in court.",
+    "bullets": [
+     "Speeding minimum: £100 + 3 points.",
+     "Phone: £200 + 6 points."
+    ]
+   }
+  ],
+  "key_points": [
+   "Totting up: 12 points in 3 years.",
+   "Endorsements stay 4 or 11 years.",
+   "Speeding minimum: £100 and 3 points.",
+   "Seat belt: up to £500."
+  ],
+  "exam_tips": [
+   "Penalty questions mix the numbers up – make a table: speeding 100/3, phone 200/6, insurance 300/6.",
+   "12 points in 3 years for all drivers; 6 in 2 years for new drivers."
+  ],
+  "tags": [
+   "documents",
+   "penalty points",
+   "fines",
+   "disqualification"
+  ],
+  "sources": [
+   "GOV.UK – Penalty points (endorsements); Speeding penalties; Seat belts: the law",
+   "GOV.UK – Using mobile phones when driving; Driving without insurance"
+  ]
  }
 ]
