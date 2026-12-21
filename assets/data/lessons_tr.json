@@ -1809,5 +1809,235 @@
   "sources": [
    "Sağlık Bakanlığı İlk Yardım Eğitimi: Kırık, çıkık ve burkulmalarda ilk yardım modülü"
   ]
+ },
+ {
+  "id": "tr_iy_yanik_01",
+  "category": "Ilk Yardim",
+  "module": "Yanık ve Çevresel Aciller",
+  "order": 40,
+  "title": "Yanıklarda ilk yardım",
+  "minutes": 9,
+  "summary": "Yanık derecelerini, ısı, kimyasal ve elektrik yanıklarında ilk yardımı ve yanıkta yapılmaması gerekenleri öğretir.",
+  "sections": [
+   {
+    "heading": "Yanık dereceleri ve ısı yanığı",
+    "body": "Birinci derece yanıkta yalnız derinin üst tabakası etkilenir; kızarıklık ve ağrı vardır. İkinci derece yanıkta içi su dolu kabarcıklar oluşur ve ağrılıdır. Üçüncü derece yanıkta derinin tüm tabakaları ile kas, sinir ve damarlar etkilenir; sinirler hasar gördüğünden ağrı olmayabilir. Isı yanığında önce güvenlik sağlanır, yanık bölge en az 20 dakika soğuk su altında tutulur; büyük yanıklarda soğuk suyla ıslatılmış temiz bezlerle 15–30 dakika soğutulur. Yüzük, saat gibi takılar çıkarılır; yapışmış giysiler koparılmaz, etrafından kesilir ve 112 aranır.",
+    "bullets": [
+     "Isı yanığı: en az 20 dk soğuk su.",
+     "Takıları çıkar, yapışan giysiyi koparma.",
+     "3. derecede ağrı olmayabilir."
+    ]
+   },
+   {
+    "heading": "Yapılmayacaklar, kimyasal ve elektrik yanığı",
+    "body": "Yanıkta kabarcıklar patlatılmaz; yoğurt, buz, merhem sürülmez. Kimyasal yanıkta ilk yardımcı kendini korur, bölge bol suyla yıkanır; kuru toz kimyasal önce fırçalanır, sonra 10–15 dakika akan suyla yıkanır. Elektrik çarpmasında kişi hâlâ kaynağa temas ediyorsa ona dokunulmaz, önce akım kesilir; ev elektriğinde kaynak kapatılamıyorsa kuru, iletken olmayan bir tahta veya plastikle uzaklaştırılır. Yüksek gerilimde kişiye ve kabloya yaklaşılmaz. Alev almış kişinin koşması engellenir, üzeri örtüyle kapatılır veya yerde yuvarlanması sağlanır.",
+    "bullets": [
+     "Kabarcık patlatma, yoğurt-buz-merhem yok.",
+     "Elektrikte önce akımı kes.",
+     "Yanan kişi: koşturma, ört veya yuvarla."
+    ]
+   }
+  ],
+  "key_points": [
+   "Isı yanığı en az 20 dakika soğuk suyla soğutulur.",
+   "Kabarcıklar patlatılmaz; yoğurt, buz, merhem sürülmez.",
+   "Elektrik çarpmasında önce akım kesilir."
+  ],
+  "exam_tips": [
+   "Diş macunu, yoğurt gibi 'halk yöntemleri' her zaman yanlış cevaptır.",
+   "Buz uygulamak yanıkta yanlıştır; soğuk akan su doğrudur."
+  ],
+  "tags": [
+   "yanık",
+   "elektrik"
+  ],
+  "sources": [
+   "Sağlık Bakanlığı İlk Yardım Eğitimi: Yanık, soğuk ve sıcak acillerinde ilk yardım modülü"
+  ]
+ },
+ {
+  "id": "tr_iy_cevresel_01",
+  "category": "Ilk Yardim",
+  "module": "Yanık ve Çevresel Aciller",
+  "order": 41,
+  "title": "Sıcak çarpması, donma ve hipotermi",
+  "minutes": 8,
+  "summary": "Sıcak yorgunluğu ile sıcak çarpmasını ayırt etmeyi, donma ve hipotermide doğru ısıtma yöntemlerini açıklar.",
+  "sections": [
+   {
+    "heading": "Sıcak acilleri",
+    "body": "Sıcak yorgunluğunda aşırı terleme, solgunluk, kas krampları, baş ağrısı ve baş dönmesi görülür; kişi serin bir yere alınır, dinlendirilir, serinletilir ve bol su içirilir. Sıcak çarpması hayatı tehdit eden bir acildir: vücut sıcaklığı 41,1 °C veya üzerine çıkar, cilt sıcak, kırmızı ve kurudur, terleme yoktur; bilinç değişikliği ve nöbet görülebilir. Kişi serin yere alınır, ıslak bezlerle veya serin duşla soğutulur, 112 aranır; vücut sıcaklığı 38–39 °C'ye düşünce soğutma durdurulur.",
+    "bullets": [
+     "Sıcak yorgunluğu: bol ter, solgunluk.",
+     "Sıcak çarpması: sıcak, kırmızı, kuru cilt; ≥41,1 °C.",
+     "Soğutmayı 38–39 °C'de durdur."
+    ]
+   },
+   {
+    "heading": "Donma ve hipotermi",
+    "body": "Donmada bölge soğuk, soluk veya beyazdır; uyuşma ve karıncalanma olur. Kişi sıcak ortama alınır, yürütülmez, ıslak giysiler değiştirilir; donmuş bölge ovulmaz, ateş veya ısıtıcıyla doğrudan ısıtılmaz. Isıtma en az 30 dakika sürdürülür. Hipotermi vücut sıcaklığının 35 °C'nin altına düşmesidir; titreme, konuşma bozukluğu, uyuşukluk ve bilinç kaybı görülür. Isıtma yavaş yapılır; boyun, göğüs ve kasığa ılık kuru kompres uygulanır, uzuvlar ısıtılmaya çalışılmaz, bilinç açıksa ılık ve tatlı içecekler yudum yudum verilir.",
+    "bullets": [
+     "Donmuş bölgeyi ovma, ateşe tutma.",
+     "Hipotermi: <35 °C.",
+     "Isıtma yavaş; gövdeden başla."
+    ]
+   }
+  ],
+  "key_points": [
+   "Sıcak çarpmasında cilt sıcak, kırmızı ve kurudur.",
+   "Donan bölge ovulmaz.",
+   "Hipotermi vücut sıcaklığının 35 °C'nin altına düşmesidir."
+  ],
+  "exam_tips": [
+   "Terleme varsa sıcak yorgunluğu, terleme yoksa sıcak çarpması düşün.",
+   "Donmada kar ile ovma eski ve yanlış bir uygulamadır."
+  ],
+  "tags": [
+   "sıcak çarpması",
+   "donma",
+   "hipotermi"
+  ],
+  "sources": [
+   "Sağlık Bakanlığı İlk Yardım Eğitimi: Yanık, soğuk ve sıcak acillerinde ilk yardım modülü"
+  ]
+ },
+ {
+  "id": "tr_iy_bilinc_01",
+  "category": "Ilk Yardim",
+  "module": "Ani Hastalıklar ve Zehirlenmeler",
+  "order": 42,
+  "title": "Bayılma, nöbet, şeker düşüklüğü ve inme",
+  "minutes": 9,
+  "summary": "Bayılma, sara nöbeti, kan şekeri düşüklüğü, inme ve astım krizinde ilk yardımı açıklar.",
+  "sections": [
+   {
+    "heading": "Bayılma ve nöbet",
+    "body": "Bayılan kişi düz zemine sırtüstü uzatılır, sıkan giysileri gevşetilir; sandalyeye oturtulmaz, koklatma, su dökme, tokat atma yapılmaz ve yiyecek-içecek verilmez. Nöbet (sara) geçiren kişide nöbet durdurulmaya çalışılmaz, ağzına veya çenesine bir şey konmaz, çenesi açılmaya zorlanmaz; çevre güvenli hâle getirilir, başın altına yumuşak bir şey konur ve nöbet süresi kaydedilir. İlk kez geçirilen, 5 dakikadan uzun süren, tekrarlayan veya yaralanmayla sonuçlanan nöbette ya da nöbet sonrası bilinç açılmazsa 112 aranır; nöbet bitince derlenme pozisyonu verilir.",
+    "bullets": [
+     "Bayılmada koklatma, tokat, su yok.",
+     "Nöbette ağza bir şey koyma.",
+     "5 dk'dan uzun nöbet → 112."
+    ]
+   },
+   {
+    "heading": "Şeker, inme ve astım",
+    "body": "Kan şekeri düşüklüğünde bilinç açıksa ve kusma yoksa şeker, meyve suyu veya şekerli içecek verilir; 10–15 dakika beklenir, düzelme varsa şeker vermeye devam edilir ve 112 aranır. Bilinç kapalıysa ağızdan bir şey verilmez. İnme şüphesinde YKKZ (FAST) testi uygulanır: yüzde kayma, kolda güçsüzlük, konuşma bozukluğu varsa zaman kaybetmeden 112 aranır. Astım krizinde kişi rahat ettiği, genellikle oturur pozisyona alınır, zorla yatırılmaz, ilacını kullanmasına yardım edilir; ilaçtan sonra 5 dakika içinde düzelme yoksa 112 aranır.",
+    "bullets": [
+     "Şeker düşüklüğü + bilinç açık → şeker ver.",
+     "İnme: yüz-kol-konuşma, sonra 112.",
+     "Astım: oturt, ilacına yardım et."
+    ]
+   }
+  ],
+  "key_points": [
+   "Nöbet geçirenin ağzına hiçbir şey konmaz.",
+   "5 dakikadan uzun süren nöbette 112 aranır.",
+   "Bilinci açık şeker hastasında şüphede şeker verilir."
+  ],
+  "exam_tips": [
+   "Bayılmada 'kolonya koklatmak' yaygın ama yanlış bir uygulamadır.",
+   "Şeker yüksekliği ile düşüklüğü ayırt edilemiyorsa şeker verilir."
+  ],
+  "tags": [
+   "bayılma",
+   "nöbet",
+   "şeker",
+   "inme"
+  ],
+  "sources": [
+   "Sağlık Bakanlığı İlk Yardım Eğitimi: Bilinç bozuklukları ve ciddi hastalık durumunda ilk yardım modülü"
+  ]
+ },
+ {
+  "id": "tr_iy_zehir_01",
+  "category": "Ilk Yardim",
+  "module": "Ani Hastalıklar ve Zehirlenmeler",
+  "order": 43,
+  "title": "Zehirlenmelerde ilk yardım",
+  "minutes": 8,
+  "summary": "Sindirim, solunum ve deri yoluyla zehirlenmelerde ilk yardımı, karbonmonoksit zehirlenmesini ve zehir danışma hattını açıklar.",
+  "sections": [
+   {
+    "heading": "Zehirlenme yolları",
+    "body": "Zehirler sindirim (ağız), solunum, deri ve göz yoluyla ya da enjeksiyon ve hayvan ısırıklarıyla vücuda girer. Sindirim yoluyla zehirlenmede kişi kusturulmaya çalışılmaz ve yiyecek-içecek verilmez; zehrin kutusu veya ambalajı saklanarak sağlık ekibine gösterilir. Ulusal Zehir Danışma Merkezi'ne 114 numaralı telefondan ulaşılabilir; acil durumda 112 aranır. Deriye bulaşan zehirde bulaşmış giysiler çıkarılır ve bölge soğuk suyla yaklaşık 20 dakika yıkanır; göze kaçan zehirde göz en az 10 dakika yıkanır.",
+    "bullets": [
+     "Kusturma yok.",
+     "Ambalajı sakla.",
+     "Zehir danışma: 114, acil: 112."
+    ]
+   },
+   {
+    "heading": "Karbonmonoksit",
+    "body": "Karbonmonoksit; soba, şofben, tüp kaçağı veya kapalı garajda çalışan motor gibi kaynaklardan çıkan renksiz ve kokusuz bir gazdır. Baş ağrısı, bulantı, baş dönmesi, halsizlik, kiraz kırmızısı cilt rengi ve bilinç kaybı görülebilir. İlk yardımcı önce kendi güvenliğini sağlar; kapalı ortama girmeden derin nefes alıp nefesini tutar, ortamı havalandırır, kişiyi temiz havaya çıkarır, giysilerini gevşetir ve 112'yi arar. Solunum yoksa TYD başlatılır.",
+    "bullets": [
+     "CO: renksiz, kokusuz.",
+     "Önce havalandır, sonra temiz havaya çıkar.",
+     "Kendi güvenliğini unutma."
+    ]
+   }
+  ],
+  "key_points": [
+   "Sindirim yoluyla zehirlenmede kusturulmaz.",
+   "Ulusal Zehir Danışma Merkezi: 114.",
+   "Karbonmonoksit zehirlenmesinde ortam havalandırılır, kişi temiz havaya çıkarılır."
+  ],
+  "exam_tips": [
+   "'Süt içir', 'kustur' gibi halk yöntemleri yanlış cevaptır.",
+   "114 (zehir danışma) ile 112 (acil) numaralarını karıştırma."
+  ],
+  "tags": [
+   "zehirlenme",
+   "karbonmonoksit"
+  ],
+  "sources": [
+   "Sağlık Bakanlığı zehirlenmelerde ilk yardım eğitim içeriği"
+  ]
+ },
+ {
+  "id": "tr_iy_tasima_01",
+  "category": "Ilk Yardim",
+  "module": "Ani Hastalıklar ve Zehirlenmeler",
+  "order": 44,
+  "title": "Trafik kazasında yaralıya yaklaşım ve taşıma",
+  "minutes": 8,
+  "summary": "Trafik kazasında araç içindeki yaralıya yaklaşımı, Rentek manevrasının ne zaman kullanılacağını, kask ve taşıma kurallarını öğretir.",
+  "sections": [
+   {
+    "heading": "Kaza yerinde yaralı",
+    "body": "Kaza yerinde önce olay yeri güvenliği sağlanır, kontak kapatılır, uyarı işaretleri konur ve 112 aranır. Araç içindeki yaralı, yangın veya patlama gibi hayati bir tehlike yoksa yerinden çıkarılmaz; baş-boyun-gövde ekseni korunarak desteklenir. Hayati tehlike varsa ve yaralıyı araçtan tek başına çıkarmak gerekiyorsa Rentek (Rautek) manevrası kullanılır: ilk yardımcı yaralının arkasına geçer, kollarını yaralının koltuk altlarından geçirip ön kolunu kavrar, başı kendi omzuna dayayarak ekseni koruyup yaralıyı dışarı çeker. Motosikletli yaralının kaskı, hava yolunu açmak zorunlu değilse çıkarılmaz.",
+    "bullets": [
+     "Tehlike yoksa araçtan çıkarma.",
+     "Hayati tehlikede Rentek manevrası.",
+     "Kask zorunlu değilse çıkarılmaz."
+    ]
+   },
+   {
+    "heading": "Taşıma ilkeleri",
+    "body": "Yaralı taşınırken baş-boyun-gövde ekseni bozulmamalıdır. İlk yardımcı yükü kaldırırken yaralıya yakın durur, belini değil dizlerini ve kalçasını bükerek bacak kaslarını kullanır. Mümkünse yaralı sedye veya sert bir zemin üzerinde, birden fazla kişiyle taşınır. Taşıma sırasında yaralının bilinci ve solunumu izlenir; durum kötüleşirse taşıma durdurulup gereken ilk yardım uygulanır.",
+    "bullets": [
+     "Baş-boyun-gövde ekseni.",
+     "Belini değil dizlerini bük.",
+     "Mümkünse sedye ve birden fazla kişi."
+    ]
+   }
+  ],
+  "key_points": [
+   "Hayati tehlike yoksa yaralı araçtan çıkarılmaz.",
+   "Rentek manevrası araç içindeki yaralıyı tek kişiyle, ekseni koruyarak çıkarmak içindir.",
+   "Yük kaldırırken dizler bükülür."
+  ],
+  "exam_tips": [
+   "Rentek manevrası 'her yaralıya' değil, hayati tehlike olduğunda uygulanır.",
+   "Kaskı rutin olarak çıkarmak yanlış cevaptır."
+  ],
+  "tags": [
+   "trafik kazası",
+   "taşıma",
+   "Rentek"
+  ],
+  "sources": [
+   "Sağlık Bakanlığı Temel İlk Yardım Eğitimi (hasta/yaralı taşıma ve trafik kazaları)",
+   "Sağlık Bakanlığı İlk Yardım Uygulamaları Beceri Rehberi ve İlk Yardım Eğitim Kitabı (Eylül 2025)"
+  ]
  }
 ]
