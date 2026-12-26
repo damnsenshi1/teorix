@@ -138,7 +138,6 @@ class _StoreScreenState extends State<StoreScreen> with WidgetsBindingObserver {
   @override
   Widget build(BuildContext context) {
     final c = billing.catalog;
-    final ready = billing.status == CatalogStatus.ready;
     final best = c.bestValue;
     return Scaffold(
       appBar: AppBar(title: const TxLogo(size: 24)),
