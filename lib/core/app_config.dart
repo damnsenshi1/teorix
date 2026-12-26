@@ -19,20 +19,8 @@ class AppConfig {
     ),
   );
 
-  // RevenueCat public SDK keys. Never place secret REST keys in the app.
-  static const revenueCatAndroidKey = String.fromEnvironment('REVENUECAT_ANDROID_API_KEY', defaultValue: '');
-  static const revenueCatIosKey = String.fromEnvironment('REVENUECAT_IOS_API_KEY', defaultValue: '');
-  static const revenueCatWebKey = String.fromEnvironment('REVENUECAT_WEB_API_KEY', defaultValue: '');
-
-  // RevenueCat entitlement identifiers.
-  static const plusEntitlementId = 'plus';
-  static const proEntitlementId = 'pro';
-
-  // Store product identifiers. Prices are never hard-coded in production UI;
-  // RevenueCat/Google Play/App Store return localized price strings.
-  static const plusLifetimeProductId = 'teorix_plus_lifetime';
-  static const proMonthlyProductId = 'teorix_pro_monthly';
-  static const proYearlyProductId = 'teorix_pro_yearly';
+  // Google Play product ids live in services/billing/store_catalog.dart
+  // (StoreIds). Prices always come from Google Play at runtime.
 
   // AdMob (TeoriX app ca-app-pub-7535388691423199~3232805908).
   // Release builds serve real ads; debug/profile builds always use Google's
@@ -69,26 +57,4 @@ class AppConfig {
   static const proDailyTeacherFairUse = 40;
   static const maxRewardedExamBonusesPerDay = 3;
   static const maxRewardedTeacherBonusesPerDay = 5;
-
-  // Debug-only suggested launch prices. Production prices come from the store.
-  static String debugSuggestedPlus(String countryId) => switch (countryId) {
-        'tr' => '₺299,99',
-        'gb' => '£9.99',
-        'us_ca' => r'$11.99',
-        _ => '€11.99',
-      };
-
-  static String debugSuggestedMonthly(String countryId) => switch (countryId) {
-        'tr' => '₺129,99',
-        'gb' => '£4.99',
-        'us_ca' => r'$5.99',
-        _ => '€5.49',
-      };
-
-  static String debugSuggestedYearly(String countryId) => switch (countryId) {
-        'tr' => '₺899,99',
-        'gb' => '£34.99',
-        'us_ca' => r'$39.99',
-        _ => '€39.99',
-      };
 }

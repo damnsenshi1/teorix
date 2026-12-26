@@ -1,12 +1,13 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:teorix/core/app_config.dart';
+import 'package:teorix/services/billing/store_catalog.dart';
 import 'package:teorix/models/country_profile.dart';
 
 void main() {
   test('app config has stable product ids', () {
-    expect(AppConfig.plusLifetimeProductId, 'teorix_plus_lifetime');
-    expect(AppConfig.proMonthlyProductId, 'teorix_pro_monthly');
-    expect(AppConfig.proYearlyProductId, 'teorix_pro_yearly');
+    // Must match Play Console exactly.
+    expect(StoreIds.plus, 'teorix_plus');
+    expect(StoreIds.pro, 'teorix_pro');
+    expect(StoreIds.basePlans, ['monthly', 'quarterly', 'yearly']);
   });
 
   test('country packs expose all four supported study languages', () {

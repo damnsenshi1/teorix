@@ -1,77 +1,48 @@
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import '../core/app_config.dart';
+import 'billing/play_billing_service.dart';
 import 'supabase_service.dart';
-import 'purchases/purchase_backend_stub.dart'
-    if (dart.library.io) 'purchases/purchase_backend_revenuecat.dart';
 
-class TxStorePackage {
-  final String productId;
-  final String priceString;
-  final Object? nativePackage;
-  const TxStorePackage({required this.productId, required this.priceString, this.nativePackage});
-}
-
+/// Plus/Pro access for the signed-in account.
+///
+/// The only source of truth is the `entitlements` row that the server writes
+/// after verifying a purchase with the Google Play Developer API (functions
+/// `play-verify` and `play-rtdn`). The app never grants access by itself.
 class EntitlementService extends ChangeNotifier {
   EntitlementService._();
   static final instance = EntitlementService._();
 
-  final PurchaseBackend _backend = PurchaseBackend();
   bool _pro = false;
   bool _plus = false;
+  DateTime? _proExpires;
   DateTime? _lastVerified;
 
-  // Last store-verified state is cached so a paying user keeps access while
-  // offline or when RevenueCat is briefly unreachable. The cache only ever
-  // holds state returned by RevenueCat and expires after [_offlineGrace].
-  static const _cacheProKey = 'ent_cache_pro_v1';
-  static const _cachePlusKey = 'ent_cache_plus_v1';
-  static const _cacheAtKey = 'ent_cache_at_ms_v1';
+  // Last server-verified state is cached so a paying user keeps access while
+  // offline. It only ever holds server state and expires after [_offlineGrace]
+  // (or at the subscription's expiry, whichever comes first).
+  static const _cacheProKey = 'ent_cache_pro_v2';
+  static const _cachePlusKey = 'ent_cache_plus_v2';
+  static const _cacheAtKey = 'ent_cache_at_ms_v2';
+  static const _cacheExpKey = 'ent_cache_pro_exp_ms_v2';
   static const _offlineGrace = Duration(days: 3);
   static const _refreshThrottle = Duration(seconds: 60);
 
-  bool get pro => _pro;
-  bool get plus => _plus || _pro;
+  bool get pro => _pro && (_proExpires == null || _proExpires!.isAfter(DateTime.now()));
+  bool get plus => _plus || pro;
   bool get adFree => plus;
-  bool get configured => _backend.configured;
+  DateTime? get proExpires => _proExpires;
 
-  String get _apiKey {
-    if (kIsWeb) return '';
-    return switch (defaultTargetPlatform) {
-      TargetPlatform.android => AppConfig.revenueCatAndroidKey,
-      TargetPlatform.iOS => AppConfig.revenueCatIosKey,
-      _ => '',
-    };
-  }
+  /// Billing is available on Android builds with a Supabase backend.
+  bool get configured => !kIsWeb && SupabaseService.client != null;
 
   Future<void> initialize() async {
-    // Every launch starts from Free. Paid state is restored only from the
-    // verified store/RevenueCat state; stale local debug flags are never trusted.
     _pro = false;
     _plus = false;
-
-    if (kIsWeb || _apiKey.isEmpty) {
-      notifyListeners();
-      return;
-    }
     await _loadCachedState();
     notifyListeners();
-    try {
-      final uid = SupabaseService.client?.auth.currentUser?.id;
-      await _backend.initialize(
-        apiKey: _apiKey,
-        userId: uid,
-        proEntitlementId: AppConfig.proEntitlementId,
-        plusEntitlementId: AppConfig.plusEntitlementId,
-        onState: (pro, plus) {
-          _applyState({'pro': pro, 'plus': plus});
-        },
-      );
-      await refresh(force: true);
-    } catch (_) {
-      // Keep the cached verified state; never grant anything new here.
-      notifyListeners();
-    }
+    PlayBillingService.instance.onVerified = () => refresh(force: true);
+    await PlayBillingService.instance.initialize();
+    await refresh(force: true);
   }
 
   Future<void> _loadCachedState() async {
@@ -79,10 +50,11 @@ class EntitlementService extends ChangeNotifier {
       final prefs = await SharedPreferences.getInstance();
       final at = prefs.getInt(_cacheAtKey);
       if (at == null) return;
-      final when = DateTime.fromMillisecondsSinceEpoch(at);
-      if (DateTime.now().difference(when) > _offlineGrace) return;
+      if (DateTime.now().difference(DateTime.fromMillisecondsSinceEpoch(at)) > _offlineGrace) return;
       _pro = prefs.getBool(_cacheProKey) ?? false;
-      _plus = (prefs.getBool(_cachePlusKey) ?? false) || _pro;
+      _plus = prefs.getBool(_cachePlusKey) ?? false;
+      final exp = prefs.getInt(_cacheExpKey);
+      _proExpires = exp == null ? null : DateTime.fromMillisecondsSinceEpoch(exp);
     } catch (_) {}
   }
 
@@ -92,47 +64,52 @@ class EntitlementService extends ChangeNotifier {
       await prefs.setBool(_cacheProKey, _pro);
       await prefs.setBool(_cachePlusKey, _plus);
       await prefs.setInt(_cacheAtKey, DateTime.now().millisecondsSinceEpoch);
+      if (_proExpires == null) {
+        await prefs.remove(_cacheExpKey);
+      } else {
+        await prefs.setInt(_cacheExpKey, _proExpires!.millisecondsSinceEpoch);
+      }
     } catch (_) {}
   }
 
   Future<void> _clearCachedState() async {
     try {
       final prefs = await SharedPreferences.getInstance();
-      await prefs.remove(_cacheProKey);
-      await prefs.remove(_cachePlusKey);
-      await prefs.remove(_cacheAtKey);
+      for (final k in [_cacheProKey, _cachePlusKey, _cacheAtKey, _cacheExpKey]) {
+        await prefs.remove(k);
+      }
     } catch (_) {}
   }
 
-  /// Applies a state verified by RevenueCat. A null state means the backend
-  /// gave no answer, so the current state is kept.
-  Future<void> _applyState(Map<String, bool>? state) async {
-    if (state == null) return;
-    _pro = state['pro'] ?? false;
-    _plus = (state['plus'] ?? false) || _pro;
-    _lastVerified = DateTime.now();
-    await _saveCachedState();
-    notifyListeners();
-  }
-
+  /// Re-reads the server entitlement for the current account.
   Future<void> refresh({bool force = false}) async {
-    if (!configured) return;
+    final client = SupabaseService.client;
+    final uid = client?.auth.currentUser?.id;
+    if (client == null || uid == null) return;
     final last = _lastVerified;
     if (!force && last != null && DateTime.now().difference(last) < _refreshThrottle) return;
     try {
-      await _applyState(await _backend.refresh(
-        proEntitlementId: AppConfig.proEntitlementId,
-        plusEntitlementId: AppConfig.plusEntitlementId,
-      ));
+      final row = await client
+          .from('entitlements')
+          .select('plus_active, pro_active, expires_at')
+          .eq('user_id', uid)
+          .maybeSingle();
+      _plus = row?['plus_active'] == true;
+      _pro = row?['pro_active'] == true;
+      final exp = row?['expires_at']?.toString();
+      _proExpires = exp == null ? null : DateTime.tryParse(exp)?.toLocal();
+      _lastVerified = DateTime.now();
+      await _saveCachedState();
+      notifyListeners();
     } catch (_) {
-      // Network/store error: keep the last verified state instead of
-      // silently downgrading a paying user.
+      // Network error: keep the last verified state instead of silently
+      // downgrading a paying user.
     }
   }
 
   Future<bool> currentPro() async {
     await refresh();
-    return _pro;
+    return pro;
   }
 
   Future<bool> currentPlus() async {
@@ -142,92 +119,42 @@ class EntitlementService extends ChangeNotifier {
 
   Future<bool> currentAdFree() async => currentPlus();
 
-  Future<List<TxStorePackage>> loadPackages() async {
-    if (!configured) return [];
-    try {
-      final raw = await _backend.loadPackages();
-      return raw
-          .map((e) => TxStorePackage(
-                productId: e['productId']?.toString() ?? '',
-                priceString: e['priceString']?.toString() ?? '',
-                nativePackage: e['native'],
-              ))
-          .where((e) => e.productId.isNotEmpty)
-          .toList();
-    } catch (_) {
-      return [];
-    }
-  }
-
-  Future<bool> buyPackage(TxStorePackage package) async {
-    if (!configured) return false;
-    try {
-      final state = await _backend.buy(
-        package.nativePackage,
-        proEntitlementId: AppConfig.proEntitlementId,
-        plusEntitlementId: AppConfig.plusEntitlementId,
-      );
-      if (state == null) return false;
-      await _applyState(state);
-      return true;
-    } catch (_) {
-      return false;
-    }
-  }
-
+  /// Asks Google Play for owned purchases; each one is verified again on the
+  /// server. Returns whether the account has any paid access afterwards.
   Future<bool> restore() async {
-    if (!configured) return false;
     try {
-      final state = await _backend.restore(
-        proEntitlementId: AppConfig.proEntitlementId,
-        plusEntitlementId: AppConfig.plusEntitlementId,
-      );
-      if (state == null) return false;
-      await _applyState(state);
-      return true;
+      await PlayBillingService.instance.restore();
+      // Restored purchases are verified asynchronously; give them a moment.
+      await Future<void>.delayed(const Duration(seconds: 3));
+      await refresh(force: true);
+      return plus;
     } catch (_) {
       return false;
     }
   }
 
+  /// Called after sign-in/sign-up: the entitlement belongs to the account.
   Future<void> identifySupabaseUser() async {
-    if (!configured) return;
-    final uid = SupabaseService.client?.auth.currentUser?.id;
-    if (uid == null || uid.isEmpty) return;
-    try {
-      await _applyState(await _backend.logIn(
-        uid,
-        proEntitlementId: AppConfig.proEntitlementId,
-        plusEntitlementId: AppConfig.plusEntitlementId,
-      ));
-    } catch (_) {
-      // Keep current state; the next successful refresh corrects it.
-    }
+    await refresh(force: true);
   }
 
   Future<void> detachAccountIdentity() async {
     // Signing out must never leave the previous account's access behind.
     _pro = false;
     _plus = false;
+    _proExpires = null;
     _lastVerified = null;
     await _clearCachedState();
     notifyListeners();
-    if (!configured) return;
-    try {
-      await _applyState(await _backend.logOut(
-        proEntitlementId: AppConfig.proEntitlementId,
-        plusEntitlementId: AppConfig.plusEntitlementId,
-      ));
-    } catch (_) {}
   }
 
   /// Debug builds only: lets developers preview Plus/Pro screens without a
-  /// store purchase. Release builds compile this to a no-op that always
-  /// resets to Free, and the value is never written to the cache.
+  /// store purchase. Release builds always reset to Free; never cached.
   Future<void> setDebugEntitlements({required bool pro, required bool plus}) async {
     if (kDebugMode) {
       _pro = pro;
       _plus = plus || pro;
+      _proExpires = null;
       _lastVerified = DateTime.now().add(const Duration(days: 365));
     } else {
       _pro = false;
