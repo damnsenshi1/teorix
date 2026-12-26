@@ -45,12 +45,17 @@ class AppUpdateService extends ChangeNotifier {
   /// True only for the `direct` (GitHub beta) build flavor. The `play`
   /// flavor must never download or install APKs (Google Play policy).
   static bool get directChannel => appFlavor == 'direct';
+
+  /// Release list each build follows. Direct builds and Play builds are
+  /// published separately, so a phone APK never nags Play Store testers.
+  static String get releaseChannel => directChannel ? 'direct' : 'play';
   static const _autoKey = 'update_auto_download_v1';
   static const _wifiKey = 'update_wifi_only_v1';
   static const _lastCheckKey = 'update_last_check_v1';
+  static const notifiedBuildKey = 'update_notified_build_v1';
   static const _channel = MethodChannel('com.senshilabs.teorix/app_update');
 
-  bool autoDownload = false;
+  bool autoDownload = directChannel;
   bool wifiOnly = false;
   bool checking = false;
   bool downloading = false;
@@ -59,13 +64,17 @@ class AppUpdateService extends ChangeNotifier {
   int currentBuild = 0;
   DateTime? lastCheck;
   AppRelease? available;
+
+  /// Fully downloaded APK for [available]; installing only needs one tap.
+  String? readyPath;
+  bool _waitingForPermission = false;
   String? error;
 
   String _t(String tr, String nl, String de, String en) => switch (AppSettingsService.instance.locale) { 'nl' => nl, 'de' => de, 'en' => en, _ => tr };
 
   Future<void> initialize({bool checkOnStart = true}) async {
     final prefs = await SharedPreferences.getInstance();
-    autoDownload = prefs.getBool(_autoKey) ?? false;
+    autoDownload = prefs.getBool(_autoKey) ?? directChannel;
     wifiOnly = prefs.getBool(_wifiKey) ?? false;
     final stamp = prefs.getInt(_lastCheckKey);
     if (stamp != null) lastCheck = DateTime.fromMillisecondsSinceEpoch(stamp);
@@ -104,7 +113,7 @@ class AppUpdateService extends ChangeNotifier {
     }
     checking = true; error = null; notifyListeners();
     try {
-      final data = await client.from('app_releases').select().eq('platform','android').eq('channel','stable').eq('active',true).order('version_code', ascending:false).limit(1).maybeSingle();
+      final data = await client.from('app_releases').select().eq('platform','android').eq('channel',releaseChannel).eq('active',true).order('version_code', ascending:false).limit(1).maybeSingle();
       lastCheck = DateTime.now();
       final prefs = await SharedPreferences.getInstance();
       await prefs.setInt(_lastCheckKey, lastCheck!.millisecondsSinceEpoch);
@@ -113,9 +122,13 @@ class AppUpdateService extends ChangeNotifier {
       if (available != null && available!.versionCode <= currentBuild) available = null;
       if (available != null) {
         await NotificationService.instance.requestPermission();
-        await NotificationService.instance.showUpdateAvailable(available!.versionName, available!.notes);
+        if (background) {
+          // The app is open, so the in-app card is enough; remember the build
+          // so the background check does not notify about it again.
+          await prefs.setInt(notifiedBuildKey, available!.versionCode);
+        }
         if (autoDownload && available!.delivery == 'direct' && (available!.apkUrl?.isNotEmpty ?? false)) {
-          unawaited(downloadAndInstall(available!));
+          unawaited(_download(available!));
         }
       }
       return available;
@@ -140,38 +153,94 @@ class AppUpdateService extends ChangeNotifier {
 
   Future<void> downloadAndInstall(AppRelease release) async {
     if (!directChannel) return;
-    if (kIsWeb || downloading || release.apkUrl == null || release.apkUrl!.isEmpty) return;
+    if (downloading) return;
+    if (await _download(release, manual: true)) await installReady();
+  }
+
+  Future<File> _apkFile(AppRelease release) async {
+    final dir = await getApplicationSupportDirectory();
+    return File('${dir.path}/TeoriX-${release.versionName}-${release.versionCode}.apk');
+  }
+
+  /// Downloads into a `.part` file and renames it only when complete, so a
+  /// half-finished APK is never offered for installation.
+  Future<bool> _download(AppRelease release, {bool manual = false}) async {
+    if (!directChannel || kIsWeb || downloading || release.apkUrl == null || release.apkUrl!.isEmpty) return false;
+    final file = await _apkFile(release);
+    if (await file.exists()) {
+      readyPath = file.path; notifyListeners();
+      return true;
+    }
     if (wifiOnly) {
       final networks = await Connectivity().checkConnectivity();
       if (!networks.contains(ConnectivityResult.wifi) && !networks.contains(ConnectivityResult.ethernet)) {
-        error = _t('Wi‑Fi bekleniyor. Wi‑Fi bağlantısı gelince tekrar deneyebilirsin.','Wachten op wifi. Probeer opnieuw zodra wifi beschikbaar is.','Warte auf WLAN. Versuche es erneut, sobald WLAN verfügbar ist.','Waiting for Wi‑Fi. Try again when Wi‑Fi is available.');
+        if (manual) error = _t('Wi‑Fi bekleniyor. Wi‑Fi bağlantısı gelince tekrar deneyebilirsin.','Wachten op wifi. Probeer opnieuw zodra wifi beschikbaar is.','Warte auf WLAN. Versuche es erneut, sobald WLAN verfügbar ist.','Waiting for Wi‑Fi. Try again when Wi‑Fi is available.');
         notifyListeners();
-        return;
+        return false;
       }
     }
     downloading = true; progress = 0; error = null; notifyListeners();
+    final client = http.Client();
+    IOSink? sink;
     try {
-      final req = http.Request('GET', Uri.parse(release.apkUrl!));
-      final res = await http.Client().send(req);
+      await _deleteOldApks(file.parent);
+      final part = File('${file.path}.part');
+      final res = await client.send(http.Request('GET', Uri.parse(release.apkUrl!)));
       if (res.statusCode < 200 || res.statusCode >= 300) throw HttpException('HTTP ${res.statusCode}');
-      final dir = await getApplicationSupportDirectory();
-      final file = File('${dir.path}/TeoriX-${release.versionName}-${release.versionCode}.apk');
-      final sink = file.openWrite();
+      sink = part.openWrite();
       final total = res.contentLength ?? 0;
       var received = 0;
-      await for (final chunk in res.stream) {
+      var shown = 0;
+      await for (final chunk in res.stream.timeout(const Duration(seconds: 45))) {
         sink.add(chunk); received += chunk.length;
-        if (total > 0) { progress = received / total; notifyListeners(); }
+        if (total > 0) {
+          progress = received / total;
+          final pct = (progress * 100).floor();
+          if (pct != shown) { shown = pct; notifyListeners(); }
+        }
       }
-      await sink.flush(); await sink.close();
-      progress = 1; notifyListeners();
-      await NotificationService.instance.showUpdateDownloaded(release.versionName);
-      final result = await _channel.invokeMethod<String>('installApk', {'path': file.path});
-      if (result == 'permission_required') {
-        error = _t('Android, TeoriX için “bilinmeyen uygulama yükleme” izni istiyor. İzni açıp tekrar Güncellemeyi Kur’a bas.','Android vraagt toestemming om apps van TeoriX te installeren. Geef toestemming en probeer opnieuw.','Android benötigt die Berechtigung, Apps aus TeoriX zu installieren. Erlaube sie und versuche erneut.','Android requires permission to install apps from TeoriX. Allow it and try again.');
+      await sink.flush(); await sink.close(); sink = null;
+      if (total > 0 && received != total) throw const HttpException('incomplete');
+      await part.rename(file.path);
+      progress = 1; readyPath = file.path;
+      return true;
+    } catch (_) {
+      try { await sink?.close(); } catch (_) {}
+      if (manual) error = _t('Güncelleme indirilemedi. Bağlantını kontrol edip tekrar dene.','Update kon niet worden gedownload. Controleer je verbinding.','Update konnte nicht heruntergeladen werden. Prüfe deine Verbindung.','Update could not be downloaded. Check your connection and try again.');
+      return false;
+    } finally { client.close(); downloading = false; notifyListeners(); }
+  }
+
+  Future<void> _deleteOldApks(Directory dir) async {
+    try {
+      await for (final f in dir.list()) {
+        final name = f.path.split('/').last;
+        if (f is File && name.startsWith('TeoriX-') && (name.endsWith('.apk') || name.endsWith('.part'))) await f.delete();
+      }
+    } catch (_) {}
+  }
+
+  /// Opens Android's installer for the downloaded APK.
+  Future<void> installReady() async {
+    final path = readyPath;
+    if (!directChannel || path == null) return;
+    error = null;
+    try {
+      final result = await _channel.invokeMethod<String>('installApk', {'path': path});
+      _waitingForPermission = result == 'permission_required';
+      if (_waitingForPermission) {
+        error = _t('Android bir kereliğine izin istiyor: açılan ekranda TeoriX için izni aç ve geri dön, kurulum kendiliğinden başlar.','Android vraagt eenmalig toestemming: sta TeoriX toe op het geopende scherm en ga terug; de installatie start vanzelf.','Android fragt einmalig nach der Berechtigung: erlaube TeoriX im geöffneten Bildschirm und gehe zurück, die Installation startet dann von selbst.','Android asks for permission once: allow TeoriX on the screen that opened and come back; installation starts by itself.');
       }
     } catch (_) {
-      error = _t('Güncelleme indirilemedi. Bağlantını kontrol edip tekrar dene.','Update kon niet worden gedownload. Controleer je verbinding.','Update konnte nicht heruntergeladen werden. Prüfe deine Verbindung.','Update could not be downloaded. Check your connection and try again.');
-    } finally { downloading = false; notifyListeners(); }
+      error = _t('Kurulum ekranı açılamadı. Tekrar dene.','Installatiescherm kon niet worden geopend. Probeer opnieuw.','Installationsbildschirm konnte nicht geöffnet werden. Versuche es erneut.','Could not open the installer. Try again.');
+    }
+    notifyListeners();
+  }
+
+  /// Continues the installation when the user returns from the permission screen.
+  Future<void> onResumed() async {
+    if (!_waitingForPermission) return;
+    _waitingForPermission = false;
+    await installReady();
   }
 }

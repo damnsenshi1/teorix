@@ -9,6 +9,7 @@ import 'screens/password_recovery_screen.dart';
 import 'screens/profile_name_screen.dart';
 import 'services/app_settings_service.dart';
 import 'services/supabase_service.dart';
+import 'widgets/update_prompt.dart';
 
 class TeoriXApp extends StatefulWidget {
   const TeoriXApp({super.key});
@@ -53,6 +54,7 @@ class _TeoriXAppState extends State<TeoriXApp> {
         debugShowCheckedModeBanner: false,
         title: 'TeoriX',
         theme: buildTeoriXTheme(),
+        builder: (context, child) => UpdatePrompt(child: child ?? const SizedBox.shrink()),
         home: passwordRecovery
             ? PasswordRecoveryScreen(
                 onDone: () {
