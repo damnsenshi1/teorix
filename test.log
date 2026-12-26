@@ -1,0 +1,26 @@
+
+::group::✅ Passing tests
+✅ /home/runner/work/teorix/teorix/test/store_catalog_test.dart: ISO periods convert to months
+✅ /home/runner/work/teorix/teorix/test/store_catalog_test.dart: savings are computed from live prices, not fixed percentages
+✅ /home/runner/work/teorix/teorix/test/store_catalog_test.dart: a price change in Play changes savings and best value
+✅ /home/runner/work/teorix/teorix/test/store_catalog_test.dart: different currencies are never compared
+✅ /home/runner/work/teorix/teorix/test/store_catalog_test.dart: eligible promotional offer is preferred over the plain base plan
+✅ /home/runner/work/teorix/teorix/test/store_catalog_test.dart: cheapest first-year promotion wins when several are eligible
+✅ /home/runner/work/teorix/teorix/test/store_catalog_test.dart: missing base plans are skipped and plus is optional
+✅ /home/runner/work/teorix/teorix/test/account_safety_test.dart: an empty new phone never overwrites the cloud backup
+✅ /home/runner/work/teorix/teorix/test/account_safety_test.dart: only a revoked session signs the phone out, never a network error
+✅ /home/runner/work/teorix/teorix/test/smart_teacher_test.dart: Question parses Smart Teacher fields
+✅ /home/runner/work/teorix/teorix/test/smart_teacher_test.dart: Older content without teacher fields still loads
+✅ /home/runner/work/teorix/teorix/test/widget_test.dart: app config has stable product ids
+✅ /home/runner/work/teorix/teorix/test/widget_test.dart: country packs expose all four supported study languages
+✅ /home/runner/work/teorix/teorix/test/update_test.dart: builds without the direct flavor follow the Play list and never self-update
+✅ /home/runner/work/teorix/teorix/test/update_test.dart: Play builds never show the APK update bar
+✅ /home/runner/work/teorix/teorix/test/content_test.dart: all country packs load and every lesson has practice questions
+✅ /home/runner/work/teorix/teorix/test/content_test.dart: Turkey full mock exam follows 23-12-9-6 distribution
+✅ /home/runner/work/teorix/teorix/test/content_test.dart: Netherlands pack uses the eight CBR study areas configured by TeoriX
+✅ /home/runner/work/teorix/teorix/test/content_test.dart: Germany practice exam has 30 questions and 10 class-B supplementary items
+✅ /home/runner/work/teorix/teorix/test/content_test.dart: United Kingdom pack uses 50-question 57-minute multiple-choice practice
+✅ /home/runner/work/teorix/teorix/test/content_test.dart: California pack is explicitly a practice simulation
+::endgroup::
+
+🎉 21 tests passed.

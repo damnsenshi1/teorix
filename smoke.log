@@ -1,0 +1,21 @@
+Performing Streamed Install
+Success
+  bash arg: -p
+  bash arg: com.senshilabs.teorix
+  bash arg: -c
+  bash arg: android.intent.category.LAUNCHER
+  bash arg: 1
+args: [-p, com.senshilabs.teorix, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.senshilabs.teorix"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.senshilabs.teorix"
+data="android.intent.category.LAUNCHER"
+Events injected: 1
+## Network stats: elapsed time=285ms (0ms mobile, 0ms wifi, 285ms not connected)
+pid=2983
+----- crashes -----
+(none)
+----- flutter -----

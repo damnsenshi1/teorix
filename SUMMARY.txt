@@ -1,0 +1,8 @@
+sha=7926ab94b25fd7c371f7a7056999b1a659f4aaaf
+ref=teorix-tamamlama
+pubget=success
+analyze=success
+test=success
+apk=failure
+release_apk=success
+smoke=success
