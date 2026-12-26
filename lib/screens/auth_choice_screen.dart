@@ -51,7 +51,7 @@ class _AuthChoiceScreenState extends State<AuthChoiceScreen> {
   Future<void> _finishExistingLogin() async {
     if (!SupabaseService.signedInPermanently || !mounted) return;
     await EntitlementService.instance.identifySupabaseUser();
-    await SyncService.uploadProgress();
+    await SyncService.syncAfterSignIn();
     await AppSettingsService.instance.completeAccountChoice();
   }
 

@@ -41,7 +41,7 @@ class _AccountScreenState extends State<AccountScreen> {
         (data) async {
           if (data.event != AuthChangeEvent.signedIn || !SupabaseService.signedInPermanently) return;
           await EntitlementService.instance.identifySupabaseUser();
-          await SyncService.uploadProgress();
+          await SyncService.syncAfterSignIn();
           if (!mounted) return;
           if (widget.onboarding) {
             Navigator.pop(context, true);
@@ -82,7 +82,7 @@ class _AccountScreenState extends State<AccountScreen> {
       return;
     }
     await EntitlementService.instance.identifySupabaseUser();
-    await SyncService.uploadProgress();
+    await SyncService.syncAfterSignIn();
     if (!mounted) return;
     _snack(register
         ? _t('Hesabın oluşturuldu. E-posta doğrulaması açıksa gelen kutunu kontrol et.','Account aangemaakt. Controleer je e-mail als bevestiging is ingeschakeld.','Konto erstellt. Prüfe deine E-Mail, falls Bestätigung aktiv ist.','Account created. Check your email if confirmation is enabled.')
@@ -128,7 +128,7 @@ class _AccountScreenState extends State<AccountScreen> {
     }
     if (SupabaseService.signedInPermanently) {
       await EntitlementService.instance.identifySupabaseUser();
-      await SyncService.uploadProgress();
+      await SyncService.syncAfterSignIn();
       if (!mounted) return;
       if (widget.onboarding) {
         Navigator.pop(context, true);
@@ -160,7 +160,7 @@ class _AccountScreenState extends State<AccountScreen> {
     }
     if (SupabaseService.signedInPermanently) {
       await EntitlementService.instance.identifySupabaseUser();
-      await SyncService.uploadProgress();
+      await SyncService.syncAfterSignIn();
       if (!mounted) return;
       if (widget.onboarding) {
         Navigator.pop(context, true);

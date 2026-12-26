@@ -4,6 +4,42 @@ import 'supabase_service.dart';
 import 'app_settings_service.dart';
 
 class SyncService {
+  /// After sign-in: keep whichever side has more study progress. A new phone
+  /// must never overwrite the cloud backup with its empty progress.
+  static Future<void> syncAfterSignIn() async {
+    final client = SupabaseService.client;
+    final uid = client?.auth.currentUser?.id;
+    if (client == null || uid == null || !SupabaseService.signedInPermanently) return;
+    try {
+      final row = await client
+          .from('user_progress_snapshots')
+          .select('payload')
+          .eq('user_id', uid)
+          .eq('country_id', AppSettingsService.instance.countryId)
+          .maybeSingle();
+      final cloud = row?['payload'];
+      if (cloud is Map && cloudHasMore(cloud, await LocalProgressService().exportSnapshot())) {
+        await LocalProgressService().importSnapshot(Map<String, dynamic>.from(cloud));
+        return;
+      }
+      await uploadProgress();
+    } catch (_) {
+      // Without a readable cloud copy nothing is uploaded, so nothing is lost.
+    }
+  }
+
+  static int _answered(Map<dynamic, dynamic> snapshot) {
+    final stats = snapshot['stats'];
+    final value = stats is Map ? stats['answered'] : null;
+    return value is num ? value.toInt() : 0;
+  }
+
+  static bool cloudHasMore(Map<dynamic, dynamic> cloud, Map<dynamic, dynamic> local) {
+    if (_answered(cloud) != _answered(local)) return _answered(cloud) > _answered(local);
+    final c = cloud['completedLessons'], l = local['completedLessons'];
+    return (c is List ? c.length : 0) > (l is List ? l.length : 0);
+  }
+
   static Future<String> uploadProgress() async {
     final client = SupabaseService.client;
     if (client == null) return _msg('Bulut yedekleme henüz etkin değil. İlerlemen bu cihazda güvende.','Cloudback-up is nog niet ingesteld. Je voortgang blijft veilig op dit apparaat.','Cloud-Backup ist noch nicht eingerichtet. Dein Fortschritt bleibt auf diesem Gerät sicher.','Cloud backup is not configured yet. Your progress remains safe on this device.');
