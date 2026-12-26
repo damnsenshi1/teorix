@@ -41,6 +41,18 @@ class MainActivity : FlutterActivity() {
                 } catch (e: Exception) {
                     result.error("install_failed", e.message, null)
                 }
+            } else if (call.method == "scheduleUpdateChecks") {
+                try {
+                    UpdateCheckWorker.schedule(
+                        applicationContext,
+                        call.argument<String>("url").orEmpty(),
+                        call.argument<String>("key").orEmpty(),
+                        call.argument<String>("prefKey").orEmpty(),
+                    )
+                    result.success(null)
+                } catch (e: Exception) {
+                    result.error("schedule_failed", e.message, null)
+                }
             } else if (call.method == "openStore") {
                 try {
                     val url = call.argument<String>("url") ?: "market://details?id=$packageName"

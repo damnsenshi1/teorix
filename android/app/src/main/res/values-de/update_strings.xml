@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="update_channel">App-Updates</string>
+    <string name="update_title">TeoriX %1$s ist bereit</string>
+    <string name="update_text">Neue Version ist bereit. Zum Aktualisieren tippen.</string>
+</resources>

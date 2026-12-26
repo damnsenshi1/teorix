@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="update_channel">Uygulama güncellemeleri</string>
+    <string name="update_title">TeoriX %1$s hazır</string>
+    <string name="update_text">Yeni sürüm hazır. Güncellemek için dokun.</string>
+</resources>
