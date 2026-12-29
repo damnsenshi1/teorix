@@ -35,9 +35,9 @@ def shot(name):
 def find(text, tries=12, scroll=False):
     for i in range(tries):
         seen = nodes()
-        hit = [b for t, b, _ in seen if text.lower() in t.lower() and b[3] - b[1] > 4 and b[2] - b[0] > 4]
+        hit = [b for t, b, _ in seen if text.lower() == t.strip().lower() and b[3] - b[1] > 4] or [b for t, b, _ in seen if text.lower() in t.lower() and b[3] - b[1] > 4 and b[2] - b[0] > 4]
         if hit: return min(hit, key=lambda b: (b[2] - b[0]) * (b[3] - b[1]))
-        if scroll and i % 2: sh('input', 'swipe', '500', '1500', '500', '500', '300')
+        if scroll and i % 2: sh('input', 'swipe', str(W // 2), str(H * 7 // 10), str(W // 2), str(H * 3 // 10), '300')
         time.sleep(1)
     shot('kayip')
     print('ON SCREEN:', [t for t, _, _ in seen if t][:40])
@@ -47,6 +47,7 @@ def tap(text, **k):
     b = find(text, **k); print('tap', text, b)
     sh('input', 'tap', str((b[0] + b[2]) // 2), str((b[1] + b[3]) // 2)); time.sleep(1.2)
 
+W, H = map(int, re.findall(r'(\d+)x(\d+)', sh('wm', 'size'))[-1])
 sh('pm', 'clear', PKG); sh('pm', 'grant', PKG, 'android.permission.POST_NOTIFICATIONS')
 sh('monkey', '-p', PKG, '-c', 'android.intent.category.LAUNCHER', '1')
 time.sleep(2.2); shot('1acilis')
@@ -71,6 +72,16 @@ print(f'reminder alarms: {pending} mentions, {mine} intents')
 if pending == 0: sys.exit('WALK FAILED: no reminder is scheduled in Android')
 
 tap('Today: 5 minutes'); time.sleep(3); shot('9soru')
+def option():
+    # The first answer is labelled "A ..." or "A".
+    for t, b, _ in nodes():
+        if re.match(r'A(\s|$)', t.strip()) and b[3] - b[1] > 20: return b
+    return None
+
+b = option()
+if b:
+    sh('input', 'tap', str((b[0] + b[2]) // 2), str((b[1] + b[3]) // 2)); time.sleep(.5); shot('10cevap'); time.sleep(1.5); shot('11aciklama')
+else: print('no answer option found')
 pid = sh('pidof', PKG).strip()
 if not pid: sys.exit('WALK FAILED: app died')
 print('WALK OK')

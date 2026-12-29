@@ -32,6 +32,12 @@ class _CountryLanguageScreenState extends State<CountryLanguageScreen> {
         _ => en,
       };
 
+  /// İlk girişte telefonun bölgesine uyan ülke en üstte durur.
+  late final List<CountryProfile> _countries = [
+    ...CountryCatalog.all.where((c) => widget.onboarding && c.id == AppSettingsService.instance.countryId),
+    ...CountryCatalog.all.where((c) => !widget.onboarding || c.id != AppSettingsService.instance.countryId),
+  ];
+
   static const languages = [
     ('tr', '🇹🇷', 'Türkçe'),
     ('nl', '🇳🇱', 'Nederlands'),
@@ -102,8 +108,8 @@ class _CountryLanguageScreenState extends State<CountryLanguageScreen> {
     return Scaffold(
       appBar: widget.onboarding ? null : AppBar(title: Text(_tx('change_country'))),
       body: SafeArea(
-        child: ListView(
-          padding: const EdgeInsets.fromLTRB(16, 22, 16, 28),
+        child: Column(children: [Expanded(child: ListView(
+          padding: const EdgeInsets.fromLTRB(16, 22, 16, 20),
           children: [
             if (widget.onboarding) ...[
               const Center(child: TxLogo(size: 42)),
@@ -113,7 +119,7 @@ class _CountryLanguageScreenState extends State<CountryLanguageScreen> {
             const SizedBox(height: 6),
             Text(_tx('practice_notice'), style: const TextStyle(color: TxColors.muted, height: 1.4, fontSize: 13)),
             const SizedBox(height: 14),
-            ...CountryCatalog.all.map((country) => Padding(
+            ..._countries.map((country) => Padding(
                   padding: const EdgeInsets.only(bottom: 9),
                   child: InkWell(
                     borderRadius: BorderRadius.circular(18),
@@ -184,10 +190,14 @@ class _CountryLanguageScreenState extends State<CountryLanguageScreen> {
                 ],
               ])),
             ])),
-            const SizedBox(height: 22),
-            FilledButton.icon(onPressed: preparing ? null : _save, icon: const Icon(Icons.arrow_forward_rounded), label: Text(_tx('continue'))),
           ],
+        )),
+        // Düğme listenin sonunda değil, her zaman elin altında.
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 14),
+          child: SizedBox(width: double.infinity, child: FilledButton(onPressed: preparing ? null : _save, child: Text(_tx('continue')))),
         ),
+        ]),
       ),
     );
   }

@@ -75,7 +75,6 @@ void main() {
     await t.enterText(find.byType(TextField), 'Zeynep');
     await t.tap(find.byType(FilledButton));
     await settle(t);
-    await t.scrollUntilVisible(find.text('Devam Et'), 300, scrollable: find.byType(Scrollable).first);
     await t.tap(find.text('Devam Et'));
     await settle(t);
     expect(find.text('Sınavın ne zaman?'), findsOneWidget);

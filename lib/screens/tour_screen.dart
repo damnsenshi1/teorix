@@ -35,7 +35,7 @@ class TourWorld {
     final sway = sin(time * .55) * .35;
     // Hareket ederken kamera alçalıp yaklaşır, durunca durağı gösterir.
     final between = sin(pi * (at - at.floorToDouble())), view = 1 - between * .35;
-    final cam = Camera(V3(2.1 * view + sway * .5, 2.5 + .5 * view, carZ + 8.0 - between * 1.2), V3(-.15 + sway * .1, 1.55 + .2 * view, carZ - 9), zoom: 1.5, middle: .37);
+    final cam = Camera(V3(2.1 * view + sway * .5, 2.5 + .5 * view, carZ + 8.0 - between * 1.2), V3(-.15 + sway * .1, 1.55 + .2 * view, carZ - 9), zoom: 1.5, middle: (.37 - (2.12 - size.height / size.width) * .38).clamp(.24, .40));
     s.begin(canvas, size, cam);
     final road = Road(s)..draw(from: carZ + 7.6, to: carZ - 200);
     final car = V3(1.9, moving ? sin(time * 38) * .006 : sin(time * 21) * .002, carZ);
