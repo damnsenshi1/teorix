@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Yeni e-postanı onayla</title></head>
+<body style="margin:0;padding:0;background:#07101f">
+  <div style="display:none;max-height:0;overflow:hidden">TeoriX e-posta adresi değişikliğini onayla.</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#07101f" style="background:#07101f">
+    <tr><td align="center" style="padding:28px 12px">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px">
+        <tr><td align="center" style="padding-bottom:22px"><img src="https://raw.githubusercontent.com/damnsenshi1/teorix/62ac94fb7808916ee578209d1664f8b51f1a1f4f/supabase/email_templates/logo.png" width="220" alt="TeoriX" style="display:block;border:0;width:220px;max-width:70%;height:auto;color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:28px;font-weight:bold"></td></tr>
+      </table>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#101a2b" style="max-width:520px;background:#101a2b;border-top:4px solid #ff3131;border-radius:12px">
+          <tr><td style="padding:28px 28px 0;font-family:Arial,Helvetica,sans-serif;font-size:24px;line-height:30px;font-weight:bold;color:#ffffff">Yeni e-postanı onayla</td></tr>
+          <tr><td style="padding:12px 28px 0;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;color:#dbe2ee">TeoriX hesabının e-posta adresi {{ .NewEmail }} olarak değiştirilmek istendi. Değişikliği tamamlamak için onayla.</td></tr>
+          <tr><td style="padding:24px 28px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" bgcolor="#d81f1f" style="background:#d81f1f;border-radius:10px"><a href="{{ .ConfirmationURL }}" style="display:block;padding:16px 20px;font-family:Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;color:#ffffff;text-decoration:none">Değişikliği onayla</a></td></tr></table></td></tr>
+          <tr><td style="padding:14px 28px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#b9c4d6">Bu maili TeoriX’in kurulu olduğu telefonda aç, düğme seni uygulamaya geri götürür.</td></tr>
+          <tr><td style="padding:22px 28px 0"><div style="border-top:1px solid #2a3850;font-size:0;line-height:0">&nbsp;</div></td></tr>
+          <tr><td style="padding:14px 28px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#b9c4d6"><strong style="color:#ffffff">English</strong><br>Confirm the new email address for your TeoriX account. <a href="{{ .ConfirmationURL }}" style="color:#ff6b6b;font-weight:bold">Confirm the change</a></td></tr>
+          <tr><td style="padding:14px 28px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#b9c4d6"><strong style="color:#ffffff">Deutsch</strong><br>Bestätige die neue E-Mail-Adresse für dein TeoriX-Konto. <a href="{{ .ConfirmationURL }}" style="color:#ff6b6b;font-weight:bold">Änderung bestätigen</a></td></tr>
+          <tr><td style="padding:14px 28px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#b9c4d6"><strong style="color:#ffffff">Nederlands</strong><br>Bevestig het nieuwe e-mailadres voor je TeoriX-account. <a href="{{ .ConfirmationURL }}" style="color:#ff6b6b;font-weight:bold">Wijziging bevestigen</a></td></tr>
+          <tr><td style="padding:22px 28px 28px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#93a3bc">Bunu sen istemediysen onaylama ve şifreni değiştir.</td></tr>
+      </table>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px">
+        <tr><td align="center" style="padding:18px 12px 0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#93a3bc">TeoriX, SenshiLabs uygulamasıdır.<br><a href="https://senshilabs.com.tr" style="color:#b9c4d6">senshilabs.com.tr</a></td></tr>
+      </table>
+    </td></tr>
+  </table>
+</body>
+</html>
