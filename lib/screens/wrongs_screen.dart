@@ -145,7 +145,7 @@ class _WrongsScreenState extends State<WrongsScreen> {
           Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(TxText.pick('Yanlışını gör, nedenini öğren, tekrar çöz','Bekijk je fout, leer waarom en probeer opnieuw','Fehler ansehen, Ursache verstehen, erneut lösen','See your mistake, learn why, and retry'), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900)),
             const SizedBox(height: 4),
-            Text(items.isEmpty ? TxText.pick('Yanlış yaptığın sorular burada otomatik birikir.','Foute antwoorden worden hier automatisch verzameld.','Falsche Antworten werden hier automatisch gesammelt.','Questions you miss are collected here automatically.') : TxText.pick('${items.length} soru tekrar bekliyor. Doğru yaptığında defterden otomatik çıkar.','${items.length} vragen wachten op herhaling. Na een goed antwoord verdwijnen ze automatisch.','${items.length} Fragen warten auf Wiederholung. Nach einer richtigen Antwort verschwinden sie automatisch.','${items.length} questions are waiting for review. They are removed automatically after you answer correctly.'), style: const TextStyle(color: TxColors.muted, fontSize: 11.5, height: 1.4)),
+            Text(items.isEmpty ? TxText.pick('Yanlış yaptığın sorular burada otomatik birikir.','Foute antwoorden worden hier automatisch verzameld.','Falsche Antworten werden hier automatisch gesammelt.','Questions you miss are collected here automatically.') : TxText.pick('${items.length} soru tekrar bekliyor. Doğru yaptığında defterden otomatik çıkar.','${items.length} vragen wachten op herhaling. Na een goed antwoord verdwijnen ze automatisch.','${items.length} Fragen warten auf Wiederholung. Nach einer richtigen Antwort verschwinden sie automatisch.','${items.length} questions are waiting for review. They are removed automatically after you answer correctly.'), style: const TextStyle(color: TxColors.muted, fontSize: 12.5, height: 1.4)),
           ])),
         ]),
       );
@@ -161,7 +161,7 @@ class _WrongsScreenState extends State<WrongsScreen> {
         label: Text('${_pretty(value)} ($count)'),
         selectedColor: TxColors.red.withValues(alpha: .25),
         side: BorderSide(color: selected ? TxColors.red : Colors.white10),
-        labelStyle: TextStyle(color: selected ? Colors.white : TxColors.muted, fontSize: 11, fontWeight: FontWeight.w700),
+        labelStyle: TextStyle(color: selected ? Colors.white : TxColors.muted, fontSize: 12.5, fontWeight: FontWeight.w700),
       ),
     );
   }
@@ -178,9 +178,9 @@ class _WrongsScreenState extends State<WrongsScreen> {
         color: const Color(0xFF141B2A),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Row(children: [
-            Container(padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 5), decoration: BoxDecoration(color: TxColors.red.withValues(alpha: .13), borderRadius: BorderRadius.circular(99)), child: Text(_pretty(q.category), style: const TextStyle(color: TxColors.red, fontSize: 10, fontWeight: FontWeight.w800))),
+            Container(padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 5), decoration: BoxDecoration(color: TxColors.red.withValues(alpha: .13), borderRadius: BorderRadius.circular(99)), child: Text(_pretty(q.category), style: const TextStyle(color: TxColors.red, fontSize: 12, fontWeight: FontWeight.w800))),
             const SizedBox(width: 7),
-            Expanded(child: Text(lesson?.title ?? TxText.pick('Konu testi','Onderwerptest','Thementest','Topic test'), overflow: TextOverflow.ellipsis, style: const TextStyle(color: TxColors.muted, fontSize: 10.5))),
+            Expanded(child: Text(lesson?.title ?? TxText.pick('Konu testi','Onderwerptest','Thementest','Topic test'), overflow: TextOverflow.ellipsis, style: const TextStyle(color: TxColors.muted, fontSize: 12))),
             IconButton(onPressed: () => _fav(q.id), visualDensity: VisualDensity.compact, icon: Icon(fav ? Icons.star_rounded : Icons.star_border_rounded, color: TxColors.gold)),
           ]),
           const SizedBox(height: 7),
@@ -196,7 +196,7 @@ class _WrongsScreenState extends State<WrongsScreen> {
             width: double.infinity,
             padding: const EdgeInsets.all(11),
             decoration: BoxDecoration(color: Colors.white.withValues(alpha: .035), borderRadius: BorderRadius.circular(12)),
-            child: Text(q.explanation, style: const TextStyle(color: Color(0xFFD5DEEC), fontSize: 11.5, height: 1.45)),
+            child: Text(q.explanation, style: const TextStyle(color: Color(0xFFD5DEEC), fontSize: 12.5, height: 1.45)),
           ),
           const SizedBox(height: 6),
           Wrap(spacing: 4, runSpacing: 4, children: [
@@ -231,7 +231,7 @@ class _WrongsScreenState extends State<WrongsScreen> {
         children: [
           Icon(icon, color: color, size: 18),
           const SizedBox(width: 7),
-          Expanded(child: RichText(text: TextSpan(style: const TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4), children: [TextSpan(text: '$label: ', style: TextStyle(color: color, fontWeight: FontWeight.w900)), TextSpan(text: answer)]))),
+          Expanded(child: Text.rich(TextSpan(style: const TextStyle(color: Colors.white, fontSize: 12.5, height: 1.4), children: [TextSpan(text: '$label: ', style: TextStyle(color: color, fontWeight: FontWeight.w900)), TextSpan(text: answer)]))),
         ],
       );
 

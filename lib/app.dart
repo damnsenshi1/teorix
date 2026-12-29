@@ -6,7 +6,9 @@ import 'screens/home_shell.dart';
 import 'screens/country_language_screen.dart';
 import 'screens/auth_choice_screen.dart';
 import 'screens/password_recovery_screen.dart';
+import 'screens/plan_setup_screen.dart';
 import 'screens/profile_name_screen.dart';
+import 'screens/tour_screen.dart';
 import 'services/app_settings_service.dart';
 import 'services/session_guard.dart';
 import 'services/supabase_service.dart';
@@ -86,18 +88,18 @@ class _TeoriXAppState extends State<TeoriXApp> {
                   if (mounted) setState(() => passwordRecovery = false);
                 },
               )
-            : settings.profileName.isEmpty
-                ? const ProfileNameScreen(onboarding: true)
-                : !settings.accountChoiceComplete
-                    ? const AuthChoiceScreen()
-                    : settings.onboardingComplete
-                        ? HomeShell(
-                            key: ValueKey(
-                              'shell-${settings.countryId}-${settings.locale}-${settings.contentLocale}',
-                            ),
-                          )
-                        : const CountryLanguageScreen(onboarding: true),
+            : AnimatedSwitcher(duration: const Duration(milliseconds: 280), child: _firstStep(settings)),
       ),
     );
+  }
+
+  /// İlk giriş sırası: 3D tur, hesap ya da misafir, isim, ülke, kişisel plan.
+  Widget _firstStep(AppSettingsService settings) {
+    if (!settings.tourSeen) return const TourScreen(key: ValueKey('tour'), onboarding: true);
+    if (!settings.accountChoiceComplete) return const AuthChoiceScreen(key: ValueKey('account'));
+    if (settings.profileName.isEmpty) return const ProfileNameScreen(key: ValueKey('name'), onboarding: true);
+    if (!settings.onboardingComplete) return const CountryLanguageScreen(key: ValueKey('country'), onboarding: true);
+    if (!settings.planAsked) return const PlanSetupScreen(key: ValueKey('plan'), onboarding: true);
+    return HomeShell(key: ValueKey('shell-${settings.countryId}-${settings.locale}-${settings.contentLocale}'));
   }
 }

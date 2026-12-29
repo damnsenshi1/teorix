@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import '../core/app_localizations.dart';
@@ -5,10 +6,9 @@ import '../core/theme.dart';
 import '../models/country_profile.dart';
 import '../services/app_settings_service.dart';
 import '../services/content_translation_service.dart';
-import '../services/local_progress_service.dart';
-import '../services/notification_service.dart';
+import '../services/reminder_planner.dart';
+import '../services/sync_service.dart';
 import '../widgets/tx_widgets.dart';
-import 'home_shell.dart';
 
 class CountryLanguageScreen extends StatefulWidget {
   final bool onboarding;
@@ -67,28 +67,20 @@ class _CountryLanguageScreenState extends State<CountryLanguageScreen> {
 
   Future<void> _save() async {
     final selected = CountryCatalog.byId(countryId);
+    // Ülke değişirken eldeki ilerleme yedeklenir, yeni ülkenin yedeği varsa indirilir.
+    final moved = countryId != AppSettingsService.instance.countryId;
+    if (moved) await SyncService.autoBackup().timeout(const Duration(seconds: 5), onTimeout: () {});
     await AppSettingsService.instance.setCountry(countryId, resetLocaleToPrimary: false);
+    if (moved) await SyncService.syncAfterSignIn().timeout(const Duration(seconds: 5), onTimeout: () {});
     await AppSettingsService.instance.setLocale(locale);
     await AppSettingsService.instance.setContentLocale(contentLocale);
     if (contentLocale != selected.primaryLocale) await _prepareTranslation(showMessage: false);
 
-    final progress = LocalProgressService();
-    if (await progress.reminderEnabled()) {
-      await NotificationService.instance.scheduleDaily(
-        hour: await progress.reminderHour(),
-        minute: await progress.reminderMinute(),
-      );
-    }
+    unawaited(ReminderPlanner.refresh().then((_) {}, onError: (Object _) {}));
     if (widget.onboarding) await AppSettingsService.instance.completeOnboarding();
     if (!mounted) return;
-    if (widget.onboarding) {
-      Navigator.of(context).pushAndRemoveUntil(
-        MaterialPageRoute(builder: (_) => const HomeShell()),
-        (_) => false,
-      );
-    } else {
-      Navigator.pop(context, true);
-    }
+    // İlk girişte sıradaki adımı (plan) uygulamanın kökü açar.
+    if (!widget.onboarding) Navigator.pop(context, true);
   }
 
   Widget _languageChips({required String value, required ValueChanged<String> onChanged}) => Wrap(
@@ -115,15 +107,11 @@ class _CountryLanguageScreenState extends State<CountryLanguageScreen> {
           children: [
             if (widget.onboarding) ...[
               const Center(child: TxLogo(size: 42)),
-              const SizedBox(height: 18),
-              const Text('TeoriX', textAlign: TextAlign.center, style: TextStyle(fontSize: 31, fontWeight: FontWeight.w900)),
-              const SizedBox(height: 6),
-              const Text('Driving Theory • Senshi Labs', textAlign: TextAlign.center, style: TextStyle(color: TxColors.muted)),
               const SizedBox(height: 26),
             ],
             Text(_tx('choose_country'), style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w900)),
             const SizedBox(height: 6),
-            Text(_tx('practice_notice'), style: const TextStyle(color: TxColors.muted, height: 1.4, fontSize: 12)),
+            Text(_tx('practice_notice'), style: const TextStyle(color: TxColors.muted, height: 1.4, fontSize: 13)),
             const SizedBox(height: 14),
             ...CountryCatalog.all.map((country) => Padding(
                   padding: const EdgeInsets.only(bottom: 9),
@@ -146,9 +134,9 @@ class _CountryLanguageScreenState extends State<CountryLanguageScreen> {
                         Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                           Text(country.localizedCountryName(locale), style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
                           const SizedBox(height: 3),
-                          Text('${country.localizedLicenseLabel(locale)} • ${country.examAuthority}', style: const TextStyle(color: TxColors.muted, fontSize: 11)),
+                          Text('${country.localizedLicenseLabel(locale)} • ${country.examAuthority}', style: const TextStyle(color: TxColors.muted, fontSize: 12.5)),
                           const SizedBox(height: 3),
-                          Text(country.localizedFormatNote(locale), style: const TextStyle(color: TxColors.muted, fontSize: 10)),
+                          Text(country.localizedFormatNote(locale), style: const TextStyle(color: TxColors.muted, fontSize: 12)),
                         ])),
                         if (countryId == country.id) const Icon(Icons.check_circle_rounded, color: TxColors.green),
                       ]),
@@ -162,7 +150,7 @@ class _CountryLanguageScreenState extends State<CountryLanguageScreen> {
             const SizedBox(height: 20),
             Text(_tx('choose_content_language'), style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w900)),
             const SizedBox(height: 6),
-            Text(_tx('content_language_help'), style: const TextStyle(color: TxColors.muted, fontSize: 11, height: 1.4)),
+            Text(_tx('content_language_help'), style: const TextStyle(color: TxColors.muted, fontSize: 12.5, height: 1.4)),
             const SizedBox(height: 10),
             _languageChips(value: contentLocale, onChanged: (v) => contentLocale = v),
             if (contentLocale != selected.primaryLocale) ...[
@@ -177,7 +165,7 @@ class _CountryLanguageScreenState extends State<CountryLanguageScreen> {
               if (kIsWeb)
                 Padding(
                   padding: const EdgeInsets.only(top: 8),
-                  child: Text(_tx('web_translation_note'), style: const TextStyle(color: TxColors.gold, fontSize: 10, height: 1.4)),
+                  child: Text(_tx('web_translation_note'), style: const TextStyle(color: TxColors.gold, fontSize: 12, height: 1.4)),
                 ),
             ],
             const SizedBox(height: 18),
@@ -187,12 +175,12 @@ class _CountryLanguageScreenState extends State<CountryLanguageScreen> {
               Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text('${_tx('country_pack')}: ${selected.localizedCountryName(locale)}', style: const TextStyle(fontWeight: FontWeight.w900)),
                 const SizedBox(height: 3),
-                Text(_pick('${selected.fullExamQuestions} soru • ${selected.examMinutes} dk • ${selected.passRuleSummary(locale)}','${selected.fullExamQuestions} vragen • ${selected.examMinutes} min • ${selected.passRuleSummary(locale)}','${selected.fullExamQuestions} Fragen • ${selected.examMinutes} Min. • ${selected.passRuleSummary(locale)}','${selected.fullExamQuestions} questions • ${selected.examMinutes} min • ${selected.passRuleSummary(locale)}'), style: const TextStyle(color: TxColors.muted, fontSize: 11, height: 1.35)),
+                Text(_pick('${selected.fullExamQuestions} soru • ${selected.examMinutes} dk • ${selected.passRuleSummary(locale)}','${selected.fullExamQuestions} vragen • ${selected.examMinutes} min • ${selected.passRuleSummary(locale)}','${selected.fullExamQuestions} Fragen • ${selected.examMinutes} Min. • ${selected.passRuleSummary(locale)}','${selected.fullExamQuestions} questions • ${selected.examMinutes} min • ${selected.passRuleSummary(locale)}'), style: const TextStyle(color: TxColors.muted, fontSize: 12.5, height: 1.35)),
                 const SizedBox(height: 3),
-                Text('${_tx('app_language')}: ${TxText.languageName(locale)} • ${_tx('study_language')}: ${TxText.languageName(contentLocale)}', style: const TextStyle(color: TxColors.muted, fontSize: 10)),
+                Text('${_tx('app_language')}: ${TxText.languageName(locale)} • ${_tx('study_language')}: ${TxText.languageName(contentLocale)}', style: const TextStyle(color: TxColors.muted, fontSize: 12)),
                 if (selected.hasHazardPerception) ...[
                   const SizedBox(height: 4),
-                  Text(_tx('hazard_note'), style: const TextStyle(color: TxColors.gold, fontSize: 10)),
+                  Text(_tx('hazard_note'), style: const TextStyle(color: TxColors.gold, fontSize: 12)),
                 ],
               ])),
             ])),

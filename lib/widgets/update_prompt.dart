@@ -91,7 +91,7 @@ class _UpdatePromptState extends State<UpdatePrompt> with WidgetsBindingObserver
               if (u.error != null)
                 Padding(
                   padding: const EdgeInsets.only(top: 4, right: 8, bottom: 4),
-                  child: Text(u.error!, style: const TextStyle(color: Colors.white, fontSize: 12, height: 1.3, fontWeight: FontWeight.w500, decoration: TextDecoration.none)),
+                  child: Text(u.error!, style: const TextStyle(color: Colors.white, fontSize: 13, height: 1.3, fontWeight: FontWeight.w500, decoration: TextDecoration.none)),
                 ),
             ]),
           ),

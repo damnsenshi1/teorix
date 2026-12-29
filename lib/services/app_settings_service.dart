@@ -1,4 +1,4 @@
-import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart' show ChangeNotifier, WidgetsBinding;
 import 'package:shared_preferences/shared_preferences.dart';
 import '../models/country_profile.dart';
 
@@ -12,6 +12,12 @@ class AppSettingsService extends ChangeNotifier {
   static const _onboardingKey = 'app_onboarding_v11';
   static const _profileNameKey = 'profile_name_v4';
   static const _accountChoiceKey = 'account_choice_v122';
+  static const _tourKey = 'tour_seen_v16';
+  static const _planKey = 'plan_asked_v16';
+  static const _soundsKey = 'fx_sounds_v16';
+  static const _hapticsKey = 'fx_haptics_v16';
+  static const _introKey = 'fx_intro_v16';
+  static const _tourCardKey = 'tour_card_v16';
 
   String _countryId = 'tr';
   String _locale = 'tr';
@@ -19,6 +25,19 @@ class AppSettingsService extends ChangeNotifier {
   bool _onboardingComplete = false;
   bool _accountChoiceComplete = false;
   String _profileName = '';
+  bool _tourSeen = false, _planAsked = false, _sounds = true, _haptics = true, _intro = true, _tourCard = false;
+
+  /// İlk açılış turu izlendi ya da geçildi mi?
+  bool get tourSeen => _tourSeen;
+
+  /// Çalışma planı ilk girişte soruldu mu?
+  bool get planAsked => _planAsked;
+
+  /// Turu hiç görmemiş eski kullanıcıya ana ekranda bir kez önerilir.
+  bool get offerTour => _tourCard;
+  bool get sounds => _sounds;
+  bool get haptics => _haptics;
+  bool get intro => _intro;
 
   String get countryId => _countryId;
   String get locale => _locale;
@@ -37,6 +56,27 @@ class AppSettingsService extends ChangeNotifier {
     if (!profile.supportedLocales.contains(_contentLocale)) _contentLocale = profile.primaryLocale;
     _onboardingComplete = prefs.getBool(_onboardingKey) ?? false;
     _accountChoiceComplete = prefs.getBool(_accountChoiceKey) ?? false;
+    // Güncellemeyle gelen kullanıcı ilk giriş adımlarına geri döndürülmez.
+    _tourSeen = prefs.getBool(_tourKey) ?? _onboardingComplete;
+    _planAsked = prefs.getBool(_planKey) ?? _onboardingComplete;
+    if (prefs.getBool(_planKey) == null && _onboardingComplete) {
+      await prefs.setBool(_planKey, true);
+      await prefs.setBool(_tourCardKey, true);
+    }
+    _tourCard = prefs.getBool(_tourCardKey) ?? false;
+    _sounds = prefs.getBool(_soundsKey) ?? true;
+    _haptics = prefs.getBool(_hapticsKey) ?? true;
+    _intro = prefs.getBool(_introKey) ?? true;
+    // Hiç kurulum yapılmamışsa uygulama telefonun diliyle başlar.
+    if (!_onboardingComplete && prefs.getString(_localeKey) == null) {
+      final device = WidgetsBinding.instance.platformDispatcher.locale, phone = device.languageCode;
+      if (prefs.getString(_countryKey) == null) {
+        // Ülke de telefonun bölgesinden önerilir; ülke ekranında değiştirilebilir.
+        _countryId = switch (device.countryCode) { 'NL' => 'nl', 'DE' => 'de', 'GB' => 'gb', 'US' => 'us_ca', _ => 'tr' };
+        _contentLocale = country.primaryLocale;
+      }
+      _locale = country.supportedLocales.contains(phone) ? phone : 'en';
+    }
     final savedName = (prefs.getString(_profileNameKey) ?? '').trim();
     _profileName = savedName == 'Senshi' ? '' : savedName;
   }
@@ -89,6 +129,41 @@ class AppSettingsService extends ChangeNotifier {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool(_accountChoiceKey, true);
     notifyListeners();
+  }
+
+  Future<void> _flag(String key, bool value) async {
+    await (await SharedPreferences.getInstance()).setBool(key, value);
+    notifyListeners();
+  }
+
+  Future<void> completeTour() {
+    _tourSeen = true;
+    return _flag(_tourKey, true);
+  }
+
+  Future<void> completePlan() {
+    _planAsked = true;
+    return _flag(_planKey, true);
+  }
+
+  Future<void> dismissTourCard() {
+    _tourCard = false;
+    return _flag(_tourCardKey, false);
+  }
+
+  Future<void> setSounds(bool v) {
+    _sounds = v;
+    return _flag(_soundsKey, v);
+  }
+
+  Future<void> setHaptics(bool v) {
+    _haptics = v;
+    return _flag(_hapticsKey, v);
+  }
+
+  Future<void> setIntro(bool v) {
+    _intro = v;
+    return _flag(_introKey, v);
   }
 
   Future<void> completeOnboarding() async {

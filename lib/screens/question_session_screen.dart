@@ -15,11 +15,15 @@ import '../services/ad_service.dart';
 import '../services/local_progress_service.dart';
 import '../services/entitlement_service.dart';
 import '../services/sync_service.dart';
-import '../services/supabase_service.dart';
+import '../services/fx.dart';
+import '../services/reminder_planner.dart';
+import '../services/study_plan_service.dart';
 import '../services/app_settings_service.dart';
 import '../widgets/tx_widgets.dart';
 import '../widgets/traffic_sign_visual.dart';
 import '../widgets/banner_ad_slot.dart';
+import '../widgets/confetti.dart';
+import '../widgets/result_share.dart';
 import '../widgets/smart_teacher_sheet.dart';
 import 'store_screen.dart';
 import 'lesson_detail_screen.dart';
@@ -31,6 +35,9 @@ class QuestionSessionScreen extends StatefulWidget {
   final bool wrongOnly;
   final int? questionCount;
   final List<String>? questionIds;
+
+  /// Ana ekrandaki "Bugün 5 dakika".
+  final bool daily;
   const QuestionSessionScreen({
     super.key,
     this.category,
@@ -39,6 +46,7 @@ class QuestionSessionScreen extends StatefulWidget {
     this.wrongOnly = false,
     this.questionCount,
     this.questionIds,
+    this.daily = false,
   });
 
   @override
@@ -60,6 +68,10 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
   bool finishing = false;
   Timer? timer;
   int secondsLeft = 45 * 60;
+  bool _flash = true;
+  int _flashes = 0;
+  DateTime? _finishedAt;
+  final _feedback = GlobalKey(), _card = GlobalKey();
 
   CountryProfile get profile => AppSettingsService.instance.country;
   bool get isFullExam => widget.examMode && questions.length == profile.fullExamQuestions;
@@ -110,12 +122,19 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
   }
 
   Future<void> _choose(int choice) async {
-    if (widget.examMode) { setState(() => answers[index] = choice); return; }
+    if (widget.examMode) { Fx.tap(); setState(() => answers[index] = choice); return; }
     if (answers.containsKey(index)) return;
-    final q = questions[index];
+    final q = questions[index], at = index;
     final correct = choice == q.correctIndex;
+    correct ? Fx.correct() : Fx.wrong();
+    setState(() { answers[at] = choice; _flash = correct; _flashes++; });
+    // Açıklama ekranın altında kalıyorsa görünür hâle getirilir.
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      await Future<void>.delayed(const Duration(milliseconds: 260));
+      final c = _feedback.currentContext;
+      if (c != null && c.mounted && index == at) await Scrollable.ensureVisible(c, duration: const Duration(milliseconds: 380), curve: Curves.easeOutCubic, alignmentPolicy: ScrollPositionAlignmentPolicy.keepVisibleAtEnd);
+    });
     await progress.markAnswer(q.id, correct, category: q.category, lessonId: q.lessonId, selectedIndex: choice, correctIndex: q.correctIndex);
-    if (mounted) setState(() => answers[index] = choice);
   }
 
   Future<void> _toggleFavorite() async {
@@ -335,29 +354,42 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
     }
     // Basic cloud backup is available to every signed-in account, not just Pro.
     // Do it in the background so a slow network never blocks the result screen.
-    if (SupabaseService.signedInPermanently) {
-      unawaited(SyncService.uploadProgress());
-    }
+    if (widget.daily) await StudyPlanService().markDailyDone();
+    unawaited(SyncService.autoBackup());
+    unawaited(ReminderPlanner.refresh().then((_) {}, onError: (Object e) => debugPrint('Hatırlatıcı yenilenemedi: $e')));
     if (!mounted) return;
+    final full = widget.examMode && questions.length == profile.fullExamQuestions;
+    final won = full ? profile.passed(total: questions.length, correct: correct, penaltyPoints: penaltyPoints, wrongFivePointQuestions: wrongFivePointQuestions) : correct / questions.length >= .695;
     setState(() {
       finished = true;
       finishing = false;
     });
+    if (won) Fx.win();
   }
 
   @override
   Widget build(BuildContext context) {
     if (loading) return const Scaffold(body: Center(child: CircularProgressIndicator()));
-    if (questions.isEmpty) return Scaffold(appBar: AppBar(), body: Center(child: Padding(padding: const EdgeInsets.all(24), child: Text(_t('Bu bölümde henüz soru bulunmuyor.','Er zijn nog geen vragen in dit onderdeel.','In diesem Bereich gibt es noch keine Fragen.','There are no questions in this section yet.'))))); 
+    if (questions.isEmpty) {
+      return Scaffold(
+        appBar: AppBar(),
+        body: widget.wrongOnly
+            ? TxEmpty(icon: Icons.verified_rounded, title: _t('Yanlış defterin boş','Je foutenboek is leeg','Dein Fehlerheft ist leer','Your mistake book is empty'), body: _t('Yanlış yaptığın sorular burada birikir.','Vragen die je fout hebt, komen hier te staan.','Fragen, die du falsch hast, sammeln sich hier.','Questions you miss collect here.'), action: _t('Geri dön','Terug','Zurück','Go back'), onAction: () => Navigator.pop(context))
+            : TxEmpty(icon: Icons.quiz_outlined, title: _t('Bu bölümde henüz soru yok','Nog geen vragen in dit onderdeel','In diesem Bereich gibt es noch keine Fragen','No questions in this section yet'), action: _t('Geri dön','Terug','Zurück','Go back'), onAction: () => Navigator.pop(context)),
+      );
+    }
     if (finished) return _resultView();
     final q = questions[index];
     final selected = answers[index];
     final showFeedback = !widget.examMode && selected != null;
     final isFavorite = favorites.contains(q.id);
 
-    return Scaffold(
+    return PopScope(
+      canPop: !widget.examMode || answers.isEmpty,
+      onPopInvokedWithResult: (done, _) { if (!done) _confirmExit(); },
+      child: Scaffold(
       appBar: AppBar(
-        title: Text(widget.examMode ? (isFullExam ? TxText.t('full_exam') : questions.length <= 5 ? TxText.t('quick5') : TxText.t('quick10')) : widget.wrongOnly ? TxText.t('wrong_book') : TxText.t('lessons')),
+        title: Text(widget.daily ? _t('Bugün 5 dakika','Vandaag 5 minuten','Heute 5 Minuten','Today: 5 minutes') : widget.examMode ? (isFullExam ? TxText.t('full_exam') : questions.length <= 5 ? TxText.t('quick5') : TxText.t('quick10')) : widget.wrongOnly ? TxText.t('wrong_book') : _t('Sorular','Vragen','Fragen','Questions')),
         actions: [
           IconButton(onPressed: _toggleFavorite, tooltip: _t('Favori','Favoriet','Favorit','Favorite'), icon: Icon(isFavorite ? Icons.star_rounded : Icons.star_border_rounded, color: isFavorite ? TxColors.gold : Colors.white)),
           if (widget.examMode) IconButton(onPressed: () => setState(() => flagged.contains(index) ? flagged.remove(index) : flagged.add(index)), tooltip: _t('İşaretle','Markeren','Markieren','Flag'), icon: Icon(flagged.contains(index) ? Icons.flag_rounded : Icons.flag_outlined, color: flagged.contains(index) ? TxColors.gold : Colors.white)),
@@ -365,14 +397,19 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
         ],
       ),
       body: SafeArea(
-        child: Column(children: [
+        child: Stack(children: [Column(children: [
           Padding(padding: const EdgeInsets.fromLTRB(16, 4, 16, 0), child: Column(children: [
             Row(children: [Text(_t('Soru ${index + 1} / ${questions.length}','Vraag ${index + 1} / ${questions.length}','Frage ${index + 1} / ${questions.length}','Question ${index + 1} / ${questions.length}'), style: const TextStyle(fontWeight: FontWeight.w800)), const Spacer(), if (widget.examMode) _timerPill()]),
-            const SizedBox(height: 10), ClipRRect(borderRadius: BorderRadius.circular(99), child: LinearProgressIndicator(value: (index + 1) / questions.length, minHeight: 5, backgroundColor: Colors.white10, color: TxColors.red)),
+            const SizedBox(height: 10), _lights(),
           ])),
-          Expanded(child: ListView(padding: const EdgeInsets.all(16), children: [
+          Expanded(child: AnimatedSwitcher(
+            duration: const Duration(milliseconds: 260),
+            switchInCurve: Curves.easeOutCubic,
+            switchOutCurve: Curves.easeInCubic,
+            transitionBuilder: (child, a) => FadeTransition(opacity: a, child: SlideTransition(position: Tween(begin: const Offset(.10, 0), end: Offset.zero).animate(a), child: child)),
+            child: ListView(key: ValueKey(index), padding: const EdgeInsets.all(16), children: [
             TxCard(color: const Color(0xFF0D1728), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Row(children: [Container(padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6), decoration: BoxDecoration(color: TxColors.blue.withValues(alpha: .15), borderRadius: BorderRadius.circular(99)), child: Text(_pretty(q.category), style: const TextStyle(color: Color(0xFF79A5FF), fontSize: 11, fontWeight: FontWeight.w800))), const Spacer(), Text(_difficulty(q.difficulty), style: const TextStyle(color: TxColors.muted, fontSize: 10, fontWeight: FontWeight.w700))]),
+              Row(children: [Container(padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6), decoration: BoxDecoration(color: TxColors.blue.withValues(alpha: .15), borderRadius: BorderRadius.circular(99)), child: Text(_pretty(q.category), style: const TextStyle(color: Color(0xFF79A5FF), fontSize: 12.5, fontWeight: FontWeight.w800))), const Spacer(), Text(_difficulty(q.difficulty), style: const TextStyle(color: TxColors.muted, fontSize: 12, fontWeight: FontWeight.w700))]),
               if (q.visualKey != null && signMap[q.visualKey] != null) ...[
                 const SizedBox(height: 18),
                 Center(child: TrafficSignVisual(sign: signMap[q.visualKey]!, size: 126)),
@@ -385,7 +422,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
             ...List.generate(q.options.length, (i) => _option(q, i, selected, showFeedback)),
             if (showFeedback) ...[
               const SizedBox(height: 6),
-              TxCard(color: selected == q.correctIndex ? const Color(0xFF0B2A22) : const Color(0xFF2A1117), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              TxCard(key: _feedback, color: selected == q.correctIndex ? const Color(0xFF0B2A22) : const Color(0xFF2A1117), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Row(children: [Icon(selected == q.correctIndex ? Icons.check_circle_rounded : Icons.cancel_rounded, color: selected == q.correctIndex ? TxColors.green : TxColors.red), const SizedBox(width: 8), Text(selected == q.correctIndex ? _t('Doğru cevap!','Goed!','Richtig!','Correct!') : _t('Bu kez olmadı','Niet deze keer','Diesmal nicht','Not this time'), style: const TextStyle(fontWeight: FontWeight.w900))]),
                 const SizedBox(height: 10), Text(q.explanation, style: const TextStyle(color: Color(0xFFD4DCE9), height: 1.45)), const SizedBox(height: 10), Align(alignment: Alignment.centerLeft, child: TextButton.icon(onPressed: _teacher, icon: const Icon(Icons.psychology_alt_rounded), label: Text(TxText.t('smart_teacher')))),
               ])),
@@ -394,17 +431,51 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
               const SizedBox(height: 12),
               TxCard(child: Wrap(spacing: 7, runSpacing: 7, children: List.generate(questions.length, (i) {
                 final answered = answers.containsKey(i), active = i == index, marked = flagged.contains(i);
-                return GestureDetector(onTap: () => setState(() => index = i), child: Container(width: 38, height: 38, alignment: Alignment.center, decoration: BoxDecoration(color: active ? TxColors.red : answered ? TxColors.green.withValues(alpha: .18) : Colors.white.withValues(alpha: .045), shape: BoxShape.circle, border: Border.all(color: marked ? TxColors.gold : answered ? TxColors.green : Colors.white12, width: marked ? 2 : 1)), child: Text('${i + 1}', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: active ? Colors.white : answered ? TxColors.green : TxColors.muted))));
+                return GestureDetector(onTap: () => setState(() => index = i), child: Container(width: 38, height: 38, alignment: Alignment.center, decoration: BoxDecoration(color: active ? TxColors.red : answered ? TxColors.green.withValues(alpha: .18) : Colors.white.withValues(alpha: .045), shape: BoxShape.circle, border: Border.all(color: marked ? TxColors.gold : answered ? TxColors.green : Colors.white12, width: marked ? 2 : 1)), child: Text('${i + 1}', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: active ? Colors.white : answered ? TxColors.green : TxColors.muted))));
               }))),
             ],
-          ])),
+          ]))),
           Padding(padding: const EdgeInsets.fromLTRB(16, 8, 16, 16), child: Row(children: [
             Expanded(child: OutlinedButton.icon(onPressed: index == 0 ? null : () => setState(() => index--), icon: const Icon(Icons.chevron_left), label: Text(_t('Geri','Terug','Zurück','Back')))), const SizedBox(width: 10),
             Expanded(flex: 2, child: FilledButton(onPressed: widget.examMode || selected != null ? _next : null, child: Text(index == questions.length - 1 ? (widget.examMode ? _t('Sınavı Bitir','Examen afronden','Prüfung beenden','Finish Test') : _t('Bitir','Afronden','Beenden','Finish')) : _t('İleri','Volgende','Weiter','Next')))),
           ])),
         ]),
+        Positioned.fill(child: AnswerLight(key: ValueKey(_flashes), correct: _flash, on: _flashes > 0)),
+        ]),
       ),
+    ),
     );
+  }
+
+  Future<void> _confirmExit() async {
+    final leave = await showDialog<bool>(context: context, builder: (context) => AlertDialog(
+      title: Text(_t('Denemeden çıkılsın mı?','Examen verlaten?','Prüfung verlassen?','Leave the test?')),
+      content: Text(_t('Verdiğin cevaplar kaydedilmez.','Je antwoorden worden niet opgeslagen.','Deine Antworten werden nicht gespeichert.','Your answers will not be saved.')),
+      actions: [
+        TextButton(onPressed: () => Navigator.pop(context, true), child: Text(_t('Çık','Verlaten','Verlassen','Leave'))),
+        FilledButton(onPressed: () => Navigator.pop(context, false), child: Text(_t('Devam et','Doorgaan','Weitermachen','Keep going'))),
+      ],
+    ));
+    if (leave == true && mounted) Navigator.pop(context);
+  }
+
+  /// Az soruda her soru bir lamba: doğru yeşil, yanlış kırmızı. Uzun sınavda düz çubuk.
+  Widget _lights() {
+    if (widget.examMode || questions.length > 20) {
+      return ClipRRect(borderRadius: BorderRadius.circular(99), child: LinearProgressIndicator(value: (index + 1) / questions.length, minHeight: 6, backgroundColor: Colors.white10, color: TxColors.red));
+    }
+    return Row(children: [
+      for (var i = 0; i < questions.length; i++)
+        Expanded(child: AnimatedContainer(
+          duration: const Duration(milliseconds: 260),
+          height: 7,
+          margin: EdgeInsets.only(right: i == questions.length - 1 ? 0 : 4),
+          decoration: BoxDecoration(
+            color: answers[i] == null ? (i == index ? const Color(0xFF5B6980) : Colors.white10) : answers[i] == questions[i].correctIndex ? TxColors.green : TxColors.red,
+            borderRadius: BorderRadius.circular(4),
+          ),
+        )),
+    ]);
   }
 
   Widget _option(Question q, int i, int? selected, bool showFeedback) {
@@ -413,7 +484,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
     if (isCorrect) { border = TxColors.green; bg = const Color(0xFF0B2A22); circle = TxColors.green; }
     if (isWrongSelected) { border = TxColors.red; bg = const Color(0xFF2A1117); circle = TxColors.red; }
     if (widget.examMode && isSelected) { border = TxColors.blue; bg = const Color(0xFF0D2248); circle = TxColors.blue; }
-    return Padding(padding: const EdgeInsets.only(bottom: 10), child: InkWell(borderRadius: BorderRadius.circular(17), onTap: showFeedback ? null : () => _choose(i), child: Container(padding: const EdgeInsets.all(14), decoration: BoxDecoration(color: bg, borderRadius: BorderRadius.circular(17), border: Border.all(color: border, width: isSelected || isCorrect ? 1.6 : 1)), child: Row(children: [Container(width: 34, height: 34, alignment: Alignment.center, decoration: BoxDecoration(color: circle, shape: BoxShape.circle), child: Text(String.fromCharCode(65 + i), style: const TextStyle(fontWeight: FontWeight.w900))), const SizedBox(width: 12), Expanded(child: Text(q.options[i], style: const TextStyle(fontWeight: FontWeight.w700, height: 1.3))), if (isCorrect) const Icon(Icons.check_rounded, color: TxColors.green), if (isWrongSelected) const Icon(Icons.close_rounded, color: TxColors.red)]))));
+    return Padding(padding: const EdgeInsets.only(bottom: 10), child: InkWell(borderRadius: BorderRadius.circular(17), onTap: showFeedback ? null : () => _choose(i), child: AnimatedContainer(duration: const Duration(milliseconds: 180), padding: const EdgeInsets.all(14), decoration: BoxDecoration(color: bg, borderRadius: BorderRadius.circular(17), border: Border.all(color: border, width: isSelected || isCorrect ? 1.6 : 1)), child: Row(children: [Container(width: 34, height: 34, alignment: Alignment.center, decoration: BoxDecoration(color: circle, shape: BoxShape.circle), child: Text(String.fromCharCode(65 + i), style: const TextStyle(fontWeight: FontWeight.w900))), const SizedBox(width: 12), Expanded(child: Text(q.options[i], style: const TextStyle(fontWeight: FontWeight.w700, height: 1.3))), if (isCorrect) const Icon(Icons.check_rounded, color: TxColors.green), if (isWrongSelected) const Icon(Icons.close_rounded, color: TxColors.red)]))));
   }
 
   Widget _timerPill() { final m = secondsLeft ~/ 60, s = secondsLeft % 60; return Container(padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 7), decoration: BoxDecoration(color: TxColors.red, borderRadius: BorderRadius.circular(10)), child: Row(children: [const Icon(Icons.timer_rounded, size: 16), const SizedBox(width: 5), Text('$m:${s.toString().padLeft(2, '0')}', style: const TextStyle(fontWeight: FontWeight.w900))])); }
@@ -464,32 +535,32 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
     final retryIds = [...wrongIndices, ...emptyIndices].map((i) => questions[i].id).toList();
 
     return Scaffold(
-      appBar: AppBar(title: Text(widget.examMode ? TxText.t('exam_result') : TxText.t('lessons'))),
+      appBar: AppBar(title: Text(widget.examMode ? TxText.t('exam_result') : widget.daily ? _t('Bugün 5 dakika','Vandaag 5 minuten','Heute 5 Minuten','Today: 5 minutes') : _t('Test sonucu','Testresultaat','Testergebnis','Quiz result'))),
       body: SafeArea(
-        child: ListView(
+        child: Stack(children: [ListView(
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 28),
           children: [
-            TxCard(
-              child: Column(children: [
+            RepaintBoundary(key: _card, child: ResultCard(profile: profile, correct: correct, total: questions.length, passed: passed, exam: fullExam, date: _finishedAt ??= DateTime.now())),
+            const SizedBox(height: 18),
+            Row(children: [
+              const SizedBox(width: 6),
+              CountRing(value: rate),
+              const SizedBox(width: 18),
+              Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(passed ? TxText.t('passed') : TxText.t('keep_studying'), style: const TextStyle(fontSize: 23, height: 1.15, fontWeight: FontWeight.w900)),
                 const SizedBox(height: 8),
-                RingProgress(value: rate / 100, center: '%$rate', caption: profile.id == 'de' && fullExam ? '$penaltyPoints FP' : TxText.t('stats'), size: 160),
-                const SizedBox(height: 16),
-                Text(
-                  fullExam
-                      ? (passed ? '${TxText.t('passed')} 🏆' : '${TxText.t('keep_studying')} 💪')
-                      : (rate >= 70 ? '${TxText.t('passed')} 🏆' : '${TxText.t('keep_studying')} 💪'),
-                  textAlign: TextAlign.center,
-                  style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900),
-                ),
-                const SizedBox(height: 18),
-                Row(children: [
-                  Expanded(child: _resultNumber('$correct', TxText.t('correct'), TxColors.green)),
-                  const SizedBox(width: 8),
-                  Expanded(child: _resultNumber('$wrong', TxText.t('wrong'), TxColors.red)),
-                  const SizedBox(width: 8),
-                  Expanded(child: _resultNumber('$empty', TxText.t('empty'), TxColors.gold)),
+                Wrap(spacing: 14, runSpacing: 4, children: [
+                  _tally('$correct', TxText.t('correct'), TxColors.green),
+                  _tally('$wrong', TxText.t('wrong'), const Color(0xFFFF6A63)),
+                  if (empty > 0) _tally('$empty', TxText.t('empty'), TxColors.gold),
                 ]),
-              ]),
+              ])),
+            ]),
+            const SizedBox(height: 14),
+            OutlinedButton.icon(
+              onPressed: () => shareResult(context, _card, _t('TeoriX’te $correct / ${questions.length} yaptım.','Ik scoorde $correct / ${questions.length} in TeoriX.','Ich habe $correct / ${questions.length} in TeoriX geschafft.','I scored $correct / ${questions.length} in TeoriX.')),
+              icon: const Icon(Icons.ios_share_rounded, size: 20),
+              label: Text(_t('Sonucu paylaş','Resultaat delen','Ergebnis teilen','Share result')),
             ),
             if (fullExam) ...[
               const SizedBox(height: 12),
@@ -501,9 +572,9 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
                   Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text('${profile.flag} ${profile.localizedCountryName(AppSettingsService.instance.locale)} • ${profile.localizedLicenseLabel(AppSettingsService.instance.locale)}', style: const TextStyle(fontWeight: FontWeight.w900)),
                     const SizedBox(height: 4),
-                    Text(profile.passRuleSummary(AppSettingsService.instance.locale), style: const TextStyle(color: TxColors.muted, fontSize: 11, height: 1.35)),
+                    Text(profile.passRuleSummary(AppSettingsService.instance.locale), style: const TextStyle(color: TxColors.muted, fontSize: 12.5, height: 1.35)),
                     if (profile.passRuleType == PassRuleType.germanPenalty)
-                      Text(_t('Hata puanı: $penaltyPoints • yanlış 5 puanlık soru: $wrongFivePointQuestions','Strafpunten: $penaltyPoints • foute 5-puntsvragen: $wrongFivePointQuestions','Fehlerpunkte: $penaltyPoints • falsche 5-Punkte-Fragen: $wrongFivePointQuestions','Penalty points: $penaltyPoints • wrong 5-point questions: $wrongFivePointQuestions'), style: const TextStyle(color: TxColors.muted, fontSize: 11)),
+                      Text(_t('Hata puanı: $penaltyPoints • yanlış 5 puanlık soru: $wrongFivePointQuestions','Strafpunten: $penaltyPoints • foute 5-puntsvragen: $wrongFivePointQuestions','Fehlerpunkte: $penaltyPoints • falsche 5-Punkte-Fragen: $wrongFivePointQuestions','Penalty points: $penaltyPoints • wrong 5-point questions: $wrongFivePointQuestions'), style: const TextStyle(color: TxColors.muted, fontSize: 12.5)),
                   ])),
                 ]),
               ),
@@ -531,7 +602,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
                     emptyIndices.isEmpty
                         ? _t('Ana sayfaya dönmeden, yanlış cevaplarını ve doğru açıklamaları aşağıda görebilirsin.','Bekijk je fouten en juiste uitleg hieronder zonder terug te gaan.','Sieh deine Fehler und richtigen Erklärungen direkt unten an.','Review your wrong answers and correct explanations below without leaving.')
                         : _t('${emptyIndices.length} boş sorun da tekrar setine eklenecek.','${emptyIndices.length} lege vragen worden ook aan de herhaalset toegevoegd.','${emptyIndices.length} leere Fragen werden ebenfalls zum Wiederholungsset hinzugefügt.','${emptyIndices.length} blank questions will also be added to the retry set.'),
-                    style: const TextStyle(color: TxColors.muted, fontSize: 12, height: 1.4),
+                    style: const TextStyle(color: TxColors.muted, fontSize: 13, height: 1.4),
                   ),
                   const SizedBox(height: 13),
                   SizedBox(
@@ -542,7 +613,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
                         MaterialPageRoute(builder: (_) => QuestionSessionScreen(questionIds: retryIds)),
                       ),
                       icon: const Icon(Icons.replay_rounded),
-                      label: Text(wrongIds.isEmpty ? _t('Boş Soruları Çöz','Lege vragen oefenen','Leere Fragen üben','Practice Blank Questions') : _t('Yanlış + Boş Soruları Tekrar Çöz','Fouten + lege vragen opnieuw','Fehler + leere Fragen wiederholen','Retry Wrong + Blank Questions')),
+                      label: Text(wrongIds.isEmpty ? _t('Boş Soruları Çöz','Lege vragen oefenen','Leere Fragen üben','Practice Blank Questions') : emptyIndices.isEmpty ? _t('Yanlışları tekrar çöz','Fouten opnieuw maken','Fehler wiederholen','Retry the mistakes') : _t('Yanlış + Boş Soruları Tekrar Çöz','Fouten + lege vragen opnieuw','Fehler + leere Fragen wiederholen','Retry Wrong + Blank Questions')),
                     ),
                   ),
                 ]),
@@ -570,7 +641,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
                 Text(_t('${wrongIndices.length} soru','${wrongIndices.length} vragen','${wrongIndices.length} Fragen','${wrongIndices.length} questions'), style: const TextStyle(color: TxColors.red, fontWeight: FontWeight.w800)),
               ]),
               const SizedBox(height: 5),
-              Text(_t('Seçtiğin cevap, doğru cevap ve açıklama aynı ekranda.','Je antwoord, het juiste antwoord en de uitleg staan op één scherm.','Deine Antwort, die richtige Antwort und Erklärung stehen auf einem Bildschirm.','Your answer, the correct answer and the explanation are shown together.'), style: const TextStyle(color: TxColors.muted, fontSize: 12)),
+              Text(_t('Seçtiğin cevap, doğru cevap ve açıklama aynı ekranda.','Je antwoord, het juiste antwoord en de uitleg staan op één scherm.','Deine Antwort, die richtige Antwort und Erklärung stehen auf einem Bildschirm.','Your answer, the correct answer and the explanation are shown together.'), style: const TextStyle(color: TxColors.muted, fontSize: 13)),
               const SizedBox(height: 11),
               ...wrongIndices.map((i) => _wrongReviewCard(i)),
             ],
@@ -603,6 +674,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
                       category: widget.category,
                       wrongOnly: widget.wrongOnly,
                       questionIds: widget.questionIds,
+                      daily: widget.daily,
                       lessonId: widget.lessonId,
                     )),
                   );
@@ -613,9 +685,13 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
             ]),
           ],
         ),
+        if (passed) const Positioned.fill(child: Confetti()),
+        ]),
       ),
     );
   }
+
+  Widget _tally(String n, String label, Color color) => Text.rich(TextSpan(children: [TextSpan(text: '$n ', style: TextStyle(color: color, fontWeight: FontWeight.w900, fontSize: 18)), TextSpan(text: label, style: const TextStyle(color: Color(0xFFB9C4D6), fontSize: 14.5))]));
 
   Widget _wrongReviewCard(int i) {
     final q = questions[i];
@@ -628,7 +704,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
           Row(children: [
             Container(width: 30, height: 30, alignment: Alignment.center, decoration: const BoxDecoration(color: Color(0xFF3B1720), shape: BoxShape.circle), child: Text('${i + 1}', style: const TextStyle(color: TxColors.red, fontWeight: FontWeight.w900))),
             const SizedBox(width: 9),
-            Expanded(child: Text(_pretty(q.category), style: const TextStyle(color: TxColors.muted, fontSize: 11, fontWeight: FontWeight.w700))),
+            Expanded(child: Text(_pretty(q.category), style: const TextStyle(color: TxColors.muted, fontSize: 12.5, fontWeight: FontWeight.w700))),
           ]),
           const SizedBox(height: 11),
           if (q.visualKey != null && signMap[q.visualKey] != null) ...[
@@ -645,7 +721,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
             width: double.infinity,
             padding: const EdgeInsets.all(12),
             decoration: BoxDecoration(color: Colors.white.withValues(alpha: .035), borderRadius: BorderRadius.circular(13)),
-            child: Text(q.explanation, style: const TextStyle(color: Color(0xFFD5DEEC), fontSize: 12, height: 1.45)),
+            child: Text(q.explanation, style: const TextStyle(color: Color(0xFFD5DEEC), fontSize: 13, height: 1.45)),
           ),
           const SizedBox(height: 6),
           Wrap(spacing: 6, runSpacing: 4, children: [
@@ -675,7 +751,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
         const SizedBox(height: 9),
         _answerLine(_t('Doğru cevap','Juiste antwoord','Richtige Antwort','Correct answer'), '${String.fromCharCode(65 + q.correctIndex)}) ${q.options[q.correctIndex]}', TxColors.green, Icons.check_rounded),
         const SizedBox(height: 8),
-        Text(q.explanation, style: const TextStyle(color: TxColors.muted, fontSize: 12, height: 1.4)),
+        Text(q.explanation, style: const TextStyle(color: TxColors.muted, fontSize: 13, height: 1.4)),
       ])),
     );
   }
@@ -685,7 +761,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
     children: [
       Icon(icon, color: color, size: 18),
       const SizedBox(width: 8),
-      Expanded(child: RichText(text: TextSpan(style: const TextStyle(fontSize: 12, height: 1.4, color: Colors.white), children: [TextSpan(text: '$label: ', style: TextStyle(color: color, fontWeight: FontWeight.w900)), TextSpan(text: answer)]))),
+      Expanded(child: Text.rich(TextSpan(style: const TextStyle(fontSize: 13, height: 1.4, color: Colors.white), children: [TextSpan(text: '$label: ', style: TextStyle(color: color, fontWeight: FontWeight.w900)), TextSpan(text: answer)]))),
     ],
   );
 
@@ -693,8 +769,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
     _openTeacherForQuestion(q);
   }
 
-  Widget _resultNumber(String number, String label, Color color) => Container(padding: const EdgeInsets.symmetric(vertical: 14), decoration: BoxDecoration(color: Colors.white.withValues(alpha: .035), borderRadius: BorderRadius.circular(14)), child: Column(children: [Text(number, style: TextStyle(fontSize: 24, color: color, fontWeight: FontWeight.w900)), Text(label, style: const TextStyle(color: TxColors.muted, fontSize: 11))]));
-  Widget _resultBar(String label, double value, int correct, int total) => Padding(padding: const EdgeInsets.only(bottom: 12), child: Row(children: [SizedBox(width: 105, child: Text(label, style: const TextStyle(fontSize: 12))), Expanded(child: LinearProgressIndicator(value: value, minHeight: 5, backgroundColor: Colors.white10, color: value >= .7 ? TxColors.green : value >= .5 ? TxColors.gold : TxColors.red)), const SizedBox(width: 8), Text('$correct/$total • %${(value * 100).round()}', style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800))]));
+  Widget _resultBar(String label, double value, int correct, int total) => Padding(padding: const EdgeInsets.only(bottom: 12), child: Row(children: [SizedBox(width: 105, child: Text(label, style: const TextStyle(fontSize: 13))), Expanded(child: LinearProgressIndicator(value: value, minHeight: 5, backgroundColor: Colors.white10, color: value >= .7 ? TxColors.green : value >= .5 ? TxColors.gold : TxColors.red)), const SizedBox(width: 8), Text('$correct/$total • %${(value * 100).round()}', style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800))]));
 
   String _pretty(String value) => profile.localizedCategoryLabel(value, AppSettingsService.instance.locale);
 

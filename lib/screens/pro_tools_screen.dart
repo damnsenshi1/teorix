@@ -196,9 +196,9 @@ class _ProToolsScreenState extends State<ProToolsScreen> {
                 Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(_t('Sınava Hazırlık Skoru', 'Examengereedheid', 'Prüfungsbereitschaft', 'Test Readiness Score'), style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 18)),
                   const SizedBox(height: 5),
-                  Text(_examDistance(), style: const TextStyle(color: TxColors.gold, fontWeight: FontWeight.w800, fontSize: 12)),
+                  Text(_examDistance(), style: const TextStyle(color: TxColors.gold, fontWeight: FontWeight.w800, fontSize: 13)),
                   const SizedBox(height: 5),
-                  Text(_t('Skor; cevap doğruluğu ve konu kapsamından hesaplanır. Gerçek sınav sonucu garantisi değildir.', 'De score combineert nauwkeurigheid en onderwerpdekking. Geen garantie op het echte examen.', 'Der Wert kombiniert Trefferquote und Themenabdeckung. Keine Garantie für die echte Prüfung.', 'The score combines accuracy and topic coverage. It is not a guarantee of the real test result.'), style: const TextStyle(color: TxColors.muted, fontSize: 10, height: 1.35)),
+                  Text(_t('Skor; cevap doğruluğu ve konu kapsamından hesaplanır. Gerçek sınav sonucu garantisi değildir.', 'De score combineert nauwkeurigheid en onderwerpdekking. Geen garantie op het echte examen.', 'Der Wert kombiniert Trefferquote und Themenabdeckung. Keine Garantie für die echte Prüfung.', 'The score combines accuracy and topic coverage. It is not a guarantee of the real test result.'), style: const TextStyle(color: TxColors.muted, fontSize: 12, height: 1.35)),
                 ])),
               ]),
             ),
@@ -280,9 +280,9 @@ class _ProToolsScreenState extends State<ProToolsScreen> {
         Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(title, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
           const SizedBox(height: 4),
-          Text(subtitle, style: const TextStyle(color: TxColors.muted, fontSize: 11, height: 1.35)),
+          Text(subtitle, style: const TextStyle(color: TxColors.muted, fontSize: 12.5, height: 1.35)),
           const SizedBox(height: 5),
-          Text(trailing, style: TextStyle(color: color, fontSize: 10, fontWeight: FontWeight.w800)),
+          Text(trailing, style: TextStyle(color: color, fontSize: 12, fontWeight: FontWeight.w800)),
         ])),
         const Icon(Icons.chevron_right_rounded),
       ])),

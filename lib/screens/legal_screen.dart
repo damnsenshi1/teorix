@@ -68,7 +68,7 @@ class LegalScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 8),
-              const Text('TeoriX • Senshi Labs', textAlign: TextAlign.center, style: TextStyle(color: TxColors.muted, fontSize: 11)),
+              const Text('TeoriX • Senshi Labs', textAlign: TextAlign.center, style: TextStyle(color: TxColors.muted, fontSize: 12.5)),
             ],
           ),
         ),
@@ -92,7 +92,7 @@ class _LegalHero extends StatelessWidget {
           Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(t('Şeffaf ve anlaşılır kullanım', 'Duidelijk en transparant', 'Klar und transparent', 'Clear and transparent'), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
             const SizedBox(height: 4),
-            Text(t('Teknik servis adları yerine, verinin ve özelliklerin sana ne yaptığını açıkça anlatıyoruz.', 'We leggen duidelijk uit wat functies en gegevens voor jou doen, zonder technische servicetaal.', 'Wir erklären klar, was Funktionen und Daten für dich tun, statt technische Dienstnamen zu zeigen.', 'We explain what features and data do for you instead of exposing technical service names.'), style: const TextStyle(color: TxColors.muted, fontSize: 12, height: 1.4)),
+            Text(t('Teknik servis adları yerine, verinin ve özelliklerin sana ne yaptığını açıkça anlatıyoruz.', 'We leggen duidelijk uit wat functies en gegevens voor jou doen, zonder technische servicetaal.', 'Wir erklären klar, was Funktionen und Daten für dich tun, statt technische Dienstnamen zu zeigen.', 'We explain what features and data do for you instead of exposing technical service names.'), style: const TextStyle(color: TxColors.muted, fontSize: 13, height: 1.4)),
           ])),
         ]),
       );
@@ -109,7 +109,7 @@ class _LegalCard extends StatelessWidget {
         child: TxCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Row(children: [Icon(icon, color: TxColors.blue), const SizedBox(width: 9), Expanded(child: Text(title, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 16)))]),
           const SizedBox(height: 10),
-          Text(body, style: const TextStyle(color: Color(0xFFD5DEEC), height: 1.5, fontSize: 12.5)),
+          Text(body, style: const TextStyle(color: Color(0xFFD5DEEC), height: 1.5, fontSize: 13)),
         ])),
       );
 }

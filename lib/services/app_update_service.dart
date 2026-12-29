@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:convert';
 import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
@@ -103,21 +104,52 @@ class AppUpdateService extends ChangeNotifier {
     notifyListeners();
   }
 
+  static const _githubReleases = 'https://api.github.com/repos/damnsenshi1/teorix/releases?per_page=8';
+
+  /// GitHub yayınlarından en yeni APK. Etiket `v1.6.0-29` biçimindedir.
+  static AppRelease? newestGithubRelease(Object? body, {required String title}) {
+    if (body is! List) return null;
+    AppRelease? best;
+    for (final r in body.whereType<Map>()) {
+      final m = RegExp(r'^v(\d+\.\d+\.\d+)-(\d+)$').firstMatch('${r['tag_name']}');
+      if (m == null || r['draft'] == true) continue;
+      final code = int.parse(m[2]!);
+      final apk = (r['assets'] is List ? r['assets'] as List : const []).whereType<Map>().map((a) => '${a['browser_download_url']}').where((u) => u.startsWith('https://github.com/damnsenshi1/teorix/') && u.endsWith('.apk')).firstOrNull;
+      if (apk == null || code <= (best?.versionCode ?? 0)) continue;
+      best = AppRelease(versionName: m[1]!, versionCode: code, title: title, notes: '', apkUrl: apk, delivery: 'direct', mandatory: false);
+    }
+    return best;
+  }
+
   Future<AppRelease?> checkForUpdates({bool background = false}) async {
     if (kIsWeb || checking) return available;
     final client = SupabaseService.client;
-    if (client == null) {
-      if (!background) error = _t('Güncelleme sunucusuna bağlanılamadı.','Kan updateserver niet bereiken.','Updateserver nicht erreichbar.','Could not reach update server.');
-      notifyListeners();
-      return null;
-    }
     checking = true; error = null; notifyListeners();
     try {
-      final data = await client.from('app_releases').select().eq('platform','android').eq('channel',releaseChannel).eq('active',true).order('version_code', ascending:false).limit(1).maybeSingle();
+      // Kayıt iki yerden okunur: sunucudaki liste ve (yalnız APK sürümünde) GitHub yayınları.
+      // Biri yanıt vermezse öbürü yeter; ikisi de olmazsa hata gösterilir.
+      Object? failure;
+      AppRelease? found;
+      if (client != null) {
+        try {
+          final data = await client.from('app_releases').select().eq('platform','android').eq('channel',releaseChannel).eq('active',true).order('version_code', ascending:false).limit(1).maybeSingle();
+          if (data != null) found = AppRelease.fromMap(Map<String,dynamic>.from(data));
+        } catch (e) { failure = e; }
+      }
+      if (directChannel) {
+        try {
+          final res = await http.get(Uri.parse(_githubReleases), headers: const {'Accept': 'application/vnd.github+json'}).timeout(const Duration(seconds: 15));
+          if (res.statusCode != 200) throw HttpException('GitHub ${res.statusCode}');
+          final g = newestGithubRelease(jsonDecode(res.body), title: _t('Yeni sürüm hazır','Nieuwe versie klaar','Neue Version bereit','New version ready'));
+          if (g != null && g.versionCode > (found?.versionCode ?? 0)) found = g;
+          failure = null;
+        } catch (e) { failure ??= found == null ? e : null; }
+      }
+      if (found == null && failure != null) throw failure;
       lastCheck = DateTime.now();
       final prefs = await SharedPreferences.getInstance();
       await prefs.setInt(_lastCheckKey, lastCheck!.millisecondsSinceEpoch);
-      available = data == null ? null : AppRelease.fromMap(Map<String,dynamic>.from(data));
+      available = found;
       if (available != null && !directChannel) available = available!.forStore();
       if (available != null && available!.versionCode <= currentBuild) available = null;
       if (available != null) {

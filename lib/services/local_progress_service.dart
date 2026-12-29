@@ -507,6 +507,7 @@ class LocalProgressService {
         'profileName': await profileName(),
         'dailyGoal': await dailyGoal(),
         'examDate': (await examDate())?.toIso8601String(),
+        'studyPlan': jsonDecode((await _prefs).getString(_key('study_plan_v16')) ?? 'null'),
         'updatedAt': DateTime.now().toIso8601String(),
       };
 
@@ -535,6 +536,7 @@ class LocalProgressService {
     await jsonField('examHistory', _examHistoryKey);
     await jsonField('studyHistory', _studyHistoryKey);
     await jsonField('dailySolved', _dailySolvedKey);
+    await jsonField('studyPlan', 'study_plan_v16');
     await listField('completedLessons', _completedLessonsKey);
     await listField('wrongs', _wrongKey);
     await listField('favorites', _favoriteKey);

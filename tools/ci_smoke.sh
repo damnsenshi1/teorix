@@ -27,3 +27,9 @@ if [ -z "$PID" ] || grep -q "FATAL EXCEPTION" logcat_full.txt; then
   exit 1
 fi
 echo "SMOKE OK: app alive after 30s"
+python3 tools/ci_walk.py >> smoke.log 2>&1
+WALK=$?
+adb logcat -d -v time > logcat_full.txt
+{ echo "----- after walk -----"; grep -A40 "FATAL EXCEPTION" logcat_full.txt || echo "(no crash)"; grep -E " flutter|E/flutter|MissingPlugin|gson" logcat_full.txt | tail -40; } >> smoke.log
+tail -90 smoke.log
+exit $WALK

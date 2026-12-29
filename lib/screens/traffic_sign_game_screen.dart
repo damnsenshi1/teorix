@@ -104,7 +104,7 @@ class _TrafficSignGameScreenState extends State<TrafficSignGameScreen> {
             const SizedBox(height: 12),
             Text(_t('Tam Tabela Oyunu Plus ile açılır', 'Het volledige bordenspel is beschikbaar met Plus', 'Das komplette Zeichen-Spiel ist mit Plus verfügbar', 'The full sign game is available with Plus'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w900)),
             const SizedBox(height: 8),
-            Text(_t('Ücretsiz 5 soruluk tur her zaman açık. Plus tek seferlik satın alımdır ve reklamları da kaldırır.', 'De gratis ronde met 5 vragen blijft beschikbaar. Plus is een eenmalige aankoop en verwijdert ook advertenties.', 'Die kostenlose 5-Fragen-Runde bleibt verfügbar. Plus ist ein Einmalkauf und entfernt auch Werbung.', 'The free 5-question round stays available. Plus is a one-time purchase and also removes ads.'), textAlign: TextAlign.center, style: const TextStyle(color: TxColors.muted, fontSize: 12, height: 1.4)),
+            Text(_t('Ücretsiz 5 soruluk tur her zaman açık. Plus tek seferlik satın alımdır ve reklamları da kaldırır.', 'De gratis ronde met 5 vragen blijft beschikbaar. Plus is een eenmalige aankoop en verwijdert ook advertenties.', 'Die kostenlose 5-Fragen-Runde bleibt verfügbar. Plus ist ein Einmalkauf und entfernt auch Werbung.', 'The free 5-question round stays available. Plus is a one-time purchase and also removes ads.'), textAlign: TextAlign.center, style: const TextStyle(color: TxColors.muted, fontSize: 13, height: 1.4)),
             const SizedBox(height: 14),
             FilledButton(onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const StoreScreen())), child: const Text('TeoriX Plus')),
           ]))),
@@ -156,7 +156,7 @@ class _TrafficSignGameScreenState extends State<TrafficSignGameScreen> {
             const SizedBox(height: 5),
             TxCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(sign.name, style: const TextStyle(fontWeight: FontWeight.w900)),
-              if (sign.memoryTip.isNotEmpty) ...[const SizedBox(height: 6), Text(sign.memoryTip, style: const TextStyle(color: TxColors.muted, fontSize: 12, height: 1.4))],
+              if (sign.memoryTip.isNotEmpty) ...[const SizedBox(height: 6), Text(sign.memoryTip, style: const TextStyle(color: TxColors.muted, fontSize: 13, height: 1.4))],
             ])),
           ],
         ])),

@@ -83,9 +83,9 @@ class _CurriculumOverviewScreenState extends State<CurriculumOverviewScreen> {
                           Expanded(child: Text(TxText.pick('${profile.flag} ${profile.localizedCountryName(AppSettingsService.instance.locale)} ders yol haritası','${profile.flag} ${profile.localizedCountryName(AppSettingsService.instance.locale)} leerroute','${profile.flag} ${profile.localizedCountryName(AppSettingsService.instance.locale)} Lernpfad','${profile.flag} ${profile.localizedCountryName(AppSettingsService.instance.locale)} learning roadmap'), style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w900))),
                         ]),
                         const SizedBox(height: 9),
-                        Text(TxText.pick('$total ders$hoursText • ${specs.length} ana konu','$total lessen$hoursText • ${specs.length} hoofdonderwerpen','$total Lektionen$hoursText • ${specs.length} Hauptthemen','$total lessons$hoursText • ${specs.length} main topics'), style: const TextStyle(color: TxColors.muted, fontSize: 12)),
+                        Text(TxText.pick('$total ders$hoursText • ${specs.length} ana konu','$total lessen$hoursText • ${specs.length} hoofdonderwerpen','$total Lektionen$hoursText • ${specs.length} Hauptthemen','$total lessons$hoursText • ${specs.length} main topics'), style: const TextStyle(color: TxColors.muted, fontSize: 13)),
                         const SizedBox(height: 5),
-                        Text(profile.localizedFormatNote(AppSettingsService.instance.locale), style: const TextStyle(color: TxColors.muted, fontSize: 10.5, height: 1.35)),
+                        Text(profile.localizedFormatNote(AppSettingsService.instance.locale), style: const TextStyle(color: TxColors.muted, fontSize: 12, height: 1.35)),
                         const SizedBox(height: 15),
                         ClipRRect(
                           borderRadius: BorderRadius.circular(99),
@@ -97,7 +97,7 @@ class _CurriculumOverviewScreenState extends State<CurriculumOverviewScreen> {
                           ),
                         ),
                         const SizedBox(height: 8),
-                        Text(TxText.pick('$totalDone / $total ders tamamlandı','$totalDone / $total lessen voltooid','$totalDone / $total Lektionen abgeschlossen','$totalDone / $total lessons completed'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 12)),
+                        Text(TxText.pick('$totalDone / $total ders tamamlandı','$totalDone / $total lessen voltooid','$totalDone / $total Lektionen abgeschlossen','$totalDone / $total lessons completed'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13)),
                       ]),
                     ),
                     const SizedBox(height: 14),
@@ -105,7 +105,7 @@ class _CurriculumOverviewScreenState extends State<CurriculumOverviewScreen> {
                     const SizedBox(height: 4),
                     Text(
                       TxText.pick('Dersler ve sorular TeoriX için özgün çalışma içeriğidir. ${profile.examAuthority} tarafından yayımlanan resmî sınav sorularının kopyası değildir.','Lessen en vragen zijn originele TeoriX-oefeninhoud en geen kopieën van officiële examenvragen van ${profile.examAuthority}.','Lektionen und Fragen sind eigene TeoriX-Übungsinhalte und keine Kopien amtlicher Prüfungsfragen von ${profile.examAuthority}.','Lessons and questions are original TeoriX study content and are not copies of official exam questions published by ${profile.examAuthority}.'),
-                      style: const TextStyle(color: TxColors.muted, fontSize: 10.5, height: 1.4),
+                      style: const TextStyle(color: TxColors.muted, fontSize: 12, height: 1.4),
                     ),
                   ],
                 ),
@@ -141,7 +141,7 @@ class _CurriculumOverviewScreenState extends State<CurriculumOverviewScreen> {
             Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(profile.localizedCategoryLabel(spec.id, AppSettingsService.instance.locale), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900)),
               const SizedBox(height: 3),
-              Text(meta.join(' • '), style: const TextStyle(color: TxColors.muted, fontSize: 10.5)),
+              Text(meta.join(' • '), style: const TextStyle(color: TxColors.muted, fontSize: 12)),
             ])),
             Text('%${(value * 100).round()}', style: TextStyle(color: color, fontWeight: FontWeight.w900)),
           ]),

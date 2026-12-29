@@ -1,4 +1,6 @@
 import 'dart:convert';
+import 'package:flutter/foundation.dart' show debugPrint;
+import 'package:shared_preferences/shared_preferences.dart';
 import 'local_progress_service.dart';
 import 'supabase_service.dart';
 import 'app_settings_service.dart';
@@ -28,6 +30,32 @@ class SyncService {
     }
   }
 
+  static const _lastKey = 'cloud_backup_at_v16';
+  static String? _sent;
+
+  static String _mark(Map<String, dynamic> snapshot) => jsonEncode({...snapshot}..remove('updatedAt'));
+
+  /// Bu ülkenin son başarılı yedeği.
+  static Future<DateTime?> lastBackup() async =>
+      DateTime.tryParse((await SharedPreferences.getInstance()).getString('${_lastKey}_${AppSettingsService.instance.countryId}') ?? '');
+
+  /// Kendiliğinden yedek: uygulama arka plana geçince ve çalışma bitince.
+  /// Değişiklik yoksa göndermez; buluttaki daha dolu yedeğin üstüne yazmaz.
+  static Future<void> autoBackup() async {
+    final client = SupabaseService.client, uid = client?.auth.currentUser?.id;
+    if (client == null || uid == null || !SupabaseService.signedInPermanently) return;
+    try {
+      final country = AppSettingsService.instance.countryId, local = await LocalProgressService().exportSnapshot();
+      if (_sent == '$uid/$country/${_mark(local)}') return;
+      final row = await client.from('user_progress_snapshots').select('payload').eq('user_id', uid).eq('country_id', country).maybeSingle().timeout(const Duration(seconds: 15));
+      final cloud = row?['payload'];
+      if (cloud is Map && cloudHasMore(cloud, local)) return;
+      await uploadProgress();
+    } catch (e) {
+      debugPrint('Kendiliğinden yedek atlandı: $e');
+    }
+  }
+
   static int _answered(Map<dynamic, dynamic> snapshot) {
     final stats = snapshot['stats'];
     final value = stats is Map ? stats['answered'] : null;
@@ -47,13 +75,21 @@ class SyncService {
     if (uid == null || !SupabaseService.signedInPermanently) {
       return _msg('Buluta yedeklemek için önce hesabına giriş yap.','Log eerst in om een cloudback-up te maken.','Melde dich zuerst an, um ein Cloud-Backup zu erstellen.','Sign in first to back up to the cloud.');
     }
-    final snapshot = await LocalProgressService().exportSnapshot();
-    await client.from('user_progress_snapshots').upsert({
-      'user_id': uid,
-      'country_id': AppSettingsService.instance.countryId,
-      'payload': snapshot,
-      'updated_at': DateTime.now().toIso8601String(),
-    }, onConflict: 'user_id,country_id');
+    try {
+      final country = AppSettingsService.instance.countryId;
+      final snapshot = await LocalProgressService().exportSnapshot();
+      await client.from('user_progress_snapshots').upsert({
+        'user_id': uid,
+        'country_id': country,
+        'payload': snapshot,
+        'updated_at': DateTime.now().toUtc().toIso8601String(),
+      }, onConflict: 'user_id,country_id').timeout(const Duration(seconds: 15));
+      _sent = '$uid/$country/${_mark(snapshot)}';
+      await (await SharedPreferences.getInstance()).setString('${_lastKey}_$country', DateTime.now().toIso8601String());
+    } catch (e) {
+      debugPrint('Yedeklenemedi: $e');
+      return _msg('Yedeklenemedi. İnternetini kontrol edip tekrar dene. İlerlemen bu telefonda duruyor.', 'Back-up mislukt. Controleer je internet en probeer opnieuw. Je voortgang staat nog op dit toestel.', 'Sicherung fehlgeschlagen. Prüfe dein Internet und versuche es erneut. Dein Fortschritt ist noch auf diesem Gerät.', 'Backup failed. Check your internet and try again. Your progress is still on this phone.');
+    }
     await _upsertProfile(uid);
     return _msg('İlerlemen başarıyla yedeklendi.','Je voortgang is succesvol opgeslagen.','Dein Fortschritt wurde erfolgreich gesichert.','Your progress was backed up successfully.');
   }
@@ -99,14 +135,19 @@ class SyncService {
     await LocalProgressService().reportQuestion(questionId, reason, detail: detail);
     final client = SupabaseService.client;
     if (client == null) return _msg('Rapor cihazda kaydedildi.','Rapport is op dit apparaat opgeslagen.','Bericht wurde auf diesem Gerät gespeichert.','Report saved on this device.');
-    await client.from('question_reports').insert({
-      'user_id': client.auth.currentUser?.id,
-      'country_id': AppSettingsService.instance.countryId,
-      'question_id': questionId,
-      'reason': reason,
-      'detail': detail,
-      'created_at': DateTime.now().toIso8601String(),
-    });
+    try {
+      await client.from('question_reports').insert({
+        'user_id': client.auth.currentUser?.id,
+        'country_id': AppSettingsService.instance.countryId,
+        'question_id': questionId,
+        'reason': reason,
+        'detail': detail,
+        'created_at': DateTime.now().toIso8601String(),
+      });
+    } catch (e) {
+      debugPrint('Soru bildirimi gönderilemedi: $e');
+      return _msg('Rapor cihazda kaydedildi, bağlantı olmadığı için gönderilemedi.', 'Rapport is op dit toestel opgeslagen, maar kon niet worden verzonden.', 'Der Bericht ist auf diesem Gerät gespeichert, konnte aber nicht gesendet werden.', 'The report was saved on this phone but could not be sent.');
+    }
     return _msg('Rapor gönderildi. Teşekkürler.','Rapport verzonden. Bedankt.','Bericht gesendet. Danke.','Report sent. Thank you.');
   }
 

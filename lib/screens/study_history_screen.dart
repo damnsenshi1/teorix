@@ -48,7 +48,7 @@ class _StudyHistoryScreenState extends State<StudyHistoryScreen> {
                     Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                       Text(_modeLabel(mode), style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
                       const SizedBox(height: 6),
-                      Text(_t('$correct doğru • $wrong yanlış • $empty boş', '$correct goed • $wrong fout • $empty leeg', '$correct richtig • $wrong falsch • $empty leer', '$correct correct • $wrong wrong • $empty blank'), style: const TextStyle(fontSize: 11, color: TxColors.muted)),
+                      Text(_t('$correct doğru • $wrong yanlış • $empty boş', '$correct goed • $wrong fout • $empty leeg', '$correct richtig • $wrong falsch • $empty leer', '$correct correct • $wrong wrong • $empty blank'), style: const TextStyle(fontSize: 12.5, color: TxColors.muted)),
                     ])),
                   ]),
                   if (wrongIds.isNotEmpty) ...[

@@ -55,7 +55,7 @@ class _SupportScreenState extends State<SupportScreen> {
                 context: context,
                 builder: (_) => AlertDialog(
                   title: Text(_t('Tanılama Özeti', 'Diagnostisch overzicht', 'Diagnoseübersicht', 'Diagnostics Summary')),
-                  content: SizedBox(width: 560, child: SingleChildScrollView(child: SelectableText(SyncService.prettyJson(data), style: const TextStyle(fontSize: 11)))),
+                  content: SizedBox(width: 560, child: SingleChildScrollView(child: SelectableText(SyncService.prettyJson(data), style: const TextStyle(fontSize: 12.5)))),
                   actions: [TextButton(onPressed: () => Navigator.pop(context), child: Text(_t('Kapat', 'Sluiten', 'Schließen', 'Close')))],
                 ),
               );

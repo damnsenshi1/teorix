@@ -112,7 +112,7 @@ class _QuestionSearchScreenState extends State<QuestionSearchScreen> {
                                         children: [
                                           Text(q.text, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800)),
                                           const SizedBox(height: 5),
-                                          Text(_pretty(q.category), style: const TextStyle(color: TxColors.muted, fontSize: 11)),
+                                          Text(_pretty(q.category), style: const TextStyle(color: TxColors.muted, fontSize: 12.5)),
                                         ],
                                       ),
                                     ),

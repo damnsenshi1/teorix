@@ -58,7 +58,7 @@ class _TrafficSignsScreenState extends State<TrafficSignsScreen> {
                     Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                       Text(_t('${all.length} İşaretlik Kütüphane', '${all.length} borden', '${all.length} Verkehrszeichen', '${all.length} Traffic Signs'), style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 19)),
                       const SizedBox(height: 4),
-                      Text(_t('Şekli gör, anlamını öğren, hafıza ipucuyla pekiştir.', 'Bekijk de vorm, leer de betekenis en onthoud de tip.', 'Form ansehen, Bedeutung lernen und mit Merkhilfe festigen.', 'See the shape, learn the meaning and reinforce it with a memory tip.'), style: const TextStyle(color: TxColors.muted, fontSize: 12)),
+                      Text(_t('Şekli gör, anlamını öğren, hafıza ipucuyla pekiştir.', 'Bekijk de vorm, leer de betekenis en onthoud de tip.', 'Form ansehen, Bedeutung lernen und mit Merkhilfe festigen.', 'See the shape, learn the meaning and reinforce it with a memory tip.'), style: const TextStyle(color: TxColors.muted, fontSize: 13)),
                     ])),
                   ]),
                 ),
@@ -120,9 +120,9 @@ class _TrafficSignsScreenState extends State<TrafficSignsScreen> {
             Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(s.name, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
               const SizedBox(height: 3),
-              Text(s.group, style: const TextStyle(color: TxColors.muted, fontSize: 10, fontWeight: FontWeight.w700)),
+              Text(s.group, style: const TextStyle(color: TxColors.muted, fontSize: 12, fontWeight: FontWeight.w700)),
               const SizedBox(height: 9),
-              Text(s.meaning, style: const TextStyle(height: 1.4, fontSize: 12)),
+              Text(s.meaning, style: const TextStyle(height: 1.4, fontSize: 13)),
               if (s.memoryTip.isNotEmpty) ...[
                 const SizedBox(height: 9),
                 Container(
@@ -132,7 +132,7 @@ class _TrafficSignsScreenState extends State<TrafficSignsScreen> {
                   child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     const Icon(Icons.lightbulb_rounded, color: TxColors.gold, size: 16),
                     const SizedBox(width: 7),
-                    Expanded(child: Text(s.memoryTip, style: const TextStyle(color: TxColors.muted, fontSize: 11, height: 1.35))),
+                    Expanded(child: Text(s.memoryTip, style: const TextStyle(color: TxColors.muted, fontSize: 12.5, height: 1.35))),
                   ]),
                 ),
               ],

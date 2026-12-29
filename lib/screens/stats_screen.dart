@@ -131,7 +131,7 @@ class _StatsScreenState extends State<StatsScreen> {
       child: Row(children: [
         Icon(Icons.workspace_premium_rounded, color: TxColors.gold, size: 30),
         SizedBox(width: 12),
-        Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(_t('Pro Hazırlık Analizi','Pro voorbereidingsanalyse','Pro-Vorbereitungsanalyse','Pro Readiness Analysis'), style: TextStyle(fontWeight: FontWeight.w900)), SizedBox(height: 4), Text(_t('Zayıf konuna göre sınava hazırlık yorumu ve kişisel önerileri aç.','Ontgrendel persoonlijke aanbevelingen op basis van zwakke onderwerpen.','Persönliche Empfehlungen anhand schwacher Themen freischalten.','Unlock personal recommendations based on your weak topics.'), style: TextStyle(color: TxColors.muted, fontSize: 12))])),
+        Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(_t('Pro Hazırlık Analizi','Pro voorbereidingsanalyse','Pro-Vorbereitungsanalyse','Pro Readiness Analysis'), style: TextStyle(fontWeight: FontWeight.w900)), SizedBox(height: 4), Text(_t('Zayıf konuna göre sınava hazırlık yorumu ve kişisel önerileri aç.','Ontgrendel persoonlijke aanbevelingen op basis van zwakke onderwerpen.','Persönliche Empfehlungen anhand schwacher Themen freischalten.','Unlock personal recommendations based on your weak topics.'), style: TextStyle(color: TxColors.muted, fontSize: 13))])),
         Icon(Icons.lock_rounded, color: TxColors.gold),
       ]),
     ),
@@ -160,20 +160,20 @@ class _StatsScreenState extends State<StatsScreen> {
         message = pretty == null ? _t('Biraz daha çalışma gerekiyor.','Je hebt nog wat extra oefening nodig.','Du brauchst noch etwas Übung.','A bit more study is needed.') : _t('Şimdilik tekrar faydalı olur. Önceliğin: $pretty.','Extra herhaling helpt. Prioriteit: $pretty.','Weitere Wiederholung hilft. Priorität: $pretty.','More review will help. Priority: $pretty.');
       }
     }
-    return TxCard(child: Row(children: [const Icon(Icons.psychology_alt_rounded, color: TxColors.purple), const SizedBox(width: 12), Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(_t('Sınava Hazır mısın?','Ben je klaar voor het examen?','Bist du prüfungsbereit?','Are You Test Ready?'), style: TextStyle(fontWeight: FontWeight.w900)), const SizedBox(height: 3), Text(message, style: const TextStyle(color: TxColors.muted, fontSize: 12))]))]));
+    return TxCard(child: Row(children: [const Icon(Icons.psychology_alt_rounded, color: TxColors.purple), const SizedBox(width: 12), Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(_t('Sınava Hazır mısın?','Ben je klaar voor het examen?','Bist du prüfungsbereit?','Are You Test Ready?'), style: TextStyle(fontWeight: FontWeight.w900)), const SizedBox(height: 3), Text(message, style: const TextStyle(color: TxColors.muted, fontSize: 13))]))]));
   }
 
   Widget _numberBox(String number, String label, Color color) => Container(
     padding: const EdgeInsets.symmetric(vertical: 14),
     decoration: BoxDecoration(color: Colors.white.withValues(alpha: .035), borderRadius: BorderRadius.circular(14)),
-    child: Column(children: [Text(number, style: TextStyle(fontSize: 23, color: color, fontWeight: FontWeight.w900)), Text(label, textAlign: TextAlign.center, style: const TextStyle(fontSize: 11, color: TxColors.muted))]),
+    child: Column(children: [Text(number, style: TextStyle(fontSize: 23, color: color, fontWeight: FontWeight.w900)), Text(label, textAlign: TextAlign.center, style: const TextStyle(fontSize: 12.5, color: TxColors.muted))]),
   );
 
-  Widget _miniAction(IconData icon, String text, Color color) => TxCard(child: Row(children: [Icon(icon, color: color), const SizedBox(width: 9), Expanded(child: Text(text, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800)))]));
+  Widget _miniAction(IconData icon, String text, Color color) => TxCard(child: Row(children: [Icon(icon, color: color), const SizedBox(width: 9), Expanded(child: Text(text, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800)))]));
 
   Widget _bar(String label, double value, Color color, {required int attempts}) => Padding(
     padding: const EdgeInsets.only(bottom: 13),
-    child: Row(children: [SizedBox(width: 110, child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(label, style: const TextStyle(fontSize: 12)), Text(_t('$attempts cevap','$attempts antwoorden','$attempts Antworten','$attempts answers'), style: const TextStyle(fontSize: 9, color: TxColors.muted))])), Expanded(child: ClipRRect(borderRadius: BorderRadius.circular(99), child: LinearProgressIndicator(value: value, minHeight: 5, backgroundColor: Colors.white10, color: color))), const SizedBox(width: 9), SizedBox(width: 34, child: Text(attempts == 0 ? '—' : '%${(value * 100).round()}', textAlign: TextAlign.right, style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800)))]),
+    child: Row(children: [SizedBox(width: 110, child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(label, style: const TextStyle(fontSize: 13)), Text(_t('$attempts cevap','$attempts antwoorden','$attempts Antworten','$attempts answers'), style: const TextStyle(fontSize: 11, color: TxColors.muted))])), Expanded(child: ClipRRect(borderRadius: BorderRadius.circular(99), child: LinearProgressIndicator(value: value, minHeight: 5, backgroundColor: Colors.white10, color: color))), const SizedBox(width: 9), SizedBox(width: 34, child: Text(attempts == 0 ? '—' : '%${(value * 100).round()}', textAlign: TextAlign.right, style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800)))]),
   );
 }
 

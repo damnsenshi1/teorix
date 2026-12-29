@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import '../services/ad_service.dart';
+import '../services/entitlement_service.dart';
 
 class BannerAdSlot extends StatefulWidget {
   const BannerAdSlot({super.key});
@@ -15,13 +16,35 @@ class _BannerAdSlotState extends State<BannerAdSlot> {
   @override
   void initState() {
     super.initState();
-    AdService.instance.createBanner().then((ad) {
-      if (mounted) setState(() => _ad = ad);
-    });
+    AdService.instance.ready.addListener(_load);
+    EntitlementService.instance.addListener(_plan);
+    _load();
+  }
+
+  bool _asked = false;
+  Future<void> _load() async {
+    if (_asked || !AdService.instance.ready.value) return;
+    _asked = true;
+    final ad = await AdService.instance.createBanner();
+    if (!mounted) {
+      ad?.dispose();
+      return;
+    }
+    setState(() => _ad = ad);
+  }
+
+  /// Plus/Pro açılınca ekrandaki reklam hemen kalkar.
+  void _plan() {
+    if (!EntitlementService.instance.adFree || _ad == null || !mounted) return;
+    final old = _ad;
+    setState(() => _ad = null);
+    old?.dispose();
   }
 
   @override
   void dispose() {
+    AdService.instance.ready.removeListener(_load);
+    EntitlementService.instance.removeListener(_plan);
     _ad?.dispose();
     super.dispose();
   }

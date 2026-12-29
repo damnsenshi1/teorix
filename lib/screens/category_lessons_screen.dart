@@ -100,7 +100,7 @@ class _CategoryLessonsScreenState extends State<CategoryLessonsScreen> {
                           Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                             Text(TxText.pick('${lessons.length} Ders','${lessons.length} lessen','${lessons.length} Lektionen','${lessons.length} lessons'), style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w900)),
                             const SizedBox(height: 3),
-                            Text(TxText.pick('$doneCount tamamlandı • Önce öğren, sonra soruyla pekiştir.','$doneCount voltooid • Leer eerst, oefen daarna.','$doneCount abgeschlossen • Erst lernen, dann üben.','$doneCount completed • Learn first, then reinforce with questions.'), style: const TextStyle(color: TxColors.muted, fontSize: 12)),
+                            Text(TxText.pick('$doneCount tamamlandı • Önce öğren, sonra soruyla pekiştir.','$doneCount voltooid • Leer eerst, oefen daarna.','$doneCount abgeschlossen • Erst lernen, dann üben.','$doneCount completed • Learn first, then reinforce with questions.'), style: const TextStyle(color: TxColors.muted, fontSize: 13)),
                           ])),
                         ]),
                         const SizedBox(height: 14),
@@ -110,7 +110,7 @@ class _CategoryLessonsScreenState extends State<CategoryLessonsScreen> {
                           Row(children: [
                             const Icon(Icons.error_outline_rounded, color: TxColors.red, size: 18),
                             const SizedBox(width: 7),
-                            Text(TxText.pick('${categoryWrongIds.length} hatalı sorun tekrar bekliyor','${categoryWrongIds.length} fouten wachten op herhaling','${categoryWrongIds.length} Fehler warten auf Wiederholung','${categoryWrongIds.length} mistakes are waiting for review'), style: const TextStyle(color: TxColors.red, fontSize: 12, fontWeight: FontWeight.w800)),
+                            Text(TxText.pick('${categoryWrongIds.length} hatalı sorun tekrar bekliyor','${categoryWrongIds.length} fouten wachten op herhaling','${categoryWrongIds.length} Fehler warten auf Wiederholung','${categoryWrongIds.length} mistakes are waiting for review'), style: const TextStyle(color: TxColors.red, fontSize: 13, fontWeight: FontWeight.w800)),
                           ]),
                         ],
                       ]),
@@ -168,7 +168,7 @@ class _CategoryLessonsScreenState extends State<CategoryLessonsScreen> {
         out.add(Padding(
           padding: const EdgeInsets.fromLTRB(4, 9, 4, 9),
           child: Row(children: [
-            Expanded(child: Text(l.module.toUpperCase(), style: TextStyle(color: widget.accent, fontSize: 11, letterSpacing: .7, fontWeight: FontWeight.w900))),
+            Expanded(child: Text(l.module.toUpperCase(), style: TextStyle(color: widget.accent, fontSize: 12.5, letterSpacing: .7, fontWeight: FontWeight.w900))),
             if (moduleQuestionIds.isNotEmpty)
               TextButton.icon(
                 onPressed: () async {
@@ -176,7 +176,7 @@ class _CategoryLessonsScreenState extends State<CategoryLessonsScreen> {
                   _load();
                 },
                 icon: const Icon(Icons.quiz_outlined, size: 15),
-                label: Text(TxText.pick('Bölüm Testi','Onderdeeltest','Abschnittstest','Section Test'), style: const TextStyle(fontSize: 10)),
+                label: Text(TxText.pick('Bölüm Testi','Onderdeeltest','Abschnittstest','Section Test'), style: const TextStyle(fontSize: 12)),
               ),
           ]),
         ));
@@ -210,11 +210,11 @@ class _CategoryLessonsScreenState extends State<CategoryLessonsScreen> {
               padding: const EdgeInsets.only(top: 5),
               child: Text(
                 TxText.pick('${l.minutes} dk${attempts == 0 ? '' : ' • $attempts soru • %${(rate! * 100).round()}'}${wrongCount == 0 ? '' : ' • $wrongCount yanlış'}','${l.minutes} min${attempts == 0 ? '' : ' • $attempts vragen • ${((rate ?? 0) * 100).round()}%'}${wrongCount == 0 ? '' : ' • $wrongCount fouten'}','${l.minutes} Min.${attempts == 0 ? '' : ' • $attempts Fragen • ${((rate ?? 0) * 100).round()}%'}${wrongCount == 0 ? '' : ' • $wrongCount Fehler'}','${l.minutes} min${attempts == 0 ? '' : ' • $attempts questions • ${((rate ?? 0) * 100).round()}%'}${wrongCount == 0 ? '' : ' • $wrongCount wrong'}'),
-                style: TextStyle(color: wrongCount > 0 ? TxColors.red : TxColors.muted, fontSize: 11),
+                style: TextStyle(color: wrongCount > 0 ? TxColors.red : TxColors.muted, fontSize: 12.5),
               ),
             ),
             trailing: wrongCount > 0
-                ? Container(padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 5), decoration: BoxDecoration(color: TxColors.red.withValues(alpha: .12), borderRadius: BorderRadius.circular(99)), child: Text('$wrongCount', style: const TextStyle(color: TxColors.red, fontWeight: FontWeight.w900, fontSize: 11)))
+                ? Container(padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 5), decoration: BoxDecoration(color: TxColors.red.withValues(alpha: .12), borderRadius: BorderRadius.circular(99)), child: Text('$wrongCount', style: const TextStyle(color: TxColors.red, fontWeight: FontWeight.w900, fontSize: 12.5)))
                 : const Icon(Icons.chevron_right_rounded, color: TxColors.muted),
           ),
         ),

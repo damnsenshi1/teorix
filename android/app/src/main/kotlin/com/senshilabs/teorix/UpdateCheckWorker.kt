@@ -31,30 +31,60 @@ class UpdateCheckWorker(context: Context, params: WorkerParameters) : Worker(con
             val prefKey = inputData.getString("prefKey").orEmpty()
             if (!url.startsWith("https://") || key.isEmpty() || prefKey.isEmpty()) return Result.success()
 
-            val conn = URL(url).openConnection() as HttpURLConnection
-            conn.connectTimeout = 15000
-            conn.readTimeout = 15000
-            conn.setRequestProperty("apikey", key)
-            val body = try {
-                if (conn.responseCode != 200) return Result.success()
-                conn.inputStream.bufferedReader().use { it.readText() }
-            } finally {
-                conn.disconnect()
+            // Two sources: the release list on the server and the GitHub releases.
+            // Either one is enough; the newer build wins.
+            var version = ""
+            var notes = ""
+            var build = 0L
+            try {
+                val rows = JSONArray(read(url, key) ?: "[]")
+                if (rows.length() > 0) {
+                    val release = rows.getJSONObject(0)
+                    build = release.getLong("version_code")
+                    version = release.optString("version_name")
+                    notes = release.optString("notes")
+                }
+            } catch (_: Exception) {
             }
-            val rows = JSONArray(body)
-            if (rows.length() == 0) return Result.success()
-            val release = rows.getJSONObject(0)
-            val build = release.getLong("version_code")
+            try {
+                val rows = JSONArray(read(GITHUB, null) ?: "[]")
+                for (i in 0 until rows.length()) {
+                    val release = rows.getJSONObject(i)
+                    val m = TAG.matchEntire(release.optString("tag_name")) ?: continue
+                    val code = m.groupValues[2].toLong()
+                    val assets = release.optJSONArray("assets") ?: continue
+                    val hasApk = (0 until assets.length()).any { assets.getJSONObject(it).optString("name").endsWith(".apk") }
+                    if (hasApk && !release.optBoolean("draft") && code > build) {
+                        build = code
+                        version = m.groupValues[1]
+                        notes = ""
+                    }
+                }
+            } catch (_: Exception) {
+            }
+            if (build == 0L) return Result.success()
 
             val prefs = applicationContext.getSharedPreferences("FlutterSharedPreferences", Context.MODE_PRIVATE)
             if (build <= installedBuild() || build <= prefs.getLong(prefKey, 0L)) return Result.success()
-            if (notify(release.optString("version_name"), release.optString("notes"))) {
+            if (notify(version, notes)) {
                 prefs.edit().putLong(prefKey, build).apply()
             }
         } catch (_: Exception) {
             // The next hourly run tries again.
         }
         return Result.success()
+    }
+
+    private fun read(url: String, key: String?): String? {
+        val conn = URL(url).openConnection() as HttpURLConnection
+        conn.connectTimeout = 15000
+        conn.readTimeout = 15000
+        if (key != null) conn.setRequestProperty("apikey", key)
+        return try {
+            if (conn.responseCode == 200) conn.inputStream.bufferedReader().use { it.readText() } else null
+        } finally {
+            conn.disconnect()
+        }
     }
 
     private fun installedBuild(): Long {
@@ -84,7 +114,7 @@ class UpdateCheckWorker(context: Context, params: WorkerParameters) : Worker(con
         manager.notify(
             8101,
             NotificationCompat.Builder(ctx, "teorix_updates")
-                .setSmallIcon(R.mipmap.ic_launcher)
+                .setSmallIcon(R.drawable.ic_stat_teorix)
                 .setContentTitle(ctx.getString(R.string.update_title, version))
                 .setContentText(text)
                 .setStyle(NotificationCompat.BigTextStyle().bigText(text))
@@ -97,6 +127,9 @@ class UpdateCheckWorker(context: Context, params: WorkerParameters) : Worker(con
     }
 
     companion object {
+        private const val GITHUB = "https://api.github.com/repos/damnsenshi1/teorix/releases?per_page=5"
+        private val TAG = Regex("^v(\\d+\\.\\d+\\.\\d+)-(\\d+)$")
+
         fun schedule(context: Context, url: String, key: String, prefKey: String) {
             val request = PeriodicWorkRequest.Builder(UpdateCheckWorker::class.java, 1, TimeUnit.HOURS)
                 .setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build())

@@ -9,6 +9,9 @@ class AdService {
   AdService._();
   static final instance = AdService._();
 
+  /// Testlerde eklentiye gidilmez.
+  static bool enabled = true;
+
   InterstitialAd? _interstitial;
   RewardedAd? _rewarded;
   bool _adsSupported = false;
@@ -22,16 +25,31 @@ class AdService {
       (defaultTargetPlatform == TargetPlatform.android || defaultTargetPlatform == TargetPlatform.iOS);
 
   Future<void> initialize() async {
-    if (!_nativeSupported || _started) return;
+    if (!enabled || !_nativeSupported || _started) return;
     _started = true;
-    await MobileAds.instance.initialize();
-    await _requestConsent();
-    _adsSupported = await ConsentInformation.instance.canRequestAds();
-    if (_adsSupported) {
-      await loadInterstitial();
-      await loadRewarded();
+    try {
+      // Önce izin, sonra reklam: Google'ın istediği sıra budur.
+      await _requestConsent();
+      _adsSupported = await ConsentInformation.instance.canRequestAds();
+      if (!_adsSupported) {
+        _started = false;
+        return;
+      }
+      await MobileAds.instance.initialize();
+    } catch (e) {
+      debugPrint('Reklam sistemi başlatılamadı: $e');
+      _started = false;
+      _adsSupported = false;
+      return;
     }
+    // Bekleyen reklam alanları şimdi dolabilir.
+    ready.value = true;
+    await loadInterstitial();
+    await loadRewarded();
   }
+
+  /// Reklam sistemi hazır olunca true olur; reklam alanları bunu dinler.
+  final ready = ValueNotifier(false);
 
   Future<void> _requestConsent() async {
     final completer = Completer<void>();
@@ -68,14 +86,23 @@ class AdService {
     if (!_adsSupported) return null;
     if (await EntitlementService.instance.currentAdFree()) return null;
     if (!await ConsentInformation.instance.canRequestAds()) return null;
+    final done = Completer<BannerAd?>();
     final ad = BannerAd(
       size: AdSize.banner,
       adUnitId: AppConfig.bannerAdUnitId,
-      listener: BannerAdListener(onAdFailedToLoad: (ad, _) => ad.dispose()),
+      listener: BannerAdListener(
+        onAdLoaded: (ad) => done.isCompleted ? null : done.complete(ad as BannerAd),
+        // Yüklenemeyen reklam kapatılır; kapalı reklam ekrana verilmez.
+        onAdFailedToLoad: (ad, e) {
+          debugPrint('Banner yüklenemedi: ${e.code} ${e.message}');
+          ad.dispose();
+          if (!done.isCompleted) done.complete(null);
+        },
+      ),
       request: const AdRequest(),
     );
     await ad.load();
-    return ad;
+    return done.future;
   }
 
   Future<void> loadInterstitial() async {
@@ -132,26 +159,40 @@ class AdService {
     return completer.future;
   }
 
-  Future<void> loadRewarded() async {
-    if (!_adsSupported) return;
+  Future<void>? _rewardLoading;
+
+  Future<void> loadRewarded() => _rewardLoading ??= _loadRewarded().whenComplete(() => _rewardLoading = null);
+
+  /// Reklam gelene ya da yüklenemeyene kadar sürer.
+  Future<void> _loadRewarded() async {
+    if (!_adsSupported || _rewarded != null) return;
     if (!await ConsentInformation.instance.canRequestAds()) return;
+    final done = Completer<void>();
     RewardedAd.load(
       adUnitId: AppConfig.rewardedAdUnitId,
       request: const AdRequest(),
       rewardedAdLoadCallback: RewardedAdLoadCallback(
-        onAdLoaded: (ad) => _rewarded = ad,
-        onAdFailedToLoad: (_) => _rewarded = null,
+        onAdLoaded: (ad) {
+          _rewarded = ad;
+          if (!done.isCompleted) done.complete();
+        },
+        onAdFailedToLoad: (e) {
+          debugPrint('Ödüllü reklam yüklenemedi: ${e.code} ${e.message}');
+          _rewarded = null;
+          if (!done.isCompleted) done.complete();
+        },
       ),
     );
+    await done.future.timeout(const Duration(seconds: 12), onTimeout: () {});
   }
 
   Future<bool> showRewarded() async {
+    if (!_started) await initialize();
     if (!_adsSupported) return false;
+    // Hazır reklam yoksa kullanıcı ikinci kez basmak zorunda kalmaz; yüklenmesi beklenir.
+    if (_rewarded == null) await loadRewarded();
     final ad = _rewarded;
-    if (ad == null) {
-      await loadRewarded();
-      return false;
-    }
+    if (ad == null) return false;
     _rewarded = null;
     final completer = Completer<bool>();
     var earned = false;

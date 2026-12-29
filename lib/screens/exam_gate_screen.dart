@@ -164,7 +164,7 @@ class _ExamGateScreenState extends State<ExamGateScreen> {
                     const SizedBox(height: 4),
                     Text(_fullExamSubtitle, style: const TextStyle(color: Colors.white70, height: 1.35)),
                     const SizedBox(height: 7),
-                    Text(profile.passRuleSummary(AppSettingsService.instance.locale), style: const TextStyle(color: Colors.white70, fontSize: 11, fontWeight: FontWeight.w700)),
+                    Text(profile.passRuleSummary(AppSettingsService.instance.locale), style: const TextStyle(color: Colors.white70, fontSize: 12.5, fontWeight: FontWeight.w700)),
                     const SizedBox(height: 18),
                     FilledButton(
                       style: FilledButton.styleFrom(backgroundColor: Colors.white, foregroundColor: TxColors.red),
@@ -208,7 +208,7 @@ class _ExamGateScreenState extends State<ExamGateScreen> {
                           : plus
                               ? _t('Plus: zorunlu reklam yok, günde $freeFullExamAllowance tam deneme. Hızlı 5/10 sınırsız.','Plus: advertentievrij en $freeFullExamAllowance volledige examens per dag. Snel 5/10 onbeperkt.','Plus: werbefrei und $freeFullExamAllowance vollständige Prüfungen pro Tag. Schnell 5/10 unbegrenzt.','Plus: ad-free with $freeFullExamAllowance full tests per day. Quick 5/10 is unlimited.')
                               : _t('Dersler ve Hızlı 5/10 sınırsız. Günde ${AppConfig.freeDailyExamLimit} tam deneme ücretsiz${rewardedBonus > 0 ? ' + $rewardedBonus reklam bonusu' : ''}.','Lessen en Snel 5/10 zijn onbeperkt. ${AppConfig.freeDailyExamLimit} volledige examens per dag zijn gratis${rewardedBonus > 0 ? ' + $rewardedBonus advertentiebonus' : ''}.','Lektionen und Schnell 5/10 sind unbegrenzt. ${AppConfig.freeDailyExamLimit} vollständige Prüfungen pro Tag sind gratis${rewardedBonus > 0 ? ' + $rewardedBonus Werbebonus' : ''}.','Lessons and Quick 5/10 are unlimited. ${AppConfig.freeDailyExamLimit} full tests per day are free${rewardedBonus > 0 ? ' + $rewardedBonus ad bonus' : ''}.'),
-                      style: const TextStyle(color: TxColors.muted, fontSize: 12, height: 1.4),
+                      style: const TextStyle(color: TxColors.muted, fontSize: 13, height: 1.4),
                     ),
                   ]),
                 ),
@@ -234,7 +234,7 @@ class _ExamGateScreenState extends State<ExamGateScreen> {
                     const SizedBox(height: 9),
                     Text(profile.localizedFormatNote(AppSettingsService.instance.locale), style: const TextStyle(color: TxColors.muted, height: 1.5)),
                     const SizedBox(height: 7),
-                    Text(TxText.t('practice_notice'), style: const TextStyle(color: TxColors.muted, fontSize: 10.5, height: 1.4)),
+                    Text(TxText.t('practice_notice'), style: const TextStyle(color: TxColors.muted, fontSize: 12, height: 1.4)),
                   ]),
                 ),
                 const SizedBox(height: 14),
@@ -257,7 +257,7 @@ class _ExamGateScreenState extends State<ExamGateScreen> {
             ),
             const SizedBox(height: 18),
             Text(title, style: const TextStyle(fontWeight: FontWeight.w900)),
-            Text(subtitle, style: const TextStyle(color: TxColors.muted, fontSize: 12)),
+            Text(subtitle, style: const TextStyle(color: TxColors.muted, fontSize: 13)),
           ]),
         ),
       );

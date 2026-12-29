@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter/material.dart';
 import 'home_screen.dart';
 import 'study_screen.dart';
@@ -5,6 +6,10 @@ import 'exam_gate_screen.dart';
 import 'stats_screen.dart';
 import 'profile_screen.dart';
 import '../core/theme.dart';
+import '../services/ad_service.dart';
+import '../services/fx.dart';
+import '../services/reminder_planner.dart';
+import '../services/sync_service.dart';
 import '../core/app_localizations.dart';
 
 class HomeShell extends StatefulWidget {
@@ -13,31 +18,60 @@ class HomeShell extends StatefulWidget {
   State<HomeShell> createState() => _HomeShellState();
 }
 
-class _HomeShellState extends State<HomeShell> {
+class _HomeShellState extends State<HomeShell> with WidgetsBindingObserver {
   int index = 0;
-  int refreshEpoch = 0;
+  final epoch = List.filled(5, 0);
+  final opened = <int>{0};
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    // İzin penceresi açılış ve kurulum adımlarının üstüne çıkmasın diye reklamlar burada başlar.
+    unawaited(AdService.instance.initialize());
+    unawaited(ReminderPlanner.refresh().then((_) {}, onError: (Object e) => debugPrint('Hatırlatıcı yenilenemedi: $e')));
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.paused) {
+      unawaited(SyncService.autoBackup());
+      unawaited(ReminderPlanner.refresh().then((_) {}, onError: (Object _) {}));
+    }
+  }
 
   void _setTab(int value) => setState(() {
         index = value;
-        refreshEpoch++;
+        // Yalnız açılan sekme yenilenir; beşini birden kurmak geçişi takıltıyordu.
+        epoch[value]++;
+        opened.add(value);
       });
 
   @override
   Widget build(BuildContext context) {
     final pages = [
-      HomeScreen(key: ValueKey('home-$refreshEpoch'), onTabRequested: _setTab),
-      StudyScreen(key: ValueKey('study-$refreshEpoch'), embedded: true),
-      ExamGateScreen(key: ValueKey('exam-$refreshEpoch'), embedded: true),
-      StatsScreen(key: ValueKey('stats-$refreshEpoch'), embedded: true),
-      ProfileScreen(key: ValueKey('profile-$refreshEpoch')),
+      HomeScreen(key: ValueKey('home-${epoch[0]}'), onTabRequested: _setTab),
+      StudyScreen(key: ValueKey('study-${epoch[1]}'), embedded: true),
+      ExamGateScreen(key: ValueKey('exam-${epoch[2]}'), embedded: true),
+      StatsScreen(key: ValueKey('stats-${epoch[3]}'), embedded: true),
+      ProfileScreen(key: ValueKey('profile-${epoch[4]}')),
     ];
 
     return Scaffold(
-      body: IndexedStack(index: index, children: pages),
+      body: IndexedStack(index: index, children: [for (final (i, p) in pages.indexed) opened.contains(i) ? p : const SizedBox.shrink()]),
       bottomNavigationBar: NavigationBar(
         height: 72,
         selectedIndex: index,
-        onDestinationSelected: _setTab,
+        onDestinationSelected: (i) {
+          Fx.tap();
+          _setTab(i);
+        },
         destinations: [
           NavigationDestination(icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home_rounded, color: TxColors.red), label: TxText.t('home')),
           NavigationDestination(icon: Icon(Icons.menu_book_outlined), selectedIcon: Icon(Icons.menu_book_rounded, color: TxColors.red), label: TxText.t('lessons')),

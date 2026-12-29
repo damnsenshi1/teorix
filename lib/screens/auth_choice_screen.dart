@@ -5,6 +5,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import '../core/app_localizations.dart';
 import '../core/theme.dart';
 import '../services/app_settings_service.dart';
+import '../services/auth_message.dart';
 import '../services/entitlement_service.dart';
 import '../services/supabase_service.dart';
 import '../services/sync_service.dart';
@@ -52,6 +53,12 @@ class _AuthChoiceScreenState extends State<AuthChoiceScreen> {
     if (!SupabaseService.signedInPermanently || !mounted) return;
     await EntitlementService.instance.identifySupabaseUser();
     await SyncService.syncAfterSignIn();
+    // Hesapta ad varsa bir daha sorulmaz.
+    if (AppSettingsService.instance.profileName.isEmpty) {
+      final meta = SupabaseService.user?.userMetadata ?? const {};
+      final name = '${meta['display_name'] ?? meta['given_name'] ?? meta['full_name'] ?? meta['name'] ?? ''}'.trim();
+      if (name.length >= 2) await AppSettingsService.instance.setProfileName(name.characters.take(32).toString());
+    }
     await AppSettingsService.instance.completeAccountChoice();
   }
 
@@ -117,11 +124,7 @@ class _AuthChoiceScreenState extends State<AuthChoiceScreen> {
     }
   }
 
-  String _authError(String error) => error == 'cloud_not_configured'
-      ? _t('Bulut hesabı henüz yapılandırılmadı.', 'Cloudaccount is nog niet geconfigureerd.', 'Cloud-Konto ist noch nicht konfiguriert.', 'Cloud account is not configured yet.')
-      : error == 'connection_error'
-          ? _t('Bağlantı kurulamadı.', 'Verbinding mislukt.', 'Verbindung fehlgeschlagen.', 'Connection failed.')
-          : error;
+  String _authError(String error) => authMessage(error);
 
   void _snack(String value) {
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(value)));
@@ -160,7 +163,8 @@ class _AuthChoiceScreenState extends State<AuthChoiceScreen> {
                 const SizedBox(height: 24),
                 FilledButton.icon(
                   onPressed: loading ? null : _google,
-                  icon: const Icon(Icons.g_mobiledata_rounded, size: 28),
+                  style: FilledButton.styleFrom(backgroundColor: Colors.white, foregroundColor: const Color(0xFF1F1F1F)),
+                  icon: const Icon(Icons.login_rounded, size: 21),
                   label: Text(_t('Google ile Devam Et', 'Doorgaan met Google', 'Mit Google fortfahren', 'Continue with Google')),
                 ),
                 if (showApple) ...[
@@ -179,7 +183,7 @@ class _AuthChoiceScreenState extends State<AuthChoiceScreen> {
                   label: Text(_t('E-posta ile Devam Et', 'Doorgaan met e-mail', 'Mit E-Mail fortfahren', 'Continue with Email')),
                 ),
                 const SizedBox(height: 10),
-                TextButton.icon(
+                OutlinedButton.icon(
                   onPressed: loading ? null : _continueAsGuest,
                   icon: const Icon(Icons.person_outline_rounded),
                   label: Text(_t('Misafir Olarak Devam Et', 'Doorgaan als gast', 'Als Gast fortfahren', 'Continue as Guest')),
@@ -199,7 +203,7 @@ class _AuthChoiceScreenState extends State<AuthChoiceScreen> {
                             'Mit einem Konto können Fehler, Serien und Lernfortschritt in der Cloud gesichert werden. Gastdaten können später übernommen werden.',
                             'Linking an account can back up mistakes, streaks and study progress to the cloud. Guest progress can be merged later.',
                           ),
-                          style: const TextStyle(color: TxColors.muted, height: 1.4, fontSize: 12),
+                          style: const TextStyle(color: TxColors.muted, height: 1.4, fontSize: 13),
                         ),
                       ),
                     ],

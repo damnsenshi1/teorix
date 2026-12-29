@@ -85,7 +85,7 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
                       Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                         Text(TxText.pick('Dersleri ezber değil, kısa tekrarlarla pekiştir','Versterk je kennis met korte herhalingen, niet alleen uit het hoofd leren','Festige Wissen mit kurzen Wiederholungen statt nur Auswendiglernen','Reinforce lessons with short reviews instead of rote memorization'), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900)),
                         const SizedBox(height: 4),
-                        Text(TxText.pick('Kartı oku, dokun ve hangi dersten geldiğini + sınav ipucunu gör.','Lees de kaart, tik en bekijk de les + examentip.','Karte lesen, antippen und Lektion + Prüfungstipp sehen.','Read the card, tap it, and see its lesson + test tip.'), style: const TextStyle(color: TxColors.muted, fontSize: 11.5, height: 1.4)),
+                        Text(TxText.pick('Kartı oku, dokun ve hangi dersten geldiğini + sınav ipucunu gör.','Lees de kaart, tik en bekijk de les + examentip.','Karte lesen, antippen und Lektion + Prüfungstipp sehen.','Read the card, tap it, and see its lesson + test tip.'), style: const TextStyle(color: TxColors.muted, fontSize: 12.5, height: 1.4)),
                       ])),
                     ]),
                   ),
@@ -95,7 +95,7 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
                   if (list.isEmpty)
                     TxCard(child: Padding(padding: const EdgeInsets.all(24), child: Center(child: Text(TxText.pick('Bu kategoride tekrar kartı bulunamadı.','Geen herhaalkaarten in deze categorie.','Keine Lernkarten in dieser Kategorie.','No review cards in this category.')))))
                   else ...[
-                    Text('${index + 1} / ${list.length}', textAlign: TextAlign.center, style: const TextStyle(color: TxColors.muted, fontSize: 12, fontWeight: FontWeight.w700)),
+                    Text('${index + 1} / ${list.length}', textAlign: TextAlign.center, style: const TextStyle(color: TxColors.muted, fontSize: 13, fontWeight: FontWeight.w700)),
                     const SizedBox(height: 9),
                     GestureDetector(
                       onTap: () => setState(() => reveal = !reveal),
@@ -115,13 +115,13 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
                           Text(list[index].point, textAlign: TextAlign.center, style: const TextStyle(fontSize: 22, height: 1.45, fontWeight: FontWeight.w900)),
                           const SizedBox(height: 18),
                           if (!reveal)
-                            Text(TxText.pick('Ders bağlantısını ve sınav ipucunu görmek için karta dokun','Tik om de leslink en examentip te zien','Tippe für Lektionslink und Prüfungstipp','Tap to see the lesson link and test tip'), textAlign: TextAlign.center, style: const TextStyle(color: TxColors.muted, fontSize: 11.5))
+                            Text(TxText.pick('Ders bağlantısını ve sınav ipucunu görmek için karta dokun','Tik om de leslink en examentip te zien','Tippe für Lektionslink und Prüfungstipp','Tap to see the lesson link and test tip'), textAlign: TextAlign.center, style: const TextStyle(color: TxColors.muted, fontSize: 12.5))
                           else ...[
                             Container(height: 1, color: Colors.white10),
                             const SizedBox(height: 16),
                             Text(list[index].lesson.title, textAlign: TextAlign.center, style: const TextStyle(color: TxColors.purple, fontWeight: FontWeight.w900)),
                             const SizedBox(height: 6),
-                            Text(list[index].tip, textAlign: TextAlign.center, style: const TextStyle(color: Color(0xFFD7DEEA), height: 1.4, fontSize: 12.5)),
+                            Text(list[index].tip, textAlign: TextAlign.center, style: const TextStyle(color: Color(0xFFD7DEEA), height: 1.4, fontSize: 13)),
                             const SizedBox(height: 14),
                             OutlinedButton.icon(
                               onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => LessonDetailScreen(lesson: list[index].lesson))),
@@ -155,7 +155,7 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
         label: Text(_pretty(value)),
         selectedColor: TxColors.blue.withValues(alpha: .25),
         side: BorderSide(color: selected ? TxColors.blue : Colors.white10),
-        labelStyle: TextStyle(color: selected ? Colors.white : TxColors.muted, fontSize: 11, fontWeight: FontWeight.w700),
+        labelStyle: TextStyle(color: selected ? Colors.white : TxColors.muted, fontSize: 12.5, fontWeight: FontWeight.w700),
       ),
     );
   }

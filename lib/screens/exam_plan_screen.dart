@@ -1,11 +1,17 @@
+import 'dart:async';
 import 'package:flutter/material.dart';
 import '../core/app_localizations.dart';
 import '../core/theme.dart';
 import '../models/country_profile.dart';
 import '../services/app_settings_service.dart';
 import '../services/local_progress_service.dart';
+import '../services/study_plan_service.dart';
 import '../services/entitlement_service.dart';
+import '../data/lesson_repository.dart';
+import '../services/reminder_planner.dart';
+import '../widgets/plan_view.dart';
 import '../widgets/tx_widgets.dart';
+import 'plan_setup_screen.dart';
 import 'store_screen.dart';
 
 class ExamPlanScreen extends StatefulWidget {
@@ -19,9 +25,11 @@ class _ExamPlanScreenState extends State<ExamPlanScreen> {
   CountryProfile get profile => AppSettingsService.instance.country;
   DateTime? date;
   int goal = 20;
-  int solved = 0;
   Map<String, Map<String, int>> categories = {};
-  bool pro = false;
+  bool pro = false, all = false;
+  StudyPlan? plan;
+  List<PlanDay> schedule = [];
+  int lessonsLeft = 0;
 
   String _t(String tr, String nl, String de, String en) => TxText.pick(tr, nl, de, en);
 
@@ -34,10 +42,18 @@ class _ExamPlanScreenState extends State<ExamPlanScreen> {
   Future<void> _load() async {
     date = await progress.examDate();
     goal = await progress.dailyGoal();
-    solved = await progress.todaySolved();
     categories = await progress.categoryStats();
     pro = await EntitlementService.instance.currentPro();
+    plan = await StudyPlanService().load();
+    final lessons = await LessonRepository().loadLessons(localizePreviews: false), done = await progress.completedLessonIds();
+    lessonsLeft = lessons.where((l) => !done.contains(l.id)).length;
+    schedule = plan == null ? [] : StudyPlanService.schedule(plan: plan!, today: DateTime.now(), exam: date, lessonsLeft: lessonsLeft);
     if (mounted) setState(() {});
+  }
+
+  Future<void> _setup() async {
+    await Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const PlanSetupScreen()));
+    if (mounted) await _load();
   }
 
   Future<void> _pick() async {
@@ -51,13 +67,13 @@ class _ExamPlanScreenState extends State<ExamPlanScreen> {
     if (d != null) {
       await progress.setExamDate(d);
       await _load();
+      unawaited(ReminderPlanner.refresh().then((_) {}, onError: (Object _) {}));
     }
   }
 
   @override
   Widget build(BuildContext context) {
-    final days = date == null ? null : date!.difference(DateTime.now()).inDays + 1;
-    final remaining = (goal - solved).clamp(0, goal);
+    final days = date == null ? null : StudyPlanService.daysBetween(DateTime.now(), date!);
     return Scaffold(
       appBar: AppBar(title: Text(TxText.t('exam_plan'))),
       body: ListView(
@@ -68,7 +84,7 @@ class _ExamPlanScreenState extends State<ExamPlanScreen> {
             child: Container(
               padding: const EdgeInsets.all(20),
               decoration: BoxDecoration(
-                gradient: const LinearGradient(colors: [Color(0xFF7B2CFF), Color(0xFF35106D)]),
+                gradient: const LinearGradient(colors: [Color(0xFFB3160F), Color(0xFF3A0B10)]),
                 borderRadius: BorderRadius.circular(22),
               ),
               child: Row(children: [
@@ -92,20 +108,16 @@ class _ExamPlanScreenState extends State<ExamPlanScreen> {
             ),
           ),
           const SizedBox(height: 12),
-          TxCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(_t('Bugünün Planı', 'Plan van vandaag', 'Heutiger Plan', 'Today’s Plan'), style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 17)),
-            const SizedBox(height: 12),
-            Text(_t('$solved / $goal soru', '$solved / $goal vragen', '$solved / $goal Fragen', '$solved / $goal questions'), style: const TextStyle(fontSize: 23, fontWeight: FontWeight.w900)),
-            const SizedBox(height: 8),
-            LinearProgressIndicator(value: (solved / goal).clamp(0.0, 1.0).toDouble(), minHeight: 7, backgroundColor: Colors.white10, color: TxColors.green),
-            const SizedBox(height: 8),
-            Text(
-              remaining == 0
-                  ? _t('Bugünkü hedef tamamlandı. 🔥', 'Dagdoel voltooid. 🔥', 'Tagesziel geschafft. 🔥', 'Today’s goal is complete. 🔥')
-                  : _t('$remaining soru daha çözerek hedefi tamamla.', 'Nog $remaining vragen om je doel te halen.', 'Noch $remaining Fragen bis zum Ziel.', 'Solve $remaining more questions to complete your goal.'),
-              style: const TextStyle(color: TxColors.muted),
-            ),
-          ])),
+          if (plan == null)
+            FilledButton(onPressed: _setup, child: Text(_t('Planımı kur', 'Maak mijn plan', 'Plan erstellen', 'Build my plan')))
+          else ...[
+            if (StudyPlanService.catchUp(plan!, schedule, lessonsLeft) case final int n) PlanWarning(perDay: n),
+            TxCard(child: PlanDays(days: schedule.take(all ? schedule.length : 7).toList())),
+            Row(children: [
+              if (schedule.length > 7) Expanded(child: TextButton(onPressed: () => setState(() => all = !all), child: Text(all ? _t('Kısa göster', 'Toon minder', 'Weniger zeigen', 'Show less') : _t('Bütün günler', 'Alle dagen', 'Alle Tage', 'All days')))),
+              Expanded(child: TextButton(onPressed: _setup, child: Text(_t('Planı değiştir', 'Plan wijzigen', 'Plan ändern', 'Change plan')))),
+            ]),
+          ],
           const SizedBox(height: 12),
           if (pro)
             TxCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -136,7 +148,7 @@ class _ExamPlanScreenState extends State<ExamPlanScreen> {
                   Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(_t('Kişisel Çalışma Planını Aç', 'Open persoonlijk studieplan', 'Persönlichen Lernplan öffnen', 'Unlock Personal Study Plan'), style: const TextStyle(fontWeight: FontWeight.w900)),
                     const SizedBox(height: 4),
-                    Text(_t('Zayıf konuların + sınava kalan gün + günlük hedefin birlikte analiz edilir.', 'Zwakke onderwerpen + resterende dagen + dagdoel worden samen geanalyseerd.', 'Schwache Themen + verbleibende Tage + Tagesziel werden gemeinsam analysiert.', 'Weak topics + days left + daily goal are analyzed together.'), style: const TextStyle(color: TxColors.muted, fontSize: 11, height: 1.35)),
+                    Text(_t('Zayıf konuların + sınava kalan gün + günlük hedefin birlikte analiz edilir.', 'Zwakke onderwerpen + resterende dagen + dagdoel worden samen geanalyseerd.', 'Schwache Themen + verbleibende Tage + Tagesziel werden gemeinsam analysiert.', 'Weak topics + days left + daily goal are analyzed together.'), style: const TextStyle(color: TxColors.muted, fontSize: 12.5, height: 1.35)),
                   ])),
                   const Icon(Icons.lock_rounded, color: TxColors.gold),
                 ]),

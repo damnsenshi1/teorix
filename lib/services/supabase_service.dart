@@ -50,10 +50,13 @@ class SupabaseService {
       await c.auth.signInWithOAuth(
         OAuthProvider.google,
         redirectTo: kIsWeb ? null : mobileAuthRedirect,
+        // Uygulamadan çıkmadan, telefondaki Google hesapları açık gelen pencere.
+        authScreenLaunchMode: LaunchMode.inAppBrowserView,
+        queryParams: const {'prompt': 'select_account'},
       );
       return null;
     } on AuthException catch (e) {
-      return e.message;
+      return e.code ?? e.message;
     } catch (_) {
       return 'connection_error';
     }
@@ -69,7 +72,7 @@ class SupabaseService {
       );
       return null;
     } on AuthException catch (e) {
-      return e.message;
+      return e.code ?? e.message;
     } catch (_) {
       return 'connection_error';
     }
@@ -82,7 +85,7 @@ class SupabaseService {
       await c.auth.signInWithPassword(email: email.trim(), password: password);
       return null;
     } on AuthException catch (e) {
-      return e.message;
+      return e.code ?? e.message;
     } catch (_) {
       return 'connection_error';
     }
@@ -100,7 +103,20 @@ class SupabaseService {
       );
       return null;
     } on AuthException catch (e) {
-      return e.message;
+      return e.code ?? e.message;
+    } catch (_) {
+      return 'connection_error';
+    }
+  }
+
+  static Future<String?> resendConfirmation(String email) async {
+    final c = client;
+    if (c == null) return 'cloud_not_configured';
+    try {
+      await c.auth.resend(type: OtpType.signup, email: email.trim(), emailRedirectTo: kIsWeb ? null : mobileAuthRedirect);
+      return null;
+    } on AuthException catch (e) {
+      return e.code ?? e.message;
     } catch (_) {
       return 'connection_error';
     }
@@ -116,7 +132,7 @@ class SupabaseService {
       );
       return null;
     } on AuthException catch (e) {
-      return e.message;
+      return e.code ?? e.message;
     } catch (_) {
       return 'connection_error';
     }
@@ -129,7 +145,7 @@ class SupabaseService {
       await c.auth.updateUser(UserAttributes(password: password));
       return null;
     } on AuthException catch (e) {
-      return e.message;
+      return e.code ?? e.message;
     } catch (_) {
       return 'connection_error';
     }

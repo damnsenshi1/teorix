@@ -1,8 +1,10 @@
+import 'dart:async';
 import 'package:flutter/material.dart';
 import '../core/app_localizations.dart';
 import '../core/theme.dart';
 import '../services/app_settings_service.dart';
 import '../services/local_progress_service.dart';
+import '../services/reminder_planner.dart';
 import '../services/sync_service.dart';
 import '../widgets/tx_widgets.dart';
 import 'exam_plan_screen.dart';
@@ -64,6 +66,15 @@ class _PreferencesScreenState extends State<PreferencesScreen> {
           Center(child: Text(_t('$goal soru / gün','$goal vragen / dag','$goal Fragen / Tag','$goal questions / day'), style: const TextStyle(color: TxColors.muted))),
         ])),
         const SizedBox(height: 12),
+        TxCard(padding: const EdgeInsets.symmetric(vertical: 6), child: Column(children: [
+          for (final (title, value, set) in [
+            (_t('Sesler','Geluiden','Töne','Sounds'), AppSettingsService.instance.sounds, AppSettingsService.instance.setSounds),
+            (_t('Titreşim','Trillen','Vibration','Vibration'), AppSettingsService.instance.haptics, AppSettingsService.instance.setHaptics),
+            (_t('3D açılış','3D-start','3D-Start','3D opening'), AppSettingsService.instance.intro, AppSettingsService.instance.setIntro),
+          ])
+            SwitchListTile(title: Text(title, style: const TextStyle(fontWeight: FontWeight.w800)), value: value, onChanged: (v) async { await set(v); if (mounted) setState(() {}); }),
+        ])),
+        const SizedBox(height: 12),
         _tile(Icons.event_note_rounded, TxText.t('exam_plan'), _t('Sınava kalan güne göre kişisel tempo','Persoonlijk tempo op basis van resterende dagen','Persönliches Tempo nach verbleibenden Tagen','Personal pace based on days remaining'), () => Navigator.push(context, MaterialPageRoute(builder: (_) => const ExamPlanScreen()))),
         _tile(Icons.system_update_rounded, _t('Uygulama Güncellemeleri','App-updates','App-Updates','App Updates'), AppUpdateService.directChannel ? _t('Otomatik indirme, sürüm kontrolü ve uygulama içi kurulum','Automatisch downloaden, versiecontrole en installatie in de app','Automatischer Download, Versionsprüfung und Installation in der App','Automatic download, version check and in-app installation') : _t('Sürüm kontrolü ve Play Store güncellemesi','Versiecontrole en Play Store-update','Versionsprüfung und Play-Store-Update','Version check and Play Store update'), () => Navigator.push(context, MaterialPageRoute(builder: (_) => const UpdateSettingsScreen()))),
         _tile(Icons.notifications_active_rounded, TxText.t('study_reminders'), _t('Günlük bildirim saatini ayarla','Stel dagelijkse meldingstijd in','Tägliche Erinnerungszeit einstellen','Set a daily reminder time'), () => Navigator.push(context, MaterialPageRoute(builder: (_) => const ReminderScreen()))),
@@ -80,6 +91,7 @@ class _PreferencesScreenState extends State<PreferencesScreen> {
           )) ?? false;
           if (ok) {
             await progress.resetProgress();
+            unawaited(ReminderPlanner.refresh().then((_) {}, onError: (Object _) {}));
             if (!context.mounted) return;
             ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(_t('İlerleme sıfırlandı.','Voortgang gereset.','Fortschritt zurückgesetzt.','Progress reset.'))));
           }
@@ -90,6 +102,6 @@ class _PreferencesScreenState extends State<PreferencesScreen> {
 
   Widget _tile(IconData icon, String title, String subtitle, VoidCallback onTap) => Padding(
     padding: const EdgeInsets.only(bottom: 9),
-    child: TxCard(padding: EdgeInsets.zero, child: ListTile(onTap: onTap, leading: Icon(icon, color: TxColors.muted), title: Text(title, style: const TextStyle(fontWeight: FontWeight.w800)), subtitle: Text(subtitle, style: const TextStyle(color: TxColors.muted, fontSize: 11)), trailing: const Icon(Icons.chevron_right_rounded, color: TxColors.muted))),
+    child: TxCard(padding: EdgeInsets.zero, child: ListTile(onTap: onTap, leading: Icon(icon, color: TxColors.muted), title: Text(title, style: const TextStyle(fontWeight: FontWeight.w800)), subtitle: Text(subtitle, style: const TextStyle(color: TxColors.muted, fontSize: 12.5)), trailing: const Icon(Icons.chevron_right_rounded, color: TxColors.muted))),
   );
 }

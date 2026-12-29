@@ -6,6 +6,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../core/app_localizations.dart';
 import '../core/theme.dart';
 import '../services/app_settings_service.dart';
+import '../services/app_update_service.dart';
 import '../services/billing/play_billing_service.dart';
 import '../services/billing/store_catalog.dart';
 import '../services/entitlement_service.dart';
@@ -159,7 +160,7 @@ class _StoreScreenState extends State<StoreScreen> with WidgetsBindingObserver {
                   const SizedBox(height: 8),
                   const Text('TeoriX Pro', style: TextStyle(fontSize: 29, fontWeight: FontWeight.w900)),
                   const SizedBox(height: 5),
-                  Text(TxText.t('pricing_note'), textAlign: TextAlign.center, style: const TextStyle(color: TxColors.muted, fontSize: 11)),
+                  Text(TxText.t('pricing_note'), textAlign: TextAlign.center, style: const TextStyle(color: TxColors.muted, fontSize: 12.5)),
                   if (ent.plus) ...[
                     const SizedBox(height: 12),
                     Container(
@@ -190,12 +191,23 @@ class _StoreScreenState extends State<StoreScreen> with WidgetsBindingObserver {
               const SizedBox(height: 10),
               if ((billing.status == CatalogStatus.loading || billing.status == CatalogStatus.idle) && c.isEmpty)
                 _loadingCard()
-              else if (billing.status == CatalogStatus.error)
-                _errorCard()
-              else if (billing.status == CatalogStatus.unavailable)
-                _notice(Icons.public_off_rounded, TxColors.muted,
-                    _t('Plus ve Pro paketleri bulunduğun Google Play ülkesinde henüz satışta değil.', 'Plus en Pro zijn nog niet beschikbaar in jouw Google Play-land.',
-                        'Plus und Pro sind in deinem Google-Play-Land noch nicht verfügbar.', 'Plus and Pro are not yet available in your Google Play country.'))
+              else if (billing.status == CatalogStatus.error || billing.status == CatalogStatus.unavailable) ...[
+                // Fiyat alınamasa da paketlerin ne verdiği görünür.
+                _planCard(title: 'TeoriX Plus', badge: TxText.t('one_time').toUpperCase(), price: const SizedBox.shrink(), description: TxText.t('plus_features'), accent: TxColors.blue, ownedLabel: ent.plus ? _t('Sahipsin', 'In bezit', 'Gekauft', 'Owned') : null),
+                const SizedBox(height: 10),
+                _planCard(title: 'TeoriX Pro', badge: 'PRO', price: const SizedBox.shrink(), description: TxText.t('pro_features'), accent: TxColors.gold, ownedLabel: ent.pro ? _t('Pro aktif', 'Pro actief', 'Pro aktiv', 'Pro active') : null),
+                const SizedBox(height: 10),
+                if (AppUpdateService.directChannel)
+                  _notice(Icons.shop_outlined, TxColors.gold,
+                      _t('Satın alma Google Play sürümünde açılır. Bu telefonda deneme APK’sı kurulu olduğu için fiyat görünmüyor.', 'Kopen kan in de Google Play-versie. Op deze telefoon staat de test-APK, daarom zie je geen prijs.',
+                          'Kaufen geht in der Google-Play-Version. Auf diesem Handy ist die Test-APK installiert, daher fehlt der Preis.', 'Purchases open in the Google Play version. This phone has the test APK, so no price is shown.'))
+                else if (billing.status == CatalogStatus.error)
+                  _errorCard()
+                else
+                  _notice(Icons.public_off_rounded, TxColors.muted,
+                      _t('Plus ve Pro paketleri bulunduğun Google Play ülkesinde henüz satışta değil.', 'Plus en Pro zijn nog niet beschikbaar in jouw Google Play-land.',
+                          'Plus und Pro sind in deinem Google-Play-Land noch nicht verfügbar.', 'Plus and Pro are not yet available in your Google Play country.')),
+              ]
               else ...[
                 if (c.plus != null) ...[
                   _planCard(
@@ -221,11 +233,11 @@ class _StoreScreenState extends State<StoreScreen> with WidgetsBindingObserver {
                       Text('${p.regular.formattedPrice} / ${_period(p.regular.billingPeriod)}', style: _priceStyle(identical(p, best) ? TxColors.gold : TxColors.purple)),
                       if (identical(p, best) && c.savingPercent(p) != null)
                         Text(_t('Aylığa göre %${c.savingPercent(p)} tasarruf', '${c.savingPercent(p)}% voordeliger dan maandelijks', '${c.savingPercent(p)} % günstiger als monatlich', '${c.savingPercent(p)}% cheaper than monthly'),
-                            style: const TextStyle(color: TxColors.gold, fontSize: 12, fontWeight: FontWeight.w800)),
+                            style: const TextStyle(color: TxColors.gold, fontSize: 13, fontWeight: FontWeight.w800)),
                       if (_promoText(p) != null)
                         Padding(
                           padding: const EdgeInsets.only(top: 6),
-                          child: Text(_promoText(p)!, style: const TextStyle(color: TxColors.green, fontSize: 12.5, fontWeight: FontWeight.w800, height: 1.35)),
+                          child: Text(_promoText(p)!, style: const TextStyle(color: TxColors.green, fontSize: 13, fontWeight: FontWeight.w800, height: 1.35)),
                         ),
                     ]),
                     description: TxText.t('pro_features'),
@@ -260,7 +272,7 @@ class _StoreScreenState extends State<StoreScreen> with WidgetsBindingObserver {
                 ),
                 key: const ValueKey('privacy_legal_paywall_note_v121'),
                 textAlign: TextAlign.center,
-                style: const TextStyle(color: TxColors.muted, fontSize: 10.5, height: 1.45),
+                style: const TextStyle(color: TxColors.muted, fontSize: 12, height: 1.45),
               ),
               Center(
                 child: Wrap(alignment: WrapAlignment.center, children: [
@@ -293,7 +305,7 @@ class _StoreScreenState extends State<StoreScreen> with WidgetsBindingObserver {
               ),
               if (kDebugMode) ...[
                 const Divider(height: 28),
-                const Text('DEBUG ONLY', textAlign: TextAlign.center, style: TextStyle(color: TxColors.muted, fontSize: 10)),
+                const Text('DEBUG ONLY', textAlign: TextAlign.center, style: TextStyle(color: TxColors.muted, fontSize: 12)),
                 Wrap(alignment: WrapAlignment.center, spacing: 8, children: [
                   TextButton(onPressed: () => ent.setDebugEntitlements(pro: false, plus: false), child: const Text('Free')),
                   TextButton(onPressed: () => ent.setDebugEntitlements(pro: false, plus: true), child: const Text('Plus')),
@@ -358,7 +370,7 @@ class _StoreScreenState extends State<StoreScreen> with WidgetsBindingObserver {
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 5),
             decoration: BoxDecoration(color: accent.withValues(alpha: .14), borderRadius: BorderRadius.circular(99)),
-            child: Text(badge, style: TextStyle(color: accent, fontSize: 9, fontWeight: FontWeight.w900)),
+            child: Text(badge, style: TextStyle(color: accent, fontSize: 11, fontWeight: FontWeight.w900)),
           ),
         ]),
         const SizedBox(height: 7),
@@ -393,8 +405,8 @@ class _StoreScreenState extends State<StoreScreen> with WidgetsBindingObserver {
         child: Row(children: [
           Icon(Icons.check_circle_rounded, color: color, size: 18),
           const SizedBox(width: 8),
-          Expanded(child: Text(title, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w700))),
-          Text(plan, style: TextStyle(color: color, fontSize: 11, fontWeight: FontWeight.w900)),
+          Expanded(child: Text(title, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700))),
+          Text(plan, style: TextStyle(color: color, fontSize: 12.5, fontWeight: FontWeight.w900)),
         ]),
       );
 }

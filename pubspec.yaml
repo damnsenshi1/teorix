@@ -1,7 +1,7 @@
 name: teorix
 description: Multi-country driving theory learning and practice app by Senshi Labs.
 publish_to: 'none'
-version: 1.5.1+28
+version: 1.6.0+29
 
 environment:
   sdk: '>=3.8.0 <4.0.0'
@@ -24,6 +24,8 @@ dependencies:
   package_info_plus: ^8.3.1
   path_provider: ^2.1.5
   connectivity_plus: ^6.1.5
+  audioplayers: ^6.5.1
+  share_plus: ^10.1.4
 
 dev_dependencies:
   flutter_test:
@@ -33,6 +35,8 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
+    - assets/brand/logo.webp
+    - assets/sounds/
     - assets/data/questions_tr.json
     - assets/data/lessons_tr.json
     - assets/data/traffic_signs_tr.json
@@ -48,3 +52,13 @@ flutter:
     - assets/data/questions_en_gb.json
     - assets/data/lessons_en_gb.json
     - assets/data/traffic_signs_en_gb.json
+
+  # Overpass: yol tabelası yazısından türetilmiş açık lisanslı yazı tipi (OFL).
+  fonts:
+    - family: Overpass
+      fonts:
+        - asset: assets/fonts/Overpass-Regular.ttf
+        - { asset: assets/fonts/Overpass-SemiBold.ttf, weight: 600 }
+        - { asset: assets/fonts/Overpass-Bold.ttf, weight: 700 }
+        - { asset: assets/fonts/Overpass-ExtraBold.ttf, weight: 800 }
+        - { asset: assets/fonts/Overpass-Black.ttf, weight: 900 }

@@ -3,6 +3,7 @@ import '../core/app_localizations.dart';
 import '../core/theme.dart';
 import '../services/app_settings_service.dart';
 import '../services/local_progress_service.dart';
+import '../services/study_plan_service.dart';
 import '../widgets/tx_widgets.dart';
 
 class NotificationsScreen extends StatefulWidget {
@@ -51,7 +52,7 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
         _txt('Yanlışlarını tekrar çözerek zayıf noktalarını kapat.','Herhaal je fouten en sluit je zwakke punten.','Wiederhole Fehler und schließe Wissenslücken.','Review your mistakes and close weak spots.'), TxColors.red));
     }
     if (examDate != null) {
-      final days = examDate.difference(DateTime.now()).inDays + 1;
+      final days = StudyPlanService.daysBetween(DateTime.now(), examDate);
       if (days >= 0) {
         items.add(_Notice('exam-${examDate.toIso8601String().split('T').first}', Icons.event_available_rounded,
           days == 0 ? _txt('Sınav bugün!','Examen vandaag!','Prüfung heute!','Test today!') : _txt('Sınava $days gün kaldı','Nog $days dagen','$days Tage bis zur Prüfung','$days days until your test'),

@@ -38,9 +38,9 @@ class HistoryScreen extends StatelessWidget {
                 const SizedBox(width: 14),
                 Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(_t('${i + 1}. deneme', '${i + 1}e examen', '${i + 1}. Prüfung', 'Full test ${i + 1}'), style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
-                  if (dt != null) Text('${dt.day.toString().padLeft(2, '0')}.${dt.month.toString().padLeft(2, '0')}.${dt.year} • ${dt.hour.toString().padLeft(2, '0')}:${dt.minute.toString().padLeft(2, '0')}', style: const TextStyle(color: TxColors.muted, fontSize: 11)),
+                  if (dt != null) Text('${dt.day.toString().padLeft(2, '0')}.${dt.month.toString().padLeft(2, '0')}.${dt.year} • ${dt.hour.toString().padLeft(2, '0')}:${dt.minute.toString().padLeft(2, '0')}', style: const TextStyle(color: TxColors.muted, fontSize: 12.5)),
                   const SizedBox(height: 8),
-                  Text(_t('$correct doğru • $wrong yanlış • $empty boş', '$correct goed • $wrong fout • $empty leeg', '$correct richtig • $wrong falsch • $empty leer', '$correct correct • $wrong wrong • $empty blank'), style: const TextStyle(fontSize: 12)),
+                  Text(_t('$correct doğru • $wrong yanlış • $empty boş', '$correct goed • $wrong fout • $empty leeg', '$correct richtig • $wrong falsch • $empty leer', '$correct correct • $wrong wrong • $empty blank'), style: const TextStyle(fontSize: 13)),
                 ])),
               ]));
             },

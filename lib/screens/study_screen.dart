@@ -112,7 +112,7 @@ class _StudyScreenState extends State<StudyScreen> {
                 Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text('${profile.localizedCountryName(AppSettingsService.instance.locale)} • ${profile.localizedLicenseLabel(AppSettingsService.instance.locale)}', style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w900)),
                   const SizedBox(height: 3),
-                  Text(profile.localizedFormatNote(AppSettingsService.instance.locale), style: const TextStyle(color: TxColors.muted, fontSize: 11, height: 1.35)),
+                  Text(profile.localizedFormatNote(AppSettingsService.instance.locale), style: const TextStyle(color: TxColors.muted, fontSize: 12.5, height: 1.35)),
                 ])),
               ]),
             ),
@@ -132,7 +132,7 @@ class _StudyScreenState extends State<StudyScreen> {
                   Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(_t('Tam Ders Programı','Volledig lesprogramma','Vollständiger Lernplan','Full Curriculum'), style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
                     const SizedBox(height: 3),
-                    Text(_t('${lessons.length} ayrıntılı ders • ${specs.length} ana konu • ilerlemeni takip et','${lessons.length} uitgebreide lessen • ${specs.length} hoofdonderwerpen • volg je voortgang','${lessons.length} ausführliche Lektionen • ${specs.length} Hauptthemen • Fortschritt verfolgen','${lessons.length} detailed lessons • ${specs.length} main topics • track progress'), style: const TextStyle(color: TxColors.muted, fontSize: 11)),
+                    Text(_t('${lessons.length} ayrıntılı ders • ${specs.length} ana konu • ilerlemeni takip et','${lessons.length} uitgebreide lessen • ${specs.length} hoofdonderwerpen • volg je voortgang','${lessons.length} ausführliche Lektionen • ${specs.length} Hauptthemen • Fortschritt verfolgen','${lessons.length} detailed lessons • ${specs.length} main topics • track progress'), style: const TextStyle(color: TxColors.muted, fontSize: 12.5)),
                   ])),
                   const Icon(Icons.chevron_right_rounded, color: TxColors.blue),
                 ]),
@@ -154,7 +154,7 @@ class _StudyScreenState extends State<StudyScreen> {
                   Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(_t('Hızlı Tekrar Kartları','Snelle herhaalkaarten','Schnelle Lernkarten','Quick Review Cards'), style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
                     SizedBox(height: 3),
-                    Text(_t('Derslerin kritik bilgilerini kart kart tekrar et','Herhaal kernpunten kaart voor kaart','Wichtige Punkte Karte für Karte wiederholen','Review key lesson facts card by card'), style: TextStyle(color: TxColors.muted, fontSize: 11)),
+                    Text(_t('Derslerin kritik bilgilerini kart kart tekrar et','Herhaal kernpunten kaart voor kaart','Wichtige Punkte Karte für Karte wiederholen','Review key lesson facts card by card'), style: TextStyle(color: TxColors.muted, fontSize: 12.5)),
                   ])),
                   Icon(Icons.chevron_right_rounded, color: TxColors.purple),
                 ]),
@@ -176,7 +176,7 @@ class _StudyScreenState extends State<StudyScreen> {
                   Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(_t('Kişisel Çalışma Merkezi','Persoonlijk leercentrum','Persönliches Lernzentrum','Personal Study Center'), style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
                     const SizedBox(height: 3),
-                    Text(_t('Hazırlık skoru • kişiye özel deneme • Son 48 Saat','Gereedheid • persoonlijke test • Laatste 48 Uur','Bereitschaft • persönlicher Test • Letzte 48 Stunden','Readiness • personal test • Final 48 Hours'), style: const TextStyle(color: TxColors.muted, fontSize: 11)),
+                    Text(_t('Hazırlık skoru • kişiye özel deneme • Son 48 Saat','Gereedheid • persoonlijke test • Laatste 48 Uur','Bereitschaft • persönlicher Test • Letzte 48 Stunden','Readiness • personal test • Final 48 Hours'), style: const TextStyle(color: TxColors.muted, fontSize: 12.5)),
                   ])),
                   const Icon(Icons.chevron_right_rounded, color: TxColors.gold),
                 ]),
@@ -198,7 +198,7 @@ class _StudyScreenState extends State<StudyScreen> {
                   Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(_t('Trafik İşaretleri','Verkeersborden','Verkehrszeichen','Traffic Signs'), style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
                     SizedBox(height: 3),
-                    Text(_t('İşaret kütüphanesi • anlamlar • hafıza ipuçları','Bordenbibliotheek • betekenissen • geheugentips','Zeichenbibliothek • Bedeutungen • Merkhilfen','Sign library • meanings • memory tips'), style: TextStyle(color: TxColors.muted, fontSize: 11)),
+                    Text(_t('İşaret kütüphanesi • anlamlar • hafıza ipuçları','Bordenbibliotheek • betekenissen • geheugentips','Zeichenbibliothek • Bedeutungen • Merkhilfen','Sign library • meanings • memory tips'), style: TextStyle(color: TxColors.muted, fontSize: 12.5)),
                   ])),
                   Icon(Icons.chevron_right_rounded, color: TxColors.red),
                 ]),
@@ -231,7 +231,7 @@ class _StudyScreenState extends State<StudyScreen> {
                       wrongs.isEmpty
                           ? _t('Yanlışların oluştuğunda kişisel tekrar setin burada açılır.','Je persoonlijke herhaalset verschijnt hier zodra je fouten hebt.','Dein persönliches Wiederholungsset erscheint hier nach Fehlern.','Your personal review set will appear here once you make mistakes.')
                           : _t('${wrongs.length} yanlış sorundan kişisel tekrar seti hazır.','Persoonlijke set klaar met ${wrongs.length} fouten.','Persönliches Set mit ${wrongs.length} Fehlern ist bereit.','Personal review set ready from ${wrongs.length} mistakes.'),
-                      style: const TextStyle(color: TxColors.muted, fontSize: 12),
+                      style: const TextStyle(color: TxColors.muted, fontSize: 13),
                     ),
                   ])),
                   Icon(wrongs.isEmpty ? Icons.lock_outline_rounded : Icons.play_circle_fill_rounded, color: TxColors.gold),
@@ -317,7 +317,7 @@ class _StudyScreenState extends State<StudyScreen> {
               Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(profile.localizedCategoryLabel(spec.id, AppSettingsService.instance.locale), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900)),
                 const SizedBox(height: 4),
-                Text(meta.join(' • '), style: const TextStyle(color: TxColors.muted, fontSize: 11)),
+                Text(meta.join(' • '), style: const TextStyle(color: TxColors.muted, fontSize: 12.5)),
               ])),
               Text(
                 performance == null ? '—' : '%${(performance * 100).round()}',
@@ -331,9 +331,9 @@ class _StudyScreenState extends State<StudyScreen> {
             ),
             const SizedBox(height: 10),
             Row(children: [
-              Text(attempts == 0 ? _t('Henüz başlanmadı','Nog niet gestart','Noch nicht begonnen','Not started yet') : _t('$attempts cevaplandı','$attempts beantwoord','$attempts beantwortet','$attempts answered'), style: const TextStyle(color: TxColors.muted, fontSize: 11)),
+              Text(attempts == 0 ? _t('Henüz başlanmadı','Nog niet gestart','Noch nicht begonnen','Not started yet') : _t('$attempts cevaplandı','$attempts beantwoord','$attempts beantwortet','$attempts answered'), style: const TextStyle(color: TxColors.muted, fontSize: 12.5)),
               const Spacer(),
-              Text(_t('Dersleri Aç →','Open lessen →','Lektionen öffnen →','Open Lessons →'), style: TextStyle(color: color, fontSize: 11, fontWeight: FontWeight.w800)),
+              Text(_t('Dersleri Aç →','Open lessen →','Lektionen öffnen →','Open Lessons →'), style: TextStyle(color: color, fontSize: 12.5, fontWeight: FontWeight.w800)),
             ]),
           ]),
         ),
@@ -364,7 +364,7 @@ class _StudyScreenState extends State<StudyScreen> {
             const SizedBox(height: 10),
             Text(title, style: const TextStyle(fontWeight: FontWeight.w900)),
             const SizedBox(height: 4),
-            Text(subtitle, textAlign: TextAlign.center, style: const TextStyle(color: TxColors.muted, fontSize: 12)),
+            Text(subtitle, textAlign: TextAlign.center, style: const TextStyle(color: TxColors.muted, fontSize: 13)),
           ]),
         ),
       );
@@ -380,7 +380,7 @@ class _StudyScreenState extends State<StudyScreen> {
           ),
           child: Text(
             text,
-            style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: filter == value ? Colors.white : TxColors.muted),
+            style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: filter == value ? Colors.white : TxColors.muted),
           ),
         ),
       );

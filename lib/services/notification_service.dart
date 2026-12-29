@@ -1,15 +1,15 @@
 import 'package:flutter/foundation.dart';
+import 'package:flutter/painting.dart' show Color;
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
-import 'package:timezone/data/latest_all.dart' as tz;
 import 'package:timezone/timezone.dart' as tz;
 import 'app_settings_service.dart';
+import 'reminder_planner.dart';
 
 class NotificationService {
   NotificationService._();
   static final instance = NotificationService._();
   final FlutterLocalNotificationsPlugin _plugin = FlutterLocalNotificationsPlugin();
   bool _initialized = false;
-  bool _timeZonesInitialized = false;
 
   String _t(String tr, String nl, String de, String en) => switch (AppSettingsService.instance.locale) {
         'nl' => nl,
@@ -18,26 +18,10 @@ class NotificationService {
         _ => tr,
       };
 
-  void _configureTimezone() {
-    if (!_timeZonesInitialized) {
-      tz.initializeTimeZones();
-      _timeZonesInitialized = true;
-    }
-    final zone = switch (AppSettingsService.instance.countryId) {
-      'nl' => 'Europe/Amsterdam',
-      'de' => 'Europe/Berlin',
-      'gb' => 'Europe/London',
-      'us_ca' => 'America/Los_Angeles',
-      _ => 'Europe/Istanbul',
-    };
-    try { tz.setLocalLocation(tz.getLocation(zone)); } catch (_) {}
-  }
-
   Future<void> initialize() async {
     if (kIsWeb) return;
-    _configureTimezone();
     if (_initialized) return;
-    const android = AndroidInitializationSettings('@mipmap/ic_launcher');
+    const android = AndroidInitializationSettings('ic_stat_teorix');
     const darwin = DarwinInitializationSettings();
     const settings = InitializationSettings(android: android, iOS: darwin, macOS: darwin);
     try { await _plugin.initialize(settings); } catch (_) {}
@@ -56,13 +40,15 @@ class NotificationService {
     } catch (_) { return false; }
   }
 
-  NotificationDetails _details() => NotificationDetails(
+  NotificationDetails _details({String? body}) => NotificationDetails(
         android: AndroidNotificationDetails(
           'teorix_study',
           _t('Çalışma Hatırlatıcıları','Studieherinneringen','Lernerinnerungen','Study Reminders'),
           channelDescription: _t('TeoriX çalışma ve sınav hatırlatıcıları','TeoriX studie- en examenherinneringen','TeoriX Lern- und Prüfungserinnerungen','TeoriX study and test reminders'),
           importance: Importance.high,
           priority: Priority.high,
+          color: const Color(0xFFFF3131),
+          styleInformation: body == null ? null : BigTextStyleInformation(body),
         ),
         iOS: const DarwinNotificationDetails(),
       );
@@ -78,30 +64,47 @@ class NotificationService {
     );
   }
 
-  Future<void> scheduleDaily({required int hour, required int minute}) async {
+  static const _first = 7100;
+
+  Future<void> cancelReminders() async {
     if (kIsWeb) return;
     await initialize();
-    _configureTimezone();
+    // 7001: eski sürümlerin her gün aynı metinle tekrarlayan bildirimi.
     await _plugin.cancel(7001);
-    final now = tz.TZDateTime.now(tz.local);
-    var when = tz.TZDateTime(tz.local, now.year, now.month, now.day, hour, minute);
-    if (!when.isAfter(now)) when = when.add(const Duration(days: 1));
-    await _plugin.zonedSchedule(
-      7001,
-      _t('Bugünkü TeoriX hedefin seni bekliyor','Je TeoriX-doel van vandaag wacht','Dein heutiges TeoriX-Ziel wartet','Your TeoriX goal is waiting'),
-      _t('Kısa bir çalışma bile serini korur. Hadi birkaç soru çözelim.','Zelfs een korte sessie houdt je reeks vast. Tijd voor een paar vragen.','Schon eine kurze Einheit hält deine Serie. Zeit für ein paar Fragen.','Even a short session keeps your streak alive. Let’s solve a few questions.'),
-      when,
-      _details(),
-      androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
-      matchDateTimeComponents: DateTimeComponents.time,
-    );
+    for (var i = 0; i < ReminderPlanner.length; i++) {
+      await _plugin.cancel(_first + i);
+    }
   }
 
-  Future<void> cancelDaily() async {
-    if (kIsWeb) return;
-    await initialize();
-    await _plugin.cancel(7001);
+  /// Bildirimleri telefonun kendi saatine göre kurar; kurulan sayıyı döndürür.
+  Future<int> scheduleReminders(List<Reminder> list) async {
+    if (kIsWeb) return 0;
+    await cancelReminders();
+    for (final (i, r) in list.indexed) {
+      await _plugin.zonedSchedule(
+        _first + i,
+        r.title,
+        r.body,
+        // Kesin an verilir: ders ülkesi telefondan farklı saat diliminde olabilir.
+        tz.TZDateTime.from(r.at, tz.UTC),
+        _details(body: r.body),
+        androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+      );
+    }
+    return list.length;
   }
+
+  /// Bildirimler şu an gösterilebiliyor mu? Bilinemiyorsa null.
+  Future<bool?> allowed() async {
+    if (kIsWeb) return null;
+    await initialize();
+    try {
+      return await _plugin.resolvePlatformSpecificImplementation<AndroidFlutterLocalNotificationsPlugin>()?.areNotificationsEnabled();
+    } catch (_) {
+      return null;
+    }
+  }
+
   NotificationDetails _updateDetails() => NotificationDetails(
         android: AndroidNotificationDetails(
           'teorix_updates',

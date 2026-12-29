@@ -103,7 +103,7 @@ class _SmartTeacherSheetState extends State<SmartTeacherSheet> {
               if (translating) const SizedBox(width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2)),
               if (widget.pro) const Padding(
                 padding: EdgeInsets.only(left: 8),
-                child: Text('PRO', style: TextStyle(color: TxColors.gold, fontSize: 10, fontWeight: FontWeight.w900)),
+                child: Text('PRO', style: TextStyle(color: TxColors.gold, fontSize: 12, fontWeight: FontWeight.w900)),
               ),
             ]),
             const SizedBox(height: 12),
@@ -168,7 +168,7 @@ class _SmartTeacherSheetState extends State<SmartTeacherSheet> {
                   ? Padding(
                       padding: const EdgeInsets.only(top: 2, bottom: 10),
                       child: Text('${_t('Kaynak', 'Bron', 'Quelle', 'Source')}: ${q.source}',
-                          style: const TextStyle(color: TxColors.muted, fontSize: 11, height: 1.35)),
+                          style: const TextStyle(color: TxColors.muted, fontSize: 12.5, height: 1.35)),
                     )
                   : const SizedBox.shrink(),
 

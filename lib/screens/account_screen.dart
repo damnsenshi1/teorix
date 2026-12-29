@@ -1,10 +1,12 @@
 import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show TextInput;
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../core/app_localizations.dart';
 import '../core/theme.dart';
 import '../services/app_settings_service.dart';
+import '../services/auth_message.dart';
 import '../services/entitlement_service.dart';
 import '../services/supabase_service.dart';
 import '../services/sync_service.dart';
@@ -20,7 +22,9 @@ class AccountScreen extends StatefulWidget {
 class _AccountScreenState extends State<AccountScreen> {
   final email = TextEditingController();
   final password = TextEditingController();
-  bool register = false;
+  bool register = false, showPassword = false;
+  String? waitingFor;
+  DateTime? backup;
   bool loading = false;
   StreamSubscription<AuthState>? _authSubscription;
 
@@ -35,6 +39,7 @@ class _AccountScreenState extends State<AccountScreen> {
   @override
   void initState() {
     super.initState();
+    unawaited(_loadBackup());
     final client = SupabaseService.client;
     if (client != null) {
       _authSubscription = client.auth.onAuthStateChange.listen(
@@ -62,7 +67,13 @@ class _AccountScreenState extends State<AccountScreen> {
     super.dispose();
   }
 
+  Future<void> _loadBackup() async {
+    final at = await SyncService.lastBackup();
+    if (mounted) setState(() => backup = at);
+  }
+
   Future<void> _submit() async {
+    FocusScope.of(context).unfocus();
     if (email.text.trim().isEmpty || password.text.length < 6) {
       _snack(_t('Geçerli e-posta ve en az 6 karakter şifre gir.','Vul een geldig e-mailadres en een wachtwoord van minimaal 6 tekens in.','Gib eine gültige E-Mail und ein Passwort mit mindestens 6 Zeichen ein.','Enter a valid email and a password of at least 6 characters.'));
       return;
@@ -74,24 +85,32 @@ class _AccountScreenState extends State<AccountScreen> {
     if (!mounted) return;
     setState(() => loading = false);
     if (error != null) {
-      _snack(error == 'cloud_not_configured'
-          ? _t('Bulut hesabı henüz bağlanmadı. bulut ayarları eklendiğinde burası aktif olacak.','Cloud account is nog niet geconfigureerd.','Cloud-Konto ist noch nicht konfiguriert.','Cloud account is not configured yet.')
-          : error == 'connection_error'
-              ? _t('Bağlantı kurulamadı.','Verbinding mislukt.','Verbindung fehlgeschlagen.','Connection failed.')
-              : error);
+      _snack(authMessage(error));
+      return;
+    }
+    TextInput.finishAutofillContext();
+    if (!SupabaseService.signedInPermanently) {
+      // Onay e-postası bekleniyor; ekran ne yapılacağını açıkça gösterir.
+      setState(() => waitingFor = email.text.trim());
       return;
     }
     await EntitlementService.instance.identifySupabaseUser();
     await SyncService.syncAfterSignIn();
+    await _loadBackup();
     if (!mounted) return;
     _snack(register
-        ? _t('Hesabın oluşturuldu. E-posta doğrulaması açıksa gelen kutunu kontrol et.','Account aangemaakt. Controleer je e-mail als bevestiging is ingeschakeld.','Konto erstellt. Prüfe deine E-Mail, falls Bestätigung aktiv ist.','Account created. Check your email if confirmation is enabled.')
-        : _t('Hesabına giriş yapıldı ve ilerlemen yedeklendi.','Je bent ingelogd en je voortgang is opgeslagen.','Angemeldet und Fortschritt gesichert.','Signed in and progress backed up.'));
-    if (widget.onboarding && SupabaseService.signedInPermanently) {
-      Navigator.pop(context, true);
+        ? _t('Hesabın hazır, ilerlemen yedekleniyor.','Je account is klaar en je voortgang wordt opgeslagen.','Dein Konto ist bereit, dein Fortschritt wird gesichert.','Your account is ready and your progress is backed up.')
+        : _t('Giriş yapıldı, ilerlemen eşitlendi.','Ingelogd en voortgang gesynchroniseerd.','Angemeldet und Fortschritt abgeglichen.','Signed in and progress synced.'));
+    if (widget.onboarding) {
+      // Giriş dinleyicisi ekranı kapatır.
       return;
     }
     setState(() {});
+  }
+
+  Future<void> _resend() async {
+    final error = await SupabaseService.resendConfirmation(waitingFor!);
+    if (mounted) _snack(error == null ? _t('Onay e-postası yeniden gönderildi.','De bevestigingsmail is opnieuw verzonden.','Die Bestätigungsmail wurde erneut gesendet.','The confirmation email was sent again.') : authMessage(error));
   }
 
   Future<void> _forgotPassword() async {
@@ -105,9 +124,7 @@ class _AccountScreenState extends State<AccountScreen> {
     if (!mounted) return;
     setState(() => loading = false);
     if (error != null) {
-      _snack(error == 'connection_error'
-          ? _t('Bağlantı kurulamadı.','Verbinding mislukt.','Verbindung fehlgeschlagen.','Connection failed.')
-          : error);
+      _snack(authMessage(error));
       return;
     }
     _snack(_t('Şifre yenileme bağlantısı e-postana gönderildi.','De link om je wachtwoord te resetten is verzonden.','Der Link zum Zurücksetzen des Passworts wurde gesendet.','Password reset link sent to your email.'));
@@ -119,11 +136,7 @@ class _AccountScreenState extends State<AccountScreen> {
     if (!mounted) return;
     setState(() => loading = false);
     if (error != null) {
-      _snack(error == 'cloud_not_configured'
-          ? _t('Bulut hesabı henüz bağlanmadı.','Cloudaccount is nog niet geconfigureerd.','Cloud-Konto ist noch nicht konfiguriert.','Cloud account is not configured yet.')
-          : error == 'connection_error'
-              ? _t('Bağlantı kurulamadı.','Verbinding mislukt.','Verbindung fehlgeschlagen.','Connection failed.')
-              : error);
+      _snack(authMessage(error));
       return;
     }
     if (SupabaseService.signedInPermanently) {
@@ -151,11 +164,7 @@ class _AccountScreenState extends State<AccountScreen> {
     if (!mounted) return;
     setState(() => loading = false);
     if (error != null) {
-      _snack(error == 'cloud_not_configured'
-          ? _t('Bulut hesabı henüz bağlanmadı.','Cloudaccount is nog niet geconfigureerd.','Cloud-Konto ist noch nicht konfiguriert.','Cloud account is not configured yet.')
-          : error == 'connection_error'
-              ? _t('Bağlantı kurulamadı.','Verbinding mislukt.','Verbindung fehlgeschlagen.','Connection failed.')
-              : error);
+      _snack(authMessage(error));
       return;
     }
     if (SupabaseService.signedInPermanently) {
@@ -225,6 +234,8 @@ class _AccountScreenState extends State<AccountScreen> {
     setState(() {});
   }
 
+  String _when(DateTime d) => '${d.day.toString().padLeft(2, '0')}.${d.month.toString().padLeft(2, '0')} ${d.hour.toString().padLeft(2, '0')}:${d.minute.toString().padLeft(2, '0')}';
+
   void _snack(String value) => ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(value)));
 
   @override
@@ -234,7 +245,7 @@ class _AccountScreenState extends State<AccountScreen> {
     final permanent = SupabaseService.signedInPermanently;
     return Scaffold(
       appBar: AppBar(title: Text(TxText.t('cloud_progress'))),
-      body: ListView(
+      body: AutofillGroup(child: ListView(
         padding: const EdgeInsets.all(16),
         children: [
           TxCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -254,8 +265,33 @@ class _AccountScreenState extends State<AccountScreen> {
           const SizedBox(height: 12),
           if (!configured)
             TxCard(child: Text(_t('Geliştirme modunda bulut ayarları boş. Uygulama yerel olarak tam çalışır; bulut anahtarlarını eklediğinde hesap ekranı otomatik aktif olur.','Cloudinstellingen zijn leeg in development. De app blijft lokaal werken.','Cloud-Einstellungen sind im Development leer. Die App funktioniert lokal weiter.','Cloud settings are empty in development. The app remains fully usable locally.'), style: const TextStyle(color: TxColors.muted, height: 1.45)))
-          else if (permanent) ...[
-            FilledButton.icon(onPressed: () async { _snack(await SyncService.uploadProgress()); }, icon: const Icon(Icons.cloud_upload_outlined), label: Text(_t('Şimdi Yedekle','Nu back-uppen','Jetzt sichern','Back Up Now'))),
+          else if (waitingFor != null && !permanent) ...[
+            TxEmpty(
+              icon: Icons.mark_email_unread_outlined,
+              title: _t('E-postanı kontrol et','Controleer je e-mail','Prüfe deine E-Mail','Check your email'),
+              body: _t('$waitingFor adresine bir onay bağlantısı gönderdik. Bağlantıya bu telefonda dokunursan TeoriX kendiliğinden açılır.','We hebben een bevestigingslink gestuurd naar $waitingFor. Open de link op deze telefoon en TeoriX start vanzelf.','Wir haben einen Bestätigungslink an $waitingFor geschickt. Öffne ihn auf diesem Handy, dann startet TeoriX von selbst.','We sent a confirmation link to $waitingFor. Open it on this phone and TeoriX starts by itself.'),
+              action: _t('Tekrar gönder','Opnieuw sturen','Erneut senden','Send again'),
+              onAction: _resend,
+            ),
+            TextButton(onPressed: () => setState(() { waitingFor = null; register = false; }), child: Text(_t('Onayladım, giriş yap','Bevestigd, inloggen','Bestätigt, anmelden','Confirmed, sign in'))),
+          ] else if (permanent) ...[
+            Padding(
+              padding: const EdgeInsets.only(bottom: 14),
+              child: Text(
+                backup == null
+                    ? _t('Bu ülke için henüz yedek yok. Çalışman bitince kendiliğinden yedeklenir.','Nog geen back-up voor dit land. Na je oefening gebeurt dat vanzelf.','Noch keine Sicherung für dieses Land. Nach dem Lernen passiert sie automatisch.','No backup for this country yet. It happens by itself after you study.')
+                    : _t('Son yedek: ${_when(backup!)}. Çalışman bitince kendiliğinden yenilenir.','Laatste back-up: ${_when(backup!)}. Wordt vanzelf vernieuwd na je oefening.','Letzte Sicherung: ${_when(backup!)}. Wird nach dem Lernen automatisch erneuert.','Last backup: ${_when(backup!)}. Refreshes by itself after you study.'),
+                style: const TextStyle(color: TxColors.muted, height: 1.4),
+              ),
+            ),
+            FilledButton.icon(onPressed: loading ? null : () async {
+              setState(() => loading = true);
+              final message = await SyncService.uploadProgress();
+              await _loadBackup();
+              if (!mounted) return;
+              setState(() => loading = false);
+              _snack(message);
+            }, icon: const Icon(Icons.cloud_upload_outlined), label: Text(_t('Şimdi Yedekle','Nu back-uppen','Jetzt sichern','Back Up Now'))),
             const SizedBox(height: 10),
             OutlinedButton.icon(onPressed: () async { _snack(await SyncService.restoreProgress()); }, icon: const Icon(Icons.cloud_download_outlined), label: Text(_t('Buluttan Geri Yükle','Herstellen uit cloud','Aus Cloud wiederherstellen','Restore from Cloud'))),
             const SizedBox(height: 10),
@@ -270,7 +306,8 @@ class _AccountScreenState extends State<AccountScreen> {
           ] else ...[
             FilledButton.icon(
               onPressed: loading ? null : _google,
-              icon: const Icon(Icons.g_mobiledata_rounded, size: 28),
+              style: FilledButton.styleFrom(backgroundColor: Colors.white, foregroundColor: const Color(0xFF1F1F1F)),
+              icon: const Icon(Icons.login_rounded, size: 21),
               label: Text(_t('Google ile Devam Et','Doorgaan met Google','Mit Google fortfahren','Continue with Google')),
             ),
             if (!kIsWeb && defaultTargetPlatform == TargetPlatform.iOS) ...[
@@ -287,7 +324,7 @@ class _AccountScreenState extends State<AccountScreen> {
               const Expanded(child: Divider()),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 10),
-                child: Text(_t('veya','of','oder','or'), style: const TextStyle(color: TxColors.muted, fontSize: 11)),
+                child: Text(_t('veya','of','oder','or'), style: const TextStyle(color: TxColors.muted, fontSize: 12.5)),
               ),
               const Expanded(child: Divider()),
             ]),
@@ -301,9 +338,9 @@ class _AccountScreenState extends State<AccountScreen> {
               onSelectionChanged: (v) => setState(() => register = v.first),
             ),
             const SizedBox(height: 14),
-            TextField(controller: email, keyboardType: TextInputType.emailAddress, decoration: InputDecoration(labelText: _t('E-posta','E-mail','E-Mail','Email'))),
+            TextField(controller: email, keyboardType: TextInputType.emailAddress, textInputAction: TextInputAction.next, autofillHints: const [AutofillHints.email], autocorrect: false, decoration: InputDecoration(labelText: _t('E-posta','E-mail','E-Mail','Email'))),
             const SizedBox(height: 10),
-            TextField(controller: password, obscureText: true, decoration: InputDecoration(labelText: _t('Şifre','Wachtwoord','Passwort','Password'))),
+            TextField(controller: password, obscureText: !showPassword, textInputAction: TextInputAction.done, onSubmitted: (_) => loading ? null : _submit(), autofillHints: [register ? AutofillHints.newPassword : AutofillHints.password], decoration: InputDecoration(labelText: _t('Şifre','Wachtwoord','Passwort','Password'), helperText: register ? _t('En az 6 karakter','Minimaal 6 tekens','Mindestens 6 Zeichen','At least 6 characters') : null, suffixIcon: IconButton(tooltip: _t('Şifreyi göster','Wachtwoord tonen','Passwort anzeigen','Show password'), onPressed: () => setState(() => showPassword = !showPassword), icon: Icon(showPassword ? Icons.visibility_off_outlined : Icons.visibility_outlined)))),
             if (!register)
               Align(
                 alignment: Alignment.centerRight,
@@ -316,7 +353,7 @@ class _AccountScreenState extends State<AccountScreen> {
             FilledButton(onPressed: loading ? null : _submit, child: loading ? const SizedBox(width: 22, height: 22, child: CircularProgressIndicator(strokeWidth: 2)) : Text(register ? _t('Hesap Oluştur','Account maken','Konto erstellen','Create Account') : _t('Giriş Yap','Inloggen','Anmelden','Sign In'))),
           ],
         ],
-      ),
+      )),
     );
   }
 }

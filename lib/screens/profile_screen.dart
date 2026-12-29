@@ -8,7 +8,9 @@ import '../services/ad_service.dart';
 import '../services/local_progress_service.dart';
 import '../services/sync_service.dart';
 import '../services/supabase_service.dart';
+import '../services/app_update_service.dart';
 import '../widgets/tx_widgets.dart';
+import 'tour_screen.dart';
 import 'account_screen.dart';
 import 'exam_plan_screen.dart';
 import 'history_screen.dart';
@@ -127,7 +129,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         SupabaseService.signedInPermanently
                             ? _t('Hesabın korunuyor ve yedeklenebiliyor.','Je account is beveiligd en kan worden geback-upt.','Dein Konto ist gesichert und kann synchronisiert werden.','Your account is protected and can be backed up.')
                             : _t('Misafir kullanım • ilerleme bu cihazda tutulur','Gastmodus • voortgang staat op dit apparaat','Gastmodus • Fortschritt ist auf diesem Gerät','Guest mode • progress is stored on this device'),
-                        style: const TextStyle(color: TxColors.muted, fontSize: 12),
+                        style: const TextStyle(color: TxColors.muted, fontSize: 13),
                       ),
                       const SizedBox(height: 6),
                       Text(_planLabel, style: TextStyle(color: pro ? TxColors.gold : plus ? TxColors.blue : TxColors.muted, fontWeight: FontWeight.w900)),
@@ -158,7 +160,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         pro
                             ? _t('Gelişmiş çalışma araçları ve reklamsız kullanım açık.','Geavanceerde studietools en geen advertenties.','Erweiterte Lerntools und werbefrei.','Advanced study tools and ad-free use are active.')
                             : _t('Plus tek seferlik; Pro gelişmiş kişisel çalışma araçları sunar.','Plus is eenmalig; Pro biedt geavanceerde persoonlijke tools.','Plus ist einmalig; Pro bietet erweiterte persönliche Lerntools.','Plus is one-time; Pro adds advanced personal study tools.'),
-                        style: const TextStyle(color: Colors.white70, fontSize: 12),
+                        style: const TextStyle(color: Colors.white70, fontSize: 13),
                       ),
                     ])),
                     const Icon(Icons.chevron_right),
@@ -166,6 +168,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 ),
               ),
               const SizedBox(height: 12),
+              _tile(Icons.play_circle_outline_rounded, _t('Nasıl çalışır?','Hoe werkt het?','So funktioniert es','How it works'), _t('Bir dakikalık 3D tur','3D-tour van een minuut','3D-Tour in einer Minute','One-minute 3D tour'), () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const TourScreen()))),
               _tile(Icons.badge_outlined, TxText.t('edit_name'), name, _editName),
               _tile(
                 Icons.public_rounded,
@@ -211,6 +214,10 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   }
                   final earned = await AdService.instance.showRewarded();
                   if (earned) await LocalProgressService().unlockExtraExamToday();
+                  if (!context.mounted) return;
+                  ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(earned
+                      ? _t('Bugün için bir tam deneme hakkı eklendi.','Er is vandaag één extra examen toegevoegd.','Für heute wurde eine zusätzliche Prüfung freigeschaltet.','One extra full test was added for today.')
+                      : _t('Şu an gösterilecek reklam yok. Biraz sonra tekrar dene.','Er is nu geen advertentie. Probeer het straks opnieuw.','Gerade ist keine Werbung verfügbar. Versuche es später erneut.','No ad is available right now. Try again shortly.'))));
                 }),
               _tile(Icons.notifications_active_outlined, TxText.t('study_reminders'), _t('Günlük çalışma saatini ayarla','Stel je dagelijkse studietijd in','Tägliche Lernzeit einstellen','Set your daily study time'), () => Navigator.push(context, MaterialPageRoute(builder: (_) => const ReminderScreen()))),
               _tile(Icons.cloud_upload_outlined, _t('Şimdi Yedekle','Nu back-uppen','Jetzt sichern','Back Up Now'), _t('Mevcut ülke ilerlemesini hesabına kaydet','Sla de voortgang van dit land op','Fortschritt dieses Landes sichern','Save this country progress to your account'), () async {
@@ -222,7 +229,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
               _tile(Icons.privacy_tip_outlined, _t('Gizlilik & Kullanım','Privacy & Gebruik','Datenschutz & Nutzung','Privacy & Use'), _t('İçerik, veriler ve reklam yaklaşımımız','Inhoud, gegevens en advertenties','Inhalte, Daten und Werbung','Content, data and advertising approach'), () => Navigator.push(context, MaterialPageRoute(builder: (_) => const LegalScreen()))),
               _tile(Icons.help_outline_rounded, _t('Yardım & Destek','Hulp & Ondersteuning','Hilfe & Support','Help & Support'), _t('SSS, soru bildirimi ve destek','FAQ, vragen melden en support','FAQ, Fragen melden und Support','FAQ, question reports and support'), () => Navigator.push(context, MaterialPageRoute(builder: (_) => const SupportScreen()))),
               const SizedBox(height: 18),
-              const Center(child: Text('TeoriX • Senshi Labs • v1.3.2 Beta', style: TextStyle(color: TxColors.muted, fontSize: 12))),
+              Center(child: Text('TeoriX ${AppUpdateService.instance.currentVersion} (${AppUpdateService.instance.currentBuild}), Senshi Labs', style: const TextStyle(color: TxColors.muted, fontSize: 13))),
             ],
           ),
         ),
@@ -236,7 +243,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             onTap: onTap,
             leading: Icon(icon, color: TxColors.muted),
             title: Text(title, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14)),
-            subtitle: Text(subtitle, style: const TextStyle(color: TxColors.muted, fontSize: 11)),
+            subtitle: Text(subtitle, style: const TextStyle(color: TxColors.muted, fontSize: 12.5)),
             trailing: const Icon(Icons.chevron_right_rounded, color: TxColors.muted),
           ),
         ),

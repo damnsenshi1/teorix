@@ -48,6 +48,14 @@ jobs:
         continue-on-error: true
         run: set -o pipefail; flutter test 2>&1 | tee test.log
 
+      - name: 3D scenes on the phone renderer (Impeller)
+        id: motor
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          flutter test --enable-impeller test/motor_test.dart 2>&1 | tee motor.log
+          if grep -q ImpellerValidation motor.log; then echo "Impeller validation error"; exit 1; fi
+
       - name: content validation (report)
         continue-on-error: true
         run: python3 tools/validate_content.py 2>&1 | tee content.log
@@ -102,7 +110,7 @@ jobs:
           api-level: 34
           arch: x86_64
           target: google_apis
-          disable-animations: true
+          disable-animations: false
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
           script: bash tools/ci_smoke.sh build/app/outputs/flutter-apk/app-direct-release.apk
 
@@ -122,6 +130,7 @@ jobs:
             echo "pubget=${{ steps.pubget.outcome }}"
             echo "analyze=${{ steps.analyze.outcome }}"
             echo "test=${{ steps.test.outcome }}"
+            echo "motor=${{ steps.motor.outcome }}"
             echo "apk=${{ steps.apk.outcome }}"
             echo "release_apk=${{ steps.relapk.outcome }}"
             echo "smoke=${{ steps.smoke.outcome }}"
@@ -135,5 +144,5 @@ jobs:
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci-sonuc
 
       - name: Fail if any step failed
-        if: steps.pubget.outcome != 'success' || steps.analyze.outcome != 'success' || steps.test.outcome != 'success' || steps.apk.outcome != 'success' || steps.relapk.outcome != 'success' || steps.smoke.outcome != 'success'
+        if: steps.pubget.outcome != 'success' || steps.analyze.outcome != 'success' || steps.test.outcome != 'success' || steps.motor.outcome != 'success' || steps.apk.outcome != 'success' || steps.relapk.outcome != 'success' || steps.smoke.outcome != 'success'
         run: exit 1

@@ -93,7 +93,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                   const Spacer(),
                   const Icon(Icons.schedule_rounded, size: 16, color: TxColors.muted),
                   const SizedBox(width: 5),
-                  Text(TxText.pick('${lesson.minutes} dk','${lesson.minutes} min','${lesson.minutes} Min.','${lesson.minutes} min'), style: const TextStyle(color: TxColors.muted, fontSize: 12)),
+                  Text(TxText.pick('${lesson.minutes} dk','${lesson.minutes} min','${lesson.minutes} Min.','${lesson.minutes} min'), style: const TextStyle(color: TxColors.muted, fontSize: 13)),
                 ]),
                 const SizedBox(height: 18),
                 Text(lesson.title, style: const TextStyle(fontSize: 25, fontWeight: FontWeight.w900)),
@@ -104,7 +104,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                   Row(children: [
                     const Icon(Icons.insights_rounded, color: TxColors.green, size: 18),
                     const SizedBox(width: 7),
-                    Text(TxText.pick('$attempts cevap • %${((rate ?? 0) * 100).round()} başarı','$attempts antwoorden • ${((rate ?? 0) * 100).round()}% score','$attempts Antworten • ${((rate ?? 0) * 100).round()}% Erfolg','$attempts answers • ${((rate ?? 0) * 100).round()}% score'), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800)),
+                    Text(TxText.pick('$attempts cevap • %${((rate ?? 0) * 100).round()} başarı','$attempts antwoorden • ${((rate ?? 0) * 100).round()}% score','$attempts Antworten • ${((rate ?? 0) * 100).round()}% Erfolg','$attempts answers • ${((rate ?? 0) * 100).round()}% score'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800)),
                   ]),
                 ],
               ]),
@@ -145,7 +145,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                 child: Row(children: [
                   const Icon(Icons.error_outline_rounded, color: TxColors.red),
                   const SizedBox(width: 10),
-                  Expanded(child: Text(TxText.pick('Bu derste ${lessonWrongIds.length} yanlış sorun var. Önce onları kapatabilirsin.','Je hebt ${lessonWrongIds.length} fouten in deze les. Werk die eerst weg.','Du hast ${lessonWrongIds.length} Fehler in dieser Lektion. Arbeite sie zuerst auf.','You have ${lessonWrongIds.length} mistakes in this lesson. You can clear those first.'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 12, height: 1.35))),
+                  Expanded(child: Text(TxText.pick('Bu derste ${lessonWrongIds.length} yanlış sorun var. Önce onları kapatabilirsin.','Je hebt ${lessonWrongIds.length} fouten in deze les. Werk die eerst weg.','Du hast ${lessonWrongIds.length} Fehler in dieser Lektion. Arbeite sie zuerst auf.','You have ${lessonWrongIds.length} mistakes in this lesson. You can clear those first.'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13, height: 1.35))),
                 ]),
               ),
               const SizedBox(height: 9),
@@ -189,7 +189,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
               ),
             ],
             const SizedBox(height: 12),
-            Text(TxText.pick('TeoriX içeriği ${profile.examAuthority} kapsamındaki konuları çalışmayı kolaylaştırmak için hazırlanmış özgün eğitim içeriğidir; resmî sınav soru bankasının kopyası değildir.','TeoriX-inhoud is originele studie-inhoud voor onderwerpen binnen ${profile.examAuthority}; het is geen kopie van een officiële examenvragenbank.','TeoriX-Inhalte sind eigene Lerninhalte für Themen im Bereich ${profile.examAuthority}; sie sind keine Kopie eines amtlichen Fragenkatalogs.','TeoriX content is original study material for topics covered by ${profile.examAuthority}; it is not a copy of an official test question bank.'), style: TextStyle(color: TxColors.muted, fontSize: 11, height: 1.4)),
+            Text(TxText.pick('TeoriX içeriği ${profile.examAuthority} kapsamındaki konuları çalışmayı kolaylaştırmak için hazırlanmış özgün eğitim içeriğidir; resmî sınav soru bankasının kopyası değildir.','TeoriX-inhoud is originele studie-inhoud voor onderwerpen binnen ${profile.examAuthority}; het is geen kopie van een officiële examenvragenbank.','TeoriX-Inhalte sind eigene Lerninhalte für Themen im Bereich ${profile.examAuthority}; sie sind keine Kopie eines amtlichen Fragenkatalogs.','TeoriX content is original study material for topics covered by ${profile.examAuthority}; it is not a copy of an official test question bank.'), style: TextStyle(color: TxColors.muted, fontSize: 12.5, height: 1.4)),
           ],
         ),
       ),
@@ -208,7 +208,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
   Widget _badge(String text, Color color) => Container(
         padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
         decoration: BoxDecoration(color: color.withValues(alpha: .15), borderRadius: BorderRadius.circular(99)),
-        child: Text(text, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontSize: 10, fontWeight: FontWeight.w800)),
+        child: Text(text, overflow: TextOverflow.ellipsis, style: TextStyle(color: color, fontSize: 12, fontWeight: FontWeight.w800)),
       );
 
   String _pretty(String value) => profile.localizedCategoryLabel(value, AppSettingsService.instance.locale);
