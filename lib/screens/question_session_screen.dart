@@ -436,7 +436,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
             ],
           ]))),
           Padding(padding: const EdgeInsets.fromLTRB(16, 8, 16, 16), child: Row(children: [
-            Expanded(child: OutlinedButton.icon(onPressed: index == 0 ? null : () => setState(() => index--), icon: const Icon(Icons.chevron_left), label: Text(_t('Geri','Terug','Zurück','Back')))), const SizedBox(width: 10),
+            Expanded(child: OutlinedButton.icon(onPressed: index == 0 ? null : () => setState(() => index--), style: OutlinedButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 8)), icon: const Icon(Icons.chevron_left), label: FittedBox(fit: BoxFit.scaleDown, child: Text(_t('Geri','Terug','Zurück','Back'), maxLines: 1)))), const SizedBox(width: 10),
             Expanded(flex: 2, child: FilledButton(onPressed: widget.examMode || selected != null ? _next : null, child: Text(index == questions.length - 1 ? (widget.examMode ? _t('Sınavı Bitir','Examen afronden','Prüfung beenden','Finish Test') : _t('Bitir','Afronden','Beenden','Finish')) : _t('İleri','Volgende','Weiter','Next')))),
           ])),
         ]),
