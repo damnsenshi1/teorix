@@ -8292,5 +8292,3701 @@
   ],
   "visual_key": null,
   "penalty_points": 2
+ },
+ {
+  "id": "en_us_ca_levha_stop_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "No pedestrian crossing",
+   "STOP",
+   "Do not pass",
+   "No right turn"
+  ],
+  "correct_index": 1,
+  "explanation": "STOP: Make a full stop before the crosswalk or limit line, then go when it is safe.",
+  "rule": "STOP: Make a full stop before the crosswalk or limit line, then go when it is safe.",
+  "option_notes": [
+   "Wrong. “No pedestrian crossing” is a different sign: Pedestrians may not cross here.",
+   "Correct. Make a full stop before the crosswalk or limit line, then go when it is safe.",
+   "Wrong. “Do not pass” is a different sign: You may not pass other vehicles from here on.",
+   "Wrong. “No right turn” is a different sign: You may not turn right here."
+  ],
+  "tip": "Eight sides = full stop.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R1-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "stop"
+ },
+ {
+  "id": "en_us_ca_levha_stop_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Do not drive into this road or ramp from this side.",
+   "Make a full stop before the crosswalk or limit line, then go when it is safe.",
+   "You are driving against traffic: stop, back up or turn around when it is safe.",
+   "Only vehicles with at least the number of people shown may use this lane during posted hours."
+  ],
+  "correct_index": 1,
+  "explanation": "STOP: Make a full stop before the crosswalk or limit line, then go when it is safe.",
+  "rule": "STOP: Make a full stop before the crosswalk or limit line, then go when it is safe.",
+  "option_notes": [
+   "Wrong. That is what the sign “DO NOT ENTER” tells you, not this one.",
+   "Correct. Make a full stop before the crosswalk or limit line, then go when it is safe.",
+   "Wrong. That is what the sign “WRONG WAY” tells you, not this one.",
+   "Wrong. That is what the sign “Carpool (HOV) lane” tells you, not this one."
+  ],
+  "tip": "Eight sides = full stop.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R1-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "stop"
+ },
+ {
+  "id": "en_us_ca_levha_all_way_ad",
+  "lesson_id": "ca_rr_01",
+  "category": "Road Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "Do not pass",
+   "One way",
+   "All-way stop plate",
+   "WRONG WAY"
+  ],
+  "correct_index": 2,
+  "explanation": "All-way stop plate: Every direction must stop; the vehicle that arrives first goes first.",
+  "rule": "All-way stop plate: Every direction must stop; the vehicle that arrives first goes first.",
+  "option_notes": [
+   "Wrong. “Do not pass” is a different sign: You may not pass other vehicles from here on.",
+   "Wrong. “One way” is a different sign: All traffic moves only in the direction of the arrow.",
+   "Correct. Every direction must stop; the vehicle that arrives first goes first.",
+   "Wrong. “WRONG WAY” is a different sign: You are driving against traffic: stop, back up or turn around when it is safe."
+  ],
+  "tip": "ALL WAY = everyone takes turns.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R1-3P",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "all_way"
+ },
+ {
+  "id": "en_us_ca_levha_all_way_anlam",
+  "lesson_id": "ca_rr_01",
+  "category": "Road Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You are about to cross two one-way roadways separated by a median.",
+   "Pass the island or divider on the right.",
+   "Every direction must stop; the vehicle that arrives first goes first.",
+   "You are driving against traffic: stop, back up or turn around when it is safe."
+  ],
+  "correct_index": 2,
+  "explanation": "All-way stop plate: Every direction must stop; the vehicle that arrives first goes first.",
+  "rule": "All-way stop plate: Every direction must stop; the vehicle that arrives first goes first.",
+  "option_notes": [
+   "Wrong. That is what the sign “Divided highway crossing” tells you, not this one.",
+   "Wrong. That is what the sign “Keep right” tells you, not this one.",
+   "Correct. Every direction must stop; the vehicle that arrives first goes first.",
+   "Wrong. That is what the sign “WRONG WAY” tells you, not this one."
+  ],
+  "tip": "ALL WAY = everyone takes turns.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R1-3P",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "all_way"
+ },
+ {
+  "id": "en_us_ca_levha_yield_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "No right turn",
+   "Two-way left turn lane",
+   "YIELD",
+   "Do not pass"
+  ],
+  "correct_index": 2,
+  "explanation": "YIELD: Slow down and be ready to stop to let vehicles, bicyclists and pedestrians pass.",
+  "rule": "YIELD: Slow down and be ready to stop to let vehicles, bicyclists and pedestrians pass.",
+  "option_notes": [
+   "Wrong. “No right turn” is a different sign: You may not turn right here.",
+   "Wrong. “Two-way left turn lane” is a different sign: The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+   "Correct. Slow down and be ready to stop to let vehicles, bicyclists and pedestrians pass.",
+   "Wrong. “Do not pass” is a different sign: You may not pass other vehicles from here on."
+  ],
+  "tip": "Three sides, point down = let them pass.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R1-2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "yield"
+ },
+ {
+  "id": "en_us_ca_levha_yield_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You may not pass other vehicles from here on.",
+   "This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
+   "Slow down and be ready to stop to let vehicles, bicyclists and pedestrians pass.",
+   "The tracks are here: yield to trains and stop when lights flash or a train is near."
+  ],
+  "correct_index": 2,
+  "explanation": "YIELD: Slow down and be ready to stop to let vehicles, bicyclists and pedestrians pass.",
+  "rule": "YIELD: Slow down and be ready to stop to let vehicles, bicyclists and pedestrians pass.",
+  "option_notes": [
+   "Wrong. That is what the sign “Do not pass” tells you, not this one.",
+   "Wrong. That is what the sign “Bike lane” tells you, not this one.",
+   "Correct. Slow down and be ready to stop to let vehicles, bicyclists and pedestrians pass.",
+   "Wrong. That is what the sign “Railroad crossbuck” tells you, not this one."
+  ],
+  "tip": "Three sides, point down = let them pass.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R1-2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "yield"
+ },
+ {
+  "id": "en_us_ca_levha_no_entry_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Railroad crossbuck",
+   "No U-turn",
+   "YIELD",
+   "DO NOT ENTER"
+  ],
+  "correct_index": 3,
+  "explanation": "DO NOT ENTER: Do not drive into this road or ramp from this side.",
+  "rule": "DO NOT ENTER: Do not drive into this road or ramp from this side.",
+  "option_notes": [
+   "Wrong. “Railroad crossbuck” is a different sign: The tracks are here: yield to trains and stop when lights flash or a train is near.",
+   "Wrong. “No U-turn” is a different sign: You may not make a U-turn here; a left turn may still be allowed.",
+   "Wrong. “YIELD” is a different sign: Slow down and be ready to stop to let vehicles, bicyclists and pedestrians pass.",
+   "Correct. Do not drive into this road or ramp from this side."
+  ],
+  "tip": "White bar on red = turn around.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R5-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_entry"
+ },
+ {
+  "id": "en_us_ca_levha_no_entry_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "If you drive slower than the traffic around you, use the right lane.",
+   "Slow down and be ready to stop to let vehicles, bicyclists and pedestrians pass.",
+   "Do not drive into this road or ramp from this side.",
+   "Wait for the green light before turning, even after a full stop."
+  ],
+  "correct_index": 2,
+  "explanation": "DO NOT ENTER: Do not drive into this road or ramp from this side.",
+  "rule": "DO NOT ENTER: Do not drive into this road or ramp from this side.",
+  "option_notes": [
+   "Wrong. That is what the sign “Slower traffic keep right” tells you, not this one.",
+   "Wrong. That is what the sign “YIELD” tells you, not this one.",
+   "Correct. Do not drive into this road or ramp from this side.",
+   "Wrong. That is what the sign “No turn on red” tells you, not this one."
+  ],
+  "tip": "White bar on red = turn around.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R5-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_entry"
+ },
+ {
+  "id": "en_us_ca_levha_wrong_way_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "WRONG WAY",
+   "Left turn yield on green",
+   "All-way stop plate",
+   "No bicycles"
+  ],
+  "correct_index": 0,
+  "explanation": "WRONG WAY: You are driving against traffic: stop, back up or turn around when it is safe.",
+  "rule": "WRONG WAY: You are driving against traffic: stop, back up or turn around when it is safe.",
+  "option_notes": [
+   "Correct. You are driving against traffic: stop, back up or turn around when it is safe.",
+   "Wrong. “Left turn yield on green” is a different sign: You may turn left on a round green light, but oncoming traffic goes first.",
+   "Wrong. “All-way stop plate” is a different sign: Every direction must stop; the vehicle that arrives first goes first.",
+   "Wrong. “No bicycles” is a different sign: Bicyclists may not use this road or path."
+  ],
+  "tip": "If you see it, you are facing traffic.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R5-1a",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "wrong_way"
+ },
+ {
+  "id": "en_us_ca_levha_wrong_way_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You are driving against traffic: stop, back up or turn around when it is safe.",
+   "The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+   "You are about to cross two one-way roadways separated by a median.",
+   "Every direction must stop; the vehicle that arrives first goes first."
+  ],
+  "correct_index": 0,
+  "explanation": "WRONG WAY: You are driving against traffic: stop, back up or turn around when it is safe.",
+  "rule": "WRONG WAY: You are driving against traffic: stop, back up or turn around when it is safe.",
+  "option_notes": [
+   "Correct. You are driving against traffic: stop, back up or turn around when it is safe.",
+   "Wrong. That is what the sign “Two-way left turn lane” tells you, not this one.",
+   "Wrong. That is what the sign “Divided highway crossing” tells you, not this one.",
+   "Wrong. That is what the sign “All-way stop plate” tells you, not this one."
+  ],
+  "tip": "If you see it, you are facing traffic.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R5-1a",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "wrong_way"
+ },
+ {
+  "id": "en_us_ca_levha_no_left_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "No left turn",
+   "No bicycles",
+   "No U-turn",
+   "No trucks"
+  ],
+  "correct_index": 0,
+  "explanation": "No left turn: You may not turn left here.",
+  "rule": "No left turn: You may not turn left here.",
+  "option_notes": [
+   "Correct. You may not turn left here.",
+   "Wrong. “No bicycles” is a different sign: Bicyclists may not use this road or path.",
+   "Wrong. “No U-turn” is a different sign: You may not make a U-turn here; a left turn may still be allowed.",
+   "Wrong. “No trucks” is a different sign: Trucks may not use this road."
+  ],
+  "tip": "Red circle with a slash = not allowed.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_left"
+ },
+ {
+  "id": "en_us_ca_levha_no_left_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Pedestrians may not cross here.",
+   "Trucks may not use this road.",
+   "You may not turn left here.",
+   "Bicyclists may not use this road or path."
+  ],
+  "correct_index": 2,
+  "explanation": "No left turn: You may not turn left here.",
+  "rule": "No left turn: You may not turn left here.",
+  "option_notes": [
+   "Wrong. That is what the sign “No pedestrian crossing” tells you, not this one.",
+   "Wrong. That is what the sign “No trucks” tells you, not this one.",
+   "Correct. You may not turn left here.",
+   "Wrong. That is what the sign “No bicycles” tells you, not this one."
+  ],
+  "tip": "Red circle with a slash = not allowed.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_left"
+ },
+ {
+  "id": "en_us_ca_levha_no_right_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "No pedestrian crossing",
+   "No trucks",
+   "No right turn",
+   "No left turn"
+  ],
+  "correct_index": 2,
+  "explanation": "No right turn: You may not turn right here.",
+  "rule": "No right turn: You may not turn right here.",
+  "option_notes": [
+   "Wrong. “No pedestrian crossing” is a different sign: Pedestrians may not cross here.",
+   "Wrong. “No trucks” is a different sign: Trucks may not use this road.",
+   "Correct. You may not turn right here.",
+   "Wrong. “No left turn” is a different sign: You may not turn left here."
+  ],
+  "tip": "Red circle with a slash = not allowed.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_right"
+ },
+ {
+  "id": "en_us_ca_levha_no_right_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Trucks may not use this road.",
+   "Bicyclists may not use this road or path.",
+   "You may not turn right here.",
+   "You may not make a U-turn here; a left turn may still be allowed."
+  ],
+  "correct_index": 2,
+  "explanation": "No right turn: You may not turn right here.",
+  "rule": "No right turn: You may not turn right here.",
+  "option_notes": [
+   "Wrong. That is what the sign “No trucks” tells you, not this one.",
+   "Wrong. That is what the sign “No bicycles” tells you, not this one.",
+   "Correct. You may not turn right here.",
+   "Wrong. That is what the sign “No U-turn” tells you, not this one."
+  ],
+  "tip": "Red circle with a slash = not allowed.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_right"
+ },
+ {
+  "id": "en_us_ca_levha_no_u_turn_ad",
+  "lesson_id": "ca_rr_03",
+  "category": "Road Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "No bicycles",
+   "No U-turn",
+   "No left turn",
+   "No pedestrian crossing"
+  ],
+  "correct_index": 1,
+  "explanation": "No U-turn: You may not make a U-turn here; a left turn may still be allowed.",
+  "rule": "No U-turn: You may not make a U-turn here; a left turn may still be allowed.",
+  "option_notes": [
+   "Wrong. “No bicycles” is a different sign: Bicyclists may not use this road or path.",
+   "Correct. You may not make a U-turn here; a left turn may still be allowed.",
+   "Wrong. “No left turn” is a different sign: You may not turn left here.",
+   "Wrong. “No pedestrian crossing” is a different sign: Pedestrians may not cross here."
+  ],
+  "tip": "Only the U is crossed out.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-4",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_u_turn"
+ },
+ {
+  "id": "en_us_ca_levha_no_u_turn_anlam",
+  "lesson_id": "ca_rr_03",
+  "category": "Road Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You may not turn right here.",
+   "You may not make a U-turn here; a left turn may still be allowed.",
+   "Pedestrians may not cross here.",
+   "You may not turn left here."
+  ],
+  "correct_index": 1,
+  "explanation": "No U-turn: You may not make a U-turn here; a left turn may still be allowed.",
+  "rule": "No U-turn: You may not make a U-turn here; a left turn may still be allowed.",
+  "option_notes": [
+   "Wrong. That is what the sign “No right turn” tells you, not this one.",
+   "Correct. You may not make a U-turn here; a left turn may still be allowed.",
+   "Wrong. That is what the sign “No pedestrian crossing” tells you, not this one.",
+   "Wrong. That is what the sign “No left turn” tells you, not this one."
+  ],
+  "tip": "Only the U is crossed out.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-4",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_u_turn"
+ },
+ {
+  "id": "en_us_ca_levha_no_turn_red_ad",
+  "lesson_id": "ca_ss_01",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Do not pass",
+   "Keep right",
+   "No turn on red",
+   "Right turn only"
+  ],
+  "correct_index": 2,
+  "explanation": "No turn on red: Wait for the green light before turning, even after a full stop.",
+  "rule": "No turn on red: Wait for the green light before turning, even after a full stop.",
+  "option_notes": [
+   "Wrong. “Do not pass” is a different sign: You may not pass other vehicles from here on.",
+   "Wrong. “Keep right” is a different sign: Pass the island or divider on the right.",
+   "Correct. Wait for the green light before turning, even after a full stop.",
+   "Wrong. “Right turn only” is a different sign: Traffic in this lane must turn right."
+  ],
+  "tip": "Red means stay until green.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R10-11",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_turn_red"
+ },
+ {
+  "id": "en_us_ca_levha_no_turn_red_anlam",
+  "lesson_id": "ca_ss_01",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You are about to cross two one-way roadways separated by a median.",
+   "Traffic in this lane must turn right.",
+   "You may not pass other vehicles from here on.",
+   "Wait for the green light before turning, even after a full stop."
+  ],
+  "correct_index": 3,
+  "explanation": "No turn on red: Wait for the green light before turning, even after a full stop.",
+  "rule": "No turn on red: Wait for the green light before turning, even after a full stop.",
+  "option_notes": [
+   "Wrong. That is what the sign “Divided highway crossing” tells you, not this one.",
+   "Wrong. That is what the sign “Right turn only” tells you, not this one.",
+   "Wrong. That is what the sign “Do not pass” tells you, not this one.",
+   "Correct. Wait for the green light before turning, even after a full stop."
+  ],
+  "tip": "Red means stay until green.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R10-11",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_turn_red"
+ },
+ {
+  "id": "en_us_ca_levha_left_only_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Two-way left turn lane",
+   "Carpool (HOV) lane",
+   "Left turn only",
+   "Left turn yield on green"
+  ],
+  "correct_index": 2,
+  "explanation": "Left turn only: Traffic in this lane must turn left.",
+  "rule": "Left turn only: Traffic in this lane must turn left.",
+  "option_notes": [
+   "Wrong. “Two-way left turn lane” is a different sign: The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+   "Wrong. “Carpool (HOV) lane” is a different sign: Only vehicles with at least the number of people shown may use this lane during posted hours.",
+   "Correct. Traffic in this lane must turn left.",
+   "Wrong. “Left turn yield on green” is a different sign: You may turn left on a round green light, but oncoming traffic goes first."
+  ],
+  "tip": "ONLY = no other choice in this lane.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-5L",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "left_only"
+ },
+ {
+  "id": "en_us_ca_levha_left_only_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You are about to cross two one-way roadways separated by a median.",
+   "Traffic in this lane must turn left.",
+   "You may not pass other vehicles from here on.",
+   "Traffic in this lane must turn right."
+  ],
+  "correct_index": 1,
+  "explanation": "Left turn only: Traffic in this lane must turn left.",
+  "rule": "Left turn only: Traffic in this lane must turn left.",
+  "option_notes": [
+   "Wrong. That is what the sign “Divided highway crossing” tells you, not this one.",
+   "Correct. Traffic in this lane must turn left.",
+   "Wrong. That is what the sign “Do not pass” tells you, not this one.",
+   "Wrong. That is what the sign “Right turn only” tells you, not this one."
+  ],
+  "tip": "ONLY = no other choice in this lane.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-5L",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "left_only"
+ },
+ {
+  "id": "en_us_ca_levha_mandatory_right_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Right turn only",
+   "Left turn yield on green",
+   "Keep right",
+   "Do not pass"
+  ],
+  "correct_index": 0,
+  "explanation": "Right turn only: Traffic in this lane must turn right.",
+  "rule": "Right turn only: Traffic in this lane must turn right.",
+  "option_notes": [
+   "Correct. Traffic in this lane must turn right.",
+   "Wrong. “Left turn yield on green” is a different sign: You may turn left on a round green light, but oncoming traffic goes first.",
+   "Wrong. “Keep right” is a different sign: Pass the island or divider on the right.",
+   "Wrong. “Do not pass” is a different sign: You may not pass other vehicles from here on."
+  ],
+  "tip": "ONLY = no other choice in this lane.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-5R",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "mandatory_right"
+ },
+ {
+  "id": "en_us_ca_levha_mandatory_right_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Traffic in this lane must turn right.",
+   "You may turn left on a round green light, but oncoming traffic goes first.",
+   "You are about to cross two one-way roadways separated by a median.",
+   "This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner."
+  ],
+  "correct_index": 0,
+  "explanation": "Right turn only: Traffic in this lane must turn right.",
+  "rule": "Right turn only: Traffic in this lane must turn right.",
+  "option_notes": [
+   "Correct. Traffic in this lane must turn right.",
+   "Wrong. That is what the sign “Left turn yield on green” tells you, not this one.",
+   "Wrong. That is what the sign “Divided highway crossing” tells you, not this one.",
+   "Wrong. That is what the sign “Bike lane” tells you, not this one."
+  ],
+  "tip": "ONLY = no other choice in this lane.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-5R",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "mandatory_right"
+ },
+ {
+  "id": "en_us_ca_levha_left_on_green_ad",
+  "lesson_id": "ca_ss_01",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Left turn only",
+   "Do not pass",
+   "Divided highway crossing",
+   "Left turn yield on green"
+  ],
+  "correct_index": 3,
+  "explanation": "Left turn yield on green: You may turn left on a round green light, but oncoming traffic goes first.",
+  "rule": "Left turn yield on green: You may turn left on a round green light, but oncoming traffic goes first.",
+  "option_notes": [
+   "Wrong. “Left turn only” is a different sign: Traffic in this lane must turn left.",
+   "Wrong. “Do not pass” is a different sign: You may not pass other vehicles from here on.",
+   "Wrong. “Divided highway crossing” is a different sign: You are about to cross two one-way roadways separated by a median.",
+   "Correct. You may turn left on a round green light, but oncoming traffic goes first."
+  ],
+  "tip": "Round green for a left turn = yield.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R10-12",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "left_on_green"
+ },
+ {
+  "id": "en_us_ca_levha_left_on_green_anlam",
+  "lesson_id": "ca_ss_01",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Wait for the green light before turning, even after a full stop.",
+   "Only vehicles with at least the number of people shown may use this lane during posted hours.",
+   "Traffic in this lane must turn right.",
+   "You may turn left on a round green light, but oncoming traffic goes first."
+  ],
+  "correct_index": 3,
+  "explanation": "Left turn yield on green: You may turn left on a round green light, but oncoming traffic goes first.",
+  "rule": "Left turn yield on green: You may turn left on a round green light, but oncoming traffic goes first.",
+  "option_notes": [
+   "Wrong. That is what the sign “No turn on red” tells you, not this one.",
+   "Wrong. That is what the sign “Carpool (HOV) lane” tells you, not this one.",
+   "Wrong. That is what the sign “Right turn only” tells you, not this one.",
+   "Correct. You may turn left on a round green light, but oncoming traffic goes first."
+  ],
+  "tip": "Round green for a left turn = yield.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R10-12",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "left_on_green"
+ },
+ {
+  "id": "en_us_ca_levha_center_turn_ad",
+  "lesson_id": "ca_rr_04",
+  "category": "Road Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "Carpool (HOV) lane",
+   "Two-way left turn lane",
+   "Left turn yield on green",
+   "Bike lane"
+  ],
+  "correct_index": 1,
+  "explanation": "Two-way left turn lane: The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+  "rule": "Two-way left turn lane: The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+  "option_notes": [
+   "Wrong. “Carpool (HOV) lane” is a different sign: Only vehicles with at least the number of people shown may use this lane during posted hours.",
+   "Correct. The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+   "Wrong. “Left turn yield on green” is a different sign: You may turn left on a round green light, but oncoming traffic goes first.",
+   "Wrong. “Bike lane” is a different sign: This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner."
+  ],
+  "tip": "Center lane = turn, do not travel.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-9b",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "center_turn"
+ },
+ {
+  "id": "en_us_ca_levha_center_turn_anlam",
+  "lesson_id": "ca_rr_04",
+  "category": "Road Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Only vehicles with at least the number of people shown may use this lane during posted hours.",
+   "Pass the island or divider on the right.",
+   "The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+   "If you drive slower than the traffic around you, use the right lane."
+  ],
+  "correct_index": 2,
+  "explanation": "Two-way left turn lane: The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+  "rule": "Two-way left turn lane: The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+  "option_notes": [
+   "Wrong. That is what the sign “Carpool (HOV) lane” tells you, not this one.",
+   "Wrong. That is what the sign “Keep right” tells you, not this one.",
+   "Correct. The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+   "Wrong. That is what the sign “Slower traffic keep right” tells you, not this one."
+  ],
+  "tip": "Center lane = turn, do not travel.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-9b",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "center_turn"
+ },
+ {
+  "id": "en_us_ca_levha_keep_right_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Slower traffic keep right",
+   "Bike lane",
+   "Keep right",
+   "Do not pass"
+  ],
+  "correct_index": 2,
+  "explanation": "Keep right: Pass the island or divider on the right.",
+  "rule": "Keep right: Pass the island or divider on the right.",
+  "option_notes": [
+   "Wrong. “Slower traffic keep right” is a different sign: If you drive slower than the traffic around you, use the right lane.",
+   "Wrong. “Bike lane” is a different sign: This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
+   "Correct. Pass the island or divider on the right.",
+   "Wrong. “Do not pass” is a different sign: You may not pass other vehicles from here on."
+  ],
+  "tip": "Follow the arrow around the island.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R4-7",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "keep_right"
+ },
+ {
+  "id": "en_us_ca_levha_keep_right_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Traffic in this lane must turn right.",
+   "Pass the island or divider on the right.",
+   "This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
+   "You may turn left on a round green light, but oncoming traffic goes first."
+  ],
+  "correct_index": 1,
+  "explanation": "Keep right: Pass the island or divider on the right.",
+  "rule": "Keep right: Pass the island or divider on the right.",
+  "option_notes": [
+   "Wrong. That is what the sign “Right turn only” tells you, not this one.",
+   "Correct. Pass the island or divider on the right.",
+   "Wrong. That is what the sign “Bike lane” tells you, not this one.",
+   "Wrong. That is what the sign “Left turn yield on green” tells you, not this one."
+  ],
+  "tip": "Follow the arrow around the island.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R4-7",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "keep_right"
+ },
+ {
+  "id": "en_us_ca_levha_do_not_pass_ad",
+  "lesson_id": "ca_rr_05",
+  "category": "Road Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "Do not pass",
+   "Keep right",
+   "Bike lane",
+   "Right turn only"
+  ],
+  "correct_index": 0,
+  "explanation": "Do not pass: You may not pass other vehicles from here on.",
+  "rule": "Do not pass: You may not pass other vehicles from here on.",
+  "option_notes": [
+   "Correct. You may not pass other vehicles from here on.",
+   "Wrong. “Keep right” is a different sign: Pass the island or divider on the right.",
+   "Wrong. “Bike lane” is a different sign: This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
+   "Wrong. “Right turn only” is a different sign: Traffic in this lane must turn right."
+  ],
+  "tip": "Read it literally: stay in line.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R4-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "do_not_pass"
+ },
+ {
+  "id": "en_us_ca_levha_do_not_pass_anlam",
+  "lesson_id": "ca_rr_05",
+  "category": "Road Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You may not pass other vehicles from here on.",
+   "Pass the island or divider on the right.",
+   "You are about to cross two one-way roadways separated by a median.",
+   "Wait for the green light before turning, even after a full stop."
+  ],
+  "correct_index": 0,
+  "explanation": "Do not pass: You may not pass other vehicles from here on.",
+  "rule": "Do not pass: You may not pass other vehicles from here on.",
+  "option_notes": [
+   "Correct. You may not pass other vehicles from here on.",
+   "Wrong. That is what the sign “Keep right” tells you, not this one.",
+   "Wrong. That is what the sign “Divided highway crossing” tells you, not this one.",
+   "Wrong. That is what the sign “No turn on red” tells you, not this one."
+  ],
+  "tip": "Read it literally: stay in line.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R4-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "do_not_pass"
+ },
+ {
+  "id": "en_us_ca_levha_slow_right_ad",
+  "lesson_id": "ca_rr_04",
+  "category": "Road Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "Two-way left turn lane",
+   "Right turn only",
+   "Slower traffic keep right",
+   "Do not pass"
+  ],
+  "correct_index": 2,
+  "explanation": "Slower traffic keep right: If you drive slower than the traffic around you, use the right lane.",
+  "rule": "Slower traffic keep right: If you drive slower than the traffic around you, use the right lane.",
+  "option_notes": [
+   "Wrong. “Two-way left turn lane” is a different sign: The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+   "Wrong. “Right turn only” is a different sign: Traffic in this lane must turn right.",
+   "Correct. If you drive slower than the traffic around you, use the right lane.",
+   "Wrong. “Do not pass” is a different sign: You may not pass other vehicles from here on."
+  ],
+  "tip": "Left lane is for passing.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R4-3",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "slow_right"
+ },
+ {
+  "id": "en_us_ca_levha_slow_right_anlam",
+  "lesson_id": "ca_rr_04",
+  "category": "Road Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
+   "Traffic in this lane must turn right.",
+   "If you drive slower than the traffic around you, use the right lane.",
+   "You are about to cross two one-way roadways separated by a median."
+  ],
+  "correct_index": 2,
+  "explanation": "Slower traffic keep right: If you drive slower than the traffic around you, use the right lane.",
+  "rule": "Slower traffic keep right: If you drive slower than the traffic around you, use the right lane.",
+  "option_notes": [
+   "Wrong. That is what the sign “Bike lane” tells you, not this one.",
+   "Wrong. That is what the sign “Right turn only” tells you, not this one.",
+   "Correct. If you drive slower than the traffic around you, use the right lane.",
+   "Wrong. That is what the sign “Divided highway crossing” tells you, not this one."
+  ],
+  "tip": "Left lane is for passing.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R4-3",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "slow_right"
+ },
+ {
+  "id": "en_us_ca_levha_one_way_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Railroad crossbuck",
+   "One way",
+   "All-way stop plate",
+   "No pedestrian crossing"
+  ],
+  "correct_index": 1,
+  "explanation": "One way: All traffic moves only in the direction of the arrow.",
+  "rule": "One way: All traffic moves only in the direction of the arrow.",
+  "option_notes": [
+   "Wrong. “Railroad crossbuck” is a different sign: The tracks are here: yield to trains and stop when lights flash or a train is near.",
+   "Correct. All traffic moves only in the direction of the arrow.",
+   "Wrong. “All-way stop plate” is a different sign: Every direction must stop; the vehicle that arrives first goes first.",
+   "Wrong. “No pedestrian crossing” is a different sign: Pedestrians may not cross here."
+  ],
+  "tip": "Never turn against the arrow.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R6-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "one_way"
+ },
+ {
+  "id": "en_us_ca_levha_one_way_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "All traffic moves only in the direction of the arrow.",
+   "Pedestrians may not cross here.",
+   "Wait for the green light before turning, even after a full stop.",
+   "Make a full stop before the crosswalk or limit line, then go when it is safe."
+  ],
+  "correct_index": 0,
+  "explanation": "One way: All traffic moves only in the direction of the arrow.",
+  "rule": "One way: All traffic moves only in the direction of the arrow.",
+  "option_notes": [
+   "Correct. All traffic moves only in the direction of the arrow.",
+   "Wrong. That is what the sign “No pedestrian crossing” tells you, not this one.",
+   "Wrong. That is what the sign “No turn on red” tells you, not this one.",
+   "Wrong. That is what the sign “STOP” tells you, not this one."
+  ],
+  "tip": "Never turn against the arrow.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R6-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "one_way"
+ },
+ {
+  "id": "en_us_ca_levha_divided_highway_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Divided highway crossing",
+   "Left turn only",
+   "Keep right",
+   "Carpool (HOV) lane"
+  ],
+  "correct_index": 0,
+  "explanation": "Divided highway crossing: You are about to cross two one-way roadways separated by a median.",
+  "rule": "Divided highway crossing: You are about to cross two one-way roadways separated by a median.",
+  "option_notes": [
+   "Correct. You are about to cross two one-way roadways separated by a median.",
+   "Wrong. “Left turn only” is a different sign: Traffic in this lane must turn left.",
+   "Wrong. “Keep right” is a different sign: Pass the island or divider on the right.",
+   "Wrong. “Carpool (HOV) lane” is a different sign: Only vehicles with at least the number of people shown may use this lane during posted hours."
+  ],
+  "tip": "Look left first, then right.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R6-3",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "divided_highway"
+ },
+ {
+  "id": "en_us_ca_levha_divided_highway_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "If you drive slower than the traffic around you, use the right lane.",
+   "You may turn left on a round green light, but oncoming traffic goes first.",
+   "You are about to cross two one-way roadways separated by a median.",
+   "You may not pass other vehicles from here on."
+  ],
+  "correct_index": 2,
+  "explanation": "Divided highway crossing: You are about to cross two one-way roadways separated by a median.",
+  "rule": "Divided highway crossing: You are about to cross two one-way roadways separated by a median.",
+  "option_notes": [
+   "Wrong. That is what the sign “Slower traffic keep right” tells you, not this one.",
+   "Wrong. That is what the sign “Left turn yield on green” tells you, not this one.",
+   "Correct. You are about to cross two one-way roadways separated by a median.",
+   "Wrong. That is what the sign “Do not pass” tells you, not this one."
+  ],
+  "tip": "Look left first, then right.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R6-3",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "divided_highway"
+ },
+ {
+  "id": "en_us_ca_levha_hov_ad",
+  "lesson_id": "ca_rr_04",
+  "category": "Road Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "No turn on red",
+   "Bike lane",
+   "Do not pass",
+   "Carpool (HOV) lane"
+  ],
+  "correct_index": 3,
+  "explanation": "Carpool (HOV) lane: Only vehicles with at least the number of people shown may use this lane during posted hours.",
+  "rule": "Carpool (HOV) lane: Only vehicles with at least the number of people shown may use this lane during posted hours.",
+  "option_notes": [
+   "Wrong. “No turn on red” is a different sign: Wait for the green light before turning, even after a full stop.",
+   "Wrong. “Bike lane” is a different sign: This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
+   "Wrong. “Do not pass” is a different sign: You may not pass other vehicles from here on.",
+   "Correct. Only vehicles with at least the number of people shown may use this lane during posted hours."
+  ],
+  "tip": "Diamond = count your passengers.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-10",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "hov"
+ },
+ {
+  "id": "en_us_ca_levha_hov_anlam",
+  "lesson_id": "ca_rr_04",
+  "category": "Road Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Traffic in this lane must turn right.",
+   "Wait for the green light before turning, even after a full stop.",
+   "Only vehicles with at least the number of people shown may use this lane during posted hours.",
+   "You may not pass other vehicles from here on."
+  ],
+  "correct_index": 2,
+  "explanation": "Carpool (HOV) lane: Only vehicles with at least the number of people shown may use this lane during posted hours.",
+  "rule": "Carpool (HOV) lane: Only vehicles with at least the number of people shown may use this lane during posted hours.",
+  "option_notes": [
+   "Wrong. That is what the sign “Right turn only” tells you, not this one.",
+   "Wrong. That is what the sign “No turn on red” tells you, not this one.",
+   "Correct. Only vehicles with at least the number of people shown may use this lane during posted hours.",
+   "Wrong. That is what the sign “Do not pass” tells you, not this one."
+  ],
+  "tip": "Diamond = count your passengers.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-10",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "hov"
+ },
+ {
+  "id": "en_us_ca_levha_bike_lane_ad",
+  "lesson_id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "text": "What is this sign called?",
+  "options": [
+   "Divided highway crossing",
+   "Two-way left turn lane",
+   "Bike lane",
+   "Right turn only"
+  ],
+  "correct_index": 2,
+  "explanation": "Bike lane: This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
+  "rule": "Bike lane: This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
+  "option_notes": [
+   "Wrong. “Divided highway crossing” is a different sign: You are about to cross two one-way roadways separated by a median.",
+   "Wrong. “Two-way left turn lane” is a different sign: The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+   "Correct. This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
+   "Wrong. “Right turn only” is a different sign: Traffic in this lane must turn right."
+  ],
+  "tip": "Merge into it only for your turn.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-17",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bike_lane"
+ },
+ {
+  "id": "en_us_ca_levha_bike_lane_anlam",
+  "lesson_id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+   "This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
+   "Wait for the green light before turning, even after a full stop.",
+   "You may turn left on a round green light, but oncoming traffic goes first."
+  ],
+  "correct_index": 1,
+  "explanation": "Bike lane: This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
+  "rule": "Bike lane: This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
+  "option_notes": [
+   "Wrong. That is what the sign “Two-way left turn lane” tells you, not this one.",
+   "Correct. This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
+   "Wrong. That is what the sign “No turn on red” tells you, not this one.",
+   "Wrong. That is what the sign “Left turn yield on green” tells you, not this one."
+  ],
+  "tip": "Merge into it only for your turn.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R3-17",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bike_lane"
+ },
+ {
+  "id": "en_us_ca_levha_stop_here_ped_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "No left turn",
+   "No trucks",
+   "No pedestrian crossing",
+   "No bicycles"
+  ],
+  "correct_index": 2,
+  "explanation": "No pedestrian crossing: Pedestrians may not cross here.",
+  "rule": "No pedestrian crossing: Pedestrians may not cross here.",
+  "option_notes": [
+   "Wrong. “No left turn” is a different sign: You may not turn left here.",
+   "Wrong. “No trucks” is a different sign: Trucks may not use this road.",
+   "Correct. Pedestrians may not cross here.",
+   "Wrong. “No bicycles” is a different sign: Bicyclists may not use this road or path."
+  ],
+  "tip": "Slash over the walker = no walking.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R9-3",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "stop_here_ped"
+ },
+ {
+  "id": "en_us_ca_levha_stop_here_ped_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Pedestrians may not cross here.",
+   "You may not turn right here.",
+   "You may not turn left here.",
+   "You may not make a U-turn here; a left turn may still be allowed."
+  ],
+  "correct_index": 0,
+  "explanation": "No pedestrian crossing: Pedestrians may not cross here.",
+  "rule": "No pedestrian crossing: Pedestrians may not cross here.",
+  "option_notes": [
+   "Correct. Pedestrians may not cross here.",
+   "Wrong. That is what the sign “No right turn” tells you, not this one.",
+   "Wrong. That is what the sign “No left turn” tells you, not this one.",
+   "Wrong. That is what the sign “No U-turn” tells you, not this one."
+  ],
+  "tip": "Slash over the walker = no walking.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R9-3",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "stop_here_ped"
+ },
+ {
+  "id": "en_us_ca_levha_no_bikes_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "No bicycles",
+   "No pedestrian crossing",
+   "No U-turn",
+   "No right turn"
+  ],
+  "correct_index": 0,
+  "explanation": "No bicycles: Bicyclists may not use this road or path.",
+  "rule": "No bicycles: Bicyclists may not use this road or path.",
+  "option_notes": [
+   "Correct. Bicyclists may not use this road or path.",
+   "Wrong. “No pedestrian crossing” is a different sign: Pedestrians may not cross here.",
+   "Wrong. “No U-turn” is a different sign: You may not make a U-turn here; a left turn may still be allowed.",
+   "Wrong. “No right turn” is a different sign: You may not turn right here."
+  ],
+  "tip": "Slash over the bike = no bikes.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R5-6",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_bikes"
+ },
+ {
+  "id": "en_us_ca_levha_no_bikes_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Bicyclists may not use this road or path.",
+   "You may not turn right here.",
+   "Trucks may not use this road.",
+   "You may not make a U-turn here; a left turn may still be allowed."
+  ],
+  "correct_index": 0,
+  "explanation": "No bicycles: Bicyclists may not use this road or path.",
+  "rule": "No bicycles: Bicyclists may not use this road or path.",
+  "option_notes": [
+   "Correct. Bicyclists may not use this road or path.",
+   "Wrong. That is what the sign “No right turn” tells you, not this one.",
+   "Wrong. That is what the sign “No trucks” tells you, not this one.",
+   "Wrong. That is what the sign “No U-turn” tells you, not this one."
+  ],
+  "tip": "Slash over the bike = no bikes.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R5-6",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_bikes"
+ },
+ {
+  "id": "en_us_ca_levha_no_trucks_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "No bicycles",
+   "No left turn",
+   "No right turn",
+   "No trucks"
+  ],
+  "correct_index": 3,
+  "explanation": "No trucks: Trucks may not use this road.",
+  "rule": "No trucks: Trucks may not use this road.",
+  "option_notes": [
+   "Wrong. “No bicycles” is a different sign: Bicyclists may not use this road or path.",
+   "Wrong. “No left turn” is a different sign: You may not turn left here.",
+   "Wrong. “No right turn” is a different sign: You may not turn right here.",
+   "Correct. Trucks may not use this road."
+  ],
+  "tip": "Slash over the truck = no trucks.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R5-2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_trucks"
+ },
+ {
+  "id": "en_us_ca_levha_no_trucks_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Pedestrians may not cross here.",
+   "You may not make a U-turn here; a left turn may still be allowed.",
+   "Trucks may not use this road.",
+   "You may not turn right here."
+  ],
+  "correct_index": 2,
+  "explanation": "No trucks: Trucks may not use this road.",
+  "rule": "No trucks: Trucks may not use this road.",
+  "option_notes": [
+   "Wrong. That is what the sign “No pedestrian crossing” tells you, not this one.",
+   "Wrong. That is what the sign “No U-turn” tells you, not this one.",
+   "Correct. Trucks may not use this road.",
+   "Wrong. That is what the sign “No right turn” tells you, not this one."
+  ],
+  "tip": "Slash over the truck = no trucks.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R5-2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_trucks"
+ },
+ {
+  "id": "en_us_ca_levha_crossbuck_ad",
+  "lesson_id": "ca_ss_04",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Railroad crossbuck",
+   "WRONG WAY",
+   "Two-way left turn lane",
+   "Left turn yield on green"
+  ],
+  "correct_index": 0,
+  "explanation": "Railroad crossbuck: The tracks are here: yield to trains and stop when lights flash or a train is near.",
+  "rule": "Railroad crossbuck: The tracks are here: yield to trains and stop when lights flash or a train is near.",
+  "option_notes": [
+   "Correct. The tracks are here: yield to trains and stop when lights flash or a train is near.",
+   "Wrong. “WRONG WAY” is a different sign: You are driving against traffic: stop, back up or turn around when it is safe.",
+   "Wrong. “Two-way left turn lane” is a different sign: The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+   "Wrong. “Left turn yield on green” is a different sign: You may turn left on a round green light, but oncoming traffic goes first."
+  ],
+  "tip": "White X = tracks right here.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R15-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossbuck"
+ },
+ {
+  "id": "en_us_ca_levha_crossbuck_anlam",
+  "lesson_id": "ca_ss_04",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Only vehicles with at least the number of people shown may use this lane during posted hours.",
+   "You may not pass other vehicles from here on.",
+   "Do not drive into this road or ramp from this side.",
+   "The tracks are here: yield to trains and stop when lights flash or a train is near."
+  ],
+  "correct_index": 3,
+  "explanation": "Railroad crossbuck: The tracks are here: yield to trains and stop when lights flash or a train is near.",
+  "rule": "Railroad crossbuck: The tracks are here: yield to trains and stop when lights flash or a train is near.",
+  "option_notes": [
+   "Wrong. That is what the sign “Carpool (HOV) lane” tells you, not this one.",
+   "Wrong. That is what the sign “Do not pass” tells you, not this one.",
+   "Wrong. That is what the sign “DO NOT ENTER” tells you, not this one.",
+   "Correct. The tracks are here: yield to trains and stop when lights flash or a train is near."
+  ],
+  "tip": "White X = tracks right here.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R15-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossbuck"
+ },
+ {
+  "id": "en_us_ca_levha_speed25_ad",
+  "lesson_id": "ca_rr_06",
+  "category": "Road Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "Speed limit 25",
+   "Minimum speed",
+   "Carpool (HOV) lane",
+   "Advisory speed"
+  ],
+  "correct_index": 0,
+  "explanation": "Speed limit 25: Do not drive faster than 25 mph; typical in residential and business districts.",
+  "rule": "Speed limit 25: Do not drive faster than 25 mph; typical in residential and business districts.",
+  "option_notes": [
+   "Correct. Do not drive faster than 25 mph; typical in residential and business districts.",
+   "Wrong. “Minimum speed” is a different sign: Do not drive slower than the posted speed unless conditions require it.",
+   "Wrong. “Carpool (HOV) lane” is a different sign: Only vehicles with at least the number of people shown may use this lane during posted hours.",
+   "Wrong. “Advisory speed” is a different sign: Yellow plate with the recommended speed for the curve or hazard above it."
+  ],
+  "tip": "25 = homes and shops.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R2-1-25",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed25"
+ },
+ {
+  "id": "en_us_ca_levha_speed25_anlam",
+  "lesson_id": "ca_rr_06",
+  "category": "Road Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Do not drive faster than 25 mph; typical in residential and business districts.",
+   "Do not drive slower than the posted speed unless conditions require it.",
+   "You may turn left on a round green light, but oncoming traffic goes first.",
+   "Yellow plate with the recommended speed for the curve or hazard above it."
+  ],
+  "correct_index": 0,
+  "explanation": "Speed limit 25: Do not drive faster than 25 mph; typical in residential and business districts.",
+  "rule": "Speed limit 25: Do not drive faster than 25 mph; typical in residential and business districts.",
+  "option_notes": [
+   "Correct. Do not drive faster than 25 mph; typical in residential and business districts.",
+   "Wrong. That is what the sign “Minimum speed” tells you, not this one.",
+   "Wrong. That is what the sign “Left turn yield on green” tells you, not this one.",
+   "Wrong. That is what the sign “Advisory speed” tells you, not this one."
+  ],
+  "tip": "25 = homes and shops.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R2-1-25",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed25"
+ },
+ {
+  "id": "en_us_ca_levha_speed55_ad",
+  "lesson_id": "ca_rr_06",
+  "category": "Road Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "Advisory speed",
+   "Minimum speed",
+   "Divided highway crossing",
+   "Speed limit 55"
+  ],
+  "correct_index": 3,
+  "explanation": "Speed limit 55: Do not drive faster than 55 mph; typical on two-lane undivided highways.",
+  "rule": "Speed limit 55: Do not drive faster than 55 mph; typical on two-lane undivided highways.",
+  "option_notes": [
+   "Wrong. “Advisory speed” is a different sign: Yellow plate with the recommended speed for the curve or hazard above it.",
+   "Wrong. “Minimum speed” is a different sign: Do not drive slower than the posted speed unless conditions require it.",
+   "Wrong. “Divided highway crossing” is a different sign: You are about to cross two one-way roadways separated by a median.",
+   "Correct. Do not drive faster than 55 mph; typical on two-lane undivided highways."
+  ],
+  "tip": "55 = one lane each way.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R2-1-55",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed55"
+ },
+ {
+  "id": "en_us_ca_levha_speed55_anlam",
+  "lesson_id": "ca_rr_06",
+  "category": "Road Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Do not drive faster than 55 mph; typical on two-lane undivided highways.",
+   "Do not drive slower than the posted speed unless conditions require it.",
+   "Yellow plate with the recommended speed for the curve or hazard above it.",
+   "Traffic in this lane must turn left."
+  ],
+  "correct_index": 0,
+  "explanation": "Speed limit 55: Do not drive faster than 55 mph; typical on two-lane undivided highways.",
+  "rule": "Speed limit 55: Do not drive faster than 55 mph; typical on two-lane undivided highways.",
+  "option_notes": [
+   "Correct. Do not drive faster than 55 mph; typical on two-lane undivided highways.",
+   "Wrong. That is what the sign “Minimum speed” tells you, not this one.",
+   "Wrong. That is what the sign “Advisory speed” tells you, not this one.",
+   "Wrong. That is what the sign “Left turn only” tells you, not this one."
+  ],
+  "tip": "55 = one lane each way.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R2-1-55",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed55"
+ },
+ {
+  "id": "en_us_ca_levha_speed65_ad",
+  "lesson_id": "ca_rr_06",
+  "category": "Road Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "Slower traffic keep right",
+   "Speed limit 65",
+   "Advisory speed",
+   "Minimum speed"
+  ],
+  "correct_index": 1,
+  "explanation": "Speed limit 65: Do not drive faster than 65 mph; the usual maximum on California highways.",
+  "rule": "Speed limit 65: Do not drive faster than 65 mph; the usual maximum on California highways.",
+  "option_notes": [
+   "Wrong. “Slower traffic keep right” is a different sign: If you drive slower than the traffic around you, use the right lane.",
+   "Correct. Do not drive faster than 65 mph; the usual maximum on California highways.",
+   "Wrong. “Advisory speed” is a different sign: Yellow plate with the recommended speed for the curve or hazard above it.",
+   "Wrong. “Minimum speed” is a different sign: Do not drive slower than the posted speed unless conditions require it."
+  ],
+  "tip": "65 = the normal freeway maximum.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R2-1-65",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed65"
+ },
+ {
+  "id": "en_us_ca_levha_speed65_anlam",
+  "lesson_id": "ca_rr_06",
+  "category": "Road Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Do not drive faster than 65 mph; the usual maximum on California highways.",
+   "If you drive slower than the traffic around you, use the right lane.",
+   "Do not drive slower than the posted speed unless conditions require it.",
+   "Yellow plate with the recommended speed for the curve or hazard above it."
+  ],
+  "correct_index": 0,
+  "explanation": "Speed limit 65: Do not drive faster than 65 mph; the usual maximum on California highways.",
+  "rule": "Speed limit 65: Do not drive faster than 65 mph; the usual maximum on California highways.",
+  "option_notes": [
+   "Correct. Do not drive faster than 65 mph; the usual maximum on California highways.",
+   "Wrong. That is what the sign “Slower traffic keep right” tells you, not this one.",
+   "Wrong. That is what the sign “Minimum speed” tells you, not this one.",
+   "Wrong. That is what the sign “Advisory speed” tells you, not this one."
+  ],
+  "tip": "65 = the normal freeway maximum.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R2-1-65",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed65"
+ },
+ {
+  "id": "en_us_ca_levha_min_speed_ad",
+  "lesson_id": "ca_rr_06",
+  "category": "Road Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "Speed limit 65",
+   "Speed limit 55",
+   "Speed limit 25",
+   "Minimum speed"
+  ],
+  "correct_index": 3,
+  "explanation": "Minimum speed: Do not drive slower than the posted speed unless conditions require it.",
+  "rule": "Minimum speed: Do not drive slower than the posted speed unless conditions require it.",
+  "option_notes": [
+   "Wrong. “Speed limit 65” is a different sign: Do not drive faster than 65 mph; the usual maximum on California highways.",
+   "Wrong. “Speed limit 55” is a different sign: Do not drive faster than 55 mph; typical on two-lane undivided highways.",
+   "Wrong. “Speed limit 25” is a different sign: Do not drive faster than 25 mph; typical in residential and business districts.",
+   "Correct. Do not drive slower than the posted speed unless conditions require it."
+  ],
+  "tip": "MINIMUM = not slower.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R2-4",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "min_speed"
+ },
+ {
+  "id": "en_us_ca_levha_min_speed_anlam",
+  "lesson_id": "ca_rr_06",
+  "category": "Road Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Do not drive faster than 55 mph; typical on two-lane undivided highways.",
+   "Do not drive faster than 25 mph; typical in residential and business districts.",
+   "Do not drive slower than the posted speed unless conditions require it.",
+   "Do not drive faster than 65 mph; the usual maximum on California highways."
+  ],
+  "correct_index": 2,
+  "explanation": "Minimum speed: Do not drive slower than the posted speed unless conditions require it.",
+  "rule": "Minimum speed: Do not drive slower than the posted speed unless conditions require it.",
+  "option_notes": [
+   "Wrong. That is what the sign “Speed limit 55” tells you, not this one.",
+   "Wrong. That is what the sign “Speed limit 25” tells you, not this one.",
+   "Correct. Do not drive slower than the posted speed unless conditions require it.",
+   "Wrong. That is what the sign “Speed limit 65” tells you, not this one."
+  ],
+  "tip": "MINIMUM = not slower.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R2-4",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "min_speed"
+ },
+ {
+  "id": "en_us_ca_levha_advisory_ad",
+  "lesson_id": "ca_rr_06",
+  "category": "Road Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "Speed limit 25",
+   "Speed limit 55",
+   "Advisory speed",
+   "Speed limit 65"
+  ],
+  "correct_index": 2,
+  "explanation": "Advisory speed: Yellow plate with the recommended speed for the curve or hazard above it.",
+  "rule": "Advisory speed: Yellow plate with the recommended speed for the curve or hazard above it.",
+  "option_notes": [
+   "Wrong. “Speed limit 25” is a different sign: Do not drive faster than 25 mph; typical in residential and business districts.",
+   "Wrong. “Speed limit 55” is a different sign: Do not drive faster than 55 mph; typical on two-lane undivided highways.",
+   "Correct. Yellow plate with the recommended speed for the curve or hazard above it.",
+   "Wrong. “Speed limit 65” is a different sign: Do not drive faster than 65 mph; the usual maximum on California highways."
+  ],
+  "tip": "White = law, yellow = advice.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W13-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "advisory"
+ },
+ {
+  "id": "en_us_ca_levha_advisory_anlam",
+  "lesson_id": "ca_rr_06",
+  "category": "Road Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Do not drive faster than 25 mph; typical in residential and business districts.",
+   "Do not drive faster than 55 mph; typical on two-lane undivided highways.",
+   "Yellow plate with the recommended speed for the curve or hazard above it.",
+   "Do not drive slower than the posted speed unless conditions require it."
+  ],
+  "correct_index": 2,
+  "explanation": "Advisory speed: Yellow plate with the recommended speed for the curve or hazard above it.",
+  "rule": "Advisory speed: Yellow plate with the recommended speed for the curve or hazard above it.",
+  "option_notes": [
+   "Wrong. That is what the sign “Speed limit 25” tells you, not this one.",
+   "Wrong. That is what the sign “Speed limit 55” tells you, not this one.",
+   "Correct. Yellow plate with the recommended speed for the curve or hazard above it.",
+   "Wrong. That is what the sign “Minimum speed” tells you, not this one."
+  ],
+  "tip": "White = law, yellow = advice.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W13-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "advisory"
+ },
+ {
+  "id": "en_us_ca_levha_no_parking_ad",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "No parking",
+   "No trucks",
+   "No left turn",
+   "Disabled person parking"
+  ],
+  "correct_index": 0,
+  "explanation": "No parking: You may not park here at any time.",
+  "rule": "No parking: You may not park here at any time.",
+  "option_notes": [
+   "Correct. You may not park here at any time.",
+   "Wrong. “No trucks” is a different sign: Trucks may not use this road.",
+   "Wrong. “No left turn” is a different sign: You may not turn left here.",
+   "Wrong. “Disabled person parking” is a different sign: Only vehicles with a disabled person placard or plates may park here."
+  ],
+  "tip": "Slash over the P = move on.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R8-3",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_parking"
+ },
+ {
+  "id": "en_us_ca_levha_no_parking_anlam",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You may not make a U-turn here; a left turn may still be allowed.",
+   "Trucks may not use this road.",
+   "You may not park here at any time.",
+   "Only vehicles with a disabled person placard or plates may park here."
+  ],
+  "correct_index": 2,
+  "explanation": "No parking: You may not park here at any time.",
+  "rule": "No parking: You may not park here at any time.",
+  "option_notes": [
+   "Wrong. That is what the sign “No U-turn” tells you, not this one.",
+   "Wrong. That is what the sign “No trucks” tells you, not this one.",
+   "Correct. You may not park here at any time.",
+   "Wrong. That is what the sign “Disabled person parking” tells you, not this one."
+  ],
+  "tip": "Slash over the P = move on.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R8-3",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_parking"
+ },
+ {
+  "id": "en_us_ca_levha_no_stop_ad",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "Minimum speed",
+   "No stopping any time",
+   "Disabled person parking",
+   "Speed limit 55"
+  ],
+  "correct_index": 1,
+  "explanation": "No stopping any time: You may not stop, stand or park here.",
+  "rule": "No stopping any time: You may not stop, stand or park here.",
+  "option_notes": [
+   "Wrong. “Minimum speed” is a different sign: Do not drive slower than the posted speed unless conditions require it.",
+   "Correct. You may not stop, stand or park here.",
+   "Wrong. “Disabled person parking” is a different sign: Only vehicles with a disabled person placard or plates may park here.",
+   "Wrong. “Speed limit 55” is a different sign: Do not drive faster than 55 mph; typical on two-lane undivided highways."
+  ],
+  "tip": "Stricter than no parking.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R7-4",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_stop"
+ },
+ {
+  "id": "en_us_ca_levha_no_stop_anlam",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Only vehicles with a disabled person placard or plates may park here.",
+   "You may turn left on a round green light, but oncoming traffic goes first.",
+   "Only vehicles with at least the number of people shown may use this lane during posted hours.",
+   "You may not stop, stand or park here."
+  ],
+  "correct_index": 3,
+  "explanation": "No stopping any time: You may not stop, stand or park here.",
+  "rule": "No stopping any time: You may not stop, stand or park here.",
+  "option_notes": [
+   "Wrong. That is what the sign “Disabled person parking” tells you, not this one.",
+   "Wrong. That is what the sign “Left turn yield on green” tells you, not this one.",
+   "Wrong. That is what the sign “Carpool (HOV) lane” tells you, not this one.",
+   "Correct. You may not stop, stand or park here."
+  ],
+  "tip": "Stricter than no parking.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R7-4",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_stop"
+ },
+ {
+  "id": "en_us_ca_levha_disabled_parking_ad",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "Disabled person parking",
+   "No stopping any time",
+   "No parking",
+   "Yield ahead"
+  ],
+  "correct_index": 0,
+  "explanation": "Disabled person parking: Only vehicles with a disabled person placard or plates may park here.",
+  "rule": "Disabled person parking: Only vehicles with a disabled person placard or plates may park here.",
+  "option_notes": [
+   "Correct. Only vehicles with a disabled person placard or plates may park here.",
+   "Wrong. “No stopping any time” is a different sign: You may not stop, stand or park here.",
+   "Wrong. “No parking” is a different sign: You may not park here at any time.",
+   "Wrong. “Yield ahead” is a different sign: A yield sign is ahead; be ready to let traffic pass."
+  ],
+  "tip": "Blue wheelchair = leave it free.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R7-8",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "disabled_parking"
+ },
+ {
+  "id": "en_us_ca_levha_disabled_parking_anlam",
+  "lesson_id": "ca_pk_02",
+  "category": "Parking and Curb Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You may not park here at any time.",
+   "You may turn left on a round green light, but oncoming traffic goes first.",
+   "Only vehicles with a disabled person placard or plates may park here.",
+   "You may not stop, stand or park here."
+  ],
+  "correct_index": 2,
+  "explanation": "Disabled person parking: Only vehicles with a disabled person placard or plates may park here.",
+  "rule": "Disabled person parking: Only vehicles with a disabled person placard or plates may park here.",
+  "option_notes": [
+   "Wrong. That is what the sign “No parking” tells you, not this one.",
+   "Wrong. That is what the sign “Left turn yield on green” tells you, not this one.",
+   "Correct. Only vehicles with a disabled person placard or plates may park here.",
+   "Wrong. That is what the sign “No stopping any time” tells you, not this one."
+  ],
+  "tip": "Blue wheelchair = leave it free.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD R7-8",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "disabled_parking"
+ },
+ {
+  "id": "en_us_ca_levha_warning_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Yield ahead",
+   "Warning",
+   "Low clearance",
+   "Signal ahead"
+  ],
+  "correct_index": 1,
+  "explanation": "Warning: A hazard or change is ahead; slow down and look for the cause.",
+  "rule": "Warning: A hazard or change is ahead; slow down and look for the cause.",
+  "option_notes": [
+   "Wrong. “Yield ahead” is a different sign: A yield sign is ahead; be ready to let traffic pass.",
+   "Correct. A hazard or change is ahead; slow down and look for the cause.",
+   "Wrong. “Low clearance” is a different sign: The space under the bridge is as high as shown, in feet and inches.",
+   "Wrong. “Signal ahead” is a different sign: Traffic lights are ahead; be ready to stop."
+  ],
+  "tip": "Yellow diamond = be ready.",
+  "source": "California Driver's Handbook – Traffic Signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "warning"
+ },
+ {
+  "id": "en_us_ca_levha_warning_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "A yield sign is ahead; be ready to let traffic pass.",
+   "The road curves right ahead; slow down before the curve.",
+   "People may be crossing; slow down and be ready to stop.",
+   "A hazard or change is ahead; slow down and look for the cause."
+  ],
+  "correct_index": 3,
+  "explanation": "Warning: A hazard or change is ahead; slow down and look for the cause.",
+  "rule": "Warning: A hazard or change is ahead; slow down and look for the cause.",
+  "option_notes": [
+   "Wrong. That is what the sign “Yield ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Curve to the right” tells you, not this one.",
+   "Wrong. That is what the sign “Pedestrian crossing” tells you, not this one.",
+   "Correct. A hazard or change is ahead; slow down and look for the cause."
+  ],
+  "tip": "Yellow diamond = be ready.",
+  "source": "California Driver's Handbook – Traffic Signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "warning"
+ },
+ {
+  "id": "en_us_ca_levha_curve_right_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Yield ahead",
+   "Curve to the right",
+   "Lane ends",
+   "Crossroad ahead"
+  ],
+  "correct_index": 1,
+  "explanation": "Curve to the right: The road curves right ahead; slow down before the curve.",
+  "rule": "Curve to the right: The road curves right ahead; slow down before the curve.",
+  "option_notes": [
+   "Wrong. “Yield ahead” is a different sign: A yield sign is ahead; be ready to let traffic pass.",
+   "Correct. The road curves right ahead; slow down before the curve.",
+   "Wrong. “Lane ends” is a different sign: The right lane ends; merge left early and safely.",
+   "Wrong. “Crossroad ahead” is a different sign: A four-way intersection is ahead; watch for cross traffic."
+  ],
+  "tip": "Smooth bend = curve.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W1-2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "curve_right"
+ },
+ {
+  "id": "en_us_ca_levha_curve_right_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "A four-way intersection is ahead; watch for cross traffic.",
+   "The road is slippery in rain; slow down and avoid hard braking.",
+   "A yield sign is ahead; be ready to let traffic pass.",
+   "The road curves right ahead; slow down before the curve."
+  ],
+  "correct_index": 3,
+  "explanation": "Curve to the right: The road curves right ahead; slow down before the curve.",
+  "rule": "Curve to the right: The road curves right ahead; slow down before the curve.",
+  "option_notes": [
+   "Wrong. That is what the sign “Crossroad ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Slippery when wet” tells you, not this one.",
+   "Wrong. That is what the sign “Yield ahead” tells you, not this one.",
+   "Correct. The road curves right ahead; slow down before the curve."
+  ],
+  "tip": "Smooth bend = curve.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W1-2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "curve_right"
+ },
+ {
+  "id": "en_us_ca_levha_turn_right_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Roundabout ahead",
+   "Sharp turn to the right",
+   "Merging traffic",
+   "Warning"
+  ],
+  "correct_index": 1,
+  "explanation": "Sharp turn to the right: The road makes a sharp right turn; slow down more than for a curve.",
+  "rule": "Sharp turn to the right: The road makes a sharp right turn; slow down more than for a curve.",
+  "option_notes": [
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, yield to traffic in the roundabout and enter to the right.",
+   "Correct. The road makes a sharp right turn; slow down more than for a curve.",
+   "Wrong. “Merging traffic” is a different sign: Vehicles will merge from the right; adjust your speed or change lanes to let them in.",
+   "Wrong. “Warning” is a different sign: A hazard or change is ahead; slow down and look for the cause."
+  ],
+  "tip": "Square corner = sharper than a curve.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W1-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "turn_right"
+ },
+ {
+  "id": "en_us_ca_levha_turn_right_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "A hazard or change is ahead; slow down and look for the cause.",
+   "A four-way intersection is ahead; watch for cross traffic.",
+   "The road makes a sharp right turn; slow down more than for a curve.",
+   "Expect bicyclists and give at least three feet when passing."
+  ],
+  "correct_index": 2,
+  "explanation": "Sharp turn to the right: The road makes a sharp right turn; slow down more than for a curve.",
+  "rule": "Sharp turn to the right: The road makes a sharp right turn; slow down more than for a curve.",
+  "option_notes": [
+   "Wrong. That is what the sign “Warning” tells you, not this one.",
+   "Wrong. That is what the sign “Crossroad ahead” tells you, not this one.",
+   "Correct. The road makes a sharp right turn; slow down more than for a curve.",
+   "Wrong. That is what the sign “Bicycle warning” tells you, not this one."
+  ],
+  "tip": "Square corner = sharper than a curve.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W1-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "turn_right"
+ },
+ {
+  "id": "en_us_ca_levha_winding_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Side road ahead",
+   "Two-way traffic",
+   "Lane ends",
+   "Winding road"
+  ],
+  "correct_index": 3,
+  "explanation": "Winding road: Several curves follow; stay in your lane and keep the speed down.",
+  "rule": "Winding road: Several curves follow; stay in your lane and keep the speed down.",
+  "option_notes": [
+   "Wrong. “Side road ahead” is a different sign: A road joins from the right; watch for entering vehicles.",
+   "Wrong. “Two-way traffic” is a different sign: You are leaving a one-way or divided road; keep right for oncoming traffic.",
+   "Wrong. “Lane ends” is a different sign: The right lane ends; merge left early and safely.",
+   "Correct. Several curves follow; stay in your lane and keep the speed down."
+  ],
+  "tip": "Zigzag = more than one curve.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W1-5",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "winding"
+ },
+ {
+  "id": "en_us_ca_levha_winding_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "A hazard or change is ahead; slow down and look for the cause.",
+   "Several curves follow; stay in your lane and keep the speed down.",
+   "Traffic lights are ahead; be ready to stop.",
+   "The road ahead is split by a median; keep right."
+  ],
+  "correct_index": 1,
+  "explanation": "Winding road: Several curves follow; stay in your lane and keep the speed down.",
+  "rule": "Winding road: Several curves follow; stay in your lane and keep the speed down.",
+  "option_notes": [
+   "Wrong. That is what the sign “Warning” tells you, not this one.",
+   "Correct. Several curves follow; stay in your lane and keep the speed down.",
+   "Wrong. That is what the sign “Signal ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Divided highway begins” tells you, not this one."
+  ],
+  "tip": "Zigzag = more than one curve.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W1-5",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "winding"
+ },
+ {
+  "id": "en_us_ca_levha_chevron_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Road narrows",
+   "Chevron alignment",
+   "Bump",
+   "Railroad crossing ahead"
+  ],
+  "correct_index": 1,
+  "explanation": "Chevron alignment: Shows the direction and sharpness of the curve you are in.",
+  "rule": "Chevron alignment: Shows the direction and sharpness of the curve you are in.",
+  "option_notes": [
+   "Wrong. “Road narrows” is a different sign: The road or bridge ahead is narrower; use extra caution.",
+   "Correct. Shows the direction and sharpness of the curve you are in.",
+   "Wrong. “Bump” is a different sign: There is a bump in the road; slow down.",
+   "Wrong. “Railroad crossing ahead” is a different sign: Railroad tracks are ahead; look, listen and be ready to stop."
+  ],
+  "tip": "Drive the way the points show.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W1-8",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "chevron"
+ },
+ {
+  "id": "en_us_ca_levha_chevron_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Vehicles will merge from the right; adjust your speed or change lanes to let them in.",
+   "A road joins from the right; watch for entering vehicles.",
+   "Shows the direction and sharpness of the curve you are in.",
+   "There is a bump in the road; slow down."
+  ],
+  "correct_index": 2,
+  "explanation": "Chevron alignment: Shows the direction and sharpness of the curve you are in.",
+  "rule": "Chevron alignment: Shows the direction and sharpness of the curve you are in.",
+  "option_notes": [
+   "Wrong. That is what the sign “Merging traffic” tells you, not this one.",
+   "Wrong. That is what the sign “Side road ahead” tells you, not this one.",
+   "Correct. Shows the direction and sharpness of the curve you are in.",
+   "Wrong. That is what the sign “Bump” tells you, not this one."
+  ],
+  "tip": "Drive the way the points show.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W1-8",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "chevron"
+ },
+ {
+  "id": "en_us_ca_levha_crossroad_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Crossroad ahead",
+   "Signal ahead",
+   "Roundabout ahead",
+   "Truck crossing"
+  ],
+  "correct_index": 0,
+  "explanation": "Crossroad ahead: A four-way intersection is ahead; watch for cross traffic.",
+  "rule": "Crossroad ahead: A four-way intersection is ahead; watch for cross traffic.",
+  "option_notes": [
+   "Correct. A four-way intersection is ahead; watch for cross traffic.",
+   "Wrong. “Signal ahead” is a different sign: Traffic lights are ahead; be ready to stop.",
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, yield to traffic in the roundabout and enter to the right.",
+   "Wrong. “Truck crossing” is a different sign: Trucks enter or cross the road here and need more time."
+  ],
+  "tip": "Plus sign = four ways.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W2-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossroad"
+ },
+ {
+  "id": "en_us_ca_levha_crossroad_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You are leaving a one-way or divided road; keep right for oncoming traffic.",
+   "A road joins from the right; watch for entering vehicles.",
+   "Several curves follow; stay in your lane and keep the speed down.",
+   "A four-way intersection is ahead; watch for cross traffic."
+  ],
+  "correct_index": 3,
+  "explanation": "Crossroad ahead: A four-way intersection is ahead; watch for cross traffic.",
+  "rule": "Crossroad ahead: A four-way intersection is ahead; watch for cross traffic.",
+  "option_notes": [
+   "Wrong. That is what the sign “Two-way traffic” tells you, not this one.",
+   "Wrong. That is what the sign “Side road ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Winding road” tells you, not this one.",
+   "Correct. A four-way intersection is ahead; watch for cross traffic."
+  ],
+  "tip": "Plus sign = four ways.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W2-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossroad"
+ },
+ {
+  "id": "en_us_ca_levha_side_road_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Deer crossing",
+   "Two-way traffic",
+   "Side road ahead",
+   "T-intersection ahead"
+  ],
+  "correct_index": 2,
+  "explanation": "Side road ahead: A road joins from the right; watch for entering vehicles.",
+  "rule": "Side road ahead: A road joins from the right; watch for entering vehicles.",
+  "option_notes": [
+   "Wrong. “Deer crossing” is a different sign: Deer often cross here, mostly at dawn and dusk.",
+   "Wrong. “Two-way traffic” is a different sign: You are leaving a one-way or divided road; keep right for oncoming traffic.",
+   "Correct. A road joins from the right; watch for entering vehicles.",
+   "Wrong. “T-intersection ahead” is a different sign: Your road ends; prepare to turn and yield to traffic on the through road."
+  ],
+  "tip": "One arm = one side road.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W2-2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "side_road"
+ },
+ {
+  "id": "en_us_ca_levha_side_road_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Expect bicyclists and give at least three feet when passing.",
+   "Several curves follow; stay in your lane and keep the speed down.",
+   "A road joins from the right; watch for entering vehicles.",
+   "The space under the bridge is as high as shown, in feet and inches."
+  ],
+  "correct_index": 2,
+  "explanation": "Side road ahead: A road joins from the right; watch for entering vehicles.",
+  "rule": "Side road ahead: A road joins from the right; watch for entering vehicles.",
+  "option_notes": [
+   "Wrong. That is what the sign “Bicycle warning” tells you, not this one.",
+   "Wrong. That is what the sign “Winding road” tells you, not this one.",
+   "Correct. A road joins from the right; watch for entering vehicles.",
+   "Wrong. That is what the sign “Low clearance” tells you, not this one."
+  ],
+  "tip": "One arm = one side road.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W2-2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "side_road"
+ },
+ {
+  "id": "en_us_ca_levha_t_intersection_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Roundabout ahead",
+   "Truck crossing",
+   "T-intersection ahead",
+   "Steep hill"
+  ],
+  "correct_index": 2,
+  "explanation": "T-intersection ahead: Your road ends; prepare to turn and yield to traffic on the through road.",
+  "rule": "T-intersection ahead: Your road ends; prepare to turn and yield to traffic on the through road.",
+  "option_notes": [
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, yield to traffic in the roundabout and enter to the right.",
+   "Wrong. “Truck crossing” is a different sign: Trucks enter or cross the road here and need more time.",
+   "Correct. Your road ends; prepare to turn and yield to traffic on the through road.",
+   "Wrong. “Steep hill” is a different sign: A steep downgrade is ahead; shift to a lower gear."
+  ],
+  "tip": "Top of the T has the right-of-way.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W2-4",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "t_intersection"
+ },
+ {
+  "id": "en_us_ca_levha_t_intersection_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "The road is slippery in rain; slow down and avoid hard braking.",
+   "A stop sign is ahead; start slowing down.",
+   "Expect bicyclists and give at least three feet when passing.",
+   "Your road ends; prepare to turn and yield to traffic on the through road."
+  ],
+  "correct_index": 3,
+  "explanation": "T-intersection ahead: Your road ends; prepare to turn and yield to traffic on the through road.",
+  "rule": "T-intersection ahead: Your road ends; prepare to turn and yield to traffic on the through road.",
+  "option_notes": [
+   "Wrong. That is what the sign “Slippery when wet” tells you, not this one.",
+   "Wrong. That is what the sign “Stop ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Bicycle warning” tells you, not this one.",
+   "Correct. Your road ends; prepare to turn and yield to traffic on the through road."
+  ],
+  "tip": "Top of the T has the right-of-way.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W2-4",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "t_intersection"
+ },
+ {
+  "id": "en_us_ca_levha_stop_ahead_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Bicycle warning",
+   "Stop ahead",
+   "Sharp turn to the right",
+   "Truck crossing"
+  ],
+  "correct_index": 1,
+  "explanation": "Stop ahead: A stop sign is ahead; start slowing down.",
+  "rule": "Stop ahead: A stop sign is ahead; start slowing down.",
+  "option_notes": [
+   "Wrong. “Bicycle warning” is a different sign: Expect bicyclists and give at least three feet when passing.",
+   "Correct. A stop sign is ahead; start slowing down.",
+   "Wrong. “Sharp turn to the right” is a different sign: The road makes a sharp right turn; slow down more than for a curve.",
+   "Wrong. “Truck crossing” is a different sign: Trucks enter or cross the road here and need more time."
+  ],
+  "tip": "Small octagon in a diamond = coming up.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W3-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "stop_ahead"
+ },
+ {
+  "id": "en_us_ca_levha_stop_ahead_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "People may be crossing; slow down and be ready to stop.",
+   "Trucks enter or cross the road here and need more time.",
+   "A stop sign is ahead; start slowing down.",
+   "The space under the bridge is as high as shown, in feet and inches."
+  ],
+  "correct_index": 2,
+  "explanation": "Stop ahead: A stop sign is ahead; start slowing down.",
+  "rule": "Stop ahead: A stop sign is ahead; start slowing down.",
+  "option_notes": [
+   "Wrong. That is what the sign “Pedestrian crossing” tells you, not this one.",
+   "Wrong. That is what the sign “Truck crossing” tells you, not this one.",
+   "Correct. A stop sign is ahead; start slowing down.",
+   "Wrong. That is what the sign “Low clearance” tells you, not this one."
+  ],
+  "tip": "Small octagon in a diamond = coming up.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W3-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "stop_ahead"
+ },
+ {
+  "id": "en_us_ca_levha_yield_ahead_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Crossroad ahead",
+   "Yield ahead",
+   "Divided highway begins",
+   "Curve to the right"
+  ],
+  "correct_index": 1,
+  "explanation": "Yield ahead: A yield sign is ahead; be ready to let traffic pass.",
+  "rule": "Yield ahead: A yield sign is ahead; be ready to let traffic pass.",
+  "option_notes": [
+   "Wrong. “Crossroad ahead” is a different sign: A four-way intersection is ahead; watch for cross traffic.",
+   "Correct. A yield sign is ahead; be ready to let traffic pass.",
+   "Wrong. “Divided highway begins” is a different sign: The road ahead is split by a median; keep right.",
+   "Wrong. “Curve to the right” is a different sign: The road curves right ahead; slow down before the curve."
+  ],
+  "tip": "Small triangle in a diamond = coming up.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W3-2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "yield_ahead"
+ },
+ {
+  "id": "en_us_ca_levha_yield_ahead_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "A steep downgrade is ahead; shift to a lower gear.",
+   "A yield sign is ahead; be ready to let traffic pass.",
+   "Your road ends; prepare to turn and yield to traffic on the through road.",
+   "The road curves right ahead; slow down before the curve."
+  ],
+  "correct_index": 1,
+  "explanation": "Yield ahead: A yield sign is ahead; be ready to let traffic pass.",
+  "rule": "Yield ahead: A yield sign is ahead; be ready to let traffic pass.",
+  "option_notes": [
+   "Wrong. That is what the sign “Steep hill” tells you, not this one.",
+   "Correct. A yield sign is ahead; be ready to let traffic pass.",
+   "Wrong. That is what the sign “T-intersection ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Curve to the right” tells you, not this one."
+  ],
+  "tip": "Small triangle in a diamond = coming up.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W3-2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "yield_ahead"
+ },
+ {
+  "id": "en_us_ca_levha_signal_ahead_ad",
+  "lesson_id": "ca_ss_01",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Truck crossing",
+   "Bicycle warning",
+   "Signal ahead",
+   "Two-way traffic"
+  ],
+  "correct_index": 2,
+  "explanation": "Signal ahead: Traffic lights are ahead; be ready to stop.",
+  "rule": "Signal ahead: Traffic lights are ahead; be ready to stop.",
+  "option_notes": [
+   "Wrong. “Truck crossing” is a different sign: Trucks enter or cross the road here and need more time.",
+   "Wrong. “Bicycle warning” is a different sign: Expect bicyclists and give at least three feet when passing.",
+   "Correct. Traffic lights are ahead; be ready to stop.",
+   "Wrong. “Two-way traffic” is a different sign: You are leaving a one-way or divided road; keep right for oncoming traffic."
+  ],
+  "tip": "Three lights = cover the brake.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W3-3",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "signal_ahead"
+ },
+ {
+  "id": "en_us_ca_levha_signal_ahead_anlam",
+  "lesson_id": "ca_ss_01",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Your road ends; prepare to turn and yield to traffic on the through road.",
+   "Deer often cross here, mostly at dawn and dusk.",
+   "The space under the bridge is as high as shown, in feet and inches.",
+   "Traffic lights are ahead; be ready to stop."
+  ],
+  "correct_index": 3,
+  "explanation": "Signal ahead: Traffic lights are ahead; be ready to stop.",
+  "rule": "Signal ahead: Traffic lights are ahead; be ready to stop.",
+  "option_notes": [
+   "Wrong. That is what the sign “T-intersection ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Deer crossing” tells you, not this one.",
+   "Wrong. That is what the sign “Low clearance” tells you, not this one.",
+   "Correct. Traffic lights are ahead; be ready to stop."
+  ],
+  "tip": "Three lights = cover the brake.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W3-3",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "signal_ahead"
+ },
+ {
+  "id": "en_us_ca_levha_merge_ad",
+  "lesson_id": "ca_rr_05",
+  "category": "Road Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "Merging traffic",
+   "Slippery when wet",
+   "Pedestrian crossing",
+   "Crossroad ahead"
+  ],
+  "correct_index": 0,
+  "explanation": "Merging traffic: Vehicles will merge from the right; adjust your speed or change lanes to let them in.",
+  "rule": "Merging traffic: Vehicles will merge from the right; adjust your speed or change lanes to let them in.",
+  "option_notes": [
+   "Correct. Vehicles will merge from the right; adjust your speed or change lanes to let them in.",
+   "Wrong. “Slippery when wet” is a different sign: The road is slippery in rain; slow down and avoid hard braking.",
+   "Wrong. “Pedestrian crossing” is a different sign: People may be crossing; slow down and be ready to stop.",
+   "Wrong. “Crossroad ahead” is a different sign: A four-way intersection is ahead; watch for cross traffic."
+  ],
+  "tip": "Two lines become one.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W4-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "merge"
+ },
+ {
+  "id": "en_us_ca_levha_merge_anlam",
+  "lesson_id": "ca_rr_05",
+  "category": "Road Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Your road ends; prepare to turn and yield to traffic on the through road.",
+   "Vehicles will merge from the right; adjust your speed or change lanes to let them in.",
+   "Slow down, yield to traffic in the roundabout and enter to the right.",
+   "The right lane ends; merge left early and safely."
+  ],
+  "correct_index": 1,
+  "explanation": "Merging traffic: Vehicles will merge from the right; adjust your speed or change lanes to let them in.",
+  "rule": "Merging traffic: Vehicles will merge from the right; adjust your speed or change lanes to let them in.",
+  "option_notes": [
+   "Wrong. That is what the sign “T-intersection ahead” tells you, not this one.",
+   "Correct. Vehicles will merge from the right; adjust your speed or change lanes to let them in.",
+   "Wrong. That is what the sign “Roundabout ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Lane ends” tells you, not this one."
+  ],
+  "tip": "Two lines become one.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W4-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "merge"
+ },
+ {
+  "id": "en_us_ca_levha_lane_ends_ad",
+  "lesson_id": "ca_rr_05",
+  "category": "Road Rules",
+  "text": "What is this sign called?",
+  "options": [
+   "Slippery when wet",
+   "T-intersection ahead",
+   "Crossroad ahead",
+   "Lane ends"
+  ],
+  "correct_index": 3,
+  "explanation": "Lane ends: The right lane ends; merge left early and safely.",
+  "rule": "Lane ends: The right lane ends; merge left early and safely.",
+  "option_notes": [
+   "Wrong. “Slippery when wet” is a different sign: The road is slippery in rain; slow down and avoid hard braking.",
+   "Wrong. “T-intersection ahead” is a different sign: Your road ends; prepare to turn and yield to traffic on the through road.",
+   "Wrong. “Crossroad ahead” is a different sign: A four-way intersection is ahead; watch for cross traffic.",
+   "Correct. The right lane ends; merge left early and safely."
+  ],
+  "tip": "The bent line is the lane that ends.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W4-2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "lane_ends"
+ },
+ {
+  "id": "en_us_ca_levha_lane_ends_anlam",
+  "lesson_id": "ca_rr_05",
+  "category": "Road Rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Expect bicyclists and give at least three feet when passing.",
+   "The road or bridge ahead is narrower; use extra caution.",
+   "A road joins from the right; watch for entering vehicles.",
+   "The right lane ends; merge left early and safely."
+  ],
+  "correct_index": 3,
+  "explanation": "Lane ends: The right lane ends; merge left early and safely.",
+  "rule": "Lane ends: The right lane ends; merge left early and safely.",
+  "option_notes": [
+   "Wrong. That is what the sign “Bicycle warning” tells you, not this one.",
+   "Wrong. That is what the sign “Road narrows” tells you, not this one.",
+   "Wrong. That is what the sign “Side road ahead” tells you, not this one.",
+   "Correct. The right lane ends; merge left early and safely."
+  ],
+  "tip": "The bent line is the lane that ends.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W4-2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "lane_ends"
+ },
+ {
+  "id": "en_us_ca_levha_divided_begins_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Roundabout ahead",
+   "Divided highway begins",
+   "Pedestrian crossing",
+   "Sharp turn to the right"
+  ],
+  "correct_index": 1,
+  "explanation": "Divided highway begins: The road ahead is split by a median; keep right.",
+  "rule": "Divided highway begins: The road ahead is split by a median; keep right.",
+  "option_notes": [
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, yield to traffic in the roundabout and enter to the right.",
+   "Correct. The road ahead is split by a median; keep right.",
+   "Wrong. “Pedestrian crossing” is a different sign: People may be crossing; slow down and be ready to stop.",
+   "Wrong. “Sharp turn to the right” is a different sign: The road makes a sharp right turn; slow down more than for a curve."
+  ],
+  "tip": "Island at the top = split begins.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W6-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "divided_begins"
+ },
+ {
+  "id": "en_us_ca_levha_divided_begins_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "The road ahead is split by a median; keep right.",
+   "A steep downgrade is ahead; shift to a lower gear.",
+   "Slow down, yield to traffic in the roundabout and enter to the right.",
+   "A hazard or change is ahead; slow down and look for the cause."
+  ],
+  "correct_index": 0,
+  "explanation": "Divided highway begins: The road ahead is split by a median; keep right.",
+  "rule": "Divided highway begins: The road ahead is split by a median; keep right.",
+  "option_notes": [
+   "Correct. The road ahead is split by a median; keep right.",
+   "Wrong. That is what the sign “Steep hill” tells you, not this one.",
+   "Wrong. That is what the sign “Roundabout ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Warning” tells you, not this one."
+  ],
+  "tip": "Island at the top = split begins.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W6-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "divided_begins"
+ },
+ {
+  "id": "en_us_ca_levha_two_way_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Two-way traffic",
+   "Divided highway begins",
+   "Roundabout ahead",
+   "Winding road"
+  ],
+  "correct_index": 0,
+  "explanation": "Two-way traffic: You are leaving a one-way or divided road; keep right for oncoming traffic.",
+  "rule": "Two-way traffic: You are leaving a one-way or divided road; keep right for oncoming traffic.",
+  "option_notes": [
+   "Correct. You are leaving a one-way or divided road; keep right for oncoming traffic.",
+   "Wrong. “Divided highway begins” is a different sign: The road ahead is split by a median; keep right.",
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, yield to traffic in the roundabout and enter to the right.",
+   "Wrong. “Winding road” is a different sign: Several curves follow; stay in your lane and keep the speed down."
+  ],
+  "tip": "Up and down arrows = traffic faces you.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W6-3",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "two_way"
+ },
+ {
+  "id": "en_us_ca_levha_two_way_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "The road ahead is split by a median; keep right.",
+   "You are leaving a one-way or divided road; keep right for oncoming traffic.",
+   "A stop sign is ahead; start slowing down.",
+   "Traffic lights are ahead; be ready to stop."
+  ],
+  "correct_index": 1,
+  "explanation": "Two-way traffic: You are leaving a one-way or divided road; keep right for oncoming traffic.",
+  "rule": "Two-way traffic: You are leaving a one-way or divided road; keep right for oncoming traffic.",
+  "option_notes": [
+   "Wrong. That is what the sign “Divided highway begins” tells you, not this one.",
+   "Correct. You are leaving a one-way or divided road; keep right for oncoming traffic.",
+   "Wrong. That is what the sign “Stop ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Signal ahead” tells you, not this one."
+  ],
+  "tip": "Up and down arrows = traffic faces you.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W6-3",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "two_way"
+ },
+ {
+  "id": "en_us_ca_levha_hill_ad",
+  "lesson_id": "ca_sd_04",
+  "category": "Safe Driving",
+  "text": "What is this sign called?",
+  "options": [
+   "Low clearance",
+   "Steep hill",
+   "Road narrows",
+   "Pedestrian crossing"
+  ],
+  "correct_index": 1,
+  "explanation": "Steep hill: A steep downgrade is ahead; shift to a lower gear.",
+  "rule": "Steep hill: A steep downgrade is ahead; shift to a lower gear.",
+  "option_notes": [
+   "Wrong. “Low clearance” is a different sign: The space under the bridge is as high as shown, in feet and inches.",
+   "Correct. A steep downgrade is ahead; shift to a lower gear.",
+   "Wrong. “Road narrows” is a different sign: The road or bridge ahead is narrower; use extra caution.",
+   "Wrong. “Pedestrian crossing” is a different sign: People may be crossing; slow down and be ready to stop."
+  ],
+  "tip": "Slope = low gear, cool brakes.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W7-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "hill"
+ },
+ {
+  "id": "en_us_ca_levha_hill_anlam",
+  "lesson_id": "ca_sd_04",
+  "category": "Safe Driving",
+  "text": "What does this sign tell you?",
+  "options": [
+   "A hazard or change is ahead; slow down and look for the cause.",
+   "A road joins from the right; watch for entering vehicles.",
+   "The right lane ends; merge left early and safely.",
+   "A steep downgrade is ahead; shift to a lower gear."
+  ],
+  "correct_index": 3,
+  "explanation": "Steep hill: A steep downgrade is ahead; shift to a lower gear.",
+  "rule": "Steep hill: A steep downgrade is ahead; shift to a lower gear.",
+  "option_notes": [
+   "Wrong. That is what the sign “Warning” tells you, not this one.",
+   "Wrong. That is what the sign “Side road ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Lane ends” tells you, not this one.",
+   "Correct. A steep downgrade is ahead; shift to a lower gear."
+  ],
+  "tip": "Slope = low gear, cool brakes.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W7-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "hill"
+ },
+ {
+  "id": "en_us_ca_levha_bump_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Chevron alignment",
+   "Stop ahead",
+   "Merging traffic",
+   "Bump"
+  ],
+  "correct_index": 3,
+  "explanation": "Bump: There is a bump in the road; slow down.",
+  "rule": "Bump: There is a bump in the road; slow down.",
+  "option_notes": [
+   "Wrong. “Chevron alignment” is a different sign: Shows the direction and sharpness of the curve you are in.",
+   "Wrong. “Stop ahead” is a different sign: A stop sign is ahead; start slowing down.",
+   "Wrong. “Merging traffic” is a different sign: Vehicles will merge from the right; adjust your speed or change lanes to let them in.",
+   "Correct. There is a bump in the road; slow down."
+  ],
+  "tip": "Read it, lift off the gas.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W8-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bump"
+ },
+ {
+  "id": "en_us_ca_levha_bump_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Your road ends; prepare to turn and yield to traffic on the through road.",
+   "Shows the direction and sharpness of the curve you are in.",
+   "The road or bridge ahead is narrower; use extra caution.",
+   "There is a bump in the road; slow down."
+  ],
+  "correct_index": 3,
+  "explanation": "Bump: There is a bump in the road; slow down.",
+  "rule": "Bump: There is a bump in the road; slow down.",
+  "option_notes": [
+   "Wrong. That is what the sign “T-intersection ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Chevron alignment” tells you, not this one.",
+   "Wrong. That is what the sign “Road narrows” tells you, not this one.",
+   "Correct. There is a bump in the road; slow down."
+  ],
+  "tip": "Read it, lift off the gas.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W8-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bump"
+ },
+ {
+  "id": "en_us_ca_levha_slippery_ad",
+  "lesson_id": "ca_sd_04",
+  "category": "Safe Driving",
+  "text": "What is this sign called?",
+  "options": [
+   "Slippery when wet",
+   "Pedestrian crossing",
+   "T-intersection ahead",
+   "Low clearance"
+  ],
+  "correct_index": 0,
+  "explanation": "Slippery when wet: The road is slippery in rain; slow down and avoid hard braking.",
+  "rule": "Slippery when wet: The road is slippery in rain; slow down and avoid hard braking.",
+  "option_notes": [
+   "Correct. The road is slippery in rain; slow down and avoid hard braking.",
+   "Wrong. “Pedestrian crossing” is a different sign: People may be crossing; slow down and be ready to stop.",
+   "Wrong. “T-intersection ahead” is a different sign: Your road ends; prepare to turn and yield to traffic on the through road.",
+   "Wrong. “Low clearance” is a different sign: The space under the bridge is as high as shown, in feet and inches."
+  ],
+  "tip": "Squiggly lines = skidding.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W8-5",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "slippery"
+ },
+ {
+  "id": "en_us_ca_levha_slippery_anlam",
+  "lesson_id": "ca_sd_04",
+  "category": "Safe Driving",
+  "text": "What does this sign tell you?",
+  "options": [
+   "People may be crossing; slow down and be ready to stop.",
+   "A road joins from the right; watch for entering vehicles.",
+   "Your road ends; prepare to turn and yield to traffic on the through road.",
+   "The road is slippery in rain; slow down and avoid hard braking."
+  ],
+  "correct_index": 3,
+  "explanation": "Slippery when wet: The road is slippery in rain; slow down and avoid hard braking.",
+  "rule": "Slippery when wet: The road is slippery in rain; slow down and avoid hard braking.",
+  "option_notes": [
+   "Wrong. That is what the sign “Pedestrian crossing” tells you, not this one.",
+   "Wrong. That is what the sign “Side road ahead” tells you, not this one.",
+   "Wrong. That is what the sign “T-intersection ahead” tells you, not this one.",
+   "Correct. The road is slippery in rain; slow down and avoid hard braking."
+  ],
+  "tip": "Squiggly lines = skidding.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W8-5",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "slippery"
+ },
+ {
+  "id": "en_us_ca_levha_narrow_bridge_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Steep hill",
+   "Lane ends",
+   "Road narrows",
+   "Crossroad ahead"
+  ],
+  "correct_index": 2,
+  "explanation": "Road narrows: The road or bridge ahead is narrower; use extra caution.",
+  "rule": "Road narrows: The road or bridge ahead is narrower; use extra caution.",
+  "option_notes": [
+   "Wrong. “Steep hill” is a different sign: A steep downgrade is ahead; shift to a lower gear.",
+   "Wrong. “Lane ends” is a different sign: The right lane ends; merge left early and safely.",
+   "Correct. The road or bridge ahead is narrower; use extra caution.",
+   "Wrong. “Crossroad ahead” is a different sign: A four-way intersection is ahead; watch for cross traffic."
+  ],
+  "tip": "Both sides bend in.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W5-2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "narrow_bridge"
+ },
+ {
+  "id": "en_us_ca_levha_narrow_bridge_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "The road is slippery in rain; slow down and avoid hard braking.",
+   "The road or bridge ahead is narrower; use extra caution.",
+   "A stop sign is ahead; start slowing down.",
+   "A yield sign is ahead; be ready to let traffic pass."
+  ],
+  "correct_index": 1,
+  "explanation": "Road narrows: The road or bridge ahead is narrower; use extra caution.",
+  "rule": "Road narrows: The road or bridge ahead is narrower; use extra caution.",
+  "option_notes": [
+   "Wrong. That is what the sign “Slippery when wet” tells you, not this one.",
+   "Correct. The road or bridge ahead is narrower; use extra caution.",
+   "Wrong. That is what the sign “Stop ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Yield ahead” tells you, not this one."
+  ],
+  "tip": "Both sides bend in.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W5-2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "narrow_bridge"
+ },
+ {
+  "id": "en_us_ca_levha_deer_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Deer crossing",
+   "Crossroad ahead",
+   "Truck crossing",
+   "Roundabout ahead"
+  ],
+  "correct_index": 0,
+  "explanation": "Deer crossing: Deer often cross here, mostly at dawn and dusk.",
+  "rule": "Deer crossing: Deer often cross here, mostly at dawn and dusk.",
+  "option_notes": [
+   "Correct. Deer often cross here, mostly at dawn and dusk.",
+   "Wrong. “Crossroad ahead” is a different sign: A four-way intersection is ahead; watch for cross traffic.",
+   "Wrong. “Truck crossing” is a different sign: Trucks enter or cross the road here and need more time.",
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, yield to traffic in the roundabout and enter to the right."
+  ],
+  "tip": "See one? Expect more.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W11-3",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "deer"
+ },
+ {
+  "id": "en_us_ca_levha_deer_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Deer often cross here, mostly at dawn and dusk.",
+   "The road makes a sharp right turn; slow down more than for a curve.",
+   "Slow down, yield to traffic in the roundabout and enter to the right.",
+   "Vehicles will merge from the right; adjust your speed or change lanes to let them in."
+  ],
+  "correct_index": 0,
+  "explanation": "Deer crossing: Deer often cross here, mostly at dawn and dusk.",
+  "rule": "Deer crossing: Deer often cross here, mostly at dawn and dusk.",
+  "option_notes": [
+   "Correct. Deer often cross here, mostly at dawn and dusk.",
+   "Wrong. That is what the sign “Sharp turn to the right” tells you, not this one.",
+   "Wrong. That is what the sign “Roundabout ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Merging traffic” tells you, not this one."
+  ],
+  "tip": "See one? Expect more.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W11-3",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "deer"
+ },
+ {
+  "id": "en_us_ca_levha_pedestrian_ad",
+  "lesson_id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "text": "What is this sign called?",
+  "options": [
+   "Pedestrian crossing",
+   "Roundabout ahead",
+   "Crossroad ahead",
+   "Steep hill"
+  ],
+  "correct_index": 0,
+  "explanation": "Pedestrian crossing: People may be crossing; slow down and be ready to stop.",
+  "rule": "Pedestrian crossing: People may be crossing; slow down and be ready to stop.",
+  "option_notes": [
+   "Correct. People may be crossing; slow down and be ready to stop.",
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, yield to traffic in the roundabout and enter to the right.",
+   "Wrong. “Crossroad ahead” is a different sign: A four-way intersection is ahead; watch for cross traffic.",
+   "Wrong. “Steep hill” is a different sign: A steep downgrade is ahead; shift to a lower gear."
+  ],
+  "tip": "Walker = yield at the crosswalk.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W11-2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "pedestrian"
+ },
+ {
+  "id": "en_us_ca_levha_pedestrian_anlam",
+  "lesson_id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Deer often cross here, mostly at dawn and dusk.",
+   "People may be crossing; slow down and be ready to stop.",
+   "Trucks enter or cross the road here and need more time.",
+   "A four-way intersection is ahead; watch for cross traffic."
+  ],
+  "correct_index": 1,
+  "explanation": "Pedestrian crossing: People may be crossing; slow down and be ready to stop.",
+  "rule": "Pedestrian crossing: People may be crossing; slow down and be ready to stop.",
+  "option_notes": [
+   "Wrong. That is what the sign “Deer crossing” tells you, not this one.",
+   "Correct. People may be crossing; slow down and be ready to stop.",
+   "Wrong. That is what the sign “Truck crossing” tells you, not this one.",
+   "Wrong. That is what the sign “Crossroad ahead” tells you, not this one."
+  ],
+  "tip": "Walker = yield at the crosswalk.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W11-2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "pedestrian"
+ },
+ {
+  "id": "en_us_ca_levha_bicycle_ad",
+  "lesson_id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "text": "What is this sign called?",
+  "options": [
+   "Pedestrian crossing",
+   "Bicycle warning",
+   "Stop ahead",
+   "Yield ahead"
+  ],
+  "correct_index": 1,
+  "explanation": "Bicycle warning: Expect bicyclists and give at least three feet when passing.",
+  "rule": "Bicycle warning: Expect bicyclists and give at least three feet when passing.",
+  "option_notes": [
+   "Wrong. “Pedestrian crossing” is a different sign: People may be crossing; slow down and be ready to stop.",
+   "Correct. Expect bicyclists and give at least three feet when passing.",
+   "Wrong. “Stop ahead” is a different sign: A stop sign is ahead; start slowing down.",
+   "Wrong. “Yield ahead” is a different sign: A yield sign is ahead; be ready to let traffic pass."
+  ],
+  "tip": "Three feet or change lanes.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W11-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bicycle"
+ },
+ {
+  "id": "en_us_ca_levha_bicycle_anlam",
+  "lesson_id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Trucks enter or cross the road here and need more time.",
+   "Expect bicyclists and give at least three feet when passing.",
+   "Traffic lights are ahead; be ready to stop.",
+   "A steep downgrade is ahead; shift to a lower gear."
+  ],
+  "correct_index": 1,
+  "explanation": "Bicycle warning: Expect bicyclists and give at least three feet when passing.",
+  "rule": "Bicycle warning: Expect bicyclists and give at least three feet when passing.",
+  "option_notes": [
+   "Wrong. That is what the sign “Truck crossing” tells you, not this one.",
+   "Correct. Expect bicyclists and give at least three feet when passing.",
+   "Wrong. That is what the sign “Signal ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Steep hill” tells you, not this one."
+  ],
+  "tip": "Three feet or change lanes.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W11-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bicycle"
+ },
+ {
+  "id": "en_us_ca_levha_truck_ad",
+  "lesson_id": "ca_sh_03",
+  "category": "Sharing the Road",
+  "text": "What is this sign called?",
+  "options": [
+   "Truck crossing",
+   "Warning",
+   "Roundabout ahead",
+   "Slippery when wet"
+  ],
+  "correct_index": 0,
+  "explanation": "Truck crossing: Trucks enter or cross the road here and need more time.",
+  "rule": "Truck crossing: Trucks enter or cross the road here and need more time.",
+  "option_notes": [
+   "Correct. Trucks enter or cross the road here and need more time.",
+   "Wrong. “Warning” is a different sign: A hazard or change is ahead; slow down and look for the cause.",
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, yield to traffic in the roundabout and enter to the right.",
+   "Wrong. “Slippery when wet” is a different sign: The road is slippery in rain; slow down and avoid hard braking."
+  ],
+  "tip": "Big truck, slow start.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W11-10",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "truck"
+ },
+ {
+  "id": "en_us_ca_levha_truck_anlam",
+  "lesson_id": "ca_sh_03",
+  "category": "Sharing the Road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "A yield sign is ahead; be ready to let traffic pass.",
+   "A stop sign is ahead; start slowing down.",
+   "The road or bridge ahead is narrower; use extra caution.",
+   "Trucks enter or cross the road here and need more time."
+  ],
+  "correct_index": 3,
+  "explanation": "Truck crossing: Trucks enter or cross the road here and need more time.",
+  "rule": "Truck crossing: Trucks enter or cross the road here and need more time.",
+  "option_notes": [
+   "Wrong. That is what the sign “Yield ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Stop ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Road narrows” tells you, not this one.",
+   "Correct. Trucks enter or cross the road here and need more time."
+  ],
+  "tip": "Big truck, slow start.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W11-10",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "truck"
+ },
+ {
+  "id": "en_us_ca_levha_roundabout_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Divided highway begins",
+   "Roundabout ahead",
+   "Stop ahead",
+   "Lane ends"
+  ],
+  "correct_index": 1,
+  "explanation": "Roundabout ahead: Slow down, yield to traffic in the roundabout and enter to the right.",
+  "rule": "Roundabout ahead: Slow down, yield to traffic in the roundabout and enter to the right.",
+  "option_notes": [
+   "Wrong. “Divided highway begins” is a different sign: The road ahead is split by a median; keep right.",
+   "Correct. Slow down, yield to traffic in the roundabout and enter to the right.",
+   "Wrong. “Stop ahead” is a different sign: A stop sign is ahead; start slowing down.",
+   "Wrong. “Lane ends” is a different sign: The right lane ends; merge left early and safely."
+  ],
+  "tip": "Traffic runs counterclockwise.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W2-6",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "roundabout"
+ },
+ {
+  "id": "en_us_ca_levha_roundabout_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Slow down, yield to traffic in the roundabout and enter to the right.",
+   "The right lane ends; merge left early and safely.",
+   "Your road ends; prepare to turn and yield to traffic on the through road.",
+   "A steep downgrade is ahead; shift to a lower gear."
+  ],
+  "correct_index": 0,
+  "explanation": "Roundabout ahead: Slow down, yield to traffic in the roundabout and enter to the right.",
+  "rule": "Roundabout ahead: Slow down, yield to traffic in the roundabout and enter to the right.",
+  "option_notes": [
+   "Correct. Slow down, yield to traffic in the roundabout and enter to the right.",
+   "Wrong. That is what the sign “Lane ends” tells you, not this one.",
+   "Wrong. That is what the sign “T-intersection ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Steep hill” tells you, not this one."
+  ],
+  "tip": "Traffic runs counterclockwise.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W2-6",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "roundabout"
+ },
+ {
+  "id": "en_us_ca_levha_low_clearance_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Winding road",
+   "Low clearance",
+   "Truck crossing",
+   "Steep hill"
+  ],
+  "correct_index": 1,
+  "explanation": "Low clearance: The space under the bridge is as high as shown, in feet and inches.",
+  "rule": "Low clearance: The space under the bridge is as high as shown, in feet and inches.",
+  "option_notes": [
+   "Wrong. “Winding road” is a different sign: Several curves follow; stay in your lane and keep the speed down.",
+   "Correct. The space under the bridge is as high as shown, in feet and inches.",
+   "Wrong. “Truck crossing” is a different sign: Trucks enter or cross the road here and need more time.",
+   "Wrong. “Steep hill” is a different sign: A steep downgrade is ahead; shift to a lower gear."
+  ],
+  "tip": "Know your height with roof cargo.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W12-2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "low_clearance"
+ },
+ {
+  "id": "en_us_ca_levha_low_clearance_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "A stop sign is ahead; start slowing down.",
+   "The road makes a sharp right turn; slow down more than for a curve.",
+   "A hazard or change is ahead; slow down and look for the cause.",
+   "The space under the bridge is as high as shown, in feet and inches."
+  ],
+  "correct_index": 3,
+  "explanation": "Low clearance: The space under the bridge is as high as shown, in feet and inches.",
+  "rule": "Low clearance: The space under the bridge is as high as shown, in feet and inches.",
+  "option_notes": [
+   "Wrong. That is what the sign “Stop ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Sharp turn to the right” tells you, not this one.",
+   "Wrong. That is what the sign “Warning” tells you, not this one.",
+   "Correct. The space under the bridge is as high as shown, in feet and inches."
+  ],
+  "tip": "Know your height with roof cargo.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W12-2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "low_clearance"
+ },
+ {
+  "id": "en_us_ca_levha_rail_ahead_ad",
+  "lesson_id": "ca_ss_04",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Railroad crossing ahead",
+   "Yield ahead",
+   "Chevron alignment",
+   "Truck crossing"
+  ],
+  "correct_index": 0,
+  "explanation": "Railroad crossing ahead: Railroad tracks are ahead; look, listen and be ready to stop.",
+  "rule": "Railroad crossing ahead: Railroad tracks are ahead; look, listen and be ready to stop.",
+  "option_notes": [
+   "Correct. Railroad tracks are ahead; look, listen and be ready to stop.",
+   "Wrong. “Yield ahead” is a different sign: A yield sign is ahead; be ready to let traffic pass.",
+   "Wrong. “Chevron alignment” is a different sign: Shows the direction and sharpness of the curve you are in.",
+   "Wrong. “Truck crossing” is a different sign: Trucks enter or cross the road here and need more time."
+  ],
+  "tip": "Round and yellow = tracks coming up.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W10-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "rail_ahead"
+ },
+ {
+  "id": "en_us_ca_levha_rail_ahead_anlam",
+  "lesson_id": "ca_ss_04",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Railroad tracks are ahead; look, listen and be ready to stop.",
+   "A road joins from the right; watch for entering vehicles.",
+   "You are leaving a one-way or divided road; keep right for oncoming traffic.",
+   "The road curves right ahead; slow down before the curve."
+  ],
+  "correct_index": 0,
+  "explanation": "Railroad crossing ahead: Railroad tracks are ahead; look, listen and be ready to stop.",
+  "rule": "Railroad crossing ahead: Railroad tracks are ahead; look, listen and be ready to stop.",
+  "option_notes": [
+   "Correct. Railroad tracks are ahead; look, listen and be ready to stop.",
+   "Wrong. That is what the sign “Side road ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Two-way traffic” tells you, not this one.",
+   "Wrong. That is what the sign “Curve to the right” tells you, not this one."
+  ],
+  "tip": "Round and yellow = tracks coming up.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W10-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "rail_ahead"
+ },
+ {
+  "id": "en_us_ca_levha_school_ad",
+  "lesson_id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "text": "What is this sign called?",
+  "options": [
+   "School zone",
+   "DO NOT ENTER",
+   "Carpool (HOV) lane",
+   "Two-way traffic"
+  ],
+  "correct_index": 0,
+  "explanation": "School zone: A school is near; the limit is 25 mph within 500 to 1,000 feet while children are present unless posted otherwise.",
+  "rule": "School zone: A school is near; the limit is 25 mph within 500 to 1,000 feet while children are present unless posted otherwise.",
+  "option_notes": [
+   "Correct. A school is near; the limit is 25 mph within 500 to 1,000 feet while children are present unless posted otherwise.",
+   "Wrong. “DO NOT ENTER” is a different sign: Do not drive into this road or ramp from this side.",
+   "Wrong. “Carpool (HOV) lane” is a different sign: Only vehicles with at least the number of people shown may use this lane during posted hours.",
+   "Wrong. “Two-way traffic” is a different sign: You are leaving a one-way or divided road; keep right for oncoming traffic."
+  ],
+  "tip": "Five sides = school.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD S1-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "school"
+ },
+ {
+  "id": "en_us_ca_levha_school_anlam",
+  "lesson_id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "The right lane ends; merge left early and safely.",
+   "Trucks enter or cross the road here and need more time.",
+   "Wait for the green light before turning, even after a full stop.",
+   "A school is near; the limit is 25 mph within 500 to 1,000 feet while children are present unless posted otherwise."
+  ],
+  "correct_index": 3,
+  "explanation": "School zone: A school is near; the limit is 25 mph within 500 to 1,000 feet while children are present unless posted otherwise.",
+  "rule": "School zone: A school is near; the limit is 25 mph within 500 to 1,000 feet while children are present unless posted otherwise.",
+  "option_notes": [
+   "Wrong. That is what the sign “Lane ends” tells you, not this one.",
+   "Wrong. That is what the sign “Truck crossing” tells you, not this one.",
+   "Wrong. That is what the sign “No turn on red” tells you, not this one.",
+   "Correct. A school is near; the limit is 25 mph within 500 to 1,000 feet while children are present unless posted otherwise."
+  ],
+  "tip": "Five sides = school.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD S1-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "school"
+ },
+ {
+  "id": "en_us_ca_levha_work_zone_ad",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "What is this sign called?",
+  "options": [
+   "Road work ahead",
+   "Detour",
+   "Flagger ahead",
+   "Road narrows"
+  ],
+  "correct_index": 0,
+  "explanation": "Road work ahead: Workers and equipment are ahead; fines are higher in work zones.",
+  "rule": "Road work ahead: Workers and equipment are ahead; fines are higher in work zones.",
+  "option_notes": [
+   "Correct. Workers and equipment are ahead; fines are higher in work zones.",
+   "Wrong. “Detour” is a different sign: The road is closed; follow the detour route.",
+   "Wrong. “Flagger ahead” is a different sign: A flagger controls traffic; follow the directions even if a sign says otherwise.",
+   "Wrong. “Road narrows” is a different sign: The road or bridge ahead is narrower; use extra caution."
+  ],
+  "tip": "Orange = road work.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W20-1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "work_zone"
+ },
+ {
+  "id": "en_us_ca_levha_work_zone_anlam",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You may not turn right here.",
+   "The road is closed; follow the detour route.",
+   "A flagger controls traffic; follow the directions even if a sign says otherwise.",
+   "Workers and equipment are ahead; fines are higher in work zones."
+  ],
+  "correct_index": 3,
+  "explanation": "Road work ahead: Workers and equipment are ahead; fines are higher in work zones.",
+  "rule": "Road work ahead: Workers and equipment are ahead; fines are higher in work zones.",
+  "option_notes": [
+   "Wrong. That is what the sign “No right turn” tells you, not this one.",
+   "Wrong. That is what the sign “Detour” tells you, not this one.",
+   "Wrong. That is what the sign “Flagger ahead” tells you, not this one.",
+   "Correct. Workers and equipment are ahead; fines are higher in work zones."
+  ],
+  "tip": "Orange = road work.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W20-1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "work_zone"
+ },
+ {
+  "id": "en_us_ca_levha_flagger_ad",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "What is this sign called?",
+  "options": [
+   "Flagger ahead",
+   "Railroad crossbuck",
+   "Detour",
+   "Road work ahead"
+  ],
+  "correct_index": 0,
+  "explanation": "Flagger ahead: A flagger controls traffic; follow the directions even if a sign says otherwise.",
+  "rule": "Flagger ahead: A flagger controls traffic; follow the directions even if a sign says otherwise.",
+  "option_notes": [
+   "Correct. A flagger controls traffic; follow the directions even if a sign says otherwise.",
+   "Wrong. “Railroad crossbuck” is a different sign: The tracks are here: yield to trains and stop when lights flash or a train is near.",
+   "Wrong. “Detour” is a different sign: The road is closed; follow the detour route.",
+   "Wrong. “Road work ahead” is a different sign: Workers and equipment are ahead; fines are higher in work zones."
+  ],
+  "tip": "Obey the flagger first.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W20-7",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "flagger"
+ },
+ {
+  "id": "en_us_ca_levha_flagger_anlam",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Workers and equipment are ahead; fines are higher in work zones.",
+   "The road is closed; follow the detour route.",
+   "A flagger controls traffic; follow the directions even if a sign says otherwise.",
+   "If you drive slower than the traffic around you, use the right lane."
+  ],
+  "correct_index": 2,
+  "explanation": "Flagger ahead: A flagger controls traffic; follow the directions even if a sign says otherwise.",
+  "rule": "Flagger ahead: A flagger controls traffic; follow the directions even if a sign says otherwise.",
+  "option_notes": [
+   "Wrong. That is what the sign “Road work ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Detour” tells you, not this one.",
+   "Correct. A flagger controls traffic; follow the directions even if a sign says otherwise.",
+   "Wrong. That is what the sign “Slower traffic keep right” tells you, not this one."
+  ],
+  "tip": "Obey the flagger first.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD W20-7",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "flagger"
+ },
+ {
+  "id": "en_us_ca_levha_detour_ad",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "What is this sign called?",
+  "options": [
+   "Road work ahead",
+   "Flagger ahead",
+   "Speed limit 65",
+   "Detour"
+  ],
+  "correct_index": 3,
+  "explanation": "Detour: The road is closed; follow the detour route.",
+  "rule": "Detour: The road is closed; follow the detour route.",
+  "option_notes": [
+   "Wrong. “Road work ahead” is a different sign: Workers and equipment are ahead; fines are higher in work zones.",
+   "Wrong. “Flagger ahead” is a different sign: A flagger controls traffic; follow the directions even if a sign says otherwise.",
+   "Wrong. “Speed limit 65” is a different sign: Do not drive faster than 65 mph; the usual maximum on California highways.",
+   "Correct. The road is closed; follow the detour route."
+  ],
+  "tip": "Orange arrow = follow it.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD M4-9",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "detour"
+ },
+ {
+  "id": "en_us_ca_levha_detour_anlam",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "A flagger controls traffic; follow the directions even if a sign says otherwise.",
+   "The road is closed; follow the detour route.",
+   "Workers and equipment are ahead; fines are higher in work zones.",
+   "Do not drive faster than 55 mph; typical on two-lane undivided highways."
+  ],
+  "correct_index": 1,
+  "explanation": "Detour: The road is closed; follow the detour route.",
+  "rule": "Detour: The road is closed; follow the detour route.",
+  "option_notes": [
+   "Wrong. That is what the sign “Flagger ahead” tells you, not this one.",
+   "Correct. The road is closed; follow the detour route.",
+   "Wrong. That is what the sign “Road work ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Speed limit 55” tells you, not this one."
+  ],
+  "tip": "Orange arrow = follow it.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD M4-9",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "detour"
+ },
+ {
+  "id": "en_us_ca_levha_exit_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Gas station",
+   "Freeway exit",
+   "Recreation area",
+   "Hospital"
+  ],
+  "correct_index": 1,
+  "explanation": "Freeway exit: Green signs show exits, directions and distances.",
+  "rule": "Freeway exit: Green signs show exits, directions and distances.",
+  "option_notes": [
+   "Wrong. “Gas station” is a different sign: Fuel is available at the next exit.",
+   "Correct. Green signs show exits, directions and distances.",
+   "Wrong. “Recreation area” is a different sign: Brown signs show parks and places of interest.",
+   "Wrong. “Hospital” is a different sign: A hospital is near; blue signs show services for drivers."
+  ],
+  "tip": "Green = where to go.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD E1-5",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "exit"
+ },
+ {
+  "id": "en_us_ca_levha_exit_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Fuel is available at the next exit.",
+   "Green signs show exits, directions and distances.",
+   "Brown signs show parks and places of interest.",
+   "A hospital is near; blue signs show services for drivers."
+  ],
+  "correct_index": 1,
+  "explanation": "Freeway exit: Green signs show exits, directions and distances.",
+  "rule": "Freeway exit: Green signs show exits, directions and distances.",
+  "option_notes": [
+   "Wrong. That is what the sign “Gas station” tells you, not this one.",
+   "Correct. Green signs show exits, directions and distances.",
+   "Wrong. That is what the sign “Recreation area” tells you, not this one.",
+   "Wrong. That is what the sign “Hospital” tells you, not this one."
+  ],
+  "tip": "Green = where to go.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD E1-5",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "exit"
+ },
+ {
+  "id": "en_us_ca_levha_info_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Recreation area",
+   "Gas station",
+   "Freeway exit",
+   "Hospital"
+  ],
+  "correct_index": 3,
+  "explanation": "Hospital: A hospital is near; blue signs show services for drivers.",
+  "rule": "Hospital: A hospital is near; blue signs show services for drivers.",
+  "option_notes": [
+   "Wrong. “Recreation area” is a different sign: Brown signs show parks and places of interest.",
+   "Wrong. “Gas station” is a different sign: Fuel is available at the next exit.",
+   "Wrong. “Freeway exit” is a different sign: Green signs show exits, directions and distances.",
+   "Correct. A hospital is near; blue signs show services for drivers."
+  ],
+  "tip": "Blue = services.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD D9-2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "info"
+ },
+ {
+  "id": "en_us_ca_levha_info_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Brown signs show parks and places of interest.",
+   "A hospital is near; blue signs show services for drivers.",
+   "Fuel is available at the next exit.",
+   "Green signs show exits, directions and distances."
+  ],
+  "correct_index": 1,
+  "explanation": "Hospital: A hospital is near; blue signs show services for drivers.",
+  "rule": "Hospital: A hospital is near; blue signs show services for drivers.",
+  "option_notes": [
+   "Wrong. That is what the sign “Recreation area” tells you, not this one.",
+   "Correct. A hospital is near; blue signs show services for drivers.",
+   "Wrong. That is what the sign “Gas station” tells you, not this one.",
+   "Wrong. That is what the sign “Freeway exit” tells you, not this one."
+  ],
+  "tip": "Blue = services.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD D9-2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "info"
+ },
+ {
+  "id": "en_us_ca_levha_gas_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Gas station",
+   "Freeway exit",
+   "Hospital",
+   "Recreation area"
+  ],
+  "correct_index": 0,
+  "explanation": "Gas station: Fuel is available at the next exit.",
+  "rule": "Gas station: Fuel is available at the next exit.",
+  "option_notes": [
+   "Correct. Fuel is available at the next exit.",
+   "Wrong. “Freeway exit” is a different sign: Green signs show exits, directions and distances.",
+   "Wrong. “Hospital” is a different sign: A hospital is near; blue signs show services for drivers.",
+   "Wrong. “Recreation area” is a different sign: Brown signs show parks and places of interest."
+  ],
+  "tip": "Blue = services.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD D9-7",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "gas"
+ },
+ {
+  "id": "en_us_ca_levha_gas_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Green signs show exits, directions and distances.",
+   "Fuel is available at the next exit.",
+   "A hospital is near; blue signs show services for drivers.",
+   "Brown signs show parks and places of interest."
+  ],
+  "correct_index": 1,
+  "explanation": "Gas station: Fuel is available at the next exit.",
+  "rule": "Gas station: Fuel is available at the next exit.",
+  "option_notes": [
+   "Wrong. That is what the sign “Freeway exit” tells you, not this one.",
+   "Correct. Fuel is available at the next exit.",
+   "Wrong. That is what the sign “Hospital” tells you, not this one.",
+   "Wrong. That is what the sign “Recreation area” tells you, not this one."
+  ],
+  "tip": "Blue = services.",
+  "source": "California Driver's Handbook – Traffic Signs; California MUTCD D9-7",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "gas"
+ },
+ {
+  "id": "en_us_ca_levha_park_ad",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What is this sign called?",
+  "options": [
+   "Gas station",
+   "Recreation area",
+   "Hospital",
+   "Freeway exit"
+  ],
+  "correct_index": 1,
+  "explanation": "Recreation area: Brown signs show parks and places of interest.",
+  "rule": "Recreation area: Brown signs show parks and places of interest.",
+  "option_notes": [
+   "Wrong. “Gas station” is a different sign: Fuel is available at the next exit.",
+   "Correct. Brown signs show parks and places of interest.",
+   "Wrong. “Hospital” is a different sign: A hospital is near; blue signs show services for drivers.",
+   "Wrong. “Freeway exit” is a different sign: Green signs show exits, directions and distances."
+  ],
+  "tip": "Brown = parks.",
+  "source": "California Driver's Handbook – Traffic Signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "park"
+ },
+ {
+  "id": "en_us_ca_levha_park_anlam",
+  "lesson_id": "ca_ss_02",
+  "category": "Signs and Signals",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Green signs show exits, directions and distances.",
+   "Brown signs show parks and places of interest.",
+   "A hospital is near; blue signs show services for drivers.",
+   "Fuel is available at the next exit."
+  ],
+  "correct_index": 1,
+  "explanation": "Recreation area: Brown signs show parks and places of interest.",
+  "rule": "Recreation area: Brown signs show parks and places of interest.",
+  "option_notes": [
+   "Wrong. That is what the sign “Freeway exit” tells you, not this one.",
+   "Correct. Brown signs show parks and places of interest.",
+   "Wrong. That is what the sign “Hospital” tells you, not this one.",
+   "Wrong. That is what the sign “Gas station” tells you, not this one."
+  ],
+  "tip": "Brown = parks.",
+  "source": "California Driver's Handbook – Traffic Signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "park"
  }
 ]

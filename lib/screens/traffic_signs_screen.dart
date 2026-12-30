@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import '../core/theme.dart';
 import '../data/traffic_sign_repository.dart';
@@ -15,7 +17,11 @@ class TrafficSignsScreen extends StatefulWidget {
 }
 
 class _TrafficSignsScreenState extends State<TrafficSignsScreen> {
-  final Future<List<TrafficSignInfo>> _future = TrafficSignRepository().load();
+  final _repo = TrafficSignRepository();
+  List<TrafficSignInfo>? _signs;
+
+  /// Ülkenin kendi dilindeki grup adı; çeviri sürerken süzgeç bozulmasın.
+  final _groupOf = <String, String>{}, _groupLabel = <String, String>{};
   String query = '';
   String group = '';
 
@@ -24,21 +30,46 @@ class _TrafficSignsScreenState extends State<TrafficSignsScreen> {
       };
 
   @override
+  void initState() {
+    super.initState();
+    unawaited(_load());
+  }
+
+  /// Levhalar hemen görünür; yazıları içerik diline sırayla çevrilir.
+  Future<void> _load() async {
+    final raw = await _repo.load(), shown = [...raw];
+    if (!mounted) return;
+    setState(() {
+      _signs = shown;
+      for (final s in raw) {
+        _groupOf[s.id] = s.group;
+        _groupLabel[s.group] = s.group;
+      }
+    });
+    for (var i = 0; i < raw.length; i++) {
+      final s = await _repo.localize(raw[i]);
+      if (!mounted) return;
+      if (identical(s, raw[i])) return;
+      shown[i] = s;
+      _groupLabel[raw[i].group] = s.group;
+      if (i % 6 == 5 || i == raw.length - 1) setState(() {});
+    }
+  }
+
+  @override
   Widget build(BuildContext context) {
     final allLabel = _t('Tümü', 'Alles', 'Alle', 'All');
     return Scaffold(
       appBar: AppBar(title: Text(_t('Trafik İşaretleri', 'Verkeersborden', 'Verkehrszeichen', 'Traffic Signs'))),
-      body: FutureBuilder<List<TrafficSignInfo>>(
-        future: _future,
-        builder: (context, snap) {
-          if (!snap.hasData) return const Center(child: CircularProgressIndicator());
-          final all = snap.data!;
-          final groups = <String>{allLabel, ...all.map((e) => e.group)}.toList();
-          final activeGroup = group.isEmpty ? allLabel : group;
+      body: Builder(
+        builder: (context) {
+          final all = _signs;
+          if (all == null) return const Center(child: CircularProgressIndicator());
+          final groups = ['', ..._groupLabel.keys];
           final shown = all.where((s) {
             final q = query.trim().toLowerCase();
-            final groupOk = activeGroup == allLabel || s.group == activeGroup;
-            final queryOk = q.isEmpty || '${s.name} ${s.meaning} ${s.group} ${s.memoryTip}'.toLowerCase().contains(q);
+            final groupOk = group.isEmpty || _groupOf[s.id] == group;
+            final queryOk = q.isEmpty || '${s.name} ${s.meaning} ${s.group} ${s.memoryTip} ${s.code}'.toLowerCase().contains(q);
             return groupOk && queryOk;
           }).toList();
           return SafeArea(
@@ -93,8 +124,8 @@ class _TrafficSignsScreenState extends State<TrafficSignsScreen> {
                   child: Row(children: groups.map((g) => Padding(
                     padding: const EdgeInsets.only(right: 7),
                     child: ChoiceChip(
-                      selected: activeGroup == g,
-                      label: Text(g),
+                      selected: group == g,
+                      label: Text(g.isEmpty ? allLabel : _groupLabel[g]!),
                       onSelected: (_) => setState(() => group = g),
                     ),
                   )).toList()),
@@ -120,9 +151,9 @@ class _TrafficSignsScreenState extends State<TrafficSignsScreen> {
             Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(s.name, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
               const SizedBox(height: 3),
-              Text(s.group, style: const TextStyle(color: TxColors.muted, fontSize: 12, fontWeight: FontWeight.w700)),
+              Text(s.code.isEmpty ? s.group : '${s.group}, ${s.code}', style: const TextStyle(color: TxColors.muted, fontSize: 13, fontWeight: FontWeight.w700)),
               const SizedBox(height: 9),
-              Text(s.meaning, style: const TextStyle(height: 1.4, fontSize: 13)),
+              Text(s.meaning, style: const TextStyle(height: 1.4, fontSize: 14.5)),
               if (s.memoryTip.isNotEmpty) ...[
                 const SizedBox(height: 9),
                 Container(
@@ -132,7 +163,7 @@ class _TrafficSignsScreenState extends State<TrafficSignsScreen> {
                   child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     const Icon(Icons.lightbulb_rounded, color: TxColors.gold, size: 16),
                     const SizedBox(width: 7),
-                    Expanded(child: Text(s.memoryTip, style: const TextStyle(color: TxColors.muted, fontSize: 12.5, height: 1.35))),
+                    Expanded(child: Text(s.memoryTip, style: const TextStyle(color: TxColors.muted, fontSize: 13.5, height: 1.35))),
                   ]),
                 ),
               ],

@@ -1,3 +1,4 @@
+import 'dart:math';
 import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -20,6 +21,8 @@ import '../services/reminder_planner.dart';
 import '../services/study_plan_service.dart';
 import '../services/app_settings_service.dart';
 import '../widgets/tx_widgets.dart';
+import '../scene/junction_text.dart';
+import '../widgets/junction_view.dart';
 import '../widgets/traffic_sign_visual.dart';
 import '../widgets/banner_ad_slot.dart';
 import '../widgets/confetti.dart';
@@ -102,7 +105,8 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
     final signs = await TrafficSignRepository().load(profile: profile);
     lessonMap = {for (final lesson in lessons) lesson.id: lesson};
     signMap = {for (final sign in signs) sign.id: sign};
-    final wanted = widget.questionCount ?? (widget.examMode ? profile.fullExamQuestions : all.length);
+    // Ders alıştırması 12 soruyu geçmez; ders her açılışta başka sorular getirir.
+    final wanted = widget.questionCount ?? (widget.examMode ? profile.fullExamQuestions : widget.lessonId != null ? min(12, all.length) : all.length);
     if (all.isNotEmpty && wanted < all.length) all = repo.examFrom(all, count: wanted, profile: profile);
     all = await repo.localizeQuestions(all, profile: profile);
     if (widget.examMode) {
@@ -410,9 +414,9 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
             child: ListView(key: ValueKey(index), padding: const EdgeInsets.all(16), children: [
             TxCard(color: const Color(0xFF0D1728), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Row(children: [Container(padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6), decoration: BoxDecoration(color: TxColors.blue.withValues(alpha: .15), borderRadius: BorderRadius.circular(99)), child: Text(_pretty(q.category), style: const TextStyle(color: Color(0xFF79A5FF), fontSize: 12.5, fontWeight: FontWeight.w800))), const Spacer(), Text(_difficulty(q.difficulty), style: const TextStyle(color: TxColors.muted, fontSize: 12, fontWeight: FontWeight.w700))]),
-              if (q.visualKey != null && signMap[q.visualKey] != null) ...[
+              if (_visual(q, 126, play: showFeedback) case final Widget picture) ...[
                 const SizedBox(height: 18),
-                Center(child: TrafficSignVisual(sign: signMap[q.visualKey]!, size: 126)),
+                picture,
                 const SizedBox(height: 18),
               ] else
                 const SizedBox(height: 18),
@@ -445,6 +449,15 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
       ),
     ),
     );
+  }
+
+  /// Sorunun resmi: levha ya da kavşak.
+  Widget? _visual(Question q, double size, {bool play = false}) {
+    final sign = signMap[q.visualKey];
+    if (sign != null) return Center(child: TrafficSignVisual(sign: sign, size: size));
+    final junction = JunctionQuestions.find(profile.id, q.visualKey);
+    if (junction == null) return null;
+    return JunctionView(key: ValueKey('${q.id}$size'), junction: junction, signs: junctionSigns(signMap.values), play: play);
   }
 
   Future<void> _confirmExit() async {
@@ -707,8 +720,8 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
             Expanded(child: Text(_pretty(q.category), style: const TextStyle(color: TxColors.muted, fontSize: 12.5, fontWeight: FontWeight.w700))),
           ]),
           const SizedBox(height: 11),
-          if (q.visualKey != null && signMap[q.visualKey] != null) ...[
-            Center(child: TrafficSignVisual(sign: signMap[q.visualKey]!, size: 92)),
+          if (_visual(q, 92) case final Widget picture) ...[
+            picture,
             const SizedBox(height: 11),
           ],
           Text(q.text, style: const TextStyle(fontWeight: FontWeight.w900, height: 1.35)),
@@ -743,8 +756,8 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
       child: TxCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        if (q.visualKey != null && signMap[q.visualKey] != null) ...[
-          Center(child: TrafficSignVisual(sign: signMap[q.visualKey]!, size: 92)),
+        if (_visual(q, 92) case final Widget picture) ...[
+          picture,
           const SizedBox(height: 10),
         ],
         Text('${i + 1}. ${q.text}', style: const TextStyle(fontWeight: FontWeight.w900, height: 1.35)),

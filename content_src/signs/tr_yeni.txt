@@ -1,0 +1,26 @@
+# id|No|şekil|resim|yazı|grup|ad|anlam|ipucu
+oncoming_priority||prohibition|priority_them||Trafik Tanzim|Karşıdan Gelene Yol Ver|Dar kesimde karşıdan gelen taşıtın geçmesini bekle.|Yuvarlak ve kırmızı: bekleyen sensin.
+own_priority||info|priority_us||Bilgi|Önceliği Olan Yön|Dar kesimde karşıdan gelene göre geçiş önceliği senindir.|Mavi kare: önce sen geçersin.
+main_side_road||warning|major_cross||Tehlike Uyarı|Ana Yol - Tali Yol Kavşağı|Bu kavşakta öncelik senin bulunduğun yoldadır; tali yoldan çıkanlara yine de dikkat et.|Kalın çizgi senin yolun.
+curves||warning|bends_right||Tehlike Uyarı|Sağa Tehlikeli Devamlı Virajlar|İlki sağa olan birden çok viraj geliyor; hızını azalt, şeridinde kal.|Alttaki kıvrım ilk virajdır.
+left_curve||warning|curve_left||Tehlike Uyarı|Sola Tehlikeli Viraj|Sola keskin viraj geliyor; viraja girmeden yavaşla.|Ok virajın yönünü gösterir.
+wild_animals||warning|deer||Tehlike Uyarı|Vahşi Hayvanlar Geçebilir|Yola yaban hayvanı çıkabilir; özellikle alacakaranlıkta hızını düşür.|Bir geyik geçtiyse arkasından gelen olabilir.
+low_planes||warning|plane||Tehlike Uyarı|Havaalanı (Alçak Uçuş)|Alçaktan uçan uçağın ani sesine hazırlıklı ol, direksiyonu bırakma.|Uçak: ani ses beklenir.
+quay||warning|quay||Tehlike Uyarı|Deniz veya Nehir Kıyısında Biten Yol|Yol suyun kıyısında biter; yavaşla ve karanlıkta daha dikkatli ol.|Suya düşen araba: yolun sonu su.
+drawbridge||warning|drawbridge||Tehlike Uyarı|Açılan Köprü|İleride açılabilen köprü var; durmaya hazır ol.|Köprü kalkarsa beklersin.
+icing||warning|ice||Tehlike Uyarı|Gizli Buzlanma|Yol yüzeyinde görünmeyen buz olabilir; ani fren ve direksiyon hareketi yapma.|Kar tanesi: takip mesafesini uzat.
+danger||warning|excl||Tehlike Uyarı|Dikkat|Belirtilen başka levha yoksa ek levhada yazan tehlikeye hazırlan.|Ünlem: alttaki levhayı oku.
+tunnel||warning|tunnel||Tehlike Uyarı|Tünel|Tünele giriyorsun: kısa huzmeli farlarını yak, şerit değiştirme ve durma.|Tünel gündüz de far demektir.
+height_limit||prohibition|height|3,50 m|Trafik Tanzim|Yüksekliği Fazla Olan Taşıt Giremez|Yükü dahil yüksekliği yazandan fazla olan taşıt giremez.|Üst ve alttaki oklar yüksekliktir.
+width_limit||prohibition|width|2,30 m|Trafik Tanzim|Genişliği Fazla Olan Taşıt Giremez|Yükü dahil genişliği yazandan fazla olan taşıt giremez.|Yandaki oklar genişliktir.
+weight_limit||prohibition||7 t|Trafik Tanzim|Yüklü Ağırlığı Fazla Olan Taşıt Giremez|Yüklü ağırlığı yazandan fazla olan taşıt giremez.|t ton demektir.
+length_limit||prohibition|length|10 m|Trafik Tanzim|Uzunluğu Fazla Olan Taşıt Giremez|Uzunluğu yazandan fazla olan taşıt ya da katar giremez.|Römork da uzunluğa girer.
+min_gap||prohibition|gap|70 m|Trafik Tanzim|Öndeki Taşıta Belirtilen Mesafeden Yakın Gitme|Öndeki taşıtla arana en az yazılan mesafeyi bırak.|İki araç arasındaki sayı takip mesafesidir.
+no_truck_overtaking||prohibition|overtake_truck||Trafik Tanzim|Kamyonlar İçin Öndeki Taşıtı Geçmek Yasaktır|Kamyonlar öndeki taşıtı geçemez, otomobiller geçebilir.|Kırmızı olan kamyon: yasak ona.
+no_horn||prohibition_slash|horn||Trafik Tanzim|Sesli İkaz Cihazlarının Kullanımı Yasaktır|Tehlikeyi önlemek için zorunlu olmadıkça korna çalma.|Üstü çizili ses: korna yok.
+end_all||end|||Trafik Tanzim|Bütün Yasaklama ve Kısıtlamaların Sonu|Hareket hâlindeki taşıtlar için konmuş önceki yasak ve kısıtlamalar biter.|Beyaz üstüne çizgiler: hepsi bitti.
+end_speed||end||50|Trafik Tanzim|Hız Sınırlaması Sonu|Levhadaki hız sınırı biter; yolun genel hız sınırı geçerli olur.|Gri sayı ve çizgi: o sınır bitti.
+straight_or_right||mandatory|up_right||Trafik Tanzim|İleri ve Sağa Mecburi Yön|Yalnız ileri gidebilir ya da sağa dönebilirsin.|Gösterilmeyen yön yasaktır.
+pass_both||mandatory|keep_both||Trafik Tanzim|Her İki Yandan Gidiniz|Ada ya da engelin iki yanından da geçebilirsin.|İki ok: seçim sende.
+footpath||mandatory|ped||Trafik Tanzim|Yaya Yolu|Bu yolu yalnız yayalar kullanır.|Mavi dairede yaya: yaya yolu.
+expressway||info|car||Bilgi|Motorlu Taşıt Yolu Başlangıcı|Bu yola yalnız motorlu taşıtlar girebilir.|Beyaz otomobil: motorsuz giremez.

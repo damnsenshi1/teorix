@@ -16,6 +16,8 @@ import json
 import sys
 from pathlib import Path
 
+import build_signs
+
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -31,10 +33,12 @@ def build(pack: str) -> None:
         questions.extend(data.get("questions", []))
     for i, lesson in enumerate(lessons, start=1):
         lesson["order"] = i
+    signs = build_signs.build(pack)
+    questions.extend(build_signs.questions(pack, lessons))
     out = ROOT / "assets" / "data"
     (out / f"lessons_{pack}.json").write_text(json.dumps(lessons, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (out / f"questions_{pack}.json").write_text(json.dumps(questions, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"{pack}: {len(files)} modules, {len(lessons)} lessons, {len(questions)} questions")
+    print(f"{pack}: {len(files)} modules, {len(lessons)} lessons, {len(questions)} questions, {signs} signs")
 
 
 if __name__ == "__main__":

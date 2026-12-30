@@ -1,0 +1,71 @@
+# id|Nr.|Form|Bild|Text|Gruppe|Name|Bedeutung|Merkhilfe
+stop|206|octagon||STOP|Vorfahrt|STOP|An der Haltlinie vollständig anhalten und Vorfahrt gewähren.|Achteck = immer Räder auf null.
+yield|205|yield|||Vorfahrt|Vorfahrt gewähren|Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig.|Spitze nach unten = du wartest.
+priority_once|301|warning|major_cross||Vorfahrt|Vorfahrt|Vorfahrt nur an der nächsten Kreuzung oder Einmündung.|Dicker Pfeil = nur diese eine Kreuzung.
+priority_road|306|priority|||Vorfahrt|Vorfahrtstraße|Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.|Gelbe Raute = Vorfahrt bleibt.
+end_priority|307|end_priority|||Vorfahrt|Ende der Vorfahrtstraße|Ab hier gelten wieder die allgemeinen Vorfahrtregeln.|Raute durchgestrichen = Vorfahrt vorbei.
+oncoming_priority|208|prohibition|priority_them||Vorfahrt|Vorrang des Gegenverkehrs|An der Engstelle dem Gegenverkehr Vorrang gewähren.|Dein Pfeil ist hier der, der warten muss: rundes Schild = Pflicht.
+own_priority|308|info|priority_us||Vorfahrt|Vorrang vor dem Gegenverkehr|An der Engstelle darfst du vor dem Gegenverkehr fahren.|Blaues Quadrat = du darfst zuerst.
+crossbuck|201|crossbuck|||Vorfahrt|Andreaskreuz|Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.|Kreuz am Gleis = die Bahn zuerst.
+warning|101|warning|excl||Gefahr|Gefahrstelle|Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen.|Ausrufezeichen = Zusatzschild lesen.
+crossroads|102|warning|cross_x||Gefahr|Kreuzung mit Vorfahrt von rechts|An der nächsten Kreuzung gilt rechts vor links.|Schräges Kreuz = rechts vor links.
+curve_right|103-20|warning|curve_right||Gefahr|Kurve (rechts)|Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern.|Pfeilrichtung = Kurvenrichtung.
+double_curve|105-20|warning|bends_right||Gefahr|Doppelkurve (zunächst rechts)|Es folgen mehrere Kurven, die erste nach rechts.|Der untere Knick zeigt die erste Kurve.
+steep_down|108|warning|steep_down|10%|Gefahr|Gefälle|Starkes Gefälle: rechtzeitig einen niedrigeren Gang wählen.|Linie fällt nach rechts = bergab.
+steep_up|110|warning|steep_up|12%|Gefahr|Steigung|Starke Steigung: rechtzeitig zurückschalten.|Linie steigt nach rechts = bergauf.
+uneven|112|warning|uneven||Gefahr|Unebene Fahrbahn|Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.|Zwei Hügel = holprig.
+slippery|114|warning|slippery||Gefahr|Schleuder- oder Rutschgefahr|Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken.|Schlangenlinien = das Auto rutscht.
+crosswind|117|warning|wind||Gefahr|Seitenwind|Mit plötzlichem Seitenwind rechnen und gegensteuern.|Windsack = Lenkrad fest.
+narrow|120|warning|narrow||Gefahr|Verengte Fahrbahn|Die Fahrbahn wird auf beiden Seiten schmaler.|Beide Linien rücken nach innen.
+narrow_right|121-10|warning|narrow_right||Gefahr|Einseitig verengte Fahrbahn (rechts)|Die Fahrbahn wird auf der rechten Seite schmaler.|Nur die geknickte Seite wird eng.
+road_works|123|warning|roadwork||Gefahr|Arbeitsstelle|Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen.|Mann mit Schaufel = Baustelle.
+queue|124|warning|queue||Gefahr|Stau|Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.|Autos hintereinander = Stauende.
+two_way|125|warning|two_way||Gefahr|Gegenverkehr|Die Fahrbahn wird ab hier in beiden Richtungen befahren.|Zwei Pfeile = es kommt dir jemand entgegen.
+traffic_lights|131|warning|lights||Gefahr|Lichtzeichenanlage|Es folgt eine Ampel, die man eventuell spät sieht.|Drei Lichter = Ampel voraus.
+pedestrians|133-10|warning|ped||Gefahr|Fußgänger|Mit Fußgängern auf oder an der Fahrbahn rechnen.|Dreieck warnt, blaues Quadrat zeigt den Überweg.
+children|136-10|warning|children||Gefahr|Kinder|Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein.|Kinder = Fuß über der Bremse.
+cyclists|138-10|warning|bike||Gefahr|Radverkehr|Mit kreuzenden oder einfahrenden Radfahrern rechnen.|Rad im Dreieck = Warnung, im Kreis = Regel.
+deer|142-10|warning|deer||Gefahr|Wildwechsel|Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.|Ein Reh kommt selten allein.
+level_crossing|151|warning|steam||Gefahr|Bahnübergang|Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang.|Zug im Dreieck = Gleis voraus.
+closed|250|prohibition|||Verbot|Verbot für Fahrzeuge aller Art|Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.|Leerer Kreis = für alle Fahrzeuge zu.
+no_cars|251|prohibition|car||Verbot|Verbot für Kraftwagen|Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren.|Was im roten Kreis steht, bleibt draußen.
+no_trucks|253|prohibition|truck||Verbot|Verbot für Kraftfahrzeuge über 3,5 t|Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.|Lkw im Kreis = über 3,5 t nicht.
+no_bikes|254|prohibition|bike||Verbot|Verbot für Radverkehr|Radfahrer dürfen hier nicht fahren.|Roter Rand = Rad verboten, blau = Radweg.
+no_motorcycles|255|prohibition|moto||Verbot|Verbot für Krafträder|Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren.|Nur das abgebildete Fahrzeug ist gemeint.
+no_pedestrians|259|prohibition|ped||Verbot|Verbot für Fußgänger|Fußgänger dürfen diesen Weg nicht benutzen.|Roter Rand = zu Fuß verboten.
+no_motor|260|prohibition|moto_car||Verbot|Verbot für Kraftfahrzeuge|Verboten für Krafträder und mehrspurige Kraftfahrzeuge.|Motorrad und Auto = alles mit Motor.
+max_mass|262|prohibition||5,5 t|Verbot|Tatsächliche Masse|Verboten für Fahrzeuge, deren tatsächliche Masse mit Ladung über dem Wert liegt.|Zählt das wirkliche Gewicht, nicht der Fahrzeugschein.
+max_width|264|prohibition|width|2 m|Verbot|Tatsächliche Breite|Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.|Pfeile links und rechts = Breite.
+max_height|265|prohibition|height|3,8 m|Verbot|Tatsächliche Höhe|Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.|Pfeile oben und unten = Höhe, auch Dachbox mitrechnen.
+no_entry|267|no_entry|||Verbot|Verbot der Einfahrt|In diese Fahrbahn darf von dieser Seite nicht eingefahren werden.|Weißer Balken = falsche Seite der Einbahnstraße.
+no_u_turn|272|prohibition_slash|uturn||Verbot|Verbot des Wendens|Wenden ist hier verboten, Linksabbiegen bleibt erlaubt.|Nur der U-Pfeil ist gestrichen.
+min_distance|273|prohibition|gap|70 m|Verbot|Verbot des Unterschreitens des Mindestabstandes|Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.|Zahl zwischen zwei Fahrzeugen = Abstand.
+no_overtaking|276|prohibition|overtake||Verbot|Überholverbot für Kraftfahrzeuge aller Art|Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.|Rotes Auto links = Überholen verboten.
+no_overtaking_trucks|277|prohibition|overtake_truck||Verbot|Überholverbot für Kraftfahrzeuge über 3,5 t|Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es.|Rot ist der Lkw: Nur er ist gemeint.
+end_no_overtaking|280|end|overtake_grey||Verbot|Ende des Überholverbots|Ab hier darf wieder überholt werden, wenn die Lage es zulässt.|Grau und durchgestrichen = aufgehoben.
+end_all|282|end|||Verbot|Ende sämtlicher Streckenverbote|Alle vorherigen Tempolimits und Überholverbote auf der Strecke enden.|Weiß mit Strichen = alles aufgehoben.
+speed30|274-30|speed||30|Geschwindigkeit|Zulässige Höchstgeschwindigkeit 30 km/h|Höchstens 30 km/h, auch bei guten Verhältnissen.|Roter Rand = Obergrenze.
+speed50|274-50|speed||50|Geschwindigkeit|Zulässige Höchstgeschwindigkeit 50 km/h|Höchstens 50 km/h, auch bei guten Verhältnissen.|Zahl im roten Ring nie überschreiten.
+zone30|274.1|us_reg|speed30|ZONE|Geschwindigkeit|Beginn einer Tempo-30-Zone|In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.|ZONE = gilt bis zum Endeschild, nicht nur bis zur Kreuzung.
+min_speed|275|mandatory||30|Geschwindigkeit|Vorgeschriebene Mindestgeschwindigkeit|Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf.|Blau = mindestens, Rot = höchstens.
+end_speed|278-60|end||60|Geschwindigkeit|Ende der zulässigen Höchstgeschwindigkeit|Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.|Graue Zahl mit Strichen = Limit vorbei.
+no_stop|283|no_stop|||Halten/Parken|Absolutes Haltverbot|Auf der Fahrbahn darf man hier nicht halten, auch nicht kurz.|Zwei Striche = gar nicht halten.
+no_parking|286|no_parking|||Halten/Parken|Eingeschränktes Haltverbot|Halten höchstens 3 Minuten, länger nur zum Ein- und Aussteigen oder Be- und Entladen.|Ein Strich = kurz halten geht noch.
+parking|314|info||P|Halten/Parken|Parken|Hier darf geparkt werden; Zusatzzeichen können es einschränken.|Weißes P auf Blau = Parken erlaubt.
+mandatory_right|209|mandatory|turn_right||Gebot|Vorgeschriebene Fahrtrichtung rechts|Hier darf nur nach rechts gefahren werden.|Weißer Pfeil auf Blau = du musst.
+straight_or_right|214|mandatory|up_right||Gebot|Vorgeschriebene Fahrtrichtung geradeaus oder rechts|Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.|Was nicht gezeigt wird, ist verboten.
+roundabout|215|mandatory|round_ccw||Gebot|Kreisverkehr|Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.|Rein ohne Blinker, raus mit Blinker.
+pass_right|222|mandatory|keep_right||Gebot|Rechts vorbei|An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.|Pfeil zeigt die Seite, auf der du vorbeifährst.
+cycle_path|237|mandatory|bike||Gebot|Radweg|Radfahrer müssen ihn benutzen, andere dürfen es nicht.|Blaues Rad = nur Räder.
+footpath|239|mandatory|ped||Gebot|Gehweg|Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken.|Blau mit Fußgänger = Gehweg.
+shared_path|240|mandatory|ped+bike||Gebot|Gemeinsamer Geh- und Radweg|Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht.|Beide in einem Kreis = teilen.
+bus_lane|245|mandatory|bus||Gebot|Bussonderfahrstreifen|Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen.|Bus auf Blau = Spur freihalten.
+one_way|220|plate_blue|right||Richtzeichen|Einbahnstraße|Die Straße darf nur in Pfeilrichtung befahren werden.|Rechteckiger Pfeil = Einbahnstraße.
+town_start|310|plate_yellow||Neustadt|Richtzeichen|Ortstafel|Ab hier gelten die Regeln innerorts, in der Regel höchstens 50 km/h.|Gelbes Schild = Tempo 50 ohne weitere Zahl.
+home_zone|325.1|plate_blue|homezone||Richtzeichen|Verkehrsberuhigter Bereich|Schrittgeschwindigkeit; Kinder dürfen überall spielen, Parken nur in markierten Flächen.|Spielendes Kind = Schritttempo.
+tunnel|327|info|tunnel||Richtzeichen|Tunnel|Abblendlicht einschalten; im Tunnel nicht wenden.|Tunnel = Licht an, auch am Tag.
+motorway|330.1|info|motorway||Richtzeichen|Autobahn|Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.|Brücke über zwei Fahrbahnen = Autobahn.
+end_motorway|330.2|end_info|motorway||Richtzeichen|Ende der Autobahn|Die Autobahnregeln enden; mit Gegenverkehr und Kreuzungen rechnen.|Roter Strich = Autobahn vorbei.
+expressway|331.1|info|car||Richtzeichen|Kraftfahrstraße|Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.|Weißes Auto auf Blau = nur schnelle Kfz.
+crosswalk|350|info|crossing_sign||Richtzeichen|Fußgängerüberweg|Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.|Blaues Quadrat = hier haben Fußgänger Vorrang.
+dead_end|357|info|dead_end||Richtzeichen|Sackgasse|Die Straße hat für Fahrzeuge keine Weiterfahrt.|Roter Balken oben = hier geht es nicht weiter.

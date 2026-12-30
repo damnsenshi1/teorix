@@ -1,0 +1,75 @@
+# id|Nr.|vorm|tekening|tekst|groep|naam|betekenis|geheugensteun
+stop|B7|octagon||STOP|Voorrang|Stop|Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg.|Achthoek = altijd helemaal stil.
+yield|B6|yield|||Voorrang|Verleen voorrang|Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is.|Punt omlaag = jij wacht.
+priority_road|B1|priority|||Voorrang|Voorrangsweg|Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren.|Gele ruit = voorrang blijft gelden.
+end_priority|B2|end_priority|||Voorrang|Einde voorrangsweg|De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.|Streep door de ruit = voorrang voorbij.
+priority_once|B3|warning|major_cross||Voorrang|Voorrangskruispunt|Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.|Dikke pijl = alleen dit kruispunt.
+oncoming_priority|F5|prohibition|priority_them||Voorrang|Verbod door te gaan bij nadering van verkeer uit tegengestelde richting|Laat tegenliggers eerst door de versmalling gaan.|Rond en rood = jij wacht.
+own_priority|F6|info|priority_us||Voorrang|Tegenliggers moeten je voor laten gaan|Bestuurders uit de tegengestelde richting moeten jou door laten gaan.|Vierkant en blauw = jij mag eerst.
+warning|J37|warning|excl||Gevaar|Gevaar|Er is een gevaar; de aard staat op het onderbord.|Uitroepteken = lees het onderbord.
+bad_road|J1|warning|uneven||Gevaar|Slecht wegdek|Het wegdek is oneffen: rem af en houd je stuur goed vast.|Twee bulten = hobbels.
+curve_right|J2|warning|curve_right||Gevaar|Bocht naar rechts|Verminder vaart voor een scherpe bocht naar rechts.|De pijl buigt mee met de bocht.
+curve_left|J3|warning|curve_left||Gevaar|Bocht naar links|Verminder vaart voor een scherpe bocht naar links.|De pijl buigt mee met de bocht.
+bends|J4|warning|bends_right||Gevaar|S-bocht, eerst naar rechts|Er volgen twee bochten; de eerste gaat naar rechts.|De onderste knik is de eerste bocht.
+steep_up|J6|warning|steep_up|10%|Gevaar|Steile helling|Je rijdt een steile helling op: schakel op tijd terug.|Lijn omhoog = klimmen.
+steep_down|J7|warning|steep_down|10%|Gevaar|Gevaarlijke daling|Je rijdt steil naar beneden: rem op de motor in een lagere versnelling.|Lijn omlaag = afdalen.
+crossroads|J8|warning|cross_x||Gevaar|Gevaarlijk kruispunt|Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.|Kruis = extra goed kijken.
+roundabout_ahead|J9|warning|roundabout_warn||Gevaar|Rotonde|Er volgt een rotonde: rem af en kijk naar links.|Driehoek waarschuwt, blauwe cirkel verplicht.
+level_crossing|J10|warning|gate||Gevaar|Overweg met overwegbomen|Er volgt een overweg met slagbomen; stop bij rood licht.|Hek = slagbomen.
+level_crossing_open|J11|warning|steam||Gevaar|Overweg zonder overwegbomen|Er volgt een overweg zonder slagbomen; kijk zelf goed uit.|Trein zonder hek = geen slagbomen.
+single_track|J12|crossbuck|||Gevaar|Overweg met enkel spoor|Hier ligt één spoor; laat de trein voorgaan en sta nooit stil op het spoor.|Eén kruis = één spoor.
+tram|J14|warning|tram||Gevaar|Tram(kruising)|Je nadert een plek waar trams rijden; een tram heeft een lange remweg.|Tram kan niet uitwijken.
+bridge|J15|warning|drawbridge||Gevaar|Beweegbare brug|Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten.|Brug omhoog = wachten.
+road_works|J16|warning|roadwork||Gevaar|Werk in uitvoering|Er wordt aan de weg gewerkt: let op werkers en afzettingen.|Man met schep = wegwerk.
+narrow|J17|warning|narrow||Gevaar|Rijbaanversmalling|De rijbaan wordt aan beide kanten smaller.|Beide lijnen knikken naar binnen.
+narrow_right|J18|warning|narrow_right||Gevaar|Rijbaanversmalling rechts|De rijbaan wordt aan de rechterkant smaller.|De geknikte lijn is de smalle kant.
+slippery|J20|warning|slippery||Gevaar|Slipgevaar|De weg kan glad zijn: niet hard remmen of bruusk sturen.|Slingerstrepen = slippen.
+children|J21|warning|children||Gevaar|Kinderen|Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen.|Kinderen = voet boven de rem.
+crossing_ahead|J22|warning|ped_zebra||Gevaar|Voetgangersoversteekplaats|Je nadert een zebrapad; houd rekening met overstekende voetgangers.|Zebra in driehoek = zebra komt eraan.
+pedestrians|J23|warning|ped||Gevaar|Voetgangers|Er kunnen voetgangers op of langs de weg lopen.|Zonder strepen = geen zebrapad.
+cyclists|J24|warning|bike||Gevaar|Fietsers en bromfietsers|Er kunnen fietsers en bromfietsers oversteken of de weg op komen.|Fiets in driehoek = let op.
+deer|J27|warning|deer||Gevaar|Groot wild|Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.|Eén hert? Reken op meer.
+cattle|J28|warning|cow||Gevaar|Vee|Er kan vee op of langs de weg lopen; rij stapvoets voorbij.|Koe = rustig, niet toeteren.
+oncoming|J29|warning|two_way||Gevaar|Tegenliggers|Vanaf hier is er verkeer in beide richtingen.|Twee pijlen = tegenliggers.
+low_planes|J30|warning|plane||Gevaar|Laagvliegende vliegtuigen|Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.|Vliegtuig = lawaai verwacht.
+crosswind|J31|warning|wind||Gevaar|Zijwind|Houd je stuur stevig vast en vang windstoten op.|Windzak = stevig sturen.
+traffic_lights|J32|warning|lights||Gevaar|Verkeerslichten|Er volgen verkeerslichten die je misschien laat ziet.|Drie lampen = klaar om te stoppen.
+queue|J33|warning|queue||Gevaar|File|Reken op stilstaand verkeer en houd afstand.|Auto's achter elkaar = file.
+ice|J36|warning|ice||Gevaar|IJzel of sneeuw|De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.|Sneeuwvlok = gladheid.
+bump|J38|warning|bump||Gevaar|Verkeersdrempel|Er volgt een drempel; rem op tijd af.|Eén bult = drempel.
+closed|C1|prohibition|||Verbod|Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee|Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.|Lege cirkel = voor alle voertuigen dicht.
+no_entry|C2|no_entry|||Verbod|Eenrichtingsweg, in deze richting gesloten|Van deze kant mag je de weg niet inrijden met een voertuig.|Witte balk = verkeerde kant.
+no_cars|C6|prohibition|car||Verbod|Gesloten voor motorvoertuigen op meer dan twee wielen|Auto's mogen de weg niet in; motorfietsen op twee wielen wel.|Alleen wat getekend is, is verboden.
+no_trucks|C7|prohibition|truck||Verbod|Gesloten voor vrachtauto's|Vrachtauto's mogen de weg niet in.|Vrachtauto = boven 3.500 kg.
+no_motorcycles|C11|prohibition|moto||Verbod|Gesloten voor motorfietsen|Motorfietsen mogen de weg niet in.|Motor in rood = motor verboden.
+no_motor|C12|prohibition|moto_car||Verbod|Gesloten voor alle motorvoertuigen|Auto's en motorfietsen mogen de weg niet in.|Motor én auto = alles met een motor.
+no_bikes|C14|prohibition|bike||Verbod|Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor|Fietsers mogen de weg niet op.|Rood = verboden, blauw = fietspad.
+no_pedestrians|C16|prohibition|ped||Verbod|Gesloten voor voetgangers|Voetgangers mogen hier niet lopen.|Voetganger in rood = niet lopen.
+max_length|C17|prohibition|length|10 m|Verbod|Gesloten voor voertuigen die langer zijn dan aangegeven|Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.|Aanhanger telt mee.
+max_width|C18|prohibition|width|2 m|Verbod|Gesloten voor voertuigen die breder zijn dan aangegeven|Te brede voertuigen mogen niet verder, lading meegerekend.|Pijlen opzij = breedte.
+max_height|C19|prohibition|height|3,5 m|Verbod|Gesloten voor voertuigen die hoger zijn dan aangegeven|Te hoge voertuigen mogen niet verder, lading meegerekend.|Pijlen boven en onder = hoogte.
+no_overtaking|F1|prohibition|overtake||Verbod|Verbod voor motorvoertuigen om elkaar in te halen|Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.|Rode auto links = niet inhalen.
+end_no_overtaking|F2|end|overtake_grey||Verbod|Einde inhaalverbod|Motorvoertuigen mogen elkaar weer inhalen als het veilig kan.|Grijs met strepen = voorbij.
+no_overtaking_trucks|F3|prohibition|overtake_truck||Verbod|Verbod voor vrachtauto's om motorvoertuigen in te halen|Vrachtauto's mogen niet inhalen, personenauto's wel.|De rode vrachtauto is bedoeld.
+no_u_turn|F7|prohibition_slash|uturn||Verbod|Keerverbod|Je mag hier niet keren; linksaf slaan mag wel.|Alleen de U is doorgestreept.
+end_all|F8|end|||Verbod|Einde van alle door verkeersborden aangegeven verboden|De verboden die voor deze weg golden, gelden niet meer.|Wit met strepen = alles voorbij.
+speed30|A1-30|speed||30|Snelheid|Maximumsnelheid 30 km/u|Rij niet harder dan 30 km/u.|Rode rand = grens.
+speed50|A1-50|speed||50|Snelheid|Maximumsnelheid 50 km/u|Rij niet harder dan 50 km/u.|Rode rand = grens.
+end_speed|A2|end||50|Snelheid|Einde maximumsnelheid|De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.|Grijs getal = voorbij.
+advice_speed|A4|info||60|Snelheid|Adviessnelheid|Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig.|Blauw vierkant = advies, rode cirkel = grens.
+no_parking|E1|no_parking|||Parkeren|Parkeerverbod|Parkeren mag niet; kort stilstaan om iemand in of uit te laten stappen of te laden en lossen wel.|Eén streep = niet parkeren.
+no_stop|E2|no_stop|||Parkeren|Verbod stil te staan|Je mag hier niet stilstaan, ook niet even.|Twee strepen = helemaal niet stilstaan.
+parking|E4|info||P|Parkeren|Parkeergelegenheid|Hier mag je parkeren; een onderbord kan regels geven.|Witte P = parkeren mag.
+mandatory_right|D5r|mandatory|turn_right||Gebod|Gebod tot het volgen van de rijrichting rechts|Je mag alleen rechtsaf.|Witte pijl op blauw = verplicht.
+mandatory_ahead|D4|mandatory|up||Gebod|Gebod tot het volgen van de rijrichting rechtdoor|Je mag alleen rechtdoor.|Pijl omhoog = rechtdoor.
+roundabout|D1|mandatory|round_ccw||Gebod|Rotonde, verplichte rijrichting|Ga rechtsaf de rotonde op en rij tegen de klok in.|Pijlen in de cirkel = rijrichting.
+pass_right|D2|mandatory|keep_right||Gebod|Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft|Rij rechts langs het bord of de vluchtheuvel.|Pijl wijst naar de goede kant.
+cycle_path|G11|mandatory|bike||Gebod|Verplicht fietspad|Fietsers moeten dit pad gebruiken; auto's mogen er niet op.|Rond en blauw = verplicht.
+footpath|G7|mandatory|ped||Gebod|Voetpad|Dit pad is voor voetgangers.|Blauw met voetganger = lopen.
+one_way|C3|plate_blue|right||Informatie|Eenrichtingsweg|Verkeer rijdt hier in één richting, die van de pijl.|Pijl op een liggend bord = één richting.
+motorway|G1|info|motorway||Informatie|Autosnelweg|Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren.|Viaduct over twee banen = snelweg.
+expressway|G3|info|car||Informatie|Autoweg|Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.|Witte auto = autoweg.
+home_zone|G5|plate_blue|homezone||Informatie|Erf|Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken.|Spelend kind = stapvoets.
+town_start|H1|plate_blue||Oosterdam|Informatie|Bebouwde kom|Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u.|Blauw bord met plaatsnaam = 50.
+crossing|L2|info|crossing_sign||Informatie|Voetgangersoversteekplaats|Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.|Blauw vierkant = hier is de zebra.
+dead_end|L8|info|dead_end||Informatie|Doodlopende weg|De weg loopt dood voor doorgaand verkeer.|Rode balk = geen doorgang.

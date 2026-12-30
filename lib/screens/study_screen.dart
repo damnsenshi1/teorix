@@ -15,6 +15,7 @@ import 'question_search_screen.dart';
 import 'traffic_signs_screen.dart';
 import 'curriculum_overview_screen.dart';
 import 'flashcards_screen.dart';
+import 'junction_game_screen.dart';
 import 'pro_tools_screen.dart';
 
 class StudyScreen extends StatefulWidget {
@@ -135,6 +136,28 @@ class _StudyScreenState extends State<StudyScreen> {
                     Text(_t('${lessons.length} ayrıntılı ders • ${specs.length} ana konu • ilerlemeni takip et','${lessons.length} uitgebreide lessen • ${specs.length} hoofdonderwerpen • volg je voortgang','${lessons.length} ausführliche Lektionen • ${specs.length} Hauptthemen • Fortschritt verfolgen','${lessons.length} detailed lessons • ${specs.length} main topics • track progress'), style: const TextStyle(color: TxColors.muted, fontSize: 12.5)),
                   ])),
                   const Icon(Icons.chevron_right_rounded, color: TxColors.blue),
+                ]),
+              ),
+            ),
+            const SizedBox(height: 10),
+            GestureDetector(
+              onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const JunctionGameScreen())),
+              child: Container(
+                padding: const EdgeInsets.all(15),
+                decoration: BoxDecoration(
+                  gradient: const LinearGradient(colors: [Color(0xFF123A2A), Color(0xFF111A2B)]),
+                  borderRadius: BorderRadius.circular(18),
+                  border: Border.all(color: TxColors.green.withValues(alpha: .35)),
+                ),
+                child: Row(children: [
+                  const Icon(Icons.alt_route_rounded, color: TxColors.green, size: 32),
+                  const SizedBox(width: 12),
+                  Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(_t('Kim önce geçer?','Wie gaat eerst?','Wer fährt zuerst?','Who goes first?'), style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
+                    const SizedBox(height: 3),
+                    Text(_t('3D kavşakta araçları doğru sırayla geçir','Laat auto\'s in de juiste volgorde over het 3D-kruispunt','Lass Autos in der richtigen Reihenfolge über die 3D-Kreuzung','Send cars through a 3D junction in the right order'), style: const TextStyle(color: TxColors.muted, fontSize: 12.5)),
+                  ])),
+                  const Icon(Icons.chevron_right_rounded, color: TxColors.green),
                 ]),
               ),
             ),

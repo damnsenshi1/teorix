@@ -21,7 +21,7 @@ class _TrafficSignGameScreenState extends State<TrafficSignGameScreen> {
   bool loading = true;
   bool allowed = false;
   List<TrafficSignInfo> signs = [];
-  List<TrafficSignInfo> rounds = [];
+  List<TrafficSignInfo> rounds = [], pool = [];
   List<String> options = [];
   int index = 0;
   int score = 0;
@@ -50,11 +50,17 @@ class _TrafficSignGameScreenState extends State<TrafficSignGameScreen> {
     _start();
   }
 
-  void _start() {
+  Future<void> _start() async {
     if (signs.isEmpty) return;
     final copy = [...signs]..shuffle();
     final count = widget.fullMode ? min(20, copy.length) : min(5, copy.length);
-    rounds = copy.take(count).toList();
+    final repo = TrafficSignRepository();
+    if (mounted) setState(() => loading = true);
+    // Turdaki levhalar ve yanlış şıklar için bir avuç levha çevrilir.
+    pool = await Future.wait(copy.take(count + 12).map(repo.localize));
+    if (!mounted) return;
+    loading = false;
+    rounds = pool.take(count).toList();
     index = 0;
     score = 0;
     selected = null;
@@ -66,7 +72,7 @@ class _TrafficSignGameScreenState extends State<TrafficSignGameScreen> {
   void _buildOptions() {
     if (rounds.isEmpty || index >= rounds.length) return;
     final current = rounds[index];
-    final wrong = signs.where((s) => s.id != current.id && s.meaning != current.meaning).toList()..shuffle();
+    final wrong = pool.where((s) => s.id != current.id && s.meaning != current.meaning).toList()..shuffle();
     options = [current.meaning, ...wrong.take(min(3, wrong.length)).map((e) => e.meaning)]..shuffle();
   }
 

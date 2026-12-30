@@ -7074,5 +7074,4149 @@
    "laden"
   ],
   "visual_key": null
+ },
+ {
+  "id": "nl_levha_stop_ad",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Voorrangskruispunt",
+   "Tegenliggers moeten je voor laten gaan",
+   "Stop",
+   "Verbod door te gaan bij nadering van verkeer uit tegengestelde richting"
+  ],
+  "correct_index": 2,
+  "explanation": "Stop: Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg.",
+  "rule": "Stop: Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg.",
+  "option_notes": [
+   "Fout. “Voorrangskruispunt” is een ander bord: Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
+   "Fout. “Tegenliggers moeten je voor laten gaan” is een ander bord: Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
+   "Goed. Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg.",
+   "Fout. “Verbod door te gaan bij nadering van verkeer uit tegengestelde richting” is een ander bord: Laat tegenliggers eerst door de versmalling gaan."
+  ],
+  "tip": "Achthoek = altijd helemaal stil.",
+  "source": "RVV 1990, bijlage 1, bord B7",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "stop"
+ },
+ {
+  "id": "nl_levha_stop_anlam",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren.",
+   "Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is.",
+   "Laat tegenliggers eerst door de versmalling gaan.",
+   "Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg."
+  ],
+  "correct_index": 3,
+  "explanation": "Stop: Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg.",
+  "rule": "Stop: Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Voorrangsweg”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Verleen voorrang”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Verbod door te gaan bij nadering van verkeer uit tegengestelde richting”, niet bij dit bord.",
+   "Goed. Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg."
+  ],
+  "tip": "Achthoek = altijd helemaal stil.",
+  "source": "RVV 1990, bijlage 1, bord B7",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "stop"
+ },
+ {
+  "id": "nl_levha_yield_ad",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Voorrangskruispunt",
+   "Einde voorrangsweg",
+   "Verleen voorrang",
+   "Voorrangsweg"
+  ],
+  "correct_index": 2,
+  "explanation": "Verleen voorrang: Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is.",
+  "rule": "Verleen voorrang: Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is.",
+  "option_notes": [
+   "Fout. “Voorrangskruispunt” is een ander bord: Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
+   "Fout. “Einde voorrangsweg” is een ander bord: De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
+   "Goed. Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is.",
+   "Fout. “Voorrangsweg” is een ander bord: Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren."
+  ],
+  "tip": "Punt omlaag = jij wacht.",
+  "source": "RVV 1990, bijlage 1, bord B6",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "yield"
+ },
+ {
+  "id": "nl_levha_yield_anlam",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
+   "Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren.",
+   "Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
+   "Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is."
+  ],
+  "correct_index": 3,
+  "explanation": "Verleen voorrang: Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is.",
+  "rule": "Verleen voorrang: Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Einde voorrangsweg”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Voorrangsweg”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Tegenliggers moeten je voor laten gaan”, niet bij dit bord.",
+   "Goed. Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is."
+  ],
+  "tip": "Punt omlaag = jij wacht.",
+  "source": "RVV 1990, bijlage 1, bord B6",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "yield"
+ },
+ {
+  "id": "nl_levha_priority_road_ad",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Stop",
+   "Voorrangsweg",
+   "Einde voorrangsweg",
+   "Verbod door te gaan bij nadering van verkeer uit tegengestelde richting"
+  ],
+  "correct_index": 1,
+  "explanation": "Voorrangsweg: Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren.",
+  "rule": "Voorrangsweg: Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren.",
+  "option_notes": [
+   "Fout. “Stop” is een ander bord: Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg.",
+   "Goed. Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren.",
+   "Fout. “Einde voorrangsweg” is een ander bord: De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
+   "Fout. “Verbod door te gaan bij nadering van verkeer uit tegengestelde richting” is een ander bord: Laat tegenliggers eerst door de versmalling gaan."
+  ],
+  "tip": "Gele ruit = voorrang blijft gelden.",
+  "source": "RVV 1990, bijlage 1, bord B1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "priority_road"
+ },
+ {
+  "id": "nl_levha_priority_road_anlam",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren.",
+   "Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg.",
+   "Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
+   "Laat tegenliggers eerst door de versmalling gaan."
+  ],
+  "correct_index": 0,
+  "explanation": "Voorrangsweg: Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren.",
+  "rule": "Voorrangsweg: Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren.",
+  "option_notes": [
+   "Goed. Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren.",
+   "Fout. Dat hoort bij het bord “Stop”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Tegenliggers moeten je voor laten gaan”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Verbod door te gaan bij nadering van verkeer uit tegengestelde richting”, niet bij dit bord."
+  ],
+  "tip": "Gele ruit = voorrang blijft gelden.",
+  "source": "RVV 1990, bijlage 1, bord B1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "priority_road"
+ },
+ {
+  "id": "nl_levha_end_priority_ad",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Tegenliggers moeten je voor laten gaan",
+   "Voorrangskruispunt",
+   "Verbod door te gaan bij nadering van verkeer uit tegengestelde richting",
+   "Einde voorrangsweg"
+  ],
+  "correct_index": 3,
+  "explanation": "Einde voorrangsweg: De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
+  "rule": "Einde voorrangsweg: De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
+  "option_notes": [
+   "Fout. “Tegenliggers moeten je voor laten gaan” is een ander bord: Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
+   "Fout. “Voorrangskruispunt” is een ander bord: Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
+   "Fout. “Verbod door te gaan bij nadering van verkeer uit tegengestelde richting” is een ander bord: Laat tegenliggers eerst door de versmalling gaan.",
+   "Goed. De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor."
+  ],
+  "tip": "Streep door de ruit = voorrang voorbij.",
+  "source": "RVV 1990, bijlage 1, bord B2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_priority"
+ },
+ {
+  "id": "nl_levha_end_priority_anlam",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
+   "Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
+   "Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg.",
+   "Bestuurders uit de tegengestelde richting moeten jou door laten gaan."
+  ],
+  "correct_index": 0,
+  "explanation": "Einde voorrangsweg: De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
+  "rule": "Einde voorrangsweg: De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
+  "option_notes": [
+   "Goed. De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
+   "Fout. Dat hoort bij het bord “Voorrangskruispunt”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Stop”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Tegenliggers moeten je voor laten gaan”, niet bij dit bord."
+  ],
+  "tip": "Streep door de ruit = voorrang voorbij.",
+  "source": "RVV 1990, bijlage 1, bord B2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_priority"
+ },
+ {
+  "id": "nl_levha_priority_once_ad",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Einde voorrangsweg",
+   "Tegenliggers moeten je voor laten gaan",
+   "Voorrangskruispunt",
+   "Verbod door te gaan bij nadering van verkeer uit tegengestelde richting"
+  ],
+  "correct_index": 2,
+  "explanation": "Voorrangskruispunt: Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
+  "rule": "Voorrangskruispunt: Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
+  "option_notes": [
+   "Fout. “Einde voorrangsweg” is een ander bord: De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
+   "Fout. “Tegenliggers moeten je voor laten gaan” is een ander bord: Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
+   "Goed. Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
+   "Fout. “Verbod door te gaan bij nadering van verkeer uit tegengestelde richting” is een ander bord: Laat tegenliggers eerst door de versmalling gaan."
+  ],
+  "tip": "Dikke pijl = alleen dit kruispunt.",
+  "source": "RVV 1990, bijlage 1, bord B3",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "priority_once"
+ },
+ {
+  "id": "nl_levha_priority_once_anlam",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
+   "Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
+   "Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is.",
+   "De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor."
+  ],
+  "correct_index": 0,
+  "explanation": "Voorrangskruispunt: Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
+  "rule": "Voorrangskruispunt: Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
+  "option_notes": [
+   "Goed. Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
+   "Fout. Dat hoort bij het bord “Tegenliggers moeten je voor laten gaan”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Verleen voorrang”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Einde voorrangsweg”, niet bij dit bord."
+  ],
+  "tip": "Dikke pijl = alleen dit kruispunt.",
+  "source": "RVV 1990, bijlage 1, bord B3",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "priority_once"
+ },
+ {
+  "id": "nl_levha_oncoming_priority_ad",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Voorrangsweg",
+   "Stop",
+   "Einde voorrangsweg",
+   "Verbod door te gaan bij nadering van verkeer uit tegengestelde richting"
+  ],
+  "correct_index": 3,
+  "explanation": "Verbod door te gaan bij nadering van verkeer uit tegengestelde richting: Laat tegenliggers eerst door de versmalling gaan.",
+  "rule": "Verbod door te gaan bij nadering van verkeer uit tegengestelde richting: Laat tegenliggers eerst door de versmalling gaan.",
+  "option_notes": [
+   "Fout. “Voorrangsweg” is een ander bord: Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren.",
+   "Fout. “Stop” is een ander bord: Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg.",
+   "Fout. “Einde voorrangsweg” is een ander bord: De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
+   "Goed. Laat tegenliggers eerst door de versmalling gaan."
+  ],
+  "tip": "Rond en rood = jij wacht.",
+  "source": "RVV 1990, bijlage 1, bord F5",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "oncoming_priority"
+ },
+ {
+  "id": "nl_levha_oncoming_priority_anlam",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Laat tegenliggers eerst door de versmalling gaan.",
+   "Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
+   "Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is.",
+   "Bestuurders uit de tegengestelde richting moeten jou door laten gaan."
+  ],
+  "correct_index": 0,
+  "explanation": "Verbod door te gaan bij nadering van verkeer uit tegengestelde richting: Laat tegenliggers eerst door de versmalling gaan.",
+  "rule": "Verbod door te gaan bij nadering van verkeer uit tegengestelde richting: Laat tegenliggers eerst door de versmalling gaan.",
+  "option_notes": [
+   "Goed. Laat tegenliggers eerst door de versmalling gaan.",
+   "Fout. Dat hoort bij het bord “Voorrangskruispunt”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Verleen voorrang”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Tegenliggers moeten je voor laten gaan”, niet bij dit bord."
+  ],
+  "tip": "Rond en rood = jij wacht.",
+  "source": "RVV 1990, bijlage 1, bord F5",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "oncoming_priority"
+ },
+ {
+  "id": "nl_levha_own_priority_ad",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Verleen voorrang",
+   "Tegenliggers moeten je voor laten gaan",
+   "Voorrangskruispunt",
+   "Einde voorrangsweg"
+  ],
+  "correct_index": 1,
+  "explanation": "Tegenliggers moeten je voor laten gaan: Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
+  "rule": "Tegenliggers moeten je voor laten gaan: Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
+  "option_notes": [
+   "Fout. “Verleen voorrang” is een ander bord: Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is.",
+   "Goed. Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
+   "Fout. “Voorrangskruispunt” is een ander bord: Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
+   "Fout. “Einde voorrangsweg” is een ander bord: De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor."
+  ],
+  "tip": "Vierkant en blauw = jij mag eerst.",
+  "source": "RVV 1990, bijlage 1, bord F6",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "own_priority"
+ },
+ {
+  "id": "nl_levha_own_priority_anlam",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is.",
+   "De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
+   "Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
+   "Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg."
+  ],
+  "correct_index": 2,
+  "explanation": "Tegenliggers moeten je voor laten gaan: Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
+  "rule": "Tegenliggers moeten je voor laten gaan: Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Verleen voorrang”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Einde voorrangsweg”, niet bij dit bord.",
+   "Goed. Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
+   "Fout. Dat hoort bij het bord “Stop”, niet bij dit bord."
+  ],
+  "tip": "Vierkant en blauw = jij mag eerst.",
+  "source": "RVV 1990, bijlage 1, bord F6",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "own_priority"
+ },
+ {
+  "id": "nl_levha_warning_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gevaarlijk kruispunt",
+   "Werk in uitvoering",
+   "Zijwind",
+   "Gevaar"
+  ],
+  "correct_index": 3,
+  "explanation": "Gevaar: Er is een gevaar; de aard staat op het onderbord.",
+  "rule": "Gevaar: Er is een gevaar; de aard staat op het onderbord.",
+  "option_notes": [
+   "Fout. “Gevaarlijk kruispunt” is een ander bord: Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
+   "Fout. “Werk in uitvoering” is een ander bord: Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
+   "Fout. “Zijwind” is een ander bord: Houd je stuur stevig vast en vang windstoten op.",
+   "Goed. Er is een gevaar; de aard staat op het onderbord."
+  ],
+  "tip": "Uitroepteken = lees het onderbord.",
+  "source": "RVV 1990, bijlage 1, bord J37",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "warning"
+ },
+ {
+  "id": "nl_levha_warning_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Er is een gevaar; de aard staat op het onderbord.",
+   "Er volgt een overweg met slagbomen; stop bij rood licht.",
+   "Je nadert een plek waar trams rijden; een tram heeft een lange remweg.",
+   "Er volgt een drempel; rem op tijd af."
+  ],
+  "correct_index": 0,
+  "explanation": "Gevaar: Er is een gevaar; de aard staat op het onderbord.",
+  "rule": "Gevaar: Er is een gevaar; de aard staat op het onderbord.",
+  "option_notes": [
+   "Goed. Er is een gevaar; de aard staat op het onderbord.",
+   "Fout. Dat hoort bij het bord “Overweg met overwegbomen”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Tram(kruising)”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Verkeersdrempel”, niet bij dit bord."
+  ],
+  "tip": "Uitroepteken = lees het onderbord.",
+  "source": "RVV 1990, bijlage 1, bord J37",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "warning"
+ },
+ {
+  "id": "nl_levha_bad_road_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Vee",
+   "Overweg zonder overwegbomen",
+   "Fietsers en bromfietsers",
+   "Slecht wegdek"
+  ],
+  "correct_index": 3,
+  "explanation": "Slecht wegdek: Het wegdek is oneffen: rem af en houd je stuur goed vast.",
+  "rule": "Slecht wegdek: Het wegdek is oneffen: rem af en houd je stuur goed vast.",
+  "option_notes": [
+   "Fout. “Vee” is een ander bord: Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
+   "Fout. “Overweg zonder overwegbomen” is een ander bord: Er volgt een overweg zonder slagbomen; kijk zelf goed uit.",
+   "Fout. “Fietsers en bromfietsers” is een ander bord: Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
+   "Goed. Het wegdek is oneffen: rem af en houd je stuur goed vast."
+  ],
+  "tip": "Twee bulten = hobbels.",
+  "source": "RVV 1990, bijlage 1, bord J1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bad_road"
+ },
+ {
+  "id": "nl_levha_bad_road_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Het wegdek is oneffen: rem af en houd je stuur goed vast.",
+   "Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
+   "De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.",
+   "De weg kan glad zijn: niet hard remmen of bruusk sturen."
+  ],
+  "correct_index": 0,
+  "explanation": "Slecht wegdek: Het wegdek is oneffen: rem af en houd je stuur goed vast.",
+  "rule": "Slecht wegdek: Het wegdek is oneffen: rem af en houd je stuur goed vast.",
+  "option_notes": [
+   "Goed. Het wegdek is oneffen: rem af en houd je stuur goed vast.",
+   "Fout. Dat hoort bij het bord “Gevaarlijk kruispunt”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “IJzel of sneeuw”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Slipgevaar”, niet bij dit bord."
+  ],
+  "tip": "Twee bulten = hobbels.",
+  "source": "RVV 1990, bijlage 1, bord J1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bad_road"
+ },
+ {
+  "id": "nl_levha_curve_right_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Verkeersdrempel",
+   "Laagvliegende vliegtuigen",
+   "Bocht naar rechts",
+   "Overweg zonder overwegbomen"
+  ],
+  "correct_index": 2,
+  "explanation": "Bocht naar rechts: Verminder vaart voor een scherpe bocht naar rechts.",
+  "rule": "Bocht naar rechts: Verminder vaart voor een scherpe bocht naar rechts.",
+  "option_notes": [
+   "Fout. “Verkeersdrempel” is een ander bord: Er volgt een drempel; rem op tijd af.",
+   "Fout. “Laagvliegende vliegtuigen” is een ander bord: Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+   "Goed. Verminder vaart voor een scherpe bocht naar rechts.",
+   "Fout. “Overweg zonder overwegbomen” is een ander bord: Er volgt een overweg zonder slagbomen; kijk zelf goed uit."
+  ],
+  "tip": "De pijl buigt mee met de bocht.",
+  "source": "RVV 1990, bijlage 1, bord J2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "curve_right"
+ },
+ {
+  "id": "nl_levha_curve_right_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
+   "De weg kan glad zijn: niet hard remmen of bruusk sturen.",
+   "Verminder vaart voor een scherpe bocht naar rechts.",
+   "Houd je stuur stevig vast en vang windstoten op."
+  ],
+  "correct_index": 2,
+  "explanation": "Bocht naar rechts: Verminder vaart voor een scherpe bocht naar rechts.",
+  "rule": "Bocht naar rechts: Verminder vaart voor een scherpe bocht naar rechts.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Fietsers en bromfietsers”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Slipgevaar”, niet bij dit bord.",
+   "Goed. Verminder vaart voor een scherpe bocht naar rechts.",
+   "Fout. Dat hoort bij het bord “Zijwind”, niet bij dit bord."
+  ],
+  "tip": "De pijl buigt mee met de bocht.",
+  "source": "RVV 1990, bijlage 1, bord J2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "curve_right"
+ },
+ {
+  "id": "nl_levha_curve_left_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Overweg zonder overwegbomen",
+   "Fietsers en bromfietsers",
+   "Groot wild",
+   "Bocht naar links"
+  ],
+  "correct_index": 3,
+  "explanation": "Bocht naar links: Verminder vaart voor een scherpe bocht naar links.",
+  "rule": "Bocht naar links: Verminder vaart voor een scherpe bocht naar links.",
+  "option_notes": [
+   "Fout. “Overweg zonder overwegbomen” is een ander bord: Er volgt een overweg zonder slagbomen; kijk zelf goed uit.",
+   "Fout. “Fietsers en bromfietsers” is een ander bord: Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
+   "Fout. “Groot wild” is een ander bord: Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+   "Goed. Verminder vaart voor een scherpe bocht naar links."
+  ],
+  "tip": "De pijl buigt mee met de bocht.",
+  "source": "RVV 1990, bijlage 1, bord J3",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "curve_left"
+ },
+ {
+  "id": "nl_levha_curve_left_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Verminder vaart voor een scherpe bocht naar links.",
+   "Verminder vaart voor een scherpe bocht naar rechts.",
+   "Er volgen verkeerslichten die je misschien laat ziet.",
+   "Er volgt een overweg zonder slagbomen; kijk zelf goed uit."
+  ],
+  "correct_index": 0,
+  "explanation": "Bocht naar links: Verminder vaart voor een scherpe bocht naar links.",
+  "rule": "Bocht naar links: Verminder vaart voor een scherpe bocht naar links.",
+  "option_notes": [
+   "Goed. Verminder vaart voor een scherpe bocht naar links.",
+   "Fout. Dat hoort bij het bord “Bocht naar rechts”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Verkeerslichten”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Overweg zonder overwegbomen”, niet bij dit bord."
+  ],
+  "tip": "De pijl buigt mee met de bocht.",
+  "source": "RVV 1990, bijlage 1, bord J3",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "curve_left"
+ },
+ {
+  "id": "nl_levha_bends_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Tegenliggers",
+   "Laagvliegende vliegtuigen",
+   "S-bocht, eerst naar rechts",
+   "Rijbaanversmalling"
+  ],
+  "correct_index": 2,
+  "explanation": "S-bocht, eerst naar rechts: Er volgen twee bochten; de eerste gaat naar rechts.",
+  "rule": "S-bocht, eerst naar rechts: Er volgen twee bochten; de eerste gaat naar rechts.",
+  "option_notes": [
+   "Fout. “Tegenliggers” is een ander bord: Vanaf hier is er verkeer in beide richtingen.",
+   "Fout. “Laagvliegende vliegtuigen” is een ander bord: Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+   "Goed. Er volgen twee bochten; de eerste gaat naar rechts.",
+   "Fout. “Rijbaanversmalling” is een ander bord: De rijbaan wordt aan beide kanten smaller."
+  ],
+  "tip": "De onderste knik is de eerste bocht.",
+  "source": "RVV 1990, bijlage 1, bord J4",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bends"
+ },
+ {
+  "id": "nl_levha_bends_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Er volgt een rotonde: rem af en kijk naar links.",
+   "Er volgen twee bochten; de eerste gaat naar rechts.",
+   "Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
+   "Er volgt een overweg zonder slagbomen; kijk zelf goed uit."
+  ],
+  "correct_index": 1,
+  "explanation": "S-bocht, eerst naar rechts: Er volgen twee bochten; de eerste gaat naar rechts.",
+  "rule": "S-bocht, eerst naar rechts: Er volgen twee bochten; de eerste gaat naar rechts.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Rotonde”, niet bij dit bord.",
+   "Goed. Er volgen twee bochten; de eerste gaat naar rechts.",
+   "Fout. Dat hoort bij het bord “Werk in uitvoering”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Overweg zonder overwegbomen”, niet bij dit bord."
+  ],
+  "tip": "De onderste knik is de eerste bocht.",
+  "source": "RVV 1990, bijlage 1, bord J4",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bends"
+ },
+ {
+  "id": "nl_levha_steep_up_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Slecht wegdek",
+   "Verkeersdrempel",
+   "Werk in uitvoering",
+   "Steile helling"
+  ],
+  "correct_index": 3,
+  "explanation": "Steile helling: Je rijdt een steile helling op: schakel op tijd terug.",
+  "rule": "Steile helling: Je rijdt een steile helling op: schakel op tijd terug.",
+  "option_notes": [
+   "Fout. “Slecht wegdek” is een ander bord: Het wegdek is oneffen: rem af en houd je stuur goed vast.",
+   "Fout. “Verkeersdrempel” is een ander bord: Er volgt een drempel; rem op tijd af.",
+   "Fout. “Werk in uitvoering” is een ander bord: Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
+   "Goed. Je rijdt een steile helling op: schakel op tijd terug."
+  ],
+  "tip": "Lijn omhoog = klimmen.",
+  "source": "RVV 1990, bijlage 1, bord J6",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "steep_up"
+ },
+ {
+  "id": "nl_levha_steep_up_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Je rijdt een steile helling op: schakel op tijd terug.",
+   "Er volgt een drempel; rem op tijd af.",
+   "Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
+   "Houd je stuur stevig vast en vang windstoten op."
+  ],
+  "correct_index": 0,
+  "explanation": "Steile helling: Je rijdt een steile helling op: schakel op tijd terug.",
+  "rule": "Steile helling: Je rijdt een steile helling op: schakel op tijd terug.",
+  "option_notes": [
+   "Goed. Je rijdt een steile helling op: schakel op tijd terug.",
+   "Fout. Dat hoort bij het bord “Verkeersdrempel”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Voetgangersoversteekplaats”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Zijwind”, niet bij dit bord."
+  ],
+  "tip": "Lijn omhoog = klimmen.",
+  "source": "RVV 1990, bijlage 1, bord J6",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "steep_up"
+ },
+ {
+  "id": "nl_levha_steep_down_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Beweegbare brug",
+   "Gevaarlijke daling",
+   "Kinderen",
+   "File"
+  ],
+  "correct_index": 1,
+  "explanation": "Gevaarlijke daling: Je rijdt steil naar beneden: rem op de motor in een lagere versnelling.",
+  "rule": "Gevaarlijke daling: Je rijdt steil naar beneden: rem op de motor in een lagere versnelling.",
+  "option_notes": [
+   "Fout. “Beweegbare brug” is een ander bord: Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten.",
+   "Goed. Je rijdt steil naar beneden: rem op de motor in een lagere versnelling.",
+   "Fout. “Kinderen” is een ander bord: Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen.",
+   "Fout. “File” is een ander bord: Reken op stilstaand verkeer en houd afstand."
+  ],
+  "tip": "Lijn omlaag = afdalen.",
+  "source": "RVV 1990, bijlage 1, bord J7",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "steep_down"
+ },
+ {
+  "id": "nl_levha_steep_down_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Er volgt een drempel; rem op tijd af.",
+   "Er volgt een rotonde: rem af en kijk naar links.",
+   "Je rijdt steil naar beneden: rem op de motor in een lagere versnelling.",
+   "Houd je stuur stevig vast en vang windstoten op."
+  ],
+  "correct_index": 2,
+  "explanation": "Gevaarlijke daling: Je rijdt steil naar beneden: rem op de motor in een lagere versnelling.",
+  "rule": "Gevaarlijke daling: Je rijdt steil naar beneden: rem op de motor in een lagere versnelling.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Verkeersdrempel”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Rotonde”, niet bij dit bord.",
+   "Goed. Je rijdt steil naar beneden: rem op de motor in een lagere versnelling.",
+   "Fout. Dat hoort bij het bord “Zijwind”, niet bij dit bord."
+  ],
+  "tip": "Lijn omlaag = afdalen.",
+  "source": "RVV 1990, bijlage 1, bord J7",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "steep_down"
+ },
+ {
+  "id": "nl_levha_crossroads_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Slecht wegdek",
+   "Groot wild",
+   "Bocht naar links",
+   "Gevaarlijk kruispunt"
+  ],
+  "correct_index": 3,
+  "explanation": "Gevaarlijk kruispunt: Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
+  "rule": "Gevaarlijk kruispunt: Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
+  "option_notes": [
+   "Fout. “Slecht wegdek” is een ander bord: Het wegdek is oneffen: rem af en houd je stuur goed vast.",
+   "Fout. “Groot wild” is een ander bord: Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+   "Fout. “Bocht naar links” is een ander bord: Verminder vaart voor een scherpe bocht naar links.",
+   "Goed. Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts."
+  ],
+  "tip": "Kruis = extra goed kijken.",
+  "source": "RVV 1990, bijlage 1, bord J8",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossroads"
+ },
+ {
+  "id": "nl_levha_crossroads_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Verminder vaart voor een scherpe bocht naar links.",
+   "Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
+   "Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+   "Vanaf hier is er verkeer in beide richtingen."
+  ],
+  "correct_index": 1,
+  "explanation": "Gevaarlijk kruispunt: Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
+  "rule": "Gevaarlijk kruispunt: Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Bocht naar links”, niet bij dit bord.",
+   "Goed. Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
+   "Fout. Dat hoort bij het bord “Groot wild”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Tegenliggers”, niet bij dit bord."
+  ],
+  "tip": "Kruis = extra goed kijken.",
+  "source": "RVV 1990, bijlage 1, bord J8",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossroads"
+ },
+ {
+  "id": "nl_levha_roundabout_ahead_ad",
+  "lesson_id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gevaarlijke daling",
+   "Slecht wegdek",
+   "Rotonde",
+   "Kinderen"
+  ],
+  "correct_index": 2,
+  "explanation": "Rotonde: Er volgt een rotonde: rem af en kijk naar links.",
+  "rule": "Rotonde: Er volgt een rotonde: rem af en kijk naar links.",
+  "option_notes": [
+   "Fout. “Gevaarlijke daling” is een ander bord: Je rijdt steil naar beneden: rem op de motor in een lagere versnelling.",
+   "Fout. “Slecht wegdek” is een ander bord: Het wegdek is oneffen: rem af en houd je stuur goed vast.",
+   "Goed. Er volgt een rotonde: rem af en kijk naar links.",
+   "Fout. “Kinderen” is een ander bord: Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen."
+  ],
+  "tip": "Driehoek waarschuwt, blauwe cirkel verplicht.",
+  "source": "RVV 1990, bijlage 1, bord J9",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "roundabout_ahead"
+ },
+ {
+  "id": "nl_levha_roundabout_ahead_anlam",
+  "lesson_id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Verminder vaart voor een scherpe bocht naar rechts.",
+   "Er volgt een drempel; rem op tijd af.",
+   "Er volgt een rotonde: rem af en kijk naar links.",
+   "Er volgt een overweg zonder slagbomen; kijk zelf goed uit."
+  ],
+  "correct_index": 2,
+  "explanation": "Rotonde: Er volgt een rotonde: rem af en kijk naar links.",
+  "rule": "Rotonde: Er volgt een rotonde: rem af en kijk naar links.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Bocht naar rechts”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Verkeersdrempel”, niet bij dit bord.",
+   "Goed. Er volgt een rotonde: rem af en kijk naar links.",
+   "Fout. Dat hoort bij het bord “Overweg zonder overwegbomen”, niet bij dit bord."
+  ],
+  "tip": "Driehoek waarschuwt, blauwe cirkel verplicht.",
+  "source": "RVV 1990, bijlage 1, bord J9",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "roundabout_ahead"
+ },
+ {
+  "id": "nl_levha_level_crossing_ad",
+  "lesson_id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Voetgangersoversteekplaats",
+   "Beweegbare brug",
+   "Overweg met overwegbomen",
+   "S-bocht, eerst naar rechts"
+  ],
+  "correct_index": 2,
+  "explanation": "Overweg met overwegbomen: Er volgt een overweg met slagbomen; stop bij rood licht.",
+  "rule": "Overweg met overwegbomen: Er volgt een overweg met slagbomen; stop bij rood licht.",
+  "option_notes": [
+   "Fout. “Voetgangersoversteekplaats” is een ander bord: Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
+   "Fout. “Beweegbare brug” is een ander bord: Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten.",
+   "Goed. Er volgt een overweg met slagbomen; stop bij rood licht.",
+   "Fout. “S-bocht, eerst naar rechts” is een ander bord: Er volgen twee bochten; de eerste gaat naar rechts."
+  ],
+  "tip": "Hek = slagbomen.",
+  "source": "RVV 1990, bijlage 1, bord J10",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "level_crossing"
+ },
+ {
+  "id": "nl_levha_level_crossing_anlam",
+  "lesson_id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Er volgt een overweg met slagbomen; stop bij rood licht.",
+   "Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
+   "Het wegdek is oneffen: rem af en houd je stuur goed vast.",
+   "Reken op stilstaand verkeer en houd afstand."
+  ],
+  "correct_index": 0,
+  "explanation": "Overweg met overwegbomen: Er volgt een overweg met slagbomen; stop bij rood licht.",
+  "rule": "Overweg met overwegbomen: Er volgt een overweg met slagbomen; stop bij rood licht.",
+  "option_notes": [
+   "Goed. Er volgt een overweg met slagbomen; stop bij rood licht.",
+   "Fout. Dat hoort bij het bord “Werk in uitvoering”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Slecht wegdek”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “File”, niet bij dit bord."
+  ],
+  "tip": "Hek = slagbomen.",
+  "source": "RVV 1990, bijlage 1, bord J10",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "level_crossing"
+ },
+ {
+  "id": "nl_levha_level_crossing_open_ad",
+  "lesson_id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Rotonde",
+   "Gevaar",
+   "IJzel of sneeuw",
+   "Overweg zonder overwegbomen"
+  ],
+  "correct_index": 3,
+  "explanation": "Overweg zonder overwegbomen: Er volgt een overweg zonder slagbomen; kijk zelf goed uit.",
+  "rule": "Overweg zonder overwegbomen: Er volgt een overweg zonder slagbomen; kijk zelf goed uit.",
+  "option_notes": [
+   "Fout. “Rotonde” is een ander bord: Er volgt een rotonde: rem af en kijk naar links.",
+   "Fout. “Gevaar” is een ander bord: Er is een gevaar; de aard staat op het onderbord.",
+   "Fout. “IJzel of sneeuw” is een ander bord: De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.",
+   "Goed. Er volgt een overweg zonder slagbomen; kijk zelf goed uit."
+  ],
+  "tip": "Trein zonder hek = geen slagbomen.",
+  "source": "RVV 1990, bijlage 1, bord J11",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "level_crossing_open"
+ },
+ {
+  "id": "nl_levha_level_crossing_open_anlam",
+  "lesson_id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+   "Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
+   "Het wegdek is oneffen: rem af en houd je stuur goed vast.",
+   "Er volgt een overweg zonder slagbomen; kijk zelf goed uit."
+  ],
+  "correct_index": 3,
+  "explanation": "Overweg zonder overwegbomen: Er volgt een overweg zonder slagbomen; kijk zelf goed uit.",
+  "rule": "Overweg zonder overwegbomen: Er volgt een overweg zonder slagbomen; kijk zelf goed uit.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Laagvliegende vliegtuigen”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Vee”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Slecht wegdek”, niet bij dit bord.",
+   "Goed. Er volgt een overweg zonder slagbomen; kijk zelf goed uit."
+  ],
+  "tip": "Trein zonder hek = geen slagbomen.",
+  "source": "RVV 1990, bijlage 1, bord J11",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "level_crossing_open"
+ },
+ {
+  "id": "nl_levha_single_track_ad",
+  "lesson_id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Overweg met enkel spoor",
+   "Groot wild",
+   "Slecht wegdek",
+   "Zijwind"
+  ],
+  "correct_index": 0,
+  "explanation": "Overweg met enkel spoor: Hier ligt één spoor; laat de trein voorgaan en sta nooit stil op het spoor.",
+  "rule": "Overweg met enkel spoor: Hier ligt één spoor; laat de trein voorgaan en sta nooit stil op het spoor.",
+  "option_notes": [
+   "Goed. Hier ligt één spoor; laat de trein voorgaan en sta nooit stil op het spoor.",
+   "Fout. “Groot wild” is een ander bord: Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+   "Fout. “Slecht wegdek” is een ander bord: Het wegdek is oneffen: rem af en houd je stuur goed vast.",
+   "Fout. “Zijwind” is een ander bord: Houd je stuur stevig vast en vang windstoten op."
+  ],
+  "tip": "Eén kruis = één spoor.",
+  "source": "RVV 1990, bijlage 1, bord J12",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "single_track"
+ },
+ {
+  "id": "nl_levha_single_track_anlam",
+  "lesson_id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
+   "Hier ligt één spoor; laat de trein voorgaan en sta nooit stil op het spoor.",
+   "Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
+   "Er kunnen voetgangers op of langs de weg lopen."
+  ],
+  "correct_index": 1,
+  "explanation": "Overweg met enkel spoor: Hier ligt één spoor; laat de trein voorgaan en sta nooit stil op het spoor.",
+  "rule": "Overweg met enkel spoor: Hier ligt één spoor; laat de trein voorgaan en sta nooit stil op het spoor.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Werk in uitvoering”, niet bij dit bord.",
+   "Goed. Hier ligt één spoor; laat de trein voorgaan en sta nooit stil op het spoor.",
+   "Fout. Dat hoort bij het bord “Vee”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Voetgangers”, niet bij dit bord."
+  ],
+  "tip": "Eén kruis = één spoor.",
+  "source": "RVV 1990, bijlage 1, bord J12",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "single_track"
+ },
+ {
+  "id": "nl_levha_tram_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Bocht naar links",
+   "Slecht wegdek",
+   "Tram(kruising)",
+   "Groot wild"
+  ],
+  "correct_index": 2,
+  "explanation": "Tram(kruising): Je nadert een plek waar trams rijden; een tram heeft een lange remweg.",
+  "rule": "Tram(kruising): Je nadert een plek waar trams rijden; een tram heeft een lange remweg.",
+  "option_notes": [
+   "Fout. “Bocht naar links” is een ander bord: Verminder vaart voor een scherpe bocht naar links.",
+   "Fout. “Slecht wegdek” is een ander bord: Het wegdek is oneffen: rem af en houd je stuur goed vast.",
+   "Goed. Je nadert een plek waar trams rijden; een tram heeft een lange remweg.",
+   "Fout. “Groot wild” is een ander bord: Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door."
+  ],
+  "tip": "Tram kan niet uitwijken.",
+  "source": "RVV 1990, bijlage 1, bord J14",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "tram"
+ },
+ {
+  "id": "nl_levha_tram_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
+   "Er is een gevaar; de aard staat op het onderbord.",
+   "Verminder vaart voor een scherpe bocht naar rechts.",
+   "Je nadert een plek waar trams rijden; een tram heeft een lange remweg."
+  ],
+  "correct_index": 3,
+  "explanation": "Tram(kruising): Je nadert een plek waar trams rijden; een tram heeft een lange remweg.",
+  "rule": "Tram(kruising): Je nadert een plek waar trams rijden; een tram heeft een lange remweg.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gevaarlijk kruispunt”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gevaar”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Bocht naar rechts”, niet bij dit bord.",
+   "Goed. Je nadert een plek waar trams rijden; een tram heeft een lange remweg."
+  ],
+  "tip": "Tram kan niet uitwijken.",
+  "source": "RVV 1990, bijlage 1, bord J14",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "tram"
+ },
+ {
+  "id": "nl_levha_bridge_ad",
+  "lesson_id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "File",
+   "Zijwind",
+   "Beweegbare brug",
+   "Bocht naar rechts"
+  ],
+  "correct_index": 2,
+  "explanation": "Beweegbare brug: Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten.",
+  "rule": "Beweegbare brug: Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten.",
+  "option_notes": [
+   "Fout. “File” is een ander bord: Reken op stilstaand verkeer en houd afstand.",
+   "Fout. “Zijwind” is een ander bord: Houd je stuur stevig vast en vang windstoten op.",
+   "Goed. Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten.",
+   "Fout. “Bocht naar rechts” is een ander bord: Verminder vaart voor een scherpe bocht naar rechts."
+  ],
+  "tip": "Brug omhoog = wachten.",
+  "source": "RVV 1990, bijlage 1, bord J15",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bridge"
+ },
+ {
+  "id": "nl_levha_bridge_anlam",
+  "lesson_id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "De weg kan glad zijn: niet hard remmen of bruusk sturen.",
+   "Er volgt een drempel; rem op tijd af.",
+   "Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten.",
+   "Er wordt aan de weg gewerkt: let op werkers en afzettingen."
+  ],
+  "correct_index": 2,
+  "explanation": "Beweegbare brug: Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten.",
+  "rule": "Beweegbare brug: Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Slipgevaar”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Verkeersdrempel”, niet bij dit bord.",
+   "Goed. Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten.",
+   "Fout. Dat hoort bij het bord “Werk in uitvoering”, niet bij dit bord."
+  ],
+  "tip": "Brug omhoog = wachten.",
+  "source": "RVV 1990, bijlage 1, bord J15",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bridge"
+ },
+ {
+  "id": "nl_levha_road_works_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Fietsers en bromfietsers",
+   "Bocht naar rechts",
+   "Werk in uitvoering",
+   "Gevaarlijke daling"
+  ],
+  "correct_index": 2,
+  "explanation": "Werk in uitvoering: Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
+  "rule": "Werk in uitvoering: Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
+  "option_notes": [
+   "Fout. “Fietsers en bromfietsers” is een ander bord: Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
+   "Fout. “Bocht naar rechts” is een ander bord: Verminder vaart voor een scherpe bocht naar rechts.",
+   "Goed. Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
+   "Fout. “Gevaarlijke daling” is een ander bord: Je rijdt steil naar beneden: rem op de motor in een lagere versnelling."
+  ],
+  "tip": "Man met schep = wegwerk.",
+  "source": "RVV 1990, bijlage 1, bord J16",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "road_works"
+ },
+ {
+  "id": "nl_levha_road_works_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
+   "Je rijdt een steile helling op: schakel op tijd terug.",
+   "Er volgen twee bochten; de eerste gaat naar rechts.",
+   "Er is een gevaar; de aard staat op het onderbord."
+  ],
+  "correct_index": 0,
+  "explanation": "Werk in uitvoering: Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
+  "rule": "Werk in uitvoering: Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
+  "option_notes": [
+   "Goed. Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
+   "Fout. Dat hoort bij het bord “Steile helling”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “S-bocht, eerst naar rechts”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gevaar”, niet bij dit bord."
+  ],
+  "tip": "Man met schep = wegwerk.",
+  "source": "RVV 1990, bijlage 1, bord J16",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "road_works"
+ },
+ {
+  "id": "nl_levha_narrow_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Laagvliegende vliegtuigen",
+   "Rijbaanversmalling",
+   "Voetgangers",
+   "Gevaarlijke daling"
+  ],
+  "correct_index": 1,
+  "explanation": "Rijbaanversmalling: De rijbaan wordt aan beide kanten smaller.",
+  "rule": "Rijbaanversmalling: De rijbaan wordt aan beide kanten smaller.",
+  "option_notes": [
+   "Fout. “Laagvliegende vliegtuigen” is een ander bord: Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+   "Goed. De rijbaan wordt aan beide kanten smaller.",
+   "Fout. “Voetgangers” is een ander bord: Er kunnen voetgangers op of langs de weg lopen.",
+   "Fout. “Gevaarlijke daling” is een ander bord: Je rijdt steil naar beneden: rem op de motor in een lagere versnelling."
+  ],
+  "tip": "Beide lijnen knikken naar binnen.",
+  "source": "RVV 1990, bijlage 1, bord J17",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "narrow"
+ },
+ {
+  "id": "nl_levha_narrow_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.",
+   "Er kunnen voetgangers op of langs de weg lopen.",
+   "Er volgt een overweg zonder slagbomen; kijk zelf goed uit.",
+   "De rijbaan wordt aan beide kanten smaller."
+  ],
+  "correct_index": 3,
+  "explanation": "Rijbaanversmalling: De rijbaan wordt aan beide kanten smaller.",
+  "rule": "Rijbaanversmalling: De rijbaan wordt aan beide kanten smaller.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “IJzel of sneeuw”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Voetgangers”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Overweg zonder overwegbomen”, niet bij dit bord.",
+   "Goed. De rijbaan wordt aan beide kanten smaller."
+  ],
+  "tip": "Beide lijnen knikken naar binnen.",
+  "source": "RVV 1990, bijlage 1, bord J17",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "narrow"
+ },
+ {
+  "id": "nl_levha_narrow_right_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Tram(kruising)",
+   "Rijbaanversmalling rechts",
+   "Vee",
+   "Slecht wegdek"
+  ],
+  "correct_index": 1,
+  "explanation": "Rijbaanversmalling rechts: De rijbaan wordt aan de rechterkant smaller.",
+  "rule": "Rijbaanversmalling rechts: De rijbaan wordt aan de rechterkant smaller.",
+  "option_notes": [
+   "Fout. “Tram(kruising)” is een ander bord: Je nadert een plek waar trams rijden; een tram heeft een lange remweg.",
+   "Goed. De rijbaan wordt aan de rechterkant smaller.",
+   "Fout. “Vee” is een ander bord: Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
+   "Fout. “Slecht wegdek” is een ander bord: Het wegdek is oneffen: rem af en houd je stuur goed vast."
+  ],
+  "tip": "De geknikte lijn is de smalle kant.",
+  "source": "RVV 1990, bijlage 1, bord J18",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "narrow_right"
+ },
+ {
+  "id": "nl_levha_narrow_right_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.",
+   "Verminder vaart voor een scherpe bocht naar rechts.",
+   "De rijbaan wordt aan de rechterkant smaller.",
+   "Er volgt een drempel; rem op tijd af."
+  ],
+  "correct_index": 2,
+  "explanation": "Rijbaanversmalling rechts: De rijbaan wordt aan de rechterkant smaller.",
+  "rule": "Rijbaanversmalling rechts: De rijbaan wordt aan de rechterkant smaller.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “IJzel of sneeuw”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Bocht naar rechts”, niet bij dit bord.",
+   "Goed. De rijbaan wordt aan de rechterkant smaller.",
+   "Fout. Dat hoort bij het bord “Verkeersdrempel”, niet bij dit bord."
+  ],
+  "tip": "De geknikte lijn is de smalle kant.",
+  "source": "RVV 1990, bijlage 1, bord J18",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "narrow_right"
+ },
+ {
+  "id": "nl_levha_slippery_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Bocht naar rechts",
+   "Slipgevaar",
+   "Fietsers en bromfietsers",
+   "Bocht naar links"
+  ],
+  "correct_index": 1,
+  "explanation": "Slipgevaar: De weg kan glad zijn: niet hard remmen of bruusk sturen.",
+  "rule": "Slipgevaar: De weg kan glad zijn: niet hard remmen of bruusk sturen.",
+  "option_notes": [
+   "Fout. “Bocht naar rechts” is een ander bord: Verminder vaart voor een scherpe bocht naar rechts.",
+   "Goed. De weg kan glad zijn: niet hard remmen of bruusk sturen.",
+   "Fout. “Fietsers en bromfietsers” is een ander bord: Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
+   "Fout. “Bocht naar links” is een ander bord: Verminder vaart voor een scherpe bocht naar links."
+  ],
+  "tip": "Slingerstrepen = slippen.",
+  "source": "RVV 1990, bijlage 1, bord J20",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "slippery"
+ },
+ {
+  "id": "nl_levha_slippery_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Er volgt een drempel; rem op tijd af.",
+   "Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+   "De rijbaan wordt aan beide kanten smaller.",
+   "De weg kan glad zijn: niet hard remmen of bruusk sturen."
+  ],
+  "correct_index": 3,
+  "explanation": "Slipgevaar: De weg kan glad zijn: niet hard remmen of bruusk sturen.",
+  "rule": "Slipgevaar: De weg kan glad zijn: niet hard remmen of bruusk sturen.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Verkeersdrempel”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Laagvliegende vliegtuigen”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Rijbaanversmalling”, niet bij dit bord.",
+   "Goed. De weg kan glad zijn: niet hard remmen of bruusk sturen."
+  ],
+  "tip": "Slingerstrepen = slippen.",
+  "source": "RVV 1990, bijlage 1, bord J20",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "slippery"
+ },
+ {
+  "id": "nl_levha_children_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Kinderen",
+   "Beweegbare brug",
+   "Groot wild",
+   "Rotonde"
+  ],
+  "correct_index": 0,
+  "explanation": "Kinderen: Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen.",
+  "rule": "Kinderen: Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen.",
+  "option_notes": [
+   "Goed. Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen.",
+   "Fout. “Beweegbare brug” is een ander bord: Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten.",
+   "Fout. “Groot wild” is een ander bord: Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+   "Fout. “Rotonde” is een ander bord: Er volgt een rotonde: rem af en kijk naar links."
+  ],
+  "tip": "Kinderen = voet boven de rem.",
+  "source": "RVV 1990, bijlage 1, bord J21",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "children"
+ },
+ {
+  "id": "nl_levha_children_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen.",
+   "Er volgt een overweg zonder slagbomen; kijk zelf goed uit.",
+   "Reken op stilstaand verkeer en houd afstand.",
+   "Houd je stuur stevig vast en vang windstoten op."
+  ],
+  "correct_index": 0,
+  "explanation": "Kinderen: Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen.",
+  "rule": "Kinderen: Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen.",
+  "option_notes": [
+   "Goed. Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen.",
+   "Fout. Dat hoort bij het bord “Overweg zonder overwegbomen”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “File”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Zijwind”, niet bij dit bord."
+  ],
+  "tip": "Kinderen = voet boven de rem.",
+  "source": "RVV 1990, bijlage 1, bord J21",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "children"
+ },
+ {
+  "id": "nl_levha_crossing_ahead_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "File",
+   "Voetgangersoversteekplaats",
+   "Verkeerslichten",
+   "Tram(kruising)"
+  ],
+  "correct_index": 1,
+  "explanation": "Voetgangersoversteekplaats: Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
+  "rule": "Voetgangersoversteekplaats: Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
+  "option_notes": [
+   "Fout. “File” is een ander bord: Reken op stilstaand verkeer en houd afstand.",
+   "Goed. Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
+   "Fout. “Verkeerslichten” is een ander bord: Er volgen verkeerslichten die je misschien laat ziet.",
+   "Fout. “Tram(kruising)” is een ander bord: Je nadert een plek waar trams rijden; een tram heeft een lange remweg."
+  ],
+  "tip": "Zebra in driehoek = zebra komt eraan.",
+  "source": "RVV 1990, bijlage 1, bord J22",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossing_ahead"
+ },
+ {
+  "id": "nl_levha_crossing_ahead_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
+   "Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen.",
+   "Verminder vaart voor een scherpe bocht naar rechts.",
+   "Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten."
+  ],
+  "correct_index": 0,
+  "explanation": "Voetgangersoversteekplaats: Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
+  "rule": "Voetgangersoversteekplaats: Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
+  "option_notes": [
+   "Goed. Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
+   "Fout. Dat hoort bij het bord “Kinderen”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Bocht naar rechts”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Beweegbare brug”, niet bij dit bord."
+  ],
+  "tip": "Zebra in driehoek = zebra komt eraan.",
+  "source": "RVV 1990, bijlage 1, bord J22",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossing_ahead"
+ },
+ {
+  "id": "nl_levha_pedestrians_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gevaarlijke daling",
+   "Tegenliggers",
+   "Rijbaanversmalling rechts",
+   "Voetgangers"
+  ],
+  "correct_index": 3,
+  "explanation": "Voetgangers: Er kunnen voetgangers op of langs de weg lopen.",
+  "rule": "Voetgangers: Er kunnen voetgangers op of langs de weg lopen.",
+  "option_notes": [
+   "Fout. “Gevaarlijke daling” is een ander bord: Je rijdt steil naar beneden: rem op de motor in een lagere versnelling.",
+   "Fout. “Tegenliggers” is een ander bord: Vanaf hier is er verkeer in beide richtingen.",
+   "Fout. “Rijbaanversmalling rechts” is een ander bord: De rijbaan wordt aan de rechterkant smaller.",
+   "Goed. Er kunnen voetgangers op of langs de weg lopen."
+  ],
+  "tip": "Zonder strepen = geen zebrapad.",
+  "source": "RVV 1990, bijlage 1, bord J23",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "pedestrians"
+ },
+ {
+  "id": "nl_levha_pedestrians_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Er kunnen voetgangers op of langs de weg lopen.",
+   "Reken op stilstaand verkeer en houd afstand.",
+   "Er is een gevaar; de aard staat op het onderbord.",
+   "Je rijdt een steile helling op: schakel op tijd terug."
+  ],
+  "correct_index": 0,
+  "explanation": "Voetgangers: Er kunnen voetgangers op of langs de weg lopen.",
+  "rule": "Voetgangers: Er kunnen voetgangers op of langs de weg lopen.",
+  "option_notes": [
+   "Goed. Er kunnen voetgangers op of langs de weg lopen.",
+   "Fout. Dat hoort bij het bord “File”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gevaar”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Steile helling”, niet bij dit bord."
+  ],
+  "tip": "Zonder strepen = geen zebrapad.",
+  "source": "RVV 1990, bijlage 1, bord J23",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "pedestrians"
+ },
+ {
+  "id": "nl_levha_cyclists_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Tegenliggers",
+   "Fietsers en bromfietsers",
+   "Gevaarlijk kruispunt",
+   "Zijwind"
+  ],
+  "correct_index": 1,
+  "explanation": "Fietsers en bromfietsers: Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
+  "rule": "Fietsers en bromfietsers: Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
+  "option_notes": [
+   "Fout. “Tegenliggers” is een ander bord: Vanaf hier is er verkeer in beide richtingen.",
+   "Goed. Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
+   "Fout. “Gevaarlijk kruispunt” is een ander bord: Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
+   "Fout. “Zijwind” is een ander bord: Houd je stuur stevig vast en vang windstoten op."
+  ],
+  "tip": "Fiets in driehoek = let op.",
+  "source": "RVV 1990, bijlage 1, bord J24",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cyclists"
+ },
+ {
+  "id": "nl_levha_cyclists_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
+   "De weg kan glad zijn: niet hard remmen of bruusk sturen.",
+   "Verminder vaart voor een scherpe bocht naar rechts.",
+   "Er kunnen voetgangers op of langs de weg lopen."
+  ],
+  "correct_index": 0,
+  "explanation": "Fietsers en bromfietsers: Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
+  "rule": "Fietsers en bromfietsers: Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
+  "option_notes": [
+   "Goed. Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
+   "Fout. Dat hoort bij het bord “Slipgevaar”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Bocht naar rechts”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Voetgangers”, niet bij dit bord."
+  ],
+  "tip": "Fiets in driehoek = let op.",
+  "source": "RVV 1990, bijlage 1, bord J24",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cyclists"
+ },
+ {
+  "id": "nl_levha_deer_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Steile helling",
+   "Tram(kruising)",
+   "Groot wild",
+   "IJzel of sneeuw"
+  ],
+  "correct_index": 2,
+  "explanation": "Groot wild: Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+  "rule": "Groot wild: Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+  "option_notes": [
+   "Fout. “Steile helling” is een ander bord: Je rijdt een steile helling op: schakel op tijd terug.",
+   "Fout. “Tram(kruising)” is een ander bord: Je nadert een plek waar trams rijden; een tram heeft een lange remweg.",
+   "Goed. Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+   "Fout. “IJzel of sneeuw” is een ander bord: De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand."
+  ],
+  "tip": "Eén hert? Reken op meer.",
+  "source": "RVV 1990, bijlage 1, bord J27",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "deer"
+ },
+ {
+  "id": "nl_levha_deer_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+   "Er volgt een drempel; rem op tijd af.",
+   "Er volgt een rotonde: rem af en kijk naar links.",
+   "Er kunnen fietsers en bromfietsers oversteken of de weg op komen."
+  ],
+  "correct_index": 0,
+  "explanation": "Groot wild: Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+  "rule": "Groot wild: Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+  "option_notes": [
+   "Goed. Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+   "Fout. Dat hoort bij het bord “Verkeersdrempel”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Rotonde”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Fietsers en bromfietsers”, niet bij dit bord."
+  ],
+  "tip": "Eén hert? Reken op meer.",
+  "source": "RVV 1990, bijlage 1, bord J27",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "deer"
+ },
+ {
+  "id": "nl_levha_cattle_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Overweg met overwegbomen",
+   "Rijbaanversmalling rechts",
+   "Vee",
+   "Slecht wegdek"
+  ],
+  "correct_index": 2,
+  "explanation": "Vee: Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
+  "rule": "Vee: Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
+  "option_notes": [
+   "Fout. “Overweg met overwegbomen” is een ander bord: Er volgt een overweg met slagbomen; stop bij rood licht.",
+   "Fout. “Rijbaanversmalling rechts” is een ander bord: De rijbaan wordt aan de rechterkant smaller.",
+   "Goed. Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
+   "Fout. “Slecht wegdek” is een ander bord: Het wegdek is oneffen: rem af en houd je stuur goed vast."
+  ],
+  "tip": "Koe = rustig, niet toeteren.",
+  "source": "RVV 1990, bijlage 1, bord J28",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cattle"
+ },
+ {
+  "id": "nl_levha_cattle_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "De rijbaan wordt aan de rechterkant smaller.",
+   "Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
+   "Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen.",
+   "Er is een gevaar; de aard staat op het onderbord."
+  ],
+  "correct_index": 1,
+  "explanation": "Vee: Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
+  "rule": "Vee: Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Rijbaanversmalling rechts”, niet bij dit bord.",
+   "Goed. Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
+   "Fout. Dat hoort bij het bord “Kinderen”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gevaar”, niet bij dit bord."
+  ],
+  "tip": "Koe = rustig, niet toeteren.",
+  "source": "RVV 1990, bijlage 1, bord J28",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cattle"
+ },
+ {
+  "id": "nl_levha_oncoming_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gevaarlijk kruispunt",
+   "Verkeersdrempel",
+   "Tegenliggers",
+   "Rijbaanversmalling rechts"
+  ],
+  "correct_index": 2,
+  "explanation": "Tegenliggers: Vanaf hier is er verkeer in beide richtingen.",
+  "rule": "Tegenliggers: Vanaf hier is er verkeer in beide richtingen.",
+  "option_notes": [
+   "Fout. “Gevaarlijk kruispunt” is een ander bord: Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
+   "Fout. “Verkeersdrempel” is een ander bord: Er volgt een drempel; rem op tijd af.",
+   "Goed. Vanaf hier is er verkeer in beide richtingen.",
+   "Fout. “Rijbaanversmalling rechts” is een ander bord: De rijbaan wordt aan de rechterkant smaller."
+  ],
+  "tip": "Twee pijlen = tegenliggers.",
+  "source": "RVV 1990, bijlage 1, bord J29",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "oncoming"
+ },
+ {
+  "id": "nl_levha_oncoming_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "De rijbaan wordt aan beide kanten smaller.",
+   "Vanaf hier is er verkeer in beide richtingen.",
+   "Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
+   "Het wegdek is oneffen: rem af en houd je stuur goed vast."
+  ],
+  "correct_index": 1,
+  "explanation": "Tegenliggers: Vanaf hier is er verkeer in beide richtingen.",
+  "rule": "Tegenliggers: Vanaf hier is er verkeer in beide richtingen.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Rijbaanversmalling”, niet bij dit bord.",
+   "Goed. Vanaf hier is er verkeer in beide richtingen.",
+   "Fout. Dat hoort bij het bord “Vee”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Slecht wegdek”, niet bij dit bord."
+  ],
+  "tip": "Twee pijlen = tegenliggers.",
+  "source": "RVV 1990, bijlage 1, bord J29",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "oncoming"
+ },
+ {
+  "id": "nl_levha_low_planes_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Laagvliegende vliegtuigen",
+   "Gevaarlijk kruispunt",
+   "Gevaarlijke daling",
+   "Rijbaanversmalling"
+  ],
+  "correct_index": 0,
+  "explanation": "Laagvliegende vliegtuigen: Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+  "rule": "Laagvliegende vliegtuigen: Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+  "option_notes": [
+   "Goed. Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+   "Fout. “Gevaarlijk kruispunt” is een ander bord: Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
+   "Fout. “Gevaarlijke daling” is een ander bord: Je rijdt steil naar beneden: rem op de motor in een lagere versnelling.",
+   "Fout. “Rijbaanversmalling” is een ander bord: De rijbaan wordt aan beide kanten smaller."
+  ],
+  "tip": "Vliegtuig = lawaai verwacht.",
+  "source": "RVV 1990, bijlage 1, bord J30",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "low_planes"
+ },
+ {
+  "id": "nl_levha_low_planes_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Vanaf hier is er verkeer in beide richtingen.",
+   "De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.",
+   "Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+   "Er kunnen voetgangers op of langs de weg lopen."
+  ],
+  "correct_index": 2,
+  "explanation": "Laagvliegende vliegtuigen: Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+  "rule": "Laagvliegende vliegtuigen: Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Tegenliggers”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “IJzel of sneeuw”, niet bij dit bord.",
+   "Goed. Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+   "Fout. Dat hoort bij het bord “Voetgangers”, niet bij dit bord."
+  ],
+  "tip": "Vliegtuig = lawaai verwacht.",
+  "source": "RVV 1990, bijlage 1, bord J30",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "low_planes"
+ },
+ {
+  "id": "nl_levha_crosswind_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Steile helling",
+   "Zijwind",
+   "Groot wild",
+   "Rotonde"
+  ],
+  "correct_index": 1,
+  "explanation": "Zijwind: Houd je stuur stevig vast en vang windstoten op.",
+  "rule": "Zijwind: Houd je stuur stevig vast en vang windstoten op.",
+  "option_notes": [
+   "Fout. “Steile helling” is een ander bord: Je rijdt een steile helling op: schakel op tijd terug.",
+   "Goed. Houd je stuur stevig vast en vang windstoten op.",
+   "Fout. “Groot wild” is een ander bord: Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+   "Fout. “Rotonde” is een ander bord: Er volgt een rotonde: rem af en kijk naar links."
+  ],
+  "tip": "Windzak = stevig sturen.",
+  "source": "RVV 1990, bijlage 1, bord J31",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crosswind"
+ },
+ {
+  "id": "nl_levha_crosswind_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "De weg kan glad zijn: niet hard remmen of bruusk sturen.",
+   "Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+   "Verminder vaart voor een scherpe bocht naar links.",
+   "Houd je stuur stevig vast en vang windstoten op."
+  ],
+  "correct_index": 3,
+  "explanation": "Zijwind: Houd je stuur stevig vast en vang windstoten op.",
+  "rule": "Zijwind: Houd je stuur stevig vast en vang windstoten op.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Slipgevaar”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Groot wild”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Bocht naar links”, niet bij dit bord.",
+   "Goed. Houd je stuur stevig vast en vang windstoten op."
+  ],
+  "tip": "Windzak = stevig sturen.",
+  "source": "RVV 1990, bijlage 1, bord J31",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crosswind"
+ },
+ {
+  "id": "nl_levha_traffic_lights_ad",
+  "lesson_id": "nl_vt_04",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Verkeersdrempel",
+   "Verkeerslichten",
+   "Overweg met overwegbomen",
+   "Tram(kruising)"
+  ],
+  "correct_index": 1,
+  "explanation": "Verkeerslichten: Er volgen verkeerslichten die je misschien laat ziet.",
+  "rule": "Verkeerslichten: Er volgen verkeerslichten die je misschien laat ziet.",
+  "option_notes": [
+   "Fout. “Verkeersdrempel” is een ander bord: Er volgt een drempel; rem op tijd af.",
+   "Goed. Er volgen verkeerslichten die je misschien laat ziet.",
+   "Fout. “Overweg met overwegbomen” is een ander bord: Er volgt een overweg met slagbomen; stop bij rood licht.",
+   "Fout. “Tram(kruising)” is een ander bord: Je nadert een plek waar trams rijden; een tram heeft een lange remweg."
+  ],
+  "tip": "Drie lampen = klaar om te stoppen.",
+  "source": "RVV 1990, bijlage 1, bord J32",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "traffic_lights"
+ },
+ {
+  "id": "nl_levha_traffic_lights_anlam",
+  "lesson_id": "nl_vt_04",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
+   "Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
+   "Er volgen verkeerslichten die je misschien laat ziet.",
+   "Je rijdt een steile helling op: schakel op tijd terug."
+  ],
+  "correct_index": 2,
+  "explanation": "Verkeerslichten: Er volgen verkeerslichten die je misschien laat ziet.",
+  "rule": "Verkeerslichten: Er volgen verkeerslichten die je misschien laat ziet.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Voetgangersoversteekplaats”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Vee”, niet bij dit bord.",
+   "Goed. Er volgen verkeerslichten die je misschien laat ziet.",
+   "Fout. Dat hoort bij het bord “Steile helling”, niet bij dit bord."
+  ],
+  "tip": "Drie lampen = klaar om te stoppen.",
+  "source": "RVV 1990, bijlage 1, bord J32",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "traffic_lights"
+ },
+ {
+  "id": "nl_levha_queue_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Rotonde",
+   "File",
+   "Gevaarlijk kruispunt",
+   "Zijwind"
+  ],
+  "correct_index": 1,
+  "explanation": "File: Reken op stilstaand verkeer en houd afstand.",
+  "rule": "File: Reken op stilstaand verkeer en houd afstand.",
+  "option_notes": [
+   "Fout. “Rotonde” is een ander bord: Er volgt een rotonde: rem af en kijk naar links.",
+   "Goed. Reken op stilstaand verkeer en houd afstand.",
+   "Fout. “Gevaarlijk kruispunt” is een ander bord: Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
+   "Fout. “Zijwind” is een ander bord: Houd je stuur stevig vast en vang windstoten op."
+  ],
+  "tip": "Auto's achter elkaar = file.",
+  "source": "RVV 1990, bijlage 1, bord J33",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "queue"
+ },
+ {
+  "id": "nl_levha_queue_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Je rijdt steil naar beneden: rem op de motor in een lagere versnelling.",
+   "De rijbaan wordt aan beide kanten smaller.",
+   "Er volgt een rotonde: rem af en kijk naar links.",
+   "Reken op stilstaand verkeer en houd afstand."
+  ],
+  "correct_index": 3,
+  "explanation": "File: Reken op stilstaand verkeer en houd afstand.",
+  "rule": "File: Reken op stilstaand verkeer en houd afstand.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gevaarlijke daling”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Rijbaanversmalling”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Rotonde”, niet bij dit bord.",
+   "Goed. Reken op stilstaand verkeer en houd afstand."
+  ],
+  "tip": "Auto's achter elkaar = file.",
+  "source": "RVV 1990, bijlage 1, bord J33",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "queue"
+ },
+ {
+  "id": "nl_levha_ice_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "IJzel of sneeuw",
+   "File",
+   "S-bocht, eerst naar rechts",
+   "Tegenliggers"
+  ],
+  "correct_index": 0,
+  "explanation": "IJzel of sneeuw: De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.",
+  "rule": "IJzel of sneeuw: De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.",
+  "option_notes": [
+   "Goed. De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.",
+   "Fout. “File” is een ander bord: Reken op stilstaand verkeer en houd afstand.",
+   "Fout. “S-bocht, eerst naar rechts” is een ander bord: Er volgen twee bochten; de eerste gaat naar rechts.",
+   "Fout. “Tegenliggers” is een ander bord: Vanaf hier is er verkeer in beide richtingen."
+  ],
+  "tip": "Sneeuwvlok = gladheid.",
+  "source": "RVV 1990, bijlage 1, bord J36",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "ice"
+ },
+ {
+  "id": "nl_levha_ice_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Er volgen twee bochten; de eerste gaat naar rechts.",
+   "Er kunnen voetgangers op of langs de weg lopen.",
+   "De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.",
+   "Verminder vaart voor een scherpe bocht naar links."
+  ],
+  "correct_index": 2,
+  "explanation": "IJzel of sneeuw: De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.",
+  "rule": "IJzel of sneeuw: De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “S-bocht, eerst naar rechts”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Voetgangers”, niet bij dit bord.",
+   "Goed. De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.",
+   "Fout. Dat hoort bij het bord “Bocht naar links”, niet bij dit bord."
+  ],
+  "tip": "Sneeuwvlok = gladheid.",
+  "source": "RVV 1990, bijlage 1, bord J36",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "ice"
+ },
+ {
+  "id": "nl_levha_bump_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Tram(kruising)",
+   "Laagvliegende vliegtuigen",
+   "Verkeersdrempel",
+   "Zijwind"
+  ],
+  "correct_index": 2,
+  "explanation": "Verkeersdrempel: Er volgt een drempel; rem op tijd af.",
+  "rule": "Verkeersdrempel: Er volgt een drempel; rem op tijd af.",
+  "option_notes": [
+   "Fout. “Tram(kruising)” is een ander bord: Je nadert een plek waar trams rijden; een tram heeft een lange remweg.",
+   "Fout. “Laagvliegende vliegtuigen” is een ander bord: Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+   "Goed. Er volgt een drempel; rem op tijd af.",
+   "Fout. “Zijwind” is een ander bord: Houd je stuur stevig vast en vang windstoten op."
+  ],
+  "tip": "Eén bult = drempel.",
+  "source": "RVV 1990, bijlage 1, bord J38",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bump"
+ },
+ {
+  "id": "nl_levha_bump_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Er volgen twee bochten; de eerste gaat naar rechts.",
+   "Er volgt een drempel; rem op tijd af.",
+   "Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
+   "Er volgt een overweg met slagbomen; stop bij rood licht."
+  ],
+  "correct_index": 1,
+  "explanation": "Verkeersdrempel: Er volgt een drempel; rem op tijd af.",
+  "rule": "Verkeersdrempel: Er volgt een drempel; rem op tijd af.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “S-bocht, eerst naar rechts”, niet bij dit bord.",
+   "Goed. Er volgt een drempel; rem op tijd af.",
+   "Fout. Dat hoort bij het bord “Voetgangersoversteekplaats”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Overweg met overwegbomen”, niet bij dit bord."
+  ],
+  "tip": "Eén bult = drempel.",
+  "source": "RVV 1990, bijlage 1, bord J38",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bump"
+ },
+ {
+  "id": "nl_levha_closed_ad",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gesloten voor voertuigen die langer zijn dan aangegeven",
+   "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor",
+   "Verbod voor motorvoertuigen om elkaar in te halen",
+   "Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee"
+  ],
+  "correct_index": 3,
+  "explanation": "Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee: Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
+  "rule": "Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee: Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
+  "option_notes": [
+   "Fout. “Gesloten voor voertuigen die langer zijn dan aangegeven” is een ander bord: Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
+   "Fout. “Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor” is een ander bord: Fietsers mogen de weg niet op.",
+   "Fout. “Verbod voor motorvoertuigen om elkaar in te halen” is een ander bord: Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
+   "Goed. Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel."
+  ],
+  "tip": "Lege cirkel = voor alle voertuigen dicht.",
+  "source": "RVV 1990, bijlage 1, bord C1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "closed"
+ },
+ {
+  "id": "nl_levha_closed_anlam",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Voetgangers mogen hier niet lopen.",
+   "Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
+   "Vrachtauto's mogen de weg niet in.",
+   "Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel."
+  ],
+  "correct_index": 1,
+  "explanation": "Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee: Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
+  "rule": "Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee: Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gesloten voor voetgangers”, niet bij dit bord.",
+   "Goed. Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
+   "Fout. Dat hoort bij het bord “Gesloten voor vrachtauto's”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Verbod voor motorvoertuigen om elkaar in te halen”, niet bij dit bord."
+  ],
+  "tip": "Lege cirkel = voor alle voertuigen dicht.",
+  "source": "RVV 1990, bijlage 1, bord C1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "closed"
+ },
+ {
+  "id": "nl_levha_no_entry_ad",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee",
+   "Verbod voor motorvoertuigen om elkaar in te halen",
+   "Keerverbod",
+   "Eenrichtingsweg, in deze richting gesloten"
+  ],
+  "correct_index": 3,
+  "explanation": "Eenrichtingsweg, in deze richting gesloten: Van deze kant mag je de weg niet inrijden met een voertuig.",
+  "rule": "Eenrichtingsweg, in deze richting gesloten: Van deze kant mag je de weg niet inrijden met een voertuig.",
+  "option_notes": [
+   "Fout. “Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee” is een ander bord: Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
+   "Fout. “Verbod voor motorvoertuigen om elkaar in te halen” is een ander bord: Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
+   "Fout. “Keerverbod” is een ander bord: Je mag hier niet keren; linksaf slaan mag wel.",
+   "Goed. Van deze kant mag je de weg niet inrijden met een voertuig."
+  ],
+  "tip": "Witte balk = verkeerde kant.",
+  "source": "RVV 1990, bijlage 1, bord C2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_entry"
+ },
+ {
+  "id": "nl_levha_no_entry_anlam",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Te hoge voertuigen mogen niet verder, lading meegerekend.",
+   "Van deze kant mag je de weg niet inrijden met een voertuig.",
+   "Te brede voertuigen mogen niet verder, lading meegerekend.",
+   "Fietsers mogen de weg niet op."
+  ],
+  "correct_index": 1,
+  "explanation": "Eenrichtingsweg, in deze richting gesloten: Van deze kant mag je de weg niet inrijden met een voertuig.",
+  "rule": "Eenrichtingsweg, in deze richting gesloten: Van deze kant mag je de weg niet inrijden met een voertuig.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die hoger zijn dan aangegeven”, niet bij dit bord.",
+   "Goed. Van deze kant mag je de weg niet inrijden met een voertuig.",
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die breder zijn dan aangegeven”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor”, niet bij dit bord."
+  ],
+  "tip": "Witte balk = verkeerde kant.",
+  "source": "RVV 1990, bijlage 1, bord C2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_entry"
+ },
+ {
+  "id": "nl_levha_no_cars_ad",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gesloten voor voertuigen die hoger zijn dan aangegeven",
+   "Gesloten voor vrachtauto's",
+   "Gesloten voor voetgangers",
+   "Gesloten voor motorvoertuigen op meer dan twee wielen"
+  ],
+  "correct_index": 3,
+  "explanation": "Gesloten voor motorvoertuigen op meer dan twee wielen: Auto's mogen de weg niet in; motorfietsen op twee wielen wel.",
+  "rule": "Gesloten voor motorvoertuigen op meer dan twee wielen: Auto's mogen de weg niet in; motorfietsen op twee wielen wel.",
+  "option_notes": [
+   "Fout. “Gesloten voor voertuigen die hoger zijn dan aangegeven” is een ander bord: Te hoge voertuigen mogen niet verder, lading meegerekend.",
+   "Fout. “Gesloten voor vrachtauto's” is een ander bord: Vrachtauto's mogen de weg niet in.",
+   "Fout. “Gesloten voor voetgangers” is een ander bord: Voetgangers mogen hier niet lopen.",
+   "Goed. Auto's mogen de weg niet in; motorfietsen op twee wielen wel."
+  ],
+  "tip": "Alleen wat getekend is, is verboden.",
+  "source": "RVV 1990, bijlage 1, bord C6",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_cars"
+ },
+ {
+  "id": "nl_levha_no_cars_anlam",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Vrachtauto's mogen de weg niet in.",
+   "Auto's mogen de weg niet in; motorfietsen op twee wielen wel.",
+   "Te hoge voertuigen mogen niet verder, lading meegerekend.",
+   "Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel."
+  ],
+  "correct_index": 1,
+  "explanation": "Gesloten voor motorvoertuigen op meer dan twee wielen: Auto's mogen de weg niet in; motorfietsen op twee wielen wel.",
+  "rule": "Gesloten voor motorvoertuigen op meer dan twee wielen: Auto's mogen de weg niet in; motorfietsen op twee wielen wel.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gesloten voor vrachtauto's”, niet bij dit bord.",
+   "Goed. Auto's mogen de weg niet in; motorfietsen op twee wielen wel.",
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die hoger zijn dan aangegeven”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Verbod voor motorvoertuigen om elkaar in te halen”, niet bij dit bord."
+  ],
+  "tip": "Alleen wat getekend is, is verboden.",
+  "source": "RVV 1990, bijlage 1, bord C6",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_cars"
+ },
+ {
+  "id": "nl_levha_no_trucks_ad",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Verbod voor vrachtauto's om motorvoertuigen in te halen",
+   "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor",
+   "Gesloten voor motorfietsen",
+   "Gesloten voor vrachtauto's"
+  ],
+  "correct_index": 3,
+  "explanation": "Gesloten voor vrachtauto's: Vrachtauto's mogen de weg niet in.",
+  "rule": "Gesloten voor vrachtauto's: Vrachtauto's mogen de weg niet in.",
+  "option_notes": [
+   "Fout. “Verbod voor vrachtauto's om motorvoertuigen in te halen” is een ander bord: Vrachtauto's mogen niet inhalen, personenauto's wel.",
+   "Fout. “Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor” is een ander bord: Fietsers mogen de weg niet op.",
+   "Fout. “Gesloten voor motorfietsen” is een ander bord: Motorfietsen mogen de weg niet in.",
+   "Goed. Vrachtauto's mogen de weg niet in."
+  ],
+  "tip": "Vrachtauto = boven 3.500 kg.",
+  "source": "RVV 1990, bijlage 1, bord C7",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_trucks"
+ },
+ {
+  "id": "nl_levha_no_trucks_anlam",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
+   "Te hoge voertuigen mogen niet verder, lading meegerekend.",
+   "Te brede voertuigen mogen niet verder, lading meegerekend.",
+   "Vrachtauto's mogen de weg niet in."
+  ],
+  "correct_index": 3,
+  "explanation": "Gesloten voor vrachtauto's: Vrachtauto's mogen de weg niet in.",
+  "rule": "Gesloten voor vrachtauto's: Vrachtauto's mogen de weg niet in.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Verbod voor motorvoertuigen om elkaar in te halen”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die hoger zijn dan aangegeven”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die breder zijn dan aangegeven”, niet bij dit bord.",
+   "Goed. Vrachtauto's mogen de weg niet in."
+  ],
+  "tip": "Vrachtauto = boven 3.500 kg.",
+  "source": "RVV 1990, bijlage 1, bord C7",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_trucks"
+ },
+ {
+  "id": "nl_levha_no_motorcycles_ad",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gesloten voor motorfietsen",
+   "Gesloten voor voetgangers",
+   "Gesloten voor motorvoertuigen op meer dan twee wielen",
+   "Gesloten voor voertuigen die breder zijn dan aangegeven"
+  ],
+  "correct_index": 0,
+  "explanation": "Gesloten voor motorfietsen: Motorfietsen mogen de weg niet in.",
+  "rule": "Gesloten voor motorfietsen: Motorfietsen mogen de weg niet in.",
+  "option_notes": [
+   "Goed. Motorfietsen mogen de weg niet in.",
+   "Fout. “Gesloten voor voetgangers” is een ander bord: Voetgangers mogen hier niet lopen.",
+   "Fout. “Gesloten voor motorvoertuigen op meer dan twee wielen” is een ander bord: Auto's mogen de weg niet in; motorfietsen op twee wielen wel.",
+   "Fout. “Gesloten voor voertuigen die breder zijn dan aangegeven” is een ander bord: Te brede voertuigen mogen niet verder, lading meegerekend."
+  ],
+  "tip": "Motor in rood = motor verboden.",
+  "source": "RVV 1990, bijlage 1, bord C11",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_motorcycles"
+ },
+ {
+  "id": "nl_levha_no_motorcycles_anlam",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Fietsers mogen de weg niet op.",
+   "Voetgangers mogen hier niet lopen.",
+   "Motorfietsen mogen de weg niet in.",
+   "Te brede voertuigen mogen niet verder, lading meegerekend."
+  ],
+  "correct_index": 2,
+  "explanation": "Gesloten voor motorfietsen: Motorfietsen mogen de weg niet in.",
+  "rule": "Gesloten voor motorfietsen: Motorfietsen mogen de weg niet in.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor voetgangers”, niet bij dit bord.",
+   "Goed. Motorfietsen mogen de weg niet in.",
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die breder zijn dan aangegeven”, niet bij dit bord."
+  ],
+  "tip": "Motor in rood = motor verboden.",
+  "source": "RVV 1990, bijlage 1, bord C11",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_motorcycles"
+ },
+ {
+  "id": "nl_levha_no_motor_ad",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Verbod voor vrachtauto's om motorvoertuigen in te halen",
+   "Gesloten voor alle motorvoertuigen",
+   "Gesloten voor voertuigen die breder zijn dan aangegeven",
+   "Gesloten voor voetgangers"
+  ],
+  "correct_index": 1,
+  "explanation": "Gesloten voor alle motorvoertuigen: Auto's en motorfietsen mogen de weg niet in.",
+  "rule": "Gesloten voor alle motorvoertuigen: Auto's en motorfietsen mogen de weg niet in.",
+  "option_notes": [
+   "Fout. “Verbod voor vrachtauto's om motorvoertuigen in te halen” is een ander bord: Vrachtauto's mogen niet inhalen, personenauto's wel.",
+   "Goed. Auto's en motorfietsen mogen de weg niet in.",
+   "Fout. “Gesloten voor voertuigen die breder zijn dan aangegeven” is een ander bord: Te brede voertuigen mogen niet verder, lading meegerekend.",
+   "Fout. “Gesloten voor voetgangers” is een ander bord: Voetgangers mogen hier niet lopen."
+  ],
+  "tip": "Motor én auto = alles met een motor.",
+  "source": "RVV 1990, bijlage 1, bord C12",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_motor"
+ },
+ {
+  "id": "nl_levha_no_motor_anlam",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
+   "Te hoge voertuigen mogen niet verder, lading meegerekend.",
+   "Vrachtauto's mogen de weg niet in.",
+   "Auto's en motorfietsen mogen de weg niet in."
+  ],
+  "correct_index": 3,
+  "explanation": "Gesloten voor alle motorvoertuigen: Auto's en motorfietsen mogen de weg niet in.",
+  "rule": "Gesloten voor alle motorvoertuigen: Auto's en motorfietsen mogen de weg niet in.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Verbod voor motorvoertuigen om elkaar in te halen”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die hoger zijn dan aangegeven”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor vrachtauto's”, niet bij dit bord.",
+   "Goed. Auto's en motorfietsen mogen de weg niet in."
+  ],
+  "tip": "Motor én auto = alles met een motor.",
+  "source": "RVV 1990, bijlage 1, bord C12",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_motor"
+ },
+ {
+  "id": "nl_levha_no_bikes_ad",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor",
+   "Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee",
+   "Gesloten voor voertuigen die hoger zijn dan aangegeven",
+   "Gesloten voor voetgangers"
+  ],
+  "correct_index": 0,
+  "explanation": "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor: Fietsers mogen de weg niet op.",
+  "rule": "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor: Fietsers mogen de weg niet op.",
+  "option_notes": [
+   "Goed. Fietsers mogen de weg niet op.",
+   "Fout. “Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee” is een ander bord: Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
+   "Fout. “Gesloten voor voertuigen die hoger zijn dan aangegeven” is een ander bord: Te hoge voertuigen mogen niet verder, lading meegerekend.",
+   "Fout. “Gesloten voor voetgangers” is een ander bord: Voetgangers mogen hier niet lopen."
+  ],
+  "tip": "Rood = verboden, blauw = fietspad.",
+  "source": "RVV 1990, bijlage 1, bord C14",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_bikes"
+ },
+ {
+  "id": "nl_levha_no_bikes_anlam",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Vrachtauto's mogen niet inhalen, personenauto's wel.",
+   "Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
+   "Fietsers mogen de weg niet op.",
+   "Auto's mogen de weg niet in; motorfietsen op twee wielen wel."
+  ],
+  "correct_index": 2,
+  "explanation": "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor: Fietsers mogen de weg niet op.",
+  "rule": "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor: Fietsers mogen de weg niet op.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Verbod voor vrachtauto's om motorvoertuigen in te halen”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee”, niet bij dit bord.",
+   "Goed. Fietsers mogen de weg niet op.",
+   "Fout. Dat hoort bij het bord “Gesloten voor motorvoertuigen op meer dan twee wielen”, niet bij dit bord."
+  ],
+  "tip": "Rood = verboden, blauw = fietspad.",
+  "source": "RVV 1990, bijlage 1, bord C14",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_bikes"
+ },
+ {
+  "id": "nl_levha_no_pedestrians_ad",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Verbod voor vrachtauto's om motorvoertuigen in te halen",
+   "Gesloten voor alle motorvoertuigen",
+   "Gesloten voor voertuigen die langer zijn dan aangegeven",
+   "Gesloten voor voetgangers"
+  ],
+  "correct_index": 3,
+  "explanation": "Gesloten voor voetgangers: Voetgangers mogen hier niet lopen.",
+  "rule": "Gesloten voor voetgangers: Voetgangers mogen hier niet lopen.",
+  "option_notes": [
+   "Fout. “Verbod voor vrachtauto's om motorvoertuigen in te halen” is een ander bord: Vrachtauto's mogen niet inhalen, personenauto's wel.",
+   "Fout. “Gesloten voor alle motorvoertuigen” is een ander bord: Auto's en motorfietsen mogen de weg niet in.",
+   "Fout. “Gesloten voor voertuigen die langer zijn dan aangegeven” is een ander bord: Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
+   "Goed. Voetgangers mogen hier niet lopen."
+  ],
+  "tip": "Voetganger in rood = niet lopen.",
+  "source": "RVV 1990, bijlage 1, bord C16",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_pedestrians"
+ },
+ {
+  "id": "nl_levha_no_pedestrians_anlam",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Te brede voertuigen mogen niet verder, lading meegerekend.",
+   "Vrachtauto's mogen de weg niet in.",
+   "Voetgangers mogen hier niet lopen.",
+   "Vrachtauto's mogen niet inhalen, personenauto's wel."
+  ],
+  "correct_index": 2,
+  "explanation": "Gesloten voor voetgangers: Voetgangers mogen hier niet lopen.",
+  "rule": "Gesloten voor voetgangers: Voetgangers mogen hier niet lopen.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die breder zijn dan aangegeven”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor vrachtauto's”, niet bij dit bord.",
+   "Goed. Voetgangers mogen hier niet lopen.",
+   "Fout. Dat hoort bij het bord “Verbod voor vrachtauto's om motorvoertuigen in te halen”, niet bij dit bord."
+  ],
+  "tip": "Voetganger in rood = niet lopen.",
+  "source": "RVV 1990, bijlage 1, bord C16",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_pedestrians"
+ },
+ {
+  "id": "nl_levha_max_length_ad",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gesloten voor alle motorvoertuigen",
+   "Verbod voor motorvoertuigen om elkaar in te halen",
+   "Gesloten voor voertuigen die langer zijn dan aangegeven",
+   "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor"
+  ],
+  "correct_index": 2,
+  "explanation": "Gesloten voor voertuigen die langer zijn dan aangegeven: Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
+  "rule": "Gesloten voor voertuigen die langer zijn dan aangegeven: Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
+  "option_notes": [
+   "Fout. “Gesloten voor alle motorvoertuigen” is een ander bord: Auto's en motorfietsen mogen de weg niet in.",
+   "Fout. “Verbod voor motorvoertuigen om elkaar in te halen” is een ander bord: Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
+   "Goed. Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
+   "Fout. “Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor” is een ander bord: Fietsers mogen de weg niet op."
+  ],
+  "tip": "Aanhanger telt mee.",
+  "source": "RVV 1990, bijlage 1, bord C17",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "max_length"
+ },
+ {
+  "id": "nl_levha_max_length_anlam",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
+   "Vrachtauto's mogen niet inhalen, personenauto's wel.",
+   "Motorfietsen mogen de weg niet in.",
+   "Voetgangers mogen hier niet lopen."
+  ],
+  "correct_index": 0,
+  "explanation": "Gesloten voor voertuigen die langer zijn dan aangegeven: Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
+  "rule": "Gesloten voor voertuigen die langer zijn dan aangegeven: Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
+  "option_notes": [
+   "Goed. Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
+   "Fout. Dat hoort bij het bord “Verbod voor vrachtauto's om motorvoertuigen in te halen”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor motorfietsen”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor voetgangers”, niet bij dit bord."
+  ],
+  "tip": "Aanhanger telt mee.",
+  "source": "RVV 1990, bijlage 1, bord C17",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "max_length"
+ },
+ {
+  "id": "nl_levha_max_width_ad",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gesloten voor voertuigen die breder zijn dan aangegeven",
+   "Gesloten voor voertuigen die langer zijn dan aangegeven",
+   "Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee",
+   "Gesloten voor voertuigen die hoger zijn dan aangegeven"
+  ],
+  "correct_index": 0,
+  "explanation": "Gesloten voor voertuigen die breder zijn dan aangegeven: Te brede voertuigen mogen niet verder, lading meegerekend.",
+  "rule": "Gesloten voor voertuigen die breder zijn dan aangegeven: Te brede voertuigen mogen niet verder, lading meegerekend.",
+  "option_notes": [
+   "Goed. Te brede voertuigen mogen niet verder, lading meegerekend.",
+   "Fout. “Gesloten voor voertuigen die langer zijn dan aangegeven” is een ander bord: Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
+   "Fout. “Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee” is een ander bord: Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
+   "Fout. “Gesloten voor voertuigen die hoger zijn dan aangegeven” is een ander bord: Te hoge voertuigen mogen niet verder, lading meegerekend."
+  ],
+  "tip": "Pijlen opzij = breedte.",
+  "source": "RVV 1990, bijlage 1, bord C18",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "max_width"
+ },
+ {
+  "id": "nl_levha_max_width_anlam",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Te hoge voertuigen mogen niet verder, lading meegerekend.",
+   "Te brede voertuigen mogen niet verder, lading meegerekend.",
+   "Auto's mogen de weg niet in; motorfietsen op twee wielen wel.",
+   "Voetgangers mogen hier niet lopen."
+  ],
+  "correct_index": 1,
+  "explanation": "Gesloten voor voertuigen die breder zijn dan aangegeven: Te brede voertuigen mogen niet verder, lading meegerekend.",
+  "rule": "Gesloten voor voertuigen die breder zijn dan aangegeven: Te brede voertuigen mogen niet verder, lading meegerekend.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die hoger zijn dan aangegeven”, niet bij dit bord.",
+   "Goed. Te brede voertuigen mogen niet verder, lading meegerekend.",
+   "Fout. Dat hoort bij het bord “Gesloten voor motorvoertuigen op meer dan twee wielen”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor voetgangers”, niet bij dit bord."
+  ],
+  "tip": "Pijlen opzij = breedte.",
+  "source": "RVV 1990, bijlage 1, bord C18",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "max_width"
+ },
+ {
+  "id": "nl_levha_max_height_ad",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gesloten voor voertuigen die hoger zijn dan aangegeven",
+   "Gesloten voor motorvoertuigen op meer dan twee wielen",
+   "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor",
+   "Verbod voor motorvoertuigen om elkaar in te halen"
+  ],
+  "correct_index": 0,
+  "explanation": "Gesloten voor voertuigen die hoger zijn dan aangegeven: Te hoge voertuigen mogen niet verder, lading meegerekend.",
+  "rule": "Gesloten voor voertuigen die hoger zijn dan aangegeven: Te hoge voertuigen mogen niet verder, lading meegerekend.",
+  "option_notes": [
+   "Goed. Te hoge voertuigen mogen niet verder, lading meegerekend.",
+   "Fout. “Gesloten voor motorvoertuigen op meer dan twee wielen” is een ander bord: Auto's mogen de weg niet in; motorfietsen op twee wielen wel.",
+   "Fout. “Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor” is een ander bord: Fietsers mogen de weg niet op.",
+   "Fout. “Verbod voor motorvoertuigen om elkaar in te halen” is een ander bord: Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel."
+  ],
+  "tip": "Pijlen boven en onder = hoogte.",
+  "source": "RVV 1990, bijlage 1, bord C19",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "max_height"
+ },
+ {
+  "id": "nl_levha_max_height_anlam",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Voetgangers mogen hier niet lopen.",
+   "Fietsers mogen de weg niet op.",
+   "Te hoge voertuigen mogen niet verder, lading meegerekend.",
+   "Vrachtauto's mogen niet inhalen, personenauto's wel."
+  ],
+  "correct_index": 2,
+  "explanation": "Gesloten voor voertuigen die hoger zijn dan aangegeven: Te hoge voertuigen mogen niet verder, lading meegerekend.",
+  "rule": "Gesloten voor voertuigen die hoger zijn dan aangegeven: Te hoge voertuigen mogen niet verder, lading meegerekend.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gesloten voor voetgangers”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor”, niet bij dit bord.",
+   "Goed. Te hoge voertuigen mogen niet verder, lading meegerekend.",
+   "Fout. Dat hoort bij het bord “Verbod voor vrachtauto's om motorvoertuigen in te halen”, niet bij dit bord."
+  ],
+  "tip": "Pijlen boven en onder = hoogte.",
+  "source": "RVV 1990, bijlage 1, bord C19",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "max_height"
+ },
+ {
+  "id": "nl_levha_no_overtaking_ad",
+  "lesson_id": "nl_weg_03",
+  "category": "Gebruik van de weg",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gesloten voor voertuigen die langer zijn dan aangegeven",
+   "Gesloten voor alle motorvoertuigen",
+   "Gesloten voor motorfietsen",
+   "Verbod voor motorvoertuigen om elkaar in te halen"
+  ],
+  "correct_index": 3,
+  "explanation": "Verbod voor motorvoertuigen om elkaar in te halen: Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
+  "rule": "Verbod voor motorvoertuigen om elkaar in te halen: Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
+  "option_notes": [
+   "Fout. “Gesloten voor voertuigen die langer zijn dan aangegeven” is een ander bord: Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
+   "Fout. “Gesloten voor alle motorvoertuigen” is een ander bord: Auto's en motorfietsen mogen de weg niet in.",
+   "Fout. “Gesloten voor motorfietsen” is een ander bord: Motorfietsen mogen de weg niet in.",
+   "Goed. Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel."
+  ],
+  "tip": "Rode auto links = niet inhalen.",
+  "source": "RVV 1990, bijlage 1, bord F1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_overtaking"
+ },
+ {
+  "id": "nl_levha_no_overtaking_anlam",
+  "lesson_id": "nl_weg_03",
+  "category": "Gebruik van de weg",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
+   "Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
+   "Motorfietsen mogen de weg niet in.",
+   "Auto's mogen de weg niet in; motorfietsen op twee wielen wel."
+  ],
+  "correct_index": 0,
+  "explanation": "Verbod voor motorvoertuigen om elkaar in te halen: Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
+  "rule": "Verbod voor motorvoertuigen om elkaar in te halen: Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
+  "option_notes": [
+   "Goed. Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die langer zijn dan aangegeven”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor motorfietsen”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor motorvoertuigen op meer dan twee wielen”, niet bij dit bord."
+  ],
+  "tip": "Rode auto links = niet inhalen.",
+  "source": "RVV 1990, bijlage 1, bord F1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_overtaking"
+ },
+ {
+  "id": "nl_levha_end_no_overtaking_ad",
+  "lesson_id": "nl_weg_03",
+  "category": "Gebruik van de weg",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Einde van alle door verkeersborden aangegeven verboden",
+   "Gesloten voor voetgangers",
+   "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor",
+   "Einde inhaalverbod"
+  ],
+  "correct_index": 3,
+  "explanation": "Einde inhaalverbod: Motorvoertuigen mogen elkaar weer inhalen als het veilig kan.",
+  "rule": "Einde inhaalverbod: Motorvoertuigen mogen elkaar weer inhalen als het veilig kan.",
+  "option_notes": [
+   "Fout. “Einde van alle door verkeersborden aangegeven verboden” is een ander bord: De verboden die voor deze weg golden, gelden niet meer.",
+   "Fout. “Gesloten voor voetgangers” is een ander bord: Voetgangers mogen hier niet lopen.",
+   "Fout. “Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor” is een ander bord: Fietsers mogen de weg niet op.",
+   "Goed. Motorvoertuigen mogen elkaar weer inhalen als het veilig kan."
+  ],
+  "tip": "Grijs met strepen = voorbij.",
+  "source": "RVV 1990, bijlage 1, bord F2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_no_overtaking"
+ },
+ {
+  "id": "nl_levha_end_no_overtaking_anlam",
+  "lesson_id": "nl_weg_03",
+  "category": "Gebruik van de weg",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
+   "De verboden die voor deze weg golden, gelden niet meer.",
+   "Motorvoertuigen mogen elkaar weer inhalen als het veilig kan.",
+   "Van deze kant mag je de weg niet inrijden met een voertuig."
+  ],
+  "correct_index": 2,
+  "explanation": "Einde inhaalverbod: Motorvoertuigen mogen elkaar weer inhalen als het veilig kan.",
+  "rule": "Einde inhaalverbod: Motorvoertuigen mogen elkaar weer inhalen als het veilig kan.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Einde van alle door verkeersborden aangegeven verboden”, niet bij dit bord.",
+   "Goed. Motorvoertuigen mogen elkaar weer inhalen als het veilig kan.",
+   "Fout. Dat hoort bij het bord “Eenrichtingsweg, in deze richting gesloten”, niet bij dit bord."
+  ],
+  "tip": "Grijs met strepen = voorbij.",
+  "source": "RVV 1990, bijlage 1, bord F2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_no_overtaking"
+ },
+ {
+  "id": "nl_levha_no_overtaking_trucks_ad",
+  "lesson_id": "nl_weg_03",
+  "category": "Gebruik van de weg",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gesloten voor motorvoertuigen op meer dan twee wielen",
+   "Verbod voor vrachtauto's om motorvoertuigen in te halen",
+   "Gesloten voor voertuigen die breder zijn dan aangegeven",
+   "Gesloten voor voertuigen die langer zijn dan aangegeven"
+  ],
+  "correct_index": 1,
+  "explanation": "Verbod voor vrachtauto's om motorvoertuigen in te halen: Vrachtauto's mogen niet inhalen, personenauto's wel.",
+  "rule": "Verbod voor vrachtauto's om motorvoertuigen in te halen: Vrachtauto's mogen niet inhalen, personenauto's wel.",
+  "option_notes": [
+   "Fout. “Gesloten voor motorvoertuigen op meer dan twee wielen” is een ander bord: Auto's mogen de weg niet in; motorfietsen op twee wielen wel.",
+   "Goed. Vrachtauto's mogen niet inhalen, personenauto's wel.",
+   "Fout. “Gesloten voor voertuigen die breder zijn dan aangegeven” is een ander bord: Te brede voertuigen mogen niet verder, lading meegerekend.",
+   "Fout. “Gesloten voor voertuigen die langer zijn dan aangegeven” is een ander bord: Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend."
+  ],
+  "tip": "De rode vrachtauto is bedoeld.",
+  "source": "RVV 1990, bijlage 1, bord F3",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_overtaking_trucks"
+ },
+ {
+  "id": "nl_levha_no_overtaking_trucks_anlam",
+  "lesson_id": "nl_weg_03",
+  "category": "Gebruik van de weg",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
+   "Fietsers mogen de weg niet op.",
+   "Vrachtauto's mogen niet inhalen, personenauto's wel.",
+   "Te hoge voertuigen mogen niet verder, lading meegerekend."
+  ],
+  "correct_index": 2,
+  "explanation": "Verbod voor vrachtauto's om motorvoertuigen in te halen: Vrachtauto's mogen niet inhalen, personenauto's wel.",
+  "rule": "Verbod voor vrachtauto's om motorvoertuigen in te halen: Vrachtauto's mogen niet inhalen, personenauto's wel.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor”, niet bij dit bord.",
+   "Goed. Vrachtauto's mogen niet inhalen, personenauto's wel.",
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die hoger zijn dan aangegeven”, niet bij dit bord."
+  ],
+  "tip": "De rode vrachtauto is bedoeld.",
+  "source": "RVV 1990, bijlage 1, bord F3",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_overtaking_trucks"
+ },
+ {
+  "id": "nl_levha_no_u_turn_ad",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gesloten voor voertuigen die breder zijn dan aangegeven",
+   "Keerverbod",
+   "Einde van alle door verkeersborden aangegeven verboden",
+   "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor"
+  ],
+  "correct_index": 1,
+  "explanation": "Keerverbod: Je mag hier niet keren; linksaf slaan mag wel.",
+  "rule": "Keerverbod: Je mag hier niet keren; linksaf slaan mag wel.",
+  "option_notes": [
+   "Fout. “Gesloten voor voertuigen die breder zijn dan aangegeven” is een ander bord: Te brede voertuigen mogen niet verder, lading meegerekend.",
+   "Goed. Je mag hier niet keren; linksaf slaan mag wel.",
+   "Fout. “Einde van alle door verkeersborden aangegeven verboden” is een ander bord: De verboden die voor deze weg golden, gelden niet meer.",
+   "Fout. “Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor” is een ander bord: Fietsers mogen de weg niet op."
+  ],
+  "tip": "Alleen de U is doorgestreept.",
+  "source": "RVV 1990, bijlage 1, bord F7",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_u_turn"
+ },
+ {
+  "id": "nl_levha_no_u_turn_anlam",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
+   "Motorfietsen mogen de weg niet in.",
+   "Je mag hier niet keren; linksaf slaan mag wel.",
+   "Te hoge voertuigen mogen niet verder, lading meegerekend."
+  ],
+  "correct_index": 2,
+  "explanation": "Keerverbod: Je mag hier niet keren; linksaf slaan mag wel.",
+  "rule": "Keerverbod: Je mag hier niet keren; linksaf slaan mag wel.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gesloten voor motorfietsen”, niet bij dit bord.",
+   "Goed. Je mag hier niet keren; linksaf slaan mag wel.",
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die hoger zijn dan aangegeven”, niet bij dit bord."
+  ],
+  "tip": "Alleen de U is doorgestreept.",
+  "source": "RVV 1990, bijlage 1, bord F7",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_u_turn"
+ },
+ {
+  "id": "nl_levha_end_all_ad",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Verbod voor motorvoertuigen om elkaar in te halen",
+   "Gesloten voor alle motorvoertuigen",
+   "Einde van alle door verkeersborden aangegeven verboden",
+   "Einde inhaalverbod"
+  ],
+  "correct_index": 2,
+  "explanation": "Einde van alle door verkeersborden aangegeven verboden: De verboden die voor deze weg golden, gelden niet meer.",
+  "rule": "Einde van alle door verkeersborden aangegeven verboden: De verboden die voor deze weg golden, gelden niet meer.",
+  "option_notes": [
+   "Fout. “Verbod voor motorvoertuigen om elkaar in te halen” is een ander bord: Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
+   "Fout. “Gesloten voor alle motorvoertuigen” is een ander bord: Auto's en motorfietsen mogen de weg niet in.",
+   "Goed. De verboden die voor deze weg golden, gelden niet meer.",
+   "Fout. “Einde inhaalverbod” is een ander bord: Motorvoertuigen mogen elkaar weer inhalen als het veilig kan."
+  ],
+  "tip": "Wit met strepen = alles voorbij.",
+  "source": "RVV 1990, bijlage 1, bord F8",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_all"
+ },
+ {
+  "id": "nl_levha_end_all_anlam",
+  "lesson_id": "nl_vt_01",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
+   "Motorvoertuigen mogen elkaar weer inhalen als het veilig kan.",
+   "De verboden die voor deze weg golden, gelden niet meer.",
+   "Auto's mogen de weg niet in; motorfietsen op twee wielen wel."
+  ],
+  "correct_index": 2,
+  "explanation": "Einde van alle door verkeersborden aangegeven verboden: De verboden die voor deze weg golden, gelden niet meer.",
+  "rule": "Einde van alle door verkeersborden aangegeven verboden: De verboden die voor deze weg golden, gelden niet meer.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die langer zijn dan aangegeven”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Einde inhaalverbod”, niet bij dit bord.",
+   "Goed. De verboden die voor deze weg golden, gelden niet meer.",
+   "Fout. Dat hoort bij het bord “Gesloten voor motorvoertuigen op meer dan twee wielen”, niet bij dit bord."
+  ],
+  "tip": "Wit met strepen = alles voorbij.",
+  "source": "RVV 1990, bijlage 1, bord F8",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_all"
+ },
+ {
+  "id": "nl_levha_speed30_ad",
+  "lesson_id": "nl_weg_02",
+  "category": "Gebruik van de weg",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Maximumsnelheid 30 km/u",
+   "Einde maximumsnelheid",
+   "Adviessnelheid",
+   "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft"
+  ],
+  "correct_index": 0,
+  "explanation": "Maximumsnelheid 30 km/u: Rij niet harder dan 30 km/u.",
+  "rule": "Maximumsnelheid 30 km/u: Rij niet harder dan 30 km/u.",
+  "option_notes": [
+   "Goed. Rij niet harder dan 30 km/u.",
+   "Fout. “Einde maximumsnelheid” is een ander bord: De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.",
+   "Fout. “Adviessnelheid” is een ander bord: Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig.",
+   "Fout. “Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft” is een ander bord: Rij rechts langs het bord of de vluchtheuvel."
+  ],
+  "tip": "Rode rand = grens.",
+  "source": "RVV 1990, bijlage 1, bord A1-30",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed30"
+ },
+ {
+  "id": "nl_levha_speed30_anlam",
+  "lesson_id": "nl_weg_02",
+  "category": "Gebruik van de weg",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Te brede voertuigen mogen niet verder, lading meegerekend.",
+   "Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig.",
+   "De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.",
+   "Rij niet harder dan 30 km/u."
+  ],
+  "correct_index": 3,
+  "explanation": "Maximumsnelheid 30 km/u: Rij niet harder dan 30 km/u.",
+  "rule": "Maximumsnelheid 30 km/u: Rij niet harder dan 30 km/u.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die breder zijn dan aangegeven”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Adviessnelheid”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Einde maximumsnelheid”, niet bij dit bord.",
+   "Goed. Rij niet harder dan 30 km/u."
+  ],
+  "tip": "Rode rand = grens.",
+  "source": "RVV 1990, bijlage 1, bord A1-30",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed30"
+ },
+ {
+  "id": "nl_levha_speed50_ad",
+  "lesson_id": "nl_weg_02",
+  "category": "Gebruik van de weg",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Rijbaanversmalling rechts",
+   "Einde maximumsnelheid",
+   "Adviessnelheid",
+   "Maximumsnelheid 50 km/u"
+  ],
+  "correct_index": 3,
+  "explanation": "Maximumsnelheid 50 km/u: Rij niet harder dan 50 km/u.",
+  "rule": "Maximumsnelheid 50 km/u: Rij niet harder dan 50 km/u.",
+  "option_notes": [
+   "Fout. “Rijbaanversmalling rechts” is een ander bord: De rijbaan wordt aan de rechterkant smaller.",
+   "Fout. “Einde maximumsnelheid” is een ander bord: De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.",
+   "Fout. “Adviessnelheid” is een ander bord: Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig.",
+   "Goed. Rij niet harder dan 50 km/u."
+  ],
+  "tip": "Rode rand = grens.",
+  "source": "RVV 1990, bijlage 1, bord A1-50",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed50"
+ },
+ {
+  "id": "nl_levha_speed50_anlam",
+  "lesson_id": "nl_weg_02",
+  "category": "Gebruik van de weg",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.",
+   "Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
+   "Rij niet harder dan 50 km/u.",
+   "Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig."
+  ],
+  "correct_index": 2,
+  "explanation": "Maximumsnelheid 50 km/u: Rij niet harder dan 50 km/u.",
+  "rule": "Maximumsnelheid 50 km/u: Rij niet harder dan 50 km/u.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Einde maximumsnelheid”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Voetgangersoversteekplaats”, niet bij dit bord.",
+   "Goed. Rij niet harder dan 50 km/u.",
+   "Fout. Dat hoort bij het bord “Adviessnelheid”, niet bij dit bord."
+  ],
+  "tip": "Rode rand = grens.",
+  "source": "RVV 1990, bijlage 1, bord A1-50",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed50"
+ },
+ {
+  "id": "nl_levha_end_speed_ad",
+  "lesson_id": "nl_weg_02",
+  "category": "Gebruik van de weg",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Einde maximumsnelheid",
+   "Adviessnelheid",
+   "Maximumsnelheid 30 km/u",
+   "Maximumsnelheid 50 km/u"
+  ],
+  "correct_index": 0,
+  "explanation": "Einde maximumsnelheid: De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.",
+  "rule": "Einde maximumsnelheid: De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.",
+  "option_notes": [
+   "Goed. De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.",
+   "Fout. “Adviessnelheid” is een ander bord: Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig.",
+   "Fout. “Maximumsnelheid 30 km/u” is een ander bord: Rij niet harder dan 30 km/u.",
+   "Fout. “Maximumsnelheid 50 km/u” is een ander bord: Rij niet harder dan 50 km/u."
+  ],
+  "tip": "Grijs getal = voorbij.",
+  "source": "RVV 1990, bijlage 1, bord A2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_speed"
+ },
+ {
+  "id": "nl_levha_end_speed_anlam",
+  "lesson_id": "nl_weg_02",
+  "category": "Gebruik van de weg",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Rij niet harder dan 50 km/u.",
+   "De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.",
+   "Rij niet harder dan 30 km/u.",
+   "Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig."
+  ],
+  "correct_index": 1,
+  "explanation": "Einde maximumsnelheid: De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.",
+  "rule": "Einde maximumsnelheid: De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Maximumsnelheid 50 km/u”, niet bij dit bord.",
+   "Goed. De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.",
+   "Fout. Dat hoort bij het bord “Maximumsnelheid 30 km/u”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Adviessnelheid”, niet bij dit bord."
+  ],
+  "tip": "Grijs getal = voorbij.",
+  "source": "RVV 1990, bijlage 1, bord A2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_speed"
+ },
+ {
+  "id": "nl_levha_advice_speed_ad",
+  "lesson_id": "nl_weg_02",
+  "category": "Gebruik van de weg",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Maximumsnelheid 50 km/u",
+   "Einde maximumsnelheid",
+   "Maximumsnelheid 30 km/u",
+   "Adviessnelheid"
+  ],
+  "correct_index": 3,
+  "explanation": "Adviessnelheid: Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig.",
+  "rule": "Adviessnelheid: Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig.",
+  "option_notes": [
+   "Fout. “Maximumsnelheid 50 km/u” is een ander bord: Rij niet harder dan 50 km/u.",
+   "Fout. “Einde maximumsnelheid” is een ander bord: De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.",
+   "Fout. “Maximumsnelheid 30 km/u” is een ander bord: Rij niet harder dan 30 km/u.",
+   "Goed. Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig."
+  ],
+  "tip": "Blauw vierkant = advies, rode cirkel = grens.",
+  "source": "RVV 1990, bijlage 1, bord A4",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "advice_speed"
+ },
+ {
+  "id": "nl_levha_advice_speed_anlam",
+  "lesson_id": "nl_weg_02",
+  "category": "Gebruik van de weg",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Rij niet harder dan 30 km/u.",
+   "Rij niet harder dan 50 km/u.",
+   "Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig.",
+   "De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt."
+  ],
+  "correct_index": 2,
+  "explanation": "Adviessnelheid: Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig.",
+  "rule": "Adviessnelheid: Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Maximumsnelheid 30 km/u”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Maximumsnelheid 50 km/u”, niet bij dit bord.",
+   "Goed. Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig.",
+   "Fout. Dat hoort bij het bord “Einde maximumsnelheid”, niet bij dit bord."
+  ],
+  "tip": "Blauw vierkant = advies, rode cirkel = grens.",
+  "source": "RVV 1990, bijlage 1, bord A4",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "advice_speed"
+ },
+ {
+  "id": "nl_levha_no_parking_ad",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Rijbaanversmalling rechts",
+   "Gesloten voor vrachtauto's",
+   "Parkeergelegenheid",
+   "Parkeerverbod"
+  ],
+  "correct_index": 3,
+  "explanation": "Parkeerverbod: Parkeren mag niet; kort stilstaan om iemand in of uit te laten stappen of te laden en lossen wel.",
+  "rule": "Parkeerverbod: Parkeren mag niet; kort stilstaan om iemand in of uit te laten stappen of te laden en lossen wel.",
+  "option_notes": [
+   "Fout. “Rijbaanversmalling rechts” is een ander bord: De rijbaan wordt aan de rechterkant smaller.",
+   "Fout. “Gesloten voor vrachtauto's” is een ander bord: Vrachtauto's mogen de weg niet in.",
+   "Fout. “Parkeergelegenheid” is een ander bord: Hier mag je parkeren; een onderbord kan regels geven.",
+   "Goed. Parkeren mag niet; kort stilstaan om iemand in of uit te laten stappen of te laden en lossen wel."
+  ],
+  "tip": "Eén streep = niet parkeren.",
+  "source": "RVV 1990, bijlage 1, bord E1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_parking"
+ },
+ {
+  "id": "nl_levha_no_parking_anlam",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Hier mag je parkeren; een onderbord kan regels geven.",
+   "Parkeren mag niet; kort stilstaan om iemand in of uit te laten stappen of te laden en lossen wel.",
+   "Je rijdt een steile helling op: schakel op tijd terug.",
+   "Verminder vaart voor een scherpe bocht naar rechts."
+  ],
+  "correct_index": 1,
+  "explanation": "Parkeerverbod: Parkeren mag niet; kort stilstaan om iemand in of uit te laten stappen of te laden en lossen wel.",
+  "rule": "Parkeerverbod: Parkeren mag niet; kort stilstaan om iemand in of uit te laten stappen of te laden en lossen wel.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Parkeergelegenheid”, niet bij dit bord.",
+   "Goed. Parkeren mag niet; kort stilstaan om iemand in of uit te laten stappen of te laden en lossen wel.",
+   "Fout. Dat hoort bij het bord “Steile helling”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Bocht naar rechts”, niet bij dit bord."
+  ],
+  "tip": "Eén streep = niet parkeren.",
+  "source": "RVV 1990, bijlage 1, bord E1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_parking"
+ },
+ {
+  "id": "nl_levha_no_stop_ad",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Verbod stil te staan",
+   "Gesloten voor voetgangers",
+   "Parkeergelegenheid",
+   "Voorrangsweg"
+  ],
+  "correct_index": 0,
+  "explanation": "Verbod stil te staan: Je mag hier niet stilstaan, ook niet even.",
+  "rule": "Verbod stil te staan: Je mag hier niet stilstaan, ook niet even.",
+  "option_notes": [
+   "Goed. Je mag hier niet stilstaan, ook niet even.",
+   "Fout. “Gesloten voor voetgangers” is een ander bord: Voetgangers mogen hier niet lopen.",
+   "Fout. “Parkeergelegenheid” is een ander bord: Hier mag je parkeren; een onderbord kan regels geven.",
+   "Fout. “Voorrangsweg” is een ander bord: Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren."
+  ],
+  "tip": "Twee strepen = helemaal niet stilstaan.",
+  "source": "RVV 1990, bijlage 1, bord E2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_stop"
+ },
+ {
+  "id": "nl_levha_no_stop_anlam",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+   "Hier mag je parkeren; een onderbord kan regels geven.",
+   "Je mag hier niet stilstaan, ook niet even.",
+   "Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren."
+  ],
+  "correct_index": 2,
+  "explanation": "Verbod stil te staan: Je mag hier niet stilstaan, ook niet even.",
+  "rule": "Verbod stil te staan: Je mag hier niet stilstaan, ook niet even.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Laagvliegende vliegtuigen”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Parkeergelegenheid”, niet bij dit bord.",
+   "Goed. Je mag hier niet stilstaan, ook niet even.",
+   "Fout. Dat hoort bij het bord “Autosnelweg”, niet bij dit bord."
+  ],
+  "tip": "Twee strepen = helemaal niet stilstaan.",
+  "source": "RVV 1990, bijlage 1, bord E2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_stop"
+ },
+ {
+  "id": "nl_levha_parking_ad",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Verbod stil te staan",
+   "Parkeergelegenheid",
+   "Adviessnelheid",
+   "Parkeerverbod"
+  ],
+  "correct_index": 1,
+  "explanation": "Parkeergelegenheid: Hier mag je parkeren; een onderbord kan regels geven.",
+  "rule": "Parkeergelegenheid: Hier mag je parkeren; een onderbord kan regels geven.",
+  "option_notes": [
+   "Fout. “Verbod stil te staan” is een ander bord: Je mag hier niet stilstaan, ook niet even.",
+   "Goed. Hier mag je parkeren; een onderbord kan regels geven.",
+   "Fout. “Adviessnelheid” is een ander bord: Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig.",
+   "Fout. “Parkeerverbod” is een ander bord: Parkeren mag niet; kort stilstaan om iemand in of uit te laten stappen of te laden en lossen wel."
+  ],
+  "tip": "Witte P = parkeren mag.",
+  "source": "RVV 1990, bijlage 1, bord E4",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "parking"
+ },
+ {
+  "id": "nl_levha_parking_anlam",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Je mag hier niet stilstaan, ook niet even.",
+   "De weg loopt dood voor doorgaand verkeer.",
+   "Hier mag je parkeren; een onderbord kan regels geven.",
+   "Parkeren mag niet; kort stilstaan om iemand in of uit te laten stappen of te laden en lossen wel."
+  ],
+  "correct_index": 2,
+  "explanation": "Parkeergelegenheid: Hier mag je parkeren; een onderbord kan regels geven.",
+  "rule": "Parkeergelegenheid: Hier mag je parkeren; een onderbord kan regels geven.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Verbod stil te staan”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Doodlopende weg”, niet bij dit bord.",
+   "Goed. Hier mag je parkeren; een onderbord kan regels geven.",
+   "Fout. Dat hoort bij het bord “Parkeerverbod”, niet bij dit bord."
+  ],
+  "tip": "Witte P = parkeren mag.",
+  "source": "RVV 1990, bijlage 1, bord E4",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "parking"
+ },
+ {
+  "id": "nl_levha_mandatory_right_ad",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft",
+   "Gebod tot het volgen van de rijrichting rechtdoor",
+   "Gebod tot het volgen van de rijrichting rechts",
+   "Verplicht fietspad"
+  ],
+  "correct_index": 2,
+  "explanation": "Gebod tot het volgen van de rijrichting rechts: Je mag alleen rechtsaf.",
+  "rule": "Gebod tot het volgen van de rijrichting rechts: Je mag alleen rechtsaf.",
+  "option_notes": [
+   "Fout. “Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft” is een ander bord: Rij rechts langs het bord of de vluchtheuvel.",
+   "Fout. “Gebod tot het volgen van de rijrichting rechtdoor” is een ander bord: Je mag alleen rechtdoor.",
+   "Goed. Je mag alleen rechtsaf.",
+   "Fout. “Verplicht fietspad” is een ander bord: Fietsers moeten dit pad gebruiken; auto's mogen er niet op."
+  ],
+  "tip": "Witte pijl op blauw = verplicht.",
+  "source": "RVV 1990, bijlage 1, bord D5r",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "mandatory_right"
+ },
+ {
+  "id": "nl_levha_mandatory_right_anlam",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Fietsers moeten dit pad gebruiken; auto's mogen er niet op.",
+   "Je mag alleen rechtsaf.",
+   "Dit pad is voor voetgangers.",
+   "Je mag alleen rechtdoor."
+  ],
+  "correct_index": 1,
+  "explanation": "Gebod tot het volgen van de rijrichting rechts: Je mag alleen rechtsaf.",
+  "rule": "Gebod tot het volgen van de rijrichting rechts: Je mag alleen rechtsaf.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Verplicht fietspad”, niet bij dit bord.",
+   "Goed. Je mag alleen rechtsaf.",
+   "Fout. Dat hoort bij het bord “Voetpad”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gebod tot het volgen van de rijrichting rechtdoor”, niet bij dit bord."
+  ],
+  "tip": "Witte pijl op blauw = verplicht.",
+  "source": "RVV 1990, bijlage 1, bord D5r",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "mandatory_right"
+ },
+ {
+  "id": "nl_levha_mandatory_ahead_ad",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gebod tot het volgen van de rijrichting rechtdoor",
+   "Rotonde, verplichte rijrichting",
+   "Verplicht fietspad",
+   "Voetpad"
+  ],
+  "correct_index": 0,
+  "explanation": "Gebod tot het volgen van de rijrichting rechtdoor: Je mag alleen rechtdoor.",
+  "rule": "Gebod tot het volgen van de rijrichting rechtdoor: Je mag alleen rechtdoor.",
+  "option_notes": [
+   "Goed. Je mag alleen rechtdoor.",
+   "Fout. “Rotonde, verplichte rijrichting” is een ander bord: Ga rechtsaf de rotonde op en rij tegen de klok in.",
+   "Fout. “Verplicht fietspad” is een ander bord: Fietsers moeten dit pad gebruiken; auto's mogen er niet op.",
+   "Fout. “Voetpad” is een ander bord: Dit pad is voor voetgangers."
+  ],
+  "tip": "Pijl omhoog = rechtdoor.",
+  "source": "RVV 1990, bijlage 1, bord D4",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "mandatory_ahead"
+ },
+ {
+  "id": "nl_levha_mandatory_ahead_anlam",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Rij rechts langs het bord of de vluchtheuvel.",
+   "Je mag alleen rechtdoor.",
+   "Dit pad is voor voetgangers.",
+   "Fietsers moeten dit pad gebruiken; auto's mogen er niet op."
+  ],
+  "correct_index": 1,
+  "explanation": "Gebod tot het volgen van de rijrichting rechtdoor: Je mag alleen rechtdoor.",
+  "rule": "Gebod tot het volgen van de rijrichting rechtdoor: Je mag alleen rechtdoor.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft”, niet bij dit bord.",
+   "Goed. Je mag alleen rechtdoor.",
+   "Fout. Dat hoort bij het bord “Voetpad”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Verplicht fietspad”, niet bij dit bord."
+  ],
+  "tip": "Pijl omhoog = rechtdoor.",
+  "source": "RVV 1990, bijlage 1, bord D4",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "mandatory_ahead"
+ },
+ {
+  "id": "nl_levha_roundabout_ad",
+  "lesson_id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Rotonde, verplichte rijrichting",
+   "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft",
+   "Voetpad",
+   "Verplicht fietspad"
+  ],
+  "correct_index": 0,
+  "explanation": "Rotonde, verplichte rijrichting: Ga rechtsaf de rotonde op en rij tegen de klok in.",
+  "rule": "Rotonde, verplichte rijrichting: Ga rechtsaf de rotonde op en rij tegen de klok in.",
+  "option_notes": [
+   "Goed. Ga rechtsaf de rotonde op en rij tegen de klok in.",
+   "Fout. “Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft” is een ander bord: Rij rechts langs het bord of de vluchtheuvel.",
+   "Fout. “Voetpad” is een ander bord: Dit pad is voor voetgangers.",
+   "Fout. “Verplicht fietspad” is een ander bord: Fietsers moeten dit pad gebruiken; auto's mogen er niet op."
+  ],
+  "tip": "Pijlen in de cirkel = rijrichting.",
+  "source": "RVV 1990, bijlage 1, bord D1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "roundabout"
+ },
+ {
+  "id": "nl_levha_roundabout_anlam",
+  "lesson_id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Je mag alleen rechtsaf.",
+   "Ga rechtsaf de rotonde op en rij tegen de klok in.",
+   "Fietsers moeten dit pad gebruiken; auto's mogen er niet op.",
+   "Rij rechts langs het bord of de vluchtheuvel."
+  ],
+  "correct_index": 1,
+  "explanation": "Rotonde, verplichte rijrichting: Ga rechtsaf de rotonde op en rij tegen de klok in.",
+  "rule": "Rotonde, verplichte rijrichting: Ga rechtsaf de rotonde op en rij tegen de klok in.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Gebod tot het volgen van de rijrichting rechts”, niet bij dit bord.",
+   "Goed. Ga rechtsaf de rotonde op en rij tegen de klok in.",
+   "Fout. Dat hoort bij het bord “Verplicht fietspad”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft”, niet bij dit bord."
+  ],
+  "tip": "Pijlen in de cirkel = rijrichting.",
+  "source": "RVV 1990, bijlage 1, bord D1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "roundabout"
+ },
+ {
+  "id": "nl_levha_pass_right_ad",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Rotonde, verplichte rijrichting",
+   "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft",
+   "Gebod tot het volgen van de rijrichting rechts",
+   "Voetpad"
+  ],
+  "correct_index": 1,
+  "explanation": "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft: Rij rechts langs het bord of de vluchtheuvel.",
+  "rule": "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft: Rij rechts langs het bord of de vluchtheuvel.",
+  "option_notes": [
+   "Fout. “Rotonde, verplichte rijrichting” is een ander bord: Ga rechtsaf de rotonde op en rij tegen de klok in.",
+   "Goed. Rij rechts langs het bord of de vluchtheuvel.",
+   "Fout. “Gebod tot het volgen van de rijrichting rechts” is een ander bord: Je mag alleen rechtsaf.",
+   "Fout. “Voetpad” is een ander bord: Dit pad is voor voetgangers."
+  ],
+  "tip": "Pijl wijst naar de goede kant.",
+  "source": "RVV 1990, bijlage 1, bord D2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "pass_right"
+ },
+ {
+  "id": "nl_levha_pass_right_anlam",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Rij rechts langs het bord of de vluchtheuvel.",
+   "Dit pad is voor voetgangers.",
+   "Ga rechtsaf de rotonde op en rij tegen de klok in.",
+   "Je mag alleen rechtdoor."
+  ],
+  "correct_index": 0,
+  "explanation": "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft: Rij rechts langs het bord of de vluchtheuvel.",
+  "rule": "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft: Rij rechts langs het bord of de vluchtheuvel.",
+  "option_notes": [
+   "Goed. Rij rechts langs het bord of de vluchtheuvel.",
+   "Fout. Dat hoort bij het bord “Voetpad”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Rotonde, verplichte rijrichting”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gebod tot het volgen van de rijrichting rechtdoor”, niet bij dit bord."
+  ],
+  "tip": "Pijl wijst naar de goede kant.",
+  "source": "RVV 1990, bijlage 1, bord D2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "pass_right"
+ },
+ {
+  "id": "nl_levha_cycle_path_ad",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Rotonde, verplichte rijrichting",
+   "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft",
+   "Voetpad",
+   "Verplicht fietspad"
+  ],
+  "correct_index": 3,
+  "explanation": "Verplicht fietspad: Fietsers moeten dit pad gebruiken; auto's mogen er niet op.",
+  "rule": "Verplicht fietspad: Fietsers moeten dit pad gebruiken; auto's mogen er niet op.",
+  "option_notes": [
+   "Fout. “Rotonde, verplichte rijrichting” is een ander bord: Ga rechtsaf de rotonde op en rij tegen de klok in.",
+   "Fout. “Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft” is een ander bord: Rij rechts langs het bord of de vluchtheuvel.",
+   "Fout. “Voetpad” is een ander bord: Dit pad is voor voetgangers.",
+   "Goed. Fietsers moeten dit pad gebruiken; auto's mogen er niet op."
+  ],
+  "tip": "Rond en blauw = verplicht.",
+  "source": "RVV 1990, bijlage 1, bord G11",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cycle_path"
+ },
+ {
+  "id": "nl_levha_cycle_path_anlam",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Fietsers moeten dit pad gebruiken; auto's mogen er niet op.",
+   "Je mag alleen rechtsaf.",
+   "Ga rechtsaf de rotonde op en rij tegen de klok in.",
+   "Rij rechts langs het bord of de vluchtheuvel."
+  ],
+  "correct_index": 0,
+  "explanation": "Verplicht fietspad: Fietsers moeten dit pad gebruiken; auto's mogen er niet op.",
+  "rule": "Verplicht fietspad: Fietsers moeten dit pad gebruiken; auto's mogen er niet op.",
+  "option_notes": [
+   "Goed. Fietsers moeten dit pad gebruiken; auto's mogen er niet op.",
+   "Fout. Dat hoort bij het bord “Gebod tot het volgen van de rijrichting rechts”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Rotonde, verplichte rijrichting”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft”, niet bij dit bord."
+  ],
+  "tip": "Rond en blauw = verplicht.",
+  "source": "RVV 1990, bijlage 1, bord G11",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cycle_path"
+ },
+ {
+  "id": "nl_levha_footpath_ad",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Gebod tot het volgen van de rijrichting rechts",
+   "Rotonde, verplichte rijrichting",
+   "Voetpad",
+   "Gebod tot het volgen van de rijrichting rechtdoor"
+  ],
+  "correct_index": 2,
+  "explanation": "Voetpad: Dit pad is voor voetgangers.",
+  "rule": "Voetpad: Dit pad is voor voetgangers.",
+  "option_notes": [
+   "Fout. “Gebod tot het volgen van de rijrichting rechts” is een ander bord: Je mag alleen rechtsaf.",
+   "Fout. “Rotonde, verplichte rijrichting” is een ander bord: Ga rechtsaf de rotonde op en rij tegen de klok in.",
+   "Goed. Dit pad is voor voetgangers.",
+   "Fout. “Gebod tot het volgen van de rijrichting rechtdoor” is een ander bord: Je mag alleen rechtdoor."
+  ],
+  "tip": "Blauw met voetganger = lopen.",
+  "source": "RVV 1990, bijlage 1, bord G7",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "footpath"
+ },
+ {
+  "id": "nl_levha_footpath_anlam",
+  "lesson_id": "nl_vt_02",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Dit pad is voor voetgangers.",
+   "Fietsers moeten dit pad gebruiken; auto's mogen er niet op.",
+   "Rij rechts langs het bord of de vluchtheuvel.",
+   "Je mag alleen rechtsaf."
+  ],
+  "correct_index": 0,
+  "explanation": "Voetpad: Dit pad is voor voetgangers.",
+  "rule": "Voetpad: Dit pad is voor voetgangers.",
+  "option_notes": [
+   "Goed. Dit pad is voor voetgangers.",
+   "Fout. Dat hoort bij het bord “Verplicht fietspad”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Gebod tot het volgen van de rijrichting rechts”, niet bij dit bord."
+  ],
+  "tip": "Blauw met voetganger = lopen.",
+  "source": "RVV 1990, bijlage 1, bord G7",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "footpath"
+ },
+ {
+  "id": "nl_levha_one_way_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Erf",
+   "Eenrichtingsweg",
+   "Autosnelweg",
+   "Bebouwde kom"
+  ],
+  "correct_index": 1,
+  "explanation": "Eenrichtingsweg: Verkeer rijdt hier in één richting, die van de pijl.",
+  "rule": "Eenrichtingsweg: Verkeer rijdt hier in één richting, die van de pijl.",
+  "option_notes": [
+   "Fout. “Erf” is een ander bord: Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken.",
+   "Goed. Verkeer rijdt hier in één richting, die van de pijl.",
+   "Fout. “Autosnelweg” is een ander bord: Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren.",
+   "Fout. “Bebouwde kom” is een ander bord: Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u."
+  ],
+  "tip": "Pijl op een liggend bord = één richting.",
+  "source": "RVV 1990, bijlage 1, bord C3",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "one_way"
+ },
+ {
+  "id": "nl_levha_one_way_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u.",
+   "Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken.",
+   "Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+   "Verkeer rijdt hier in één richting, die van de pijl."
+  ],
+  "correct_index": 3,
+  "explanation": "Eenrichtingsweg: Verkeer rijdt hier in één richting, die van de pijl.",
+  "rule": "Eenrichtingsweg: Verkeer rijdt hier in één richting, die van de pijl.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Bebouwde kom”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Erf”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Voetgangersoversteekplaats”, niet bij dit bord.",
+   "Goed. Verkeer rijdt hier in één richting, die van de pijl."
+  ],
+  "tip": "Pijl op een liggend bord = één richting.",
+  "source": "RVV 1990, bijlage 1, bord C3",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "one_way"
+ },
+ {
+  "id": "nl_levha_motorway_ad",
+  "lesson_id": "nl_bw_01",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Autosnelweg",
+   "Voetgangersoversteekplaats",
+   "Autoweg",
+   "Doodlopende weg"
+  ],
+  "correct_index": 0,
+  "explanation": "Autosnelweg: Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren.",
+  "rule": "Autosnelweg: Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren.",
+  "option_notes": [
+   "Goed. Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren.",
+   "Fout. “Voetgangersoversteekplaats” is een ander bord: Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+   "Fout. “Autoweg” is een ander bord: Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+   "Fout. “Doodlopende weg” is een ander bord: De weg loopt dood voor doorgaand verkeer."
+  ],
+  "tip": "Viaduct over twee banen = snelweg.",
+  "source": "RVV 1990, bijlage 1, bord G1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "motorway"
+ },
+ {
+  "id": "nl_levha_motorway_anlam",
+  "lesson_id": "nl_bw_01",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "De weg loopt dood voor doorgaand verkeer.",
+   "Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+   "Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+   "Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren."
+  ],
+  "correct_index": 3,
+  "explanation": "Autosnelweg: Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren.",
+  "rule": "Autosnelweg: Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Doodlopende weg”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Voetgangersoversteekplaats”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Autoweg”, niet bij dit bord.",
+   "Goed. Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren."
+  ],
+  "tip": "Viaduct over twee banen = snelweg.",
+  "source": "RVV 1990, bijlage 1, bord G1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "motorway"
+ },
+ {
+  "id": "nl_levha_expressway_ad",
+  "lesson_id": "nl_bw_01",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Autoweg",
+   "Autosnelweg",
+   "Doodlopende weg",
+   "Voetgangersoversteekplaats"
+  ],
+  "correct_index": 0,
+  "explanation": "Autoweg: Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+  "rule": "Autoweg: Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+  "option_notes": [
+   "Goed. Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+   "Fout. “Autosnelweg” is een ander bord: Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren.",
+   "Fout. “Doodlopende weg” is een ander bord: De weg loopt dood voor doorgaand verkeer.",
+   "Fout. “Voetgangersoversteekplaats” is een ander bord: Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan."
+  ],
+  "tip": "Witte auto = autoweg.",
+  "source": "RVV 1990, bijlage 1, bord G3",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "expressway"
+ },
+ {
+  "id": "nl_levha_expressway_anlam",
+  "lesson_id": "nl_bw_01",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "De weg loopt dood voor doorgaand verkeer.",
+   "Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+   "Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+   "Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren."
+  ],
+  "correct_index": 2,
+  "explanation": "Autoweg: Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+  "rule": "Autoweg: Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Doodlopende weg”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Voetgangersoversteekplaats”, niet bij dit bord.",
+   "Goed. Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+   "Fout. Dat hoort bij het bord “Autosnelweg”, niet bij dit bord."
+  ],
+  "tip": "Witte auto = autoweg.",
+  "source": "RVV 1990, bijlage 1, bord G3",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "expressway"
+ },
+ {
+  "id": "nl_levha_home_zone_ad",
+  "lesson_id": "nl_bw_02",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Bebouwde kom",
+   "Eenrichtingsweg",
+   "Erf",
+   "Doodlopende weg"
+  ],
+  "correct_index": 2,
+  "explanation": "Erf: Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken.",
+  "rule": "Erf: Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken.",
+  "option_notes": [
+   "Fout. “Bebouwde kom” is een ander bord: Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u.",
+   "Fout. “Eenrichtingsweg” is een ander bord: Verkeer rijdt hier in één richting, die van de pijl.",
+   "Goed. Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken.",
+   "Fout. “Doodlopende weg” is een ander bord: De weg loopt dood voor doorgaand verkeer."
+  ],
+  "tip": "Spelend kind = stapvoets.",
+  "source": "RVV 1990, bijlage 1, bord G5",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "home_zone"
+ },
+ {
+  "id": "nl_levha_home_zone_anlam",
+  "lesson_id": "nl_bw_02",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Verkeer rijdt hier in één richting, die van de pijl.",
+   "Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken.",
+   "Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+   "Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u."
+  ],
+  "correct_index": 1,
+  "explanation": "Erf: Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken.",
+  "rule": "Erf: Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken.",
+  "option_notes": [
+   "Fout. Dat hoort bij het bord “Eenrichtingsweg”, niet bij dit bord.",
+   "Goed. Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken.",
+   "Fout. Dat hoort bij het bord “Voetgangersoversteekplaats”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Bebouwde kom”, niet bij dit bord."
+  ],
+  "tip": "Spelend kind = stapvoets.",
+  "source": "RVV 1990, bijlage 1, bord G5",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "home_zone"
+ },
+ {
+  "id": "nl_levha_town_start_ad",
+  "lesson_id": "nl_weg_02",
+  "category": "Gebruik van de weg",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Bebouwde kom",
+   "Erf",
+   "Autoweg",
+   "Eenrichtingsweg"
+  ],
+  "correct_index": 0,
+  "explanation": "Bebouwde kom: Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u.",
+  "rule": "Bebouwde kom: Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u.",
+  "option_notes": [
+   "Goed. Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u.",
+   "Fout. “Erf” is een ander bord: Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken.",
+   "Fout. “Autoweg” is een ander bord: Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+   "Fout. “Eenrichtingsweg” is een ander bord: Verkeer rijdt hier in één richting, die van de pijl."
+  ],
+  "tip": "Blauw bord met plaatsnaam = 50.",
+  "source": "RVV 1990, bijlage 1, bord H1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "town_start"
+ },
+ {
+  "id": "nl_levha_town_start_anlam",
+  "lesson_id": "nl_weg_02",
+  "category": "Gebruik van de weg",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u.",
+   "Verkeer rijdt hier in één richting, die van de pijl.",
+   "Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren.",
+   "Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken."
+  ],
+  "correct_index": 0,
+  "explanation": "Bebouwde kom: Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u.",
+  "rule": "Bebouwde kom: Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u.",
+  "option_notes": [
+   "Goed. Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u.",
+   "Fout. Dat hoort bij het bord “Eenrichtingsweg”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Autosnelweg”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Erf”, niet bij dit bord."
+  ],
+  "tip": "Blauw bord met plaatsnaam = 50.",
+  "source": "RVV 1990, bijlage 1, bord H1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "town_start"
+ },
+ {
+  "id": "nl_levha_crossing_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Autosnelweg",
+   "Voetgangersoversteekplaats",
+   "Autoweg",
+   "Doodlopende weg"
+  ],
+  "correct_index": 1,
+  "explanation": "Voetgangersoversteekplaats: Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+  "rule": "Voetgangersoversteekplaats: Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+  "option_notes": [
+   "Fout. “Autosnelweg” is een ander bord: Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren.",
+   "Goed. Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+   "Fout. “Autoweg” is een ander bord: Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+   "Fout. “Doodlopende weg” is een ander bord: De weg loopt dood voor doorgaand verkeer."
+  ],
+  "tip": "Blauw vierkant = hier is de zebra.",
+  "source": "RVV 1990, bijlage 1, bord L2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossing"
+ },
+ {
+  "id": "nl_levha_crossing_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+   "Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren.",
+   "Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+   "De weg loopt dood voor doorgaand verkeer."
+  ],
+  "correct_index": 0,
+  "explanation": "Voetgangersoversteekplaats: Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+  "rule": "Voetgangersoversteekplaats: Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+  "option_notes": [
+   "Goed. Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+   "Fout. Dat hoort bij het bord “Autosnelweg”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Autoweg”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Doodlopende weg”, niet bij dit bord."
+  ],
+  "tip": "Blauw vierkant = hier is de zebra.",
+  "source": "RVV 1990, bijlage 1, bord L2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossing"
+ },
+ {
+  "id": "nl_levha_dead_end_ad",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Hoe heet dit bord?",
+  "options": [
+   "Autosnelweg",
+   "Autoweg",
+   "Voetgangersoversteekplaats",
+   "Doodlopende weg"
+  ],
+  "correct_index": 3,
+  "explanation": "Doodlopende weg: De weg loopt dood voor doorgaand verkeer.",
+  "rule": "Doodlopende weg: De weg loopt dood voor doorgaand verkeer.",
+  "option_notes": [
+   "Fout. “Autosnelweg” is een ander bord: Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren.",
+   "Fout. “Autoweg” is een ander bord: Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+   "Fout. “Voetgangersoversteekplaats” is een ander bord: Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+   "Goed. De weg loopt dood voor doorgaand verkeer."
+  ],
+  "tip": "Rode balk = geen doorgang.",
+  "source": "RVV 1990, bijlage 1, bord L8",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "dead_end"
+ },
+ {
+  "id": "nl_levha_dead_end_anlam",
+  "lesson_id": "nl_vt_03",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Wat betekent dit bord voor jou?",
+  "options": [
+   "De weg loopt dood voor doorgaand verkeer.",
+   "Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+   "Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+   "Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren."
+  ],
+  "correct_index": 0,
+  "explanation": "Doodlopende weg: De weg loopt dood voor doorgaand verkeer.",
+  "rule": "Doodlopende weg: De weg loopt dood voor doorgaand verkeer.",
+  "option_notes": [
+   "Goed. De weg loopt dood voor doorgaand verkeer.",
+   "Fout. Dat hoort bij het bord “Voetgangersoversteekplaats”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Autoweg”, niet bij dit bord.",
+   "Fout. Dat hoort bij het bord “Autosnelweg”, niet bij dit bord."
+  ],
+  "tip": "Rode balk = geen doorgang.",
+  "source": "RVV 1990, bijlage 1, bord L8",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "dead_end"
  }
 ]

@@ -1,0 +1,67 @@
+# id|no|shape|art|text|group|name|meaning|tip
+stop|R1-1|octagon||STOP|Regulatory|STOP|Make a full stop before the crosswalk or limit line, then go when it is safe.|Eight sides = full stop.
+all_way|R1-3P|plate_red||ALL WAY|Regulatory|All-way stop plate|Every direction must stop; the vehicle that arrives first goes first.|ALL WAY = everyone takes turns.
+yield|R1-2|yield|red|YIELD|Regulatory|YIELD|Slow down and be ready to stop to let vehicles, bicyclists and pedestrians pass.|Three sides, point down = let them pass.
+no_entry|R5-1|do_not_enter|||Regulatory|DO NOT ENTER|Do not drive into this road or ramp from this side.|White bar on red = turn around.
+wrong_way|R5-1a|plate_red||WRONG/WAY|Regulatory|WRONG WAY|You are driving against traffic: stop, back up or turn around when it is safe.|If you see it, you are facing traffic.
+no_left|R3-2|us_ban|turn_left||Regulatory|No left turn|You may not turn left here.|Red circle with a slash = not allowed.
+no_right|R3-1|us_ban|turn_right||Regulatory|No right turn|You may not turn right here.|Red circle with a slash = not allowed.
+no_u_turn|R3-4|us_ban|uturn||Regulatory|No U-turn|You may not make a U-turn here; a left turn may still be allowed.|Only the U is crossed out.
+no_turn_red|R10-11|us_reg||NO/TURN/ON/RED|Regulatory|No turn on red|Wait for the green light before turning, even after a full stop.|Red means stay until green.
+left_only|R3-5L|us_reg|turn_left|ONLY|Regulatory|Left turn only|Traffic in this lane must turn left.|ONLY = no other choice in this lane.
+mandatory_right|R3-5R|us_reg|turn_right|ONLY|Regulatory|Right turn only|Traffic in this lane must turn right.|ONLY = no other choice in this lane.
+left_on_green|R10-12|us_reg||LEFT TURN/YIELD/ON GREEN|Regulatory|Left turn yield on green|You may turn left on a round green light, but oncoming traffic goes first.|Round green for a left turn = yield.
+center_turn|R3-9b|us_reg|left_right|ONLY|Regulatory|Two-way left turn lane|The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.|Center lane = turn, do not travel.
+keep_right|R4-7|us_reg|keep_right||Regulatory|Keep right|Pass the island or divider on the right.|Follow the arrow around the island.
+do_not_pass|R4-1|us_reg||DO/NOT/PASS|Regulatory|Do not pass|You may not pass other vehicles from here on.|Read it literally: stay in line.
+slow_right|R4-3|us_reg||SLOWER/TRAFFIC/KEEP/RIGHT|Regulatory|Slower traffic keep right|If you drive slower than the traffic around you, use the right lane.|Left lane is for passing.
+one_way|R6-1|plate_black|right||Regulatory|One way|All traffic moves only in the direction of the arrow.|Never turn against the arrow.
+divided_highway|R6-3|us_reg|divided||Regulatory|Divided highway crossing|You are about to cross two one-way roadways separated by a median.|Look left first, then right.
+hov|R3-10|us_reg|hov|2 OR MORE|Regulatory|Carpool (HOV) lane|Only vehicles with at least the number of people shown may use this lane during posted hours.|Diamond = count your passengers.
+bike_lane|R3-17|us_reg|bike|BIKE LANE|Regulatory|Bike lane|This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.|Merge into it only for your turn.
+stop_here_ped|R9-3|us_ban|ped||Regulatory|No pedestrian crossing|Pedestrians may not cross here.|Slash over the walker = no walking.
+no_bikes|R5-6|us_ban|bike||Regulatory|No bicycles|Bicyclists may not use this road or path.|Slash over the bike = no bikes.
+no_trucks|R5-2|us_ban|truck||Regulatory|No trucks|Trucks may not use this road.|Slash over the truck = no trucks.
+crossbuck|R15-1|crossbuck||RAILROAD|Regulatory|Railroad crossbuck|The tracks are here: yield to trains and stop when lights flash or a train is near.|White X = tracks right here.
+speed25|R2-1-25|us_reg||SPEED/LIMIT/#25|Speed|Speed limit 25|Do not drive faster than 25 mph; typical in residential and business districts.|25 = homes and shops.
+speed55|R2-1-55|us_reg||SPEED/LIMIT/#55|Speed|Speed limit 55|Do not drive faster than 55 mph; typical on two-lane undivided highways.|55 = one lane each way.
+speed65|R2-1-65|us_reg||SPEED/LIMIT/#65|Speed|Speed limit 65|Do not drive faster than 65 mph; the usual maximum on California highways.|65 = the normal freeway maximum.
+min_speed|R2-4|us_reg||MINIMUM/SPEED/#45|Speed|Minimum speed|Do not drive slower than the posted speed unless conditions require it.|MINIMUM = not slower.
+advisory|W13-1|plate_yellow||#25/MPH|Speed|Advisory speed|Yellow plate with the recommended speed for the curve or hazard above it.|White = law, yellow = advice.
+no_parking|R8-3|us_ban||P|Parking|No parking|You may not park here at any time.|Slash over the P = move on.
+no_stop|R7-4|us_reg||NO/STOPPING/ANY/TIME|Parking|No stopping any time|You may not stop, stand or park here.|Stricter than no parking.
+disabled_parking|R7-8|plate_disabled|tall:wheelchair||Parking|Disabled person parking|Only vehicles with a disabled person placard or plates may park here.|Blue wheelchair = leave it free.
+warning||diamond|excl||Warning|Warning|A hazard or change is ahead; slow down and look for the cause.|Yellow diamond = be ready.
+curve_right|W1-2|diamond|curve_right||Warning|Curve to the right|The road curves right ahead; slow down before the curve.|Smooth bend = curve.
+turn_right|W1-1|diamond|sharp_right||Warning|Sharp turn to the right|The road makes a sharp right turn; slow down more than for a curve.|Square corner = sharper than a curve.
+winding|W1-5|diamond|bends_right||Warning|Winding road|Several curves follow; stay in your lane and keep the speed down.|Zigzag = more than one curve.
+chevron|W1-8|plate_yellow|chevrons||Warning|Chevron alignment|Shows the direction and sharpness of the curve you are in.|Drive the way the points show.
+crossroad|W2-1|diamond|cross||Warning|Crossroad ahead|A four-way intersection is ahead; watch for cross traffic.|Plus sign = four ways.
+side_road|W2-2|diamond|side_right||Warning|Side road ahead|A road joins from the right; watch for entering vehicles.|One arm = one side road.
+t_intersection|W2-4|diamond|tee||Warning|T-intersection ahead|Your road ends; prepare to turn and yield to traffic on the through road.|Top of the T has the right-of-way.
+stop_ahead|W3-1|diamond|stop_ahead||Warning|Stop ahead|A stop sign is ahead; start slowing down.|Small octagon in a diamond = coming up.
+yield_ahead|W3-2|diamond|yield_ahead||Warning|Yield ahead|A yield sign is ahead; be ready to let traffic pass.|Small triangle in a diamond = coming up.
+signal_ahead|W3-3|diamond|lights||Warning|Signal ahead|Traffic lights are ahead; be ready to stop.|Three lights = cover the brake.
+merge|W4-1|diamond|merge_right||Warning|Merging traffic|Vehicles will merge from the right; adjust your speed or change lanes to let them in.|Two lines become one.
+lane_ends|W4-2|diamond|lane_end||Warning|Lane ends|The right lane ends; merge left early and safely.|The bent line is the lane that ends.
+divided_begins|W6-1|diamond|divided||Warning|Divided highway begins|The road ahead is split by a median; keep right.|Island at the top = split begins.
+two_way|W6-3|diamond|two_way||Warning|Two-way traffic|You are leaving a one-way or divided road; keep right for oncoming traffic.|Up and down arrows = traffic faces you.
+hill|W7-1|diamond|steep_down||Warning|Steep hill|A steep downgrade is ahead; shift to a lower gear.|Slope = low gear, cool brakes.
+bump|W8-1|plate_yellow||BUMP|Warning|Bump|There is a bump in the road; slow down.|Read it, lift off the gas.
+slippery|W8-5|diamond|slippery||Warning|Slippery when wet|The road is slippery in rain; slow down and avoid hard braking.|Squiggly lines = skidding.
+narrow_bridge|W5-2|diamond|narrow||Warning|Road narrows|The road or bridge ahead is narrower; use extra caution.|Both sides bend in.
+deer|W11-3|diamond|deer||Warning|Deer crossing|Deer often cross here, mostly at dawn and dusk.|See one? Expect more.
+pedestrian|W11-2|diamond|ped||Warning|Pedestrian crossing|People may be crossing; slow down and be ready to stop.|Walker = yield at the crosswalk.
+bicycle|W11-1|diamond|bike||Warning|Bicycle warning|Expect bicyclists and give at least three feet when passing.|Three feet or change lanes.
+truck|W11-10|diamond|truck||Warning|Truck crossing|Trucks enter or cross the road here and need more time.|Big truck, slow start.
+roundabout|W2-6|diamond|roundabout_warn||Warning|Roundabout ahead|Slow down, yield to traffic in the roundabout and enter to the right.|Traffic runs counterclockwise.
+low_clearance|W12-2|diamond|height|12-6|Warning|Low clearance|The space under the bridge is as high as shown, in feet and inches.|Know your height with roof cargo.
+rail_ahead|W10-1|rail_round|||Warning|Railroad crossing ahead|Railroad tracks are ahead; look, listen and be ready to stop.|Round and yellow = tracks coming up.
+school|S1-1|pentagon|children||School|School zone|A school is near; the limit is 25 mph within 500 to 1,000 feet while children are present unless posted otherwise.|Five sides = school.
+work_zone|W20-1|diamond_orange||ROAD/WORK/AHEAD|Work zone|Road work ahead|Workers and equipment are ahead; fines are higher in work zones.|Orange = road work.
+flagger|W20-7|diamond_orange|worker||Work zone|Flagger ahead|A flagger controls traffic; follow the directions even if a sign says otherwise.|Obey the flagger first.
+detour|M4-9|plate_orange|right|DETOUR|Work zone|Detour|The road is closed; follow the detour route.|Orange arrow = follow it.
+exit|E1-5|plate_green||EXIT 12|Guide|Freeway exit|Green signs show exits, directions and distances.|Green = where to go.
+info|D9-2|info||H|Guide|Hospital|A hospital is near; blue signs show services for drivers.|Blue = services.
+gas|D9-7|info|fuel||Guide|Gas station|Fuel is available at the next exit.|Blue = services.
+park||plate_brown||STATE PARK|Guide|Recreation area|Brown signs show parks and places of interest.|Brown = parks.

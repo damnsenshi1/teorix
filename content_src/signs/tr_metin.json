@@ -1,0 +1,368 @@
+{
+ "stop": {
+  "group": "Trafik Tanzim",
+  "name": "DUR",
+  "meaning": "Aracı tamamen durdur; yol güvenliyse devam et.",
+  "memory_tip": "Kırmızı sekizgen yalnız DUR levhasıdır."
+ },
+ "yield": {
+  "group": "Trafik Tanzim",
+  "name": "Yol Ver",
+  "meaning": "Öncelikli yoldaki veya geçiş hakkı olan trafiğe yol ver.",
+  "memory_tip": "Ters üçgen = Yol Ver."
+ },
+ "no_entry": {
+  "group": "Trafik Tanzim",
+  "name": "Girişi Olmayan Yol",
+  "meaning": "Bu yönden araç girişinin yasak olduğunu bildirir.",
+  "memory_tip": "Kırmızı daire içindeki beyaz yatay şerit."
+ },
+ "closed_vehicles": {
+  "group": "Trafik Tanzim",
+  "name": "Taşıt Trafiğine Kapalı Yol",
+  "meaning": "Yolun taşıt trafiğine kapalı olduğunu bildirir.",
+  "memory_tip": "Kırmızı çember genel olarak yasaklama bildirir."
+ },
+ "no_motor_vehicle": {
+  "group": "Trafik Tanzim",
+  "name": "Motorlu Taşıt Giremez",
+  "meaning": "Motorlu taşıtların girişinin yasak olduğunu bildirir.",
+  "memory_tip": "Kırmızı çember içindeki simge hangi aracın yasak olduğunu anlatır."
+ },
+ "no_motorcycle": {
+  "group": "Trafik Tanzim",
+  "name": "Motosiklet Giremez",
+  "meaning": "Motosikletlerin bu yola giremeyeceğini bildirir.",
+  "memory_tip": "Motosiklet simgesi + kırmızı çember = motosiklete yasak."
+ },
+ "no_bicycle": {
+  "group": "Trafik Tanzim",
+  "name": "Bisiklet Giremez",
+  "meaning": "Bisiklet girişinin yasak olduğunu bildirir.",
+  "memory_tip": "Bisiklet simgesi + kırmızı çember = bisiklete yasak."
+ },
+ "no_pedestrian": {
+  "group": "Trafik Tanzim",
+  "name": "Yaya Giremez",
+  "meaning": "Yayaların bu kesime girmesinin yasak olduğunu bildirir.",
+  "memory_tip": "Yaya simgesi kırmızı çember içindeyse giriş yasaktır."
+ },
+ "no_truck": {
+  "group": "Trafik Tanzim",
+  "name": "Kamyon Giremez",
+  "meaning": "Kamyonların bu yola girmesinin yasak olduğunu bildirir.",
+  "memory_tip": "Araç türü simgesi yasaklanan taşıtı gösterir."
+ },
+ "no_overtaking": {
+  "group": "Trafik Tanzim",
+  "name": "Öndeki Taşıtı Geçmek Yasaktır",
+  "meaning": "Geçme yasağının başladığını bildirir.",
+  "memory_tip": "Geçme manevrası simgesi kırmızı çember içindedir."
+ },
+ "end_no_overtaking": {
+  "group": "Trafik Tanzim",
+  "name": "Geçme Yasağı Sonu",
+  "meaning": "Öndeki taşıtı geçme yasağının sona erdiğini bildirir.",
+  "memory_tip": "Yasak sonu levhalarında kısıtlamanın bittiğine dikkat et."
+ },
+ "no_u_turn": {
+  "group": "Trafik Tanzim",
+  "name": "U Dönüşü Yapılmaz",
+  "meaning": "U dönüşünün yasak olduğunu bildirir.",
+  "memory_tip": "Kırmızı çember içindeki dönüş oku yasağı gösterir."
+ },
+ "no_left": {
+  "group": "Trafik Tanzim",
+  "name": "Sola Dönülmez",
+  "meaning": "Sola dönüşün yasak olduğunu bildirir.",
+  "memory_tip": "Ok yönü yasaklanan manevrayı gösterir."
+ },
+ "no_right": {
+  "group": "Trafik Tanzim",
+  "name": "Sağa Dönülmez",
+  "meaning": "Sağa dönüşün yasak olduğunu bildirir.",
+  "memory_tip": "Ok yönü yasaklanan manevrayı gösterir."
+ },
+ "speed30": {
+  "group": "Trafik Tanzim",
+  "name": "Azami Hız 30",
+  "meaning": "Hızın 30 km/saati aşmaması gerektiğini bildirir.",
+  "memory_tip": "Kırmızı çember içindeki sayı azami hızdır."
+ },
+ "speed50": {
+  "group": "Trafik Tanzim",
+  "name": "Azami Hız 50",
+  "meaning": "Hızın 50 km/saati aşmaması gerektiğini bildirir.",
+  "memory_tip": "Kırmızı çember içindeki sayı azami hızdır."
+ },
+ "speed70": {
+  "group": "Trafik Tanzim",
+  "name": "Azami Hız 70",
+  "meaning": "Hızın 70 km/saati aşmaması gerektiğini bildirir.",
+  "memory_tip": "Sayı bir hedef değil, üst sınırdır."
+ },
+ "min_speed": {
+  "group": "Trafik Tanzim",
+  "name": "Asgari Hız",
+  "meaning": "Belirtilen hızın altına inilmemesi gereken yolu bildirir.",
+  "memory_tip": "Mavi daire içindeki hız değeri asgari hızı anlatır."
+ },
+ "straight": {
+  "group": "Trafik Tanzim",
+  "name": "İleri Mecburi Yön",
+  "meaning": "Sürücünün ileri yönde devam etmesi gerektiğini bildirir.",
+  "memory_tip": "Mavi daire = uyulması zorunlu yön veya davranış."
+ },
+ "right": {
+  "group": "Trafik Tanzim",
+  "name": "Sağa Mecburi Yön",
+  "meaning": "Sağa dönmenin zorunlu olduğunu bildirir.",
+  "memory_tip": "Mavi dairedeki ok zorunlu yönü gösterir."
+ },
+ "left": {
+  "group": "Trafik Tanzim",
+  "name": "Sola Mecburi Yön",
+  "meaning": "Sola dönmenin zorunlu olduğunu bildirir.",
+  "memory_tip": "Mavi dairedeki ok zorunlu yönü gösterir."
+ },
+ "roundabout": {
+  "group": "Trafik Tanzim",
+  "name": "Ada Etrafında Dönünüz",
+  "meaning": "Dönel kavşakta okun gösterdiği yönde hareket edilmesi gerektiğini bildirir.",
+  "memory_tip": "Dairesel oklar dönel kavşak hareketini hatırlatır."
+ },
+ "keep_right": {
+  "group": "Trafik Tanzim",
+  "name": "Sağdan Gidiniz",
+  "meaning": "Engel veya adanın sağından geçilmesi gerektiğini bildirir.",
+  "memory_tip": "Mavi ok hangi taraftan geçileceğini söyler."
+ },
+ "keep_left": {
+  "group": "Trafik Tanzim",
+  "name": "Soldan Gidiniz",
+  "meaning": "Engel veya adanın solundan geçilmesi gerektiğini bildirir.",
+  "memory_tip": "Mavi ok hangi taraftan geçileceğini söyler."
+ },
+ "no_parking": {
+  "group": "Trafik Tanzim",
+  "name": "Park Etmek Yasaktır",
+  "meaning": "Park etmenin yasak olduğunu bildirir.",
+  "memory_tip": "Tek kırmızı çapraz/işaret park yasağı olarak düşün."
+ },
+ "no_stop": {
+  "group": "Trafik Tanzim",
+  "name": "Duraklamak ve Park Etmek Yasaktır",
+  "meaning": "Duraklama ve park etmenin yasak olduğunu bildirir.",
+  "memory_tip": "Çift çapraz daha sıkı yasağı hatırlatır."
+ },
+ "road_work": {
+  "group": "Tehlike Uyarı",
+  "name": "Yolda Çalışma",
+  "meaning": "İleride yol çalışması bulunduğunu bildirir; hız azaltılmalıdır.",
+  "memory_tip": "Üçgen = tehlike/uyarı; içindeki simge tehlikenin türüdür."
+ },
+ "traffic_lights": {
+  "group": "Tehlike Uyarı",
+  "name": "Işıklı İşaret Cihazı",
+  "meaning": "İleride trafik ışıkları bulunduğunu bildirir.",
+  "memory_tip": "Işık sembolü yaklaşan sinyalizasyonu anlatır."
+ },
+ "crossroads": {
+  "group": "Tehlike Uyarı",
+  "name": "Kontrolsüz Kavşak",
+  "meaning": "İleride kontrolsüz kavşak olduğunu bildirir.",
+  "memory_tip": "Kesişen yollar = kavşak tehlikesi."
+ },
+ "roundabout_ahead": {
+  "group": "Tehlike Uyarı",
+  "name": "Dönel Kavşak Yaklaşımı",
+  "meaning": "İleride dönel kavşak olduğunu bildirir.",
+  "memory_tip": "Üçgen içindeki dairesel oklar yaklaşan dönel kavşağı belirtir."
+ },
+ "pedestrian_crossing_warn": {
+  "group": "Tehlike Uyarı",
+  "name": "Yaya Geçidi Yaklaşımı",
+  "meaning": "İleride yaya geçidi veya yoğun yaya hareketi olduğunu bildirir.",
+  "memory_tip": "Yaya simgesi = yayaya karşı hız ve dikkat."
+ },
+ "children": {
+  "group": "Tehlike Uyarı",
+  "name": "Çocuklar",
+  "meaning": "Okul veya çocukların yola çıkabileceği bir kesime yaklaşıldığını bildirir.",
+  "memory_tip": "Çocuk görülen yerde hız azalt ve durmaya hazır ol."
+ },
+ "bicycle_crossing": {
+  "group": "Tehlike Uyarı",
+  "name": "Bisiklet Geçebilir",
+  "meaning": "Bisikletlilerin yola çıkabileceği bölgeyi bildirir.",
+  "memory_tip": "Bisiklet simgesi görünce yan ve kavşak hareketlerini kontrol et."
+ },
+ "animals": {
+  "group": "Tehlike Uyarı",
+  "name": "Hayvanlar Geçebilir",
+  "meaning": "Hayvanların yola çıkabileceği kesimi bildirir.",
+  "memory_tip": "Kırsal bölgede hızını görüşe göre azalt."
+ },
+ "slippery": {
+  "group": "Tehlike Uyarı",
+  "name": "Kaygan Yol",
+  "meaning": "Yol yüzeyinin kaygan olabileceğini bildirir.",
+  "memory_tip": "Kaygan zeminde ani fren ve direksiyon hareketinden kaçın."
+ },
+ "bump": {
+  "group": "Tehlike Uyarı",
+  "name": "Kasisli Yol",
+  "meaning": "İleride kasis veya tümsek bulunduğunu bildirir.",
+  "memory_tip": "Tümsek şekli hız azaltmayı hatırlatır."
+ },
+ "rough_road": {
+  "group": "Tehlike Uyarı",
+  "name": "Kasisli / Bozuk Yol",
+  "meaning": "Yol yüzeyinde düzensizlikler bulunduğunu bildirir.",
+  "memory_tip": "Bozuk zeminde hızını ve takip mesafeni ayarla."
+ },
+ "narrow_both": {
+  "group": "Tehlike Uyarı",
+  "name": "İki Taraftan Daralan Yol",
+  "meaning": "Yolun ileride iki taraftan daralacağını bildirir.",
+  "memory_tip": "İki çizgi birbirine yaklaşıyorsa yol daralır."
+ },
+ "narrow_right": {
+  "group": "Tehlike Uyarı",
+  "name": "Sağdan Daralan Yol",
+  "meaning": "Yolun sağ tarafından daralacağını bildirir.",
+  "memory_tip": "Daralma yönü levha şekline göre anlaşılır."
+ },
+ "narrow_left": {
+  "group": "Tehlike Uyarı",
+  "name": "Soldan Daralan Yol",
+  "meaning": "Yolun sol tarafından daralacağını bildirir.",
+  "memory_tip": "Daralma yönü levha şekline göre anlaşılır."
+ },
+ "steep_down": {
+  "group": "Tehlike Uyarı",
+  "name": "Tehlikeli Eğim - İniş",
+  "meaning": "İleride dik iniş bulunduğunu bildirir; uygun vites ve hız seçilmelidir.",
+  "memory_tip": "Uzun inişte frenleri sürekli zorlamak yerine uygun vites kullan."
+ },
+ "steep_up": {
+  "group": "Tehlike Uyarı",
+  "name": "Tehlikeli Eğim - Çıkış",
+  "meaning": "İleride dik çıkış bulunduğunu bildirir.",
+  "memory_tip": "Çıkış öncesi uygun vitesi seç."
+ },
+ "two_way": {
+  "group": "Tehlike Uyarı",
+  "name": "İki Yönlü Trafik",
+  "meaning": "Tek yönlü kesimin ardından karşı yön trafiğinin başlayacağını veya iki yönlü trafiği bildirir.",
+  "memory_tip": "Zıt yönlü iki ok = iki yönlü trafik."
+ },
+ "falling_rocks": {
+  "group": "Tehlike Uyarı",
+  "name": "Gevşek Malzemeli / Taş Düşebilir",
+  "meaning": "Yola taş düşmesi veya gevşek malzeme riski bulunduğunu bildirir.",
+  "memory_tip": "Dağ yamacı ve taş simgesinde kontrollü ilerle."
+ },
+ "crosswind": {
+  "group": "Tehlike Uyarı",
+  "name": "Yandan Rüzgâr",
+  "meaning": "Kuvvetli yan rüzgâr riski bulunduğunu bildirir.",
+  "memory_tip": "Özellikle köprü ve açık alanda direksiyon kontrolüne dikkat."
+ },
+ "railway_barrier": {
+  "group": "Tehlike Uyarı",
+  "name": "Kontrollü Demiryolu Geçidi",
+  "meaning": "Bariyerli demiryolu geçidine yaklaşıldığını bildirir.",
+  "memory_tip": "Raylı geçitte işaret ve bariyerlere kesin uy."
+ },
+ "railway_no_barrier": {
+  "group": "Tehlike Uyarı",
+  "name": "Kontrolsüz Demiryolu Geçidi",
+  "meaning": "Bariyersiz demiryolu geçidine yaklaşıldığını bildirir.",
+  "memory_tip": "Bariyer yoksa görüş ve tren kontrolü daha da kritik."
+ },
+ "priority_road": {
+  "group": "Bilgi",
+  "name": "Ana Yol",
+  "meaning": "Üzerinde bulunulan yolun öncelikli yol olduğunu bildirir.",
+  "memory_tip": "Sarı baklava ana/öncelikli yolu hatırlatır."
+ },
+ "end_priority": {
+  "group": "Bilgi",
+  "name": "Ana Yol Sonu",
+  "meaning": "Öncelikli yol durumunun sona erdiğini bildirir.",
+  "memory_tip": "Ana yol sembolünün sona erdiğini düşün."
+ },
+ "one_way": {
+  "group": "Bilgi",
+  "name": "Tek Yönlü Yol",
+  "meaning": "Trafiğin yalnız gösterilen yönde aktığını bildirir.",
+  "memory_tip": "Dikdörtgen bilgi levhasındaki ok trafik yönünü gösterir."
+ },
+ "parking": {
+  "group": "Bilgi",
+  "name": "Park Yeri",
+  "meaning": "Park etmeye ayrılmış alanı bildirir.",
+  "memory_tip": "Mavi zemin üzerindeki P park alanını gösterir."
+ },
+ "hospital": {
+  "group": "Bilgi",
+  "name": "Hastane",
+  "meaning": "Yakında hastane/sağlık tesisi olduğunu bildirir.",
+  "memory_tip": "H harfi sağlık tesisini çağrıştırır."
+ },
+ "first_aid": {
+  "group": "Bilgi",
+  "name": "İlk Yardım",
+  "meaning": "Yakında ilk yardım imkânı bulunduğunu bildirir.",
+  "memory_tip": "Artı işareti ilk yardım noktasını gösterir."
+ },
+ "fuel": {
+  "group": "Bilgi",
+  "name": "Akaryakıt İstasyonu",
+  "meaning": "Yakında yakıt istasyonu bulunduğunu bildirir.",
+  "memory_tip": "Pompa simgesi akaryakıt hizmetini belirtir."
+ },
+ "bus_stop": {
+  "group": "Bilgi",
+  "name": "Otobüs Durağı",
+  "meaning": "Otobüslerin duraklama yaptığı noktayı bildirir.",
+  "memory_tip": "Durak çevresinde yaya hareketine dikkat."
+ },
+ "motorway": {
+  "group": "Bilgi",
+  "name": "Otoyol Başlangıcı",
+  "meaning": "Otoyol kurallarının başladığını bildirir.",
+  "memory_tip": "Otoyol simgesi özel yol kurallarının başladığını anlatır."
+ },
+ "end_motorway": {
+  "group": "Bilgi",
+  "name": "Otoyol Sonu",
+  "meaning": "Otoyol kurallarının sona erdiğini bildirir.",
+  "memory_tip": "Otoyol sembolünün üzerindeki sonlandırma işareti bitişi anlatır."
+ },
+ "dead_end": {
+  "group": "Bilgi",
+  "name": "Çıkmaz Yol",
+  "meaning": "Yolun ileride devam etmediğini bildirir.",
+  "memory_tip": "T şekli, yolun ileride kapandığını hatırlatır."
+ },
+ "pedestrian_crossing_info": {
+  "group": "Bilgi",
+  "name": "Yaya Geçidi",
+  "meaning": "Yayaların karşıya geçmesi için ayrılmış yeri bildirir.",
+  "memory_tip": "Geçit bölgesinde yayalara karşı durmaya hazır ol."
+ },
+ "dangerous_curve": {
+  "group": "Tehlike Uyarı",
+  "name": "Tehlikeli Viraj",
+  "meaning": "İleride keskin veya tehlikeli viraj bulunduğunu bildirir; hız ve konum güvenli şekilde ayarlanır.",
+  "memory_tip": "Kırmızı üçgen içindeki kıvrılan ok yaklaşan virajı hatırlatır."
+ },
+ "bicycle_path": {
+  "group": "Mecburi Yön",
+  "name": "Bisiklet Yolu",
+  "meaning": "Bu yol veya bölümün bisikletler için ayrıldığını bildirir.",
+  "memory_tip": "Mavi daire içindeki bisiklet, bisikletler için ayrılmış yolu belirtir."
+ }
+}

@@ -7,6 +7,12 @@ class TrafficSignInfo {
   final String symbol;
   final String memoryTip;
 
+  /// İçindeki resim (çizim anahtarı); boşsa [symbol] yazılır.
+  final String art;
+
+  /// Resmî numarası (ör. Zeichen 206, RVV B6).
+  final String code;
+
   const TrafficSignInfo({
     required this.id,
     required this.group,
@@ -15,6 +21,8 @@ class TrafficSignInfo {
     required this.shape,
     required this.symbol,
     required this.memoryTip,
+    this.art = '',
+    this.code = '',
   });
 
   factory TrafficSignInfo.fromJson(Map<String, dynamic> json) => TrafficSignInfo(
@@ -25,5 +33,7 @@ class TrafficSignInfo {
         shape: json['shape'] as String,
         symbol: (json['symbol'] ?? '') as String,
         memoryTip: (json['memory_tip'] ?? '') as String,
+        art: (json['art'] ?? '') as String,
+        code: (json['code'] ?? '') as String,
       );
 }

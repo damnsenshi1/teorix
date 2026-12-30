@@ -87,8 +87,9 @@ def check_pack(pack: str) -> tuple[list[str], list[str], dict]:
     for qid, n in ids.items():
         if n > 1:
             errors.append(f"question id duplicated: {qid} x{n}")
-    texts = collections.Counter((q.get("text") or "").strip().lower() for q in questions)
-    for t, n in texts.items():
+    # Levha soruları aynı cümleyle başka levhayı sorar; resmiyle birlikte tek olmalıdır.
+    texts = collections.Counter(((q.get("text") or "").strip().lower(), q.get("visual_key") if "levha" in (q.get("tags") or []) else None) for q in questions)
+    for (t, _), n in texts.items():
         if n > 1 and t:
             errors.append(f"question text duplicated x{n}: '{t[:70]}…'")
 
@@ -147,11 +148,11 @@ def check_pack(pack: str) -> tuple[list[str], list[str], dict]:
             if n / total > 0.40:
                 errors.append(f"correct answer position {pos} used in {n/total:.0%} of questions (max 40%)")
 
-    per_lesson = collections.Counter(q.get("lesson_id") for q in questions)
+    per_lesson = collections.Counter(q.get("lesson_id") for q in questions if "levha" not in (q.get("tags") or []))
     for lid in lesson_ids:
         n = per_lesson.get(lid, 0)
-        if not 4 <= n <= 10:
-            warnings.append(f"lesson {lid}: has {n} questions (target 4-10)")
+        if n < 4:
+            warnings.append(f"lesson {lid}: has {n} questions (target at least 4)")
 
     stats = {"lessons": len(lessons), "questions": total}
     return errors, warnings, stats

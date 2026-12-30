@@ -83,6 +83,11 @@ class Car {
     return _facing(Mesh(pts, nor, faces, cols));
   }();
 
+  /// Başka renkte gövde; her renk bir kez üretilir.
+  static final _painted = <int, Mesh>{};
+  static Mesh _bodyIn(int color) => color == _paint ? body : _painted[color] ??= Mesh(body.points, body.normals, body.faces, [for (final c in body.colors!) c == _paint ? color : c]);
+  static int _darker(int c) => 0xFF000000 | ((c >> 16 & 255) * .78).round() << 16 | ((c >> 8 & 255) * .78).round() << 8 | ((c & 255) * .78).round();
+
   /// Yüzlerin sırası normaliyle aynı yöne bakacak hâle getirilir.
   static Mesh _facing(Mesh m) {
     for (var i = 0; i < m.faces.length; i += 3) {
@@ -174,7 +179,7 @@ class Car {
 
   /// [heading] arabanın yönü, [spin] tekerlek dönüşü (radyan). Gövde, ayrıntılar
   /// ve tekerlekler ayrı katmanlardır; üst üste binen yüzler yırtılmaz.
-  static void draw(Scene s, V3 at, {double heading = 0, double spin = 0, bool braking = false, double lean = 0}) {
+  static void draw(Scene s, V3 at, {double heading = 0, double spin = 0, bool braking = false, double lean = 0, int color = _paint}) {
     final h = Turn.about(V3.up, heading), l = lean == 0 ? h : _then(h, Turn.about(const V3(1, 0, 0), lean));
     final roll = _then(h, Turn.about(const V3(1, 0, 0), -spin));
     void wheels(double side, [bool face = false]) {
@@ -185,7 +190,7 @@ class Car {
 
     void mirror(double side) {
       final c = at + l(V3(side * 1.01, 1.03, -.62));
-      s.box(c, l(const V3(.085, 0, 0)), l(const V3(0, .055, 0)), l(const V3(0, 0, .035)), 0xFFB31713);
+      s.box(c, l(const V3(.085, 0, 0)), l(const V3(0, .055, 0)), l(const V3(0, 0, .035)), color == _paint ? 0xFFB31713 : _darker(color));
     }
 
     // Kameranın gördüğü yan.
@@ -195,7 +200,7 @@ class Car {
     wheels(near);
     mirror(-near);
     s.flush();
-    s.mesh(body, at, turn: l, shine: .55);
+    s.mesh(_bodyIn(color), at, turn: l, shine: .55);
     s.flush();
     s.mesh(braking ? _stop : _calm, at, turn: l);
     s.flush(sort: false);

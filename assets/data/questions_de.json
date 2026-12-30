@@ -7150,5 +7150,4065 @@
   ],
   "visual_key": null,
   "penalty_points": 3
+ },
+ {
+  "id": "de_levha_stop_ad",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Vorfahrt",
+   "Vorrang des Gegenverkehrs",
+   "STOP",
+   "Vorrang vor dem Gegenverkehr"
+  ],
+  "correct_index": 2,
+  "explanation": "STOP: An der Haltlinie vollständig anhalten und Vorfahrt gewähren.",
+  "rule": "STOP: An der Haltlinie vollständig anhalten und Vorfahrt gewähren.",
+  "option_notes": [
+   "Falsch. „Vorfahrt“ ist ein anderes Zeichen: Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
+   "Falsch. „Vorrang des Gegenverkehrs“ ist ein anderes Zeichen: An der Engstelle dem Gegenverkehr Vorrang gewähren.",
+   "Richtig. An der Haltlinie vollständig anhalten und Vorfahrt gewähren.",
+   "Falsch. „Vorrang vor dem Gegenverkehr“ ist ein anderes Zeichen: An der Engstelle darfst du vor dem Gegenverkehr fahren."
+  ],
+  "tip": "Achteck = immer Räder auf null.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 206",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "stop",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_stop_anlam",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "An der Haltlinie vollständig anhalten und Vorfahrt gewähren.",
+   "Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.",
+   "An der Engstelle dem Gegenverkehr Vorrang gewähren.",
+   "Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig."
+  ],
+  "correct_index": 0,
+  "explanation": "STOP: An der Haltlinie vollständig anhalten und Vorfahrt gewähren.",
+  "rule": "STOP: An der Haltlinie vollständig anhalten und Vorfahrt gewähren.",
+  "option_notes": [
+   "Richtig. An der Haltlinie vollständig anhalten und Vorfahrt gewähren.",
+   "Falsch. Das gilt bei dem Zeichen „Vorfahrtstraße“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Vorrang des Gegenverkehrs“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Vorfahrt gewähren“, nicht hier."
+  ],
+  "tip": "Achteck = immer Räder auf null.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 206",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "stop",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_yield_ad",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Ende der Vorfahrtstraße",
+   "Vorfahrtstraße",
+   "Andreaskreuz",
+   "Vorfahrt gewähren"
+  ],
+  "correct_index": 3,
+  "explanation": "Vorfahrt gewähren: Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig.",
+  "rule": "Vorfahrt gewähren: Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig.",
+  "option_notes": [
+   "Falsch. „Ende der Vorfahrtstraße“ ist ein anderes Zeichen: Ab hier gelten wieder die allgemeinen Vorfahrtregeln.",
+   "Falsch. „Vorfahrtstraße“ ist ein anderes Zeichen: Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.",
+   "Falsch. „Andreaskreuz“ ist ein anderes Zeichen: Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
+   "Richtig. Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig."
+  ],
+  "tip": "Spitze nach unten = du wartest.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 205",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "yield",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_yield_anlam",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig.",
+   "Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
+   "Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.",
+   "Ab hier gelten wieder die allgemeinen Vorfahrtregeln."
+  ],
+  "correct_index": 0,
+  "explanation": "Vorfahrt gewähren: Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig.",
+  "rule": "Vorfahrt gewähren: Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig.",
+  "option_notes": [
+   "Richtig. Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig.",
+   "Falsch. Das gilt bei dem Zeichen „Andreaskreuz“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Vorfahrtstraße“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Ende der Vorfahrtstraße“, nicht hier."
+  ],
+  "tip": "Spitze nach unten = du wartest.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 205",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "yield",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_priority_once_ad",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Vorfahrt",
+   "Ende der Vorfahrtstraße",
+   "Vorrang vor dem Gegenverkehr",
+   "Vorrang des Gegenverkehrs"
+  ],
+  "correct_index": 0,
+  "explanation": "Vorfahrt: Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
+  "rule": "Vorfahrt: Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
+  "option_notes": [
+   "Richtig. Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
+   "Falsch. „Ende der Vorfahrtstraße“ ist ein anderes Zeichen: Ab hier gelten wieder die allgemeinen Vorfahrtregeln.",
+   "Falsch. „Vorrang vor dem Gegenverkehr“ ist ein anderes Zeichen: An der Engstelle darfst du vor dem Gegenverkehr fahren.",
+   "Falsch. „Vorrang des Gegenverkehrs“ ist ein anderes Zeichen: An der Engstelle dem Gegenverkehr Vorrang gewähren."
+  ],
+  "tip": "Dicker Pfeil = nur diese eine Kreuzung.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 301",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "priority_once",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_priority_once_anlam",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Ab hier gelten wieder die allgemeinen Vorfahrtregeln.",
+   "Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig.",
+   "An der Engstelle darfst du vor dem Gegenverkehr fahren.",
+   "Vorfahrt nur an der nächsten Kreuzung oder Einmündung."
+  ],
+  "correct_index": 3,
+  "explanation": "Vorfahrt: Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
+  "rule": "Vorfahrt: Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Ende der Vorfahrtstraße“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Vorfahrt gewähren“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Vorrang vor dem Gegenverkehr“, nicht hier.",
+   "Richtig. Vorfahrt nur an der nächsten Kreuzung oder Einmündung."
+  ],
+  "tip": "Dicker Pfeil = nur diese eine Kreuzung.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 301",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "priority_once",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_priority_road_ad",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "STOP",
+   "Vorfahrtstraße",
+   "Andreaskreuz",
+   "Ende der Vorfahrtstraße"
+  ],
+  "correct_index": 1,
+  "explanation": "Vorfahrtstraße: Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.",
+  "rule": "Vorfahrtstraße: Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.",
+  "option_notes": [
+   "Falsch. „STOP“ ist ein anderes Zeichen: An der Haltlinie vollständig anhalten und Vorfahrt gewähren.",
+   "Richtig. Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.",
+   "Falsch. „Andreaskreuz“ ist ein anderes Zeichen: Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
+   "Falsch. „Ende der Vorfahrtstraße“ ist ein anderes Zeichen: Ab hier gelten wieder die allgemeinen Vorfahrtregeln."
+  ],
+  "tip": "Gelbe Raute = Vorfahrt bleibt.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 306",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "priority_road",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_priority_road_anlam",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "An der Haltlinie vollständig anhalten und Vorfahrt gewähren.",
+   "An der Engstelle darfst du vor dem Gegenverkehr fahren.",
+   "Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.",
+   "An der Engstelle dem Gegenverkehr Vorrang gewähren."
+  ],
+  "correct_index": 2,
+  "explanation": "Vorfahrtstraße: Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.",
+  "rule": "Vorfahrtstraße: Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „STOP“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Vorrang vor dem Gegenverkehr“, nicht hier.",
+   "Richtig. Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.",
+   "Falsch. Das gilt bei dem Zeichen „Vorrang des Gegenverkehrs“, nicht hier."
+  ],
+  "tip": "Gelbe Raute = Vorfahrt bleibt.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 306",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "priority_road",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_end_priority_ad",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Andreaskreuz",
+   "Vorfahrt",
+   "Vorrang des Gegenverkehrs",
+   "Ende der Vorfahrtstraße"
+  ],
+  "correct_index": 3,
+  "explanation": "Ende der Vorfahrtstraße: Ab hier gelten wieder die allgemeinen Vorfahrtregeln.",
+  "rule": "Ende der Vorfahrtstraße: Ab hier gelten wieder die allgemeinen Vorfahrtregeln.",
+  "option_notes": [
+   "Falsch. „Andreaskreuz“ ist ein anderes Zeichen: Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
+   "Falsch. „Vorfahrt“ ist ein anderes Zeichen: Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
+   "Falsch. „Vorrang des Gegenverkehrs“ ist ein anderes Zeichen: An der Engstelle dem Gegenverkehr Vorrang gewähren.",
+   "Richtig. Ab hier gelten wieder die allgemeinen Vorfahrtregeln."
+  ],
+  "tip": "Raute durchgestrichen = Vorfahrt vorbei.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 307",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_priority",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_end_priority_anlam",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
+   "An der Haltlinie vollständig anhalten und Vorfahrt gewähren.",
+   "An der Engstelle darfst du vor dem Gegenverkehr fahren.",
+   "Ab hier gelten wieder die allgemeinen Vorfahrtregeln."
+  ],
+  "correct_index": 3,
+  "explanation": "Ende der Vorfahrtstraße: Ab hier gelten wieder die allgemeinen Vorfahrtregeln.",
+  "rule": "Ende der Vorfahrtstraße: Ab hier gelten wieder die allgemeinen Vorfahrtregeln.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Vorfahrt“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „STOP“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Vorrang vor dem Gegenverkehr“, nicht hier.",
+   "Richtig. Ab hier gelten wieder die allgemeinen Vorfahrtregeln."
+  ],
+  "tip": "Raute durchgestrichen = Vorfahrt vorbei.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 307",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_priority",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_oncoming_priority_ad",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "STOP",
+   "Ende der Vorfahrtstraße",
+   "Vorfahrtstraße",
+   "Vorrang des Gegenverkehrs"
+  ],
+  "correct_index": 3,
+  "explanation": "Vorrang des Gegenverkehrs: An der Engstelle dem Gegenverkehr Vorrang gewähren.",
+  "rule": "Vorrang des Gegenverkehrs: An der Engstelle dem Gegenverkehr Vorrang gewähren.",
+  "option_notes": [
+   "Falsch. „STOP“ ist ein anderes Zeichen: An der Haltlinie vollständig anhalten und Vorfahrt gewähren.",
+   "Falsch. „Ende der Vorfahrtstraße“ ist ein anderes Zeichen: Ab hier gelten wieder die allgemeinen Vorfahrtregeln.",
+   "Falsch. „Vorfahrtstraße“ ist ein anderes Zeichen: Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.",
+   "Richtig. An der Engstelle dem Gegenverkehr Vorrang gewähren."
+  ],
+  "tip": "Dein Pfeil ist hier der, der warten muss: rundes Schild = Pflicht.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 208",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "oncoming_priority",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_oncoming_priority_anlam",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "An der Engstelle dem Gegenverkehr Vorrang gewähren.",
+   "An der Engstelle darfst du vor dem Gegenverkehr fahren.",
+   "Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
+   "Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig."
+  ],
+  "correct_index": 0,
+  "explanation": "Vorrang des Gegenverkehrs: An der Engstelle dem Gegenverkehr Vorrang gewähren.",
+  "rule": "Vorrang des Gegenverkehrs: An der Engstelle dem Gegenverkehr Vorrang gewähren.",
+  "option_notes": [
+   "Richtig. An der Engstelle dem Gegenverkehr Vorrang gewähren.",
+   "Falsch. Das gilt bei dem Zeichen „Vorrang vor dem Gegenverkehr“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Vorfahrt“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Vorfahrt gewähren“, nicht hier."
+  ],
+  "tip": "Dein Pfeil ist hier der, der warten muss: rundes Schild = Pflicht.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 208",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "oncoming_priority",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_own_priority_ad",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Vorrang vor dem Gegenverkehr",
+   "Vorfahrt",
+   "Ende der Vorfahrtstraße",
+   "Vorfahrt gewähren"
+  ],
+  "correct_index": 0,
+  "explanation": "Vorrang vor dem Gegenverkehr: An der Engstelle darfst du vor dem Gegenverkehr fahren.",
+  "rule": "Vorrang vor dem Gegenverkehr: An der Engstelle darfst du vor dem Gegenverkehr fahren.",
+  "option_notes": [
+   "Richtig. An der Engstelle darfst du vor dem Gegenverkehr fahren.",
+   "Falsch. „Vorfahrt“ ist ein anderes Zeichen: Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
+   "Falsch. „Ende der Vorfahrtstraße“ ist ein anderes Zeichen: Ab hier gelten wieder die allgemeinen Vorfahrtregeln.",
+   "Falsch. „Vorfahrt gewähren“ ist ein anderes Zeichen: Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig."
+  ],
+  "tip": "Blaues Quadrat = du darfst zuerst.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 308",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "own_priority",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_own_priority_anlam",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "An der Engstelle darfst du vor dem Gegenverkehr fahren.",
+   "Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
+   "Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig.",
+   "Ab hier gelten wieder die allgemeinen Vorfahrtregeln."
+  ],
+  "correct_index": 0,
+  "explanation": "Vorrang vor dem Gegenverkehr: An der Engstelle darfst du vor dem Gegenverkehr fahren.",
+  "rule": "Vorrang vor dem Gegenverkehr: An der Engstelle darfst du vor dem Gegenverkehr fahren.",
+  "option_notes": [
+   "Richtig. An der Engstelle darfst du vor dem Gegenverkehr fahren.",
+   "Falsch. Das gilt bei dem Zeichen „Andreaskreuz“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Vorfahrt gewähren“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Ende der Vorfahrtstraße“, nicht hier."
+  ],
+  "tip": "Blaues Quadrat = du darfst zuerst.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 308",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "own_priority",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_crossbuck_ad",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Vorfahrt",
+   "Vorrang des Gegenverkehrs",
+   "Andreaskreuz",
+   "Vorfahrt gewähren"
+  ],
+  "correct_index": 2,
+  "explanation": "Andreaskreuz: Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
+  "rule": "Andreaskreuz: Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
+  "option_notes": [
+   "Falsch. „Vorfahrt“ ist ein anderes Zeichen: Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
+   "Falsch. „Vorrang des Gegenverkehrs“ ist ein anderes Zeichen: An der Engstelle dem Gegenverkehr Vorrang gewähren.",
+   "Richtig. Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
+   "Falsch. „Vorfahrt gewähren“ ist ein anderes Zeichen: Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig."
+  ],
+  "tip": "Kreuz am Gleis = die Bahn zuerst.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 201",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossbuck",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_crossbuck_anlam",
+  "lesson_id": "de_vor_02",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
+   "An der Engstelle dem Gegenverkehr Vorrang gewähren.",
+   "Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
+   "An der Haltlinie vollständig anhalten und Vorfahrt gewähren."
+  ],
+  "correct_index": 0,
+  "explanation": "Andreaskreuz: Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
+  "rule": "Andreaskreuz: Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
+  "option_notes": [
+   "Richtig. Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
+   "Falsch. Das gilt bei dem Zeichen „Vorrang des Gegenverkehrs“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Vorfahrt“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „STOP“, nicht hier."
+  ],
+  "tip": "Kreuz am Gleis = die Bahn zuerst.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 201",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossbuck",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_warning_ad",
+  "lesson_id": "de_gef_01",
+  "category": "Gefahrenlehre",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Gefahrstelle",
+   "Kreuzung mit Vorfahrt von rechts",
+   "Arbeitsstelle",
+   "Doppelkurve (zunächst rechts)"
+  ],
+  "correct_index": 0,
+  "explanation": "Gefahrstelle: Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen.",
+  "rule": "Gefahrstelle: Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen.",
+  "option_notes": [
+   "Richtig. Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen.",
+   "Falsch. „Kreuzung mit Vorfahrt von rechts“ ist ein anderes Zeichen: An der nächsten Kreuzung gilt rechts vor links.",
+   "Falsch. „Arbeitsstelle“ ist ein anderes Zeichen: Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen.",
+   "Falsch. „Doppelkurve (zunächst rechts)“ ist ein anderes Zeichen: Es folgen mehrere Kurven, die erste nach rechts."
+  ],
+  "tip": "Ausrufezeichen = Zusatzschild lesen.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 101",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "warning",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_warning_anlam",
+  "lesson_id": "de_gef_01",
+  "category": "Gefahrenlehre",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen.",
+   "Die Fahrbahn wird auf der rechten Seite schmaler.",
+   "Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern.",
+   "Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang."
+  ],
+  "correct_index": 0,
+  "explanation": "Gefahrstelle: Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen.",
+  "rule": "Gefahrstelle: Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen.",
+  "option_notes": [
+   "Richtig. Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen.",
+   "Falsch. Das gilt bei dem Zeichen „Einseitig verengte Fahrbahn (rechts)“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Kurve (rechts)“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Bahnübergang“, nicht hier."
+  ],
+  "tip": "Ausrufezeichen = Zusatzschild lesen.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 101",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "warning",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_crossroads_ad",
+  "lesson_id": "de_vor_01",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Wildwechsel",
+   "Kreuzung mit Vorfahrt von rechts",
+   "Steigung",
+   "Stau"
+  ],
+  "correct_index": 1,
+  "explanation": "Kreuzung mit Vorfahrt von rechts: An der nächsten Kreuzung gilt rechts vor links.",
+  "rule": "Kreuzung mit Vorfahrt von rechts: An der nächsten Kreuzung gilt rechts vor links.",
+  "option_notes": [
+   "Falsch. „Wildwechsel“ ist ein anderes Zeichen: Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
+   "Richtig. An der nächsten Kreuzung gilt rechts vor links.",
+   "Falsch. „Steigung“ ist ein anderes Zeichen: Starke Steigung: rechtzeitig zurückschalten.",
+   "Falsch. „Stau“ ist ein anderes Zeichen: Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen."
+  ],
+  "tip": "Schräges Kreuz = rechts vor links.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 102",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossroads",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_crossroads_anlam",
+  "lesson_id": "de_vor_01",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+   "Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
+   "Es folgt eine Ampel, die man eventuell spät sieht.",
+   "An der nächsten Kreuzung gilt rechts vor links."
+  ],
+  "correct_index": 3,
+  "explanation": "Kreuzung mit Vorfahrt von rechts: An der nächsten Kreuzung gilt rechts vor links.",
+  "rule": "Kreuzung mit Vorfahrt von rechts: An der nächsten Kreuzung gilt rechts vor links.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Seitenwind“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Wildwechsel“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Lichtzeichenanlage“, nicht hier.",
+   "Richtig. An der nächsten Kreuzung gilt rechts vor links."
+  ],
+  "tip": "Schräges Kreuz = rechts vor links.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 102",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossroads",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_curve_right_ad",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Wildwechsel",
+   "Seitenwind",
+   "Steigung",
+   "Kurve (rechts)"
+  ],
+  "correct_index": 3,
+  "explanation": "Kurve (rechts): Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern.",
+  "rule": "Kurve (rechts): Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern.",
+  "option_notes": [
+   "Falsch. „Wildwechsel“ ist ein anderes Zeichen: Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
+   "Falsch. „Seitenwind“ ist ein anderes Zeichen: Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+   "Falsch. „Steigung“ ist ein anderes Zeichen: Starke Steigung: rechtzeitig zurückschalten.",
+   "Richtig. Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern."
+  ],
+  "tip": "Pfeilrichtung = Kurvenrichtung.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 103-20",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "curve_right",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_curve_right_anlam",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern.",
+   "Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken.",
+   "Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+   "Mit kreuzenden oder einfahrenden Radfahrern rechnen."
+  ],
+  "correct_index": 0,
+  "explanation": "Kurve (rechts): Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern.",
+  "rule": "Kurve (rechts): Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern.",
+  "option_notes": [
+   "Richtig. Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern.",
+   "Falsch. Das gilt bei dem Zeichen „Schleuder- oder Rutschgefahr“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Seitenwind“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Radverkehr“, nicht hier."
+  ],
+  "tip": "Pfeilrichtung = Kurvenrichtung.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 103-20",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "curve_right",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_double_curve_ad",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Kinder",
+   "Doppelkurve (zunächst rechts)",
+   "Fußgänger",
+   "Stau"
+  ],
+  "correct_index": 1,
+  "explanation": "Doppelkurve (zunächst rechts): Es folgen mehrere Kurven, die erste nach rechts.",
+  "rule": "Doppelkurve (zunächst rechts): Es folgen mehrere Kurven, die erste nach rechts.",
+  "option_notes": [
+   "Falsch. „Kinder“ ist ein anderes Zeichen: Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein.",
+   "Richtig. Es folgen mehrere Kurven, die erste nach rechts.",
+   "Falsch. „Fußgänger“ ist ein anderes Zeichen: Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+   "Falsch. „Stau“ ist ein anderes Zeichen: Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen."
+  ],
+  "tip": "Der untere Knick zeigt die erste Kurve.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 105-20",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "double_curve",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_double_curve_anlam",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Mit kreuzenden oder einfahrenden Radfahrern rechnen.",
+   "An der nächsten Kreuzung gilt rechts vor links.",
+   "Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken.",
+   "Es folgen mehrere Kurven, die erste nach rechts."
+  ],
+  "correct_index": 3,
+  "explanation": "Doppelkurve (zunächst rechts): Es folgen mehrere Kurven, die erste nach rechts.",
+  "rule": "Doppelkurve (zunächst rechts): Es folgen mehrere Kurven, die erste nach rechts.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Radverkehr“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Kreuzung mit Vorfahrt von rechts“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Schleuder- oder Rutschgefahr“, nicht hier.",
+   "Richtig. Es folgen mehrere Kurven, die erste nach rechts."
+  ],
+  "tip": "Der untere Knick zeigt die erste Kurve.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 105-20",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "double_curve",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_steep_down_ad",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Unebene Fahrbahn",
+   "Gefälle",
+   "Stau",
+   "Kinder"
+  ],
+  "correct_index": 1,
+  "explanation": "Gefälle: Starkes Gefälle: rechtzeitig einen niedrigeren Gang wählen.",
+  "rule": "Gefälle: Starkes Gefälle: rechtzeitig einen niedrigeren Gang wählen.",
+  "option_notes": [
+   "Falsch. „Unebene Fahrbahn“ ist ein anderes Zeichen: Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
+   "Richtig. Starkes Gefälle: rechtzeitig einen niedrigeren Gang wählen.",
+   "Falsch. „Stau“ ist ein anderes Zeichen: Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.",
+   "Falsch. „Kinder“ ist ein anderes Zeichen: Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein."
+  ],
+  "tip": "Linie fällt nach rechts = bergab.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 108",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "steep_down",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_steep_down_anlam",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
+   "Starkes Gefälle: rechtzeitig einen niedrigeren Gang wählen.",
+   "Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+   "Die Fahrbahn wird auf beiden Seiten schmaler."
+  ],
+  "correct_index": 1,
+  "explanation": "Gefälle: Starkes Gefälle: rechtzeitig einen niedrigeren Gang wählen.",
+  "rule": "Gefälle: Starkes Gefälle: rechtzeitig einen niedrigeren Gang wählen.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Unebene Fahrbahn“, nicht hier.",
+   "Richtig. Starkes Gefälle: rechtzeitig einen niedrigeren Gang wählen.",
+   "Falsch. Das gilt bei dem Zeichen „Seitenwind“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verengte Fahrbahn“, nicht hier."
+  ],
+  "tip": "Linie fällt nach rechts = bergab.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 108",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "steep_down",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_steep_up_ad",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Steigung",
+   "Lichtzeichenanlage",
+   "Verengte Fahrbahn",
+   "Arbeitsstelle"
+  ],
+  "correct_index": 0,
+  "explanation": "Steigung: Starke Steigung: rechtzeitig zurückschalten.",
+  "rule": "Steigung: Starke Steigung: rechtzeitig zurückschalten.",
+  "option_notes": [
+   "Richtig. Starke Steigung: rechtzeitig zurückschalten.",
+   "Falsch. „Lichtzeichenanlage“ ist ein anderes Zeichen: Es folgt eine Ampel, die man eventuell spät sieht.",
+   "Falsch. „Verengte Fahrbahn“ ist ein anderes Zeichen: Die Fahrbahn wird auf beiden Seiten schmaler.",
+   "Falsch. „Arbeitsstelle“ ist ein anderes Zeichen: Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen."
+  ],
+  "tip": "Linie steigt nach rechts = bergauf.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 110",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "steep_up",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_steep_up_anlam",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+   "Starke Steigung: rechtzeitig zurückschalten.",
+   "Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+   "Die Fahrbahn wird ab hier in beiden Richtungen befahren."
+  ],
+  "correct_index": 1,
+  "explanation": "Steigung: Starke Steigung: rechtzeitig zurückschalten.",
+  "rule": "Steigung: Starke Steigung: rechtzeitig zurückschalten.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Seitenwind“, nicht hier.",
+   "Richtig. Starke Steigung: rechtzeitig zurückschalten.",
+   "Falsch. Das gilt bei dem Zeichen „Fußgänger“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Gegenverkehr“, nicht hier."
+  ],
+  "tip": "Linie steigt nach rechts = bergauf.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 110",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "steep_up",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_uneven_ad",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Gefahrstelle",
+   "Unebene Fahrbahn",
+   "Einseitig verengte Fahrbahn (rechts)",
+   "Fußgänger"
+  ],
+  "correct_index": 1,
+  "explanation": "Unebene Fahrbahn: Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
+  "rule": "Unebene Fahrbahn: Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
+  "option_notes": [
+   "Falsch. „Gefahrstelle“ ist ein anderes Zeichen: Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen.",
+   "Richtig. Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
+   "Falsch. „Einseitig verengte Fahrbahn (rechts)“ ist ein anderes Zeichen: Die Fahrbahn wird auf der rechten Seite schmaler.",
+   "Falsch. „Fußgänger“ ist ein anderes Zeichen: Mit Fußgängern auf oder an der Fahrbahn rechnen."
+  ],
+  "tip": "Zwei Hügel = holprig.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 112",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "uneven",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_uneven_anlam",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
+   "Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
+   "Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+   "Die Fahrbahn wird auf der rechten Seite schmaler."
+  ],
+  "correct_index": 0,
+  "explanation": "Unebene Fahrbahn: Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
+  "rule": "Unebene Fahrbahn: Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
+  "option_notes": [
+   "Richtig. Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
+   "Falsch. Das gilt bei dem Zeichen „Wildwechsel“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Fußgänger“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Einseitig verengte Fahrbahn (rechts)“, nicht hier."
+  ],
+  "tip": "Zwei Hügel = holprig.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 112",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "uneven",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_slippery_ad",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Radverkehr",
+   "Lichtzeichenanlage",
+   "Schleuder- oder Rutschgefahr",
+   "Kurve (rechts)"
+  ],
+  "correct_index": 2,
+  "explanation": "Schleuder- oder Rutschgefahr: Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken.",
+  "rule": "Schleuder- oder Rutschgefahr: Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken.",
+  "option_notes": [
+   "Falsch. „Radverkehr“ ist ein anderes Zeichen: Mit kreuzenden oder einfahrenden Radfahrern rechnen.",
+   "Falsch. „Lichtzeichenanlage“ ist ein anderes Zeichen: Es folgt eine Ampel, die man eventuell spät sieht.",
+   "Richtig. Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken.",
+   "Falsch. „Kurve (rechts)“ ist ein anderes Zeichen: Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern."
+  ],
+  "tip": "Schlangenlinien = das Auto rutscht.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 114",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "slippery",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_slippery_anlam",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Die Fahrbahn wird auf beiden Seiten schmaler.",
+   "Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen.",
+   "Die Fahrbahn wird auf der rechten Seite schmaler.",
+   "Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken."
+  ],
+  "correct_index": 3,
+  "explanation": "Schleuder- oder Rutschgefahr: Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken.",
+  "rule": "Schleuder- oder Rutschgefahr: Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Verengte Fahrbahn“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Arbeitsstelle“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Einseitig verengte Fahrbahn (rechts)“, nicht hier.",
+   "Richtig. Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken."
+  ],
+  "tip": "Schlangenlinien = das Auto rutscht.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 114",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "slippery",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_crosswind_ad",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Steigung",
+   "Seitenwind",
+   "Radverkehr",
+   "Wildwechsel"
+  ],
+  "correct_index": 1,
+  "explanation": "Seitenwind: Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+  "rule": "Seitenwind: Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+  "option_notes": [
+   "Falsch. „Steigung“ ist ein anderes Zeichen: Starke Steigung: rechtzeitig zurückschalten.",
+   "Richtig. Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+   "Falsch. „Radverkehr“ ist ein anderes Zeichen: Mit kreuzenden oder einfahrenden Radfahrern rechnen.",
+   "Falsch. „Wildwechsel“ ist ein anderes Zeichen: Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen."
+  ],
+  "tip": "Windsack = Lenkrad fest.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 117",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crosswind",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_crosswind_anlam",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+   "Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken.",
+   "Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
+   "Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen."
+  ],
+  "correct_index": 0,
+  "explanation": "Seitenwind: Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+  "rule": "Seitenwind: Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+  "option_notes": [
+   "Richtig. Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+   "Falsch. Das gilt bei dem Zeichen „Schleuder- oder Rutschgefahr“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Wildwechsel“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Arbeitsstelle“, nicht hier."
+  ],
+  "tip": "Windsack = Lenkrad fest.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 117",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crosswind",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_narrow_ad",
+  "lesson_id": "de_bes_04",
+  "category": "Besondere Situationen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Gefälle",
+   "Gegenverkehr",
+   "Fußgänger",
+   "Verengte Fahrbahn"
+  ],
+  "correct_index": 3,
+  "explanation": "Verengte Fahrbahn: Die Fahrbahn wird auf beiden Seiten schmaler.",
+  "rule": "Verengte Fahrbahn: Die Fahrbahn wird auf beiden Seiten schmaler.",
+  "option_notes": [
+   "Falsch. „Gefälle“ ist ein anderes Zeichen: Starkes Gefälle: rechtzeitig einen niedrigeren Gang wählen.",
+   "Falsch. „Gegenverkehr“ ist ein anderes Zeichen: Die Fahrbahn wird ab hier in beiden Richtungen befahren.",
+   "Falsch. „Fußgänger“ ist ein anderes Zeichen: Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+   "Richtig. Die Fahrbahn wird auf beiden Seiten schmaler."
+  ],
+  "tip": "Beide Linien rücken nach innen.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 120",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "narrow",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_narrow_anlam",
+  "lesson_id": "de_bes_04",
+  "category": "Besondere Situationen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Es folgt eine Ampel, die man eventuell spät sieht.",
+   "Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken.",
+   "Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+   "Die Fahrbahn wird auf beiden Seiten schmaler."
+  ],
+  "correct_index": 3,
+  "explanation": "Verengte Fahrbahn: Die Fahrbahn wird auf beiden Seiten schmaler.",
+  "rule": "Verengte Fahrbahn: Die Fahrbahn wird auf beiden Seiten schmaler.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Lichtzeichenanlage“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Schleuder- oder Rutschgefahr“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Fußgänger“, nicht hier.",
+   "Richtig. Die Fahrbahn wird auf beiden Seiten schmaler."
+  ],
+  "tip": "Beide Linien rücken nach innen.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 120",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "narrow",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_narrow_right_ad",
+  "lesson_id": "de_bes_04",
+  "category": "Besondere Situationen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Radverkehr",
+   "Unebene Fahrbahn",
+   "Stau",
+   "Einseitig verengte Fahrbahn (rechts)"
+  ],
+  "correct_index": 3,
+  "explanation": "Einseitig verengte Fahrbahn (rechts): Die Fahrbahn wird auf der rechten Seite schmaler.",
+  "rule": "Einseitig verengte Fahrbahn (rechts): Die Fahrbahn wird auf der rechten Seite schmaler.",
+  "option_notes": [
+   "Falsch. „Radverkehr“ ist ein anderes Zeichen: Mit kreuzenden oder einfahrenden Radfahrern rechnen.",
+   "Falsch. „Unebene Fahrbahn“ ist ein anderes Zeichen: Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
+   "Falsch. „Stau“ ist ein anderes Zeichen: Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.",
+   "Richtig. Die Fahrbahn wird auf der rechten Seite schmaler."
+  ],
+  "tip": "Nur die geknickte Seite wird eng.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 121-10",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "narrow_right",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_narrow_right_anlam",
+  "lesson_id": "de_bes_04",
+  "category": "Besondere Situationen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
+   "Die Fahrbahn wird auf der rechten Seite schmaler.",
+   "Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern.",
+   "Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen."
+  ],
+  "correct_index": 1,
+  "explanation": "Einseitig verengte Fahrbahn (rechts): Die Fahrbahn wird auf der rechten Seite schmaler.",
+  "rule": "Einseitig verengte Fahrbahn (rechts): Die Fahrbahn wird auf der rechten Seite schmaler.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Unebene Fahrbahn“, nicht hier.",
+   "Richtig. Die Fahrbahn wird auf der rechten Seite schmaler.",
+   "Falsch. Das gilt bei dem Zeichen „Kurve (rechts)“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Gefahrstelle“, nicht hier."
+  ],
+  "tip": "Nur die geknickte Seite wird eng.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 121-10",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "narrow_right",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_road_works_ad",
+  "lesson_id": "de_bes_04",
+  "category": "Besondere Situationen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Kurve (rechts)",
+   "Gefälle",
+   "Arbeitsstelle",
+   "Radverkehr"
+  ],
+  "correct_index": 2,
+  "explanation": "Arbeitsstelle: Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen.",
+  "rule": "Arbeitsstelle: Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen.",
+  "option_notes": [
+   "Falsch. „Kurve (rechts)“ ist ein anderes Zeichen: Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern.",
+   "Falsch. „Gefälle“ ist ein anderes Zeichen: Starkes Gefälle: rechtzeitig einen niedrigeren Gang wählen.",
+   "Richtig. Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen.",
+   "Falsch. „Radverkehr“ ist ein anderes Zeichen: Mit kreuzenden oder einfahrenden Radfahrern rechnen."
+  ],
+  "tip": "Mann mit Schaufel = Baustelle.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 123",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "road_works",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_road_works_anlam",
+  "lesson_id": "de_bes_04",
+  "category": "Besondere Situationen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Es folgen mehrere Kurven, die erste nach rechts.",
+   "Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen.",
+   "Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen.",
+   "Starke Steigung: rechtzeitig zurückschalten."
+  ],
+  "correct_index": 1,
+  "explanation": "Arbeitsstelle: Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen.",
+  "rule": "Arbeitsstelle: Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Doppelkurve (zunächst rechts)“, nicht hier.",
+   "Richtig. Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen.",
+   "Falsch. Das gilt bei dem Zeichen „Gefahrstelle“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Steigung“, nicht hier."
+  ],
+  "tip": "Mann mit Schaufel = Baustelle.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 123",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "road_works",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_queue_ad",
+  "lesson_id": "de_bes_02",
+  "category": "Besondere Situationen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Seitenwind",
+   "Einseitig verengte Fahrbahn (rechts)",
+   "Kreuzung mit Vorfahrt von rechts",
+   "Stau"
+  ],
+  "correct_index": 3,
+  "explanation": "Stau: Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.",
+  "rule": "Stau: Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.",
+  "option_notes": [
+   "Falsch. „Seitenwind“ ist ein anderes Zeichen: Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+   "Falsch. „Einseitig verengte Fahrbahn (rechts)“ ist ein anderes Zeichen: Die Fahrbahn wird auf der rechten Seite schmaler.",
+   "Falsch. „Kreuzung mit Vorfahrt von rechts“ ist ein anderes Zeichen: An der nächsten Kreuzung gilt rechts vor links.",
+   "Richtig. Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen."
+  ],
+  "tip": "Autos hintereinander = Stauende.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 124",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "queue",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_queue_anlam",
+  "lesson_id": "de_bes_02",
+  "category": "Besondere Situationen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.",
+   "Starkes Gefälle: rechtzeitig einen niedrigeren Gang wählen.",
+   "Die Fahrbahn wird auf beiden Seiten schmaler.",
+   "Die Fahrbahn wird auf der rechten Seite schmaler."
+  ],
+  "correct_index": 0,
+  "explanation": "Stau: Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.",
+  "rule": "Stau: Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.",
+  "option_notes": [
+   "Richtig. Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.",
+   "Falsch. Das gilt bei dem Zeichen „Gefälle“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verengte Fahrbahn“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Einseitig verengte Fahrbahn (rechts)“, nicht hier."
+  ],
+  "tip": "Autos hintereinander = Stauende.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 124",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "queue",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_two_way_ad",
+  "lesson_id": "de_gef_01",
+  "category": "Gefahrenlehre",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Gegenverkehr",
+   "Fußgänger",
+   "Steigung",
+   "Lichtzeichenanlage"
+  ],
+  "correct_index": 0,
+  "explanation": "Gegenverkehr: Die Fahrbahn wird ab hier in beiden Richtungen befahren.",
+  "rule": "Gegenverkehr: Die Fahrbahn wird ab hier in beiden Richtungen befahren.",
+  "option_notes": [
+   "Richtig. Die Fahrbahn wird ab hier in beiden Richtungen befahren.",
+   "Falsch. „Fußgänger“ ist ein anderes Zeichen: Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+   "Falsch. „Steigung“ ist ein anderes Zeichen: Starke Steigung: rechtzeitig zurückschalten.",
+   "Falsch. „Lichtzeichenanlage“ ist ein anderes Zeichen: Es folgt eine Ampel, die man eventuell spät sieht."
+  ],
+  "tip": "Zwei Pfeile = es kommt dir jemand entgegen.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 125",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "two_way",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_two_way_anlam",
+  "lesson_id": "de_gef_01",
+  "category": "Gefahrenlehre",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang.",
+   "Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+   "Starke Steigung: rechtzeitig zurückschalten.",
+   "Die Fahrbahn wird ab hier in beiden Richtungen befahren."
+  ],
+  "correct_index": 3,
+  "explanation": "Gegenverkehr: Die Fahrbahn wird ab hier in beiden Richtungen befahren.",
+  "rule": "Gegenverkehr: Die Fahrbahn wird ab hier in beiden Richtungen befahren.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Bahnübergang“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Fußgänger“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Steigung“, nicht hier.",
+   "Richtig. Die Fahrbahn wird ab hier in beiden Richtungen befahren."
+  ],
+  "tip": "Zwei Pfeile = es kommt dir jemand entgegen.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 125",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "two_way",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_traffic_lights_ad",
+  "lesson_id": "de_vor_03",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Schleuder- oder Rutschgefahr",
+   "Lichtzeichenanlage",
+   "Bahnübergang",
+   "Kinder"
+  ],
+  "correct_index": 1,
+  "explanation": "Lichtzeichenanlage: Es folgt eine Ampel, die man eventuell spät sieht.",
+  "rule": "Lichtzeichenanlage: Es folgt eine Ampel, die man eventuell spät sieht.",
+  "option_notes": [
+   "Falsch. „Schleuder- oder Rutschgefahr“ ist ein anderes Zeichen: Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken.",
+   "Richtig. Es folgt eine Ampel, die man eventuell spät sieht.",
+   "Falsch. „Bahnübergang“ ist ein anderes Zeichen: Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang.",
+   "Falsch. „Kinder“ ist ein anderes Zeichen: Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein."
+  ],
+  "tip": "Drei Lichter = Ampel voraus.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 131",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "traffic_lights",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_traffic_lights_anlam",
+  "lesson_id": "de_vor_03",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen.",
+   "Starke Steigung: rechtzeitig zurückschalten.",
+   "Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern.",
+   "Es folgt eine Ampel, die man eventuell spät sieht."
+  ],
+  "correct_index": 3,
+  "explanation": "Lichtzeichenanlage: Es folgt eine Ampel, die man eventuell spät sieht.",
+  "rule": "Lichtzeichenanlage: Es folgt eine Ampel, die man eventuell spät sieht.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Arbeitsstelle“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Steigung“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Kurve (rechts)“, nicht hier.",
+   "Richtig. Es folgt eine Ampel, die man eventuell spät sieht."
+  ],
+  "tip": "Drei Lichter = Ampel voraus.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 131",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "traffic_lights",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_pedestrians_ad",
+  "lesson_id": "de_gef_03",
+  "category": "Gefahrenlehre",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Einseitig verengte Fahrbahn (rechts)",
+   "Fußgänger",
+   "Gegenverkehr",
+   "Gefälle"
+  ],
+  "correct_index": 1,
+  "explanation": "Fußgänger: Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+  "rule": "Fußgänger: Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+  "option_notes": [
+   "Falsch. „Einseitig verengte Fahrbahn (rechts)“ ist ein anderes Zeichen: Die Fahrbahn wird auf der rechten Seite schmaler.",
+   "Richtig. Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+   "Falsch. „Gegenverkehr“ ist ein anderes Zeichen: Die Fahrbahn wird ab hier in beiden Richtungen befahren.",
+   "Falsch. „Gefälle“ ist ein anderes Zeichen: Starkes Gefälle: rechtzeitig einen niedrigeren Gang wählen."
+  ],
+  "tip": "Dreieck warnt, blaues Quadrat zeigt den Überweg.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 133-10",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "pedestrians",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_pedestrians_anlam",
+  "lesson_id": "de_gef_03",
+  "category": "Gefahrenlehre",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.",
+   "Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen.",
+   "Starke Steigung: rechtzeitig zurückschalten.",
+   "Mit Fußgängern auf oder an der Fahrbahn rechnen."
+  ],
+  "correct_index": 3,
+  "explanation": "Fußgänger: Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+  "rule": "Fußgänger: Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Stau“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Gefahrstelle“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Steigung“, nicht hier.",
+   "Richtig. Mit Fußgängern auf oder an der Fahrbahn rechnen."
+  ],
+  "tip": "Dreieck warnt, blaues Quadrat zeigt den Überweg.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 133-10",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "pedestrians",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_children_ad",
+  "lesson_id": "de_gef_03",
+  "category": "Gefahrenlehre",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Doppelkurve (zunächst rechts)",
+   "Kinder",
+   "Wildwechsel",
+   "Fußgänger"
+  ],
+  "correct_index": 1,
+  "explanation": "Kinder: Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein.",
+  "rule": "Kinder: Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein.",
+  "option_notes": [
+   "Falsch. „Doppelkurve (zunächst rechts)“ ist ein anderes Zeichen: Es folgen mehrere Kurven, die erste nach rechts.",
+   "Richtig. Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein.",
+   "Falsch. „Wildwechsel“ ist ein anderes Zeichen: Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
+   "Falsch. „Fußgänger“ ist ein anderes Zeichen: Mit Fußgängern auf oder an der Fahrbahn rechnen."
+  ],
+  "tip": "Kinder = Fuß über der Bremse.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 136-10",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "children",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_children_anlam",
+  "lesson_id": "de_gef_03",
+  "category": "Gefahrenlehre",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.",
+   "Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein.",
+   "Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+   "Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern."
+  ],
+  "correct_index": 1,
+  "explanation": "Kinder: Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein.",
+  "rule": "Kinder: Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Stau“, nicht hier.",
+   "Richtig. Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein.",
+   "Falsch. Das gilt bei dem Zeichen „Seitenwind“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Kurve (rechts)“, nicht hier."
+  ],
+  "tip": "Kinder = Fuß über der Bremse.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 136-10",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "children",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_cyclists_ad",
+  "lesson_id": "de_gef_03",
+  "category": "Gefahrenlehre",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Kreuzung mit Vorfahrt von rechts",
+   "Radverkehr",
+   "Seitenwind",
+   "Kinder"
+  ],
+  "correct_index": 1,
+  "explanation": "Radverkehr: Mit kreuzenden oder einfahrenden Radfahrern rechnen.",
+  "rule": "Radverkehr: Mit kreuzenden oder einfahrenden Radfahrern rechnen.",
+  "option_notes": [
+   "Falsch. „Kreuzung mit Vorfahrt von rechts“ ist ein anderes Zeichen: An der nächsten Kreuzung gilt rechts vor links.",
+   "Richtig. Mit kreuzenden oder einfahrenden Radfahrern rechnen.",
+   "Falsch. „Seitenwind“ ist ein anderes Zeichen: Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+   "Falsch. „Kinder“ ist ein anderes Zeichen: Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein."
+  ],
+  "tip": "Rad im Dreieck = Warnung, im Kreis = Regel.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 138-10",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cyclists",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_cyclists_anlam",
+  "lesson_id": "de_gef_03",
+  "category": "Gefahrenlehre",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Mit kreuzenden oder einfahrenden Radfahrern rechnen.",
+   "Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+   "Die Fahrbahn wird ab hier in beiden Richtungen befahren.",
+   "Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken."
+  ],
+  "correct_index": 0,
+  "explanation": "Radverkehr: Mit kreuzenden oder einfahrenden Radfahrern rechnen.",
+  "rule": "Radverkehr: Mit kreuzenden oder einfahrenden Radfahrern rechnen.",
+  "option_notes": [
+   "Richtig. Mit kreuzenden oder einfahrenden Radfahrern rechnen.",
+   "Falsch. Das gilt bei dem Zeichen „Fußgänger“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Gegenverkehr“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Schleuder- oder Rutschgefahr“, nicht hier."
+  ],
+  "tip": "Rad im Dreieck = Warnung, im Kreis = Regel.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 138-10",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cyclists",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_deer_ad",
+  "lesson_id": "de_gef_01",
+  "category": "Gefahrenlehre",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Unebene Fahrbahn",
+   "Kreuzung mit Vorfahrt von rechts",
+   "Wildwechsel",
+   "Steigung"
+  ],
+  "correct_index": 2,
+  "explanation": "Wildwechsel: Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
+  "rule": "Wildwechsel: Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
+  "option_notes": [
+   "Falsch. „Unebene Fahrbahn“ ist ein anderes Zeichen: Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
+   "Falsch. „Kreuzung mit Vorfahrt von rechts“ ist ein anderes Zeichen: An der nächsten Kreuzung gilt rechts vor links.",
+   "Richtig. Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
+   "Falsch. „Steigung“ ist ein anderes Zeichen: Starke Steigung: rechtzeitig zurückschalten."
+  ],
+  "tip": "Ein Reh kommt selten allein.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 142-10",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "deer",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_deer_anlam",
+  "lesson_id": "de_gef_01",
+  "category": "Gefahrenlehre",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+   "Die Fahrbahn wird auf beiden Seiten schmaler.",
+   "Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
+   "Mit kreuzenden oder einfahrenden Radfahrern rechnen."
+  ],
+  "correct_index": 2,
+  "explanation": "Wildwechsel: Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
+  "rule": "Wildwechsel: Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Seitenwind“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verengte Fahrbahn“, nicht hier.",
+   "Richtig. Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
+   "Falsch. Das gilt bei dem Zeichen „Radverkehr“, nicht hier."
+  ],
+  "tip": "Ein Reh kommt selten allein.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 142-10",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "deer",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_level_crossing_ad",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Kinder",
+   "Bahnübergang",
+   "Fußgänger",
+   "Unebene Fahrbahn"
+  ],
+  "correct_index": 1,
+  "explanation": "Bahnübergang: Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang.",
+  "rule": "Bahnübergang: Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang.",
+  "option_notes": [
+   "Falsch. „Kinder“ ist ein anderes Zeichen: Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein.",
+   "Richtig. Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang.",
+   "Falsch. „Fußgänger“ ist ein anderes Zeichen: Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+   "Falsch. „Unebene Fahrbahn“ ist ein anderes Zeichen: Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten."
+  ],
+  "tip": "Zug im Dreieck = Gleis voraus.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 151",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "level_crossing",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_level_crossing_anlam",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Es folgen mehrere Kurven, die erste nach rechts.",
+   "Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.",
+   "Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen.",
+   "Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang."
+  ],
+  "correct_index": 3,
+  "explanation": "Bahnübergang: Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang.",
+  "rule": "Bahnübergang: Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Doppelkurve (zunächst rechts)“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Stau“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Arbeitsstelle“, nicht hier.",
+   "Richtig. Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang."
+  ],
+  "tip": "Zug im Dreieck = Gleis voraus.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 151",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "level_crossing",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_closed_ad",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Verbot für Fahrzeuge aller Art",
+   "Tatsächliche Höhe",
+   "Überholverbot für Kraftfahrzeuge aller Art",
+   "Verbot für Radverkehr"
+  ],
+  "correct_index": 0,
+  "explanation": "Verbot für Fahrzeuge aller Art: Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.",
+  "rule": "Verbot für Fahrzeuge aller Art: Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.",
+  "option_notes": [
+   "Richtig. Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.",
+   "Falsch. „Tatsächliche Höhe“ ist ein anderes Zeichen: Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+   "Falsch. „Überholverbot für Kraftfahrzeuge aller Art“ ist ein anderes Zeichen: Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.",
+   "Falsch. „Verbot für Radverkehr“ ist ein anderes Zeichen: Radfahrer dürfen hier nicht fahren."
+  ],
+  "tip": "Leerer Kreis = für alle Fahrzeuge zu.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 250",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "closed",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_closed_anlam",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Fußgänger dürfen diesen Weg nicht benutzen.",
+   "Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+   "Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.",
+   "Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden."
+  ],
+  "correct_index": 2,
+  "explanation": "Verbot für Fahrzeuge aller Art: Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.",
+  "rule": "Verbot für Fahrzeuge aller Art: Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Fußgänger“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot des Unterschreitens des Mindestabstandes“, nicht hier.",
+   "Richtig. Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.",
+   "Falsch. Das gilt bei dem Zeichen „Überholverbot für Kraftfahrzeuge aller Art“, nicht hier."
+  ],
+  "tip": "Leerer Kreis = für alle Fahrzeuge zu.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 250",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "closed",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_cars_ad",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Verbot des Unterschreitens des Mindestabstandes",
+   "Verbot für Kraftwagen",
+   "Tatsächliche Höhe",
+   "Verbot für Kraftfahrzeuge über 3,5 t"
+  ],
+  "correct_index": 1,
+  "explanation": "Verbot für Kraftwagen: Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren.",
+  "rule": "Verbot für Kraftwagen: Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren.",
+  "option_notes": [
+   "Falsch. „Verbot des Unterschreitens des Mindestabstandes“ ist ein anderes Zeichen: Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+   "Richtig. Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren.",
+   "Falsch. „Tatsächliche Höhe“ ist ein anderes Zeichen: Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+   "Falsch. „Verbot für Kraftfahrzeuge über 3,5 t“ ist ein anderes Zeichen: Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse."
+  ],
+  "tip": "Was im roten Kreis steht, bleibt draußen.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 251",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_cars",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_cars_anlam",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Verboten für Fahrzeuge, deren tatsächliche Masse mit Ladung über dem Wert liegt.",
+   "Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+   "Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+   "Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren."
+  ],
+  "correct_index": 3,
+  "explanation": "Verbot für Kraftwagen: Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren.",
+  "rule": "Verbot für Kraftwagen: Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Tatsächliche Masse“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot des Unterschreitens des Mindestabstandes“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Tatsächliche Höhe“, nicht hier.",
+   "Richtig. Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren."
+  ],
+  "tip": "Was im roten Kreis steht, bleibt draußen.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 251",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_cars",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_trucks_ad",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Verbot für Radverkehr",
+   "Verbot für Kraftfahrzeuge über 3,5 t",
+   "Verbot für Krafträder",
+   "Überholverbot für Kraftfahrzeuge über 3,5 t"
+  ],
+  "correct_index": 1,
+  "explanation": "Verbot für Kraftfahrzeuge über 3,5 t: Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
+  "rule": "Verbot für Kraftfahrzeuge über 3,5 t: Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
+  "option_notes": [
+   "Falsch. „Verbot für Radverkehr“ ist ein anderes Zeichen: Radfahrer dürfen hier nicht fahren.",
+   "Richtig. Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
+   "Falsch. „Verbot für Krafträder“ ist ein anderes Zeichen: Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren.",
+   "Falsch. „Überholverbot für Kraftfahrzeuge über 3,5 t“ ist ein anderes Zeichen: Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es."
+  ],
+  "tip": "Lkw im Kreis = über 3,5 t nicht.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 253",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_trucks",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_trucks_anlam",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
+   "Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.",
+   "Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+   "Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben."
+  ],
+  "correct_index": 0,
+  "explanation": "Verbot für Kraftfahrzeuge über 3,5 t: Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
+  "rule": "Verbot für Kraftfahrzeuge über 3,5 t: Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
+  "option_notes": [
+   "Richtig. Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
+   "Falsch. Das gilt bei dem Zeichen „Überholverbot für Kraftfahrzeuge aller Art“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Tatsächliche Breite“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Tatsächliche Höhe“, nicht hier."
+  ],
+  "tip": "Lkw im Kreis = über 3,5 t nicht.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 253",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_trucks",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_bikes_ad",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Verbot für Fahrzeuge aller Art",
+   "Verbot für Fußgänger",
+   "Tatsächliche Höhe",
+   "Verbot für Radverkehr"
+  ],
+  "correct_index": 3,
+  "explanation": "Verbot für Radverkehr: Radfahrer dürfen hier nicht fahren.",
+  "rule": "Verbot für Radverkehr: Radfahrer dürfen hier nicht fahren.",
+  "option_notes": [
+   "Falsch. „Verbot für Fahrzeuge aller Art“ ist ein anderes Zeichen: Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.",
+   "Falsch. „Verbot für Fußgänger“ ist ein anderes Zeichen: Fußgänger dürfen diesen Weg nicht benutzen.",
+   "Falsch. „Tatsächliche Höhe“ ist ein anderes Zeichen: Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+   "Richtig. Radfahrer dürfen hier nicht fahren."
+  ],
+  "tip": "Roter Rand = Rad verboten, blau = Radweg.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 254",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_bikes",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_bikes_anlam",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren.",
+   "Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.",
+   "Radfahrer dürfen hier nicht fahren.",
+   "Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es."
+  ],
+  "correct_index": 2,
+  "explanation": "Verbot für Radverkehr: Radfahrer dürfen hier nicht fahren.",
+  "rule": "Verbot für Radverkehr: Radfahrer dürfen hier nicht fahren.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Kraftwagen“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Fahrzeuge aller Art“, nicht hier.",
+   "Richtig. Radfahrer dürfen hier nicht fahren.",
+   "Falsch. Das gilt bei dem Zeichen „Überholverbot für Kraftfahrzeuge über 3,5 t“, nicht hier."
+  ],
+  "tip": "Roter Rand = Rad verboten, blau = Radweg.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 254",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_bikes",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_motorcycles_ad",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Verbot für Kraftwagen",
+   "Verbot für Fußgänger",
+   "Verbot für Krafträder",
+   "Tatsächliche Breite"
+  ],
+  "correct_index": 2,
+  "explanation": "Verbot für Krafträder: Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren.",
+  "rule": "Verbot für Krafträder: Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren.",
+  "option_notes": [
+   "Falsch. „Verbot für Kraftwagen“ ist ein anderes Zeichen: Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren.",
+   "Falsch. „Verbot für Fußgänger“ ist ein anderes Zeichen: Fußgänger dürfen diesen Weg nicht benutzen.",
+   "Richtig. Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren.",
+   "Falsch. „Tatsächliche Breite“ ist ein anderes Zeichen: Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben."
+  ],
+  "tip": "Nur das abgebildete Fahrzeug ist gemeint.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 255",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_motorcycles",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_motorcycles_anlam",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Radfahrer dürfen hier nicht fahren.",
+   "Fußgänger dürfen diesen Weg nicht benutzen.",
+   "Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+   "Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren."
+  ],
+  "correct_index": 3,
+  "explanation": "Verbot für Krafträder: Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren.",
+  "rule": "Verbot für Krafträder: Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Radverkehr“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Fußgänger“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Tatsächliche Breite“, nicht hier.",
+   "Richtig. Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren."
+  ],
+  "tip": "Nur das abgebildete Fahrzeug ist gemeint.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 255",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_motorcycles",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_pedestrians_ad",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Tatsächliche Breite",
+   "Überholverbot für Kraftfahrzeuge über 3,5 t",
+   "Verbot für Fußgänger",
+   "Verbot für Kraftfahrzeuge"
+  ],
+  "correct_index": 2,
+  "explanation": "Verbot für Fußgänger: Fußgänger dürfen diesen Weg nicht benutzen.",
+  "rule": "Verbot für Fußgänger: Fußgänger dürfen diesen Weg nicht benutzen.",
+  "option_notes": [
+   "Falsch. „Tatsächliche Breite“ ist ein anderes Zeichen: Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+   "Falsch. „Überholverbot für Kraftfahrzeuge über 3,5 t“ ist ein anderes Zeichen: Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es.",
+   "Richtig. Fußgänger dürfen diesen Weg nicht benutzen.",
+   "Falsch. „Verbot für Kraftfahrzeuge“ ist ein anderes Zeichen: Verboten für Krafträder und mehrspurige Kraftfahrzeuge."
+  ],
+  "tip": "Roter Rand = zu Fuß verboten.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 259",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_pedestrians",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_pedestrians_anlam",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+   "Fußgänger dürfen diesen Weg nicht benutzen.",
+   "Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es.",
+   "Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse."
+  ],
+  "correct_index": 1,
+  "explanation": "Verbot für Fußgänger: Fußgänger dürfen diesen Weg nicht benutzen.",
+  "rule": "Verbot für Fußgänger: Fußgänger dürfen diesen Weg nicht benutzen.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Tatsächliche Breite“, nicht hier.",
+   "Richtig. Fußgänger dürfen diesen Weg nicht benutzen.",
+   "Falsch. Das gilt bei dem Zeichen „Überholverbot für Kraftfahrzeuge über 3,5 t“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Kraftfahrzeuge über 3,5 t“, nicht hier."
+  ],
+  "tip": "Roter Rand = zu Fuß verboten.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 259",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_pedestrians",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_motor_ad",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Verbot des Unterschreitens des Mindestabstandes",
+   "Überholverbot für Kraftfahrzeuge über 3,5 t",
+   "Verbot für Kraftfahrzeuge",
+   "Tatsächliche Masse"
+  ],
+  "correct_index": 2,
+  "explanation": "Verbot für Kraftfahrzeuge: Verboten für Krafträder und mehrspurige Kraftfahrzeuge.",
+  "rule": "Verbot für Kraftfahrzeuge: Verboten für Krafträder und mehrspurige Kraftfahrzeuge.",
+  "option_notes": [
+   "Falsch. „Verbot des Unterschreitens des Mindestabstandes“ ist ein anderes Zeichen: Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+   "Falsch. „Überholverbot für Kraftfahrzeuge über 3,5 t“ ist ein anderes Zeichen: Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es.",
+   "Richtig. Verboten für Krafträder und mehrspurige Kraftfahrzeuge.",
+   "Falsch. „Tatsächliche Masse“ ist ein anderes Zeichen: Verboten für Fahrzeuge, deren tatsächliche Masse mit Ladung über dem Wert liegt."
+  ],
+  "tip": "Motorrad und Auto = alles mit Motor.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 260",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_motor",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_motor_anlam",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
+   "Verboten für Krafträder und mehrspurige Kraftfahrzeuge.",
+   "Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+   "Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden."
+  ],
+  "correct_index": 1,
+  "explanation": "Verbot für Kraftfahrzeuge: Verboten für Krafträder und mehrspurige Kraftfahrzeuge.",
+  "rule": "Verbot für Kraftfahrzeuge: Verboten für Krafträder und mehrspurige Kraftfahrzeuge.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Kraftfahrzeuge über 3,5 t“, nicht hier.",
+   "Richtig. Verboten für Krafträder und mehrspurige Kraftfahrzeuge.",
+   "Falsch. Das gilt bei dem Zeichen „Tatsächliche Höhe“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Überholverbot für Kraftfahrzeuge aller Art“, nicht hier."
+  ],
+  "tip": "Motorrad und Auto = alles mit Motor.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 260",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_motor",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_max_mass_ad",
+  "lesson_id": "de_zus_04",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Tatsächliche Masse",
+   "Verbot für Fahrzeuge aller Art",
+   "Verbot des Unterschreitens des Mindestabstandes",
+   "Verbot für Kraftfahrzeuge über 3,5 t"
+  ],
+  "correct_index": 0,
+  "explanation": "Tatsächliche Masse: Verboten für Fahrzeuge, deren tatsächliche Masse mit Ladung über dem Wert liegt.",
+  "rule": "Tatsächliche Masse: Verboten für Fahrzeuge, deren tatsächliche Masse mit Ladung über dem Wert liegt.",
+  "option_notes": [
+   "Richtig. Verboten für Fahrzeuge, deren tatsächliche Masse mit Ladung über dem Wert liegt.",
+   "Falsch. „Verbot für Fahrzeuge aller Art“ ist ein anderes Zeichen: Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.",
+   "Falsch. „Verbot des Unterschreitens des Mindestabstandes“ ist ein anderes Zeichen: Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+   "Falsch. „Verbot für Kraftfahrzeuge über 3,5 t“ ist ein anderes Zeichen: Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse."
+  ],
+  "tip": "Zählt das wirkliche Gewicht, nicht der Fahrzeugschein.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 262",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "max_mass",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_max_mass_anlam",
+  "lesson_id": "de_zus_04",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Radfahrer dürfen hier nicht fahren.",
+   "Verboten für Fahrzeuge, deren tatsächliche Masse mit Ladung über dem Wert liegt.",
+   "Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+   "Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden."
+  ],
+  "correct_index": 1,
+  "explanation": "Tatsächliche Masse: Verboten für Fahrzeuge, deren tatsächliche Masse mit Ladung über dem Wert liegt.",
+  "rule": "Tatsächliche Masse: Verboten für Fahrzeuge, deren tatsächliche Masse mit Ladung über dem Wert liegt.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Radverkehr“, nicht hier.",
+   "Richtig. Verboten für Fahrzeuge, deren tatsächliche Masse mit Ladung über dem Wert liegt.",
+   "Falsch. Das gilt bei dem Zeichen „Tatsächliche Höhe“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Überholverbot für Kraftfahrzeuge aller Art“, nicht hier."
+  ],
+  "tip": "Zählt das wirkliche Gewicht, nicht der Fahrzeugschein.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 262",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "max_mass",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_max_width_ad",
+  "lesson_id": "de_zus_04",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Verbot für Kraftfahrzeuge über 3,5 t",
+   "Tatsächliche Breite",
+   "Tatsächliche Höhe",
+   "Verbot für Fahrzeuge aller Art"
+  ],
+  "correct_index": 1,
+  "explanation": "Tatsächliche Breite: Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+  "rule": "Tatsächliche Breite: Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+  "option_notes": [
+   "Falsch. „Verbot für Kraftfahrzeuge über 3,5 t“ ist ein anderes Zeichen: Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
+   "Richtig. Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+   "Falsch. „Tatsächliche Höhe“ ist ein anderes Zeichen: Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+   "Falsch. „Verbot für Fahrzeuge aller Art“ ist ein anderes Zeichen: Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt."
+  ],
+  "tip": "Pfeile links und rechts = Breite.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 264",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "max_width",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_max_width_anlam",
+  "lesson_id": "de_zus_04",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+   "Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren.",
+   "Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+   "Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben."
+  ],
+  "correct_index": 0,
+  "explanation": "Tatsächliche Breite: Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+  "rule": "Tatsächliche Breite: Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+  "option_notes": [
+   "Richtig. Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Kraftwagen“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot des Unterschreitens des Mindestabstandes“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Tatsächliche Höhe“, nicht hier."
+  ],
+  "tip": "Pfeile links und rechts = Breite.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 264",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "max_width",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_max_height_ad",
+  "lesson_id": "de_zus_04",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Verbot des Unterschreitens des Mindestabstandes",
+   "Tatsächliche Höhe",
+   "Überholverbot für Kraftfahrzeuge aller Art",
+   "Verbot für Kraftwagen"
+  ],
+  "correct_index": 1,
+  "explanation": "Tatsächliche Höhe: Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+  "rule": "Tatsächliche Höhe: Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+  "option_notes": [
+   "Falsch. „Verbot des Unterschreitens des Mindestabstandes“ ist ein anderes Zeichen: Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+   "Richtig. Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+   "Falsch. „Überholverbot für Kraftfahrzeuge aller Art“ ist ein anderes Zeichen: Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.",
+   "Falsch. „Verbot für Kraftwagen“ ist ein anderes Zeichen: Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren."
+  ],
+  "tip": "Pfeile oben und unten = Höhe, auch Dachbox mitrechnen.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 265",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "max_height",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_max_height_anlam",
+  "lesson_id": "de_zus_04",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+   "Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es.",
+   "Fußgänger dürfen diesen Weg nicht benutzen.",
+   "Radfahrer dürfen hier nicht fahren."
+  ],
+  "correct_index": 0,
+  "explanation": "Tatsächliche Höhe: Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+  "rule": "Tatsächliche Höhe: Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+  "option_notes": [
+   "Richtig. Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+   "Falsch. Das gilt bei dem Zeichen „Überholverbot für Kraftfahrzeuge über 3,5 t“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Fußgänger“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Radverkehr“, nicht hier."
+  ],
+  "tip": "Pfeile oben und unten = Höhe, auch Dachbox mitrechnen.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 265",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "max_height",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_entry_ad",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Überholverbot für Kraftfahrzeuge aller Art",
+   "Verbot des Wendens",
+   "Verbot der Einfahrt",
+   "Verbot für Fahrzeuge aller Art"
+  ],
+  "correct_index": 2,
+  "explanation": "Verbot der Einfahrt: In diese Fahrbahn darf von dieser Seite nicht eingefahren werden.",
+  "rule": "Verbot der Einfahrt: In diese Fahrbahn darf von dieser Seite nicht eingefahren werden.",
+  "option_notes": [
+   "Falsch. „Überholverbot für Kraftfahrzeuge aller Art“ ist ein anderes Zeichen: Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.",
+   "Falsch. „Verbot des Wendens“ ist ein anderes Zeichen: Wenden ist hier verboten, Linksabbiegen bleibt erlaubt.",
+   "Richtig. In diese Fahrbahn darf von dieser Seite nicht eingefahren werden.",
+   "Falsch. „Verbot für Fahrzeuge aller Art“ ist ein anderes Zeichen: Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt."
+  ],
+  "tip": "Weißer Balken = falsche Seite der Einbahnstraße.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 267",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_entry",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_entry_anlam",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+   "Radfahrer dürfen hier nicht fahren.",
+   "In diese Fahrbahn darf von dieser Seite nicht eingefahren werden.",
+   "Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben."
+  ],
+  "correct_index": 2,
+  "explanation": "Verbot der Einfahrt: In diese Fahrbahn darf von dieser Seite nicht eingefahren werden.",
+  "rule": "Verbot der Einfahrt: In diese Fahrbahn darf von dieser Seite nicht eingefahren werden.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Tatsächliche Breite“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Radverkehr“, nicht hier.",
+   "Richtig. In diese Fahrbahn darf von dieser Seite nicht eingefahren werden.",
+   "Falsch. Das gilt bei dem Zeichen „Tatsächliche Höhe“, nicht hier."
+  ],
+  "tip": "Weißer Balken = falsche Seite der Einbahnstraße.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 267",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_entry",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_u_turn_ad",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Tatsächliche Masse",
+   "Ende sämtlicher Streckenverbote",
+   "Verbot für Radverkehr",
+   "Verbot des Wendens"
+  ],
+  "correct_index": 3,
+  "explanation": "Verbot des Wendens: Wenden ist hier verboten, Linksabbiegen bleibt erlaubt.",
+  "rule": "Verbot des Wendens: Wenden ist hier verboten, Linksabbiegen bleibt erlaubt.",
+  "option_notes": [
+   "Falsch. „Tatsächliche Masse“ ist ein anderes Zeichen: Verboten für Fahrzeuge, deren tatsächliche Masse mit Ladung über dem Wert liegt.",
+   "Falsch. „Ende sämtlicher Streckenverbote“ ist ein anderes Zeichen: Alle vorherigen Tempolimits und Überholverbote auf der Strecke enden.",
+   "Falsch. „Verbot für Radverkehr“ ist ein anderes Zeichen: Radfahrer dürfen hier nicht fahren.",
+   "Richtig. Wenden ist hier verboten, Linksabbiegen bleibt erlaubt."
+  ],
+  "tip": "Nur der U-Pfeil ist gestrichen.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 272",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_u_turn",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_u_turn_anlam",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+   "Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren.",
+   "Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.",
+   "Wenden ist hier verboten, Linksabbiegen bleibt erlaubt."
+  ],
+  "correct_index": 3,
+  "explanation": "Verbot des Wendens: Wenden ist hier verboten, Linksabbiegen bleibt erlaubt.",
+  "rule": "Verbot des Wendens: Wenden ist hier verboten, Linksabbiegen bleibt erlaubt.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Tatsächliche Höhe“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Krafträder“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Fahrzeuge aller Art“, nicht hier.",
+   "Richtig. Wenden ist hier verboten, Linksabbiegen bleibt erlaubt."
+  ],
+  "tip": "Nur der U-Pfeil ist gestrichen.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 272",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_u_turn",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_min_distance_ad",
+  "lesson_id": "de_ges_03",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Überholverbot für Kraftfahrzeuge aller Art",
+   "Tatsächliche Breite",
+   "Verbot des Unterschreitens des Mindestabstandes",
+   "Tatsächliche Höhe"
+  ],
+  "correct_index": 2,
+  "explanation": "Verbot des Unterschreitens des Mindestabstandes: Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+  "rule": "Verbot des Unterschreitens des Mindestabstandes: Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+  "option_notes": [
+   "Falsch. „Überholverbot für Kraftfahrzeuge aller Art“ ist ein anderes Zeichen: Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.",
+   "Falsch. „Tatsächliche Breite“ ist ein anderes Zeichen: Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+   "Richtig. Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+   "Falsch. „Tatsächliche Höhe“ ist ein anderes Zeichen: Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben."
+  ],
+  "tip": "Zahl zwischen zwei Fahrzeugen = Abstand.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 273",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "min_distance",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_min_distance_anlam",
+  "lesson_id": "de_ges_03",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren.",
+   "Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+   "Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
+   "Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden."
+  ],
+  "correct_index": 1,
+  "explanation": "Verbot des Unterschreitens des Mindestabstandes: Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+  "rule": "Verbot des Unterschreitens des Mindestabstandes: Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Krafträder“, nicht hier.",
+   "Richtig. Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Kraftfahrzeuge über 3,5 t“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Überholverbot für Kraftfahrzeuge aller Art“, nicht hier."
+  ],
+  "tip": "Zahl zwischen zwei Fahrzeugen = Abstand.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 273",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "min_distance",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_overtaking_ad",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Überholverbot für Kraftfahrzeuge über 3,5 t",
+   "Verbot für Kraftfahrzeuge",
+   "Verbot für Krafträder",
+   "Überholverbot für Kraftfahrzeuge aller Art"
+  ],
+  "correct_index": 3,
+  "explanation": "Überholverbot für Kraftfahrzeuge aller Art: Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.",
+  "rule": "Überholverbot für Kraftfahrzeuge aller Art: Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.",
+  "option_notes": [
+   "Falsch. „Überholverbot für Kraftfahrzeuge über 3,5 t“ ist ein anderes Zeichen: Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es.",
+   "Falsch. „Verbot für Kraftfahrzeuge“ ist ein anderes Zeichen: Verboten für Krafträder und mehrspurige Kraftfahrzeuge.",
+   "Falsch. „Verbot für Krafträder“ ist ein anderes Zeichen: Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren.",
+   "Richtig. Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden."
+  ],
+  "tip": "Rotes Auto links = Überholen verboten.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 276",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_overtaking",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_overtaking_anlam",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren.",
+   "Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.",
+   "Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+   "Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren."
+  ],
+  "correct_index": 1,
+  "explanation": "Überholverbot für Kraftfahrzeuge aller Art: Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.",
+  "rule": "Überholverbot für Kraftfahrzeuge aller Art: Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Kraftwagen“, nicht hier.",
+   "Richtig. Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot des Unterschreitens des Mindestabstandes“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Krafträder“, nicht hier."
+  ],
+  "tip": "Rotes Auto links = Überholen verboten.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 276",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_overtaking",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_overtaking_trucks_ad",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Verbot für Kraftwagen",
+   "Tatsächliche Breite",
+   "Überholverbot für Kraftfahrzeuge über 3,5 t",
+   "Verbot für Radverkehr"
+  ],
+  "correct_index": 2,
+  "explanation": "Überholverbot für Kraftfahrzeuge über 3,5 t: Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es.",
+  "rule": "Überholverbot für Kraftfahrzeuge über 3,5 t: Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es.",
+  "option_notes": [
+   "Falsch. „Verbot für Kraftwagen“ ist ein anderes Zeichen: Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren.",
+   "Falsch. „Tatsächliche Breite“ ist ein anderes Zeichen: Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+   "Richtig. Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es.",
+   "Falsch. „Verbot für Radverkehr“ ist ein anderes Zeichen: Radfahrer dürfen hier nicht fahren."
+  ],
+  "tip": "Rot ist der Lkw: Nur er ist gemeint.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 277",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_overtaking_trucks",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_overtaking_trucks_anlam",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+   "Radfahrer dürfen hier nicht fahren.",
+   "Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.",
+   "Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es."
+  ],
+  "correct_index": 3,
+  "explanation": "Überholverbot für Kraftfahrzeuge über 3,5 t: Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es.",
+  "rule": "Überholverbot für Kraftfahrzeuge über 3,5 t: Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Tatsächliche Höhe“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Radverkehr“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Fahrzeuge aller Art“, nicht hier.",
+   "Richtig. Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es."
+  ],
+  "tip": "Rot ist der Lkw: Nur er ist gemeint.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 277",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_overtaking_trucks",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_end_no_overtaking_ad",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Ende sämtlicher Streckenverbote",
+   "Verbot für Radverkehr",
+   "Verbot für Fußgänger",
+   "Ende des Überholverbots"
+  ],
+  "correct_index": 3,
+  "explanation": "Ende des Überholverbots: Ab hier darf wieder überholt werden, wenn die Lage es zulässt.",
+  "rule": "Ende des Überholverbots: Ab hier darf wieder überholt werden, wenn die Lage es zulässt.",
+  "option_notes": [
+   "Falsch. „Ende sämtlicher Streckenverbote“ ist ein anderes Zeichen: Alle vorherigen Tempolimits und Überholverbote auf der Strecke enden.",
+   "Falsch. „Verbot für Radverkehr“ ist ein anderes Zeichen: Radfahrer dürfen hier nicht fahren.",
+   "Falsch. „Verbot für Fußgänger“ ist ein anderes Zeichen: Fußgänger dürfen diesen Weg nicht benutzen.",
+   "Richtig. Ab hier darf wieder überholt werden, wenn die Lage es zulässt."
+  ],
+  "tip": "Grau und durchgestrichen = aufgehoben.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 280",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_no_overtaking",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_end_no_overtaking_anlam",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Alle vorherigen Tempolimits und Überholverbote auf der Strecke enden.",
+   "In diese Fahrbahn darf von dieser Seite nicht eingefahren werden.",
+   "Ab hier darf wieder überholt werden, wenn die Lage es zulässt.",
+   "Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt."
+  ],
+  "correct_index": 2,
+  "explanation": "Ende des Überholverbots: Ab hier darf wieder überholt werden, wenn die Lage es zulässt.",
+  "rule": "Ende des Überholverbots: Ab hier darf wieder überholt werden, wenn die Lage es zulässt.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Ende sämtlicher Streckenverbote“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot der Einfahrt“, nicht hier.",
+   "Richtig. Ab hier darf wieder überholt werden, wenn die Lage es zulässt.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Fahrzeuge aller Art“, nicht hier."
+  ],
+  "tip": "Grau und durchgestrichen = aufgehoben.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 280",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_no_overtaking",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_end_all_ad",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Überholverbot für Kraftfahrzeuge aller Art",
+   "Verbot des Unterschreitens des Mindestabstandes",
+   "Ende des Überholverbots",
+   "Ende sämtlicher Streckenverbote"
+  ],
+  "correct_index": 3,
+  "explanation": "Ende sämtlicher Streckenverbote: Alle vorherigen Tempolimits und Überholverbote auf der Strecke enden.",
+  "rule": "Ende sämtlicher Streckenverbote: Alle vorherigen Tempolimits und Überholverbote auf der Strecke enden.",
+  "option_notes": [
+   "Falsch. „Überholverbot für Kraftfahrzeuge aller Art“ ist ein anderes Zeichen: Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.",
+   "Falsch. „Verbot des Unterschreitens des Mindestabstandes“ ist ein anderes Zeichen: Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+   "Falsch. „Ende des Überholverbots“ ist ein anderes Zeichen: Ab hier darf wieder überholt werden, wenn die Lage es zulässt.",
+   "Richtig. Alle vorherigen Tempolimits und Überholverbote auf der Strecke enden."
+  ],
+  "tip": "Weiß mit Strichen = alles aufgehoben.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 282",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_all",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_end_all_anlam",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
+   "Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren.",
+   "Ab hier darf wieder überholt werden, wenn die Lage es zulässt.",
+   "Alle vorherigen Tempolimits und Überholverbote auf der Strecke enden."
+  ],
+  "correct_index": 3,
+  "explanation": "Ende sämtlicher Streckenverbote: Alle vorherigen Tempolimits und Überholverbote auf der Strecke enden.",
+  "rule": "Ende sämtlicher Streckenverbote: Alle vorherigen Tempolimits und Überholverbote auf der Strecke enden.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Kraftfahrzeuge über 3,5 t“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Verbot für Kraftwagen“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Ende des Überholverbots“, nicht hier.",
+   "Richtig. Alle vorherigen Tempolimits und Überholverbote auf der Strecke enden."
+  ],
+  "tip": "Weiß mit Strichen = alles aufgehoben.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 282",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_all",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_speed30_ad",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Vorgeschriebene Mindestgeschwindigkeit",
+   "Zulässige Höchstgeschwindigkeit 30 km/h",
+   "Ende der zulässigen Höchstgeschwindigkeit",
+   "Rechts vorbei"
+  ],
+  "correct_index": 1,
+  "explanation": "Zulässige Höchstgeschwindigkeit 30 km/h: Höchstens 30 km/h, auch bei guten Verhältnissen.",
+  "rule": "Zulässige Höchstgeschwindigkeit 30 km/h: Höchstens 30 km/h, auch bei guten Verhältnissen.",
+  "option_notes": [
+   "Falsch. „Vorgeschriebene Mindestgeschwindigkeit“ ist ein anderes Zeichen: Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf.",
+   "Richtig. Höchstens 30 km/h, auch bei guten Verhältnissen.",
+   "Falsch. „Ende der zulässigen Höchstgeschwindigkeit“ ist ein anderes Zeichen: Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
+   "Falsch. „Rechts vorbei“ ist ein anderes Zeichen: An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren."
+  ],
+  "tip": "Roter Rand = Obergrenze.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 274-30",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed30",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_speed30_anlam",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf.",
+   "Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+   "Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
+   "Höchstens 30 km/h, auch bei guten Verhältnissen."
+  ],
+  "correct_index": 3,
+  "explanation": "Zulässige Höchstgeschwindigkeit 30 km/h: Höchstens 30 km/h, auch bei guten Verhältnissen.",
+  "rule": "Zulässige Höchstgeschwindigkeit 30 km/h: Höchstens 30 km/h, auch bei guten Verhältnissen.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Vorgeschriebene Mindestgeschwindigkeit“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Tatsächliche Breite“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Ende der zulässigen Höchstgeschwindigkeit“, nicht hier.",
+   "Richtig. Höchstens 30 km/h, auch bei guten Verhältnissen."
+  ],
+  "tip": "Roter Rand = Obergrenze.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 274-30",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed30",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_speed50_ad",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Beginn einer Tempo-30-Zone",
+   "Ende der zulässigen Höchstgeschwindigkeit",
+   "Vorgeschriebene Mindestgeschwindigkeit",
+   "Zulässige Höchstgeschwindigkeit 50 km/h"
+  ],
+  "correct_index": 3,
+  "explanation": "Zulässige Höchstgeschwindigkeit 50 km/h: Höchstens 50 km/h, auch bei guten Verhältnissen.",
+  "rule": "Zulässige Höchstgeschwindigkeit 50 km/h: Höchstens 50 km/h, auch bei guten Verhältnissen.",
+  "option_notes": [
+   "Falsch. „Beginn einer Tempo-30-Zone“ ist ein anderes Zeichen: In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+   "Falsch. „Ende der zulässigen Höchstgeschwindigkeit“ ist ein anderes Zeichen: Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
+   "Falsch. „Vorgeschriebene Mindestgeschwindigkeit“ ist ein anderes Zeichen: Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf.",
+   "Richtig. Höchstens 50 km/h, auch bei guten Verhältnissen."
+  ],
+  "tip": "Zahl im roten Ring nie überschreiten.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 274-50",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed50",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_speed50_anlam",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
+   "In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+   "Höchstens 50 km/h, auch bei guten Verhältnissen.",
+   "Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf."
+  ],
+  "correct_index": 2,
+  "explanation": "Zulässige Höchstgeschwindigkeit 50 km/h: Höchstens 50 km/h, auch bei guten Verhältnissen.",
+  "rule": "Zulässige Höchstgeschwindigkeit 50 km/h: Höchstens 50 km/h, auch bei guten Verhältnissen.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Ende der zulässigen Höchstgeschwindigkeit“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Beginn einer Tempo-30-Zone“, nicht hier.",
+   "Richtig. Höchstens 50 km/h, auch bei guten Verhältnissen.",
+   "Falsch. Das gilt bei dem Zeichen „Vorgeschriebene Mindestgeschwindigkeit“, nicht hier."
+  ],
+  "tip": "Zahl im roten Ring nie überschreiten.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 274-50",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed50",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_zone30_ad",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Zulässige Höchstgeschwindigkeit 50 km/h",
+   "Ende der zulässigen Höchstgeschwindigkeit",
+   "Vorgeschriebene Mindestgeschwindigkeit",
+   "Beginn einer Tempo-30-Zone"
+  ],
+  "correct_index": 3,
+  "explanation": "Beginn einer Tempo-30-Zone: In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+  "rule": "Beginn einer Tempo-30-Zone: In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+  "option_notes": [
+   "Falsch. „Zulässige Höchstgeschwindigkeit 50 km/h“ ist ein anderes Zeichen: Höchstens 50 km/h, auch bei guten Verhältnissen.",
+   "Falsch. „Ende der zulässigen Höchstgeschwindigkeit“ ist ein anderes Zeichen: Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
+   "Falsch. „Vorgeschriebene Mindestgeschwindigkeit“ ist ein anderes Zeichen: Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf.",
+   "Richtig. In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links."
+  ],
+  "tip": "ZONE = gilt bis zum Endeschild, nicht nur bis zur Kreuzung.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 274.1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "zone30",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_zone30_anlam",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
+   "Höchstens 50 km/h, auch bei guten Verhältnissen.",
+   "In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+   "Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf."
+  ],
+  "correct_index": 2,
+  "explanation": "Beginn einer Tempo-30-Zone: In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+  "rule": "Beginn einer Tempo-30-Zone: In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Ende der zulässigen Höchstgeschwindigkeit“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Zulässige Höchstgeschwindigkeit 50 km/h“, nicht hier.",
+   "Richtig. In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+   "Falsch. Das gilt bei dem Zeichen „Vorgeschriebene Mindestgeschwindigkeit“, nicht hier."
+  ],
+  "tip": "ZONE = gilt bis zum Endeschild, nicht nur bis zur Kreuzung.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 274.1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "zone30",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_min_speed_ad",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Vorgeschriebene Mindestgeschwindigkeit",
+   "Ende der zulässigen Höchstgeschwindigkeit",
+   "Beginn einer Tempo-30-Zone",
+   "Zulässige Höchstgeschwindigkeit 30 km/h"
+  ],
+  "correct_index": 0,
+  "explanation": "Vorgeschriebene Mindestgeschwindigkeit: Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf.",
+  "rule": "Vorgeschriebene Mindestgeschwindigkeit: Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf.",
+  "option_notes": [
+   "Richtig. Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf.",
+   "Falsch. „Ende der zulässigen Höchstgeschwindigkeit“ ist ein anderes Zeichen: Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
+   "Falsch. „Beginn einer Tempo-30-Zone“ ist ein anderes Zeichen: In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+   "Falsch. „Zulässige Höchstgeschwindigkeit 30 km/h“ ist ein anderes Zeichen: Höchstens 30 km/h, auch bei guten Verhältnissen."
+  ],
+  "tip": "Blau = mindestens, Rot = höchstens.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 275",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "min_speed",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_min_speed_anlam",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+   "Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf.",
+   "Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
+   "Höchstens 50 km/h, auch bei guten Verhältnissen."
+  ],
+  "correct_index": 1,
+  "explanation": "Vorgeschriebene Mindestgeschwindigkeit: Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf.",
+  "rule": "Vorgeschriebene Mindestgeschwindigkeit: Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Beginn einer Tempo-30-Zone“, nicht hier.",
+   "Richtig. Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf.",
+   "Falsch. Das gilt bei dem Zeichen „Ende der zulässigen Höchstgeschwindigkeit“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Zulässige Höchstgeschwindigkeit 50 km/h“, nicht hier."
+  ],
+  "tip": "Blau = mindestens, Rot = höchstens.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 275",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "min_speed",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_end_speed_ad",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Beginn einer Tempo-30-Zone",
+   "Ende der zulässigen Höchstgeschwindigkeit",
+   "Zulässige Höchstgeschwindigkeit 50 km/h",
+   "Zulässige Höchstgeschwindigkeit 30 km/h"
+  ],
+  "correct_index": 1,
+  "explanation": "Ende der zulässigen Höchstgeschwindigkeit: Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
+  "rule": "Ende der zulässigen Höchstgeschwindigkeit: Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
+  "option_notes": [
+   "Falsch. „Beginn einer Tempo-30-Zone“ ist ein anderes Zeichen: In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+   "Richtig. Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
+   "Falsch. „Zulässige Höchstgeschwindigkeit 50 km/h“ ist ein anderes Zeichen: Höchstens 50 km/h, auch bei guten Verhältnissen.",
+   "Falsch. „Zulässige Höchstgeschwindigkeit 30 km/h“ ist ein anderes Zeichen: Höchstens 30 km/h, auch bei guten Verhältnissen."
+  ],
+  "tip": "Graue Zahl mit Strichen = Limit vorbei.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 278-60",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_speed",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_end_speed_anlam",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Höchstens 30 km/h, auch bei guten Verhältnissen.",
+   "Höchstens 50 km/h, auch bei guten Verhältnissen.",
+   "In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+   "Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen."
+  ],
+  "correct_index": 3,
+  "explanation": "Ende der zulässigen Höchstgeschwindigkeit: Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
+  "rule": "Ende der zulässigen Höchstgeschwindigkeit: Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Zulässige Höchstgeschwindigkeit 30 km/h“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Zulässige Höchstgeschwindigkeit 50 km/h“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Beginn einer Tempo-30-Zone“, nicht hier.",
+   "Richtig. Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen."
+  ],
+  "tip": "Graue Zahl mit Strichen = Limit vorbei.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 278-60",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_speed",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_stop_ad",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Absolutes Haltverbot",
+   "Vorfahrtstraße",
+   "Parken",
+   "Verbot für Fußgänger"
+  ],
+  "correct_index": 0,
+  "explanation": "Absolutes Haltverbot: Auf der Fahrbahn darf man hier nicht halten, auch nicht kurz.",
+  "rule": "Absolutes Haltverbot: Auf der Fahrbahn darf man hier nicht halten, auch nicht kurz.",
+  "option_notes": [
+   "Richtig. Auf der Fahrbahn darf man hier nicht halten, auch nicht kurz.",
+   "Falsch. „Vorfahrtstraße“ ist ein anderes Zeichen: Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.",
+   "Falsch. „Parken“ ist ein anderes Zeichen: Hier darf geparkt werden; Zusatzzeichen können es einschränken.",
+   "Falsch. „Verbot für Fußgänger“ ist ein anderes Zeichen: Fußgänger dürfen diesen Weg nicht benutzen."
+  ],
+  "tip": "Zwei Striche = gar nicht halten.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 283",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_stop",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_stop_anlam",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Hier darf geparkt werden; Zusatzzeichen können es einschränken.",
+   "Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+   "In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+   "Auf der Fahrbahn darf man hier nicht halten, auch nicht kurz."
+  ],
+  "correct_index": 3,
+  "explanation": "Absolutes Haltverbot: Auf der Fahrbahn darf man hier nicht halten, auch nicht kurz.",
+  "rule": "Absolutes Haltverbot: Auf der Fahrbahn darf man hier nicht halten, auch nicht kurz.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Parken“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Autobahn“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Beginn einer Tempo-30-Zone“, nicht hier.",
+   "Richtig. Auf der Fahrbahn darf man hier nicht halten, auch nicht kurz."
+  ],
+  "tip": "Zwei Striche = gar nicht halten.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 283",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_stop",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_parking_ad",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Beginn einer Tempo-30-Zone",
+   "Parken",
+   "Verbot für Kraftfahrzeuge über 3,5 t",
+   "Eingeschränktes Haltverbot"
+  ],
+  "correct_index": 3,
+  "explanation": "Eingeschränktes Haltverbot: Halten höchstens 3 Minuten, länger nur zum Ein- und Aussteigen oder Be- und Entladen.",
+  "rule": "Eingeschränktes Haltverbot: Halten höchstens 3 Minuten, länger nur zum Ein- und Aussteigen oder Be- und Entladen.",
+  "option_notes": [
+   "Falsch. „Beginn einer Tempo-30-Zone“ ist ein anderes Zeichen: In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+   "Falsch. „Parken“ ist ein anderes Zeichen: Hier darf geparkt werden; Zusatzzeichen können es einschränken.",
+   "Falsch. „Verbot für Kraftfahrzeuge über 3,5 t“ ist ein anderes Zeichen: Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
+   "Richtig. Halten höchstens 3 Minuten, länger nur zum Ein- und Aussteigen oder Be- und Entladen."
+  ],
+  "tip": "Ein Strich = kurz halten geht noch.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 286",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_parking",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_no_parking_anlam",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Halten höchstens 3 Minuten, länger nur zum Ein- und Aussteigen oder Be- und Entladen.",
+   "Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
+   "Starke Steigung: rechtzeitig zurückschalten.",
+   "Hier darf geparkt werden; Zusatzzeichen können es einschränken."
+  ],
+  "correct_index": 0,
+  "explanation": "Eingeschränktes Haltverbot: Halten höchstens 3 Minuten, länger nur zum Ein- und Aussteigen oder Be- und Entladen.",
+  "rule": "Eingeschränktes Haltverbot: Halten höchstens 3 Minuten, länger nur zum Ein- und Aussteigen oder Be- und Entladen.",
+  "option_notes": [
+   "Richtig. Halten höchstens 3 Minuten, länger nur zum Ein- und Aussteigen oder Be- und Entladen.",
+   "Falsch. Das gilt bei dem Zeichen „Vorgeschriebene Fahrtrichtung geradeaus oder rechts“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Steigung“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Parken“, nicht hier."
+  ],
+  "tip": "Ein Strich = kurz halten geht noch.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 286",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_parking",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_parking_ad",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Absolutes Haltverbot",
+   "Kraftfahrstraße",
+   "Parken",
+   "Eingeschränktes Haltverbot"
+  ],
+  "correct_index": 2,
+  "explanation": "Parken: Hier darf geparkt werden; Zusatzzeichen können es einschränken.",
+  "rule": "Parken: Hier darf geparkt werden; Zusatzzeichen können es einschränken.",
+  "option_notes": [
+   "Falsch. „Absolutes Haltverbot“ ist ein anderes Zeichen: Auf der Fahrbahn darf man hier nicht halten, auch nicht kurz.",
+   "Falsch. „Kraftfahrstraße“ ist ein anderes Zeichen: Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
+   "Richtig. Hier darf geparkt werden; Zusatzzeichen können es einschränken.",
+   "Falsch. „Eingeschränktes Haltverbot“ ist ein anderes Zeichen: Halten höchstens 3 Minuten, länger nur zum Ein- und Aussteigen oder Be- und Entladen."
+  ],
+  "tip": "Weißes P auf Blau = Parken erlaubt.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 314",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "parking",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_parking_anlam",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Halten höchstens 3 Minuten, länger nur zum Ein- und Aussteigen oder Be- und Entladen.",
+   "Hier darf geparkt werden; Zusatzzeichen können es einschränken.",
+   "Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+   "Auf der Fahrbahn darf man hier nicht halten, auch nicht kurz."
+  ],
+  "correct_index": 1,
+  "explanation": "Parken: Hier darf geparkt werden; Zusatzzeichen können es einschränken.",
+  "rule": "Parken: Hier darf geparkt werden; Zusatzzeichen können es einschränken.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Eingeschränktes Haltverbot“, nicht hier.",
+   "Richtig. Hier darf geparkt werden; Zusatzzeichen können es einschränken.",
+   "Falsch. Das gilt bei dem Zeichen „Fußgängerüberweg“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Absolutes Haltverbot“, nicht hier."
+  ],
+  "tip": "Weißes P auf Blau = Parken erlaubt.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 314",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "parking",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_mandatory_right_ad",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Rechts vorbei",
+   "Vorgeschriebene Fahrtrichtung geradeaus oder rechts",
+   "Radweg",
+   "Vorgeschriebene Fahrtrichtung rechts"
+  ],
+  "correct_index": 3,
+  "explanation": "Vorgeschriebene Fahrtrichtung rechts: Hier darf nur nach rechts gefahren werden.",
+  "rule": "Vorgeschriebene Fahrtrichtung rechts: Hier darf nur nach rechts gefahren werden.",
+  "option_notes": [
+   "Falsch. „Rechts vorbei“ ist ein anderes Zeichen: An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+   "Falsch. „Vorgeschriebene Fahrtrichtung geradeaus oder rechts“ ist ein anderes Zeichen: Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
+   "Falsch. „Radweg“ ist ein anderes Zeichen: Radfahrer müssen ihn benutzen, andere dürfen es nicht.",
+   "Richtig. Hier darf nur nach rechts gefahren werden."
+  ],
+  "tip": "Weißer Pfeil auf Blau = du musst.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 209",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "mandatory_right",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_mandatory_right_anlam",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Hier darf nur nach rechts gefahren werden.",
+   "Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
+   "Radfahrer müssen ihn benutzen, andere dürfen es nicht.",
+   "Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken."
+  ],
+  "correct_index": 0,
+  "explanation": "Vorgeschriebene Fahrtrichtung rechts: Hier darf nur nach rechts gefahren werden.",
+  "rule": "Vorgeschriebene Fahrtrichtung rechts: Hier darf nur nach rechts gefahren werden.",
+  "option_notes": [
+   "Richtig. Hier darf nur nach rechts gefahren werden.",
+   "Falsch. Das gilt bei dem Zeichen „Vorgeschriebene Fahrtrichtung geradeaus oder rechts“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Radweg“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Gehweg“, nicht hier."
+  ],
+  "tip": "Weißer Pfeil auf Blau = du musst.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 209",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "mandatory_right",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_straight_or_right_ad",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Gehweg",
+   "Radweg",
+   "Vorgeschriebene Fahrtrichtung geradeaus oder rechts",
+   "Kreisverkehr"
+  ],
+  "correct_index": 2,
+  "explanation": "Vorgeschriebene Fahrtrichtung geradeaus oder rechts: Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
+  "rule": "Vorgeschriebene Fahrtrichtung geradeaus oder rechts: Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
+  "option_notes": [
+   "Falsch. „Gehweg“ ist ein anderes Zeichen: Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken.",
+   "Falsch. „Radweg“ ist ein anderes Zeichen: Radfahrer müssen ihn benutzen, andere dürfen es nicht.",
+   "Richtig. Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
+   "Falsch. „Kreisverkehr“ ist ein anderes Zeichen: Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht."
+  ],
+  "tip": "Was nicht gezeigt wird, ist verboten.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 214",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "straight_or_right",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_straight_or_right_anlam",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Radfahrer müssen ihn benutzen, andere dürfen es nicht.",
+   "Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen.",
+   "Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
+   "Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht."
+  ],
+  "correct_index": 2,
+  "explanation": "Vorgeschriebene Fahrtrichtung geradeaus oder rechts: Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
+  "rule": "Vorgeschriebene Fahrtrichtung geradeaus oder rechts: Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Radweg“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Bussonderfahrstreifen“, nicht hier.",
+   "Richtig. Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
+   "Falsch. Das gilt bei dem Zeichen „Gemeinsamer Geh- und Radweg“, nicht hier."
+  ],
+  "tip": "Was nicht gezeigt wird, ist verboten.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 214",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "straight_or_right",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_roundabout_ad",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Rechts vorbei",
+   "Gemeinsamer Geh- und Radweg",
+   "Kreisverkehr",
+   "Gehweg"
+  ],
+  "correct_index": 2,
+  "explanation": "Kreisverkehr: Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.",
+  "rule": "Kreisverkehr: Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.",
+  "option_notes": [
+   "Falsch. „Rechts vorbei“ ist ein anderes Zeichen: An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+   "Falsch. „Gemeinsamer Geh- und Radweg“ ist ein anderes Zeichen: Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht.",
+   "Richtig. Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.",
+   "Falsch. „Gehweg“ ist ein anderes Zeichen: Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken."
+  ],
+  "tip": "Rein ohne Blinker, raus mit Blinker.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 215",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "roundabout",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_roundabout_anlam",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht.",
+   "Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.",
+   "An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+   "Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten."
+  ],
+  "correct_index": 1,
+  "explanation": "Kreisverkehr: Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.",
+  "rule": "Kreisverkehr: Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Gemeinsamer Geh- und Radweg“, nicht hier.",
+   "Richtig. Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.",
+   "Falsch. Das gilt bei dem Zeichen „Rechts vorbei“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Vorgeschriebene Fahrtrichtung geradeaus oder rechts“, nicht hier."
+  ],
+  "tip": "Rein ohne Blinker, raus mit Blinker.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 215",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "roundabout",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_pass_right_ad",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Bussonderfahrstreifen",
+   "Gehweg",
+   "Rechts vorbei",
+   "Vorgeschriebene Fahrtrichtung geradeaus oder rechts"
+  ],
+  "correct_index": 2,
+  "explanation": "Rechts vorbei: An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+  "rule": "Rechts vorbei: An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+  "option_notes": [
+   "Falsch. „Bussonderfahrstreifen“ ist ein anderes Zeichen: Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen.",
+   "Falsch. „Gehweg“ ist ein anderes Zeichen: Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken.",
+   "Richtig. An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+   "Falsch. „Vorgeschriebene Fahrtrichtung geradeaus oder rechts“ ist ein anderes Zeichen: Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten."
+  ],
+  "tip": "Pfeil zeigt die Seite, auf der du vorbeifährst.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 222",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "pass_right",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_pass_right_anlam",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht.",
+   "An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+   "Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen.",
+   "Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken."
+  ],
+  "correct_index": 1,
+  "explanation": "Rechts vorbei: An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+  "rule": "Rechts vorbei: An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Gemeinsamer Geh- und Radweg“, nicht hier.",
+   "Richtig. An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+   "Falsch. Das gilt bei dem Zeichen „Bussonderfahrstreifen“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Gehweg“, nicht hier."
+  ],
+  "tip": "Pfeil zeigt die Seite, auf der du vorbeifährst.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 222",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "pass_right",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_cycle_path_ad",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Kreisverkehr",
+   "Bussonderfahrstreifen",
+   "Radweg",
+   "Gehweg"
+  ],
+  "correct_index": 2,
+  "explanation": "Radweg: Radfahrer müssen ihn benutzen, andere dürfen es nicht.",
+  "rule": "Radweg: Radfahrer müssen ihn benutzen, andere dürfen es nicht.",
+  "option_notes": [
+   "Falsch. „Kreisverkehr“ ist ein anderes Zeichen: Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.",
+   "Falsch. „Bussonderfahrstreifen“ ist ein anderes Zeichen: Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen.",
+   "Richtig. Radfahrer müssen ihn benutzen, andere dürfen es nicht.",
+   "Falsch. „Gehweg“ ist ein anderes Zeichen: Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken."
+  ],
+  "tip": "Blaues Rad = nur Räder.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 237",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cycle_path",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_cycle_path_anlam",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Hier darf nur nach rechts gefahren werden.",
+   "Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.",
+   "Radfahrer müssen ihn benutzen, andere dürfen es nicht.",
+   "An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren."
+  ],
+  "correct_index": 2,
+  "explanation": "Radweg: Radfahrer müssen ihn benutzen, andere dürfen es nicht.",
+  "rule": "Radweg: Radfahrer müssen ihn benutzen, andere dürfen es nicht.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Vorgeschriebene Fahrtrichtung rechts“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Kreisverkehr“, nicht hier.",
+   "Richtig. Radfahrer müssen ihn benutzen, andere dürfen es nicht.",
+   "Falsch. Das gilt bei dem Zeichen „Rechts vorbei“, nicht hier."
+  ],
+  "tip": "Blaues Rad = nur Räder.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 237",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cycle_path",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_footpath_ad",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Kreisverkehr",
+   "Gehweg",
+   "Vorgeschriebene Fahrtrichtung geradeaus oder rechts",
+   "Bussonderfahrstreifen"
+  ],
+  "correct_index": 1,
+  "explanation": "Gehweg: Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken.",
+  "rule": "Gehweg: Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken.",
+  "option_notes": [
+   "Falsch. „Kreisverkehr“ ist ein anderes Zeichen: Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.",
+   "Richtig. Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken.",
+   "Falsch. „Vorgeschriebene Fahrtrichtung geradeaus oder rechts“ ist ein anderes Zeichen: Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
+   "Falsch. „Bussonderfahrstreifen“ ist ein anderes Zeichen: Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen."
+  ],
+  "tip": "Blau mit Fußgänger = Gehweg.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 239",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "footpath",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_footpath_anlam",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken.",
+   "Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
+   "An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+   "Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen."
+  ],
+  "correct_index": 0,
+  "explanation": "Gehweg: Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken.",
+  "rule": "Gehweg: Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken.",
+  "option_notes": [
+   "Richtig. Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken.",
+   "Falsch. Das gilt bei dem Zeichen „Vorgeschriebene Fahrtrichtung geradeaus oder rechts“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Rechts vorbei“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Bussonderfahrstreifen“, nicht hier."
+  ],
+  "tip": "Blau mit Fußgänger = Gehweg.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 239",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "footpath",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_shared_path_ad",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Rechts vorbei",
+   "Kreisverkehr",
+   "Bussonderfahrstreifen",
+   "Gemeinsamer Geh- und Radweg"
+  ],
+  "correct_index": 3,
+  "explanation": "Gemeinsamer Geh- und Radweg: Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht.",
+  "rule": "Gemeinsamer Geh- und Radweg: Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht.",
+  "option_notes": [
+   "Falsch. „Rechts vorbei“ ist ein anderes Zeichen: An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+   "Falsch. „Kreisverkehr“ ist ein anderes Zeichen: Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.",
+   "Falsch. „Bussonderfahrstreifen“ ist ein anderes Zeichen: Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen.",
+   "Richtig. Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht."
+  ],
+  "tip": "Beide in einem Kreis = teilen.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 240",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "shared_path",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_shared_path_anlam",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.",
+   "An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+   "Hier darf nur nach rechts gefahren werden.",
+   "Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht."
+  ],
+  "correct_index": 3,
+  "explanation": "Gemeinsamer Geh- und Radweg: Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht.",
+  "rule": "Gemeinsamer Geh- und Radweg: Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Kreisverkehr“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Rechts vorbei“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Vorgeschriebene Fahrtrichtung rechts“, nicht hier.",
+   "Richtig. Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht."
+  ],
+  "tip": "Beide in einem Kreis = teilen.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 240",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "shared_path",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_bus_lane_ad",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Vorgeschriebene Fahrtrichtung geradeaus oder rechts",
+   "Bussonderfahrstreifen",
+   "Gemeinsamer Geh- und Radweg",
+   "Radweg"
+  ],
+  "correct_index": 1,
+  "explanation": "Bussonderfahrstreifen: Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen.",
+  "rule": "Bussonderfahrstreifen: Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen.",
+  "option_notes": [
+   "Falsch. „Vorgeschriebene Fahrtrichtung geradeaus oder rechts“ ist ein anderes Zeichen: Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
+   "Richtig. Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen.",
+   "Falsch. „Gemeinsamer Geh- und Radweg“ ist ein anderes Zeichen: Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht.",
+   "Falsch. „Radweg“ ist ein anderes Zeichen: Radfahrer müssen ihn benutzen, andere dürfen es nicht."
+  ],
+  "tip": "Bus auf Blau = Spur freihalten.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 245",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bus_lane",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_bus_lane_anlam",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken.",
+   "An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+   "Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht.",
+   "Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen."
+  ],
+  "correct_index": 3,
+  "explanation": "Bussonderfahrstreifen: Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen.",
+  "rule": "Bussonderfahrstreifen: Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Gehweg“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Rechts vorbei“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Gemeinsamer Geh- und Radweg“, nicht hier.",
+   "Richtig. Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen."
+  ],
+  "tip": "Bus auf Blau = Spur freihalten.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 245",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bus_lane",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_one_way_ad",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Einbahnstraße",
+   "Verkehrsberuhigter Bereich",
+   "Ende der Autobahn",
+   "Autobahn"
+  ],
+  "correct_index": 0,
+  "explanation": "Einbahnstraße: Die Straße darf nur in Pfeilrichtung befahren werden.",
+  "rule": "Einbahnstraße: Die Straße darf nur in Pfeilrichtung befahren werden.",
+  "option_notes": [
+   "Richtig. Die Straße darf nur in Pfeilrichtung befahren werden.",
+   "Falsch. „Verkehrsberuhigter Bereich“ ist ein anderes Zeichen: Schrittgeschwindigkeit; Kinder dürfen überall spielen, Parken nur in markierten Flächen.",
+   "Falsch. „Ende der Autobahn“ ist ein anderes Zeichen: Die Autobahnregeln enden; mit Gegenverkehr und Kreuzungen rechnen.",
+   "Falsch. „Autobahn“ ist ein anderes Zeichen: Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten."
+  ],
+  "tip": "Rechteckiger Pfeil = Einbahnstraße.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 220",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "one_way",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_one_way_anlam",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Schrittgeschwindigkeit; Kinder dürfen überall spielen, Parken nur in markierten Flächen.",
+   "Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+   "Die Straße darf nur in Pfeilrichtung befahren werden.",
+   "Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können."
+  ],
+  "correct_index": 2,
+  "explanation": "Einbahnstraße: Die Straße darf nur in Pfeilrichtung befahren werden.",
+  "rule": "Einbahnstraße: Die Straße darf nur in Pfeilrichtung befahren werden.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Verkehrsberuhigter Bereich“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Autobahn“, nicht hier.",
+   "Richtig. Die Straße darf nur in Pfeilrichtung befahren werden.",
+   "Falsch. Das gilt bei dem Zeichen „Kraftfahrstraße“, nicht hier."
+  ],
+  "tip": "Rechteckiger Pfeil = Einbahnstraße.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 220",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "one_way",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_town_start_ad",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Ende der Autobahn",
+   "Fußgängerüberweg",
+   "Ortstafel",
+   "Kraftfahrstraße"
+  ],
+  "correct_index": 2,
+  "explanation": "Ortstafel: Ab hier gelten die Regeln innerorts, in der Regel höchstens 50 km/h.",
+  "rule": "Ortstafel: Ab hier gelten die Regeln innerorts, in der Regel höchstens 50 km/h.",
+  "option_notes": [
+   "Falsch. „Ende der Autobahn“ ist ein anderes Zeichen: Die Autobahnregeln enden; mit Gegenverkehr und Kreuzungen rechnen.",
+   "Falsch. „Fußgängerüberweg“ ist ein anderes Zeichen: Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+   "Richtig. Ab hier gelten die Regeln innerorts, in der Regel höchstens 50 km/h.",
+   "Falsch. „Kraftfahrstraße“ ist ein anderes Zeichen: Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können."
+  ],
+  "tip": "Gelbes Schild = Tempo 50 ohne weitere Zahl.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 310",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "town_start",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_town_start_anlam",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Abblendlicht einschalten; im Tunnel nicht wenden.",
+   "Ab hier gelten die Regeln innerorts, in der Regel höchstens 50 km/h.",
+   "Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+   "Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten."
+  ],
+  "correct_index": 1,
+  "explanation": "Ortstafel: Ab hier gelten die Regeln innerorts, in der Regel höchstens 50 km/h.",
+  "rule": "Ortstafel: Ab hier gelten die Regeln innerorts, in der Regel höchstens 50 km/h.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Tunnel“, nicht hier.",
+   "Richtig. Ab hier gelten die Regeln innerorts, in der Regel höchstens 50 km/h.",
+   "Falsch. Das gilt bei dem Zeichen „Fußgängerüberweg“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Autobahn“, nicht hier."
+  ],
+  "tip": "Gelbes Schild = Tempo 50 ohne weitere Zahl.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 310",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "town_start",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_home_zone_ad",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Sackgasse",
+   "Ortstafel",
+   "Einbahnstraße",
+   "Verkehrsberuhigter Bereich"
+  ],
+  "correct_index": 3,
+  "explanation": "Verkehrsberuhigter Bereich: Schrittgeschwindigkeit; Kinder dürfen überall spielen, Parken nur in markierten Flächen.",
+  "rule": "Verkehrsberuhigter Bereich: Schrittgeschwindigkeit; Kinder dürfen überall spielen, Parken nur in markierten Flächen.",
+  "option_notes": [
+   "Falsch. „Sackgasse“ ist ein anderes Zeichen: Die Straße hat für Fahrzeuge keine Weiterfahrt.",
+   "Falsch. „Ortstafel“ ist ein anderes Zeichen: Ab hier gelten die Regeln innerorts, in der Regel höchstens 50 km/h.",
+   "Falsch. „Einbahnstraße“ ist ein anderes Zeichen: Die Straße darf nur in Pfeilrichtung befahren werden.",
+   "Richtig. Schrittgeschwindigkeit; Kinder dürfen überall spielen, Parken nur in markierten Flächen."
+  ],
+  "tip": "Spielendes Kind = Schritttempo.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 325.1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "home_zone",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_home_zone_anlam",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Die Autobahnregeln enden; mit Gegenverkehr und Kreuzungen rechnen.",
+   "Ab hier gelten die Regeln innerorts, in der Regel höchstens 50 km/h.",
+   "Schrittgeschwindigkeit; Kinder dürfen überall spielen, Parken nur in markierten Flächen.",
+   "Die Straße darf nur in Pfeilrichtung befahren werden."
+  ],
+  "correct_index": 2,
+  "explanation": "Verkehrsberuhigter Bereich: Schrittgeschwindigkeit; Kinder dürfen überall spielen, Parken nur in markierten Flächen.",
+  "rule": "Verkehrsberuhigter Bereich: Schrittgeschwindigkeit; Kinder dürfen überall spielen, Parken nur in markierten Flächen.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Ende der Autobahn“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Ortstafel“, nicht hier.",
+   "Richtig. Schrittgeschwindigkeit; Kinder dürfen überall spielen, Parken nur in markierten Flächen.",
+   "Falsch. Das gilt bei dem Zeichen „Einbahnstraße“, nicht hier."
+  ],
+  "tip": "Spielendes Kind = Schritttempo.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 325.1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "home_zone",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_tunnel_ad",
+  "lesson_id": "de_bes_04",
+  "category": "Besondere Situationen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Fußgängerüberweg",
+   "Sackgasse",
+   "Autobahn",
+   "Tunnel"
+  ],
+  "correct_index": 3,
+  "explanation": "Tunnel: Abblendlicht einschalten; im Tunnel nicht wenden.",
+  "rule": "Tunnel: Abblendlicht einschalten; im Tunnel nicht wenden.",
+  "option_notes": [
+   "Falsch. „Fußgängerüberweg“ ist ein anderes Zeichen: Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+   "Falsch. „Sackgasse“ ist ein anderes Zeichen: Die Straße hat für Fahrzeuge keine Weiterfahrt.",
+   "Falsch. „Autobahn“ ist ein anderes Zeichen: Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+   "Richtig. Abblendlicht einschalten; im Tunnel nicht wenden."
+  ],
+  "tip": "Tunnel = Licht an, auch am Tag.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 327",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "tunnel",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_tunnel_anlam",
+  "lesson_id": "de_bes_04",
+  "category": "Besondere Situationen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Abblendlicht einschalten; im Tunnel nicht wenden.",
+   "Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+   "Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+   "Die Straße hat für Fahrzeuge keine Weiterfahrt."
+  ],
+  "correct_index": 0,
+  "explanation": "Tunnel: Abblendlicht einschalten; im Tunnel nicht wenden.",
+  "rule": "Tunnel: Abblendlicht einschalten; im Tunnel nicht wenden.",
+  "option_notes": [
+   "Richtig. Abblendlicht einschalten; im Tunnel nicht wenden.",
+   "Falsch. Das gilt bei dem Zeichen „Autobahn“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Fußgängerüberweg“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Sackgasse“, nicht hier."
+  ],
+  "tip": "Tunnel = Licht an, auch am Tag.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 327",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "tunnel",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_motorway_ad",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Kraftfahrstraße",
+   "Autobahn",
+   "Sackgasse",
+   "Fußgängerüberweg"
+  ],
+  "correct_index": 1,
+  "explanation": "Autobahn: Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+  "rule": "Autobahn: Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+  "option_notes": [
+   "Falsch. „Kraftfahrstraße“ ist ein anderes Zeichen: Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
+   "Richtig. Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+   "Falsch. „Sackgasse“ ist ein anderes Zeichen: Die Straße hat für Fahrzeuge keine Weiterfahrt.",
+   "Falsch. „Fußgängerüberweg“ ist ein anderes Zeichen: Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen."
+  ],
+  "tip": "Brücke über zwei Fahrbahnen = Autobahn.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 330.1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "motorway",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_motorway_anlam",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+   "Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
+   "Abblendlicht einschalten; im Tunnel nicht wenden.",
+   "Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen."
+  ],
+  "correct_index": 0,
+  "explanation": "Autobahn: Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+  "rule": "Autobahn: Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+  "option_notes": [
+   "Richtig. Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+   "Falsch. Das gilt bei dem Zeichen „Kraftfahrstraße“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Tunnel“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Fußgängerüberweg“, nicht hier."
+  ],
+  "tip": "Brücke über zwei Fahrbahnen = Autobahn.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 330.1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "motorway",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_end_motorway_ad",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Sackgasse",
+   "Ende der Autobahn",
+   "Fußgängerüberweg",
+   "Autobahn"
+  ],
+  "correct_index": 1,
+  "explanation": "Ende der Autobahn: Die Autobahnregeln enden; mit Gegenverkehr und Kreuzungen rechnen.",
+  "rule": "Ende der Autobahn: Die Autobahnregeln enden; mit Gegenverkehr und Kreuzungen rechnen.",
+  "option_notes": [
+   "Falsch. „Sackgasse“ ist ein anderes Zeichen: Die Straße hat für Fahrzeuge keine Weiterfahrt.",
+   "Richtig. Die Autobahnregeln enden; mit Gegenverkehr und Kreuzungen rechnen.",
+   "Falsch. „Fußgängerüberweg“ ist ein anderes Zeichen: Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+   "Falsch. „Autobahn“ ist ein anderes Zeichen: Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten."
+  ],
+  "tip": "Roter Strich = Autobahn vorbei.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 330.2",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_motorway",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_end_motorway_anlam",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Ab hier gelten die Regeln innerorts, in der Regel höchstens 50 km/h.",
+   "Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+   "Die Autobahnregeln enden; mit Gegenverkehr und Kreuzungen rechnen.",
+   "Die Straße hat für Fahrzeuge keine Weiterfahrt."
+  ],
+  "correct_index": 2,
+  "explanation": "Ende der Autobahn: Die Autobahnregeln enden; mit Gegenverkehr und Kreuzungen rechnen.",
+  "rule": "Ende der Autobahn: Die Autobahnregeln enden; mit Gegenverkehr und Kreuzungen rechnen.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Ortstafel“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Autobahn“, nicht hier.",
+   "Richtig. Die Autobahnregeln enden; mit Gegenverkehr und Kreuzungen rechnen.",
+   "Falsch. Das gilt bei dem Zeichen „Sackgasse“, nicht hier."
+  ],
+  "tip": "Roter Strich = Autobahn vorbei.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 330.2",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_motorway",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_expressway_ad",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Kraftfahrstraße",
+   "Autobahn",
+   "Sackgasse",
+   "Fußgängerüberweg"
+  ],
+  "correct_index": 0,
+  "explanation": "Kraftfahrstraße: Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
+  "rule": "Kraftfahrstraße: Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
+  "option_notes": [
+   "Richtig. Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
+   "Falsch. „Autobahn“ ist ein anderes Zeichen: Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+   "Falsch. „Sackgasse“ ist ein anderes Zeichen: Die Straße hat für Fahrzeuge keine Weiterfahrt.",
+   "Falsch. „Fußgängerüberweg“ ist ein anderes Zeichen: Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen."
+  ],
+  "tip": "Weißes Auto auf Blau = nur schnelle Kfz.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 331.1",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "expressway",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_expressway_anlam",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Die Straße hat für Fahrzeuge keine Weiterfahrt.",
+   "Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+   "Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
+   "Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen."
+  ],
+  "correct_index": 2,
+  "explanation": "Kraftfahrstraße: Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
+  "rule": "Kraftfahrstraße: Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Sackgasse“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Autobahn“, nicht hier.",
+   "Richtig. Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
+   "Falsch. Das gilt bei dem Zeichen „Fußgängerüberweg“, nicht hier."
+  ],
+  "tip": "Weißes Auto auf Blau = nur schnelle Kfz.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 331.1",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "expressway",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_crosswalk_ad",
+  "lesson_id": "de_gef_03",
+  "category": "Gefahrenlehre",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Tunnel",
+   "Autobahn",
+   "Fußgängerüberweg",
+   "Kraftfahrstraße"
+  ],
+  "correct_index": 2,
+  "explanation": "Fußgängerüberweg: Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+  "rule": "Fußgängerüberweg: Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+  "option_notes": [
+   "Falsch. „Tunnel“ ist ein anderes Zeichen: Abblendlicht einschalten; im Tunnel nicht wenden.",
+   "Falsch. „Autobahn“ ist ein anderes Zeichen: Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+   "Richtig. Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+   "Falsch. „Kraftfahrstraße“ ist ein anderes Zeichen: Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können."
+  ],
+  "tip": "Blaues Quadrat = hier haben Fußgänger Vorrang.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 350",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crosswalk",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_crosswalk_anlam",
+  "lesson_id": "de_gef_03",
+  "category": "Gefahrenlehre",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+   "Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
+   "Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+   "Abblendlicht einschalten; im Tunnel nicht wenden."
+  ],
+  "correct_index": 0,
+  "explanation": "Fußgängerüberweg: Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+  "rule": "Fußgängerüberweg: Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+  "option_notes": [
+   "Richtig. Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+   "Falsch. Das gilt bei dem Zeichen „Kraftfahrstraße“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Autobahn“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Tunnel“, nicht hier."
+  ],
+  "tip": "Blaues Quadrat = hier haben Fußgänger Vorrang.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 350",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crosswalk",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_dead_end_ad",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Wie heißt dieses Verkehrszeichen?",
+  "options": [
+   "Fußgängerüberweg",
+   "Kraftfahrstraße",
+   "Sackgasse",
+   "Tunnel"
+  ],
+  "correct_index": 2,
+  "explanation": "Sackgasse: Die Straße hat für Fahrzeuge keine Weiterfahrt.",
+  "rule": "Sackgasse: Die Straße hat für Fahrzeuge keine Weiterfahrt.",
+  "option_notes": [
+   "Falsch. „Fußgängerüberweg“ ist ein anderes Zeichen: Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+   "Falsch. „Kraftfahrstraße“ ist ein anderes Zeichen: Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
+   "Richtig. Die Straße hat für Fahrzeuge keine Weiterfahrt.",
+   "Falsch. „Tunnel“ ist ein anderes Zeichen: Abblendlicht einschalten; im Tunnel nicht wenden."
+  ],
+  "tip": "Roter Balken oben = hier geht es nicht weiter.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 357",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "dead_end",
+  "penalty_points": 3
+ },
+ {
+  "id": "de_levha_dead_end_anlam",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Was bedeutet dieses Verkehrszeichen für dich?",
+  "options": [
+   "Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
+   "Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+   "Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+   "Die Straße hat für Fahrzeuge keine Weiterfahrt."
+  ],
+  "correct_index": 3,
+  "explanation": "Sackgasse: Die Straße hat für Fahrzeuge keine Weiterfahrt.",
+  "rule": "Sackgasse: Die Straße hat für Fahrzeuge keine Weiterfahrt.",
+  "option_notes": [
+   "Falsch. Das gilt bei dem Zeichen „Kraftfahrstraße“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Autobahn“, nicht hier.",
+   "Falsch. Das gilt bei dem Zeichen „Fußgängerüberweg“, nicht hier.",
+   "Richtig. Die Straße hat für Fahrzeuge keine Weiterfahrt."
+  ],
+  "tip": "Roter Balken oben = hier geht es nicht weiter.",
+  "source": "StVO, Anlagen 1 bis 3, Zeichen 357",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "dead_end",
+  "penalty_points": 3
  }
 ]

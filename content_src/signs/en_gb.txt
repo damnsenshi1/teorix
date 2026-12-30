@@ -1,0 +1,73 @@
+# id|no|shape|art|text|group|name|meaning|tip
+stop||octagon||STOP|Priority|Stop and give way|Stop completely at the line, then give way to traffic on the major road.|Octagon = wheels must stop, every time.
+give_way||yield||GIVE WAY|Priority|Give way|Give way to traffic on the major road; you need to stop only if something is coming.|Upside-down triangle = you wait.
+priority_oncoming||prohibition|priority_them||Priority|Give priority to vehicles from the opposite direction|Let oncoming vehicles through the narrow section first.|Circle with a red arrow = the other side goes first.
+priority_you||info|priority_us||Priority|Priority over oncoming vehicles|You have priority through the narrow section, but be ready to stop if someone is already in it.|Blue square, big white arrow = you go first.
+no_entry||no_entry|||Prohibition|No entry for vehicular traffic|No vehicle may enter from this side.|White bar = wrong way in.
+no_vehicles||prohibition|||Prohibition|No vehicles except bicycles being pushed|All vehicles are banned; you may only push a bicycle.|An empty red ring bans everything.
+no_motor||prohibition|moto_car||Prohibition|No motor vehicles|Cars and motorcycles are banned.|Motorcycle over car = no motors.
+no_cycling||prohibition|bike||Prohibition|No cycling|Bicycles are not allowed here.|Red ring bans, blue disc allows.
+no_goods||prohibition|lorry|7.5T|Prohibition|No goods vehicles over 7.5 tonnes|Goods vehicles over 7.5 tonnes maximum gross weight are banned.|Lorry with a weight = heavy lorries only.
+weight_limit||prohibition||18T|Prohibition|No vehicles over the maximum gross weight shown|Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.|T in the ring = tonnes.
+height_limit||prohibition|height|4.4 m|Prohibition|No vehicles over the height shown|Vehicles higher than shown must not pass; remember a roof box counts.|Arrows above and below = height.
+width_limit||prohibition|width|2.0 m|Prohibition|No vehicles over the width shown|Vehicles wider than shown must not pass.|Arrows at the sides = width.
+no_left||prohibition_slash|turn_left||Prohibition|No left turn|You must not turn left at this junction.|Red bar through the arrow = not that way.
+no_right||prohibition_slash|turn_right||Prohibition|No right turn|You must not turn right at this junction.|Red bar through the arrow = not that way.
+no_u_turn||prohibition_slash|uturn_right||Prohibition|No U-turns|You must not turn round here; turning right may still be allowed.|Only the U shape is banned.
+no_overtaking||prohibition|overtake_gb||Prohibition|No overtaking|You must not overtake other motor vehicles until the restriction ends.|The red car on the right is the one overtaking.
+speed20zone||us_reg|speed20|ZONE|Speed|Entry to a 20 mph zone|The limit is 20 mph throughout the zone, usually with humps or other traffic calming.|ZONE = it lasts until the end-of-zone sign.
+speed30||speed||30|Speed|Maximum speed 30 mph|Do not drive faster than 30 mph.|Red ring = never above.
+speed50||speed||50|Speed|Maximum speed 50 mph|Do not drive faster than 50 mph.|Red ring = never above.
+national||national|||Speed|National speed limit applies|For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.|White disc, black stripe = 60 single, 70 dual.
+min_speed||mandatory||30|Speed|Minimum speed 30 mph|You must travel at 30 mph or more unless it is unsafe or impossible.|Blue number = at least, red ring = at most.
+end_min_speed||end_mandatory||30|Speed|End of minimum speed|The minimum speed requirement ends here.|Red stripe through blue = rule is over.
+no_parking||no_parking|||Parking|No waiting|No parking; you may stop briefly to pick up, set down or load unless signs say otherwise.|One stripe = no waiting.
+no_stop||no_stop|||Parking|No stopping (clearway)|You must not stop on the main carriageway, not even to set down passengers.|Red cross = no stopping at all.
+parking||info||P|Parking|Parking place|A place where you may park; read the plate for times and charges.|White P on blue = parking.
+mandatory_left||mandatory|left||Mandatory|Turn left|You must turn left; this sign is usually opposite the junction.|White arrow on blue = you must.
+turn_left_ahead||mandatory|turn_left||Mandatory|Turn left ahead|You must turn left at the junction ahead.|Bent arrow = the turn is still ahead.
+ahead_only||mandatory|up||Mandatory|Ahead only|You must go straight on.|Arrow up = no turning.
+keep_left||mandatory|keep_left||Mandatory|Keep left|Pass the island or obstruction on its left side.|Follow the arrow round the bollard.
+pass_either||mandatory|keep_both||Mandatory|Pass either side to reach the same destination|You may go left or right of the island; both routes meet again.|Two arrows = your choice.
+mini_roundabout||mandatory|round_cw||Mandatory|Mini-roundabout|Go clockwise and give way to traffic from the right; you must pass round the central marking.|Arrows run clockwise.
+cycles_only||mandatory|bike||Mandatory|Route for pedal cycles only|Only cyclists may use this route.|Bike on blue = bikes only.
+shared_route||mandatory|ped+bike||Mandatory|Route shared by cyclists and pedestrians|Cyclists and pedestrians use the same path.|Both in one disc = share.
+trams_only||mandatory|tram||Mandatory|Trams only|Only trams may use this route.|Tram on blue = keep off the tracks.
+warning||warning|excl||Warning|Other danger|A hazard explained by the plate below; slow down and read it.|Exclamation mark = read the plate.
+crossroads||warning|major_cross||Warning|Crossroads|Crossroads ahead; the broader line shows the road that has priority.|Thick line = priority route.
+side_road||warning|side_right||Warning|Side road on the right|Vehicles may join from the side road.|Thin line = the minor road.
+t_junction||warning|tee||Warning|T-junction ahead|The road ends at a junction with priority over traffic from the right.|The bar across the top is the major road.
+roundabout||warning|roundabout_warn_cw||Warning|Roundabout ahead|Slow down, choose your lane and prepare to give way to the right.|Red triangle = still ahead; blue disc = you are there.
+staggered_bend||warning|bends_right||Warning|Double bend, first to the right|Two or more bends follow, the first to the right.|The lowest kink shows the first bend.
+bend_left||warning|curve_left||Warning|Bend to the left|Slow down before the bend, not in it.|The arrow follows the road.
+road_narrows||warning|narrow_right||Warning|Road narrows on the right|The road becomes narrower on the right-hand side.|The bent line is the side that closes in.
+road_narrows_both||warning|narrow||Warning|Road narrows on both sides|The road becomes narrower on both sides; be ready to give way.|Both lines move in.
+two_way||warning|two_way||Warning|Two-way traffic straight ahead|Oncoming traffic uses the same road from here.|Two arrows = someone is coming the other way.
+steep_down||warning|steep_down|10%|Warning|Steep hill downwards|Select a lower gear before going down so that engine braking helps you.|Line falls = downhill, low gear.
+steep_up||warning|steep_up|20%|Warning|Steep hill upwards|Select a lower gear in good time to keep the engine pulling.|Line rises = uphill.
+slippery||warning|slippery||Warning|Slippery road|The surface may be slippery; avoid sudden braking and steering.|Wavy marks = the car is skidding.
+uneven||warning|uneven||Warning|Uneven road|Expect bumps and hold the wheel firmly.|Two humps = rough surface.
+humps||warning|bump||Warning|Road humps|Humps follow for the distance shown; slow down.|One bump = speed hump.
+hump_bridge||warning|arch||Warning|Hump bridge|The brow of the bridge hides what is coming: slow down and keep well to the left.|Arch = you cannot see over it.
+crosswind||warning|wind||Warning|Side winds|Strong side winds are likely; hold the wheel firmly and give cyclists more room.|Windsock = grip the wheel.
+falling_rocks||warning|rocks||Warning|Falling or fallen rocks|Look out for rocks on the road as well as falling ones.|Watch the road, not only the cliff.
+roadworks||warning|roadwork||Warning|Roadworks|Expect workers, cones, narrow lanes and temporary limits.|Digging man = roadworks.
+traffic_signals||warning|lights||Warning|Traffic signals|Signals ahead that you may not see until late.|Three lights = be ready to stop.
+queues||warning|queue||Warning|Traffic queues likely|Expect stationary traffic and check your mirrors before slowing.|Cars in a row = queue.
+school||warning|children||Warning|Children going to or from school|Slow down and be ready to stop for children.|Children = foot over the brake.
+zebra||warning|ped_zebra||Warning|Zebra crossing|A zebra crossing is ahead; look for people waiting to cross.|Stripes under the walker = crossing ahead.
+pedestrians||warning|ped||Warning|Pedestrians in the road ahead|People may be walking in the road because there is no footway.|Walker without stripes = no crossing, no pavement.
+cycle_route||warning|bike||Warning|Cycle route ahead|Cyclists may join or cross the road.|Bike in a triangle warns, in a disc orders.
+wild_animals||warning|deer||Warning|Wild animals|Animals may run out, especially at dawn and dusk.|One deer is often followed by more.
+cattle||warning|cow||Warning|Cattle|Cattle may be on or crossing the road; pass slowly and do not sound the horn.|Cow = slow and quiet.
+low_aircraft||warning|plane||Warning|Low-flying aircraft or sudden aircraft noise|Do not be startled by sudden noise.|Plane = noise, keep steady.
+crossing_gate||warning|gate||Warning|Level crossing with barrier or gate|A railway crossing with a barrier or gate is ahead.|Fence = barrier.
+crossing_open||warning|steam||Warning|Level crossing without barrier or gate|A railway crossing without a barrier is ahead; stop when the lights flash.|Train, no fence = no barrier.
+crossing_tram||warning|tram||Warning|Trams crossing ahead|Trams cross the road; they cannot steer around you.|A tram cannot swerve.
+quayside||warning|quay||Warning|Quayside or river bank|The road ends at or runs along water.|Car tipping into waves = water ahead.
+motorway||info|motorway||Information|Start of motorway|Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.|Blue with the bridge = motorway rules.
+end_motorway||end_info|motorway||Information|End of motorway|Motorway regulations end; expect two-way traffic, junctions and lower limits.|Red stripe = motorway is over.
+one_way||plate_blue|right||Information|One-way traffic|Traffic flows only in the direction of the arrow.|Rectangle with an arrow = one way; round with an arrow = you must turn.
+no_through||info|dead_end||Information|No through road|The road has no exit for vehicles.|Red bar = no way out.
+home_zone||plate_blue|homezone||Information|Home zone entry|People may be using the whole street; drive very slowly.|Playing child = walking pace.
+hospital||info||H|Information|Hospital ahead|A hospital is ahead; avoid unnecessary noise and expect ambulances.|H on a square = hospital.

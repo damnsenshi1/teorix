@@ -10920,5 +10920,4037 @@
    "CPR"
   ],
   "visual_key": null
+ },
+ {
+  "id": "en_gb_levha_stop_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "Priority over oncoming vehicles",
+   "Give way",
+   "Stop and give way",
+   "Give priority to vehicles from the opposite direction"
+  ],
+  "correct_index": 2,
+  "explanation": "Stop and give way: Stop completely at the line, then give way to traffic on the major road.",
+  "rule": "Stop and give way: Stop completely at the line, then give way to traffic on the major road.",
+  "option_notes": [
+   "Wrong. “Priority over oncoming vehicles” is a different sign: You have priority through the narrow section, but be ready to stop if someone is already in it.",
+   "Wrong. “Give way” is a different sign: Give way to traffic on the major road; you need to stop only if something is coming.",
+   "Correct. Stop completely at the line, then give way to traffic on the major road.",
+   "Wrong. “Give priority to vehicles from the opposite direction” is a different sign: Let oncoming vehicles through the narrow section first."
+  ],
+  "tip": "Octagon = wheels must stop, every time.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "stop"
+ },
+ {
+  "id": "en_gb_levha_stop_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Stop completely at the line, then give way to traffic on the major road.",
+   "Let oncoming vehicles through the narrow section first.",
+   "Give way to traffic on the major road; you need to stop only if something is coming.",
+   "You have priority through the narrow section, but be ready to stop if someone is already in it."
+  ],
+  "correct_index": 0,
+  "explanation": "Stop and give way: Stop completely at the line, then give way to traffic on the major road.",
+  "rule": "Stop and give way: Stop completely at the line, then give way to traffic on the major road.",
+  "option_notes": [
+   "Correct. Stop completely at the line, then give way to traffic on the major road.",
+   "Wrong. That is what the sign “Give priority to vehicles from the opposite direction” tells you, not this one.",
+   "Wrong. That is what the sign “Give way” tells you, not this one.",
+   "Wrong. That is what the sign “Priority over oncoming vehicles” tells you, not this one."
+  ],
+  "tip": "Octagon = wheels must stop, every time.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "stop"
+ },
+ {
+  "id": "en_gb_levha_give_way_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "Give priority to vehicles from the opposite direction",
+   "Priority over oncoming vehicles",
+   "Give way",
+   "Stop and give way"
+  ],
+  "correct_index": 2,
+  "explanation": "Give way: Give way to traffic on the major road; you need to stop only if something is coming.",
+  "rule": "Give way: Give way to traffic on the major road; you need to stop only if something is coming.",
+  "option_notes": [
+   "Wrong. “Give priority to vehicles from the opposite direction” is a different sign: Let oncoming vehicles through the narrow section first.",
+   "Wrong. “Priority over oncoming vehicles” is a different sign: You have priority through the narrow section, but be ready to stop if someone is already in it.",
+   "Correct. Give way to traffic on the major road; you need to stop only if something is coming.",
+   "Wrong. “Stop and give way” is a different sign: Stop completely at the line, then give way to traffic on the major road."
+  ],
+  "tip": "Upside-down triangle = you wait.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "give_way"
+ },
+ {
+  "id": "en_gb_levha_give_way_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You have priority through the narrow section, but be ready to stop if someone is already in it.",
+   "Give way to traffic on the major road; you need to stop only if something is coming.",
+   "Let oncoming vehicles through the narrow section first.",
+   "Stop completely at the line, then give way to traffic on the major road."
+  ],
+  "correct_index": 1,
+  "explanation": "Give way: Give way to traffic on the major road; you need to stop only if something is coming.",
+  "rule": "Give way: Give way to traffic on the major road; you need to stop only if something is coming.",
+  "option_notes": [
+   "Wrong. That is what the sign “Priority over oncoming vehicles” tells you, not this one.",
+   "Correct. Give way to traffic on the major road; you need to stop only if something is coming.",
+   "Wrong. That is what the sign “Give priority to vehicles from the opposite direction” tells you, not this one.",
+   "Wrong. That is what the sign “Stop and give way” tells you, not this one."
+  ],
+  "tip": "Upside-down triangle = you wait.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "give_way"
+ },
+ {
+  "id": "en_gb_levha_priority_oncoming_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "Stop and give way",
+   "Give way",
+   "Give priority to vehicles from the opposite direction",
+   "Priority over oncoming vehicles"
+  ],
+  "correct_index": 2,
+  "explanation": "Give priority to vehicles from the opposite direction: Let oncoming vehicles through the narrow section first.",
+  "rule": "Give priority to vehicles from the opposite direction: Let oncoming vehicles through the narrow section first.",
+  "option_notes": [
+   "Wrong. “Stop and give way” is a different sign: Stop completely at the line, then give way to traffic on the major road.",
+   "Wrong. “Give way” is a different sign: Give way to traffic on the major road; you need to stop only if something is coming.",
+   "Correct. Let oncoming vehicles through the narrow section first.",
+   "Wrong. “Priority over oncoming vehicles” is a different sign: You have priority through the narrow section, but be ready to stop if someone is already in it."
+  ],
+  "tip": "Circle with a red arrow = the other side goes first.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "priority_oncoming"
+ },
+ {
+  "id": "en_gb_levha_priority_oncoming_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Give way to traffic on the major road; you need to stop only if something is coming.",
+   "You have priority through the narrow section, but be ready to stop if someone is already in it.",
+   "Let oncoming vehicles through the narrow section first.",
+   "Stop completely at the line, then give way to traffic on the major road."
+  ],
+  "correct_index": 2,
+  "explanation": "Give priority to vehicles from the opposite direction: Let oncoming vehicles through the narrow section first.",
+  "rule": "Give priority to vehicles from the opposite direction: Let oncoming vehicles through the narrow section first.",
+  "option_notes": [
+   "Wrong. That is what the sign “Give way” tells you, not this one.",
+   "Wrong. That is what the sign “Priority over oncoming vehicles” tells you, not this one.",
+   "Correct. Let oncoming vehicles through the narrow section first.",
+   "Wrong. That is what the sign “Stop and give way” tells you, not this one."
+  ],
+  "tip": "Circle with a red arrow = the other side goes first.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "priority_oncoming"
+ },
+ {
+  "id": "en_gb_levha_priority_you_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "Give priority to vehicles from the opposite direction",
+   "Stop and give way",
+   "Priority over oncoming vehicles",
+   "Give way"
+  ],
+  "correct_index": 2,
+  "explanation": "Priority over oncoming vehicles: You have priority through the narrow section, but be ready to stop if someone is already in it.",
+  "rule": "Priority over oncoming vehicles: You have priority through the narrow section, but be ready to stop if someone is already in it.",
+  "option_notes": [
+   "Wrong. “Give priority to vehicles from the opposite direction” is a different sign: Let oncoming vehicles through the narrow section first.",
+   "Wrong. “Stop and give way” is a different sign: Stop completely at the line, then give way to traffic on the major road.",
+   "Correct. You have priority through the narrow section, but be ready to stop if someone is already in it.",
+   "Wrong. “Give way” is a different sign: Give way to traffic on the major road; you need to stop only if something is coming."
+  ],
+  "tip": "Blue square, big white arrow = you go first.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "priority_you"
+ },
+ {
+  "id": "en_gb_levha_priority_you_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Stop completely at the line, then give way to traffic on the major road.",
+   "You have priority through the narrow section, but be ready to stop if someone is already in it.",
+   "Give way to traffic on the major road; you need to stop only if something is coming.",
+   "Let oncoming vehicles through the narrow section first."
+  ],
+  "correct_index": 1,
+  "explanation": "Priority over oncoming vehicles: You have priority through the narrow section, but be ready to stop if someone is already in it.",
+  "rule": "Priority over oncoming vehicles: You have priority through the narrow section, but be ready to stop if someone is already in it.",
+  "option_notes": [
+   "Wrong. That is what the sign “Stop and give way” tells you, not this one.",
+   "Correct. You have priority through the narrow section, but be ready to stop if someone is already in it.",
+   "Wrong. That is what the sign “Give way” tells you, not this one.",
+   "Wrong. That is what the sign “Give priority to vehicles from the opposite direction” tells you, not this one."
+  ],
+  "tip": "Blue square, big white arrow = you go first.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "priority_you"
+ },
+ {
+  "id": "en_gb_levha_no_entry_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "No entry for vehicular traffic",
+   "No U-turns",
+   "No overtaking",
+   "No vehicles over the width shown"
+  ],
+  "correct_index": 0,
+  "explanation": "No entry for vehicular traffic: No vehicle may enter from this side.",
+  "rule": "No entry for vehicular traffic: No vehicle may enter from this side.",
+  "option_notes": [
+   "Correct. No vehicle may enter from this side.",
+   "Wrong. “No U-turns” is a different sign: You must not turn round here; turning right may still be allowed.",
+   "Wrong. “No overtaking” is a different sign: You must not overtake other motor vehicles until the restriction ends.",
+   "Wrong. “No vehicles over the width shown” is a different sign: Vehicles wider than shown must not pass."
+  ],
+  "tip": "White bar = wrong way in.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_entry"
+ },
+ {
+  "id": "en_gb_levha_no_entry_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Vehicles higher than shown must not pass; remember a roof box counts.",
+   "You must not turn left at this junction.",
+   "No vehicle may enter from this side.",
+   "Vehicles heavier than the weight shown are banned, usually to protect a weak bridge."
+  ],
+  "correct_index": 2,
+  "explanation": "No entry for vehicular traffic: No vehicle may enter from this side.",
+  "rule": "No entry for vehicular traffic: No vehicle may enter from this side.",
+  "option_notes": [
+   "Wrong. That is what the sign “No vehicles over the height shown” tells you, not this one.",
+   "Wrong. That is what the sign “No left turn” tells you, not this one.",
+   "Correct. No vehicle may enter from this side.",
+   "Wrong. That is what the sign “No vehicles over the maximum gross weight shown” tells you, not this one."
+  ],
+  "tip": "White bar = wrong way in.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_entry"
+ },
+ {
+  "id": "en_gb_levha_no_vehicles_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "No goods vehicles over 7.5 tonnes",
+   "No vehicles over the height shown",
+   "No vehicles except bicycles being pushed",
+   "No vehicles over the width shown"
+  ],
+  "correct_index": 2,
+  "explanation": "No vehicles except bicycles being pushed: All vehicles are banned; you may only push a bicycle.",
+  "rule": "No vehicles except bicycles being pushed: All vehicles are banned; you may only push a bicycle.",
+  "option_notes": [
+   "Wrong. “No goods vehicles over 7.5 tonnes” is a different sign: Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
+   "Wrong. “No vehicles over the height shown” is a different sign: Vehicles higher than shown must not pass; remember a roof box counts.",
+   "Correct. All vehicles are banned; you may only push a bicycle.",
+   "Wrong. “No vehicles over the width shown” is a different sign: Vehicles wider than shown must not pass."
+  ],
+  "tip": "An empty red ring bans everything.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_vehicles"
+ },
+ {
+  "id": "en_gb_levha_no_vehicles_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Vehicles higher than shown must not pass; remember a roof box counts.",
+   "All vehicles are banned; you may only push a bicycle.",
+   "Bicycles are not allowed here.",
+   "Goods vehicles over 7.5 tonnes maximum gross weight are banned."
+  ],
+  "correct_index": 1,
+  "explanation": "No vehicles except bicycles being pushed: All vehicles are banned; you may only push a bicycle.",
+  "rule": "No vehicles except bicycles being pushed: All vehicles are banned; you may only push a bicycle.",
+  "option_notes": [
+   "Wrong. That is what the sign “No vehicles over the height shown” tells you, not this one.",
+   "Correct. All vehicles are banned; you may only push a bicycle.",
+   "Wrong. That is what the sign “No cycling” tells you, not this one.",
+   "Wrong. That is what the sign “No goods vehicles over 7.5 tonnes” tells you, not this one."
+  ],
+  "tip": "An empty red ring bans everything.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_vehicles"
+ },
+ {
+  "id": "en_gb_levha_no_motor_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "No motor vehicles",
+   "No vehicles over the maximum gross weight shown",
+   "No overtaking",
+   "No goods vehicles over 7.5 tonnes"
+  ],
+  "correct_index": 0,
+  "explanation": "No motor vehicles: Cars and motorcycles are banned.",
+  "rule": "No motor vehicles: Cars and motorcycles are banned.",
+  "option_notes": [
+   "Correct. Cars and motorcycles are banned.",
+   "Wrong. “No vehicles over the maximum gross weight shown” is a different sign: Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.",
+   "Wrong. “No overtaking” is a different sign: You must not overtake other motor vehicles until the restriction ends.",
+   "Wrong. “No goods vehicles over 7.5 tonnes” is a different sign: Goods vehicles over 7.5 tonnes maximum gross weight are banned."
+  ],
+  "tip": "Motorcycle over car = no motors.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_motor"
+ },
+ {
+  "id": "en_gb_levha_no_motor_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You must not overtake other motor vehicles until the restriction ends.",
+   "Vehicles higher than shown must not pass; remember a roof box counts.",
+   "Cars and motorcycles are banned.",
+   "Vehicles wider than shown must not pass."
+  ],
+  "correct_index": 2,
+  "explanation": "No motor vehicles: Cars and motorcycles are banned.",
+  "rule": "No motor vehicles: Cars and motorcycles are banned.",
+  "option_notes": [
+   "Wrong. That is what the sign “No overtaking” tells you, not this one.",
+   "Wrong. That is what the sign “No vehicles over the height shown” tells you, not this one.",
+   "Correct. Cars and motorcycles are banned.",
+   "Wrong. That is what the sign “No vehicles over the width shown” tells you, not this one."
+  ],
+  "tip": "Motorcycle over car = no motors.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_motor"
+ },
+ {
+  "id": "en_gb_levha_no_cycling_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "No vehicles except bicycles being pushed",
+   "No cycling",
+   "No vehicles over the height shown",
+   "No motor vehicles"
+  ],
+  "correct_index": 1,
+  "explanation": "No cycling: Bicycles are not allowed here.",
+  "rule": "No cycling: Bicycles are not allowed here.",
+  "option_notes": [
+   "Wrong. “No vehicles except bicycles being pushed” is a different sign: All vehicles are banned; you may only push a bicycle.",
+   "Correct. Bicycles are not allowed here.",
+   "Wrong. “No vehicles over the height shown” is a different sign: Vehicles higher than shown must not pass; remember a roof box counts.",
+   "Wrong. “No motor vehicles” is a different sign: Cars and motorcycles are banned."
+  ],
+  "tip": "Red ring bans, blue disc allows.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_cycling"
+ },
+ {
+  "id": "en_gb_levha_no_cycling_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Vehicles wider than shown must not pass.",
+   "Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.",
+   "Bicycles are not allowed here.",
+   "You must not overtake other motor vehicles until the restriction ends."
+  ],
+  "correct_index": 2,
+  "explanation": "No cycling: Bicycles are not allowed here.",
+  "rule": "No cycling: Bicycles are not allowed here.",
+  "option_notes": [
+   "Wrong. That is what the sign “No vehicles over the width shown” tells you, not this one.",
+   "Wrong. That is what the sign “No vehicles over the maximum gross weight shown” tells you, not this one.",
+   "Correct. Bicycles are not allowed here.",
+   "Wrong. That is what the sign “No overtaking” tells you, not this one."
+  ],
+  "tip": "Red ring bans, blue disc allows.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_cycling"
+ },
+ {
+  "id": "en_gb_levha_no_goods_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "No vehicles over the height shown",
+   "No vehicles over the maximum gross weight shown",
+   "No goods vehicles over 7.5 tonnes",
+   "No vehicles except bicycles being pushed"
+  ],
+  "correct_index": 2,
+  "explanation": "No goods vehicles over 7.5 tonnes: Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
+  "rule": "No goods vehicles over 7.5 tonnes: Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
+  "option_notes": [
+   "Wrong. “No vehicles over the height shown” is a different sign: Vehicles higher than shown must not pass; remember a roof box counts.",
+   "Wrong. “No vehicles over the maximum gross weight shown” is a different sign: Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.",
+   "Correct. Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
+   "Wrong. “No vehicles except bicycles being pushed” is a different sign: All vehicles are banned; you may only push a bicycle."
+  ],
+  "tip": "Lorry with a weight = heavy lorries only.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_goods"
+ },
+ {
+  "id": "en_gb_levha_no_goods_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
+   "Cars and motorcycles are banned.",
+   "Vehicles wider than shown must not pass.",
+   "All vehicles are banned; you may only push a bicycle."
+  ],
+  "correct_index": 0,
+  "explanation": "No goods vehicles over 7.5 tonnes: Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
+  "rule": "No goods vehicles over 7.5 tonnes: Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
+  "option_notes": [
+   "Correct. Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
+   "Wrong. That is what the sign “No motor vehicles” tells you, not this one.",
+   "Wrong. That is what the sign “No vehicles over the width shown” tells you, not this one.",
+   "Wrong. That is what the sign “No vehicles except bicycles being pushed” tells you, not this one."
+  ],
+  "tip": "Lorry with a weight = heavy lorries only.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_goods"
+ },
+ {
+  "id": "en_gb_levha_weight_limit_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "No vehicles over the height shown",
+   "No goods vehicles over 7.5 tonnes",
+   "No overtaking",
+   "No vehicles over the maximum gross weight shown"
+  ],
+  "correct_index": 3,
+  "explanation": "No vehicles over the maximum gross weight shown: Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.",
+  "rule": "No vehicles over the maximum gross weight shown: Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.",
+  "option_notes": [
+   "Wrong. “No vehicles over the height shown” is a different sign: Vehicles higher than shown must not pass; remember a roof box counts.",
+   "Wrong. “No goods vehicles over 7.5 tonnes” is a different sign: Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
+   "Wrong. “No overtaking” is a different sign: You must not overtake other motor vehicles until the restriction ends.",
+   "Correct. Vehicles heavier than the weight shown are banned, usually to protect a weak bridge."
+  ],
+  "tip": "T in the ring = tonnes.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "weight_limit"
+ },
+ {
+  "id": "en_gb_levha_weight_limit_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.",
+   "Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
+   "Vehicles higher than shown must not pass; remember a roof box counts.",
+   "Bicycles are not allowed here."
+  ],
+  "correct_index": 0,
+  "explanation": "No vehicles over the maximum gross weight shown: Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.",
+  "rule": "No vehicles over the maximum gross weight shown: Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.",
+  "option_notes": [
+   "Correct. Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.",
+   "Wrong. That is what the sign “No goods vehicles over 7.5 tonnes” tells you, not this one.",
+   "Wrong. That is what the sign “No vehicles over the height shown” tells you, not this one.",
+   "Wrong. That is what the sign “No cycling” tells you, not this one."
+  ],
+  "tip": "T in the ring = tonnes.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "weight_limit"
+ },
+ {
+  "id": "en_gb_levha_height_limit_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "No motor vehicles",
+   "No vehicles over the height shown",
+   "No overtaking",
+   "No vehicles over the width shown"
+  ],
+  "correct_index": 1,
+  "explanation": "No vehicles over the height shown: Vehicles higher than shown must not pass; remember a roof box counts.",
+  "rule": "No vehicles over the height shown: Vehicles higher than shown must not pass; remember a roof box counts.",
+  "option_notes": [
+   "Wrong. “No motor vehicles” is a different sign: Cars and motorcycles are banned.",
+   "Correct. Vehicles higher than shown must not pass; remember a roof box counts.",
+   "Wrong. “No overtaking” is a different sign: You must not overtake other motor vehicles until the restriction ends.",
+   "Wrong. “No vehicles over the width shown” is a different sign: Vehicles wider than shown must not pass."
+  ],
+  "tip": "Arrows above and below = height.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "height_limit"
+ },
+ {
+  "id": "en_gb_levha_height_limit_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.",
+   "Cars and motorcycles are banned.",
+   "Vehicles higher than shown must not pass; remember a roof box counts.",
+   "Bicycles are not allowed here."
+  ],
+  "correct_index": 2,
+  "explanation": "No vehicles over the height shown: Vehicles higher than shown must not pass; remember a roof box counts.",
+  "rule": "No vehicles over the height shown: Vehicles higher than shown must not pass; remember a roof box counts.",
+  "option_notes": [
+   "Wrong. That is what the sign “No vehicles over the maximum gross weight shown” tells you, not this one.",
+   "Wrong. That is what the sign “No motor vehicles” tells you, not this one.",
+   "Correct. Vehicles higher than shown must not pass; remember a roof box counts.",
+   "Wrong. That is what the sign “No cycling” tells you, not this one."
+  ],
+  "tip": "Arrows above and below = height.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "height_limit"
+ },
+ {
+  "id": "en_gb_levha_width_limit_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "No goods vehicles over 7.5 tonnes",
+   "No vehicles over the width shown",
+   "No vehicles over the maximum gross weight shown",
+   "No vehicles over the height shown"
+  ],
+  "correct_index": 1,
+  "explanation": "No vehicles over the width shown: Vehicles wider than shown must not pass.",
+  "rule": "No vehicles over the width shown: Vehicles wider than shown must not pass.",
+  "option_notes": [
+   "Wrong. “No goods vehicles over 7.5 tonnes” is a different sign: Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
+   "Correct. Vehicles wider than shown must not pass.",
+   "Wrong. “No vehicles over the maximum gross weight shown” is a different sign: Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.",
+   "Wrong. “No vehicles over the height shown” is a different sign: Vehicles higher than shown must not pass; remember a roof box counts."
+  ],
+  "tip": "Arrows at the sides = width.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "width_limit"
+ },
+ {
+  "id": "en_gb_levha_width_limit_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Vehicles wider than shown must not pass.",
+   "Vehicles higher than shown must not pass; remember a roof box counts.",
+   "Bicycles are not allowed here.",
+   "Goods vehicles over 7.5 tonnes maximum gross weight are banned."
+  ],
+  "correct_index": 0,
+  "explanation": "No vehicles over the width shown: Vehicles wider than shown must not pass.",
+  "rule": "No vehicles over the width shown: Vehicles wider than shown must not pass.",
+  "option_notes": [
+   "Correct. Vehicles wider than shown must not pass.",
+   "Wrong. That is what the sign “No vehicles over the height shown” tells you, not this one.",
+   "Wrong. That is what the sign “No cycling” tells you, not this one.",
+   "Wrong. That is what the sign “No goods vehicles over 7.5 tonnes” tells you, not this one."
+  ],
+  "tip": "Arrows at the sides = width.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "width_limit"
+ },
+ {
+  "id": "en_gb_levha_no_left_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "No left turn",
+   "No U-turns",
+   "No motor vehicles",
+   "No right turn"
+  ],
+  "correct_index": 0,
+  "explanation": "No left turn: You must not turn left at this junction.",
+  "rule": "No left turn: You must not turn left at this junction.",
+  "option_notes": [
+   "Correct. You must not turn left at this junction.",
+   "Wrong. “No U-turns” is a different sign: You must not turn round here; turning right may still be allowed.",
+   "Wrong. “No motor vehicles” is a different sign: Cars and motorcycles are banned.",
+   "Wrong. “No right turn” is a different sign: You must not turn right at this junction."
+  ],
+  "tip": "Red bar through the arrow = not that way.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_left"
+ },
+ {
+  "id": "en_gb_levha_no_left_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You must not turn left at this junction.",
+   "You must not turn round here; turning right may still be allowed.",
+   "Bicycles are not allowed here.",
+   "You must not turn right at this junction."
+  ],
+  "correct_index": 0,
+  "explanation": "No left turn: You must not turn left at this junction.",
+  "rule": "No left turn: You must not turn left at this junction.",
+  "option_notes": [
+   "Correct. You must not turn left at this junction.",
+   "Wrong. That is what the sign “No U-turns” tells you, not this one.",
+   "Wrong. That is what the sign “No cycling” tells you, not this one.",
+   "Wrong. That is what the sign “No right turn” tells you, not this one."
+  ],
+  "tip": "Red bar through the arrow = not that way.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_left"
+ },
+ {
+  "id": "en_gb_levha_no_right_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "No right turn",
+   "No U-turns",
+   "No left turn",
+   "No vehicles over the height shown"
+  ],
+  "correct_index": 0,
+  "explanation": "No right turn: You must not turn right at this junction.",
+  "rule": "No right turn: You must not turn right at this junction.",
+  "option_notes": [
+   "Correct. You must not turn right at this junction.",
+   "Wrong. “No U-turns” is a different sign: You must not turn round here; turning right may still be allowed.",
+   "Wrong. “No left turn” is a different sign: You must not turn left at this junction.",
+   "Wrong. “No vehicles over the height shown” is a different sign: Vehicles higher than shown must not pass; remember a roof box counts."
+  ],
+  "tip": "Red bar through the arrow = not that way.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_right"
+ },
+ {
+  "id": "en_gb_levha_no_right_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You must not turn round here; turning right may still be allowed.",
+   "Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
+   "You must not turn right at this junction.",
+   "You must not turn left at this junction."
+  ],
+  "correct_index": 2,
+  "explanation": "No right turn: You must not turn right at this junction.",
+  "rule": "No right turn: You must not turn right at this junction.",
+  "option_notes": [
+   "Wrong. That is what the sign “No U-turns” tells you, not this one.",
+   "Wrong. That is what the sign “No goods vehicles over 7.5 tonnes” tells you, not this one.",
+   "Correct. You must not turn right at this junction.",
+   "Wrong. That is what the sign “No left turn” tells you, not this one."
+  ],
+  "tip": "Red bar through the arrow = not that way.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_right"
+ },
+ {
+  "id": "en_gb_levha_no_u_turn_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "No vehicles over the height shown",
+   "No U-turns",
+   "No right turn",
+   "No left turn"
+  ],
+  "correct_index": 1,
+  "explanation": "No U-turns: You must not turn round here; turning right may still be allowed.",
+  "rule": "No U-turns: You must not turn round here; turning right may still be allowed.",
+  "option_notes": [
+   "Wrong. “No vehicles over the height shown” is a different sign: Vehicles higher than shown must not pass; remember a roof box counts.",
+   "Correct. You must not turn round here; turning right may still be allowed.",
+   "Wrong. “No right turn” is a different sign: You must not turn right at this junction.",
+   "Wrong. “No left turn” is a different sign: You must not turn left at this junction."
+  ],
+  "tip": "Only the U shape is banned.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_u_turn"
+ },
+ {
+  "id": "en_gb_levha_no_u_turn_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "All vehicles are banned; you may only push a bicycle.",
+   "You must not turn right at this junction.",
+   "You must not turn left at this junction.",
+   "You must not turn round here; turning right may still be allowed."
+  ],
+  "correct_index": 3,
+  "explanation": "No U-turns: You must not turn round here; turning right may still be allowed.",
+  "rule": "No U-turns: You must not turn round here; turning right may still be allowed.",
+  "option_notes": [
+   "Wrong. That is what the sign “No vehicles except bicycles being pushed” tells you, not this one.",
+   "Wrong. That is what the sign “No right turn” tells you, not this one.",
+   "Wrong. That is what the sign “No left turn” tells you, not this one.",
+   "Correct. You must not turn round here; turning right may still be allowed."
+  ],
+  "tip": "Only the U shape is banned.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_u_turn"
+ },
+ {
+  "id": "en_gb_levha_no_overtaking_ad",
+  "lesson_id": "gb_rotr_06",
+  "category": "Rules of the road",
+  "text": "What is this sign called?",
+  "options": [
+   "No vehicles except bicycles being pushed",
+   "No motor vehicles",
+   "No vehicles over the height shown",
+   "No overtaking"
+  ],
+  "correct_index": 3,
+  "explanation": "No overtaking: You must not overtake other motor vehicles until the restriction ends.",
+  "rule": "No overtaking: You must not overtake other motor vehicles until the restriction ends.",
+  "option_notes": [
+   "Wrong. “No vehicles except bicycles being pushed” is a different sign: All vehicles are banned; you may only push a bicycle.",
+   "Wrong. “No motor vehicles” is a different sign: Cars and motorcycles are banned.",
+   "Wrong. “No vehicles over the height shown” is a different sign: Vehicles higher than shown must not pass; remember a roof box counts.",
+   "Correct. You must not overtake other motor vehicles until the restriction ends."
+  ],
+  "tip": "The red car on the right is the one overtaking.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_overtaking"
+ },
+ {
+  "id": "en_gb_levha_no_overtaking_anlam",
+  "lesson_id": "gb_rotr_06",
+  "category": "Rules of the road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You must not overtake other motor vehicles until the restriction ends.",
+   "Cars and motorcycles are banned.",
+   "Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
+   "Bicycles are not allowed here."
+  ],
+  "correct_index": 0,
+  "explanation": "No overtaking: You must not overtake other motor vehicles until the restriction ends.",
+  "rule": "No overtaking: You must not overtake other motor vehicles until the restriction ends.",
+  "option_notes": [
+   "Correct. You must not overtake other motor vehicles until the restriction ends.",
+   "Wrong. That is what the sign “No motor vehicles” tells you, not this one.",
+   "Wrong. That is what the sign “No goods vehicles over 7.5 tonnes” tells you, not this one.",
+   "Wrong. That is what the sign “No cycling” tells you, not this one."
+  ],
+  "tip": "The red car on the right is the one overtaking.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_overtaking"
+ },
+ {
+  "id": "en_gb_levha_speed20zone_ad",
+  "lesson_id": "gb_rotr_01",
+  "category": "Rules of the road",
+  "text": "What is this sign called?",
+  "options": [
+   "Entry to a 20 mph zone",
+   "End of minimum speed",
+   "National speed limit applies",
+   "Minimum speed 30 mph"
+  ],
+  "correct_index": 0,
+  "explanation": "Entry to a 20 mph zone: The limit is 20 mph throughout the zone, usually with humps or other traffic calming.",
+  "rule": "Entry to a 20 mph zone: The limit is 20 mph throughout the zone, usually with humps or other traffic calming.",
+  "option_notes": [
+   "Correct. The limit is 20 mph throughout the zone, usually with humps or other traffic calming.",
+   "Wrong. “End of minimum speed” is a different sign: The minimum speed requirement ends here.",
+   "Wrong. “National speed limit applies” is a different sign: For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+   "Wrong. “Minimum speed 30 mph” is a different sign: You must travel at 30 mph or more unless it is unsafe or impossible."
+  ],
+  "tip": "ZONE = it lasts until the end-of-zone sign.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed20zone"
+ },
+ {
+  "id": "en_gb_levha_speed20zone_anlam",
+  "lesson_id": "gb_rotr_01",
+  "category": "Rules of the road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You must travel at 30 mph or more unless it is unsafe or impossible.",
+   "The minimum speed requirement ends here.",
+   "For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+   "The limit is 20 mph throughout the zone, usually with humps or other traffic calming."
+  ],
+  "correct_index": 3,
+  "explanation": "Entry to a 20 mph zone: The limit is 20 mph throughout the zone, usually with humps or other traffic calming.",
+  "rule": "Entry to a 20 mph zone: The limit is 20 mph throughout the zone, usually with humps or other traffic calming.",
+  "option_notes": [
+   "Wrong. That is what the sign “Minimum speed 30 mph” tells you, not this one.",
+   "Wrong. That is what the sign “End of minimum speed” tells you, not this one.",
+   "Wrong. That is what the sign “National speed limit applies” tells you, not this one.",
+   "Correct. The limit is 20 mph throughout the zone, usually with humps or other traffic calming."
+  ],
+  "tip": "ZONE = it lasts until the end-of-zone sign.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed20zone"
+ },
+ {
+  "id": "en_gb_levha_speed30_ad",
+  "lesson_id": "gb_rotr_01",
+  "category": "Rules of the road",
+  "text": "What is this sign called?",
+  "options": [
+   "Maximum speed 30 mph",
+   "Minimum speed 30 mph",
+   "National speed limit applies",
+   "End of minimum speed"
+  ],
+  "correct_index": 0,
+  "explanation": "Maximum speed 30 mph: Do not drive faster than 30 mph.",
+  "rule": "Maximum speed 30 mph: Do not drive faster than 30 mph.",
+  "option_notes": [
+   "Correct. Do not drive faster than 30 mph.",
+   "Wrong. “Minimum speed 30 mph” is a different sign: You must travel at 30 mph or more unless it is unsafe or impossible.",
+   "Wrong. “National speed limit applies” is a different sign: For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+   "Wrong. “End of minimum speed” is a different sign: The minimum speed requirement ends here."
+  ],
+  "tip": "Red ring = never above.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed30"
+ },
+ {
+  "id": "en_gb_levha_speed30_anlam",
+  "lesson_id": "gb_rotr_01",
+  "category": "Rules of the road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Do not drive faster than 30 mph.",
+   "You must travel at 30 mph or more unless it is unsafe or impossible.",
+   "The minimum speed requirement ends here.",
+   "For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways."
+  ],
+  "correct_index": 0,
+  "explanation": "Maximum speed 30 mph: Do not drive faster than 30 mph.",
+  "rule": "Maximum speed 30 mph: Do not drive faster than 30 mph.",
+  "option_notes": [
+   "Correct. Do not drive faster than 30 mph.",
+   "Wrong. That is what the sign “Minimum speed 30 mph” tells you, not this one.",
+   "Wrong. That is what the sign “End of minimum speed” tells you, not this one.",
+   "Wrong. That is what the sign “National speed limit applies” tells you, not this one."
+  ],
+  "tip": "Red ring = never above.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed30"
+ },
+ {
+  "id": "en_gb_levha_speed50_ad",
+  "lesson_id": "gb_rotr_01",
+  "category": "Rules of the road",
+  "text": "What is this sign called?",
+  "options": [
+   "National speed limit applies",
+   "Maximum speed 50 mph",
+   "End of minimum speed",
+   "Minimum speed 30 mph"
+  ],
+  "correct_index": 1,
+  "explanation": "Maximum speed 50 mph: Do not drive faster than 50 mph.",
+  "rule": "Maximum speed 50 mph: Do not drive faster than 50 mph.",
+  "option_notes": [
+   "Wrong. “National speed limit applies” is a different sign: For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+   "Correct. Do not drive faster than 50 mph.",
+   "Wrong. “End of minimum speed” is a different sign: The minimum speed requirement ends here.",
+   "Wrong. “Minimum speed 30 mph” is a different sign: You must travel at 30 mph or more unless it is unsafe or impossible."
+  ],
+  "tip": "Red ring = never above.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed50"
+ },
+ {
+  "id": "en_gb_levha_speed50_anlam",
+  "lesson_id": "gb_rotr_01",
+  "category": "Rules of the road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+   "Do not drive faster than 50 mph.",
+   "You must travel at 30 mph or more unless it is unsafe or impossible.",
+   "The minimum speed requirement ends here."
+  ],
+  "correct_index": 1,
+  "explanation": "Maximum speed 50 mph: Do not drive faster than 50 mph.",
+  "rule": "Maximum speed 50 mph: Do not drive faster than 50 mph.",
+  "option_notes": [
+   "Wrong. That is what the sign “National speed limit applies” tells you, not this one.",
+   "Correct. Do not drive faster than 50 mph.",
+   "Wrong. That is what the sign “Minimum speed 30 mph” tells you, not this one.",
+   "Wrong. That is what the sign “End of minimum speed” tells you, not this one."
+  ],
+  "tip": "Red ring = never above.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "speed50"
+ },
+ {
+  "id": "en_gb_levha_national_ad",
+  "lesson_id": "gb_rotr_01",
+  "category": "Rules of the road",
+  "text": "What is this sign called?",
+  "options": [
+   "Maximum speed 30 mph",
+   "National speed limit applies",
+   "Minimum speed 30 mph",
+   "Maximum speed 50 mph"
+  ],
+  "correct_index": 1,
+  "explanation": "National speed limit applies: For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+  "rule": "National speed limit applies: For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+  "option_notes": [
+   "Wrong. “Maximum speed 30 mph” is a different sign: Do not drive faster than 30 mph.",
+   "Correct. For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+   "Wrong. “Minimum speed 30 mph” is a different sign: You must travel at 30 mph or more unless it is unsafe or impossible.",
+   "Wrong. “Maximum speed 50 mph” is a different sign: Do not drive faster than 50 mph."
+  ],
+  "tip": "White disc, black stripe = 60 single, 70 dual.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "national"
+ },
+ {
+  "id": "en_gb_levha_national_anlam",
+  "lesson_id": "gb_rotr_01",
+  "category": "Rules of the road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+   "The minimum speed requirement ends here.",
+   "Do not drive faster than 30 mph.",
+   "Do not drive faster than 50 mph."
+  ],
+  "correct_index": 0,
+  "explanation": "National speed limit applies: For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+  "rule": "National speed limit applies: For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+  "option_notes": [
+   "Correct. For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+   "Wrong. That is what the sign “End of minimum speed” tells you, not this one.",
+   "Wrong. That is what the sign “Maximum speed 30 mph” tells you, not this one.",
+   "Wrong. That is what the sign “Maximum speed 50 mph” tells you, not this one."
+  ],
+  "tip": "White disc, black stripe = 60 single, 70 dual.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "national"
+ },
+ {
+  "id": "en_gb_levha_min_speed_ad",
+  "lesson_id": "gb_rotr_01",
+  "category": "Rules of the road",
+  "text": "What is this sign called?",
+  "options": [
+   "Minimum speed 30 mph",
+   "End of minimum speed",
+   "National speed limit applies",
+   "Maximum speed 30 mph"
+  ],
+  "correct_index": 0,
+  "explanation": "Minimum speed 30 mph: You must travel at 30 mph or more unless it is unsafe or impossible.",
+  "rule": "Minimum speed 30 mph: You must travel at 30 mph or more unless it is unsafe or impossible.",
+  "option_notes": [
+   "Correct. You must travel at 30 mph or more unless it is unsafe or impossible.",
+   "Wrong. “End of minimum speed” is a different sign: The minimum speed requirement ends here.",
+   "Wrong. “National speed limit applies” is a different sign: For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+   "Wrong. “Maximum speed 30 mph” is a different sign: Do not drive faster than 30 mph."
+  ],
+  "tip": "Blue number = at least, red ring = at most.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "min_speed"
+ },
+ {
+  "id": "en_gb_levha_min_speed_anlam",
+  "lesson_id": "gb_rotr_01",
+  "category": "Rules of the road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You must travel at 30 mph or more unless it is unsafe or impossible.",
+   "Do not drive faster than 50 mph.",
+   "The limit is 20 mph throughout the zone, usually with humps or other traffic calming.",
+   "The minimum speed requirement ends here."
+  ],
+  "correct_index": 0,
+  "explanation": "Minimum speed 30 mph: You must travel at 30 mph or more unless it is unsafe or impossible.",
+  "rule": "Minimum speed 30 mph: You must travel at 30 mph or more unless it is unsafe or impossible.",
+  "option_notes": [
+   "Correct. You must travel at 30 mph or more unless it is unsafe or impossible.",
+   "Wrong. That is what the sign “Maximum speed 50 mph” tells you, not this one.",
+   "Wrong. That is what the sign “Entry to a 20 mph zone” tells you, not this one.",
+   "Wrong. That is what the sign “End of minimum speed” tells you, not this one."
+  ],
+  "tip": "Blue number = at least, red ring = at most.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "min_speed"
+ },
+ {
+  "id": "en_gb_levha_end_min_speed_ad",
+  "lesson_id": "gb_rotr_01",
+  "category": "Rules of the road",
+  "text": "What is this sign called?",
+  "options": [
+   "National speed limit applies",
+   "Entry to a 20 mph zone",
+   "Maximum speed 50 mph",
+   "End of minimum speed"
+  ],
+  "correct_index": 3,
+  "explanation": "End of minimum speed: The minimum speed requirement ends here.",
+  "rule": "End of minimum speed: The minimum speed requirement ends here.",
+  "option_notes": [
+   "Wrong. “National speed limit applies” is a different sign: For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+   "Wrong. “Entry to a 20 mph zone” is a different sign: The limit is 20 mph throughout the zone, usually with humps or other traffic calming.",
+   "Wrong. “Maximum speed 50 mph” is a different sign: Do not drive faster than 50 mph.",
+   "Correct. The minimum speed requirement ends here."
+  ],
+  "tip": "Red stripe through blue = rule is over.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_min_speed"
+ },
+ {
+  "id": "en_gb_levha_end_min_speed_anlam",
+  "lesson_id": "gb_rotr_01",
+  "category": "Rules of the road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You must travel at 30 mph or more unless it is unsafe or impossible.",
+   "The limit is 20 mph throughout the zone, usually with humps or other traffic calming.",
+   "Do not drive faster than 50 mph.",
+   "The minimum speed requirement ends here."
+  ],
+  "correct_index": 3,
+  "explanation": "End of minimum speed: The minimum speed requirement ends here.",
+  "rule": "End of minimum speed: The minimum speed requirement ends here.",
+  "option_notes": [
+   "Wrong. That is what the sign “Minimum speed 30 mph” tells you, not this one.",
+   "Wrong. That is what the sign “Entry to a 20 mph zone” tells you, not this one.",
+   "Wrong. That is what the sign “Maximum speed 50 mph” tells you, not this one.",
+   "Correct. The minimum speed requirement ends here."
+  ],
+  "tip": "Red stripe through blue = rule is over.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_min_speed"
+ },
+ {
+  "id": "en_gb_levha_no_parking_ad",
+  "lesson_id": "gb_rotr_05",
+  "category": "Rules of the road",
+  "text": "What is this sign called?",
+  "options": [
+   "No waiting",
+   "Turn left",
+   "Bend to the left",
+   "Parking place"
+  ],
+  "correct_index": 0,
+  "explanation": "No waiting: No parking; you may stop briefly to pick up, set down or load unless signs say otherwise.",
+  "rule": "No waiting: No parking; you may stop briefly to pick up, set down or load unless signs say otherwise.",
+  "option_notes": [
+   "Correct. No parking; you may stop briefly to pick up, set down or load unless signs say otherwise.",
+   "Wrong. “Turn left” is a different sign: You must turn left; this sign is usually opposite the junction.",
+   "Wrong. “Bend to the left” is a different sign: Slow down before the bend, not in it.",
+   "Wrong. “Parking place” is a different sign: A place where you may park; read the plate for times and charges."
+  ],
+  "tip": "One stripe = no waiting.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_parking"
+ },
+ {
+  "id": "en_gb_levha_no_parking_anlam",
+  "lesson_id": "gb_rotr_05",
+  "category": "Rules of the road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "A place where you may park; read the plate for times and charges.",
+   "No parking; you may stop briefly to pick up, set down or load unless signs say otherwise.",
+   "Expect stationary traffic and check your mirrors before slowing.",
+   "Go clockwise and give way to traffic from the right; you must pass round the central marking."
+  ],
+  "correct_index": 1,
+  "explanation": "No waiting: No parking; you may stop briefly to pick up, set down or load unless signs say otherwise.",
+  "rule": "No waiting: No parking; you may stop briefly to pick up, set down or load unless signs say otherwise.",
+  "option_notes": [
+   "Wrong. That is what the sign “Parking place” tells you, not this one.",
+   "Correct. No parking; you may stop briefly to pick up, set down or load unless signs say otherwise.",
+   "Wrong. That is what the sign “Traffic queues likely” tells you, not this one.",
+   "Wrong. That is what the sign “Mini-roundabout” tells you, not this one."
+  ],
+  "tip": "One stripe = no waiting.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_parking"
+ },
+ {
+  "id": "en_gb_levha_no_stop_ad",
+  "lesson_id": "gb_rotr_05",
+  "category": "Rules of the road",
+  "text": "What is this sign called?",
+  "options": [
+   "No stopping (clearway)",
+   "Minimum speed 30 mph",
+   "No vehicles except bicycles being pushed",
+   "Parking place"
+  ],
+  "correct_index": 0,
+  "explanation": "No stopping (clearway): You must not stop on the main carriageway, not even to set down passengers.",
+  "rule": "No stopping (clearway): You must not stop on the main carriageway, not even to set down passengers.",
+  "option_notes": [
+   "Correct. You must not stop on the main carriageway, not even to set down passengers.",
+   "Wrong. “Minimum speed 30 mph” is a different sign: You must travel at 30 mph or more unless it is unsafe or impossible.",
+   "Wrong. “No vehicles except bicycles being pushed” is a different sign: All vehicles are banned; you may only push a bicycle.",
+   "Wrong. “Parking place” is a different sign: A place where you may park; read the plate for times and charges."
+  ],
+  "tip": "Red cross = no stopping at all.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_stop"
+ },
+ {
+  "id": "en_gb_levha_no_stop_anlam",
+  "lesson_id": "gb_rotr_05",
+  "category": "Rules of the road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
+   "Expect workers, cones, narrow lanes and temporary limits.",
+   "You must not stop on the main carriageway, not even to set down passengers.",
+   "A place where you may park; read the plate for times and charges."
+  ],
+  "correct_index": 2,
+  "explanation": "No stopping (clearway): You must not stop on the main carriageway, not even to set down passengers.",
+  "rule": "No stopping (clearway): You must not stop on the main carriageway, not even to set down passengers.",
+  "option_notes": [
+   "Wrong. That is what the sign “Start of motorway” tells you, not this one.",
+   "Wrong. That is what the sign “Roadworks” tells you, not this one.",
+   "Correct. You must not stop on the main carriageway, not even to set down passengers.",
+   "Wrong. That is what the sign “Parking place” tells you, not this one."
+  ],
+  "tip": "Red cross = no stopping at all.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_stop"
+ },
+ {
+  "id": "en_gb_levha_parking_ad",
+  "lesson_id": "gb_rotr_05",
+  "category": "Rules of the road",
+  "text": "What is this sign called?",
+  "options": [
+   "No stopping (clearway)",
+   "No through road",
+   "No waiting",
+   "Parking place"
+  ],
+  "correct_index": 3,
+  "explanation": "Parking place: A place where you may park; read the plate for times and charges.",
+  "rule": "Parking place: A place where you may park; read the plate for times and charges.",
+  "option_notes": [
+   "Wrong. “No stopping (clearway)” is a different sign: You must not stop on the main carriageway, not even to set down passengers.",
+   "Wrong. “No through road” is a different sign: The road has no exit for vehicles.",
+   "Wrong. “No waiting” is a different sign: No parking; you may stop briefly to pick up, set down or load unless signs say otherwise.",
+   "Correct. A place where you may park; read the plate for times and charges."
+  ],
+  "tip": "White P on blue = parking.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "parking"
+ },
+ {
+  "id": "en_gb_levha_parking_anlam",
+  "lesson_id": "gb_rotr_05",
+  "category": "Rules of the road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "No parking; you may stop briefly to pick up, set down or load unless signs say otherwise.",
+   "A place where you may park; read the plate for times and charges.",
+   "You have priority through the narrow section, but be ready to stop if someone is already in it.",
+   "You must not stop on the main carriageway, not even to set down passengers."
+  ],
+  "correct_index": 1,
+  "explanation": "Parking place: A place where you may park; read the plate for times and charges.",
+  "rule": "Parking place: A place where you may park; read the plate for times and charges.",
+  "option_notes": [
+   "Wrong. That is what the sign “No waiting” tells you, not this one.",
+   "Correct. A place where you may park; read the plate for times and charges.",
+   "Wrong. That is what the sign “Priority over oncoming vehicles” tells you, not this one.",
+   "Wrong. That is what the sign “No stopping (clearway)” tells you, not this one."
+  ],
+  "tip": "White P on blue = parking.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "parking"
+ },
+ {
+  "id": "en_gb_levha_mandatory_left_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "Turn left",
+   "Keep left",
+   "Ahead only",
+   "Route shared by cyclists and pedestrians"
+  ],
+  "correct_index": 0,
+  "explanation": "Turn left: You must turn left; this sign is usually opposite the junction.",
+  "rule": "Turn left: You must turn left; this sign is usually opposite the junction.",
+  "option_notes": [
+   "Correct. You must turn left; this sign is usually opposite the junction.",
+   "Wrong. “Keep left” is a different sign: Pass the island or obstruction on its left side.",
+   "Wrong. “Ahead only” is a different sign: You must go straight on.",
+   "Wrong. “Route shared by cyclists and pedestrians” is a different sign: Cyclists and pedestrians use the same path."
+  ],
+  "tip": "White arrow on blue = you must.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "mandatory_left"
+ },
+ {
+  "id": "en_gb_levha_mandatory_left_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You must go straight on.",
+   "You may go left or right of the island; both routes meet again.",
+   "Only trams may use this route.",
+   "You must turn left; this sign is usually opposite the junction."
+  ],
+  "correct_index": 3,
+  "explanation": "Turn left: You must turn left; this sign is usually opposite the junction.",
+  "rule": "Turn left: You must turn left; this sign is usually opposite the junction.",
+  "option_notes": [
+   "Wrong. That is what the sign “Ahead only” tells you, not this one.",
+   "Wrong. That is what the sign “Pass either side to reach the same destination” tells you, not this one.",
+   "Wrong. That is what the sign “Trams only” tells you, not this one.",
+   "Correct. You must turn left; this sign is usually opposite the junction."
+  ],
+  "tip": "White arrow on blue = you must.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "mandatory_left"
+ },
+ {
+  "id": "en_gb_levha_turn_left_ahead_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "Keep left",
+   "Route shared by cyclists and pedestrians",
+   "Trams only",
+   "Turn left ahead"
+  ],
+  "correct_index": 3,
+  "explanation": "Turn left ahead: You must turn left at the junction ahead.",
+  "rule": "Turn left ahead: You must turn left at the junction ahead.",
+  "option_notes": [
+   "Wrong. “Keep left” is a different sign: Pass the island or obstruction on its left side.",
+   "Wrong. “Route shared by cyclists and pedestrians” is a different sign: Cyclists and pedestrians use the same path.",
+   "Wrong. “Trams only” is a different sign: Only trams may use this route.",
+   "Correct. You must turn left at the junction ahead."
+  ],
+  "tip": "Bent arrow = the turn is still ahead.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "turn_left_ahead"
+ },
+ {
+  "id": "en_gb_levha_turn_left_ahead_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You must turn left at the junction ahead.",
+   "Cyclists and pedestrians use the same path.",
+   "Go clockwise and give way to traffic from the right; you must pass round the central marking.",
+   "Only cyclists may use this route."
+  ],
+  "correct_index": 0,
+  "explanation": "Turn left ahead: You must turn left at the junction ahead.",
+  "rule": "Turn left ahead: You must turn left at the junction ahead.",
+  "option_notes": [
+   "Correct. You must turn left at the junction ahead.",
+   "Wrong. That is what the sign “Route shared by cyclists and pedestrians” tells you, not this one.",
+   "Wrong. That is what the sign “Mini-roundabout” tells you, not this one.",
+   "Wrong. That is what the sign “Route for pedal cycles only” tells you, not this one."
+  ],
+  "tip": "Bent arrow = the turn is still ahead.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "turn_left_ahead"
+ },
+ {
+  "id": "en_gb_levha_ahead_only_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "Pass either side to reach the same destination",
+   "Turn left",
+   "Route for pedal cycles only",
+   "Ahead only"
+  ],
+  "correct_index": 3,
+  "explanation": "Ahead only: You must go straight on.",
+  "rule": "Ahead only: You must go straight on.",
+  "option_notes": [
+   "Wrong. “Pass either side to reach the same destination” is a different sign: You may go left or right of the island; both routes meet again.",
+   "Wrong. “Turn left” is a different sign: You must turn left; this sign is usually opposite the junction.",
+   "Wrong. “Route for pedal cycles only” is a different sign: Only cyclists may use this route.",
+   "Correct. You must go straight on."
+  ],
+  "tip": "Arrow up = no turning.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "ahead_only"
+ },
+ {
+  "id": "en_gb_levha_ahead_only_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You may go left or right of the island; both routes meet again.",
+   "Cyclists and pedestrians use the same path.",
+   "You must go straight on.",
+   "Go clockwise and give way to traffic from the right; you must pass round the central marking."
+  ],
+  "correct_index": 2,
+  "explanation": "Ahead only: You must go straight on.",
+  "rule": "Ahead only: You must go straight on.",
+  "option_notes": [
+   "Wrong. That is what the sign “Pass either side to reach the same destination” tells you, not this one.",
+   "Wrong. That is what the sign “Route shared by cyclists and pedestrians” tells you, not this one.",
+   "Correct. You must go straight on.",
+   "Wrong. That is what the sign “Mini-roundabout” tells you, not this one."
+  ],
+  "tip": "Arrow up = no turning.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "ahead_only"
+ },
+ {
+  "id": "en_gb_levha_keep_left_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "Turn left",
+   "Trams only",
+   "Keep left",
+   "Pass either side to reach the same destination"
+  ],
+  "correct_index": 2,
+  "explanation": "Keep left: Pass the island or obstruction on its left side.",
+  "rule": "Keep left: Pass the island or obstruction on its left side.",
+  "option_notes": [
+   "Wrong. “Turn left” is a different sign: You must turn left; this sign is usually opposite the junction.",
+   "Wrong. “Trams only” is a different sign: Only trams may use this route.",
+   "Correct. Pass the island or obstruction on its left side.",
+   "Wrong. “Pass either side to reach the same destination” is a different sign: You may go left or right of the island; both routes meet again."
+  ],
+  "tip": "Follow the arrow round the bollard.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "keep_left"
+ },
+ {
+  "id": "en_gb_levha_keep_left_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Pass the island or obstruction on its left side.",
+   "You must go straight on.",
+   "Cyclists and pedestrians use the same path.",
+   "You may go left or right of the island; both routes meet again."
+  ],
+  "correct_index": 0,
+  "explanation": "Keep left: Pass the island or obstruction on its left side.",
+  "rule": "Keep left: Pass the island or obstruction on its left side.",
+  "option_notes": [
+   "Correct. Pass the island or obstruction on its left side.",
+   "Wrong. That is what the sign “Ahead only” tells you, not this one.",
+   "Wrong. That is what the sign “Route shared by cyclists and pedestrians” tells you, not this one.",
+   "Wrong. That is what the sign “Pass either side to reach the same destination” tells you, not this one."
+  ],
+  "tip": "Follow the arrow round the bollard.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "keep_left"
+ },
+ {
+  "id": "en_gb_levha_pass_either_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "Route shared by cyclists and pedestrians",
+   "Mini-roundabout",
+   "Trams only",
+   "Pass either side to reach the same destination"
+  ],
+  "correct_index": 3,
+  "explanation": "Pass either side to reach the same destination: You may go left or right of the island; both routes meet again.",
+  "rule": "Pass either side to reach the same destination: You may go left or right of the island; both routes meet again.",
+  "option_notes": [
+   "Wrong. “Route shared by cyclists and pedestrians” is a different sign: Cyclists and pedestrians use the same path.",
+   "Wrong. “Mini-roundabout” is a different sign: Go clockwise and give way to traffic from the right; you must pass round the central marking.",
+   "Wrong. “Trams only” is a different sign: Only trams may use this route.",
+   "Correct. You may go left or right of the island; both routes meet again."
+  ],
+  "tip": "Two arrows = your choice.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "pass_either"
+ },
+ {
+  "id": "en_gb_levha_pass_either_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Cyclists and pedestrians use the same path.",
+   "You must turn left; this sign is usually opposite the junction.",
+   "You may go left or right of the island; both routes meet again.",
+   "Only cyclists may use this route."
+  ],
+  "correct_index": 2,
+  "explanation": "Pass either side to reach the same destination: You may go left or right of the island; both routes meet again.",
+  "rule": "Pass either side to reach the same destination: You may go left or right of the island; both routes meet again.",
+  "option_notes": [
+   "Wrong. That is what the sign “Route shared by cyclists and pedestrians” tells you, not this one.",
+   "Wrong. That is what the sign “Turn left” tells you, not this one.",
+   "Correct. You may go left or right of the island; both routes meet again.",
+   "Wrong. That is what the sign “Route for pedal cycles only” tells you, not this one."
+  ],
+  "tip": "Two arrows = your choice.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "pass_either"
+ },
+ {
+  "id": "en_gb_levha_mini_roundabout_ad",
+  "lesson_id": "gb_rotr_03",
+  "category": "Rules of the road",
+  "text": "What is this sign called?",
+  "options": [
+   "Pass either side to reach the same destination",
+   "Keep left",
+   "Route for pedal cycles only",
+   "Mini-roundabout"
+  ],
+  "correct_index": 3,
+  "explanation": "Mini-roundabout: Go clockwise and give way to traffic from the right; you must pass round the central marking.",
+  "rule": "Mini-roundabout: Go clockwise and give way to traffic from the right; you must pass round the central marking.",
+  "option_notes": [
+   "Wrong. “Pass either side to reach the same destination” is a different sign: You may go left or right of the island; both routes meet again.",
+   "Wrong. “Keep left” is a different sign: Pass the island or obstruction on its left side.",
+   "Wrong. “Route for pedal cycles only” is a different sign: Only cyclists may use this route.",
+   "Correct. Go clockwise and give way to traffic from the right; you must pass round the central marking."
+  ],
+  "tip": "Arrows run clockwise.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "mini_roundabout"
+ },
+ {
+  "id": "en_gb_levha_mini_roundabout_anlam",
+  "lesson_id": "gb_rotr_03",
+  "category": "Rules of the road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Go clockwise and give way to traffic from the right; you must pass round the central marking.",
+   "Pass the island or obstruction on its left side.",
+   "You must go straight on.",
+   "You may go left or right of the island; both routes meet again."
+  ],
+  "correct_index": 0,
+  "explanation": "Mini-roundabout: Go clockwise and give way to traffic from the right; you must pass round the central marking.",
+  "rule": "Mini-roundabout: Go clockwise and give way to traffic from the right; you must pass round the central marking.",
+  "option_notes": [
+   "Correct. Go clockwise and give way to traffic from the right; you must pass round the central marking.",
+   "Wrong. That is what the sign “Keep left” tells you, not this one.",
+   "Wrong. That is what the sign “Ahead only” tells you, not this one.",
+   "Wrong. That is what the sign “Pass either side to reach the same destination” tells you, not this one."
+  ],
+  "tip": "Arrows run clockwise.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "mini_roundabout"
+ },
+ {
+  "id": "en_gb_levha_cycles_only_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "Mini-roundabout",
+   "Route for pedal cycles only",
+   "Keep left",
+   "Pass either side to reach the same destination"
+  ],
+  "correct_index": 1,
+  "explanation": "Route for pedal cycles only: Only cyclists may use this route.",
+  "rule": "Route for pedal cycles only: Only cyclists may use this route.",
+  "option_notes": [
+   "Wrong. “Mini-roundabout” is a different sign: Go clockwise and give way to traffic from the right; you must pass round the central marking.",
+   "Correct. Only cyclists may use this route.",
+   "Wrong. “Keep left” is a different sign: Pass the island or obstruction on its left side.",
+   "Wrong. “Pass either side to reach the same destination” is a different sign: You may go left or right of the island; both routes meet again."
+  ],
+  "tip": "Bike on blue = bikes only.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cycles_only"
+ },
+ {
+  "id": "en_gb_levha_cycles_only_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You may go left or right of the island; both routes meet again.",
+   "You must go straight on.",
+   "Only trams may use this route.",
+   "Only cyclists may use this route."
+  ],
+  "correct_index": 3,
+  "explanation": "Route for pedal cycles only: Only cyclists may use this route.",
+  "rule": "Route for pedal cycles only: Only cyclists may use this route.",
+  "option_notes": [
+   "Wrong. That is what the sign “Pass either side to reach the same destination” tells you, not this one.",
+   "Wrong. That is what the sign “Ahead only” tells you, not this one.",
+   "Wrong. That is what the sign “Trams only” tells you, not this one.",
+   "Correct. Only cyclists may use this route."
+  ],
+  "tip": "Bike on blue = bikes only.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cycles_only"
+ },
+ {
+  "id": "en_gb_levha_shared_route_ad",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "Route shared by cyclists and pedestrians",
+   "Trams only",
+   "Turn left ahead",
+   "Turn left"
+  ],
+  "correct_index": 0,
+  "explanation": "Route shared by cyclists and pedestrians: Cyclists and pedestrians use the same path.",
+  "rule": "Route shared by cyclists and pedestrians: Cyclists and pedestrians use the same path.",
+  "option_notes": [
+   "Correct. Cyclists and pedestrians use the same path.",
+   "Wrong. “Trams only” is a different sign: Only trams may use this route.",
+   "Wrong. “Turn left ahead” is a different sign: You must turn left at the junction ahead.",
+   "Wrong. “Turn left” is a different sign: You must turn left; this sign is usually opposite the junction."
+  ],
+  "tip": "Both in one disc = share.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "shared_route"
+ },
+ {
+  "id": "en_gb_levha_shared_route_anlam",
+  "lesson_id": "gb_sign_01",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You must go straight on.",
+   "Cyclists and pedestrians use the same path.",
+   "Go clockwise and give way to traffic from the right; you must pass round the central marking.",
+   "Pass the island or obstruction on its left side."
+  ],
+  "correct_index": 1,
+  "explanation": "Route shared by cyclists and pedestrians: Cyclists and pedestrians use the same path.",
+  "rule": "Route shared by cyclists and pedestrians: Cyclists and pedestrians use the same path.",
+  "option_notes": [
+   "Wrong. That is what the sign “Ahead only” tells you, not this one.",
+   "Correct. Cyclists and pedestrians use the same path.",
+   "Wrong. That is what the sign “Mini-roundabout” tells you, not this one.",
+   "Wrong. That is what the sign “Keep left” tells you, not this one."
+  ],
+  "tip": "Both in one disc = share.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "shared_route"
+ },
+ {
+  "id": "en_gb_levha_trams_only_ad",
+  "lesson_id": "gb_otv_02",
+  "category": "Other types of vehicle",
+  "text": "What is this sign called?",
+  "options": [
+   "Route for pedal cycles only",
+   "Ahead only",
+   "Mini-roundabout",
+   "Trams only"
+  ],
+  "correct_index": 3,
+  "explanation": "Trams only: Only trams may use this route.",
+  "rule": "Trams only: Only trams may use this route.",
+  "option_notes": [
+   "Wrong. “Route for pedal cycles only” is a different sign: Only cyclists may use this route.",
+   "Wrong. “Ahead only” is a different sign: You must go straight on.",
+   "Wrong. “Mini-roundabout” is a different sign: Go clockwise and give way to traffic from the right; you must pass round the central marking.",
+   "Correct. Only trams may use this route."
+  ],
+  "tip": "Tram on blue = keep off the tracks.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "trams_only"
+ },
+ {
+  "id": "en_gb_levha_trams_only_anlam",
+  "lesson_id": "gb_otv_02",
+  "category": "Other types of vehicle",
+  "text": "What does this sign tell you?",
+  "options": [
+   "You may go left or right of the island; both routes meet again.",
+   "Pass the island or obstruction on its left side.",
+   "You must turn left at the junction ahead.",
+   "Only trams may use this route."
+  ],
+  "correct_index": 3,
+  "explanation": "Trams only: Only trams may use this route.",
+  "rule": "Trams only: Only trams may use this route.",
+  "option_notes": [
+   "Wrong. That is what the sign “Pass either side to reach the same destination” tells you, not this one.",
+   "Wrong. That is what the sign “Keep left” tells you, not this one.",
+   "Wrong. That is what the sign “Turn left ahead” tells you, not this one.",
+   "Correct. Only trams may use this route."
+  ],
+  "tip": "Tram on blue = keep off the tracks.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "trams_only"
+ },
+ {
+  "id": "en_gb_levha_warning_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Other danger",
+   "Crossroads",
+   "Side winds",
+   "Road narrows on the right"
+  ],
+  "correct_index": 0,
+  "explanation": "Other danger: A hazard explained by the plate below; slow down and read it.",
+  "rule": "Other danger: A hazard explained by the plate below; slow down and read it.",
+  "option_notes": [
+   "Correct. A hazard explained by the plate below; slow down and read it.",
+   "Wrong. “Crossroads” is a different sign: Crossroads ahead; the broader line shows the road that has priority.",
+   "Wrong. “Side winds” is a different sign: Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+   "Wrong. “Road narrows on the right” is a different sign: The road becomes narrower on the right-hand side."
+  ],
+  "tip": "Exclamation mark = read the plate.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "warning"
+ },
+ {
+  "id": "en_gb_levha_warning_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Look out for rocks on the road as well as falling ones.",
+   "Animals may run out, especially at dawn and dusk.",
+   "The road becomes narrower on the right-hand side.",
+   "A hazard explained by the plate below; slow down and read it."
+  ],
+  "correct_index": 3,
+  "explanation": "Other danger: A hazard explained by the plate below; slow down and read it.",
+  "rule": "Other danger: A hazard explained by the plate below; slow down and read it.",
+  "option_notes": [
+   "Wrong. That is what the sign “Falling or fallen rocks” tells you, not this one.",
+   "Wrong. That is what the sign “Wild animals” tells you, not this one.",
+   "Wrong. That is what the sign “Road narrows on the right” tells you, not this one.",
+   "Correct. A hazard explained by the plate below; slow down and read it."
+  ],
+  "tip": "Exclamation mark = read the plate.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "warning"
+ },
+ {
+  "id": "en_gb_levha_crossroads_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Side road on the right",
+   "Falling or fallen rocks",
+   "Crossroads",
+   "Road humps"
+  ],
+  "correct_index": 2,
+  "explanation": "Crossroads: Crossroads ahead; the broader line shows the road that has priority.",
+  "rule": "Crossroads: Crossroads ahead; the broader line shows the road that has priority.",
+  "option_notes": [
+   "Wrong. “Side road on the right” is a different sign: Vehicles may join from the side road.",
+   "Wrong. “Falling or fallen rocks” is a different sign: Look out for rocks on the road as well as falling ones.",
+   "Correct. Crossroads ahead; the broader line shows the road that has priority.",
+   "Wrong. “Road humps” is a different sign: Humps follow for the distance shown; slow down."
+  ],
+  "tip": "Thick line = priority route.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossroads"
+ },
+ {
+  "id": "en_gb_levha_crossroads_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Crossroads ahead; the broader line shows the road that has priority.",
+   "Trams cross the road; they cannot steer around you.",
+   "Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+   "Do not be startled by sudden noise."
+  ],
+  "correct_index": 0,
+  "explanation": "Crossroads: Crossroads ahead; the broader line shows the road that has priority.",
+  "rule": "Crossroads: Crossroads ahead; the broader line shows the road that has priority.",
+  "option_notes": [
+   "Correct. Crossroads ahead; the broader line shows the road that has priority.",
+   "Wrong. That is what the sign “Trams crossing ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Side winds” tells you, not this one.",
+   "Wrong. That is what the sign “Low-flying aircraft or sudden aircraft noise” tells you, not this one."
+  ],
+  "tip": "Thick line = priority route.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossroads"
+ },
+ {
+  "id": "en_gb_levha_side_road_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Crossroads",
+   "Side road on the right",
+   "Trams crossing ahead",
+   "Two-way traffic straight ahead"
+  ],
+  "correct_index": 1,
+  "explanation": "Side road on the right: Vehicles may join from the side road.",
+  "rule": "Side road on the right: Vehicles may join from the side road.",
+  "option_notes": [
+   "Wrong. “Crossroads” is a different sign: Crossroads ahead; the broader line shows the road that has priority.",
+   "Correct. Vehicles may join from the side road.",
+   "Wrong. “Trams crossing ahead” is a different sign: Trams cross the road; they cannot steer around you.",
+   "Wrong. “Two-way traffic straight ahead” is a different sign: Oncoming traffic uses the same road from here."
+  ],
+  "tip": "Thin line = the minor road.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "side_road"
+ },
+ {
+  "id": "en_gb_levha_side_road_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Vehicles may join from the side road.",
+   "Cattle may be on or crossing the road; pass slowly and do not sound the horn.",
+   "Animals may run out, especially at dawn and dusk.",
+   "Two or more bends follow, the first to the right."
+  ],
+  "correct_index": 0,
+  "explanation": "Side road on the right: Vehicles may join from the side road.",
+  "rule": "Side road on the right: Vehicles may join from the side road.",
+  "option_notes": [
+   "Correct. Vehicles may join from the side road.",
+   "Wrong. That is what the sign “Cattle” tells you, not this one.",
+   "Wrong. That is what the sign “Wild animals” tells you, not this one.",
+   "Wrong. That is what the sign “Double bend, first to the right” tells you, not this one."
+  ],
+  "tip": "Thin line = the minor road.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "side_road"
+ },
+ {
+  "id": "en_gb_levha_t_junction_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Roundabout ahead",
+   "T-junction ahead",
+   "Two-way traffic straight ahead",
+   "Traffic queues likely"
+  ],
+  "correct_index": 1,
+  "explanation": "T-junction ahead: The road ends at a junction with priority over traffic from the right.",
+  "rule": "T-junction ahead: The road ends at a junction with priority over traffic from the right.",
+  "option_notes": [
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, choose your lane and prepare to give way to the right.",
+   "Correct. The road ends at a junction with priority over traffic from the right.",
+   "Wrong. “Two-way traffic straight ahead” is a different sign: Oncoming traffic uses the same road from here.",
+   "Wrong. “Traffic queues likely” is a different sign: Expect stationary traffic and check your mirrors before slowing."
+  ],
+  "tip": "The bar across the top is the major road.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "t_junction"
+ },
+ {
+  "id": "en_gb_levha_t_junction_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Animals may run out, especially at dawn and dusk.",
+   "The road ends at a junction with priority over traffic from the right.",
+   "Expect stationary traffic and check your mirrors before slowing.",
+   "Vehicles may join from the side road."
+  ],
+  "correct_index": 1,
+  "explanation": "T-junction ahead: The road ends at a junction with priority over traffic from the right.",
+  "rule": "T-junction ahead: The road ends at a junction with priority over traffic from the right.",
+  "option_notes": [
+   "Wrong. That is what the sign “Wild animals” tells you, not this one.",
+   "Correct. The road ends at a junction with priority over traffic from the right.",
+   "Wrong. That is what the sign “Traffic queues likely” tells you, not this one.",
+   "Wrong. That is what the sign “Side road on the right” tells you, not this one."
+  ],
+  "tip": "The bar across the top is the major road.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "t_junction"
+ },
+ {
+  "id": "en_gb_levha_roundabout_ad",
+  "lesson_id": "gb_rotr_03",
+  "category": "Rules of the road",
+  "text": "What is this sign called?",
+  "options": [
+   "Roundabout ahead",
+   "Uneven road",
+   "Slippery road",
+   "Pedestrians in the road ahead"
+  ],
+  "correct_index": 0,
+  "explanation": "Roundabout ahead: Slow down, choose your lane and prepare to give way to the right.",
+  "rule": "Roundabout ahead: Slow down, choose your lane and prepare to give way to the right.",
+  "option_notes": [
+   "Correct. Slow down, choose your lane and prepare to give way to the right.",
+   "Wrong. “Uneven road” is a different sign: Expect bumps and hold the wheel firmly.",
+   "Wrong. “Slippery road” is a different sign: The surface may be slippery; avoid sudden braking and steering.",
+   "Wrong. “Pedestrians in the road ahead” is a different sign: People may be walking in the road because there is no footway."
+  ],
+  "tip": "Red triangle = still ahead; blue disc = you are there.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "roundabout"
+ },
+ {
+  "id": "en_gb_levha_roundabout_anlam",
+  "lesson_id": "gb_rotr_03",
+  "category": "Rules of the road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "The road ends at or runs along water.",
+   "Crossroads ahead; the broader line shows the road that has priority.",
+   "Slow down, choose your lane and prepare to give way to the right.",
+   "A railway crossing without a barrier is ahead; stop when the lights flash."
+  ],
+  "correct_index": 2,
+  "explanation": "Roundabout ahead: Slow down, choose your lane and prepare to give way to the right.",
+  "rule": "Roundabout ahead: Slow down, choose your lane and prepare to give way to the right.",
+  "option_notes": [
+   "Wrong. That is what the sign “Quayside or river bank” tells you, not this one.",
+   "Wrong. That is what the sign “Crossroads” tells you, not this one.",
+   "Correct. Slow down, choose your lane and prepare to give way to the right.",
+   "Wrong. That is what the sign “Level crossing without barrier or gate” tells you, not this one."
+  ],
+  "tip": "Red triangle = still ahead; blue disc = you are there.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "roundabout"
+ },
+ {
+  "id": "en_gb_levha_staggered_bend_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Hump bridge",
+   "T-junction ahead",
+   "Zebra crossing",
+   "Double bend, first to the right"
+  ],
+  "correct_index": 3,
+  "explanation": "Double bend, first to the right: Two or more bends follow, the first to the right.",
+  "rule": "Double bend, first to the right: Two or more bends follow, the first to the right.",
+  "option_notes": [
+   "Wrong. “Hump bridge” is a different sign: The brow of the bridge hides what is coming: slow down and keep well to the left.",
+   "Wrong. “T-junction ahead” is a different sign: The road ends at a junction with priority over traffic from the right.",
+   "Wrong. “Zebra crossing” is a different sign: A zebra crossing is ahead; look for people waiting to cross.",
+   "Correct. Two or more bends follow, the first to the right."
+  ],
+  "tip": "The lowest kink shows the first bend.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "staggered_bend"
+ },
+ {
+  "id": "en_gb_levha_staggered_bend_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Expect bumps and hold the wheel firmly.",
+   "Expect workers, cones, narrow lanes and temporary limits.",
+   "Two or more bends follow, the first to the right.",
+   "A railway crossing without a barrier is ahead; stop when the lights flash."
+  ],
+  "correct_index": 2,
+  "explanation": "Double bend, first to the right: Two or more bends follow, the first to the right.",
+  "rule": "Double bend, first to the right: Two or more bends follow, the first to the right.",
+  "option_notes": [
+   "Wrong. That is what the sign “Uneven road” tells you, not this one.",
+   "Wrong. That is what the sign “Roadworks” tells you, not this one.",
+   "Correct. Two or more bends follow, the first to the right.",
+   "Wrong. That is what the sign “Level crossing without barrier or gate” tells you, not this one."
+  ],
+  "tip": "The lowest kink shows the first bend.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "staggered_bend"
+ },
+ {
+  "id": "en_gb_levha_bend_left_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Uneven road",
+   "Bend to the left",
+   "Two-way traffic straight ahead",
+   "Roundabout ahead"
+  ],
+  "correct_index": 1,
+  "explanation": "Bend to the left: Slow down before the bend, not in it.",
+  "rule": "Bend to the left: Slow down before the bend, not in it.",
+  "option_notes": [
+   "Wrong. “Uneven road” is a different sign: Expect bumps and hold the wheel firmly.",
+   "Correct. Slow down before the bend, not in it.",
+   "Wrong. “Two-way traffic straight ahead” is a different sign: Oncoming traffic uses the same road from here.",
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, choose your lane and prepare to give way to the right."
+  ],
+  "tip": "The arrow follows the road.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bend_left"
+ },
+ {
+  "id": "en_gb_levha_bend_left_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Do not be startled by sudden noise.",
+   "Slow down before the bend, not in it.",
+   "Signals ahead that you may not see until late.",
+   "Cyclists may join or cross the road."
+  ],
+  "correct_index": 1,
+  "explanation": "Bend to the left: Slow down before the bend, not in it.",
+  "rule": "Bend to the left: Slow down before the bend, not in it.",
+  "option_notes": [
+   "Wrong. That is what the sign “Low-flying aircraft or sudden aircraft noise” tells you, not this one.",
+   "Correct. Slow down before the bend, not in it.",
+   "Wrong. That is what the sign “Traffic signals” tells you, not this one.",
+   "Wrong. That is what the sign “Cycle route ahead” tells you, not this one."
+  ],
+  "tip": "The arrow follows the road.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "bend_left"
+ },
+ {
+  "id": "en_gb_levha_road_narrows_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Cattle",
+   "Trams crossing ahead",
+   "Roundabout ahead",
+   "Road narrows on the right"
+  ],
+  "correct_index": 3,
+  "explanation": "Road narrows on the right: The road becomes narrower on the right-hand side.",
+  "rule": "Road narrows on the right: The road becomes narrower on the right-hand side.",
+  "option_notes": [
+   "Wrong. “Cattle” is a different sign: Cattle may be on or crossing the road; pass slowly and do not sound the horn.",
+   "Wrong. “Trams crossing ahead” is a different sign: Trams cross the road; they cannot steer around you.",
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, choose your lane and prepare to give way to the right.",
+   "Correct. The road becomes narrower on the right-hand side."
+  ],
+  "tip": "The bent line is the side that closes in.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "road_narrows"
+ },
+ {
+  "id": "en_gb_levha_road_narrows_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Expect stationary traffic and check your mirrors before slowing.",
+   "The road becomes narrower on the right-hand side.",
+   "Crossroads ahead; the broader line shows the road that has priority.",
+   "Humps follow for the distance shown; slow down."
+  ],
+  "correct_index": 1,
+  "explanation": "Road narrows on the right: The road becomes narrower on the right-hand side.",
+  "rule": "Road narrows on the right: The road becomes narrower on the right-hand side.",
+  "option_notes": [
+   "Wrong. That is what the sign “Traffic queues likely” tells you, not this one.",
+   "Correct. The road becomes narrower on the right-hand side.",
+   "Wrong. That is what the sign “Crossroads” tells you, not this one.",
+   "Wrong. That is what the sign “Road humps” tells you, not this one."
+  ],
+  "tip": "The bent line is the side that closes in.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "road_narrows"
+ },
+ {
+  "id": "en_gb_levha_road_narrows_both_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Zebra crossing",
+   "Falling or fallen rocks",
+   "Road narrows on both sides",
+   "Traffic queues likely"
+  ],
+  "correct_index": 2,
+  "explanation": "Road narrows on both sides: The road becomes narrower on both sides; be ready to give way.",
+  "rule": "Road narrows on both sides: The road becomes narrower on both sides; be ready to give way.",
+  "option_notes": [
+   "Wrong. “Zebra crossing” is a different sign: A zebra crossing is ahead; look for people waiting to cross.",
+   "Wrong. “Falling or fallen rocks” is a different sign: Look out for rocks on the road as well as falling ones.",
+   "Correct. The road becomes narrower on both sides; be ready to give way.",
+   "Wrong. “Traffic queues likely” is a different sign: Expect stationary traffic and check your mirrors before slowing."
+  ],
+  "tip": "Both lines move in.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "road_narrows_both"
+ },
+ {
+  "id": "en_gb_levha_road_narrows_both_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "The brow of the bridge hides what is coming: slow down and keep well to the left.",
+   "The road becomes narrower on both sides; be ready to give way.",
+   "Slow down, choose your lane and prepare to give way to the right.",
+   "A railway crossing without a barrier is ahead; stop when the lights flash."
+  ],
+  "correct_index": 1,
+  "explanation": "Road narrows on both sides: The road becomes narrower on both sides; be ready to give way.",
+  "rule": "Road narrows on both sides: The road becomes narrower on both sides; be ready to give way.",
+  "option_notes": [
+   "Wrong. That is what the sign “Hump bridge” tells you, not this one.",
+   "Correct. The road becomes narrower on both sides; be ready to give way.",
+   "Wrong. That is what the sign “Roundabout ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Level crossing without barrier or gate” tells you, not this one."
+  ],
+  "tip": "Both lines move in.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "road_narrows_both"
+ },
+ {
+  "id": "en_gb_levha_two_way_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Two-way traffic straight ahead",
+   "Wild animals",
+   "Roundabout ahead",
+   "Level crossing without barrier or gate"
+  ],
+  "correct_index": 0,
+  "explanation": "Two-way traffic straight ahead: Oncoming traffic uses the same road from here.",
+  "rule": "Two-way traffic straight ahead: Oncoming traffic uses the same road from here.",
+  "option_notes": [
+   "Correct. Oncoming traffic uses the same road from here.",
+   "Wrong. “Wild animals” is a different sign: Animals may run out, especially at dawn and dusk.",
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, choose your lane and prepare to give way to the right.",
+   "Wrong. “Level crossing without barrier or gate” is a different sign: A railway crossing without a barrier is ahead; stop when the lights flash."
+  ],
+  "tip": "Two arrows = someone is coming the other way.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "two_way"
+ },
+ {
+  "id": "en_gb_levha_two_way_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "The brow of the bridge hides what is coming: slow down and keep well to the left.",
+   "Oncoming traffic uses the same road from here.",
+   "Select a lower gear in good time to keep the engine pulling.",
+   "The road becomes narrower on both sides; be ready to give way."
+  ],
+  "correct_index": 1,
+  "explanation": "Two-way traffic straight ahead: Oncoming traffic uses the same road from here.",
+  "rule": "Two-way traffic straight ahead: Oncoming traffic uses the same road from here.",
+  "option_notes": [
+   "Wrong. That is what the sign “Hump bridge” tells you, not this one.",
+   "Correct. Oncoming traffic uses the same road from here.",
+   "Wrong. That is what the sign “Steep hill upwards” tells you, not this one.",
+   "Wrong. That is what the sign “Road narrows on both sides” tells you, not this one."
+  ],
+  "tip": "Two arrows = someone is coming the other way.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "two_way"
+ },
+ {
+  "id": "en_gb_levha_steep_down_ad",
+  "lesson_id": "gb_hand_02",
+  "category": "Vehicle handling",
+  "text": "What is this sign called?",
+  "options": [
+   "Traffic queues likely",
+   "Double bend, first to the right",
+   "Steep hill downwards",
+   "Road humps"
+  ],
+  "correct_index": 2,
+  "explanation": "Steep hill downwards: Select a lower gear before going down so that engine braking helps you.",
+  "rule": "Steep hill downwards: Select a lower gear before going down so that engine braking helps you.",
+  "option_notes": [
+   "Wrong. “Traffic queues likely” is a different sign: Expect stationary traffic and check your mirrors before slowing.",
+   "Wrong. “Double bend, first to the right” is a different sign: Two or more bends follow, the first to the right.",
+   "Correct. Select a lower gear before going down so that engine braking helps you.",
+   "Wrong. “Road humps” is a different sign: Humps follow for the distance shown; slow down."
+  ],
+  "tip": "Line falls = downhill, low gear.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "steep_down"
+ },
+ {
+  "id": "en_gb_levha_steep_down_anlam",
+  "lesson_id": "gb_hand_02",
+  "category": "Vehicle handling",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Slow down and be ready to stop for children.",
+   "Select a lower gear before going down so that engine braking helps you.",
+   "Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+   "Slow down before the bend, not in it."
+  ],
+  "correct_index": 1,
+  "explanation": "Steep hill downwards: Select a lower gear before going down so that engine braking helps you.",
+  "rule": "Steep hill downwards: Select a lower gear before going down so that engine braking helps you.",
+  "option_notes": [
+   "Wrong. That is what the sign “Children going to or from school” tells you, not this one.",
+   "Correct. Select a lower gear before going down so that engine braking helps you.",
+   "Wrong. That is what the sign “Side winds” tells you, not this one.",
+   "Wrong. That is what the sign “Bend to the left” tells you, not this one."
+  ],
+  "tip": "Line falls = downhill, low gear.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "steep_down"
+ },
+ {
+  "id": "en_gb_levha_steep_up_ad",
+  "lesson_id": "gb_hand_02",
+  "category": "Vehicle handling",
+  "text": "What is this sign called?",
+  "options": [
+   "Steep hill upwards",
+   "Level crossing without barrier or gate",
+   "Wild animals",
+   "Double bend, first to the right"
+  ],
+  "correct_index": 0,
+  "explanation": "Steep hill upwards: Select a lower gear in good time to keep the engine pulling.",
+  "rule": "Steep hill upwards: Select a lower gear in good time to keep the engine pulling.",
+  "option_notes": [
+   "Correct. Select a lower gear in good time to keep the engine pulling.",
+   "Wrong. “Level crossing without barrier or gate” is a different sign: A railway crossing without a barrier is ahead; stop when the lights flash.",
+   "Wrong. “Wild animals” is a different sign: Animals may run out, especially at dawn and dusk.",
+   "Wrong. “Double bend, first to the right” is a different sign: Two or more bends follow, the first to the right."
+  ],
+  "tip": "Line rises = uphill.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "steep_up"
+ },
+ {
+  "id": "en_gb_levha_steep_up_anlam",
+  "lesson_id": "gb_hand_02",
+  "category": "Vehicle handling",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Select a lower gear in good time to keep the engine pulling.",
+   "People may be walking in the road because there is no footway.",
+   "Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+   "Vehicles may join from the side road."
+  ],
+  "correct_index": 0,
+  "explanation": "Steep hill upwards: Select a lower gear in good time to keep the engine pulling.",
+  "rule": "Steep hill upwards: Select a lower gear in good time to keep the engine pulling.",
+  "option_notes": [
+   "Correct. Select a lower gear in good time to keep the engine pulling.",
+   "Wrong. That is what the sign “Pedestrians in the road ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Side winds” tells you, not this one.",
+   "Wrong. That is what the sign “Side road on the right” tells you, not this one."
+  ],
+  "tip": "Line rises = uphill.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "steep_up"
+ },
+ {
+  "id": "en_gb_levha_slippery_ad",
+  "lesson_id": "gb_marg_03",
+  "category": "Safety margins",
+  "text": "What is this sign called?",
+  "options": [
+   "Side road on the right",
+   "Low-flying aircraft or sudden aircraft noise",
+   "Slippery road",
+   "Hump bridge"
+  ],
+  "correct_index": 2,
+  "explanation": "Slippery road: The surface may be slippery; avoid sudden braking and steering.",
+  "rule": "Slippery road: The surface may be slippery; avoid sudden braking and steering.",
+  "option_notes": [
+   "Wrong. “Side road on the right” is a different sign: Vehicles may join from the side road.",
+   "Wrong. “Low-flying aircraft or sudden aircraft noise” is a different sign: Do not be startled by sudden noise.",
+   "Correct. The surface may be slippery; avoid sudden braking and steering.",
+   "Wrong. “Hump bridge” is a different sign: The brow of the bridge hides what is coming: slow down and keep well to the left."
+  ],
+  "tip": "Wavy marks = the car is skidding.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "slippery"
+ },
+ {
+  "id": "en_gb_levha_slippery_anlam",
+  "lesson_id": "gb_marg_03",
+  "category": "Safety margins",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Vehicles may join from the side road.",
+   "A zebra crossing is ahead; look for people waiting to cross.",
+   "Two or more bends follow, the first to the right.",
+   "The surface may be slippery; avoid sudden braking and steering."
+  ],
+  "correct_index": 3,
+  "explanation": "Slippery road: The surface may be slippery; avoid sudden braking and steering.",
+  "rule": "Slippery road: The surface may be slippery; avoid sudden braking and steering.",
+  "option_notes": [
+   "Wrong. That is what the sign “Side road on the right” tells you, not this one.",
+   "Wrong. That is what the sign “Zebra crossing” tells you, not this one.",
+   "Wrong. That is what the sign “Double bend, first to the right” tells you, not this one.",
+   "Correct. The surface may be slippery; avoid sudden braking and steering."
+  ],
+  "tip": "Wavy marks = the car is skidding.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "slippery"
+ },
+ {
+  "id": "en_gb_levha_uneven_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Other danger",
+   "Traffic queues likely",
+   "Pedestrians in the road ahead",
+   "Uneven road"
+  ],
+  "correct_index": 3,
+  "explanation": "Uneven road: Expect bumps and hold the wheel firmly.",
+  "rule": "Uneven road: Expect bumps and hold the wheel firmly.",
+  "option_notes": [
+   "Wrong. “Other danger” is a different sign: A hazard explained by the plate below; slow down and read it.",
+   "Wrong. “Traffic queues likely” is a different sign: Expect stationary traffic and check your mirrors before slowing.",
+   "Wrong. “Pedestrians in the road ahead” is a different sign: People may be walking in the road because there is no footway.",
+   "Correct. Expect bumps and hold the wheel firmly."
+  ],
+  "tip": "Two humps = rough surface.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "uneven"
+ },
+ {
+  "id": "en_gb_levha_uneven_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "The brow of the bridge hides what is coming: slow down and keep well to the left.",
+   "Expect bumps and hold the wheel firmly.",
+   "People may be walking in the road because there is no footway.",
+   "The road ends at a junction with priority over traffic from the right."
+  ],
+  "correct_index": 1,
+  "explanation": "Uneven road: Expect bumps and hold the wheel firmly.",
+  "rule": "Uneven road: Expect bumps and hold the wheel firmly.",
+  "option_notes": [
+   "Wrong. That is what the sign “Hump bridge” tells you, not this one.",
+   "Correct. Expect bumps and hold the wheel firmly.",
+   "Wrong. That is what the sign “Pedestrians in the road ahead” tells you, not this one.",
+   "Wrong. That is what the sign “T-junction ahead” tells you, not this one."
+  ],
+  "tip": "Two humps = rough surface.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "uneven"
+ },
+ {
+  "id": "en_gb_levha_humps_ad",
+  "lesson_id": "gb_haz_03",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Hump bridge",
+   "Pedestrians in the road ahead",
+   "Double bend, first to the right",
+   "Road humps"
+  ],
+  "correct_index": 3,
+  "explanation": "Road humps: Humps follow for the distance shown; slow down.",
+  "rule": "Road humps: Humps follow for the distance shown; slow down.",
+  "option_notes": [
+   "Wrong. “Hump bridge” is a different sign: The brow of the bridge hides what is coming: slow down and keep well to the left.",
+   "Wrong. “Pedestrians in the road ahead” is a different sign: People may be walking in the road because there is no footway.",
+   "Wrong. “Double bend, first to the right” is a different sign: Two or more bends follow, the first to the right.",
+   "Correct. Humps follow for the distance shown; slow down."
+  ],
+  "tip": "One bump = speed hump.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "humps"
+ },
+ {
+  "id": "en_gb_levha_humps_anlam",
+  "lesson_id": "gb_haz_03",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Expect stationary traffic and check your mirrors before slowing.",
+   "Humps follow for the distance shown; slow down.",
+   "A railway crossing with a barrier or gate is ahead.",
+   "Expect workers, cones, narrow lanes and temporary limits."
+  ],
+  "correct_index": 1,
+  "explanation": "Road humps: Humps follow for the distance shown; slow down.",
+  "rule": "Road humps: Humps follow for the distance shown; slow down.",
+  "option_notes": [
+   "Wrong. That is what the sign “Traffic queues likely” tells you, not this one.",
+   "Correct. Humps follow for the distance shown; slow down.",
+   "Wrong. That is what the sign “Level crossing with barrier or gate” tells you, not this one.",
+   "Wrong. That is what the sign “Roadworks” tells you, not this one."
+  ],
+  "tip": "One bump = speed hump.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "humps"
+ },
+ {
+  "id": "en_gb_levha_hump_bridge_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Hump bridge",
+   "Traffic queues likely",
+   "Level crossing without barrier or gate",
+   "Traffic signals"
+  ],
+  "correct_index": 0,
+  "explanation": "Hump bridge: The brow of the bridge hides what is coming: slow down and keep well to the left.",
+  "rule": "Hump bridge: The brow of the bridge hides what is coming: slow down and keep well to the left.",
+  "option_notes": [
+   "Correct. The brow of the bridge hides what is coming: slow down and keep well to the left.",
+   "Wrong. “Traffic queues likely” is a different sign: Expect stationary traffic and check your mirrors before slowing.",
+   "Wrong. “Level crossing without barrier or gate” is a different sign: A railway crossing without a barrier is ahead; stop when the lights flash.",
+   "Wrong. “Traffic signals” is a different sign: Signals ahead that you may not see until late."
+  ],
+  "tip": "Arch = you cannot see over it.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "hump_bridge"
+ },
+ {
+  "id": "en_gb_levha_hump_bridge_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "The brow of the bridge hides what is coming: slow down and keep well to the left.",
+   "Slow down before the bend, not in it.",
+   "Cattle may be on or crossing the road; pass slowly and do not sound the horn.",
+   "Vehicles may join from the side road."
+  ],
+  "correct_index": 0,
+  "explanation": "Hump bridge: The brow of the bridge hides what is coming: slow down and keep well to the left.",
+  "rule": "Hump bridge: The brow of the bridge hides what is coming: slow down and keep well to the left.",
+  "option_notes": [
+   "Correct. The brow of the bridge hides what is coming: slow down and keep well to the left.",
+   "Wrong. That is what the sign “Bend to the left” tells you, not this one.",
+   "Wrong. That is what the sign “Cattle” tells you, not this one.",
+   "Wrong. That is what the sign “Side road on the right” tells you, not this one."
+  ],
+  "tip": "Arch = you cannot see over it.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "hump_bridge"
+ },
+ {
+  "id": "en_gb_levha_crosswind_ad",
+  "lesson_id": "gb_marg_02",
+  "category": "Safety margins",
+  "text": "What is this sign called?",
+  "options": [
+   "Side winds",
+   "Steep hill upwards",
+   "Children going to or from school",
+   "Roundabout ahead"
+  ],
+  "correct_index": 0,
+  "explanation": "Side winds: Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+  "rule": "Side winds: Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+  "option_notes": [
+   "Correct. Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+   "Wrong. “Steep hill upwards” is a different sign: Select a lower gear in good time to keep the engine pulling.",
+   "Wrong. “Children going to or from school” is a different sign: Slow down and be ready to stop for children.",
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, choose your lane and prepare to give way to the right."
+  ],
+  "tip": "Windsock = grip the wheel.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crosswind"
+ },
+ {
+  "id": "en_gb_levha_crosswind_anlam",
+  "lesson_id": "gb_marg_02",
+  "category": "Safety margins",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Slow down before the bend, not in it.",
+   "Select a lower gear in good time to keep the engine pulling.",
+   "Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+   "The surface may be slippery; avoid sudden braking and steering."
+  ],
+  "correct_index": 2,
+  "explanation": "Side winds: Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+  "rule": "Side winds: Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+  "option_notes": [
+   "Wrong. That is what the sign “Bend to the left” tells you, not this one.",
+   "Wrong. That is what the sign “Steep hill upwards” tells you, not this one.",
+   "Correct. Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+   "Wrong. That is what the sign “Slippery road” tells you, not this one."
+  ],
+  "tip": "Windsock = grip the wheel.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crosswind"
+ },
+ {
+  "id": "en_gb_levha_falling_rocks_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Steep hill downwards",
+   "Falling or fallen rocks",
+   "Trams crossing ahead",
+   "Cycle route ahead"
+  ],
+  "correct_index": 1,
+  "explanation": "Falling or fallen rocks: Look out for rocks on the road as well as falling ones.",
+  "rule": "Falling or fallen rocks: Look out for rocks on the road as well as falling ones.",
+  "option_notes": [
+   "Wrong. “Steep hill downwards” is a different sign: Select a lower gear before going down so that engine braking helps you.",
+   "Correct. Look out for rocks on the road as well as falling ones.",
+   "Wrong. “Trams crossing ahead” is a different sign: Trams cross the road; they cannot steer around you.",
+   "Wrong. “Cycle route ahead” is a different sign: Cyclists may join or cross the road."
+  ],
+  "tip": "Watch the road, not only the cliff.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "falling_rocks"
+ },
+ {
+  "id": "en_gb_levha_falling_rocks_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Slow down and be ready to stop for children.",
+   "The road ends at or runs along water.",
+   "Look out for rocks on the road as well as falling ones.",
+   "Two or more bends follow, the first to the right."
+  ],
+  "correct_index": 2,
+  "explanation": "Falling or fallen rocks: Look out for rocks on the road as well as falling ones.",
+  "rule": "Falling or fallen rocks: Look out for rocks on the road as well as falling ones.",
+  "option_notes": [
+   "Wrong. That is what the sign “Children going to or from school” tells you, not this one.",
+   "Wrong. That is what the sign “Quayside or river bank” tells you, not this one.",
+   "Correct. Look out for rocks on the road as well as falling ones.",
+   "Wrong. That is what the sign “Double bend, first to the right” tells you, not this one."
+  ],
+  "tip": "Watch the road, not only the cliff.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "falling_rocks"
+ },
+ {
+  "id": "en_gb_levha_roadworks_ad",
+  "lesson_id": "gb_haz_03",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Uneven road",
+   "Roadworks",
+   "Wild animals",
+   "Cycle route ahead"
+  ],
+  "correct_index": 1,
+  "explanation": "Roadworks: Expect workers, cones, narrow lanes and temporary limits.",
+  "rule": "Roadworks: Expect workers, cones, narrow lanes and temporary limits.",
+  "option_notes": [
+   "Wrong. “Uneven road” is a different sign: Expect bumps and hold the wheel firmly.",
+   "Correct. Expect workers, cones, narrow lanes and temporary limits.",
+   "Wrong. “Wild animals” is a different sign: Animals may run out, especially at dawn and dusk.",
+   "Wrong. “Cycle route ahead” is a different sign: Cyclists may join or cross the road."
+  ],
+  "tip": "Digging man = roadworks.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "roadworks"
+ },
+ {
+  "id": "en_gb_levha_roadworks_anlam",
+  "lesson_id": "gb_haz_03",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Slow down and be ready to stop for children.",
+   "Expect stationary traffic and check your mirrors before slowing.",
+   "Expect workers, cones, narrow lanes and temporary limits.",
+   "Select a lower gear in good time to keep the engine pulling."
+  ],
+  "correct_index": 2,
+  "explanation": "Roadworks: Expect workers, cones, narrow lanes and temporary limits.",
+  "rule": "Roadworks: Expect workers, cones, narrow lanes and temporary limits.",
+  "option_notes": [
+   "Wrong. That is what the sign “Children going to or from school” tells you, not this one.",
+   "Wrong. That is what the sign “Traffic queues likely” tells you, not this one.",
+   "Correct. Expect workers, cones, narrow lanes and temporary limits.",
+   "Wrong. That is what the sign “Steep hill upwards” tells you, not this one."
+  ],
+  "tip": "Digging man = roadworks.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "roadworks"
+ },
+ {
+  "id": "en_gb_levha_traffic_signals_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Road narrows on both sides",
+   "Trams crossing ahead",
+   "Side winds",
+   "Traffic signals"
+  ],
+  "correct_index": 3,
+  "explanation": "Traffic signals: Signals ahead that you may not see until late.",
+  "rule": "Traffic signals: Signals ahead that you may not see until late.",
+  "option_notes": [
+   "Wrong. “Road narrows on both sides” is a different sign: The road becomes narrower on both sides; be ready to give way.",
+   "Wrong. “Trams crossing ahead” is a different sign: Trams cross the road; they cannot steer around you.",
+   "Wrong. “Side winds” is a different sign: Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+   "Correct. Signals ahead that you may not see until late."
+  ],
+  "tip": "Three lights = be ready to stop.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "traffic_signals"
+ },
+ {
+  "id": "en_gb_levha_traffic_signals_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Slow down before the bend, not in it.",
+   "The surface may be slippery; avoid sudden braking and steering.",
+   "Trams cross the road; they cannot steer around you.",
+   "Signals ahead that you may not see until late."
+  ],
+  "correct_index": 3,
+  "explanation": "Traffic signals: Signals ahead that you may not see until late.",
+  "rule": "Traffic signals: Signals ahead that you may not see until late.",
+  "option_notes": [
+   "Wrong. That is what the sign “Bend to the left” tells you, not this one.",
+   "Wrong. That is what the sign “Slippery road” tells you, not this one.",
+   "Wrong. That is what the sign “Trams crossing ahead” tells you, not this one.",
+   "Correct. Signals ahead that you may not see until late."
+  ],
+  "tip": "Three lights = be ready to stop.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "traffic_signals"
+ },
+ {
+  "id": "en_gb_levha_queues_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Traffic queues likely",
+   "Side winds",
+   "Roadworks",
+   "Uneven road"
+  ],
+  "correct_index": 0,
+  "explanation": "Traffic queues likely: Expect stationary traffic and check your mirrors before slowing.",
+  "rule": "Traffic queues likely: Expect stationary traffic and check your mirrors before slowing.",
+  "option_notes": [
+   "Correct. Expect stationary traffic and check your mirrors before slowing.",
+   "Wrong. “Side winds” is a different sign: Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+   "Wrong. “Roadworks” is a different sign: Expect workers, cones, narrow lanes and temporary limits.",
+   "Wrong. “Uneven road” is a different sign: Expect bumps and hold the wheel firmly."
+  ],
+  "tip": "Cars in a row = queue.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "queues"
+ },
+ {
+  "id": "en_gb_levha_queues_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Slow down, choose your lane and prepare to give way to the right.",
+   "Expect stationary traffic and check your mirrors before slowing.",
+   "The surface may be slippery; avoid sudden braking and steering.",
+   "Slow down and be ready to stop for children."
+  ],
+  "correct_index": 1,
+  "explanation": "Traffic queues likely: Expect stationary traffic and check your mirrors before slowing.",
+  "rule": "Traffic queues likely: Expect stationary traffic and check your mirrors before slowing.",
+  "option_notes": [
+   "Wrong. That is what the sign “Roundabout ahead” tells you, not this one.",
+   "Correct. Expect stationary traffic and check your mirrors before slowing.",
+   "Wrong. That is what the sign “Slippery road” tells you, not this one.",
+   "Wrong. That is what the sign “Children going to or from school” tells you, not this one."
+  ],
+  "tip": "Cars in a row = queue.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "queues"
+ },
+ {
+  "id": "en_gb_levha_school_ad",
+  "lesson_id": "gb_vru_02",
+  "category": "Vulnerable road users",
+  "text": "What is this sign called?",
+  "options": [
+   "Level crossing with barrier or gate",
+   "Children going to or from school",
+   "Roadworks",
+   "Bend to the left"
+  ],
+  "correct_index": 1,
+  "explanation": "Children going to or from school: Slow down and be ready to stop for children.",
+  "rule": "Children going to or from school: Slow down and be ready to stop for children.",
+  "option_notes": [
+   "Wrong. “Level crossing with barrier or gate” is a different sign: A railway crossing with a barrier or gate is ahead.",
+   "Correct. Slow down and be ready to stop for children.",
+   "Wrong. “Roadworks” is a different sign: Expect workers, cones, narrow lanes and temporary limits.",
+   "Wrong. “Bend to the left” is a different sign: Slow down before the bend, not in it."
+  ],
+  "tip": "Children = foot over the brake.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "school"
+ },
+ {
+  "id": "en_gb_levha_school_anlam",
+  "lesson_id": "gb_vru_02",
+  "category": "Vulnerable road users",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Slow down and be ready to stop for children.",
+   "Trams cross the road; they cannot steer around you.",
+   "Slow down before the bend, not in it.",
+   "Look out for rocks on the road as well as falling ones."
+  ],
+  "correct_index": 0,
+  "explanation": "Children going to or from school: Slow down and be ready to stop for children.",
+  "rule": "Children going to or from school: Slow down and be ready to stop for children.",
+  "option_notes": [
+   "Correct. Slow down and be ready to stop for children.",
+   "Wrong. That is what the sign “Trams crossing ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Bend to the left” tells you, not this one.",
+   "Wrong. That is what the sign “Falling or fallen rocks” tells you, not this one."
+  ],
+  "tip": "Children = foot over the brake.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "school"
+ },
+ {
+  "id": "en_gb_levha_zebra_ad",
+  "lesson_id": "gb_rotr_04",
+  "category": "Rules of the road",
+  "text": "What is this sign called?",
+  "options": [
+   "Uneven road",
+   "Bend to the left",
+   "Zebra crossing",
+   "Road narrows on the right"
+  ],
+  "correct_index": 2,
+  "explanation": "Zebra crossing: A zebra crossing is ahead; look for people waiting to cross.",
+  "rule": "Zebra crossing: A zebra crossing is ahead; look for people waiting to cross.",
+  "option_notes": [
+   "Wrong. “Uneven road” is a different sign: Expect bumps and hold the wheel firmly.",
+   "Wrong. “Bend to the left” is a different sign: Slow down before the bend, not in it.",
+   "Correct. A zebra crossing is ahead; look for people waiting to cross.",
+   "Wrong. “Road narrows on the right” is a different sign: The road becomes narrower on the right-hand side."
+  ],
+  "tip": "Stripes under the walker = crossing ahead.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "zebra"
+ },
+ {
+  "id": "en_gb_levha_zebra_anlam",
+  "lesson_id": "gb_rotr_04",
+  "category": "Rules of the road",
+  "text": "What does this sign tell you?",
+  "options": [
+   "The surface may be slippery; avoid sudden braking and steering.",
+   "A zebra crossing is ahead; look for people waiting to cross.",
+   "Oncoming traffic uses the same road from here.",
+   "A hazard explained by the plate below; slow down and read it."
+  ],
+  "correct_index": 1,
+  "explanation": "Zebra crossing: A zebra crossing is ahead; look for people waiting to cross.",
+  "rule": "Zebra crossing: A zebra crossing is ahead; look for people waiting to cross.",
+  "option_notes": [
+   "Wrong. That is what the sign “Slippery road” tells you, not this one.",
+   "Correct. A zebra crossing is ahead; look for people waiting to cross.",
+   "Wrong. That is what the sign “Two-way traffic straight ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Other danger” tells you, not this one."
+  ],
+  "tip": "Stripes under the walker = crossing ahead.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "zebra"
+ },
+ {
+  "id": "en_gb_levha_pedestrians_ad",
+  "lesson_id": "gb_vru_02",
+  "category": "Vulnerable road users",
+  "text": "What is this sign called?",
+  "options": [
+   "Two-way traffic straight ahead",
+   "Quayside or river bank",
+   "Pedestrians in the road ahead",
+   "Steep hill downwards"
+  ],
+  "correct_index": 2,
+  "explanation": "Pedestrians in the road ahead: People may be walking in the road because there is no footway.",
+  "rule": "Pedestrians in the road ahead: People may be walking in the road because there is no footway.",
+  "option_notes": [
+   "Wrong. “Two-way traffic straight ahead” is a different sign: Oncoming traffic uses the same road from here.",
+   "Wrong. “Quayside or river bank” is a different sign: The road ends at or runs along water.",
+   "Correct. People may be walking in the road because there is no footway.",
+   "Wrong. “Steep hill downwards” is a different sign: Select a lower gear before going down so that engine braking helps you."
+  ],
+  "tip": "Walker without stripes = no crossing, no pavement.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "pedestrians"
+ },
+ {
+  "id": "en_gb_levha_pedestrians_anlam",
+  "lesson_id": "gb_vru_02",
+  "category": "Vulnerable road users",
+  "text": "What does this sign tell you?",
+  "options": [
+   "People may be walking in the road because there is no footway.",
+   "A railway crossing without a barrier is ahead; stop when the lights flash.",
+   "A hazard explained by the plate below; slow down and read it.",
+   "Two or more bends follow, the first to the right."
+  ],
+  "correct_index": 0,
+  "explanation": "Pedestrians in the road ahead: People may be walking in the road because there is no footway.",
+  "rule": "Pedestrians in the road ahead: People may be walking in the road because there is no footway.",
+  "option_notes": [
+   "Correct. People may be walking in the road because there is no footway.",
+   "Wrong. That is what the sign “Level crossing without barrier or gate” tells you, not this one.",
+   "Wrong. That is what the sign “Other danger” tells you, not this one.",
+   "Wrong. That is what the sign “Double bend, first to the right” tells you, not this one."
+  ],
+  "tip": "Walker without stripes = no crossing, no pavement.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "pedestrians"
+ },
+ {
+  "id": "en_gb_levha_cycle_route_ad",
+  "lesson_id": "gb_vru_03",
+  "category": "Vulnerable road users",
+  "text": "What is this sign called?",
+  "options": [
+   "Cycle route ahead",
+   "Cattle",
+   "Trams crossing ahead",
+   "Steep hill upwards"
+  ],
+  "correct_index": 0,
+  "explanation": "Cycle route ahead: Cyclists may join or cross the road.",
+  "rule": "Cycle route ahead: Cyclists may join or cross the road.",
+  "option_notes": [
+   "Correct. Cyclists may join or cross the road.",
+   "Wrong. “Cattle” is a different sign: Cattle may be on or crossing the road; pass slowly and do not sound the horn.",
+   "Wrong. “Trams crossing ahead” is a different sign: Trams cross the road; they cannot steer around you.",
+   "Wrong. “Steep hill upwards” is a different sign: Select a lower gear in good time to keep the engine pulling."
+  ],
+  "tip": "Bike in a triangle warns, in a disc orders.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cycle_route"
+ },
+ {
+  "id": "en_gb_levha_cycle_route_anlam",
+  "lesson_id": "gb_vru_03",
+  "category": "Vulnerable road users",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Two or more bends follow, the first to the right.",
+   "Slow down, choose your lane and prepare to give way to the right.",
+   "Select a lower gear before going down so that engine braking helps you.",
+   "Cyclists may join or cross the road."
+  ],
+  "correct_index": 3,
+  "explanation": "Cycle route ahead: Cyclists may join or cross the road.",
+  "rule": "Cycle route ahead: Cyclists may join or cross the road.",
+  "option_notes": [
+   "Wrong. That is what the sign “Double bend, first to the right” tells you, not this one.",
+   "Wrong. That is what the sign “Roundabout ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Steep hill downwards” tells you, not this one.",
+   "Correct. Cyclists may join or cross the road."
+  ],
+  "tip": "Bike in a triangle warns, in a disc orders.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cycle_route"
+ },
+ {
+  "id": "en_gb_levha_wild_animals_ad",
+  "lesson_id": "gb_vru_03",
+  "category": "Vulnerable road users",
+  "text": "What is this sign called?",
+  "options": [
+   "Pedestrians in the road ahead",
+   "Zebra crossing",
+   "Traffic signals",
+   "Wild animals"
+  ],
+  "correct_index": 3,
+  "explanation": "Wild animals: Animals may run out, especially at dawn and dusk.",
+  "rule": "Wild animals: Animals may run out, especially at dawn and dusk.",
+  "option_notes": [
+   "Wrong. “Pedestrians in the road ahead” is a different sign: People may be walking in the road because there is no footway.",
+   "Wrong. “Zebra crossing” is a different sign: A zebra crossing is ahead; look for people waiting to cross.",
+   "Wrong. “Traffic signals” is a different sign: Signals ahead that you may not see until late.",
+   "Correct. Animals may run out, especially at dawn and dusk."
+  ],
+  "tip": "One deer is often followed by more.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "wild_animals"
+ },
+ {
+  "id": "en_gb_levha_wild_animals_anlam",
+  "lesson_id": "gb_vru_03",
+  "category": "Vulnerable road users",
+  "text": "What does this sign tell you?",
+  "options": [
+   "The surface may be slippery; avoid sudden braking and steering.",
+   "Oncoming traffic uses the same road from here.",
+   "A railway crossing with a barrier or gate is ahead.",
+   "Animals may run out, especially at dawn and dusk."
+  ],
+  "correct_index": 3,
+  "explanation": "Wild animals: Animals may run out, especially at dawn and dusk.",
+  "rule": "Wild animals: Animals may run out, especially at dawn and dusk.",
+  "option_notes": [
+   "Wrong. That is what the sign “Slippery road” tells you, not this one.",
+   "Wrong. That is what the sign “Two-way traffic straight ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Level crossing with barrier or gate” tells you, not this one.",
+   "Correct. Animals may run out, especially at dawn and dusk."
+  ],
+  "tip": "One deer is often followed by more.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "wild_animals"
+ },
+ {
+  "id": "en_gb_levha_cattle_ad",
+  "lesson_id": "gb_vru_03",
+  "category": "Vulnerable road users",
+  "text": "What is this sign called?",
+  "options": [
+   "Cattle",
+   "T-junction ahead",
+   "Road narrows on the right",
+   "Road narrows on both sides"
+  ],
+  "correct_index": 0,
+  "explanation": "Cattle: Cattle may be on or crossing the road; pass slowly and do not sound the horn.",
+  "rule": "Cattle: Cattle may be on or crossing the road; pass slowly and do not sound the horn.",
+  "option_notes": [
+   "Correct. Cattle may be on or crossing the road; pass slowly and do not sound the horn.",
+   "Wrong. “T-junction ahead” is a different sign: The road ends at a junction with priority over traffic from the right.",
+   "Wrong. “Road narrows on the right” is a different sign: The road becomes narrower on the right-hand side.",
+   "Wrong. “Road narrows on both sides” is a different sign: The road becomes narrower on both sides; be ready to give way."
+  ],
+  "tip": "Cow = slow and quiet.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cattle"
+ },
+ {
+  "id": "en_gb_levha_cattle_anlam",
+  "lesson_id": "gb_vru_03",
+  "category": "Vulnerable road users",
+  "text": "What does this sign tell you?",
+  "options": [
+   "A hazard explained by the plate below; slow down and read it.",
+   "Cattle may be on or crossing the road; pass slowly and do not sound the horn.",
+   "The road ends at a junction with priority over traffic from the right.",
+   "Two or more bends follow, the first to the right."
+  ],
+  "correct_index": 1,
+  "explanation": "Cattle: Cattle may be on or crossing the road; pass slowly and do not sound the horn.",
+  "rule": "Cattle: Cattle may be on or crossing the road; pass slowly and do not sound the horn.",
+  "option_notes": [
+   "Wrong. That is what the sign “Other danger” tells you, not this one.",
+   "Correct. Cattle may be on or crossing the road; pass slowly and do not sound the horn.",
+   "Wrong. That is what the sign “T-junction ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Double bend, first to the right” tells you, not this one."
+  ],
+  "tip": "Cow = slow and quiet.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "cattle"
+ },
+ {
+  "id": "en_gb_levha_low_aircraft_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Roadworks",
+   "Low-flying aircraft or sudden aircraft noise",
+   "Road narrows on both sides",
+   "Level crossing with barrier or gate"
+  ],
+  "correct_index": 1,
+  "explanation": "Low-flying aircraft or sudden aircraft noise: Do not be startled by sudden noise.",
+  "rule": "Low-flying aircraft or sudden aircraft noise: Do not be startled by sudden noise.",
+  "option_notes": [
+   "Wrong. “Roadworks” is a different sign: Expect workers, cones, narrow lanes and temporary limits.",
+   "Correct. Do not be startled by sudden noise.",
+   "Wrong. “Road narrows on both sides” is a different sign: The road becomes narrower on both sides; be ready to give way.",
+   "Wrong. “Level crossing with barrier or gate” is a different sign: A railway crossing with a barrier or gate is ahead."
+  ],
+  "tip": "Plane = noise, keep steady.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "low_aircraft"
+ },
+ {
+  "id": "en_gb_levha_low_aircraft_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "People may be walking in the road because there is no footway.",
+   "The road becomes narrower on the right-hand side.",
+   "Do not be startled by sudden noise.",
+   "A railway crossing with a barrier or gate is ahead."
+  ],
+  "correct_index": 2,
+  "explanation": "Low-flying aircraft or sudden aircraft noise: Do not be startled by sudden noise.",
+  "rule": "Low-flying aircraft or sudden aircraft noise: Do not be startled by sudden noise.",
+  "option_notes": [
+   "Wrong. That is what the sign “Pedestrians in the road ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Road narrows on the right” tells you, not this one.",
+   "Correct. Do not be startled by sudden noise.",
+   "Wrong. That is what the sign “Level crossing with barrier or gate” tells you, not this one."
+  ],
+  "tip": "Plane = noise, keep steady.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "low_aircraft"
+ },
+ {
+  "id": "en_gb_levha_crossing_gate_ad",
+  "lesson_id": "gb_haz_03",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Roundabout ahead",
+   "Level crossing with barrier or gate",
+   "Children going to or from school",
+   "Pedestrians in the road ahead"
+  ],
+  "correct_index": 1,
+  "explanation": "Level crossing with barrier or gate: A railway crossing with a barrier or gate is ahead.",
+  "rule": "Level crossing with barrier or gate: A railway crossing with a barrier or gate is ahead.",
+  "option_notes": [
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, choose your lane and prepare to give way to the right.",
+   "Correct. A railway crossing with a barrier or gate is ahead.",
+   "Wrong. “Children going to or from school” is a different sign: Slow down and be ready to stop for children.",
+   "Wrong. “Pedestrians in the road ahead” is a different sign: People may be walking in the road because there is no footway."
+  ],
+  "tip": "Fence = barrier.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossing_gate"
+ },
+ {
+  "id": "en_gb_levha_crossing_gate_anlam",
+  "lesson_id": "gb_haz_03",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Animals may run out, especially at dawn and dusk.",
+   "A hazard explained by the plate below; slow down and read it.",
+   "Cattle may be on or crossing the road; pass slowly and do not sound the horn.",
+   "A railway crossing with a barrier or gate is ahead."
+  ],
+  "correct_index": 3,
+  "explanation": "Level crossing with barrier or gate: A railway crossing with a barrier or gate is ahead.",
+  "rule": "Level crossing with barrier or gate: A railway crossing with a barrier or gate is ahead.",
+  "option_notes": [
+   "Wrong. That is what the sign “Wild animals” tells you, not this one.",
+   "Wrong. That is what the sign “Other danger” tells you, not this one.",
+   "Wrong. That is what the sign “Cattle” tells you, not this one.",
+   "Correct. A railway crossing with a barrier or gate is ahead."
+  ],
+  "tip": "Fence = barrier.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossing_gate"
+ },
+ {
+  "id": "en_gb_levha_crossing_open_ad",
+  "lesson_id": "gb_haz_03",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Hump bridge",
+   "Level crossing without barrier or gate",
+   "Road narrows on the right",
+   "Roadworks"
+  ],
+  "correct_index": 1,
+  "explanation": "Level crossing without barrier or gate: A railway crossing without a barrier is ahead; stop when the lights flash.",
+  "rule": "Level crossing without barrier or gate: A railway crossing without a barrier is ahead; stop when the lights flash.",
+  "option_notes": [
+   "Wrong. “Hump bridge” is a different sign: The brow of the bridge hides what is coming: slow down and keep well to the left.",
+   "Correct. A railway crossing without a barrier is ahead; stop when the lights flash.",
+   "Wrong. “Road narrows on the right” is a different sign: The road becomes narrower on the right-hand side.",
+   "Wrong. “Roadworks” is a different sign: Expect workers, cones, narrow lanes and temporary limits."
+  ],
+  "tip": "Train, no fence = no barrier.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossing_open"
+ },
+ {
+  "id": "en_gb_levha_crossing_open_anlam",
+  "lesson_id": "gb_haz_03",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "A railway crossing without a barrier is ahead; stop when the lights flash.",
+   "A hazard explained by the plate below; slow down and read it.",
+   "People may be walking in the road because there is no footway.",
+   "The surface may be slippery; avoid sudden braking and steering."
+  ],
+  "correct_index": 0,
+  "explanation": "Level crossing without barrier or gate: A railway crossing without a barrier is ahead; stop when the lights flash.",
+  "rule": "Level crossing without barrier or gate: A railway crossing without a barrier is ahead; stop when the lights flash.",
+  "option_notes": [
+   "Correct. A railway crossing without a barrier is ahead; stop when the lights flash.",
+   "Wrong. That is what the sign “Other danger” tells you, not this one.",
+   "Wrong. That is what the sign “Pedestrians in the road ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Slippery road” tells you, not this one."
+  ],
+  "tip": "Train, no fence = no barrier.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossing_open"
+ },
+ {
+  "id": "en_gb_levha_crossing_tram_ad",
+  "lesson_id": "gb_otv_02",
+  "category": "Other types of vehicle",
+  "text": "What is this sign called?",
+  "options": [
+   "Roundabout ahead",
+   "Hump bridge",
+   "Side winds",
+   "Trams crossing ahead"
+  ],
+  "correct_index": 3,
+  "explanation": "Trams crossing ahead: Trams cross the road; they cannot steer around you.",
+  "rule": "Trams crossing ahead: Trams cross the road; they cannot steer around you.",
+  "option_notes": [
+   "Wrong. “Roundabout ahead” is a different sign: Slow down, choose your lane and prepare to give way to the right.",
+   "Wrong. “Hump bridge” is a different sign: The brow of the bridge hides what is coming: slow down and keep well to the left.",
+   "Wrong. “Side winds” is a different sign: Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+   "Correct. Trams cross the road; they cannot steer around you."
+  ],
+  "tip": "A tram cannot swerve.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossing_tram"
+ },
+ {
+  "id": "en_gb_levha_crossing_tram_anlam",
+  "lesson_id": "gb_otv_02",
+  "category": "Other types of vehicle",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Slow down and be ready to stop for children.",
+   "Slow down before the bend, not in it.",
+   "Two or more bends follow, the first to the right.",
+   "Trams cross the road; they cannot steer around you."
+  ],
+  "correct_index": 3,
+  "explanation": "Trams crossing ahead: Trams cross the road; they cannot steer around you.",
+  "rule": "Trams crossing ahead: Trams cross the road; they cannot steer around you.",
+  "option_notes": [
+   "Wrong. That is what the sign “Children going to or from school” tells you, not this one.",
+   "Wrong. That is what the sign “Bend to the left” tells you, not this one.",
+   "Wrong. That is what the sign “Double bend, first to the right” tells you, not this one.",
+   "Correct. Trams cross the road; they cannot steer around you."
+  ],
+  "tip": "A tram cannot swerve.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "crossing_tram"
+ },
+ {
+  "id": "en_gb_levha_quayside_ad",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What is this sign called?",
+  "options": [
+   "Quayside or river bank",
+   "Level crossing without barrier or gate",
+   "Traffic signals",
+   "Level crossing with barrier or gate"
+  ],
+  "correct_index": 0,
+  "explanation": "Quayside or river bank: The road ends at or runs along water.",
+  "rule": "Quayside or river bank: The road ends at or runs along water.",
+  "option_notes": [
+   "Correct. The road ends at or runs along water.",
+   "Wrong. “Level crossing without barrier or gate” is a different sign: A railway crossing without a barrier is ahead; stop when the lights flash.",
+   "Wrong. “Traffic signals” is a different sign: Signals ahead that you may not see until late.",
+   "Wrong. “Level crossing with barrier or gate” is a different sign: A railway crossing with a barrier or gate is ahead."
+  ],
+  "tip": "Car tipping into waves = water ahead.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "quayside"
+ },
+ {
+  "id": "en_gb_levha_quayside_anlam",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "What does this sign tell you?",
+  "options": [
+   "A railway crossing with a barrier or gate is ahead.",
+   "The road ends at or runs along water.",
+   "Look out for rocks on the road as well as falling ones.",
+   "The surface may be slippery; avoid sudden braking and steering."
+  ],
+  "correct_index": 1,
+  "explanation": "Quayside or river bank: The road ends at or runs along water.",
+  "rule": "Quayside or river bank: The road ends at or runs along water.",
+  "option_notes": [
+   "Wrong. That is what the sign “Level crossing with barrier or gate” tells you, not this one.",
+   "Correct. The road ends at or runs along water.",
+   "Wrong. That is what the sign “Falling or fallen rocks” tells you, not this one.",
+   "Wrong. That is what the sign “Slippery road” tells you, not this one."
+  ],
+  "tip": "Car tipping into waves = water ahead.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "quayside"
+ },
+ {
+  "id": "en_gb_levha_motorway_ad",
+  "lesson_id": "gb_mwy_01",
+  "category": "Motorway rules",
+  "text": "What is this sign called?",
+  "options": [
+   "Hospital ahead",
+   "No through road",
+   "Start of motorway",
+   "End of motorway"
+  ],
+  "correct_index": 2,
+  "explanation": "Start of motorway: Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
+  "rule": "Start of motorway: Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
+  "option_notes": [
+   "Wrong. “Hospital ahead” is a different sign: A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+   "Wrong. “No through road” is a different sign: The road has no exit for vehicles.",
+   "Correct. Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
+   "Wrong. “End of motorway” is a different sign: Motorway regulations end; expect two-way traffic, junctions and lower limits."
+  ],
+  "tip": "Blue with the bridge = motorway rules.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "motorway"
+ },
+ {
+  "id": "en_gb_levha_motorway_anlam",
+  "lesson_id": "gb_mwy_01",
+  "category": "Motorway rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "The road has no exit for vehicles.",
+   "Motorway regulations end; expect two-way traffic, junctions and lower limits.",
+   "Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
+   "A hospital is ahead; avoid unnecessary noise and expect ambulances."
+  ],
+  "correct_index": 2,
+  "explanation": "Start of motorway: Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
+  "rule": "Start of motorway: Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
+  "option_notes": [
+   "Wrong. That is what the sign “No through road” tells you, not this one.",
+   "Wrong. That is what the sign “End of motorway” tells you, not this one.",
+   "Correct. Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
+   "Wrong. That is what the sign “Hospital ahead” tells you, not this one."
+  ],
+  "tip": "Blue with the bridge = motorway rules.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "motorway"
+ },
+ {
+  "id": "en_gb_levha_end_motorway_ad",
+  "lesson_id": "gb_mwy_01",
+  "category": "Motorway rules",
+  "text": "What is this sign called?",
+  "options": [
+   "End of motorway",
+   "Home zone entry",
+   "Hospital ahead",
+   "Start of motorway"
+  ],
+  "correct_index": 0,
+  "explanation": "End of motorway: Motorway regulations end; expect two-way traffic, junctions and lower limits.",
+  "rule": "End of motorway: Motorway regulations end; expect two-way traffic, junctions and lower limits.",
+  "option_notes": [
+   "Correct. Motorway regulations end; expect two-way traffic, junctions and lower limits.",
+   "Wrong. “Home zone entry” is a different sign: People may be using the whole street; drive very slowly.",
+   "Wrong. “Hospital ahead” is a different sign: A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+   "Wrong. “Start of motorway” is a different sign: Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car."
+  ],
+  "tip": "Red stripe = motorway is over.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_motorway"
+ },
+ {
+  "id": "en_gb_levha_end_motorway_anlam",
+  "lesson_id": "gb_mwy_01",
+  "category": "Motorway rules",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
+   "Motorway regulations end; expect two-way traffic, junctions and lower limits.",
+   "A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+   "The road has no exit for vehicles."
+  ],
+  "correct_index": 1,
+  "explanation": "End of motorway: Motorway regulations end; expect two-way traffic, junctions and lower limits.",
+  "rule": "End of motorway: Motorway regulations end; expect two-way traffic, junctions and lower limits.",
+  "option_notes": [
+   "Wrong. That is what the sign “Start of motorway” tells you, not this one.",
+   "Correct. Motorway regulations end; expect two-way traffic, junctions and lower limits.",
+   "Wrong. That is what the sign “Hospital ahead” tells you, not this one.",
+   "Wrong. That is what the sign “No through road” tells you, not this one."
+  ],
+  "tip": "Red stripe = motorway is over.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "end_motorway"
+ },
+ {
+  "id": "en_gb_levha_one_way_ad",
+  "lesson_id": "gb_sign_02",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "Home zone entry",
+   "No through road",
+   "End of motorway",
+   "One-way traffic"
+  ],
+  "correct_index": 3,
+  "explanation": "One-way traffic: Traffic flows only in the direction of the arrow.",
+  "rule": "One-way traffic: Traffic flows only in the direction of the arrow.",
+  "option_notes": [
+   "Wrong. “Home zone entry” is a different sign: People may be using the whole street; drive very slowly.",
+   "Wrong. “No through road” is a different sign: The road has no exit for vehicles.",
+   "Wrong. “End of motorway” is a different sign: Motorway regulations end; expect two-way traffic, junctions and lower limits.",
+   "Correct. Traffic flows only in the direction of the arrow."
+  ],
+  "tip": "Rectangle with an arrow = one way; round with an arrow = you must turn.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "one_way"
+ },
+ {
+  "id": "en_gb_levha_one_way_anlam",
+  "lesson_id": "gb_sign_02",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "People may be using the whole street; drive very slowly.",
+   "A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+   "Traffic flows only in the direction of the arrow.",
+   "Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car."
+  ],
+  "correct_index": 2,
+  "explanation": "One-way traffic: Traffic flows only in the direction of the arrow.",
+  "rule": "One-way traffic: Traffic flows only in the direction of the arrow.",
+  "option_notes": [
+   "Wrong. That is what the sign “Home zone entry” tells you, not this one.",
+   "Wrong. That is what the sign “Hospital ahead” tells you, not this one.",
+   "Correct. Traffic flows only in the direction of the arrow.",
+   "Wrong. That is what the sign “Start of motorway” tells you, not this one."
+  ],
+  "tip": "Rectangle with an arrow = one way; round with an arrow = you must turn.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "one_way"
+ },
+ {
+  "id": "en_gb_levha_no_through_ad",
+  "lesson_id": "gb_sign_02",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "No through road",
+   "Hospital ahead",
+   "Start of motorway",
+   "End of motorway"
+  ],
+  "correct_index": 0,
+  "explanation": "No through road: The road has no exit for vehicles.",
+  "rule": "No through road: The road has no exit for vehicles.",
+  "option_notes": [
+   "Correct. The road has no exit for vehicles.",
+   "Wrong. “Hospital ahead” is a different sign: A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+   "Wrong. “Start of motorway” is a different sign: Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
+   "Wrong. “End of motorway” is a different sign: Motorway regulations end; expect two-way traffic, junctions and lower limits."
+  ],
+  "tip": "Red bar = no way out.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_through"
+ },
+ {
+  "id": "en_gb_levha_no_through_anlam",
+  "lesson_id": "gb_sign_02",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+   "Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
+   "The road has no exit for vehicles.",
+   "Motorway regulations end; expect two-way traffic, junctions and lower limits."
+  ],
+  "correct_index": 2,
+  "explanation": "No through road: The road has no exit for vehicles.",
+  "rule": "No through road: The road has no exit for vehicles.",
+  "option_notes": [
+   "Wrong. That is what the sign “Hospital ahead” tells you, not this one.",
+   "Wrong. That is what the sign “Start of motorway” tells you, not this one.",
+   "Correct. The road has no exit for vehicles.",
+   "Wrong. That is what the sign “End of motorway” tells you, not this one."
+  ],
+  "tip": "Red bar = no way out.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "no_through"
+ },
+ {
+  "id": "en_gb_levha_home_zone_ad",
+  "lesson_id": "gb_sign_02",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "Hospital ahead",
+   "Home zone entry",
+   "No through road",
+   "One-way traffic"
+  ],
+  "correct_index": 1,
+  "explanation": "Home zone entry: People may be using the whole street; drive very slowly.",
+  "rule": "Home zone entry: People may be using the whole street; drive very slowly.",
+  "option_notes": [
+   "Wrong. “Hospital ahead” is a different sign: A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+   "Correct. People may be using the whole street; drive very slowly.",
+   "Wrong. “No through road” is a different sign: The road has no exit for vehicles.",
+   "Wrong. “One-way traffic” is a different sign: Traffic flows only in the direction of the arrow."
+  ],
+  "tip": "Playing child = walking pace.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "home_zone"
+ },
+ {
+  "id": "en_gb_levha_home_zone_anlam",
+  "lesson_id": "gb_sign_02",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Motorway regulations end; expect two-way traffic, junctions and lower limits.",
+   "Traffic flows only in the direction of the arrow.",
+   "People may be using the whole street; drive very slowly.",
+   "Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car."
+  ],
+  "correct_index": 2,
+  "explanation": "Home zone entry: People may be using the whole street; drive very slowly.",
+  "rule": "Home zone entry: People may be using the whole street; drive very slowly.",
+  "option_notes": [
+   "Wrong. That is what the sign “End of motorway” tells you, not this one.",
+   "Wrong. That is what the sign “One-way traffic” tells you, not this one.",
+   "Correct. People may be using the whole street; drive very slowly.",
+   "Wrong. That is what the sign “Start of motorway” tells you, not this one."
+  ],
+  "tip": "Playing child = walking pace.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "home_zone"
+ },
+ {
+  "id": "en_gb_levha_hospital_ad",
+  "lesson_id": "gb_sign_02",
+  "category": "Road and traffic signs",
+  "text": "What is this sign called?",
+  "options": [
+   "Hospital ahead",
+   "Start of motorway",
+   "No through road",
+   "Home zone entry"
+  ],
+  "correct_index": 0,
+  "explanation": "Hospital ahead: A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+  "rule": "Hospital ahead: A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+  "option_notes": [
+   "Correct. A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+   "Wrong. “Start of motorway” is a different sign: Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
+   "Wrong. “No through road” is a different sign: The road has no exit for vehicles.",
+   "Wrong. “Home zone entry” is a different sign: People may be using the whole street; drive very slowly."
+  ],
+  "tip": "H on a square = hospital.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "easy",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "hospital"
+ },
+ {
+  "id": "en_gb_levha_hospital_anlam",
+  "lesson_id": "gb_sign_02",
+  "category": "Road and traffic signs",
+  "text": "What does this sign tell you?",
+  "options": [
+   "Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
+   "A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+   "Motorway regulations end; expect two-way traffic, junctions and lower limits.",
+   "The road has no exit for vehicles."
+  ],
+  "correct_index": 1,
+  "explanation": "Hospital ahead: A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+  "rule": "Hospital ahead: A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+  "option_notes": [
+   "Wrong. That is what the sign “Start of motorway” tells you, not this one.",
+   "Correct. A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+   "Wrong. That is what the sign “End of motorway” tells you, not this one.",
+   "Wrong. That is what the sign “No through road” tells you, not this one."
+  ],
+  "tip": "H on a square = hospital.",
+  "source": "Know Your Traffic Signs (DfT); Highway Code – Traffic signs",
+  "difficulty": "medium",
+  "tags": [
+   "levha"
+  ],
+  "visual_key": "hospital"
  }
 ]

@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'package:flutter/services.dart';
 import '../models/question.dart';
 import '../models/country_profile.dart';
+import '../scene/junction_text.dart';
 import '../services/app_settings_service.dart';
 import '../services/content_translation_service.dart';
 import '../services/remote_content_service.dart';
@@ -16,7 +17,10 @@ class QuestionRepository {
         (jsonDecode(await rootBundle.loadString(
           'assets/data/questions_${active.assetSuffix}.json',
         )) as List<dynamic>);
-    return list.map((e) => Question.fromJson(Map<String, dynamic>.from(e as Map))).toList();
+    final written = list.map((e) => Question.fromJson(Map<String, dynamic>.from(e as Map))).toList();
+    // Kavşak sahneleri kural motorundan üretilir; dersin konusunu yazılı sorulardan alır.
+    final categories = {for (final q in written) q.lessonId: q.category};
+    return [...written, ...JunctionQuestions.build(active, (id) => categories[id] ?? active.categories.first.id)];
   }
 
   Future<List<Question>> localizeQuestions(List<Question> questions, {CountryProfile? profile}) async {
@@ -74,8 +78,15 @@ class QuestionRepository {
 
   List<Question> _takeFrom(List<Question> all, String category, int count) {
     final pool = all.where((q) => q.category == category).toList()..shuffle();
-    return pool.take(count.clamp(0, pool.length).toInt()).toList();
+    final wanted = count.clamp(0, pool.length).toInt();
+    // Resimli levha ve kavşak soruları denemenin en çok üçte biridir.
+    final visual = pool.where(isVisual).take((wanted / 3).round()).toList();
+    final written = pool.where((q) => !isVisual(q)).take(wanted - visual.length).toList();
+    final used = {...visual, ...written}, rest = pool.where((q) => !used.contains(q)).take(wanted - used.length);
+    return [...visual, ...written, ...rest];
   }
+
+  static bool isVisual(Question q) => q.tags.contains('levha') || q.tags.contains('kavsak');
 
   List<Question> byCategory(List<Question> all, String category) =>
       all.where((q) => q.category == category).toList();
