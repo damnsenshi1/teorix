@@ -52,10 +52,12 @@ class Props {
     for (var i = 0; i < 3; i++) {
       final p = c + V3(0, (.58 - i * .58) * grow, .215 * grow);
       _fan(_ngon(p, .235 * grow, 16, 0, const V3(1, 0, 0)), i == state ? on[i] : off[i], .12 + i * .001);
-      if (i == state) _later.insert(0, () {
-        final o = s.project(p);
-        if (o != null) s.glow(o, s.scaleAt(p) * 1.15, Color(on[i]).withValues(alpha: .42));
-      });
+      if (i == state) {
+        _later.insert(0, () {
+          final o = s.project(p);
+          if (o != null) s.glow(o, s.scaleAt(p) * 1.15, Color(on[i]).withValues(alpha: .42));
+        });
+      }
     }
   }
 

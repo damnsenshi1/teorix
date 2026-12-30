@@ -1,13 +1,19 @@
 // Verifies a Google Play purchase for the signed-in user and grants Plus/Pro.
 // Called by the app after every purchase / restore. verify_jwt = true.
 import {
-  accountTag, acknowledge, admin, fetchAny, json, PLUS, PRO, recomputeEntitlement, saveRecord,
+  acknowledge, admin, fetchAny, json, mayClaim, ownerOfTag, PLUS, PRO, recomputeEntitlement, saveRecord,
+  type Owner,
 } from '../_shared/play.ts'
 
-async function isAnonymous(db: ReturnType<typeof admin>, userId: string): Promise<boolean> {
+async function ownerById(db: ReturnType<typeof admin>, userId: string | null): Promise<Owner> {
+  if (!userId) return null
   const { data, error } = await db.auth.admin.getUserById(userId)
-  if (error || !data?.user) return true // deleted account: free to move
-  return !!(data.user as { is_anonymous?: boolean }).is_anonymous
+  if (!data?.user) {
+    // Only a missing account frees the purchase; any other error must not.
+    if (error && error.status !== 404) throw new Error(`owner_lookup_failed: ${error.message}`)
+    return null
+  }
+  return { id: userId, anonymous: !!(data.user as { is_anonymous?: boolean }).is_anonymous }
 }
 
 Deno.serve(async (req) => {
@@ -29,19 +35,17 @@ Deno.serve(async (req) => {
     const rec = await fetchAny(productId, token)
     if (!rec) return json(200, { state: 'invalid' })
 
-    // One purchase belongs to one TeoriX account. It may move only away from
-    // an anonymous (guest) account, e.g. when the guest later signs in.
-    const { data: existing } = await db.from('play_purchases')
+    // One purchase belongs to one TeoriX account: the account it is stored
+    // under, or else the account whose tag was sent to Google when paying.
+    // It may move only away from a guest or deleted account.
+    const { data: existing, error: readError } = await db.from('play_purchases')
       .select('user_id').eq('purchase_token', token).maybeSingle()
+    if (readError) throw new Error(`db_read_failed: ${readError.message}`)
     const previousOwner: string | null = existing?.user_id ?? null
-    if (previousOwner && previousOwner !== uid) {
-      if (!(await isAnonymous(db, previousOwner))) {
-        return json(200, { state: 'owned_by_other_account' })
-      }
+    if (previousOwner !== uid) {
+      const [saved, tagged] = await Promise.all([ownerById(db, previousOwner), ownerOfTag(db, rec.obfuscated_account_id)])
+      if (!mayClaim(uid, saved, tagged)) return json(200, { state: 'owned_by_other_account' })
     }
-    // A purchase made with another account's tag and never claimed by it is
-    // still accepted (first verified claim wins), but record the mismatch.
-    const tagMatches = !rec.obfuscated_account_id || rec.obfuscated_account_id === (await accountTag(uid))
 
     if (rec.state === 'pending') {
       await saveRecord(db, rec, uid)
@@ -54,7 +58,7 @@ Deno.serve(async (req) => {
     if (previousOwner && previousOwner !== uid) await recomputeEntitlement(db, previousOwner)
 
     if (!rec.entitled) return json(200, { state: 'inactive', purchaseState: rec.state, ...ent })
-    return json(200, { state: 'granted', acknowledged: rec.acknowledged, tagMatches, ...ent })
+    return json(200, { state: 'granted', acknowledged: rec.acknowledged, ...ent })
   } catch (e) {
     console.error('play-verify', e)
     const msg = e instanceof Error ? e.message : String(e)

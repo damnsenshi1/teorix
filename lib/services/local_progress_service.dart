@@ -479,7 +479,7 @@ class LocalProgressService {
     await prefs.setStringList(_key(_dismissedNotificationsKey), ids.toList());
   }
 
-  Future<void> resetProgress({bool keepSettings = true}) async {
+  Future<void> resetProgress() async {
     final prefs = await _prefs;
     final suffix = '_${AppSettingsService.instance.countryId}';
     final keys = prefs.getKeys().where((k) => k.endsWith(suffix)).toList();
@@ -547,7 +547,8 @@ class LocalProgressService {
     }
     final daily = snapshot['dailySolved'];
     if (daily is Map) {
-      final days = daily.keys.map((e) => e.toString()).toList()..sort();
+      // Günlük sayaç 60 günü tutar; daha uzun seri silinmesin diye eldeki günler de kalır.
+      final days = {...?prefs.getStringList(_key(_studyDaysKey)), ...daily.keys.map((e) => e.toString())}.toList()..sort();
       await prefs.setStringList(_key(_studyDaysKey), days);
     }
     final goal = (snapshot['dailyGoal'] as num?)?.toInt();

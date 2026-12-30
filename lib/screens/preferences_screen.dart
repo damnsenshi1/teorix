@@ -90,7 +90,7 @@ class _PreferencesScreenState extends State<PreferencesScreen> {
             actions: [TextButton(onPressed: () => Navigator.pop(context, false), child: Text(TxText.t('cancel'))), FilledButton(onPressed: () => Navigator.pop(context, true), child: Text(_t('Sıfırla','Resetten','Zurücksetzen','Reset')))],
           )) ?? false;
           if (ok) {
-            await progress.resetProgress();
+            await SyncService.resetProgress();
             unawaited(ReminderPlanner.refresh().then((_) {}, onError: (Object _) {}));
             if (!context.mounted) return;
             ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(_t('İlerleme sıfırlandı.','Voortgang gereset.','Fortschritt zurückgesetzt.','Progress reset.'))));

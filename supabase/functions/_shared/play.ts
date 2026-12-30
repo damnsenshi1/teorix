@@ -175,6 +175,32 @@ export async function accountTag(uid: string): Promise<string> {
   return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, '0')).join('')
 }
 
+/** Who an account tag or a saved purchase belongs to, as far as we know. */
+export type Owner = { id: string; anonymous: boolean } | null
+
+/**
+ * May [uid] claim this purchase? [saved] is the account the purchase is already
+ * stored under, [tagged] the living account whose tag Google returned.
+ * A purchase leaves an account only when that account is a guest or deleted
+ * (then the owner is null). Purchases without any tag (promo codes, very old
+ * versions) go to the first signed-in account that proves the token.
+ */
+export function mayClaim(uid: string, saved: Owner, tagged: Owner): boolean {
+  if (saved?.id === uid) return true
+  if (saved && !saved.anonymous) return false
+  if (tagged && tagged.id !== uid && !tagged.anonymous) return false
+  return true
+}
+
+/** The living account that made the purchase, found by its tag. */
+export async function ownerOfTag(db: SupabaseClient, tag: string | null): Promise<Owner> {
+  if (!tag) return null
+  const { data, error } = await db.rpc('account_by_play_tag', { tag })
+  if (error) throw new Error(`tag_lookup_failed: ${error.message}`)
+  const row = Array.isArray(data) ? data[0] : data
+  return row?.id ? { id: String(row.id), anonymous: row.is_anonymous === true } : null
+}
+
 /** Saves the record, keeping the existing owner unless [userId] is given. */
 export async function saveRecord(db: SupabaseClient, rec: PurchaseRecord, userId?: string | null) {
   const row: Record<string, unknown> = { ...rec, updated_at: new Date().toISOString() }

@@ -1,7 +1,7 @@
 // deno test --allow-env _shared/play_test.ts
 import { deepStrictEqual } from 'node:assert'
 const assertEquals = (a: unknown, b: unknown, m?: string) => deepStrictEqual(a, b, m)
-import { fetchProduct, fetchSubscription } from './play.ts'
+import { accountTag, fetchProduct, fetchSubscription, mayClaim } from './play.ts'
 
 const { privateKey } = await crypto.subtle.generateKey(
   { name: 'RSASSA-PKCS1-v1_5', modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: 'SHA-256' }, true, ['sign'])
@@ -55,4 +55,19 @@ Deno.test('one-time: purchased, pending, canceled', async () => {
 Deno.test('unknown token returns null', async () => {
   reply = { status: 410, body: {} }
   assertEquals(await fetchSubscription('tok'), null)
+})
+
+Deno.test('a purchase stays with the account that paid', async () => {
+  const me = { id: 'me', anonymous: false }, other = { id: 'other', anonymous: false }, guest = { id: 'guest', anonymous: true }
+  assertEquals(mayClaim('me', null, me), true, 'first purchase')
+  assertEquals(mayClaim('me', me, me), true, 'restore on the same account')
+  assertEquals(mayClaim('me', me, other), true, 'already granted purchases keep working')
+  assertEquals(mayClaim('me', null, null), true, 'promo code or deleted buyer')
+  assertEquals(mayClaim('me', guest, guest), true, 'guest who signed in')
+  assertEquals(mayClaim('me', null, guest), true, 'guest purchase verified late')
+  assertEquals(mayClaim('me', null, other), false, 'somebody else paid')
+  assertEquals(mayClaim('me', other, null), false)
+  assertEquals(mayClaim('me', other, me), false, 'stored owner wins')
+  assertEquals(mayClaim('me', guest, other), false)
+  assertEquals(await accountTag('abc'), 'd8b0361ced1da97d5f9cb4bc88e6117906ecb01a56cd54e20942ee176cbf391a')
 })
