@@ -1,0 +1,219 @@
+@ ca_rr_01 | medium
+? You and a car across from you stop at a four-way stop at the same time. You go straight, the other driver signals left. Who goes first?
++ You do = Correct: a driver turning left yields to traffic going straight.
+- The other driver, because a turn takes longer and should be finished first = Wrong: the length of the move does not decide who goes first.
+- Whoever moves forward more quickly = Wrong: racing for the right-of-way causes collisions.
+> If the other driver goes anyway, let them go; being right does not prevent a crash.
+! Drivers turning left must yield to oncoming vehicles that are close enough to be a hazard.
+* Straight before left.
+# California Driver's Handbook, Right-of-Way Rules
+
+@ ca_rr_02 | medium
+? You want to turn right at a corner with no bike lane. How should you position your car?
++ Close to the right edge of the road = Correct: this shows your plan and leaves no gap for bikes on your right.
+- In the middle of the road, so that you can take the corner wide = Wrong: a wide start invites others to pass on your right.
+- In the left part of the lane = Wrong: a cyclist could move up between you and the curb.
+> Finish the turn in the right lane, not across two lanes.
+! For a right turn, drive close to the right edge of the road and turn into the right lane without swinging wide.
+* Right turn, right edge, right lane.
+# California Driver's Handbook, Turns
+
+@ ca_rr_04 | hard
+? You are driving in the far-left freeway lane at the speed limit. Faster drivers line up behind you. What should you do?
++ Move right when it is safe = Correct: slower traffic keeps right, even when others are speeding.
+- Stay there, because nobody may drive faster than the limit anyway = Wrong: enforcing the limit is not your job, and blocking adds danger.
+- Tap your brakes until they back off = Wrong: this can cause a rear-end collision.
+> Blocking the lane encourages tailgating and passing on the right.
+! If you are driving slower than other traffic, move to the right lane when it is safe to do so.
+* Line behind you? Move right.
+# California Driver's Handbook, Lane Control
+
+@ ca_rr_05 | medium
+? You are on a freeway and a car is entering from the ramp next to you. What is the considerate action?
++ Leave room or change lanes if safe = Correct: this helps the driver merge without sudden braking.
+- Speed up to stay beside the car until the ramp ends = Wrong: matching its speed leaves it with nowhere to go.
+- Stop in your lane to let it in = Wrong: stopping on a freeway is extremely dangerous.
+> The merging driver has to yield, but a small adjustment from you avoids conflict.
+! Traffic already on the freeway has the right-of-way; merging drivers must find a safe gap.
+* Open a gap early.
+# California Driver's Handbook, Merging and Exiting
+
+@ ca_rr_06 | medium
+? The posted limit is 65 mph, but dense fog has settled on the highway. You drive 60 mph. Could you still get a ticket?
++ Yes, 60 may be too fast for the fog = Correct: the Basic Speed Law looks at conditions, not just the sign.
+- No, any speed under the posted limit is always legal = Wrong: the posted limit assumes good conditions.
+- Only if you cause a collision = Wrong: driving too fast for conditions is already a violation.
+> Ask yourself whether you could stop within the distance you can see.
+! You may never drive faster than is safe for current conditions, regardless of the posted limit.
+* The sign is a maximum for perfect days.
+# California Vehicle Code 22350
+
+@ ca_ss_01 | medium
+? The light has been green for a long time as you drive toward it. What should you be ready for?
++ The light turning yellow = Correct: a "stale" green can change at any moment.
+- Cross traffic starting early, so you should speed up to be gone before it does = Wrong: speeding up makes a late stop harder.
+- The light staying green until you pass = Wrong: signals do not wait for you.
+> Cover the brake and check who is behind you in case you need to stop.
+! Watch signals from a distance and be ready to stop before the limit line when the light changes.
+* Old green, foot ready.
+# California Driver's Handbook, Traffic Control
+
+@ ca_ss_03 | medium
+? A white painted arrow in your lane points left only, but you want to go straight. You are already at the intersection. What should you do?
++ Turn left and find another way = Correct: you must follow the direction of the lane you are in.
+- Go straight if no car is next to you = Wrong: the arrow is required even in light traffic.
+- Stop and wait until you can back out of the lane = Wrong: backing at an intersection endangers the traffic behind.
+> Look for arrows and overhead signs early, and choose your lane before the solid line starts.
+! Drivers must follow the direction of lane arrows and signs at intersections.
+* Wrong lane? Follow the arrow.
+# California Driver's Handbook, Lane Markings
+
+@ ca_ss_04 | medium
+? There are two sets of tracks. One train has just passed and there are no gates or lights. When may you cross?
++ When you can see both tracks are clear = Correct: a second train may be hidden behind the first.
+- Right away, because two trains never pass at the same time = Wrong: trains can come from both directions at any time.
+- After counting to three = Wrong: a fixed count does not show whether another train is coming.
+> Look both ways again after the first train has moved well away.
+! Look for more than one track, and cross only when no train is coming on any of them.
+* One train can hide another.
+# California Driver's Handbook, Railroad Crossings
+
+@ ca_sd_01 | hard
+? You are driving at 60 mph. About how far do you travel during a three-second following distance?
++ 264 feet = Correct: 60 mph is 88 feet per second, and three times 88 is 264.
+- 88 feet = Wrong: that is the distance for only one second.
+- 60 feet = Wrong: speed in mph is not the same as distance in feet.
+> That is almost the length of a football field, and you need all of it when traffic stops.
+! Use the three-second rule to keep a safe following distance.
+* 60 mph = 88 feet each second.
+# California Driver's Handbook, Following Distance
+
+@ ca_sd_01 | medium
+? A ball rolls into the street half a block ahead. No child is in sight. What should you do?
++ Slow down and be ready to stop = Correct: a child often follows a ball without looking.
+- Steer around the ball at the same speed = Wrong: the ball is not the danger, the child behind it is.
+- Honk and continue, because children know to wait = Wrong: small children may not notice or understand the horn.
+> Clues like balls, bikes on lawns and ice cream trucks point to children nearby.
+! Watch for children in residential areas and near schools and be prepared to stop.
+* Ball first, child second.
+# California Driver's Handbook, Sharing the Road
+
+@ ca_sd_02 | easy
+? You signaled and changed lanes on the freeway. What should you do right after the lane change?
++ Turn the signal off = Correct: a signal left on gives other drivers false information.
+- Leave it on for a mile so that everybody has seen it = Wrong: others may think you plan another lane change.
+- Switch on the hazard lights to say thank you = Wrong: hazard lights warn of danger and can confuse people.
+> Many motorcycles and some lane changes do not turn off the signal automatically.
+! Signal before the lane change and cancel the signal when the move is complete.
+* Done moving? Signal off.
+# California Driver's Handbook, Signals, Horns, and Headlights
+
+@ ca_sd_03 | medium
+? It starts to rain after three dry months. When is the road most slippery?
++ In the first few minutes = Correct: water lifts oil and dust that have built up on the road.
+- After several hours, when all the oil has been washed away = Wrong: by then the road is cleaner than at the start.
+- Only when puddles are deeper than an inch = Wrong: a thin, oily film is already very slick.
+> Slow down as soon as the first drops fall, not when the road looks flooded.
+! Many roads are most slippery when it first starts to rain, especially after a dry spell.
+* First rain, worst grip.
+# California Driver's Handbook, Slippery Roads
+
+@ ca_sd_04 | medium
+? Your gas pedal sticks and the car keeps speeding up. What should you do first?
++ Shift to neutral and brake = Correct: neutral cuts the engine's power to the wheels.
+- Turn the key to lock immediately = Wrong: locking the ignition can lock the steering wheel.
+- Open the door and prepare to jump out = Wrong: jumping from a moving car is far more dangerous.
+> Watch the road, warn others and steer to a safe place off the road.
+! If the accelerator sticks, shift to neutral, apply the brakes, keep your eyes on the road and look for a way out.
+* Stuck pedal: neutral.
+# California Driver's Handbook, Vehicle Malfunctions
+
+@ ca_sh_01 | medium
+? You are turning right on a green light and people are walking across the street you are entering. Who goes first?
++ The pedestrians = Correct: a green light lets you turn only when the crosswalk is clear.
+- You, because your light is green and theirs must be red = Wrong: people walking parallel to you usually have the walk signal.
+- Whoever reaches the crosswalk first = Wrong: a race between a car and a person is never fair.
+> Look for people coming from both sides before you begin to turn.
+! Drivers must yield to pedestrians in marked and unmarked crosswalks when turning.
+* Green light, check the crosswalk.
+# California Driver's Handbook, Pedestrians
+
+@ ca_sh_02 | medium
+? A bicyclist ahead moves to the left side of the lane and signals left. What should you do?
++ Wait behind until the turn is finished = Correct: bicyclists may use the lane to turn left like other vehicles.
+- Pass on the left before the bicyclist reaches the center = Wrong: you would cut across the path of the turn.
+- Honk, because bicycles must stay at the curb = Wrong: bicyclists may leave the edge to turn left.
+> The left arm held straight out is the hand signal for a left turn.
+! Bicyclists have the same rights and responsibilities as drivers, including turning left from the proper lane.
+* Arm out left: stay behind.
+# California Driver's Handbook, Bicycles
+
+@ ca_sh_03 | medium
+? You merge in front of a large truck on the freeway. When is there enough space?
++ When you see the whole front in your mirror = Correct: this shows you are well ahead of its blind spot.
+- As soon as your rear bumper has passed the truck's front bumper = Wrong: you would be in the no-zone directly in front of it.
+- When the truck driver flashes the lights and slows down hard = Wrong: do not make a truck brake to create your space.
+> A loaded truck needs far more distance to stop than your car.
+! Do not cut in front of large vehicles; leave them enough room to stop.
+* See the whole cab, then merge.
+# California Driver's Handbook, Large Vehicles
+
+@ ca_sh_04 | medium
+? A flagger in a work zone signals you to stop, but the traffic light ahead is green. What should you do?
++ Stop for the flagger = Correct: the flagger's instructions come first in a work zone.
+- Go, because a green light is stronger than a hand signal = Wrong: the flagger controls traffic around the workers.
+- Drive slowly past the flagger to ask = Wrong: you could drive into workers or machines.
+> Crews may be moving equipment across the lane where you cannot see it.
+! Obey the instructions of flaggers and special signs in work zones.
+* Flagger beats green.
+# California Driver's Handbook, Work Zones
+
+@ ca_ad_01 | medium
+? Two friends drink the same amount in one hour. Friend A weighs 120 pounds and friend B 200 pounds. Who usually has the higher BAC?
++ Friend A = Correct: with less body weight the alcohol is spread over less water in the body.
+- Friend B, because a larger body absorbs more alcohol = Wrong: the same alcohol is diluted more in a larger body.
+- Both are the same, since only the number of drinks counts = Wrong: weight, sex, food and time also change the result.
+> BAC charts are only a guide; the only safe number before driving is zero.
+! BAC depends on how much you drink, how fast you drink, your weight, sex and whether you have eaten.
+* Smaller body, higher BAC.
+# California Driver's Handbook, Alcohol and Drugs
+
+@ ca_ad_04 | medium
+? You combine one beer with a prescribed sleeping pill from the night before. How does that affect your driving?
++ The effects can add up or multiply = Correct: alcohol and sedatives strengthen each other.
+- They cancel each other out after a good night of sleep = Wrong: both slow the brain, so nothing is canceled.
+- Only the beer counts, because the pill was prescribed = Wrong: a prescription does not make impaired driving legal.
+> Ask your doctor or pharmacist before you combine any medicine with alcohol.
+! It is illegal to drive under the influence of alcohol, drugs or any combination of them, including legal medicines.
+* One plus one can be more than two.
+# California Vehicle Code 23152; California Driver's Handbook
+
+@ ca_pk_04 | medium
+? You are backing out of a parking space between two large vans. How should you do it?
++ Slowly, stopping to check both sides = Correct: the vans hide people and cars until the last moment.
+- Quickly, so that you block the aisle for as short a time as possible = Wrong: speed takes away your chance to react.
+- With your eyes on the backup camera only = Wrong: a camera does not show everything coming from the side.
+> Turn your head and look over your shoulder; use the camera only as an extra help.
+! Check behind the vehicle, back slowly and look over your shoulder before and while backing.
+* Creep, look, creep.
+# California Driver's Handbook, Backing Up
+
+@ ca_ci_04 | medium
+? A red light camera ticket arrives, but your cousin was driving your car. Which fact is true in general?
++ The camera photographs vehicle and driver = Correct: the driver who ran the light is the one responsible.
+- The registered owner always gets the points, whoever was driving = Wrong: violation points belong to the driver who made the violation.
+- Camera tickets have no legal effect and can be thrown away = Wrong: ignoring the notice can lead to more trouble.
+> Follow the instructions on the notice instead of ignoring it.
+! Running a red light is a violation of the driver, and a notice must be answered by the date shown.
+* Read it, answer it.
+# California Vehicle Code 21455.5
+
+@ ca_ds_02 | medium
+? A bee flies into your car while you are driving on a busy street. What is the best thing to do?
++ Pull over safely, then let it out = Correct: you deal with it when the car is no longer moving.
+- Swat at it with one hand while steering with the other = Wrong: you take your eyes, a hand and your mind off driving.
+- Brake to a stop in your lane right away = Wrong: a sudden stop in traffic can cause a rear-end crash.
+> Two seconds of swatting at 35 mph means about 100 feet without looking.
+! Avoid anything that takes your eyes off the road, your hands off the wheel or your mind off driving.
+* Park first, panic later.
+# California Driver's Handbook, Distracted Driving

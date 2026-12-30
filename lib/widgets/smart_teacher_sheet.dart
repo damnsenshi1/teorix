@@ -59,7 +59,7 @@ class _SmartTeacherSheetState extends State<SmartTeacherSheet> {
     final source = AppSettingsService.instance.country.primaryLocale;
     final target = AppSettingsService.instance.contentLocale;
     final t = ContentTranslationService.instance;
-    if (target == source || !t.supported || !q.hasTeacherData) return;
+    if (target == source || !t.supported || !q.hasTeacherData || q.tags.contains('kavsak')) return;
     setState(() => translating = true);
     try {
       final rule = q.rule.isEmpty ? '' : await t.translate(q.rule, source: source, target: target);

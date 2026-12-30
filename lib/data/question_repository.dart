@@ -20,7 +20,7 @@ class QuestionRepository {
     final written = list.map((e) => Question.fromJson(Map<String, dynamic>.from(e as Map))).toList();
     // Kavşak sahneleri kural motorundan üretilir; dersin konusunu yazılı sorulardan alır.
     final categories = {for (final q in written) q.lessonId: q.category};
-    return [...written, ...JunctionQuestions.build(active, (id) => categories[id] ?? active.categories.first.id)];
+    return [...written, ...JunctionQuestions.build(active, (id) => categories[id] ?? active.categories.first.id, locale: AppSettingsService.instance.contentLocale)];
   }
 
   Future<List<Question>> localizeQuestions(List<Question> questions, {CountryProfile? profile}) async {
@@ -30,6 +30,11 @@ class QuestionRepository {
     final t = ContentTranslationService.instance;
     final out = <Question>[];
     for (final q in questions) {
+      // Kavşak soruları zaten içerik dilinde yazılır.
+      if (q.tags.contains('kavsak')) {
+        out.add(q);
+        continue;
+      }
       // Smart Teacher fields are translated on demand when the sheet opens.
       out.add(q.copyWith(
         text: await t.translate(q.text, source: active.primaryLocale, target: target),

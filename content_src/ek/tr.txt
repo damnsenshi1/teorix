@@ -1,0 +1,259 @@
+@ tr_hiz_01 | medium
+? Otomobilinize römork taktınız. Sınıfınız için belirlenen azami hız sınırı nasıl değişir?
++ 10 km/sa düşer = Doğru: römork takılı araç, kendi sınıfının sınırından 10 km/sa daha yavaş gider.
+- Hiç değişmez, otomobilin kendi sınırı aynen geçerli kalır = Yanlış: römork fren mesafesini uzatır, sınır bu yüzden düşürülür.
+- 30 km/sa düşer = Yanlış: indirim 30 değil 10 km/sa olarak belirlenmiştir.
+> Römork aracı ağırlaştırır ve durma mesafesini uzatır; yönetmelik sınırı bu nedenle aşağı çeker.
+! Römork takan araçlar, sınıfları için belirlenen azami hızdan 10 km/sa daha düşük hızla sürülür.
+* Römork = eksi 10.
+# Karayolları Trafik Yönetmeliği md. 100
+
+@ tr_hiz_01 | medium
+? Şehirler arası iki yönlü yolda otobüs için azami hız, aksine işaret yoksa kaç km/sa'tir?
++ 80 = Doğru: otobüs, otomobilden 10 km/sa daha düşük sınırla gider.
+- 90 = Yanlış: 90 km/sa bu yolda otomobil için geçerli sınırdır.
+- 100 = Yanlış: 100 km/sa otobüsün otoyoldaki sınırıdır, bu yolda geçmez.
+> İki yönlü yolda otomobil 90, otobüs 80 km/sa ile sınırlıdır.
+! Yerleşim yeri dışındaki iki yönlü yollarda otobüs için azami hız 80 km/sa'tir.
+* Aynı yol, büyük araç, daha düşük sınır.
+# Karayolları Trafik Yönetmeliği md. 100
+
+@ tr_hiz_03 | medium
+? Öndeki araç bir direğin yanından geçince "seksen sekiz, seksen dokuz" diye sayan sürücü neyi ölçer?
++ İki saniyelik takip mesafesini = Doğru: bu sözleri normal hızda söylemek yaklaşık iki saniye sürer.
+- Aracın hız göstergesinin doğru çalışıp çalışmadığını = Yanlış: bu yöntem hızı değil, araçlar arasındaki zamanı ölçer.
+- Fren yaptıktan sonraki durma süresini = Yanlış: durma süresi hıza ve yola bağlıdır, böyle ölçülmez.
+> Sayma bitmeden aynı direğe ulaşırsanız öndeki araca fazla yakınsınız demektir.
+! Takip mesafesi, aracın 2 saniyede gideceği yoldan kısa olamaz.
+* 88-89 = 2 saniye.
+# Karayolları Trafik Yönetmeliği md. 107
+
+@ tr_hiz_03 | hard
+? 100 km/sa hızla giden araç bir saniyede yaklaşık kaç metre yol alır?
++ 28 metre = Doğru: 100 bölü 3,6 yaklaşık 28 eder.
+- 10 metre = Yanlış: bu kadar yolu 36 km/sa hızla giden araç alır.
+- 50 metre = Yanlış: bir saniyede 50 metre, 180 km/sa hıza karşılık gelir.
+> Saatteki kilometreyi saniyedeki metreye çevirmek için 3,6'ya böleriz.
+! Tepki süresinde alınan yol hızla doğru orantılı artar; hız iki katına çıkarsa bu yol da iki katına çıkar.
+* km/sa ÷ 3,6 = m/sn.
+# MEB Trafik ve Çevre Bilgisi ders kitabı, durma mesafesi
+
+@ tr_hiz_02 | medium
+? Hava güneşli ama uzun bir köprünün üstü ıslak görünüyor ve sıcaklık sıfıra yakın. Sürücü neyi beklemelidir?
++ Köprü üstünde gizli buz = Doğru: altından hava geçen köprü, yoldan önce donar.
+- Güneş nedeniyle köprü üstünde daha iyi yol tutuşu = Yanlış: sıfıra yakın sıcaklıkta ıslaklık kolayca buza döner.
+- Yalnızca su birikintisi, buz ihtimali yoktur = Yanlış: ıslak görünen ince tabaka çoğu zaman buzdur.
+> Köprüler hem alttan hem üstten soğur, bu yüzden yolun geri kalanı kuruyken bile buzlanabilir.
+! Sürücü hızını yol, hava ve görüş durumunun gerektirdiği şartlara uydurmak zorundadır.
+* Köprü ilk donar, son çözülür.
+# Karayolları Trafik Kanunu md. 52
+
+@ tr_hiz_04 | medium
+? Sağa sinyal verip şerit değiştireceksiniz, hedef şeritte arkadan hızla gelen bir araç var. Ne yaparsınız?
++ Aracın geçmesini beklerim = Doğru: şerit değiştiren, girdiği şeritteki aracı engelleyemez.
+- Sinyal verdiğim için geçiş hakkı bana geçer, hemen girerim = Yanlış: sinyal niyeti bildirir, geçiş hakkı kazandırmaz.
+- Hızlanıp aracın önüne kırarım = Yanlış: ani giriş arkadaki aracı sert frene zorlar ve kazaya yol açar.
+> Sinyal yalnızca haber verir; yol boş değilse manevra ertelenir.
+! Şerit değiştirmeden önce, girilecek şeritteki araçların güvenle geçişi beklenir.
+* Sinyal izin değil, haberdir.
+# Karayolları Trafik Yönetmeliği md. 94
+
+@ tr_kavsak_01 | hard
+? Işıklı kavşakta yeşil yandı, karşıdan karşıya geçen yaya henüz yolu bitiremedi. Doğru davranış hangisidir?
++ Yayanın geçişini tamamlamasını beklemek = Doğru: yeşil ışık, yoldaki yayayı sıkıştırma hakkı vermez.
+- Korna çalarak yayayı hızlandırıp hemen hareket etmek = Yanlış: korna yayayı paniğe sürükler ve riski artırır.
+- Yayanın arkasından yakın geçerek kavşağa girmek = Yanlış: yaya geri dönebilir ya da duraksayabilir.
+> Yeşil ışık geçişe izin verir ama kavşakta bulunanları koruma görevini kaldırmaz.
+! Sürücü, ışık yeşile dönse de kavşakta geçişini tamamlamamış yayalara yol verir.
+* Yeşil = yol boşsa geç.
+# Karayolları Trafik Yönetmeliği md. 109
+
+@ tr_kavsak_03 | medium
+? Dönel kavşaktan bir sonraki yola çıkacaksınız. Sinyali nasıl kullanırsınız?
++ Çıkıştan hemen önce sağa veririm = Doğru: arkadaki ve kavşağa girmeyi bekleyen sürücüler çıkışınızı görür.
+- Kavşağa girdiğim andan itibaren sürekli sola veririm = Yanlış: sola verilen sinyal çıkmayacağınızı düşündürür.
+- Dönel kavşakta sinyal vermem gerekmez = Yanlış: çıkış da bir yön değiştirmedir ve bildirilir.
+> Sağ sinyal, kavşağa girmek için bekleyen sürücüye yolun açılacağını gösterir.
+! Sürücü dönüş ve çıkışlarını dönüş ışıklarıyla önceden bildirmek zorundadır.
+* Çıkarken sağ sinyal.
+# Karayolları Trafik Yönetmeliği md. 102
+
+@ tr_kavsak_04 | medium
+? Dört şeritli yolda yaya geçidinin önünde yan şeritteki otomobil durdu. Siz ne yaparsınız?
++ Yavaşlayıp durmaya hazırlanırım = Doğru: duran araç, göremediğiniz bir yayaya yol veriyor olabilir.
+- Şeridim boş olduğu için aynı hızla geçerim = Yanlış: yaya, duran aracın önünden bir anda çıkabilir.
+- Duran aracın arkasına geçip korna çalarım = Yanlış: korna, yolu geçen yayayı korumaz.
+> Yan şeritte duran araç görüşü kapatır; en ağır yaya kazaları bu durumda olur.
+! Yaya geçidine yaklaşırken yavaşlanır, geçen veya geçmek üzere olan yayaya durularak yol verilir.
+* Yanındaki durduysa sen de dur.
+# Karayolları Trafik Kanunu md. 74
+
+@ tr_gecme_01 | medium
+? Otobüsü geçerken karşıdan beklemediğiniz bir araç çıktı, geçişi bitirmeye yer yok. En güvenli seçenek hangisidir?
++ Frenleyip otobüsün arkasına dönmek = Doğru: vazgeçmek, karşı karşıya çarpışma riskini kaldırır.
+- Gaza sonuna kadar basıp karşıdaki aracın kaçmasını beklemek = Yanlış: karşıdaki sürücünün kaçacak yeri olmayabilir.
+- Selektör yaparak karşı şeritte devam etmek = Yanlış: selektör yolu açmaz, zaman kaybettirir.
+> Geçmeye başlamış olmak, bitirme zorunluluğu doğurmaz.
+! Geçme, karşı yönden gelen trafiği tehlikeye düşürmeden tamamlanabilecekse yapılır.
+* Şüphe varsa geri dön.
+# Karayolları Trafik Yönetmeliği md. 103
+
+@ tr_gecme_03 | medium
+? Yolun sizin tarafınızda park etmiş bir kamyon var, karşıdan araç geliyor ve ikinize yer yok. Kim bekler?
++ Engel kendi tarafında olan sürücü = Doğru: karşı şeride taşmak zorunda kalan bekler.
+- Karşıdan gelen sürücü, çünkü onun yolu açıktır = Yanlış: yolu açık olan sürücü kendi şeridinde gitmeye devam eder.
+- Aracı daha küçük olan sürücü = Yanlış: burada araç boyu değil engelin hangi tarafta olduğu önemlidir.
+> Engeli aşmak için karşı şeride geçen sürücü, o şeridin sahibine yol verir.
+! Yol daralmasında, gidiş yönünde engel bulunan sürücü karşıdan gelene geçiş kolaylığı sağlar.
+* Engel kimdeyse o bekler.
+# Karayolları Trafik Yönetmeliği md. 106
+
+@ tr_park_01 | easy
+? Tünelde yorgun olduğunuzu fark ettiniz ve kısa süre dinlenmek istiyorsunuz. Ne yaparsınız?
++ Tünelden çıkıp güvenli yerde dururum = Doğru: tünelde duraklamak yasaktır ve çok tehlikelidir.
+- Dörtlüleri yakıp tünelin sağ şeridinde beş dakika dururum = Yanlış: dörtlüler tünelde duraklamayı serbest hale getirmez.
+- Tünelin girişine geri giderim = Yanlış: tünelde geri gitmek karşılaşılabilecek en ağır hatalardandır.
+> Tünelde duran araç, gözü karanlığa alışmamış sürücüler için görünmez bir engeldir.
+! Tünellerde duraklamak ve park etmek yasaktır.
+* Tünelde mola olmaz.
+# Karayolları Trafik Kanunu md. 60; Karayolları Trafik Yönetmeliği md. 113
+
+@ tr_park_02 | medium
+? Yokuş aşağı, kaldırım kenarına düz vitesli aracınızı park ediyorsunuz. Hangi hazırlık doğrudur?
++ El freni, geri vites, ön tekerlekler sağa = Doğru: araç kayarsa tekerlek kaldırıma dayanır ve durur.
+- El freni, boş vites, ön tekerlekler sola çevrili = Yanlış: boş vites ve sola dönük tekerlek aracı yola kaydırır.
+- Yalnızca el freni yeterlidir = Yanlış: el freni gevşerse aracı tutacak başka bir şey kalmaz.
+> Vites ve tekerlek yönü, el freninin yedeğidir.
+! Eğimli yolda park eden sürücü el frenini çeker, yokuş aşağı geri vitese, yokuş yukarı birinci vitese takar.
+* Aşağı geri, yukarı bir.
+# Karayolları Trafik Yönetmeliği md. 118
+
+@ tr_isik_01 | medium
+? Gece öndeki aracı yakından izlerken uzun farlarınız açık. Bunun sonucu nedir?
++ Öndeki sürücünün aynadan gözü kamaşır = Doğru: ışık iç ve dış aynadan doğrudan göze yansır.
+- Öndeki sürücü yolu daha iyi görür ve rahatlar = Yanlış: arkadan gelen güçlü ışık görüşü bozar.
+- Yalnızca karşıdan gelenler etkilenir = Yanlış: ayna nedeniyle öndeki sürücü de etkilenir.
+> Uzun far yalnız karşıdan geleni değil, takip ettiğiniz sürücüyü de kör eder.
+! Bir aracı yakından izlerken yakını gösteren ışıklar kullanılır.
+* Önünde araç varsa kısa far.
+# Karayolları Trafik Kanunu md. 64
+
+@ tr_guvenlik_01 | medium
+? Arka koltukta kemersiz oturan yolcu, önden çarpışmada kimin için tehlikedir?
++ Hem kendisi hem öndekiler için = Doğru: savrulan yolcu ön koltuğa büyük bir kuvvetle çarpar.
+- Yalnızca kendisi için, ön koltuklar onu tutar = Yanlış: koltuk bu kuvveti taşıyamaz, öndeki kişi ezilir.
+- Hiç kimse için, arka koltuk korumalıdır = Yanlış: arka koltukta oturmak çarpışma etkisini yok etmez.
+> 50 km/sa hızdaki çarpışmada kemersiz bir yetişkin, ağırlığının onlarca katı kuvvetle öne fırlar.
+! Emniyet kemeri bulunan bütün koltuklarda kemer takılması zorunludur.
+* Arkada da kemer.
+# Karayolları Trafik Yönetmeliği md. 150
+
+@ tr_belge_02 | medium
+? Zorunlu trafik sigortası kazada hangi zararı karşılar?
++ Karşı tarafın gördüğü zararı = Doğru: sigorta, sizin başkasına verdiğiniz zarar içindir.
+- Kendi aracınızda oluşan bütün hasarı = Yanlış: kendi aracınızın hasarı için kasko sigortası gerekir.
+- Yalnızca trafik cezalarını = Yanlış: trafik cezası hiçbir sigortayla ödenmez.
+> Zorunlu sigorta üçüncü kişileri korur, bu yüzden yasa onu şart koşar.
+! Motorlu araç işletenler, başkalarına verecekleri zarar için mali sorumluluk sigortası yaptırmak zorundadır.
+* Trafik sigortası başkası, kasko kendin için.
+# Karayolları Trafik Kanunu md. 91
+
+@ tr_kaza_01 | medium
+? Park halindeki bir araca çarptınız, sahibi ortada yok. Ne yapmanız gerekir?
++ Araca iletişim bilgisi bırakıp zabıtaya bildirmek = Doğru: zarar verilen kişi size ulaşabilmelidir.
+- On dakika bekleyip kimse gelmezse yola devam etmek = Yanlış: beklemek yetmez, bu davranış kaza yerini terk sayılır.
+- Yalnızca kendi aracınızın fotoğrafını çekip gitmek = Yanlış: fotoğraf, zarar görenin sizi bulmasını sağlamaz.
+> Sahibi olmayan araca verilen zararda da sorumluluk sürer.
+! Sahibinin bulunmadığı araca zarar veren sürücü yazılı bilgi bırakır ve durumu zabıtaya bildirir.
+* Not bırak, bildir.
+# Karayolları Trafik Kanunu md. 81
+
+@ tr_cevre_02 | easy
+? Kırmızı ışığın yandığını uzaktan gördünüz. En ekonomik davranış hangisidir?
++ Ayağımı gazdan çekip viteste yavaşlamak = Doğru: motor bu sırada çok az yakıt harcar ya da hiç harcamaz.
+- Işığa kadar hızlı gidip son anda fren yapmak = Yanlış: kazanılan hız frende ısıya dönüşür, yakıt boşa gider.
+- Vitesi boşa alıp motoru kapatmak = Yanlış: hareket halinde motoru kapatmak fren ve direksiyon desteğini azaltır.
+> Yolu önceden okumak hem yakıtı hem fren balatasını korur.
+! Ekonomik sürüş, ani hızlanma ve ani frenden kaçınarak trafiği önceden okumaya dayanır.
+* Erken bırak, az yak.
+# MEB Trafik ve Çevre Bilgisi, ekonomik sürüş
+
+@ tr_at_fren_01 | medium
+? Fren pedalına basınca pedal sünger gibi yumuşak ve derine iniyor. En olası neden hangisidir?
++ Fren hidroliğinde hava bulunması = Doğru: hava sıkışır, bu yüzden basınç tekerleğe tam ulaşmaz.
+- Lastik havasının fazla olması = Yanlış: lastik basıncı pedalın sertliğini değiştirmez.
+- Akünün zayıflaması = Yanlış: akü, hidrolik fren basıncını oluşturan parça değildir.
+> Hidrolik sıvı sıkışmaz ama hava sıkışır; pedalın yumuşaması bundandır.
+! Fren pedalında yumuşama hissedilirse araç kullanılmaz ve sistem serviste kontrol ettirilir.
+* Sünger pedal = hava.
+# MEB Araç Tekniği, fren sistemi
+
+@ tr_at_lastik_01 | medium
+? Yazlık lastikle 3 derecede kuru yolda gidiyorsunuz. Lastik nasıl davranır?
++ Sertleşir, fren mesafesi uzar = Doğru: yaz lastiğinin hamuru soğukta esnekliğini kaybeder.
+- Yol kuru olduğu için hiçbir fark oluşmaz = Yanlış: tutuş yalnız suya değil sıcaklığa da bağlıdır.
+- Yumuşar ve yola daha iyi yapışır = Yanlış: soğuk hava kauçuğu yumuşatmaz, sertleştirir.
+> Kış lastiği kar kadar soğuk için de üretilir; 7 derecenin altında fark belirginleşir.
+! Mevsime uygun lastik, sıcaklığa uygun hamur sertliği sağladığı için güvenlidir.
+* 7 derecenin altı kış lastiği.
+# MEB Araç Tekniği, lastikler
+
+@ tr_at_elektrik_01 | easy
+? Akü takviyesinde ilk bağlanacak kablo ve kutup hangisidir?
++ Kırmızı kablo, boş akünün artı kutbu = Doğru: önce artı kutuplar birbirine bağlanır.
+- Siyah kablo, boş akünün eksi kutbu = Yanlış: eksi ile başlamak kısa devre ve kıvılcım riskini artırır.
+- Kırmızı kablo, boş akünün eksi kutbu = Yanlış: ters bağlantı elektronik parçalara zarar verir.
+> Artılar önce, eksi en son ve akünün uzağındaki metal bir noktaya bağlanır.
+! Takviyede artı kutuplar önce bağlanır, eksi kablonun son ucu aküden uzak bir metal kısma takılır.
+* Önce kırmızı, sonra siyah.
+# MEB Araç Tekniği, elektrik sistemi
+
+@ tr_ta_dikkat_01 | medium
+? Eller serbest telefonla tartışan sürücü yola bakıyor ama levhayı fark etmiyor. Bunun nedeni nedir?
++ Zihninin konuşmaya yönelmesi = Doğru: göz görse bile beyin bilgiyi işlemeyebilir.
+- Hoparlör sesinin görme alanını daraltması = Yanlış: sesin görme alanı üzerinde böyle bir etkisi yoktur.
+- Levhanın yanlış yere konmuş olması = Yanlış: sorun levhada değil sürücünün dikkatindedir.
+> Bakmak ile görmek aynı şey değildir; zihinsel dikkat dağılması eller boşken de sürer.
+! Sürücü, dikkatini dağıtacak her türlü davranıştan kaçınmakla yükümlüdür.
+* El boş, akıl dolu olabilir.
+# MEB Trafik Adabı, dikkat
+
+@ tr_ta_yaya_01 | medium
+? Kulaklık takmış bir yaya başı öne eğik yola yaklaşıyor. Sürücü ne düşünmelidir?
++ Beni fark etmemiş olabilir = Doğru: göz teması yoksa yayanın sizi gördüğü varsayılamaz.
+- Motor sesini duyduğu için mutlaka duracaktır = Yanlış: kulaklık çevre sesini büyük ölçüde kapatır.
+- Yaya kurala uymak zorunda, hızımı değiştirmem = Yanlış: karşınızdakinin hatası kazayı önleme görevinizi kaldırmaz.
+> Göz teması kurulana kadar yaya yola inecekmiş gibi davranmak kazayı önler.
+! Savunmalı sürüşte diğer yol kullanıcılarının hata yapabileceği hesaba katılır.
+* Göz teması yoksa yavaşla.
+# MEB Trafik Adabı, yaya güvenliği
+
+@ tr_otoyol_01 | medium
+? Otoyol hızlanma şeridindesiniz. Doğru katılım nasıl olur?
++ Hızımı akışa yaklaştırıp boşluğa girerim = Doğru: hız farkı küçüldükçe katılım güvenli olur.
+- Şeridin sonuna kadar çok yavaş gidip durarak beklerim = Yanlış: durarak katılmak hız farkını en tehlikeli düzeye çıkarır.
+- Otoyoldakiler bana yol vermek zorunda, doğrudan girerim = Yanlış: geçiş önceliği otoyolda ilerleyen araçlarındır.
+> Hızlanma şeridi, otoyol akışına yakın hıza ulaşmak için yapılır.
+! Otoyola girecek sürücü hızlanma şeridinde hızını ayarlar ve otoyoldaki araçlara öncelik verir.
+* Hızlan, bak, gir.
+# MEB Trafik ve Çevre Bilgisi, otoyolda sürüş
+
+@ tr_iy_temel_02 | medium
+? Kaza yerinde yerde yakıt sızıntısı var. İlk yardımcı neyi kesinlikle yapmamalıdır?
++ Sigara ya da çakmak yakmak = Doğru: yakıt buharı tek bir kıvılcımla tutuşabilir.
+- Aracın kontağını kapatmak = Yanlış: kontağı kapatmak yangın riskini azaltan bir önlemdir.
+- Meraklıları kaza yerinden uzaklaştırmak = Yanlış: kalabalığı uzaklaştırmak güvenliğin parçasıdır.
+> Olay yeri güvenliği sağlanmadan yaralıya yardım edilmesi yeni yaralılar doğurur.
+! Yakıt veya gaz sızıntısında kıvılcım çıkaracak her şey yasaktır, kontak kapatılır.
+* Sızıntı varsa ateş yok.
+# Sağlık Bakanlığı Temel İlk Yardım Uygulamaları Eğitim Kitabı
+
+@ tr_iy_tasima_01 | medium
+? Araçtaki yaralının boynunda ağrı var, yangın tehlikesi yok, ambulans yolda. Ne yaparsınız?
++ Yerinden oynatmadan başını sabit tutarım = Doğru: hareket ettirmek omurilik hasarını artırabilir.
+- Rahat etsin diye arka koltuğa yatırırım = Yanlış: taşıma, omurga yaralanmasını ağırlaştırabilir.
+- Boynunu sağa sola çevirtip ağrıyı kontrol ederim = Yanlış: boyun hareketi kalıcı felce yol açabilir.
+> Hayati tehlike yoksa yaralı, sağlık ekibi gelene kadar yerinde kalır.
+! Omurga yaralanması şüphesinde baş, boyun ve gövde ekseni bozulmadan yaralı sabit tutulur.
+* Boyun ağrısı = kıpırdatma.
+# Sağlık Bakanlığı Temel İlk Yardım Uygulamaları Eğitim Kitabı

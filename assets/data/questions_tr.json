@@ -12894,6 +12894,682 @@
   "visual_key": null
  },
  {
+  "id": "tr_hiz_01_e01",
+  "lesson_id": "tr_hiz_01",
+  "category": "Trafik ve Cevre",
+  "text": "Otomobilinize römork taktınız. Sınıfınız için belirlenen azami hız sınırı nasıl değişir?",
+  "options": [
+   "10 km/sa düşer",
+   "Hiç değişmez, otomobilin kendi sınırı aynen geçerli kalır",
+   "30 km/sa düşer"
+  ],
+  "correct_index": 0,
+  "explanation": "Römork aracı ağırlaştırır ve durma mesafesini uzatır; yönetmelik sınırı bu nedenle aşağı çeker.",
+  "rule": "Römork takan araçlar, sınıfları için belirlenen azami hızdan 10 km/sa daha düşük hızla sürülür.",
+  "option_notes": [
+   "Doğru: römork takılı araç, kendi sınıfının sınırından 10 km/sa daha yavaş gider.",
+   "Yanlış: römork fren mesafesini uzatır, sınır bu yüzden düşürülür.",
+   "Yanlış: indirim 30 değil 10 km/sa olarak belirlenmiştir."
+  ],
+  "tip": "Römork = eksi 10.",
+  "source": "Karayolları Trafik Yönetmeliği md. 100",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_hiz_01_e02",
+  "lesson_id": "tr_hiz_01",
+  "category": "Trafik ve Cevre",
+  "text": "Şehirler arası iki yönlü yolda otobüs için azami hız, aksine işaret yoksa kaç km/sa'tir?",
+  "options": [
+   "90",
+   "80",
+   "100"
+  ],
+  "correct_index": 1,
+  "explanation": "İki yönlü yolda otomobil 90, otobüs 80 km/sa ile sınırlıdır.",
+  "rule": "Yerleşim yeri dışındaki iki yönlü yollarda otobüs için azami hız 80 km/sa'tir.",
+  "option_notes": [
+   "Yanlış: 90 km/sa bu yolda otomobil için geçerli sınırdır.",
+   "Doğru: otobüs, otomobilden 10 km/sa daha düşük sınırla gider.",
+   "Yanlış: 100 km/sa otobüsün otoyoldaki sınırıdır, bu yolda geçmez."
+  ],
+  "tip": "Aynı yol, büyük araç, daha düşük sınır.",
+  "source": "Karayolları Trafik Yönetmeliği md. 100",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_hiz_03_e01",
+  "lesson_id": "tr_hiz_03",
+  "category": "Trafik ve Cevre",
+  "text": "Öndeki araç bir direğin yanından geçince \"seksen sekiz, seksen dokuz\" diye sayan sürücü neyi ölçer?",
+  "options": [
+   "Aracın hız göstergesinin doğru çalışıp çalışmadığını",
+   "Fren yaptıktan sonraki durma süresini",
+   "İki saniyelik takip mesafesini"
+  ],
+  "correct_index": 2,
+  "explanation": "Sayma bitmeden aynı direğe ulaşırsanız öndeki araca fazla yakınsınız demektir.",
+  "rule": "Takip mesafesi, aracın 2 saniyede gideceği yoldan kısa olamaz.",
+  "option_notes": [
+   "Yanlış: bu yöntem hızı değil, araçlar arasındaki zamanı ölçer.",
+   "Yanlış: durma süresi hıza ve yola bağlıdır, böyle ölçülmez.",
+   "Doğru: bu sözleri normal hızda söylemek yaklaşık iki saniye sürer."
+  ],
+  "tip": "88-89 = 2 saniye.",
+  "source": "Karayolları Trafik Yönetmeliği md. 107",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_hiz_03_e02",
+  "lesson_id": "tr_hiz_03",
+  "category": "Trafik ve Cevre",
+  "text": "100 km/sa hızla giden araç bir saniyede yaklaşık kaç metre yol alır?",
+  "options": [
+   "28 metre",
+   "10 metre",
+   "50 metre"
+  ],
+  "correct_index": 0,
+  "explanation": "Saatteki kilometreyi saniyedeki metreye çevirmek için 3,6'ya böleriz.",
+  "rule": "Tepki süresinde alınan yol hızla doğru orantılı artar; hız iki katına çıkarsa bu yol da iki katına çıkar.",
+  "option_notes": [
+   "Doğru: 100 bölü 3,6 yaklaşık 28 eder.",
+   "Yanlış: bu kadar yolu 36 km/sa hızla giden araç alır.",
+   "Yanlış: bir saniyede 50 metre, 180 km/sa hıza karşılık gelir."
+  ],
+  "tip": "km/sa ÷ 3,6 = m/sn.",
+  "source": "MEB Trafik ve Çevre Bilgisi ders kitabı, durma mesafesi",
+  "difficulty": "hard",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_hiz_02_e01",
+  "lesson_id": "tr_hiz_02",
+  "category": "Trafik ve Cevre",
+  "text": "Hava güneşli ama uzun bir köprünün üstü ıslak görünüyor ve sıcaklık sıfıra yakın. Sürücü neyi beklemelidir?",
+  "options": [
+   "Güneş nedeniyle köprü üstünde daha iyi yol tutuşu",
+   "Köprü üstünde gizli buz",
+   "Yalnızca su birikintisi, buz ihtimali yoktur"
+  ],
+  "correct_index": 1,
+  "explanation": "Köprüler hem alttan hem üstten soğur, bu yüzden yolun geri kalanı kuruyken bile buzlanabilir.",
+  "rule": "Sürücü hızını yol, hava ve görüş durumunun gerektirdiği şartlara uydurmak zorundadır.",
+  "option_notes": [
+   "Yanlış: sıfıra yakın sıcaklıkta ıslaklık kolayca buza döner.",
+   "Doğru: altından hava geçen köprü, yoldan önce donar.",
+   "Yanlış: ıslak görünen ince tabaka çoğu zaman buzdur."
+  ],
+  "tip": "Köprü ilk donar, son çözülür.",
+  "source": "Karayolları Trafik Kanunu md. 52",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_hiz_04_e01",
+  "lesson_id": "tr_hiz_04",
+  "category": "Trafik ve Cevre",
+  "text": "Sağa sinyal verip şerit değiştireceksiniz, hedef şeritte arkadan hızla gelen bir araç var. Ne yaparsınız?",
+  "options": [
+   "Sinyal verdiğim için geçiş hakkı bana geçer, hemen girerim",
+   "Hızlanıp aracın önüne kırarım",
+   "Aracın geçmesini beklerim"
+  ],
+  "correct_index": 2,
+  "explanation": "Sinyal yalnızca haber verir; yol boş değilse manevra ertelenir.",
+  "rule": "Şerit değiştirmeden önce, girilecek şeritteki araçların güvenle geçişi beklenir.",
+  "option_notes": [
+   "Yanlış: sinyal niyeti bildirir, geçiş hakkı kazandırmaz.",
+   "Yanlış: ani giriş arkadaki aracı sert frene zorlar ve kazaya yol açar.",
+   "Doğru: şerit değiştiren, girdiği şeritteki aracı engelleyemez."
+  ],
+  "tip": "Sinyal izin değil, haberdir.",
+  "source": "Karayolları Trafik Yönetmeliği md. 94",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_kavsak_01_e01",
+  "lesson_id": "tr_kavsak_01",
+  "category": "Trafik ve Cevre",
+  "text": "Işıklı kavşakta yeşil yandı, karşıdan karşıya geçen yaya henüz yolu bitiremedi. Doğru davranış hangisidir?",
+  "options": [
+   "Yayanın geçişini tamamlamasını beklemek",
+   "Korna çalarak yayayı hızlandırıp hemen hareket etmek",
+   "Yayanın arkasından yakın geçerek kavşağa girmek"
+  ],
+  "correct_index": 0,
+  "explanation": "Yeşil ışık geçişe izin verir ama kavşakta bulunanları koruma görevini kaldırmaz.",
+  "rule": "Sürücü, ışık yeşile dönse de kavşakta geçişini tamamlamamış yayalara yol verir.",
+  "option_notes": [
+   "Doğru: yeşil ışık, yoldaki yayayı sıkıştırma hakkı vermez.",
+   "Yanlış: korna yayayı paniğe sürükler ve riski artırır.",
+   "Yanlış: yaya geri dönebilir ya da duraksayabilir."
+  ],
+  "tip": "Yeşil = yol boşsa geç.",
+  "source": "Karayolları Trafik Yönetmeliği md. 109",
+  "difficulty": "hard",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_kavsak_03_e01",
+  "lesson_id": "tr_kavsak_03",
+  "category": "Trafik ve Cevre",
+  "text": "Dönel kavşaktan bir sonraki yola çıkacaksınız. Sinyali nasıl kullanırsınız?",
+  "options": [
+   "Kavşağa girdiğim andan itibaren sürekli sola veririm",
+   "Çıkıştan hemen önce sağa veririm",
+   "Dönel kavşakta sinyal vermem gerekmez"
+  ],
+  "correct_index": 1,
+  "explanation": "Sağ sinyal, kavşağa girmek için bekleyen sürücüye yolun açılacağını gösterir.",
+  "rule": "Sürücü dönüş ve çıkışlarını dönüş ışıklarıyla önceden bildirmek zorundadır.",
+  "option_notes": [
+   "Yanlış: sola verilen sinyal çıkmayacağınızı düşündürür.",
+   "Doğru: arkadaki ve kavşağa girmeyi bekleyen sürücüler çıkışınızı görür.",
+   "Yanlış: çıkış da bir yön değiştirmedir ve bildirilir."
+  ],
+  "tip": "Çıkarken sağ sinyal.",
+  "source": "Karayolları Trafik Yönetmeliği md. 102",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_kavsak_04_e01",
+  "lesson_id": "tr_kavsak_04",
+  "category": "Trafik ve Cevre",
+  "text": "Dört şeritli yolda yaya geçidinin önünde yan şeritteki otomobil durdu. Siz ne yaparsınız?",
+  "options": [
+   "Şeridim boş olduğu için aynı hızla geçerim",
+   "Duran aracın arkasına geçip korna çalarım",
+   "Yavaşlayıp durmaya hazırlanırım"
+  ],
+  "correct_index": 2,
+  "explanation": "Yan şeritte duran araç görüşü kapatır; en ağır yaya kazaları bu durumda olur.",
+  "rule": "Yaya geçidine yaklaşırken yavaşlanır, geçen veya geçmek üzere olan yayaya durularak yol verilir.",
+  "option_notes": [
+   "Yanlış: yaya, duran aracın önünden bir anda çıkabilir.",
+   "Yanlış: korna, yolu geçen yayayı korumaz.",
+   "Doğru: duran araç, göremediğiniz bir yayaya yol veriyor olabilir."
+  ],
+  "tip": "Yanındaki durduysa sen de dur.",
+  "source": "Karayolları Trafik Kanunu md. 74",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_gecme_01_e01",
+  "lesson_id": "tr_gecme_01",
+  "category": "Trafik ve Cevre",
+  "text": "Otobüsü geçerken karşıdan beklemediğiniz bir araç çıktı, geçişi bitirmeye yer yok. En güvenli seçenek hangisidir?",
+  "options": [
+   "Frenleyip otobüsün arkasına dönmek",
+   "Gaza sonuna kadar basıp karşıdaki aracın kaçmasını beklemek",
+   "Selektör yaparak karşı şeritte devam etmek"
+  ],
+  "correct_index": 0,
+  "explanation": "Geçmeye başlamış olmak, bitirme zorunluluğu doğurmaz.",
+  "rule": "Geçme, karşı yönden gelen trafiği tehlikeye düşürmeden tamamlanabilecekse yapılır.",
+  "option_notes": [
+   "Doğru: vazgeçmek, karşı karşıya çarpışma riskini kaldırır.",
+   "Yanlış: karşıdaki sürücünün kaçacak yeri olmayabilir.",
+   "Yanlış: selektör yolu açmaz, zaman kaybettirir."
+  ],
+  "tip": "Şüphe varsa geri dön.",
+  "source": "Karayolları Trafik Yönetmeliği md. 103",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_gecme_03_e01",
+  "lesson_id": "tr_gecme_03",
+  "category": "Trafik ve Cevre",
+  "text": "Yolun sizin tarafınızda park etmiş bir kamyon var, karşıdan araç geliyor ve ikinize yer yok. Kim bekler?",
+  "options": [
+   "Karşıdan gelen sürücü, çünkü onun yolu açıktır",
+   "Engel kendi tarafında olan sürücü",
+   "Aracı daha küçük olan sürücü"
+  ],
+  "correct_index": 1,
+  "explanation": "Engeli aşmak için karşı şeride geçen sürücü, o şeridin sahibine yol verir.",
+  "rule": "Yol daralmasında, gidiş yönünde engel bulunan sürücü karşıdan gelene geçiş kolaylığı sağlar.",
+  "option_notes": [
+   "Yanlış: yolu açık olan sürücü kendi şeridinde gitmeye devam eder.",
+   "Doğru: karşı şeride taşmak zorunda kalan bekler.",
+   "Yanlış: burada araç boyu değil engelin hangi tarafta olduğu önemlidir."
+  ],
+  "tip": "Engel kimdeyse o bekler.",
+  "source": "Karayolları Trafik Yönetmeliği md. 106",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_park_01_e01",
+  "lesson_id": "tr_park_01",
+  "category": "Trafik ve Cevre",
+  "text": "Tünelde yorgun olduğunuzu fark ettiniz ve kısa süre dinlenmek istiyorsunuz. Ne yaparsınız?",
+  "options": [
+   "Dörtlüleri yakıp tünelin sağ şeridinde beş dakika dururum",
+   "Tünelin girişine geri giderim",
+   "Tünelden çıkıp güvenli yerde dururum"
+  ],
+  "correct_index": 2,
+  "explanation": "Tünelde duran araç, gözü karanlığa alışmamış sürücüler için görünmez bir engeldir.",
+  "rule": "Tünellerde duraklamak ve park etmek yasaktır.",
+  "option_notes": [
+   "Yanlış: dörtlüler tünelde duraklamayı serbest hale getirmez.",
+   "Yanlış: tünelde geri gitmek karşılaşılabilecek en ağır hatalardandır.",
+   "Doğru: tünelde duraklamak yasaktır ve çok tehlikelidir."
+  ],
+  "tip": "Tünelde mola olmaz.",
+  "source": "Karayolları Trafik Kanunu md. 60; Karayolları Trafik Yönetmeliği md. 113",
+  "difficulty": "easy",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_park_02_e01",
+  "lesson_id": "tr_park_02",
+  "category": "Trafik ve Cevre",
+  "text": "Yokuş aşağı, kaldırım kenarına düz vitesli aracınızı park ediyorsunuz. Hangi hazırlık doğrudur?",
+  "options": [
+   "El freni, geri vites, ön tekerlekler sağa",
+   "El freni, boş vites, ön tekerlekler sola çevrili",
+   "Yalnızca el freni yeterlidir"
+  ],
+  "correct_index": 0,
+  "explanation": "Vites ve tekerlek yönü, el freninin yedeğidir.",
+  "rule": "Eğimli yolda park eden sürücü el frenini çeker, yokuş aşağı geri vitese, yokuş yukarı birinci vitese takar.",
+  "option_notes": [
+   "Doğru: araç kayarsa tekerlek kaldırıma dayanır ve durur.",
+   "Yanlış: boş vites ve sola dönük tekerlek aracı yola kaydırır.",
+   "Yanlış: el freni gevşerse aracı tutacak başka bir şey kalmaz."
+  ],
+  "tip": "Aşağı geri, yukarı bir.",
+  "source": "Karayolları Trafik Yönetmeliği md. 118",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_isik_01_e01",
+  "lesson_id": "tr_isik_01",
+  "category": "Trafik ve Cevre",
+  "text": "Gece öndeki aracı yakından izlerken uzun farlarınız açık. Bunun sonucu nedir?",
+  "options": [
+   "Öndeki sürücü yolu daha iyi görür ve rahatlar",
+   "Öndeki sürücünün aynadan gözü kamaşır",
+   "Yalnızca karşıdan gelenler etkilenir"
+  ],
+  "correct_index": 1,
+  "explanation": "Uzun far yalnız karşıdan geleni değil, takip ettiğiniz sürücüyü de kör eder.",
+  "rule": "Bir aracı yakından izlerken yakını gösteren ışıklar kullanılır.",
+  "option_notes": [
+   "Yanlış: arkadan gelen güçlü ışık görüşü bozar.",
+   "Doğru: ışık iç ve dış aynadan doğrudan göze yansır.",
+   "Yanlış: ayna nedeniyle öndeki sürücü de etkilenir."
+  ],
+  "tip": "Önünde araç varsa kısa far.",
+  "source": "Karayolları Trafik Kanunu md. 64",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_guvenlik_01_e01",
+  "lesson_id": "tr_guvenlik_01",
+  "category": "Trafik ve Cevre",
+  "text": "Arka koltukta kemersiz oturan yolcu, önden çarpışmada kimin için tehlikedir?",
+  "options": [
+   "Yalnızca kendisi için, ön koltuklar onu tutar",
+   "Hiç kimse için, arka koltuk korumalıdır",
+   "Hem kendisi hem öndekiler için"
+  ],
+  "correct_index": 2,
+  "explanation": "50 km/sa hızdaki çarpışmada kemersiz bir yetişkin, ağırlığının onlarca katı kuvvetle öne fırlar.",
+  "rule": "Emniyet kemeri bulunan bütün koltuklarda kemer takılması zorunludur.",
+  "option_notes": [
+   "Yanlış: koltuk bu kuvveti taşıyamaz, öndeki kişi ezilir.",
+   "Yanlış: arka koltukta oturmak çarpışma etkisini yok etmez.",
+   "Doğru: savrulan yolcu ön koltuğa büyük bir kuvvetle çarpar."
+  ],
+  "tip": "Arkada da kemer.",
+  "source": "Karayolları Trafik Yönetmeliği md. 150",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_belge_02_e01",
+  "lesson_id": "tr_belge_02",
+  "category": "Trafik ve Cevre",
+  "text": "Zorunlu trafik sigortası kazada hangi zararı karşılar?",
+  "options": [
+   "Karşı tarafın gördüğü zararı",
+   "Kendi aracınızda oluşan bütün hasarı",
+   "Yalnızca trafik cezalarını"
+  ],
+  "correct_index": 0,
+  "explanation": "Zorunlu sigorta üçüncü kişileri korur, bu yüzden yasa onu şart koşar.",
+  "rule": "Motorlu araç işletenler, başkalarına verecekleri zarar için mali sorumluluk sigortası yaptırmak zorundadır.",
+  "option_notes": [
+   "Doğru: sigorta, sizin başkasına verdiğiniz zarar içindir.",
+   "Yanlış: kendi aracınızın hasarı için kasko sigortası gerekir.",
+   "Yanlış: trafik cezası hiçbir sigortayla ödenmez."
+  ],
+  "tip": "Trafik sigortası başkası, kasko kendin için.",
+  "source": "Karayolları Trafik Kanunu md. 91",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_kaza_01_e01",
+  "lesson_id": "tr_kaza_01",
+  "category": "Trafik ve Cevre",
+  "text": "Park halindeki bir araca çarptınız, sahibi ortada yok. Ne yapmanız gerekir?",
+  "options": [
+   "On dakika bekleyip kimse gelmezse yola devam etmek",
+   "Araca iletişim bilgisi bırakıp zabıtaya bildirmek",
+   "Yalnızca kendi aracınızın fotoğrafını çekip gitmek"
+  ],
+  "correct_index": 1,
+  "explanation": "Sahibi olmayan araca verilen zararda da sorumluluk sürer.",
+  "rule": "Sahibinin bulunmadığı araca zarar veren sürücü yazılı bilgi bırakır ve durumu zabıtaya bildirir.",
+  "option_notes": [
+   "Yanlış: beklemek yetmez, bu davranış kaza yerini terk sayılır.",
+   "Doğru: zarar verilen kişi size ulaşabilmelidir.",
+   "Yanlış: fotoğraf, zarar görenin sizi bulmasını sağlamaz."
+  ],
+  "tip": "Not bırak, bildir.",
+  "source": "Karayolları Trafik Kanunu md. 81",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_cevre_02_e01",
+  "lesson_id": "tr_cevre_02",
+  "category": "Trafik ve Cevre",
+  "text": "Kırmızı ışığın yandığını uzaktan gördünüz. En ekonomik davranış hangisidir?",
+  "options": [
+   "Işığa kadar hızlı gidip son anda fren yapmak",
+   "Vitesi boşa alıp motoru kapatmak",
+   "Ayağımı gazdan çekip viteste yavaşlamak"
+  ],
+  "correct_index": 2,
+  "explanation": "Yolu önceden okumak hem yakıtı hem fren balatasını korur.",
+  "rule": "Ekonomik sürüş, ani hızlanma ve ani frenden kaçınarak trafiği önceden okumaya dayanır.",
+  "option_notes": [
+   "Yanlış: kazanılan hız frende ısıya dönüşür, yakıt boşa gider.",
+   "Yanlış: hareket halinde motoru kapatmak fren ve direksiyon desteğini azaltır.",
+   "Doğru: motor bu sırada çok az yakıt harcar ya da hiç harcamaz."
+  ],
+  "tip": "Erken bırak, az yak.",
+  "source": "MEB Trafik ve Çevre Bilgisi, ekonomik sürüş",
+  "difficulty": "easy",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_fren_01_e01",
+  "lesson_id": "tr_at_fren_01",
+  "category": "Arac Teknigi",
+  "text": "Fren pedalına basınca pedal sünger gibi yumuşak ve derine iniyor. En olası neden hangisidir?",
+  "options": [
+   "Fren hidroliğinde hava bulunması",
+   "Lastik havasının fazla olması",
+   "Akünün zayıflaması"
+  ],
+  "correct_index": 0,
+  "explanation": "Hidrolik sıvı sıkışmaz ama hava sıkışır; pedalın yumuşaması bundandır.",
+  "rule": "Fren pedalında yumuşama hissedilirse araç kullanılmaz ve sistem serviste kontrol ettirilir.",
+  "option_notes": [
+   "Doğru: hava sıkışır, bu yüzden basınç tekerleğe tam ulaşmaz.",
+   "Yanlış: lastik basıncı pedalın sertliğini değiştirmez.",
+   "Yanlış: akü, hidrolik fren basıncını oluşturan parça değildir."
+  ],
+  "tip": "Sünger pedal = hava.",
+  "source": "MEB Araç Tekniği, fren sistemi",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_lastik_01_e01",
+  "lesson_id": "tr_at_lastik_01",
+  "category": "Arac Teknigi",
+  "text": "Yazlık lastikle 3 derecede kuru yolda gidiyorsunuz. Lastik nasıl davranır?",
+  "options": [
+   "Yol kuru olduğu için hiçbir fark oluşmaz",
+   "Sertleşir, fren mesafesi uzar",
+   "Yumuşar ve yola daha iyi yapışır"
+  ],
+  "correct_index": 1,
+  "explanation": "Kış lastiği kar kadar soğuk için de üretilir; 7 derecenin altında fark belirginleşir.",
+  "rule": "Mevsime uygun lastik, sıcaklığa uygun hamur sertliği sağladığı için güvenlidir.",
+  "option_notes": [
+   "Yanlış: tutuş yalnız suya değil sıcaklığa da bağlıdır.",
+   "Doğru: yaz lastiğinin hamuru soğukta esnekliğini kaybeder.",
+   "Yanlış: soğuk hava kauçuğu yumuşatmaz, sertleştirir."
+  ],
+  "tip": "7 derecenin altı kış lastiği.",
+  "source": "MEB Araç Tekniği, lastikler",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_at_elektrik_01_e01",
+  "lesson_id": "tr_at_elektrik_01",
+  "category": "Arac Teknigi",
+  "text": "Akü takviyesinde ilk bağlanacak kablo ve kutup hangisidir?",
+  "options": [
+   "Siyah kablo, boş akünün eksi kutbu",
+   "Kırmızı kablo, boş akünün eksi kutbu",
+   "Kırmızı kablo, boş akünün artı kutbu"
+  ],
+  "correct_index": 2,
+  "explanation": "Artılar önce, eksi en son ve akünün uzağındaki metal bir noktaya bağlanır.",
+  "rule": "Takviyede artı kutuplar önce bağlanır, eksi kablonun son ucu aküden uzak bir metal kısma takılır.",
+  "option_notes": [
+   "Yanlış: eksi ile başlamak kısa devre ve kıvılcım riskini artırır.",
+   "Yanlış: ters bağlantı elektronik parçalara zarar verir.",
+   "Doğru: önce artı kutuplar birbirine bağlanır."
+  ],
+  "tip": "Önce kırmızı, sonra siyah.",
+  "source": "MEB Araç Tekniği, elektrik sistemi",
+  "difficulty": "easy",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_dikkat_01_e01",
+  "lesson_id": "tr_ta_dikkat_01",
+  "category": "Trafik Adabi",
+  "text": "Eller serbest telefonla tartışan sürücü yola bakıyor ama levhayı fark etmiyor. Bunun nedeni nedir?",
+  "options": [
+   "Zihninin konuşmaya yönelmesi",
+   "Hoparlör sesinin görme alanını daraltması",
+   "Levhanın yanlış yere konmuş olması"
+  ],
+  "correct_index": 0,
+  "explanation": "Bakmak ile görmek aynı şey değildir; zihinsel dikkat dağılması eller boşken de sürer.",
+  "rule": "Sürücü, dikkatini dağıtacak her türlü davranıştan kaçınmakla yükümlüdür.",
+  "option_notes": [
+   "Doğru: göz görse bile beyin bilgiyi işlemeyebilir.",
+   "Yanlış: sesin görme alanı üzerinde böyle bir etkisi yoktur.",
+   "Yanlış: sorun levhada değil sürücünün dikkatindedir."
+  ],
+  "tip": "El boş, akıl dolu olabilir.",
+  "source": "MEB Trafik Adabı, dikkat",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_ta_yaya_01_e01",
+  "lesson_id": "tr_ta_yaya_01",
+  "category": "Trafik Adabi",
+  "text": "Kulaklık takmış bir yaya başı öne eğik yola yaklaşıyor. Sürücü ne düşünmelidir?",
+  "options": [
+   "Motor sesini duyduğu için mutlaka duracaktır",
+   "Beni fark etmemiş olabilir",
+   "Yaya kurala uymak zorunda, hızımı değiştirmem"
+  ],
+  "correct_index": 1,
+  "explanation": "Göz teması kurulana kadar yaya yola inecekmiş gibi davranmak kazayı önler.",
+  "rule": "Savunmalı sürüşte diğer yol kullanıcılarının hata yapabileceği hesaba katılır.",
+  "option_notes": [
+   "Yanlış: kulaklık çevre sesini büyük ölçüde kapatır.",
+   "Doğru: göz teması yoksa yayanın sizi gördüğü varsayılamaz.",
+   "Yanlış: karşınızdakinin hatası kazayı önleme görevinizi kaldırmaz."
+  ],
+  "tip": "Göz teması yoksa yavaşla.",
+  "source": "MEB Trafik Adabı, yaya güvenliği",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_otoyol_01_e01",
+  "lesson_id": "tr_otoyol_01",
+  "category": "Trafik ve Cevre",
+  "text": "Otoyol hızlanma şeridindesiniz. Doğru katılım nasıl olur?",
+  "options": [
+   "Şeridin sonuna kadar çok yavaş gidip durarak beklerim",
+   "Otoyoldakiler bana yol vermek zorunda, doğrudan girerim",
+   "Hızımı akışa yaklaştırıp boşluğa girerim"
+  ],
+  "correct_index": 2,
+  "explanation": "Hızlanma şeridi, otoyol akışına yakın hıza ulaşmak için yapılır.",
+  "rule": "Otoyola girecek sürücü hızlanma şeridinde hızını ayarlar ve otoyoldaki araçlara öncelik verir.",
+  "option_notes": [
+   "Yanlış: durarak katılmak hız farkını en tehlikeli düzeye çıkarır.",
+   "Yanlış: geçiş önceliği otoyolda ilerleyen araçlarındır.",
+   "Doğru: hız farkı küçüldükçe katılım güvenli olur."
+  ],
+  "tip": "Hızlan, bak, gir.",
+  "source": "MEB Trafik ve Çevre Bilgisi, otoyolda sürüş",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_temel_02_e01",
+  "lesson_id": "tr_iy_temel_02",
+  "category": "Ilk Yardim",
+  "text": "Kaza yerinde yerde yakıt sızıntısı var. İlk yardımcı neyi kesinlikle yapmamalıdır?",
+  "options": [
+   "Sigara ya da çakmak yakmak",
+   "Aracın kontağını kapatmak",
+   "Meraklıları kaza yerinden uzaklaştırmak"
+  ],
+  "correct_index": 0,
+  "explanation": "Olay yeri güvenliği sağlanmadan yaralıya yardım edilmesi yeni yaralılar doğurur.",
+  "rule": "Yakıt veya gaz sızıntısında kıvılcım çıkaracak her şey yasaktır, kontak kapatılır.",
+  "option_notes": [
+   "Doğru: yakıt buharı tek bir kıvılcımla tutuşabilir.",
+   "Yanlış: kontağı kapatmak yangın riskini azaltan bir önlemdir.",
+   "Yanlış: kalabalığı uzaklaştırmak güvenliğin parçasıdır."
+  ],
+  "tip": "Sızıntı varsa ateş yok.",
+  "source": "Sağlık Bakanlığı Temel İlk Yardım Uygulamaları Eğitim Kitabı",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "tr_iy_tasima_01_e01",
+  "lesson_id": "tr_iy_tasima_01",
+  "category": "Ilk Yardim",
+  "text": "Araçtaki yaralının boynunda ağrı var, yangın tehlikesi yok, ambulans yolda. Ne yaparsınız?",
+  "options": [
+   "Rahat etsin diye arka koltuğa yatırırım",
+   "Yerinden oynatmadan başını sabit tutarım",
+   "Boynunu sağa sola çevirtip ağrıyı kontrol ederim"
+  ],
+  "correct_index": 1,
+  "explanation": "Hayati tehlike yoksa yaralı, sağlık ekibi gelene kadar yerinde kalır.",
+  "rule": "Omurga yaralanması şüphesinde baş, boyun ve gövde ekseni bozulmadan yaralı sabit tutulur.",
+  "option_notes": [
+   "Yanlış: taşıma, omurga yaralanmasını ağırlaştırabilir.",
+   "Doğru: hareket ettirmek omurilik hasarını artırabilir.",
+   "Yanlış: boyun hareketi kalıcı felce yol açabilir."
+  ],
+  "tip": "Boyun ağrısı = kıpırdatma.",
+  "source": "Sağlık Bakanlığı Temel İlk Yardım Uygulamaları Eğitim Kitabı",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
   "id": "tr_levha_stop_ad",
   "lesson_id": "tr_isaret_01",
   "category": "Trafik ve Cevre",
@@ -12933,7 +13609,7 @@
    "Aracı tamamen durdur; yol güvenliyse devam et."
   ],
   "correct_index": 3,
-  "explanation": "DUR: Aracı tamamen durdur; yol güvenliyse devam et.",
+  "explanation": "DUR. Kırmızı sekizgen yalnız DUR levhasıdır.",
   "rule": "DUR: Aracı tamamen durdur; yol güvenliyse devam et.",
   "option_notes": [
    "Yanlış. Bunu “Bütün Yasaklama ve Kısıtlamaların Sonu” levhası bildirir, bu levha değil.",
@@ -12989,7 +13665,7 @@
    "Sola dönmenin zorunlu olduğunu bildirir."
   ],
   "correct_index": 2,
-  "explanation": "Yol Ver: Öncelikli yoldaki veya geçiş hakkı olan trafiğe yol ver.",
+  "explanation": "Yol Ver. Ters üçgen = Yol Ver.",
   "rule": "Yol Ver: Öncelikli yoldaki veya geçiş hakkı olan trafiğe yol ver.",
   "option_notes": [
    "Yanlış. Bunu “Kamyonlar İçin Öndeki Taşıtı Geçmek Yasaktır” levhası bildirir, bu levha değil.",
@@ -13045,7 +13721,7 @@
    "Öncelikli yoldaki veya geçiş hakkı olan trafiğe yol ver."
   ],
   "correct_index": 0,
-  "explanation": "Girişi Olmayan Yol: Bu yönden araç girişinin yasak olduğunu bildirir.",
+  "explanation": "Girişi Olmayan Yol. Kırmızı daire içindeki beyaz yatay şerit.",
   "rule": "Girişi Olmayan Yol: Bu yönden araç girişinin yasak olduğunu bildirir.",
   "option_notes": [
    "Doğru. Bu yönden araç girişinin yasak olduğunu bildirir.",
@@ -13101,7 +13777,7 @@
    "Yükü dahil yüksekliği yazandan fazla olan taşıt giremez."
   ],
   "correct_index": 0,
-  "explanation": "Taşıt Trafiğine Kapalı Yol: Yolun taşıt trafiğine kapalı olduğunu bildirir.",
+  "explanation": "Taşıt Trafiğine Kapalı Yol. Kırmızı çember genel olarak yasaklama bildirir.",
   "rule": "Taşıt Trafiğine Kapalı Yol: Yolun taşıt trafiğine kapalı olduğunu bildirir.",
   "option_notes": [
    "Doğru. Yolun taşıt trafiğine kapalı olduğunu bildirir.",
@@ -13157,7 +13833,7 @@
    "Yüklü ağırlığı yazandan fazla olan taşıt giremez."
   ],
   "correct_index": 0,
-  "explanation": "Motorlu Taşıt Giremez: Motorlu taşıtların girişinin yasak olduğunu bildirir.",
+  "explanation": "Motorlu Taşıt Giremez. Kırmızı çember içindeki simge hangi aracın yasak olduğunu anlatır.",
   "rule": "Motorlu Taşıt Giremez: Motorlu taşıtların girişinin yasak olduğunu bildirir.",
   "option_notes": [
    "Doğru. Motorlu taşıtların girişinin yasak olduğunu bildirir.",
@@ -13213,7 +13889,7 @@
    "Uzunluğu yazandan fazla olan taşıt ya da katar giremez."
   ],
   "correct_index": 2,
-  "explanation": "Motosiklet Giremez: Motosikletlerin bu yola giremeyeceğini bildirir.",
+  "explanation": "Motosiklet Giremez. Motosiklet simgesi + kırmızı çember = motosiklete yasak.",
   "rule": "Motosiklet Giremez: Motosikletlerin bu yola giremeyeceğini bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Kamyonlar İçin Öndeki Taşıtı Geçmek Yasaktır” levhası bildirir, bu levha değil.",
@@ -13269,7 +13945,7 @@
    "Bisiklet girişinin yasak olduğunu bildirir."
   ],
   "correct_index": 3,
-  "explanation": "Bisiklet Giremez: Bisiklet girişinin yasak olduğunu bildirir.",
+  "explanation": "Bisiklet Giremez. Bisiklet simgesi + kırmızı çember = bisiklete yasak.",
   "rule": "Bisiklet Giremez: Bisiklet girişinin yasak olduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Yüklü Ağırlığı Fazla Olan Taşıt Giremez” levhası bildirir, bu levha değil.",
@@ -13325,7 +14001,7 @@
    "Dar kesimde karşıdan gelen taşıtın geçmesini bekle."
   ],
   "correct_index": 2,
-  "explanation": "Yaya Giremez: Yayaların bu kesime girmesinin yasak olduğunu bildirir.",
+  "explanation": "Yaya Giremez. Yaya simgesi kırmızı çember içindeyse giriş yasaktır.",
   "rule": "Yaya Giremez: Yayaların bu kesime girmesinin yasak olduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Yüklü Ağırlığı Fazla Olan Taşıt Giremez” levhası bildirir, bu levha değil.",
@@ -13381,7 +14057,7 @@
    "Yükü dahil genişliği yazandan fazla olan taşıt giremez."
   ],
   "correct_index": 0,
-  "explanation": "Kamyon Giremez: Kamyonların bu yola girmesinin yasak olduğunu bildirir.",
+  "explanation": "Kamyon Giremez. Araç türü simgesi yasaklanan taşıtı gösterir.",
   "rule": "Kamyon Giremez: Kamyonların bu yola girmesinin yasak olduğunu bildirir.",
   "option_notes": [
    "Doğru. Kamyonların bu yola girmesinin yasak olduğunu bildirir.",
@@ -13437,7 +14113,7 @@
    "Motosikletlerin bu yola giremeyeceğini bildirir."
   ],
   "correct_index": 1,
-  "explanation": "Öndeki Taşıtı Geçmek Yasaktır: Geçme yasağının başladığını bildirir.",
+  "explanation": "Öndeki Taşıtı Geçmek Yasaktır. Geçme manevrası simgesi kırmızı çember içindedir.",
   "rule": "Öndeki Taşıtı Geçmek Yasaktır: Geçme yasağının başladığını bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Taşıt Trafiğine Kapalı Yol” levhası bildirir, bu levha değil.",
@@ -13493,7 +14169,7 @@
    "Levhadaki hız sınırı biter; yolun genel hız sınırı geçerli olur."
   ],
   "correct_index": 0,
-  "explanation": "Geçme Yasağı Sonu: Öndeki taşıtı geçme yasağının sona erdiğini bildirir.",
+  "explanation": "Geçme Yasağı Sonu. Yasak sonu levhalarında kısıtlamanın bittiğine dikkat et.",
   "rule": "Geçme Yasağı Sonu: Öndeki taşıtı geçme yasağının sona erdiğini bildirir.",
   "option_notes": [
    "Doğru. Öndeki taşıtı geçme yasağının sona erdiğini bildirir.",
@@ -13549,7 +14225,7 @@
    "U dönüşünün yasak olduğunu bildirir."
   ],
   "correct_index": 3,
-  "explanation": "U Dönüşü Yapılmaz: U dönüşünün yasak olduğunu bildirir.",
+  "explanation": "U Dönüşü Yapılmaz. Kırmızı çember içindeki dönüş oku yasağı gösterir.",
   "rule": "U Dönüşü Yapılmaz: U dönüşünün yasak olduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Sesli İkaz Cihazlarının Kullanımı Yasaktır” levhası bildirir, bu levha değil.",
@@ -13605,7 +14281,7 @@
    "Sağa dönüşün yasak olduğunu bildirir."
   ],
   "correct_index": 1,
-  "explanation": "Sola Dönülmez: Sola dönüşün yasak olduğunu bildirir.",
+  "explanation": "Sola Dönülmez. Ok yönü yasaklanan manevrayı gösterir.",
   "rule": "Sola Dönülmez: Sola dönüşün yasak olduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “U Dönüşü Yapılmaz” levhası bildirir, bu levha değil.",
@@ -13661,7 +14337,7 @@
    "U dönüşünün yasak olduğunu bildirir."
   ],
   "correct_index": 1,
-  "explanation": "Sağa Dönülmez: Sağa dönüşün yasak olduğunu bildirir.",
+  "explanation": "Sağa Dönülmez. Ok yönü yasaklanan manevrayı gösterir.",
   "rule": "Sağa Dönülmez: Sağa dönüşün yasak olduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Sola Dönülmez” levhası bildirir, bu levha değil.",
@@ -13717,7 +14393,7 @@
    "Engel veya adanın solundan geçilmesi gerektiğini bildirir."
   ],
   "correct_index": 2,
-  "explanation": "Azami Hız 30: Hızın 30 km/saati aşmaması gerektiğini bildirir.",
+  "explanation": "Azami Hız 30. Kırmızı çember içindeki sayı azami hızdır.",
   "rule": "Azami Hız 30: Hızın 30 km/saati aşmaması gerektiğini bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Geçme Yasağı Sonu” levhası bildirir, bu levha değil.",
@@ -13773,7 +14449,7 @@
    "Motorlu taşıtların girişinin yasak olduğunu bildirir."
   ],
   "correct_index": 0,
-  "explanation": "Azami Hız 50: Hızın 50 km/saati aşmaması gerektiğini bildirir.",
+  "explanation": "Azami Hız 50. Kırmızı çember içindeki sayı azami hızdır.",
   "rule": "Azami Hız 50: Hızın 50 km/saati aşmaması gerektiğini bildirir.",
   "option_notes": [
    "Doğru. Hızın 50 km/saati aşmaması gerektiğini bildirir.",
@@ -13829,7 +14505,7 @@
    "Engel veya adanın solundan geçilmesi gerektiğini bildirir."
   ],
   "correct_index": 0,
-  "explanation": "Azami Hız 70: Hızın 70 km/saati aşmaması gerektiğini bildirir.",
+  "explanation": "Azami Hız 70. Sayı bir hedef değil, üst sınırdır.",
   "rule": "Azami Hız 70: Hızın 70 km/saati aşmaması gerektiğini bildirir.",
   "option_notes": [
    "Doğru. Hızın 70 km/saati aşmaması gerektiğini bildirir.",
@@ -13885,7 +14561,7 @@
    "Ada ya da engelin iki yanından da geçebilirsin."
   ],
   "correct_index": 1,
-  "explanation": "Asgari Hız: Belirtilen hızın altına inilmemesi gereken yolu bildirir.",
+  "explanation": "Asgari Hız. Mavi daire içindeki hız değeri asgari hızı anlatır.",
   "rule": "Asgari Hız: Belirtilen hızın altına inilmemesi gereken yolu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Sağdan Gidiniz” levhası bildirir, bu levha değil.",
@@ -13941,7 +14617,7 @@
    "Sürücünün ileri yönde devam etmesi gerektiğini bildirir."
   ],
   "correct_index": 3,
-  "explanation": "İleri Mecburi Yön: Sürücünün ileri yönde devam etmesi gerektiğini bildirir.",
+  "explanation": "İleri Mecburi Yön. Mavi daire = uyulması zorunlu yön veya davranış.",
   "rule": "İleri Mecburi Yön: Sürücünün ileri yönde devam etmesi gerektiğini bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Sağa Mecburi Yön” levhası bildirir, bu levha değil.",
@@ -13997,7 +14673,7 @@
    "Ada ya da engelin iki yanından da geçebilirsin."
   ],
   "correct_index": 0,
-  "explanation": "Sağa Mecburi Yön: Sağa dönmenin zorunlu olduğunu bildirir.",
+  "explanation": "Sağa Mecburi Yön. Mavi dairedeki ok zorunlu yönü gösterir.",
   "rule": "Sağa Mecburi Yön: Sağa dönmenin zorunlu olduğunu bildirir.",
   "option_notes": [
    "Doğru. Sağa dönmenin zorunlu olduğunu bildirir.",
@@ -14053,7 +14729,7 @@
    "Bu yolu yalnız yayalar kullanır."
   ],
   "correct_index": 0,
-  "explanation": "Sola Mecburi Yön: Sola dönmenin zorunlu olduğunu bildirir.",
+  "explanation": "Sola Mecburi Yön. Mavi dairedeki ok zorunlu yönü gösterir.",
   "rule": "Sola Mecburi Yön: Sola dönmenin zorunlu olduğunu bildirir.",
   "option_notes": [
    "Doğru. Sola dönmenin zorunlu olduğunu bildirir.",
@@ -14109,7 +14785,7 @@
    "Engel veya adanın sağından geçilmesi gerektiğini bildirir."
   ],
   "correct_index": 2,
-  "explanation": "Ada Etrafında Dönünüz: Dönel kavşakta okun gösterdiği yönde hareket edilmesi gerektiğini bildirir.",
+  "explanation": "Ada Etrafında Dönünüz. Dairesel oklar dönel kavşak hareketini hatırlatır.",
   "rule": "Ada Etrafında Dönünüz: Dönel kavşakta okun gösterdiği yönde hareket edilmesi gerektiğini bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Asgari Hız” levhası bildirir, bu levha değil.",
@@ -14165,7 +14841,7 @@
    "Engel veya adanın solundan geçilmesi gerektiğini bildirir."
   ],
   "correct_index": 2,
-  "explanation": "Sağdan Gidiniz: Engel veya adanın sağından geçilmesi gerektiğini bildirir.",
+  "explanation": "Sağdan Gidiniz. Mavi ok hangi taraftan geçileceğini söyler.",
   "rule": "Sağdan Gidiniz: Engel veya adanın sağından geçilmesi gerektiğini bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Sağa Mecburi Yön” levhası bildirir, bu levha değil.",
@@ -14221,7 +14897,7 @@
    "Sola dönmenin zorunlu olduğunu bildirir."
   ],
   "correct_index": 1,
-  "explanation": "Soldan Gidiniz: Engel veya adanın solundan geçilmesi gerektiğini bildirir.",
+  "explanation": "Soldan Gidiniz. Mavi ok hangi taraftan geçileceğini söyler.",
   "rule": "Soldan Gidiniz: Engel veya adanın solundan geçilmesi gerektiğini bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Sağdan Gidiniz” levhası bildirir, bu levha değil.",
@@ -14277,7 +14953,7 @@
    "Engel veya adanın solundan geçilmesi gerektiğini bildirir."
   ],
   "correct_index": 0,
-  "explanation": "Park Etmek Yasaktır: Park etmenin yasak olduğunu bildirir.",
+  "explanation": "Park Etmek Yasaktır. Tek kırmızı çapraz/işaret park yasağı olarak düşün.",
   "rule": "Park Etmek Yasaktır: Park etmenin yasak olduğunu bildirir.",
   "option_notes": [
    "Doğru. Park etmenin yasak olduğunu bildirir.",
@@ -14333,7 +15009,7 @@
    "Belirtilen hızın altına inilmemesi gereken yolu bildirir."
   ],
   "correct_index": 1,
-  "explanation": "Duraklamak ve Park Etmek Yasaktır: Duraklama ve park etmenin yasak olduğunu bildirir.",
+  "explanation": "Duraklamak ve Park Etmek Yasaktır. Çift çapraz daha sıkı yasağı hatırlatır.",
   "rule": "Duraklamak ve Park Etmek Yasaktır: Duraklama ve park etmenin yasak olduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Bütün Yasaklama ve Kısıtlamaların Sonu” levhası bildirir, bu levha değil.",
@@ -14389,7 +15065,7 @@
    "Yol suyun kıyısında biter; yavaşla ve karanlıkta daha dikkatli ol."
   ],
   "correct_index": 0,
-  "explanation": "Yolda Çalışma: İleride yol çalışması bulunduğunu bildirir; hız azaltılmalıdır.",
+  "explanation": "Yolda Çalışma. Üçgen = tehlike/uyarı; içindeki simge tehlikenin türüdür.",
   "rule": "Yolda Çalışma: İleride yol çalışması bulunduğunu bildirir; hız azaltılmalıdır.",
   "option_notes": [
    "Doğru. İleride yol çalışması bulunduğunu bildirir; hız azaltılmalıdır.",
@@ -14445,7 +15121,7 @@
    "Yol suyun kıyısında biter; yavaşla ve karanlıkta daha dikkatli ol."
   ],
   "correct_index": 1,
-  "explanation": "Işıklı İşaret Cihazı: İleride trafik ışıkları bulunduğunu bildirir.",
+  "explanation": "Işıklı İşaret Cihazı. Işık sembolü yaklaşan sinyalizasyonu anlatır.",
   "rule": "Işıklı İşaret Cihazı: İleride trafik ışıkları bulunduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Tünel” levhası bildirir, bu levha değil.",
@@ -14501,7 +15177,7 @@
    "Yol yüzeyinde düzensizlikler bulunduğunu bildirir."
   ],
   "correct_index": 2,
-  "explanation": "Kontrolsüz Kavşak: İleride kontrolsüz kavşak olduğunu bildirir.",
+  "explanation": "Kontrolsüz Kavşak. Kesişen yollar = kavşak tehlikesi.",
   "rule": "Kontrolsüz Kavşak: İleride kontrolsüz kavşak olduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Gizli Buzlanma” levhası bildirir, bu levha değil.",
@@ -14557,7 +15233,7 @@
    "İleride dönel kavşak olduğunu bildirir."
   ],
   "correct_index": 3,
-  "explanation": "Dönel Kavşak Yaklaşımı: İleride dönel kavşak olduğunu bildirir.",
+  "explanation": "Dönel Kavşak Yaklaşımı. Üçgen içindeki dairesel oklar yaklaşan dönel kavşağı belirtir.",
   "rule": "Dönel Kavşak Yaklaşımı: İleride dönel kavşak olduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Yaya Geçidi Yaklaşımı” levhası bildirir, bu levha değil.",
@@ -14613,7 +15289,7 @@
    "İleride yaya geçidi veya yoğun yaya hareketi olduğunu bildirir."
   ],
   "correct_index": 3,
-  "explanation": "Yaya Geçidi Yaklaşımı: İleride yaya geçidi veya yoğun yaya hareketi olduğunu bildirir.",
+  "explanation": "Yaya Geçidi Yaklaşımı. Yaya simgesi = yayaya karşı hız ve dikkat.",
   "rule": "Yaya Geçidi Yaklaşımı: İleride yaya geçidi veya yoğun yaya hareketi olduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Kasisli Yol” levhası bildirir, bu levha değil.",
@@ -14669,7 +15345,7 @@
    "Kuvvetli yan rüzgâr riski bulunduğunu bildirir."
   ],
   "correct_index": 1,
-  "explanation": "Çocuklar: Okul veya çocukların yola çıkabileceği bir kesime yaklaşıldığını bildirir.",
+  "explanation": "Çocuklar. Çocuk görülen yerde hız azalt ve durmaya hazır ol.",
   "rule": "Çocuklar: Okul veya çocukların yola çıkabileceği bir kesime yaklaşıldığını bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Sola Tehlikeli Viraj” levhası bildirir, bu levha değil.",
@@ -14725,7 +15401,7 @@
    "Bisikletlilerin yola çıkabileceği bölgeyi bildirir."
   ],
   "correct_index": 3,
-  "explanation": "Bisiklet Geçebilir: Bisikletlilerin yola çıkabileceği bölgeyi bildirir.",
+  "explanation": "Bisiklet Geçebilir. Bisiklet simgesi görünce yan ve kavşak hareketlerini kontrol et.",
   "rule": "Bisiklet Geçebilir: Bisikletlilerin yola çıkabileceği bölgeyi bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Hayvanlar Geçebilir” levhası bildirir, bu levha değil.",
@@ -14781,7 +15457,7 @@
    "Hayvanların yola çıkabileceği kesimi bildirir."
   ],
   "correct_index": 3,
-  "explanation": "Hayvanlar Geçebilir: Hayvanların yola çıkabileceği kesimi bildirir.",
+  "explanation": "Hayvanlar Geçebilir. Kırsal bölgede hızını görüşe göre azalt.",
   "rule": "Hayvanlar Geçebilir: Hayvanların yola çıkabileceği kesimi bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Tehlikeli Eğim - Çıkış” levhası bildirir, bu levha değil.",
@@ -14837,7 +15513,7 @@
    "Yol yüzeyinin kaygan olabileceğini bildirir."
   ],
   "correct_index": 3,
-  "explanation": "Kaygan Yol: Yol yüzeyinin kaygan olabileceğini bildirir.",
+  "explanation": "Kaygan Yol. Kaygan zeminde ani fren ve direksiyon hareketinden kaçın.",
   "rule": "Kaygan Yol: Yol yüzeyinin kaygan olabileceğini bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Sağdan Daralan Yol” levhası bildirir, bu levha değil.",
@@ -14893,7 +15569,7 @@
    "Hayvanların yola çıkabileceği kesimi bildirir."
   ],
   "correct_index": 0,
-  "explanation": "Kasisli Yol: İleride kasis veya tümsek bulunduğunu bildirir.",
+  "explanation": "Kasisli Yol. Tümsek şekli hız azaltmayı hatırlatır.",
   "rule": "Kasisli Yol: İleride kasis veya tümsek bulunduğunu bildirir.",
   "option_notes": [
    "Doğru. İleride kasis veya tümsek bulunduğunu bildirir.",
@@ -14949,7 +15625,7 @@
    "Yol yüzeyinde düzensizlikler bulunduğunu bildirir."
   ],
   "correct_index": 3,
-  "explanation": "Kasisli / Bozuk Yol: Yol yüzeyinde düzensizlikler bulunduğunu bildirir.",
+  "explanation": "Kasisli / Bozuk Yol. Bozuk zeminde hızını ve takip mesafeni ayarla.",
   "rule": "Kasisli / Bozuk Yol: Yol yüzeyinde düzensizlikler bulunduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Tehlikeli Eğim - İniş” levhası bildirir, bu levha değil.",
@@ -15005,7 +15681,7 @@
    "Yolun ileride iki taraftan daralacağını bildirir."
   ],
   "correct_index": 3,
-  "explanation": "İki Taraftan Daralan Yol: Yolun ileride iki taraftan daralacağını bildirir.",
+  "explanation": "İki Taraftan Daralan Yol. İki çizgi birbirine yaklaşıyorsa yol daralır.",
   "rule": "İki Taraftan Daralan Yol: Yolun ileride iki taraftan daralacağını bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Gevşek Malzemeli / Taş Düşebilir” levhası bildirir, bu levha değil.",
@@ -15061,7 +15737,7 @@
    "Yolun sağ tarafından daralacağını bildirir."
   ],
   "correct_index": 3,
-  "explanation": "Sağdan Daralan Yol: Yolun sağ tarafından daralacağını bildirir.",
+  "explanation": "Sağdan Daralan Yol. Daralma yönü levha şekline göre anlaşılır.",
   "rule": "Sağdan Daralan Yol: Yolun sağ tarafından daralacağını bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Bisiklet Geçebilir” levhası bildirir, bu levha değil.",
@@ -15117,7 +15793,7 @@
    "İleride dönel kavşak olduğunu bildirir."
   ],
   "correct_index": 0,
-  "explanation": "Soldan Daralan Yol: Yolun sol tarafından daralacağını bildirir.",
+  "explanation": "Soldan Daralan Yol. Daralma yönü levha şekline göre anlaşılır.",
   "rule": "Soldan Daralan Yol: Yolun sol tarafından daralacağını bildirir.",
   "option_notes": [
    "Doğru. Yolun sol tarafından daralacağını bildirir.",
@@ -15173,7 +15849,7 @@
    "İleride dik iniş bulunduğunu bildirir; uygun vites ve hız seçilmelidir."
   ],
   "correct_index": 3,
-  "explanation": "Tehlikeli Eğim - İniş: İleride dik iniş bulunduğunu bildirir; uygun vites ve hız seçilmelidir.",
+  "explanation": "Tehlikeli Eğim - İniş. Uzun inişte frenleri sürekli zorlamak yerine uygun vites kullan.",
   "rule": "Tehlikeli Eğim - İniş: İleride dik iniş bulunduğunu bildirir; uygun vites ve hız seçilmelidir.",
   "option_notes": [
    "Yanlış. Bunu “Dönel Kavşak Yaklaşımı” levhası bildirir, bu levha değil.",
@@ -15229,7 +15905,7 @@
    "İleride dik çıkış bulunduğunu bildirir."
   ],
   "correct_index": 3,
-  "explanation": "Tehlikeli Eğim - Çıkış: İleride dik çıkış bulunduğunu bildirir.",
+  "explanation": "Tehlikeli Eğim - Çıkış. Çıkış öncesi uygun vitesi seç.",
   "rule": "Tehlikeli Eğim - Çıkış: İleride dik çıkış bulunduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Dikkat” levhası bildirir, bu levha değil.",
@@ -15285,7 +15961,7 @@
    "İleride dik çıkış bulunduğunu bildirir."
   ],
   "correct_index": 2,
-  "explanation": "İki Yönlü Trafik: Tek yönlü kesimin ardından karşı yön trafiğinin başlayacağını veya iki yönlü trafiği bildirir.",
+  "explanation": "İki Yönlü Trafik. Zıt yönlü iki ok = iki yönlü trafik.",
   "rule": "İki Yönlü Trafik: Tek yönlü kesimin ardından karşı yön trafiğinin başlayacağını veya iki yönlü trafiği bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Tünel” levhası bildirir, bu levha değil.",
@@ -15341,7 +16017,7 @@
    "Yol suyun kıyısında biter; yavaşla ve karanlıkta daha dikkatli ol."
   ],
   "correct_index": 2,
-  "explanation": "Gevşek Malzemeli / Taş Düşebilir: Yola taş düşmesi veya gevşek malzeme riski bulunduğunu bildirir.",
+  "explanation": "Gevşek Malzemeli / Taş Düşebilir. Dağ yamacı ve taş simgesinde kontrollü ilerle.",
   "rule": "Gevşek Malzemeli / Taş Düşebilir: Yola taş düşmesi veya gevşek malzeme riski bulunduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Dikkat” levhası bildirir, bu levha değil.",
@@ -15397,7 +16073,7 @@
    "Kuvvetli yan rüzgâr riski bulunduğunu bildirir."
   ],
   "correct_index": 3,
-  "explanation": "Yandan Rüzgâr: Kuvvetli yan rüzgâr riski bulunduğunu bildirir.",
+  "explanation": "Yandan Rüzgâr. Özellikle köprü ve açık alanda direksiyon kontrolüne dikkat.",
   "rule": "Yandan Rüzgâr: Kuvvetli yan rüzgâr riski bulunduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Kasisli / Bozuk Yol” levhası bildirir, bu levha değil.",
@@ -15453,7 +16129,7 @@
    "İleride açılabilen köprü var; durmaya hazır ol."
   ],
   "correct_index": 2,
-  "explanation": "Kontrollü Demiryolu Geçidi: Bariyerli demiryolu geçidine yaklaşıldığını bildirir.",
+  "explanation": "Kontrollü Demiryolu Geçidi. Raylı geçitte işaret ve bariyerlere kesin uy.",
   "rule": "Kontrollü Demiryolu Geçidi: Bariyerli demiryolu geçidine yaklaşıldığını bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Deniz veya Nehir Kıyısında Biten Yol” levhası bildirir, bu levha değil.",
@@ -15509,7 +16185,7 @@
    "İleride dönel kavşak olduğunu bildirir."
   ],
   "correct_index": 2,
-  "explanation": "Kontrolsüz Demiryolu Geçidi: Bariyersiz demiryolu geçidine yaklaşıldığını bildirir.",
+  "explanation": "Kontrolsüz Demiryolu Geçidi. Bariyer yoksa görüş ve tren kontrolü daha da kritik.",
   "rule": "Kontrolsüz Demiryolu Geçidi: Bariyersiz demiryolu geçidine yaklaşıldığını bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Dikkat” levhası bildirir, bu levha değil.",
@@ -15565,7 +16241,7 @@
    "Yakında ilk yardım imkânı bulunduğunu bildirir."
   ],
   "correct_index": 1,
-  "explanation": "Ana Yol: Üzerinde bulunulan yolun öncelikli yol olduğunu bildirir.",
+  "explanation": "Ana Yol. Sarı baklava ana/öncelikli yolu hatırlatır.",
   "rule": "Ana Yol: Üzerinde bulunulan yolun öncelikli yol olduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Otobüs Durağı” levhası bildirir, bu levha değil.",
@@ -15621,7 +16297,7 @@
    "Öncelikli yol durumunun sona erdiğini bildirir."
   ],
   "correct_index": 3,
-  "explanation": "Ana Yol Sonu: Öncelikli yol durumunun sona erdiğini bildirir.",
+  "explanation": "Ana Yol Sonu. Ana yol sembolünün sona erdiğini düşün.",
   "rule": "Ana Yol Sonu: Öncelikli yol durumunun sona erdiğini bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Önceliği Olan Yön” levhası bildirir, bu levha değil.",
@@ -15677,7 +16353,7 @@
    "Dar kesimde karşıdan gelene göre geçiş önceliği senindir."
   ],
   "correct_index": 2,
-  "explanation": "Tek Yönlü Yol: Trafiğin yalnız gösterilen yönde aktığını bildirir.",
+  "explanation": "Tek Yönlü Yol. Dikdörtgen bilgi levhasındaki ok trafik yönünü gösterir.",
   "rule": "Tek Yönlü Yol: Trafiğin yalnız gösterilen yönde aktığını bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Otoyol Başlangıcı” levhası bildirir, bu levha değil.",
@@ -15733,7 +16409,7 @@
    "Park etmeye ayrılmış alanı bildirir."
   ],
   "correct_index": 3,
-  "explanation": "Park Yeri: Park etmeye ayrılmış alanı bildirir.",
+  "explanation": "Park Yeri. Mavi zemin üzerindeki P park alanını gösterir.",
   "rule": "Park Yeri: Park etmeye ayrılmış alanı bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Yaya Geçidi” levhası bildirir, bu levha değil.",
@@ -15789,7 +16465,7 @@
    "Park etmeye ayrılmış alanı bildirir."
   ],
   "correct_index": 2,
-  "explanation": "Hastane: Yakında hastane/sağlık tesisi olduğunu bildirir.",
+  "explanation": "Hastane. H harfi sağlık tesisini çağrıştırır.",
   "rule": "Hastane: Yakında hastane/sağlık tesisi olduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Önceliği Olan Yön” levhası bildirir, bu levha değil.",
@@ -15845,7 +16521,7 @@
    "Yayaların karşıya geçmesi için ayrılmış yeri bildirir."
   ],
   "correct_index": 2,
-  "explanation": "İlk Yardım: Yakında ilk yardım imkânı bulunduğunu bildirir.",
+  "explanation": "İlk Yardım. Artı işareti ilk yardım noktasını gösterir.",
   "rule": "İlk Yardım: Yakında ilk yardım imkânı bulunduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Çıkmaz Yol” levhası bildirir, bu levha değil.",
@@ -15901,7 +16577,7 @@
    "Bu yola yalnız motorlu taşıtlar girebilir."
   ],
   "correct_index": 2,
-  "explanation": "Akaryakıt İstasyonu: Yakında yakıt istasyonu bulunduğunu bildirir.",
+  "explanation": "Akaryakıt İstasyonu. Pompa simgesi akaryakıt hizmetini belirtir.",
   "rule": "Akaryakıt İstasyonu: Yakında yakıt istasyonu bulunduğunu bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Park Yeri” levhası bildirir, bu levha değil.",
@@ -15957,7 +16633,7 @@
    "Bu yola yalnız motorlu taşıtlar girebilir."
   ],
   "correct_index": 2,
-  "explanation": "Otobüs Durağı: Otobüslerin duraklama yaptığı noktayı bildirir.",
+  "explanation": "Otobüs Durağı. Durak çevresinde yaya hareketine dikkat.",
   "rule": "Otobüs Durağı: Otobüslerin duraklama yaptığı noktayı bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Park Yeri” levhası bildirir, bu levha değil.",
@@ -16013,7 +16689,7 @@
    "Otobüslerin duraklama yaptığı noktayı bildirir."
   ],
   "correct_index": 1,
-  "explanation": "Otoyol Başlangıcı: Otoyol kurallarının başladığını bildirir.",
+  "explanation": "Otoyol Başlangıcı. Otoyol simgesi özel yol kurallarının başladığını anlatır.",
   "rule": "Otoyol Başlangıcı: Otoyol kurallarının başladığını bildirir.",
   "option_notes": [
    "Yanlış. Bunu “İlk Yardım” levhası bildirir, bu levha değil.",
@@ -16069,7 +16745,7 @@
    "Otoyol kurallarının sona erdiğini bildirir."
   ],
   "correct_index": 3,
-  "explanation": "Otoyol Sonu: Otoyol kurallarının sona erdiğini bildirir.",
+  "explanation": "Otoyol Sonu. Otoyol sembolünün üzerindeki sonlandırma işareti bitişi anlatır.",
   "rule": "Otoyol Sonu: Otoyol kurallarının sona erdiğini bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Ana Yol Sonu” levhası bildirir, bu levha değil.",
@@ -16125,7 +16801,7 @@
    "Yakında hastane/sağlık tesisi olduğunu bildirir."
   ],
   "correct_index": 2,
-  "explanation": "Çıkmaz Yol: Yolun ileride devam etmediğini bildirir.",
+  "explanation": "Çıkmaz Yol. T şekli, yolun ileride kapandığını hatırlatır.",
   "rule": "Çıkmaz Yol: Yolun ileride devam etmediğini bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Önceliği Olan Yön” levhası bildirir, bu levha değil.",
@@ -16181,7 +16857,7 @@
    "Park etmeye ayrılmış alanı bildirir."
   ],
   "correct_index": 1,
-  "explanation": "Yaya Geçidi: Yayaların karşıya geçmesi için ayrılmış yeri bildirir.",
+  "explanation": "Yaya Geçidi. Geçit bölgesinde yayalara karşı durmaya hazır ol.",
   "rule": "Yaya Geçidi: Yayaların karşıya geçmesi için ayrılmış yeri bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Önceliği Olan Yön” levhası bildirir, bu levha değil.",
@@ -16237,7 +16913,7 @@
    "İleride keskin veya tehlikeli viraj bulunduğunu bildirir; hız ve konum güvenli şekilde ayarlanır."
   ],
   "correct_index": 3,
-  "explanation": "Tehlikeli Viraj: İleride keskin veya tehlikeli viraj bulunduğunu bildirir; hız ve konum güvenli şekilde ayarlanır.",
+  "explanation": "Tehlikeli Viraj. Kırmızı üçgen içindeki kıvrılan ok yaklaşan virajı hatırlatır.",
   "rule": "Tehlikeli Viraj: İleride keskin veya tehlikeli viraj bulunduğunu bildirir; hız ve konum güvenli şekilde ayarlanır.",
   "option_notes": [
    "Yanlış. Bunu “Yandan Rüzgâr” levhası bildirir, bu levha değil.",
@@ -16293,7 +16969,7 @@
    "Sürücünün ileri yönde devam etmesi gerektiğini bildirir."
   ],
   "correct_index": 1,
-  "explanation": "Bisiklet Yolu: Bu yol veya bölümün bisikletler için ayrıldığını bildirir.",
+  "explanation": "Bisiklet Yolu. Mavi daire içindeki bisiklet, bisikletler için ayrılmış yolu belirtir.",
   "rule": "Bisiklet Yolu: Bu yol veya bölümün bisikletler için ayrıldığını bildirir.",
   "option_notes": [
    "Yanlış. Bunu “Her İki Yandan Gidiniz” levhası bildirir, bu levha değil.",
@@ -16349,7 +17025,7 @@
    "Motorlu taşıtların girişinin yasak olduğunu bildirir."
   ],
   "correct_index": 1,
-  "explanation": "Karşıdan Gelene Yol Ver: Dar kesimde karşıdan gelen taşıtın geçmesini bekle.",
+  "explanation": "Karşıdan Gelene Yol Ver. Yuvarlak ve kırmızı: bekleyen sensin.",
   "rule": "Karşıdan Gelene Yol Ver: Dar kesimde karşıdan gelen taşıtın geçmesini bekle.",
   "option_notes": [
    "Yanlış. Bunu “Kamyon Giremez” levhası bildirir, bu levha değil.",
@@ -16405,7 +17081,7 @@
    "Dar kesimde karşıdan gelene göre geçiş önceliği senindir."
   ],
   "correct_index": 3,
-  "explanation": "Önceliği Olan Yön: Dar kesimde karşıdan gelene göre geçiş önceliği senindir.",
+  "explanation": "Önceliği Olan Yön. Mavi kare: önce sen geçersin.",
   "rule": "Önceliği Olan Yön: Dar kesimde karşıdan gelene göre geçiş önceliği senindir.",
   "option_notes": [
    "Yanlış. Bunu “İlk Yardım” levhası bildirir, bu levha değil.",
@@ -16461,7 +17137,7 @@
    "Bu kavşakta öncelik senin bulunduğun yoldadır; tali yoldan çıkanlara yine de dikkat et."
   ],
   "correct_index": 3,
-  "explanation": "Ana Yol - Tali Yol Kavşağı: Bu kavşakta öncelik senin bulunduğun yoldadır; tali yoldan çıkanlara yine de dikkat et.",
+  "explanation": "Ana Yol - Tali Yol Kavşağı. Kalın çizgi senin yolun.",
   "rule": "Ana Yol - Tali Yol Kavşağı: Bu kavşakta öncelik senin bulunduğun yoldadır; tali yoldan çıkanlara yine de dikkat et.",
   "option_notes": [
    "Yanlış. Bunu “Gizli Buzlanma” levhası bildirir, bu levha değil.",
@@ -16517,7 +17193,7 @@
    "İleride kontrolsüz kavşak olduğunu bildirir."
   ],
   "correct_index": 0,
-  "explanation": "Sağa Tehlikeli Devamlı Virajlar: İlki sağa olan birden çok viraj geliyor; hızını azalt, şeridinde kal.",
+  "explanation": "Sağa Tehlikeli Devamlı Virajlar. Alttaki kıvrım ilk virajdır.",
   "rule": "Sağa Tehlikeli Devamlı Virajlar: İlki sağa olan birden çok viraj geliyor; hızını azalt, şeridinde kal.",
   "option_notes": [
    "Doğru. İlki sağa olan birden çok viraj geliyor; hızını azalt, şeridinde kal.",
@@ -16573,7 +17249,7 @@
    "Sola keskin viraj geliyor; viraja girmeden yavaşla."
   ],
   "correct_index": 3,
-  "explanation": "Sola Tehlikeli Viraj: Sola keskin viraj geliyor; viraja girmeden yavaşla.",
+  "explanation": "Sola Tehlikeli Viraj. Ok virajın yönünü gösterir.",
   "rule": "Sola Tehlikeli Viraj: Sola keskin viraj geliyor; viraja girmeden yavaşla.",
   "option_notes": [
    "Yanlış. Bunu “Işıklı İşaret Cihazı” levhası bildirir, bu levha değil.",
@@ -16629,7 +17305,7 @@
    "Tünele giriyorsun: kısa huzmeli farlarını yak, şerit değiştirme ve durma."
   ],
   "correct_index": 2,
-  "explanation": "Vahşi Hayvanlar Geçebilir: Yola yaban hayvanı çıkabilir; özellikle alacakaranlıkta hızını düşür.",
+  "explanation": "Vahşi Hayvanlar Geçebilir. Bir geyik geçtiyse arkasından gelen olabilir.",
   "rule": "Vahşi Hayvanlar Geçebilir: Yola yaban hayvanı çıkabilir; özellikle alacakaranlıkta hızını düşür.",
   "option_notes": [
    "Yanlış. Bunu “Bisiklet Geçebilir” levhası bildirir, bu levha değil.",
@@ -16685,7 +17361,7 @@
    "Yol yüzeyinde düzensizlikler bulunduğunu bildirir."
   ],
   "correct_index": 0,
-  "explanation": "Havaalanı (Alçak Uçuş): Alçaktan uçan uçağın ani sesine hazırlıklı ol, direksiyonu bırakma.",
+  "explanation": "Havaalanı (Alçak Uçuş). Uçak: ani ses beklenir.",
   "rule": "Havaalanı (Alçak Uçuş): Alçaktan uçan uçağın ani sesine hazırlıklı ol, direksiyonu bırakma.",
   "option_notes": [
    "Doğru. Alçaktan uçan uçağın ani sesine hazırlıklı ol, direksiyonu bırakma.",
@@ -16741,7 +17417,7 @@
    "Okul veya çocukların yola çıkabileceği bir kesime yaklaşıldığını bildirir."
   ],
   "correct_index": 2,
-  "explanation": "Deniz veya Nehir Kıyısında Biten Yol: Yol suyun kıyısında biter; yavaşla ve karanlıkta daha dikkatli ol.",
+  "explanation": "Deniz veya Nehir Kıyısında Biten Yol. Suya düşen araba: yolun sonu su.",
   "rule": "Deniz veya Nehir Kıyısında Biten Yol: Yol suyun kıyısında biter; yavaşla ve karanlıkta daha dikkatli ol.",
   "option_notes": [
    "Yanlış. Bunu “Sağa Tehlikeli Devamlı Virajlar” levhası bildirir, bu levha değil.",
@@ -16797,7 +17473,7 @@
    "Yol yüzeyinde düzensizlikler bulunduğunu bildirir."
   ],
   "correct_index": 2,
-  "explanation": "Açılan Köprü: İleride açılabilen köprü var; durmaya hazır ol.",
+  "explanation": "Açılan Köprü. Köprü kalkarsa beklersin.",
   "rule": "Açılan Köprü: İleride açılabilen köprü var; durmaya hazır ol.",
   "option_notes": [
    "Yanlış. Bunu “Işıklı İşaret Cihazı” levhası bildirir, bu levha değil.",
@@ -16853,7 +17529,7 @@
    "Tünele giriyorsun: kısa huzmeli farlarını yak, şerit değiştirme ve durma."
   ],
   "correct_index": 1,
-  "explanation": "Gizli Buzlanma: Yol yüzeyinde görünmeyen buz olabilir; ani fren ve direksiyon hareketi yapma.",
+  "explanation": "Gizli Buzlanma. Kar tanesi: takip mesafesini uzat.",
   "rule": "Gizli Buzlanma: Yol yüzeyinde görünmeyen buz olabilir; ani fren ve direksiyon hareketi yapma.",
   "option_notes": [
    "Yanlış. Bunu “Tehlikeli Eğim - İniş” levhası bildirir, bu levha değil.",
@@ -16909,7 +17585,7 @@
    "Bariyerli demiryolu geçidine yaklaşıldığını bildirir."
   ],
   "correct_index": 0,
-  "explanation": "Dikkat: Belirtilen başka levha yoksa ek levhada yazan tehlikeye hazırlan.",
+  "explanation": "Dikkat. Ünlem: alttaki levhayı oku.",
   "rule": "Dikkat: Belirtilen başka levha yoksa ek levhada yazan tehlikeye hazırlan.",
   "option_notes": [
    "Doğru. Belirtilen başka levha yoksa ek levhada yazan tehlikeye hazırlan.",
@@ -16965,7 +17641,7 @@
    "Tünele giriyorsun: kısa huzmeli farlarını yak, şerit değiştirme ve durma."
   ],
   "correct_index": 3,
-  "explanation": "Tünel: Tünele giriyorsun: kısa huzmeli farlarını yak, şerit değiştirme ve durma.",
+  "explanation": "Tünel. Tünel gündüz de far demektir.",
   "rule": "Tünel: Tünele giriyorsun: kısa huzmeli farlarını yak, şerit değiştirme ve durma.",
   "option_notes": [
    "Yanlış. Bunu “Sağdan Daralan Yol” levhası bildirir, bu levha değil.",
@@ -17021,7 +17697,7 @@
    "Yükü dahil yüksekliği yazandan fazla olan taşıt giremez."
   ],
   "correct_index": 3,
-  "explanation": "Yüksekliği Fazla Olan Taşıt Giremez: Yükü dahil yüksekliği yazandan fazla olan taşıt giremez.",
+  "explanation": "Yüksekliği Fazla Olan Taşıt Giremez. Üst ve alttaki oklar yüksekliktir.",
   "rule": "Yüksekliği Fazla Olan Taşıt Giremez: Yükü dahil yüksekliği yazandan fazla olan taşıt giremez.",
   "option_notes": [
    "Yanlış. Bunu “Kamyonlar İçin Öndeki Taşıtı Geçmek Yasaktır” levhası bildirir, bu levha değil.",
@@ -17077,7 +17753,7 @@
    "Yayaların bu kesime girmesinin yasak olduğunu bildirir."
   ],
   "correct_index": 0,
-  "explanation": "Genişliği Fazla Olan Taşıt Giremez: Yükü dahil genişliği yazandan fazla olan taşıt giremez.",
+  "explanation": "Genişliği Fazla Olan Taşıt Giremez. Yandaki oklar genişliktir.",
   "rule": "Genişliği Fazla Olan Taşıt Giremez: Yükü dahil genişliği yazandan fazla olan taşıt giremez.",
   "option_notes": [
    "Doğru. Yükü dahil genişliği yazandan fazla olan taşıt giremez.",
@@ -17133,7 +17809,7 @@
    "Kamyonlar öndeki taşıtı geçemez, otomobiller geçebilir."
   ],
   "correct_index": 1,
-  "explanation": "Yüklü Ağırlığı Fazla Olan Taşıt Giremez: Yüklü ağırlığı yazandan fazla olan taşıt giremez.",
+  "explanation": "Yüklü Ağırlığı Fazla Olan Taşıt Giremez. t ton demektir.",
   "rule": "Yüklü Ağırlığı Fazla Olan Taşıt Giremez: Yüklü ağırlığı yazandan fazla olan taşıt giremez.",
   "option_notes": [
    "Yanlış. Bunu “Kamyon Giremez” levhası bildirir, bu levha değil.",
@@ -17189,7 +17865,7 @@
    "Öndeki taşıtla arana en az yazılan mesafeyi bırak."
   ],
   "correct_index": 0,
-  "explanation": "Uzunluğu Fazla Olan Taşıt Giremez: Uzunluğu yazandan fazla olan taşıt ya da katar giremez.",
+  "explanation": "Uzunluğu Fazla Olan Taşıt Giremez. Römork da uzunluğa girer.",
   "rule": "Uzunluğu Fazla Olan Taşıt Giremez: Uzunluğu yazandan fazla olan taşıt ya da katar giremez.",
   "option_notes": [
    "Doğru. Uzunluğu yazandan fazla olan taşıt ya da katar giremez.",
@@ -17245,7 +17921,7 @@
    "Motosikletlerin bu yola giremeyeceğini bildirir."
   ],
   "correct_index": 2,
-  "explanation": "Öndeki Taşıta Belirtilen Mesafeden Yakın Gitme: Öndeki taşıtla arana en az yazılan mesafeyi bırak.",
+  "explanation": "Öndeki Taşıta Belirtilen Mesafeden Yakın Gitme. İki araç arasındaki sayı takip mesafesidir.",
   "rule": "Öndeki Taşıta Belirtilen Mesafeden Yakın Gitme: Öndeki taşıtla arana en az yazılan mesafeyi bırak.",
   "option_notes": [
    "Yanlış. Bunu “Uzunluğu Fazla Olan Taşıt Giremez” levhası bildirir, bu levha değil.",
@@ -17301,7 +17977,7 @@
    "Yükü dahil genişliği yazandan fazla olan taşıt giremez."
   ],
   "correct_index": 1,
-  "explanation": "Kamyonlar İçin Öndeki Taşıtı Geçmek Yasaktır: Kamyonlar öndeki taşıtı geçemez, otomobiller geçebilir.",
+  "explanation": "Kamyonlar İçin Öndeki Taşıtı Geçmek Yasaktır. Kırmızı olan kamyon: yasak ona.",
   "rule": "Kamyonlar İçin Öndeki Taşıtı Geçmek Yasaktır: Kamyonlar öndeki taşıtı geçemez, otomobiller geçebilir.",
   "option_notes": [
    "Yanlış. Bunu “Yüklü Ağırlığı Fazla Olan Taşıt Giremez” levhası bildirir, bu levha değil.",
@@ -17357,7 +18033,7 @@
    "U dönüşünün yasak olduğunu bildirir."
   ],
   "correct_index": 1,
-  "explanation": "Sesli İkaz Cihazlarının Kullanımı Yasaktır: Tehlikeyi önlemek için zorunlu olmadıkça korna çalma.",
+  "explanation": "Sesli İkaz Cihazlarının Kullanımı Yasaktır. Üstü çizili ses: korna yok.",
   "rule": "Sesli İkaz Cihazlarının Kullanımı Yasaktır: Tehlikeyi önlemek için zorunlu olmadıkça korna çalma.",
   "option_notes": [
    "Yanlış. Bunu “Sola Dönülmez” levhası bildirir, bu levha değil.",
@@ -17413,7 +18089,7 @@
    "Kamyonlar öndeki taşıtı geçemez, otomobiller geçebilir."
   ],
   "correct_index": 0,
-  "explanation": "Bütün Yasaklama ve Kısıtlamaların Sonu: Hareket hâlindeki taşıtlar için konmuş önceki yasak ve kısıtlamalar biter.",
+  "explanation": "Bütün Yasaklama ve Kısıtlamaların Sonu. Beyaz üstüne çizgiler: hepsi bitti.",
   "rule": "Bütün Yasaklama ve Kısıtlamaların Sonu: Hareket hâlindeki taşıtlar için konmuş önceki yasak ve kısıtlamalar biter.",
   "option_notes": [
    "Doğru. Hareket hâlindeki taşıtlar için konmuş önceki yasak ve kısıtlamalar biter.",
@@ -17469,7 +18145,7 @@
    "Öndeki taşıtı geçme yasağının sona erdiğini bildirir."
   ],
   "correct_index": 1,
-  "explanation": "Hız Sınırlaması Sonu: Levhadaki hız sınırı biter; yolun genel hız sınırı geçerli olur.",
+  "explanation": "Hız Sınırlaması Sonu. Gri sayı ve çizgi: o sınır bitti.",
   "rule": "Hız Sınırlaması Sonu: Levhadaki hız sınırı biter; yolun genel hız sınırı geçerli olur.",
   "option_notes": [
    "Yanlış. Bunu “Taşıt Trafiğine Kapalı Yol” levhası bildirir, bu levha değil.",
@@ -17525,7 +18201,7 @@
    "Sola dönmenin zorunlu olduğunu bildirir."
   ],
   "correct_index": 1,
-  "explanation": "İleri ve Sağa Mecburi Yön: Yalnız ileri gidebilir ya da sağa dönebilirsin.",
+  "explanation": "İleri ve Sağa Mecburi Yön. Gösterilmeyen yön yasaktır.",
   "rule": "İleri ve Sağa Mecburi Yön: Yalnız ileri gidebilir ya da sağa dönebilirsin.",
   "option_notes": [
    "Yanlış. Bunu “Yaya Yolu” levhası bildirir, bu levha değil.",
@@ -17581,7 +18257,7 @@
    "Engel veya adanın sağından geçilmesi gerektiğini bildirir."
   ],
   "correct_index": 1,
-  "explanation": "Her İki Yandan Gidiniz: Ada ya da engelin iki yanından da geçebilirsin.",
+  "explanation": "Her İki Yandan Gidiniz. İki ok: seçim sende.",
   "rule": "Her İki Yandan Gidiniz: Ada ya da engelin iki yanından da geçebilirsin.",
   "option_notes": [
    "Yanlış. Bunu “Sağa Mecburi Yön” levhası bildirir, bu levha değil.",
@@ -17637,7 +18313,7 @@
    "Sürücünün ileri yönde devam etmesi gerektiğini bildirir."
   ],
   "correct_index": 0,
-  "explanation": "Yaya Yolu: Bu yolu yalnız yayalar kullanır.",
+  "explanation": "Yaya Yolu. Mavi dairede yaya: yaya yolu.",
   "rule": "Yaya Yolu: Bu yolu yalnız yayalar kullanır.",
   "option_notes": [
    "Doğru. Bu yolu yalnız yayalar kullanır.",
@@ -17693,7 +18369,7 @@
    "Bu yola yalnız motorlu taşıtlar girebilir."
   ],
   "correct_index": 3,
-  "explanation": "Motorlu Taşıt Yolu Başlangıcı: Bu yola yalnız motorlu taşıtlar girebilir.",
+  "explanation": "Motorlu Taşıt Yolu Başlangıcı. Beyaz otomobil: motorsuz giremez.",
   "rule": "Motorlu Taşıt Yolu Başlangıcı: Bu yola yalnız motorlu taşıtlar girebilir.",
   "option_notes": [
    "Yanlış. Bunu “Yaya Geçidi” levhası bildirir, bu levha değil.",

@@ -7152,6 +7152,627 @@
   "penalty_points": 3
  },
  {
+  "id": "de_gef_01_e01",
+  "lesson_id": "de_gef_01",
+  "category": "Gefahrenlehre",
+  "text": "Sie folgen seit einer Stunde einer eintönigen Autobahn und können sich an die letzten Kilometer kaum erinnern. Was ist das?",
+  "options": [
+   "Ein Warnzeichen für Ermüdung",
+   "Ein Zeichen dafür, dass Sie besonders routiniert und sicher fahren",
+   "Eine normale Folge des Tempomaten"
+  ],
+  "correct_index": 0,
+  "explanation": "Wer sich an gefahrene Strecken nicht erinnert, hat Gefahren dort möglicherweise übersehen.",
+  "rule": "Wer sich wegen Müdigkeit nicht sicher im Verkehr bewegen kann, darf nicht weiterfahren.",
+  "option_notes": [
+   "Richtig: Erinnerungslücken zeigen, dass die Aufmerksamkeit bereits nachgelassen hat.",
+   "Falsch: Routine schützt nicht, wenn Sie den Verkehr nicht mehr bewusst wahrnehmen.",
+   "Falsch: der Tempomat hält nur die Geschwindigkeit, er erklärt die Lücke nicht."
+  ],
+  "tip": "Lücke im Kopf = Pause machen.",
+  "source": "FeV § 2; StGB § 315c",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_gef_01_e02",
+  "lesson_id": "de_gef_01",
+  "category": "Gefahrenlehre",
+  "text": "Vor Ihnen leuchten mehrere Bremslichter weit vorn auf, direkt vor Ihnen noch nicht. Wie reagieren Sie?",
+  "options": [
+   "Weiterfahren, bis das Fahrzeug direkt vor mir ebenfalls bremst",
+   "Fuß vom Gas, bremsbereit sein",
+   "Sofort den Fahrstreifen wechseln"
+  ],
+  "correct_index": 1,
+  "explanation": "Wer mehrere Fahrzeuge weit vorausschaut, bremst früher und sanfter.",
+  "rule": "Vorausschauendes Fahren heißt, das Geschehen weit vor dem Vordermann zu beobachten.",
+  "option_notes": [
+   "Falsch: dann bleibt Ihnen nur noch der eigene Reaktionsweg.",
+   "Richtig: Sie gewinnen Zeit, bevor die Bremswelle Sie erreicht.",
+   "Falsch: ein hektischer Wechsel schafft eine zusätzliche Gefahr."
+  ],
+  "tip": "Weit schauen, früh vom Gas.",
+  "source": "StVO § 1; § 3 Abs. 1",
+  "difficulty": "easy",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_gef_04_e01",
+  "lesson_id": "de_gef_04",
+  "category": "Gefahrenlehre",
+  "text": "Ein Lkw vor Ihnen blinkt rechts, zieht vor der Kreuzung aber erst nach links. Was ist die wahrscheinlichste Erklärung?",
+  "options": [
+   "Der Fahrer hat vergessen, den Blinker nach dem Überholen auszuschalten",
+   "Er will Sie rechts vorbeilassen",
+   "Er holt zum Rechtsabbiegen aus"
+  ],
+  "correct_index": 2,
+  "explanation": "Wer jetzt rechts neben den Lkw fährt, wird beim Einschwenken eingeklemmt.",
+  "rule": "Neben einem ausholenden Lkw niemals rechts einfahren, sondern dahinter warten.",
+  "option_notes": [
+   "Falsch: darauf dürfen Sie sich nicht verlassen und rechts vorbeifahren.",
+   "Falsch: der Blinker nach rechts kündigt das Abbiegen dorthin an.",
+   "Richtig: lange Fahrzeuge brauchen für enge Kurven mehr Platz."
+  ],
+  "tip": "Ausholen links, abbiegen rechts.",
+  "source": "StVO § 9; § 1",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_01_e01",
+  "lesson_id": "de_ver_01",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Sie wollen von der Autobahn abfahren. Wann verringern Sie Ihre Geschwindigkeit deutlich?",
+  "options": [
+   "Auf dem Verzögerungsstreifen",
+   "Schon mehrere hundert Meter vorher auf dem rechten Fahrstreifen",
+   "Erst in der Ausfahrtkurve"
+  ],
+  "correct_index": 0,
+  "explanation": "Der Verzögerungsstreifen ist dafür gebaut, das Tempo vor der Kurve abzubauen.",
+  "rule": "Wer die Autobahn verlässt, ordnet sich rechtzeitig ein und bremst auf dem Ausfädelungsstreifen.",
+  "option_notes": [
+   "Richtig: dort behindern Sie den durchgehenden Verkehr nicht.",
+   "Falsch: das überrascht die Nachfolgenden und verursacht Auffahrunfälle.",
+   "Falsch: in der Kurve ist starkes Bremsen besonders gefährlich."
+  ],
+  "tip": "Erst raus, dann bremsen.",
+  "source": "StVO § 7a; § 18",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_02_e01",
+  "lesson_id": "de_ver_02",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Sie fahren 100 km/h und überholen ein Fahrzeug, das 80 km/h fährt. Um wie viele Meter kommen Sie ihm pro Sekunde näher?",
+  "options": [
+   "Rund 28 Meter",
+   "Rund 5,5 Meter",
+   "Rund 20 Meter"
+  ],
+  "correct_index": 1,
+  "explanation": "Für 100 Meter Überholweg relativ zum anderen brauchen Sie so etwa 18 Sekunden und legen rund 500 Meter zurück.",
+  "rule": "Überholen darf nur, wer mit wesentlich höherer Geschwindigkeit fährt als der Überholte.",
+  "option_notes": [
+   "Falsch: das ist die Strecke, die Sie selbst pro Sekunde fahren.",
+   "Richtig: 20 km/h Unterschied geteilt durch 3,6 ergibt etwa 5,5 m/s.",
+   "Falsch: 20 ist der Unterschied in km/h und nicht in Metern pro Sekunde."
+  ],
+  "tip": "Kleiner Unterschied = langer Überholweg.",
+  "source": "StVO § 5 Abs. 2",
+  "difficulty": "hard",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_ver_03_e01",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Vor einer Bordsteinabsenkung ist eine Parklücke frei. Dürfen Sie dort parken?",
+  "options": [
+   "Ja, aber nur, wenn ich höchstens zehn Minuten im Geschäft bleibe",
+   "Ja, wenn kein Schild steht",
+   "Nein, das Parken ist verboten"
+  ],
+  "correct_index": 2,
+  "explanation": "Abgesenkte Bordsteine sichern den Weg für Menschen mit eingeschränkter Mobilität.",
+  "rule": "Das Parken vor Bordsteinabsenkungen ist unzulässig.",
+  "option_notes": [
+   "Falsch: eine kurze Dauer ändert nichts am Parkverbot.",
+   "Falsch: das Verbot gilt auch ohne Verkehrszeichen.",
+   "Richtig: Rollstuhlfahrer und Kinderwagen brauchen die Absenkung."
+  ],
+  "tip": "Abgesenkt = frei lassen.",
+  "source": "StVO § 12 Abs. 3 Nr. 5",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ver_03_e02",
+  "lesson_id": "de_ver_03",
+  "category": "Verhalten im Straßenverkehr",
+  "text": "Wie viel Platz muss auf der Fahrbahn neben Ihrem geparkten Pkw mindestens bleiben, damit die Stelle nicht als eng gilt?",
+  "options": [
+   "Etwa 3 Meter",
+   "Etwa 2 Meter, denn ein normaler Pkw passt dann noch vorbei",
+   "Etwa 5,5 Meter"
+  ],
+  "correct_index": 0,
+  "explanation": "Rettungsfahrzeuge müssen jederzeit durchkommen.",
+  "rule": "An engen Straßenstellen ist schon das Halten verboten.",
+  "option_notes": [
+   "Richtig: 2,55 m Fahrzeugbreite plus Sicherheitsabstand ergeben gut 3 m.",
+   "Falsch: Feuerwehr und Müllabfuhr kämen dort nicht mehr durch.",
+   "Falsch: so viel Restbreite wird von den Gerichten nicht verlangt."
+  ],
+  "tip": "Feuerwehr braucht 3 Meter.",
+  "source": "StVO § 12 Abs. 1 Nr. 1",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_vor_01_e01",
+  "lesson_id": "de_vor_01",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Der Verkehr stockt auf der Vorfahrtstraße. Ein Fahrer in der Seitenstraße wartet auf eine Lücke. Was ist rücksichtsvoll?",
+  "options": [
+   "Dicht aufschließen, damit die Schlange kürzer wird",
+   "Die Einmündung frei halten",
+   "Hupen, damit der Wartende zurücksetzt"
+  ],
+  "correct_index": 1,
+  "explanation": "Vorfahrt zu haben bedeutet nicht, sie bei stockendem Verkehr erzwingen zu müssen.",
+  "rule": "Bei stockendem Verkehr darf nicht in Kreuzungen und Einmündungen eingefahren werden, wenn man dort warten müsste.",
+  "option_notes": [
+   "Falsch: Sie blockieren die Einmündung und gewinnen selbst nichts.",
+   "Richtig: so kann der andere abbiegen und die Kreuzung bleibt offen.",
+   "Falsch: die Hupe dient der Warnung vor Gefahr."
+  ],
+  "tip": "Stau? Einmündung offen lassen.",
+  "source": "StVO § 11 Abs. 1",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_vor_03_e01",
+  "lesson_id": "de_vor_03",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Ihre Ampel zeigt einen grünen Pfeil nach links als Lichtzeichen. Was gilt für den Gegenverkehr?",
+  "options": [
+   "Er hat weiterhin Vorrang, ich muss ihn beim Abbiegen durchlassen",
+   "Er darf nur rechts abbiegen",
+   "Er wird durch Rot angehalten"
+  ],
+  "correct_index": 2,
+  "explanation": "Beim leuchtenden Pfeil ist die Spur freigegeben, trotzdem achten Sie auf Nachzügler.",
+  "rule": "Grüner Pfeil als Lichtzeichen: nur in Pfeilrichtung fahren, der Gegenverkehr ist angehalten.",
+  "option_notes": [
+   "Falsch: das gilt bei normalem Grün ohne Pfeil.",
+   "Falsch: ein solches Recht ergibt sich aus Ihrem Pfeil nicht.",
+   "Richtig: der leuchtende Pfeil gibt Ihnen ein gesichertes Abbiegen."
+  ],
+  "tip": "Pfeil leuchtet = Gegenverkehr steht.",
+  "source": "StVO § 37 Abs. 2 Nr. 1",
+  "difficulty": "hard",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_vor_04_e01",
+  "lesson_id": "de_vor_04",
+  "category": "Vorfahrt und Verkehrszeichen",
+  "text": "Sie wollen in den Kreisverkehr (Zeichen 215 und 205) einfahren. Am Fußgängerüberweg davor will jemand queren. Was tun Sie?",
+  "options": [
+   "Anhalten und den Fußgänger queren lassen",
+   "Zuerst einfahren, weil der Kreisverkehr gerade frei ist",
+   "Den Fußgänger durch Handzeichen warten lassen"
+  ],
+  "correct_index": 0,
+  "explanation": "Viele schauen nur nach links in den Kreis und übersehen Fußgänger von rechts.",
+  "rule": "An Fußgängerüberwegen ist erkennbar Querungswilligen das Überqueren zu ermöglichen.",
+  "option_notes": [
+   "Richtig: am Zebrastreifen haben Fußgänger Vorrang.",
+   "Falsch: ein freier Kreis hebt den Vorrang am Überweg nicht auf.",
+   "Falsch: Sie dürfen ihm den Vorrang nicht nehmen."
+  ],
+  "tip": "Erst Zebra, dann Kreis.",
+  "source": "StVO § 26 Abs. 1",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_umw_01_e01",
+  "lesson_id": "de_umw_01",
+  "category": "Umweltschutz",
+  "text": "Warum lohnt es sich, die Klimaanlage nicht dauerhaft auf höchster Stufe laufen zu lassen?",
+  "options": [
+   "Sie kühlt den Motor so stark ab, dass er nicht mehr anspringt",
+   "Sie erhöht den Energieverbrauch",
+   "Sie verkürzt den Bremsweg"
+  ],
+  "correct_index": 1,
+  "explanation": "Besonders im Stadtverkehr und bei Elektroautos macht sich der Mehrverbrauch bemerkbar.",
+  "rule": "Zusätzliche elektrische und mechanische Verbraucher nur nutzen, wenn sie gebraucht werden.",
+  "option_notes": [
+   "Falsch: die Klimaanlage kühlt den Innenraum, nicht den Motor.",
+   "Richtig: der Kompressor wird vom Motor oder aus der Batterie angetrieben.",
+   "Falsch: zwischen Klimaanlage und Bremsweg besteht kein Zusammenhang."
+  ],
+  "tip": "Was läuft, verbraucht.",
+  "source": "Umweltbundesamt, Spritsparend fahren",
+  "difficulty": "easy",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 3
+ },
+ {
+  "id": "de_tec_01_e01",
+  "lesson_id": "de_tec_01",
+  "category": "Fahrzeugtechnik",
+  "text": "Ihr Bremspedal lässt sich nach dem Anlassen ohne laufenden Motor schwer treten, mit laufendem Motor leicht. Was bedeutet das?",
+  "options": [
+   "Die Bremsleitung ist undicht und das Auto muss sofort abgeschleppt werden",
+   "Die Bremsbeläge sind verschlissen",
+   "Der Bremskraftverstärker arbeitet"
+  ],
+  "correct_index": 2,
+  "explanation": "Senkt sich das Pedal beim Motorstart leicht, ist das die übliche Funktionsprobe.",
+  "rule": "Der Bremskraftverstärker wirkt nur mit Unterstützung; fällt sie aus, ist deutlich mehr Fußkraft nötig.",
+  "option_notes": [
+   "Falsch: eine undichte Leitung zeigt sich durch ein weiches Pedal.",
+   "Falsch: verschlissene Beläge verändern diesen Unterschied nicht.",
+   "Richtig: er unterstützt Sie, sobald der Motor läuft."
+  ],
+  "tip": "Motor an, Pedal sinkt = gut.",
+  "source": "StVZO § 41",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_tec_02_e01",
+  "lesson_id": "de_tec_02",
+  "category": "Fahrzeugtechnik",
+  "text": "Am Reifen entdecken Sie eine Beule in der Seitenwand. Was tun Sie?",
+  "options": [
+   "Den Reifen umgehend ersetzen",
+   "Den Luftdruck senken, bis die Beule nicht mehr sichtbar ist",
+   "Bis zur nächsten Hauptuntersuchung warten"
+  ],
+  "correct_index": 0,
+  "explanation": "Beulen entstehen oft durch heftiges Überfahren von Bordsteinen.",
+  "rule": "Fahrzeuge mit beschädigten Reifen dürfen nicht im Verkehr benutzt werden.",
+  "option_notes": [
+   "Richtig: das Gewebe ist beschädigt und der Reifen kann platzen.",
+   "Falsch: weniger Druck belastet die beschädigte Flanke zusätzlich.",
+   "Falsch: ein Reifen kann vorher bei hoher Geschwindigkeit versagen."
+  ],
+  "tip": "Beule = Reifen weg.",
+  "source": "StVZO § 36",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_tec_03_e01",
+  "lesson_id": "de_tec_03",
+  "category": "Fahrzeugtechnik",
+  "text": "Ein Blinker blinkt plötzlich doppelt so schnell. Was ist meist die Ursache?",
+  "options": [
+   "Die Batterie ist überladen und muss sofort abgeklemmt werden",
+   "Eine Blinkerlampe ist ausgefallen",
+   "Der Warnblinker ist eingeschaltet"
+  ],
+  "correct_index": 1,
+  "explanation": "Bis zur Reparatur sehen andere Ihre Abbiegeabsicht nur eingeschränkt.",
+  "rule": "Die vorgeschriebenen Lichter müssen vor der Fahrt funktionieren und während der Fahrt sauber sein.",
+  "option_notes": [
+   "Falsch: eine Überladung zeigt sich nicht am Takt nur einer Seite.",
+   "Richtig: der schnelle Takt zeigt Ihnen den Defekt an.",
+   "Falsch: dabei blinken beide Seiten im gewohnten Takt."
+  ],
+  "tip": "Schneller Takt = Lampe defekt.",
+  "source": "StVO § 17; § 23",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_01_e01",
+  "lesson_id": "de_ges_01",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Sie fahren an einem Ortsschild (Zeichen 310, gelb) vorbei in den Ort. Ab wo gelten 50 km/h?",
+  "options": [
+   "Erst ab den ersten Häusern, vorher darf ich noch 100 fahren",
+   "Ab der ersten Kreuzung",
+   "Ab dem Schild"
+  ],
+  "correct_index": 2,
+  "explanation": "Sie müssen das Tempo also schon vor der Ortstafel abbauen.",
+  "rule": "Die Ortstafel markiert den Beginn der geschlossenen Ortschaft mit 50 km/h als Höchstgeschwindigkeit.",
+  "option_notes": [
+   "Falsch: maßgeblich ist das Schild, nicht die Bebauung.",
+   "Falsch: eine Kreuzung verschiebt die Geltung der Ortstafel nicht.",
+   "Richtig: genau dort beginnt die geschlossene Ortschaft."
+  ],
+  "tip": "Gelbes Schild = 50.",
+  "source": "StVO § 3 Abs. 3; Zeichen 310",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_02_e01",
+  "lesson_id": "de_ges_02",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Sie kommen bei Regen in eine enge Kurve und merken, dass Sie zu schnell sind. Was ist am sichersten?",
+  "options": [
+   "Sanft vom Gas und Blick zum Kurvenausgang",
+   "Voll bremsen und dabei das Lenkrad stark einschlagen",
+   "Beschleunigen, damit das Heck stabil bleibt"
+  ],
+  "correct_index": 0,
+  "explanation": "Die Fliehkraft wächst mit dem Quadrat der Geschwindigkeit.",
+  "rule": "Die Geschwindigkeit ist vor der Kurve an Straße, Wetter und Sicht anzupassen.",
+  "option_notes": [
+   "Richtig: so verteilt sich die Haftung nicht schlagartig.",
+   "Falsch: Lenken und Vollbremsen zusammen überfordern die Reifen.",
+   "Falsch: mehr Tempo erhöht die Fliehkraft in der Kurve."
+  ],
+  "tip": "Vor der Kurve bremsen, nicht darin.",
+  "source": "StVO § 3 Abs. 1",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_ges_03_e01",
+  "lesson_id": "de_ges_03",
+  "category": "Geschwindigkeit und Abstand",
+  "text": "Sie fahren auf der Autobahn 160 km/h und halten 40 m Abstand. Wie bewerten Sie das?",
+  "options": [
+   "Der Abstand reicht, weil moderne Autos schneller bremsen als früher",
+   "Der Abstand ist halb so groß wie nötig",
+   "Der Abstand ist größer als nötig"
+  ],
+  "correct_index": 1,
+  "explanation": "Bei 160 km/h fahren Sie rund 44 m pro Sekunde.",
+  "rule": "Der Abstand muss so groß sein, dass auch bei plötzlichem Bremsen des Vordermanns gehalten werden kann.",
+  "option_notes": [
+   "Falsch: die Reaktionszeit des Fahrers bleibt gleich lang.",
+   "Richtig: der halbe Tachowert wäre 80 m.",
+   "Falsch: 40 m legen Sie bei diesem Tempo in weniger als einer Sekunde zurück."
+  ],
+  "tip": "Halber Tacho in Metern.",
+  "source": "StVO § 4 Abs. 1",
+  "difficulty": "hard",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_bes_01_e01",
+  "lesson_id": "de_bes_01",
+  "category": "Besondere Situationen",
+  "text": "Auf der Autobahn läuft der Verkehr zäh. Wann dürfen Sie eine Schlange auf dem linken Streifen rechts überholen?",
+  "options": [
+   "Immer, wenn der rechte Streifen frei ist und ich vorsichtig fahre",
+   "Nur mit eingeschaltetem Warnblinklicht",
+   "Wenn sie steht oder höchstens 60 km/h fährt"
+  ],
+  "correct_index": 2,
+  "explanation": "Die Ausnahme gilt nur für Fahrzeugschlangen auf dem linken Fahrstreifen.",
+  "rule": "Rechts darf an einer Schlange vorbeigefahren werden, die steht oder langsam mit maximal 60 km/h fährt, mit höchstens 20 km/h Mehrgeschwindigkeit.",
+  "option_notes": [
+   "Falsch: ein freier rechter Streifen erlaubt das Überholen allein nicht.",
+   "Falsch: das Warnblinklicht gibt Ihnen dieses Recht nicht.",
+   "Richtig: dann dürfen Sie mit höchstens 20 km/h mehr vorbei."
+  ],
+  "tip": "Links max. 60, rechts max. +20.",
+  "source": "StVO § 7 Abs. 2a",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_bes_04_e01",
+  "lesson_id": "de_bes_04",
+  "category": "Besondere Situationen",
+  "text": "Im Tunnel stehen die Fahrzeuge im Stau. Was sollen Sie nach kurzer Zeit im Stand tun?",
+  "options": [
+   "Motor aus und Verkehrsfunk hören",
+   "Wenden und den Tunnel durch die Einfahrt wieder verlassen",
+   "Aussteigen und nach vorn zum Stauanfang gehen"
+  ],
+  "correct_index": 0,
+  "explanation": "Abstand zum Vordermann hält zusätzlich Platz für Notfälle frei.",
+  "rule": "In Tunneln (Zeichen 327) sind Wenden und Halten ohne Not verboten.",
+  "option_notes": [
+   "Richtig: das hält die Luft sauber und liefert Ihnen Anweisungen.",
+   "Falsch: Wenden ist im Tunnel verboten und lebensgefährlich.",
+   "Falsch: Fußgänger auf der Fahrbahn behindern Rettungskräfte."
+  ],
+  "tip": "Stau im Tunnel: Motor aus, Radio an.",
+  "source": "StVO Zeichen 327; ADAC Tunnelsicherheit",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_01_e01",
+  "lesson_id": "de_zus_01",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Wie lang ist der Anhalteweg bei 30 km/h mit normaler Bremsung nach den Faustformeln?",
+  "options": [
+   "9 m",
+   "18 m",
+   "40 m"
+  ],
+  "correct_index": 1,
+  "explanation": "Bei 50 km/h sind es 40 m: Wer 30 fährt, steht schon, wo der andere noch nicht einmal bremst.",
+  "rule": "Reaktionsweg = Tempo ÷ 10 × 3; Bremsweg = Tempo ÷ 10 × Tempo ÷ 10.",
+  "option_notes": [
+   "Falsch: das ist nur der Bremsweg oder nur der Reaktionsweg.",
+   "Richtig: Reaktionsweg 9 m plus Bremsweg 9 m ergeben 18 m.",
+   "Falsch: das entspricht dem Anhalteweg bei 50 km/h."
+  ],
+  "tip": "30 → 18 m, 50 → 40 m.",
+  "source": "Faustformeln der Fahrschulausbildung",
+  "difficulty": "hard",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 5
+ },
+ {
+  "id": "de_zus_04_e01",
+  "lesson_id": "de_zus_04",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Auf der Rückbank liegt ein ungesicherter Laptop. Was kann bei einer Vollbremsung passieren?",
+  "options": [
+   "Er bleibt liegen, weil er zu leicht ist, um sich zu bewegen",
+   "Er rutscht nur in den Fußraum",
+   "Er fliegt mit großer Wucht nach vorn"
+  ],
+  "correct_index": 2,
+  "explanation": "Lose Teile gehören ins Handschuhfach, in den Fußraum hinter die Sitze oder in den Kofferraum.",
+  "rule": "Ladung ist so zu verstauen, dass sie auch bei Vollbremsung nicht verrutschen oder umherfliegen kann.",
+  "option_notes": [
+   "Falsch: die Trägheit wirkt unabhängig vom Gewicht.",
+   "Falsch: darauf können Sie sich bei einer Vollbremsung nicht verlassen.",
+   "Richtig: auch leichte Gegenstände werden zu gefährlichen Geschossen."
+  ],
+  "tip": "Lose Dinge fliegen.",
+  "source": "StVO § 22 Abs. 1",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_zus_08_e01",
+  "lesson_id": "de_zus_08",
+  "category": "Klasse B Zusatzstoff",
+  "text": "Sie sind umgezogen und behalten Ihr Auto. Was gilt für die Zulassung?",
+  "options": [
+   "Ich melde die neue Anschrift unverzüglich",
+   "Nichts, solange die Hauptuntersuchung noch mindestens ein Jahr gültig ist",
+   "Ich muss in jedem Fall neue Kennzeichen kaufen"
+  ],
+  "correct_index": 0,
+  "explanation": "Bei Umzug in einen anderen Zulassungsbezirk dürfen Sie Ihr altes Kennzeichen mitnehmen.",
+  "rule": "Änderungen der Halteranschrift sind der Zulassungsbehörde unverzüglich mitzuteilen.",
+  "option_notes": [
+   "Richtig: die Fahrzeugpapiere müssen den aktuellen Halterdaten entsprechen.",
+   "Falsch: die Hauptuntersuchung hat mit den Halterdaten nichts zu tun.",
+   "Falsch: das bisherige Kennzeichen kann bundesweit behalten werden."
+  ],
+  "tip": "Neue Adresse? Auto mitmelden.",
+  "source": "FZV, Mitteilungspflichten bei Änderungen",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
+  "id": "de_bes_03_e01",
+  "lesson_id": "de_bes_03",
+  "category": "Besondere Situationen",
+  "text": "Sie wollen das Warndreieck aufstellen. Wie gehen Sie zur Aufstellstelle?",
+  "options": [
+   "Auf dem rechten Fahrstreifen, damit mich alle Autofahrer rechtzeitig sehen",
+   "Am Fahrbahnrand, dem Verkehr entgegen, Dreieck vor dem Körper",
+   "Das Dreieck erst dort aufklappen, wo es stehen soll"
+  ],
+  "correct_index": 1,
+  "explanation": "Hinter der Schutzplanke zu gehen ist noch sicherer, wo es möglich ist.",
+  "rule": "Nach einer Panne wird gewarnt, ohne sich selbst zu gefährden; die Warnweste wird vor dem Aussteigen angelegt.",
+  "option_notes": [
+   "Falsch: auf der Fahrbahn schweben Sie in Lebensgefahr.",
+   "Richtig: so werden Sie gesehen und sehen den Verkehr selbst.",
+   "Falsch: aufgeklappt warnt es schon auf dem Weg."
+  ],
+  "tip": "Weste an, Dreieck vor dem Bauch.",
+  "source": "StVO § 15; ADAC Pannenhilfe",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null,
+  "penalty_points": 4
+ },
+ {
   "id": "de_levha_stop_ad",
   "lesson_id": "de_vor_02",
   "category": "Vorfahrt und Verkehrszeichen",
@@ -7192,7 +7813,7 @@
    "Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig."
   ],
   "correct_index": 0,
-  "explanation": "STOP: An der Haltlinie vollständig anhalten und Vorfahrt gewähren.",
+  "explanation": "STOP. Achteck = immer Räder auf null.",
   "rule": "STOP: An der Haltlinie vollständig anhalten und Vorfahrt gewähren.",
   "option_notes": [
    "Richtig. An der Haltlinie vollständig anhalten und Vorfahrt gewähren.",
@@ -7250,7 +7871,7 @@
    "Ab hier gelten wieder die allgemeinen Vorfahrtregeln."
   ],
   "correct_index": 0,
-  "explanation": "Vorfahrt gewähren: Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig.",
+  "explanation": "Vorfahrt gewähren. Spitze nach unten = du wartest.",
   "rule": "Vorfahrt gewähren: Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig.",
   "option_notes": [
    "Richtig. Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig.",
@@ -7308,7 +7929,7 @@
    "Vorfahrt nur an der nächsten Kreuzung oder Einmündung."
   ],
   "correct_index": 3,
-  "explanation": "Vorfahrt: Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
+  "explanation": "Vorfahrt. Dicker Pfeil = nur diese eine Kreuzung.",
   "rule": "Vorfahrt: Vorfahrt nur an der nächsten Kreuzung oder Einmündung.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Ende der Vorfahrtstraße“, nicht hier.",
@@ -7366,7 +7987,7 @@
    "An der Engstelle dem Gegenverkehr Vorrang gewähren."
   ],
   "correct_index": 2,
-  "explanation": "Vorfahrtstraße: Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.",
+  "explanation": "Vorfahrtstraße. Gelbe Raute = Vorfahrt bleibt.",
   "rule": "Vorfahrtstraße: Vorfahrt an allen folgenden Kreuzungen, bis sie aufgehoben wird; außerorts ist Parken auf der Fahrbahn verboten.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „STOP“, nicht hier.",
@@ -7424,7 +8045,7 @@
    "Ab hier gelten wieder die allgemeinen Vorfahrtregeln."
   ],
   "correct_index": 3,
-  "explanation": "Ende der Vorfahrtstraße: Ab hier gelten wieder die allgemeinen Vorfahrtregeln.",
+  "explanation": "Ende der Vorfahrtstraße. Raute durchgestrichen = Vorfahrt vorbei.",
   "rule": "Ende der Vorfahrtstraße: Ab hier gelten wieder die allgemeinen Vorfahrtregeln.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Vorfahrt“, nicht hier.",
@@ -7482,7 +8103,7 @@
    "Dem Verkehr auf der kreuzenden Straße Vorfahrt gewähren; anhalten nur, wenn nötig."
   ],
   "correct_index": 0,
-  "explanation": "Vorrang des Gegenverkehrs: An der Engstelle dem Gegenverkehr Vorrang gewähren.",
+  "explanation": "Vorrang des Gegenverkehrs. Dein Pfeil ist hier der, der warten muss: rundes Schild = Pflicht.",
   "rule": "Vorrang des Gegenverkehrs: An der Engstelle dem Gegenverkehr Vorrang gewähren.",
   "option_notes": [
    "Richtig. An der Engstelle dem Gegenverkehr Vorrang gewähren.",
@@ -7540,7 +8161,7 @@
    "Ab hier gelten wieder die allgemeinen Vorfahrtregeln."
   ],
   "correct_index": 0,
-  "explanation": "Vorrang vor dem Gegenverkehr: An der Engstelle darfst du vor dem Gegenverkehr fahren.",
+  "explanation": "Vorrang vor dem Gegenverkehr. Blaues Quadrat = du darfst zuerst.",
   "rule": "Vorrang vor dem Gegenverkehr: An der Engstelle darfst du vor dem Gegenverkehr fahren.",
   "option_notes": [
    "Richtig. An der Engstelle darfst du vor dem Gegenverkehr fahren.",
@@ -7598,7 +8219,7 @@
    "An der Haltlinie vollständig anhalten und Vorfahrt gewähren."
   ],
   "correct_index": 0,
-  "explanation": "Andreaskreuz: Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
+  "explanation": "Andreaskreuz. Kreuz am Gleis = die Bahn zuerst.",
   "rule": "Andreaskreuz: Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
   "option_notes": [
    "Richtig. Dem Schienenverkehr Vorrang gewähren; hier nicht parken, wenn dadurch das Kreuz verdeckt wird.",
@@ -7656,7 +8277,7 @@
    "Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang."
   ],
   "correct_index": 0,
-  "explanation": "Gefahrstelle: Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen.",
+  "explanation": "Gefahrstelle. Ausrufezeichen = Zusatzschild lesen.",
   "rule": "Gefahrstelle: Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen.",
   "option_notes": [
    "Richtig. Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen.",
@@ -7714,7 +8335,7 @@
    "An der nächsten Kreuzung gilt rechts vor links."
   ],
   "correct_index": 3,
-  "explanation": "Kreuzung mit Vorfahrt von rechts: An der nächsten Kreuzung gilt rechts vor links.",
+  "explanation": "Kreuzung mit Vorfahrt von rechts. Schräges Kreuz = rechts vor links.",
   "rule": "Kreuzung mit Vorfahrt von rechts: An der nächsten Kreuzung gilt rechts vor links.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Seitenwind“, nicht hier.",
@@ -7772,7 +8393,7 @@
    "Mit kreuzenden oder einfahrenden Radfahrern rechnen."
   ],
   "correct_index": 0,
-  "explanation": "Kurve (rechts): Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern.",
+  "explanation": "Kurve (rechts). Pfeilrichtung = Kurvenrichtung.",
   "rule": "Kurve (rechts): Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern.",
   "option_notes": [
    "Richtig. Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern.",
@@ -7830,7 +8451,7 @@
    "Es folgen mehrere Kurven, die erste nach rechts."
   ],
   "correct_index": 3,
-  "explanation": "Doppelkurve (zunächst rechts): Es folgen mehrere Kurven, die erste nach rechts.",
+  "explanation": "Doppelkurve (zunächst rechts). Der untere Knick zeigt die erste Kurve.",
   "rule": "Doppelkurve (zunächst rechts): Es folgen mehrere Kurven, die erste nach rechts.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Radverkehr“, nicht hier.",
@@ -7888,7 +8509,7 @@
    "Die Fahrbahn wird auf beiden Seiten schmaler."
   ],
   "correct_index": 1,
-  "explanation": "Gefälle: Starkes Gefälle: rechtzeitig einen niedrigeren Gang wählen.",
+  "explanation": "Gefälle. Linie fällt nach rechts = bergab.",
   "rule": "Gefälle: Starkes Gefälle: rechtzeitig einen niedrigeren Gang wählen.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Unebene Fahrbahn“, nicht hier.",
@@ -7946,7 +8567,7 @@
    "Die Fahrbahn wird ab hier in beiden Richtungen befahren."
   ],
   "correct_index": 1,
-  "explanation": "Steigung: Starke Steigung: rechtzeitig zurückschalten.",
+  "explanation": "Steigung. Linie steigt nach rechts = bergauf.",
   "rule": "Steigung: Starke Steigung: rechtzeitig zurückschalten.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Seitenwind“, nicht hier.",
@@ -8004,7 +8625,7 @@
    "Die Fahrbahn wird auf der rechten Seite schmaler."
   ],
   "correct_index": 0,
-  "explanation": "Unebene Fahrbahn: Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
+  "explanation": "Unebene Fahrbahn. Zwei Hügel = holprig.",
   "rule": "Unebene Fahrbahn: Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
   "option_notes": [
    "Richtig. Fahrbahnschäden oder Bodenwellen: langsamer fahren, Lenkrad gut festhalten.",
@@ -8062,7 +8683,7 @@
    "Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken."
   ],
   "correct_index": 3,
-  "explanation": "Schleuder- oder Rutschgefahr: Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken.",
+  "explanation": "Schleuder- oder Rutschgefahr. Schlangenlinien = das Auto rutscht.",
   "rule": "Schleuder- oder Rutschgefahr: Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Verengte Fahrbahn“, nicht hier.",
@@ -8120,7 +8741,7 @@
    "Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen."
   ],
   "correct_index": 0,
-  "explanation": "Seitenwind: Mit plötzlichem Seitenwind rechnen und gegensteuern.",
+  "explanation": "Seitenwind. Windsack = Lenkrad fest.",
   "rule": "Seitenwind: Mit plötzlichem Seitenwind rechnen und gegensteuern.",
   "option_notes": [
    "Richtig. Mit plötzlichem Seitenwind rechnen und gegensteuern.",
@@ -8178,7 +8799,7 @@
    "Die Fahrbahn wird auf beiden Seiten schmaler."
   ],
   "correct_index": 3,
-  "explanation": "Verengte Fahrbahn: Die Fahrbahn wird auf beiden Seiten schmaler.",
+  "explanation": "Verengte Fahrbahn. Beide Linien rücken nach innen.",
   "rule": "Verengte Fahrbahn: Die Fahrbahn wird auf beiden Seiten schmaler.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Lichtzeichenanlage“, nicht hier.",
@@ -8236,7 +8857,7 @@
    "Vor einer Gefahr, die ein Zusatzzeichen näher erklärt; Tempo anpassen."
   ],
   "correct_index": 1,
-  "explanation": "Einseitig verengte Fahrbahn (rechts): Die Fahrbahn wird auf der rechten Seite schmaler.",
+  "explanation": "Einseitig verengte Fahrbahn (rechts). Nur die geknickte Seite wird eng.",
   "rule": "Einseitig verengte Fahrbahn (rechts): Die Fahrbahn wird auf der rechten Seite schmaler.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Unebene Fahrbahn“, nicht hier.",
@@ -8294,7 +8915,7 @@
    "Starke Steigung: rechtzeitig zurückschalten."
   ],
   "correct_index": 1,
-  "explanation": "Arbeitsstelle: Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen.",
+  "explanation": "Arbeitsstelle. Mann mit Schaufel = Baustelle.",
   "rule": "Arbeitsstelle: Baustelle: mit Arbeitern, Hindernissen und verengten Fahrstreifen rechnen.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Doppelkurve (zunächst rechts)“, nicht hier.",
@@ -8352,7 +8973,7 @@
    "Die Fahrbahn wird auf der rechten Seite schmaler."
   ],
   "correct_index": 0,
-  "explanation": "Stau: Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.",
+  "explanation": "Stau. Autos hintereinander = Stauende.",
   "rule": "Stau: Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.",
   "option_notes": [
    "Richtig. Mit stehenden Fahrzeugen rechnen; Bremsbereitschaft herstellen.",
@@ -8410,7 +9031,7 @@
    "Die Fahrbahn wird ab hier in beiden Richtungen befahren."
   ],
   "correct_index": 3,
-  "explanation": "Gegenverkehr: Die Fahrbahn wird ab hier in beiden Richtungen befahren.",
+  "explanation": "Gegenverkehr. Zwei Pfeile = es kommt dir jemand entgegen.",
   "rule": "Gegenverkehr: Die Fahrbahn wird ab hier in beiden Richtungen befahren.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Bahnübergang“, nicht hier.",
@@ -8468,7 +9089,7 @@
    "Es folgt eine Ampel, die man eventuell spät sieht."
   ],
   "correct_index": 3,
-  "explanation": "Lichtzeichenanlage: Es folgt eine Ampel, die man eventuell spät sieht.",
+  "explanation": "Lichtzeichenanlage. Drei Lichter = Ampel voraus.",
   "rule": "Lichtzeichenanlage: Es folgt eine Ampel, die man eventuell spät sieht.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Arbeitsstelle“, nicht hier.",
@@ -8526,7 +9147,7 @@
    "Mit Fußgängern auf oder an der Fahrbahn rechnen."
   ],
   "correct_index": 3,
-  "explanation": "Fußgänger: Mit Fußgängern auf oder an der Fahrbahn rechnen.",
+  "explanation": "Fußgänger. Dreieck warnt, blaues Quadrat zeigt den Überweg.",
   "rule": "Fußgänger: Mit Fußgängern auf oder an der Fahrbahn rechnen.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Stau“, nicht hier.",
@@ -8584,7 +9205,7 @@
    "Vor einer gefährlichen Rechtskurve die Geschwindigkeit verringern."
   ],
   "correct_index": 1,
-  "explanation": "Kinder: Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein.",
+  "explanation": "Kinder. Kinder = Fuß über der Bremse.",
   "rule": "Kinder: Mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen: bremsbereit sein.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Stau“, nicht hier.",
@@ -8642,7 +9263,7 @@
    "Bei Nässe oder Schmutz besteht Schleudergefahr: nicht stark bremsen oder ruckartig lenken."
   ],
   "correct_index": 0,
-  "explanation": "Radverkehr: Mit kreuzenden oder einfahrenden Radfahrern rechnen.",
+  "explanation": "Radverkehr. Rad im Dreieck = Warnung, im Kreis = Regel.",
   "rule": "Radverkehr: Mit kreuzenden oder einfahrenden Radfahrern rechnen.",
   "option_notes": [
    "Richtig. Mit kreuzenden oder einfahrenden Radfahrern rechnen.",
@@ -8700,7 +9321,7 @@
    "Mit kreuzenden oder einfahrenden Radfahrern rechnen."
   ],
   "correct_index": 2,
-  "explanation": "Wildwechsel: Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
+  "explanation": "Wildwechsel. Ein Reh kommt selten allein.",
   "rule": "Wildwechsel: Mit Wild rechnen, besonders in der Dämmerung; Tempo verringern und nicht ausweichen, sondern bremsen.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Seitenwind“, nicht hier.",
@@ -8758,7 +9379,7 @@
    "Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang."
   ],
   "correct_index": 3,
-  "explanation": "Bahnübergang: Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang.",
+  "explanation": "Bahnübergang. Zug im Dreieck = Gleis voraus.",
   "rule": "Bahnübergang: Es folgt ein Bahnübergang; auch wenn keine Schranke da ist, hat die Bahn Vorrang.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Doppelkurve (zunächst rechts)“, nicht hier.",
@@ -8816,7 +9437,7 @@
    "Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden."
   ],
   "correct_index": 2,
-  "explanation": "Verbot für Fahrzeuge aller Art: Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.",
+  "explanation": "Verbot für Fahrzeuge aller Art. Leerer Kreis = für alle Fahrzeuge zu.",
   "rule": "Verbot für Fahrzeuge aller Art: Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Verbot für Fußgänger“, nicht hier.",
@@ -8874,7 +9495,7 @@
    "Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren."
   ],
   "correct_index": 3,
-  "explanation": "Verbot für Kraftwagen: Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren.",
+  "explanation": "Verbot für Kraftwagen. Was im roten Kreis steht, bleibt draußen.",
   "rule": "Verbot für Kraftwagen: Verboten für Kraftwagen und andere mehrspurige Kraftfahrzeuge; einspurige Krafträder dürfen fahren.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Tatsächliche Masse“, nicht hier.",
@@ -8932,7 +9553,7 @@
    "Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben."
   ],
   "correct_index": 0,
-  "explanation": "Verbot für Kraftfahrzeuge über 3,5 t: Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
+  "explanation": "Verbot für Kraftfahrzeuge über 3,5 t. Lkw im Kreis = über 3,5 t nicht.",
   "rule": "Verbot für Kraftfahrzeuge über 3,5 t: Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
   "option_notes": [
    "Richtig. Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse.",
@@ -8990,7 +9611,7 @@
    "Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es."
   ],
   "correct_index": 2,
-  "explanation": "Verbot für Radverkehr: Radfahrer dürfen hier nicht fahren.",
+  "explanation": "Verbot für Radverkehr. Roter Rand = Rad verboten, blau = Radweg.",
   "rule": "Verbot für Radverkehr: Radfahrer dürfen hier nicht fahren.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Verbot für Kraftwagen“, nicht hier.",
@@ -9048,7 +9669,7 @@
    "Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren."
   ],
   "correct_index": 3,
-  "explanation": "Verbot für Krafträder: Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren.",
+  "explanation": "Verbot für Krafträder. Nur das abgebildete Fahrzeug ist gemeint.",
   "rule": "Verbot für Krafträder: Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Verbot für Radverkehr“, nicht hier.",
@@ -9106,7 +9727,7 @@
    "Verboten für Kraftfahrzeuge über 3,5 t zulässiger Gesamtmasse, ausgenommen Pkw und Busse."
   ],
   "correct_index": 1,
-  "explanation": "Verbot für Fußgänger: Fußgänger dürfen diesen Weg nicht benutzen.",
+  "explanation": "Verbot für Fußgänger. Roter Rand = zu Fuß verboten.",
   "rule": "Verbot für Fußgänger: Fußgänger dürfen diesen Weg nicht benutzen.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Tatsächliche Breite“, nicht hier.",
@@ -9164,7 +9785,7 @@
    "Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden."
   ],
   "correct_index": 1,
-  "explanation": "Verbot für Kraftfahrzeuge: Verboten für Krafträder und mehrspurige Kraftfahrzeuge.",
+  "explanation": "Verbot für Kraftfahrzeuge. Motorrad und Auto = alles mit Motor.",
   "rule": "Verbot für Kraftfahrzeuge: Verboten für Krafträder und mehrspurige Kraftfahrzeuge.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Verbot für Kraftfahrzeuge über 3,5 t“, nicht hier.",
@@ -9222,7 +9843,7 @@
    "Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden."
   ],
   "correct_index": 1,
-  "explanation": "Tatsächliche Masse: Verboten für Fahrzeuge, deren tatsächliche Masse mit Ladung über dem Wert liegt.",
+  "explanation": "Tatsächliche Masse. Zählt das wirkliche Gewicht, nicht der Fahrzeugschein.",
   "rule": "Tatsächliche Masse: Verboten für Fahrzeuge, deren tatsächliche Masse mit Ladung über dem Wert liegt.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Verbot für Radverkehr“, nicht hier.",
@@ -9280,7 +9901,7 @@
    "Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben."
   ],
   "correct_index": 0,
-  "explanation": "Tatsächliche Breite: Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
+  "explanation": "Tatsächliche Breite. Pfeile links und rechts = Breite.",
   "rule": "Tatsächliche Breite: Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
   "option_notes": [
    "Richtig. Verboten für Fahrzeuge, die einschließlich Ladung breiter sind als angegeben.",
@@ -9338,7 +9959,7 @@
    "Radfahrer dürfen hier nicht fahren."
   ],
   "correct_index": 0,
-  "explanation": "Tatsächliche Höhe: Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
+  "explanation": "Tatsächliche Höhe. Pfeile oben und unten = Höhe, auch Dachbox mitrechnen.",
   "rule": "Tatsächliche Höhe: Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
   "option_notes": [
    "Richtig. Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben.",
@@ -9396,7 +10017,7 @@
    "Verboten für Fahrzeuge, die einschließlich Ladung höher sind als angegeben."
   ],
   "correct_index": 2,
-  "explanation": "Verbot der Einfahrt: In diese Fahrbahn darf von dieser Seite nicht eingefahren werden.",
+  "explanation": "Verbot der Einfahrt. Weißer Balken = falsche Seite der Einbahnstraße.",
   "rule": "Verbot der Einfahrt: In diese Fahrbahn darf von dieser Seite nicht eingefahren werden.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Tatsächliche Breite“, nicht hier.",
@@ -9454,7 +10075,7 @@
    "Wenden ist hier verboten, Linksabbiegen bleibt erlaubt."
   ],
   "correct_index": 3,
-  "explanation": "Verbot des Wendens: Wenden ist hier verboten, Linksabbiegen bleibt erlaubt.",
+  "explanation": "Verbot des Wendens. Nur der U-Pfeil ist gestrichen.",
   "rule": "Verbot des Wendens: Wenden ist hier verboten, Linksabbiegen bleibt erlaubt.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Tatsächliche Höhe“, nicht hier.",
@@ -9512,7 +10133,7 @@
    "Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden."
   ],
   "correct_index": 1,
-  "explanation": "Verbot des Unterschreitens des Mindestabstandes: Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
+  "explanation": "Verbot des Unterschreitens des Mindestabstandes. Zahl zwischen zwei Fahrzeugen = Abstand.",
   "rule": "Verbot des Unterschreitens des Mindestabstandes: Kraftfahrzeuge über 3,5 t und Zugmaschinen müssen mindestens den angegebenen Abstand halten.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Verbot für Krafträder“, nicht hier.",
@@ -9570,7 +10191,7 @@
    "Motorräder, Kleinkrafträder und Mofas dürfen hier nicht fahren."
   ],
   "correct_index": 1,
-  "explanation": "Überholverbot für Kraftfahrzeuge aller Art: Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.",
+  "explanation": "Überholverbot für Kraftfahrzeuge aller Art. Rotes Auto links = Überholen verboten.",
   "rule": "Überholverbot für Kraftfahrzeuge aller Art: Mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen dürfen nicht überholt werden.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Verbot für Kraftwagen“, nicht hier.",
@@ -9628,7 +10249,7 @@
    "Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es."
   ],
   "correct_index": 3,
-  "explanation": "Überholverbot für Kraftfahrzeuge über 3,5 t: Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es.",
+  "explanation": "Überholverbot für Kraftfahrzeuge über 3,5 t. Rot ist der Lkw: Nur er ist gemeint.",
   "rule": "Überholverbot für Kraftfahrzeuge über 3,5 t: Lkw über 3,5 t dürfen nicht überholen, Pkw dürfen es.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Tatsächliche Höhe“, nicht hier.",
@@ -9686,7 +10307,7 @@
    "Kein Fahrzeug darf hier einfahren; Schieben von Rädern ist erlaubt."
   ],
   "correct_index": 2,
-  "explanation": "Ende des Überholverbots: Ab hier darf wieder überholt werden, wenn die Lage es zulässt.",
+  "explanation": "Ende des Überholverbots. Grau und durchgestrichen = aufgehoben.",
   "rule": "Ende des Überholverbots: Ab hier darf wieder überholt werden, wenn die Lage es zulässt.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Ende sämtlicher Streckenverbote“, nicht hier.",
@@ -9744,7 +10365,7 @@
    "Alle vorherigen Tempolimits und Überholverbote auf der Strecke enden."
   ],
   "correct_index": 3,
-  "explanation": "Ende sämtlicher Streckenverbote: Alle vorherigen Tempolimits und Überholverbote auf der Strecke enden.",
+  "explanation": "Ende sämtlicher Streckenverbote. Weiß mit Strichen = alles aufgehoben.",
   "rule": "Ende sämtlicher Streckenverbote: Alle vorherigen Tempolimits und Überholverbote auf der Strecke enden.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Verbot für Kraftfahrzeuge über 3,5 t“, nicht hier.",
@@ -9802,7 +10423,7 @@
    "Höchstens 30 km/h, auch bei guten Verhältnissen."
   ],
   "correct_index": 3,
-  "explanation": "Zulässige Höchstgeschwindigkeit 30 km/h: Höchstens 30 km/h, auch bei guten Verhältnissen.",
+  "explanation": "Zulässige Höchstgeschwindigkeit 30 km/h. Roter Rand = Obergrenze.",
   "rule": "Zulässige Höchstgeschwindigkeit 30 km/h: Höchstens 30 km/h, auch bei guten Verhältnissen.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Vorgeschriebene Mindestgeschwindigkeit“, nicht hier.",
@@ -9860,7 +10481,7 @@
    "Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf."
   ],
   "correct_index": 2,
-  "explanation": "Zulässige Höchstgeschwindigkeit 50 km/h: Höchstens 50 km/h, auch bei guten Verhältnissen.",
+  "explanation": "Zulässige Höchstgeschwindigkeit 50 km/h. Zahl im roten Ring nie überschreiten.",
   "rule": "Zulässige Höchstgeschwindigkeit 50 km/h: Höchstens 50 km/h, auch bei guten Verhältnissen.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Ende der zulässigen Höchstgeschwindigkeit“, nicht hier.",
@@ -9918,7 +10539,7 @@
    "Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf."
   ],
   "correct_index": 2,
-  "explanation": "Beginn einer Tempo-30-Zone: In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
+  "explanation": "Beginn einer Tempo-30-Zone. ZONE = gilt bis zum Endeschild, nicht nur bis zur Kreuzung.",
   "rule": "Beginn einer Tempo-30-Zone: In der ganzen Zone höchstens 30 km/h; an Kreuzungen gilt meist rechts vor links.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Ende der zulässigen Höchstgeschwindigkeit“, nicht hier.",
@@ -9976,7 +10597,7 @@
    "Höchstens 50 km/h, auch bei guten Verhältnissen."
   ],
   "correct_index": 1,
-  "explanation": "Vorgeschriebene Mindestgeschwindigkeit: Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf.",
+  "explanation": "Vorgeschriebene Mindestgeschwindigkeit. Blau = mindestens, Rot = höchstens.",
   "rule": "Vorgeschriebene Mindestgeschwindigkeit: Hier darf nur fahren, wer mindestens 30 km/h schnell fahren kann und darf.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Beginn einer Tempo-30-Zone“, nicht hier.",
@@ -10034,7 +10655,7 @@
    "Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen."
   ],
   "correct_index": 3,
-  "explanation": "Ende der zulässigen Höchstgeschwindigkeit: Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
+  "explanation": "Ende der zulässigen Höchstgeschwindigkeit. Graue Zahl mit Strichen = Limit vorbei.",
   "rule": "Ende der zulässigen Höchstgeschwindigkeit: Das Tempolimit 60 endet; es gelten wieder die allgemeinen Grenzen.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Zulässige Höchstgeschwindigkeit 30 km/h“, nicht hier.",
@@ -10092,7 +10713,7 @@
    "Auf der Fahrbahn darf man hier nicht halten, auch nicht kurz."
   ],
   "correct_index": 3,
-  "explanation": "Absolutes Haltverbot: Auf der Fahrbahn darf man hier nicht halten, auch nicht kurz.",
+  "explanation": "Absolutes Haltverbot. Zwei Striche = gar nicht halten.",
   "rule": "Absolutes Haltverbot: Auf der Fahrbahn darf man hier nicht halten, auch nicht kurz.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Parken“, nicht hier.",
@@ -10150,7 +10771,7 @@
    "Hier darf geparkt werden; Zusatzzeichen können es einschränken."
   ],
   "correct_index": 0,
-  "explanation": "Eingeschränktes Haltverbot: Halten höchstens 3 Minuten, länger nur zum Ein- und Aussteigen oder Be- und Entladen.",
+  "explanation": "Eingeschränktes Haltverbot. Ein Strich = kurz halten geht noch.",
   "rule": "Eingeschränktes Haltverbot: Halten höchstens 3 Minuten, länger nur zum Ein- und Aussteigen oder Be- und Entladen.",
   "option_notes": [
    "Richtig. Halten höchstens 3 Minuten, länger nur zum Ein- und Aussteigen oder Be- und Entladen.",
@@ -10208,7 +10829,7 @@
    "Auf der Fahrbahn darf man hier nicht halten, auch nicht kurz."
   ],
   "correct_index": 1,
-  "explanation": "Parken: Hier darf geparkt werden; Zusatzzeichen können es einschränken.",
+  "explanation": "Parken. Weißes P auf Blau = Parken erlaubt.",
   "rule": "Parken: Hier darf geparkt werden; Zusatzzeichen können es einschränken.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Eingeschränktes Haltverbot“, nicht hier.",
@@ -10266,7 +10887,7 @@
    "Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken."
   ],
   "correct_index": 0,
-  "explanation": "Vorgeschriebene Fahrtrichtung rechts: Hier darf nur nach rechts gefahren werden.",
+  "explanation": "Vorgeschriebene Fahrtrichtung rechts. Weißer Pfeil auf Blau = du musst.",
   "rule": "Vorgeschriebene Fahrtrichtung rechts: Hier darf nur nach rechts gefahren werden.",
   "option_notes": [
    "Richtig. Hier darf nur nach rechts gefahren werden.",
@@ -10324,7 +10945,7 @@
    "Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht."
   ],
   "correct_index": 2,
-  "explanation": "Vorgeschriebene Fahrtrichtung geradeaus oder rechts: Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
+  "explanation": "Vorgeschriebene Fahrtrichtung geradeaus oder rechts. Was nicht gezeigt wird, ist verboten.",
   "rule": "Vorgeschriebene Fahrtrichtung geradeaus oder rechts: Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Radweg“, nicht hier.",
@@ -10382,7 +11003,7 @@
    "Nur geradeaus oder rechts; Linksabbiegen und Wenden sind verboten."
   ],
   "correct_index": 1,
-  "explanation": "Kreisverkehr: Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.",
+  "explanation": "Kreisverkehr. Rein ohne Blinker, raus mit Blinker.",
   "rule": "Kreisverkehr: Rechts herum einfahren; mit Zeichen 205 hat der Verkehr im Kreis Vorfahrt. Beim Verlassen blinken, beim Einfahren nicht.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Gemeinsamer Geh- und Radweg“, nicht hier.",
@@ -10440,7 +11061,7 @@
    "Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken."
   ],
   "correct_index": 1,
-  "explanation": "Rechts vorbei: An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
+  "explanation": "Rechts vorbei. Pfeil zeigt die Seite, auf der du vorbeifährst.",
   "rule": "Rechts vorbei: An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Gemeinsamer Geh- und Radweg“, nicht hier.",
@@ -10498,7 +11119,7 @@
    "An der Verkehrsinsel oder dem Hindernis rechts vorbeifahren."
   ],
   "correct_index": 2,
-  "explanation": "Radweg: Radfahrer müssen ihn benutzen, andere dürfen es nicht.",
+  "explanation": "Radweg. Blaues Rad = nur Räder.",
   "rule": "Radweg: Radfahrer müssen ihn benutzen, andere dürfen es nicht.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Vorgeschriebene Fahrtrichtung rechts“, nicht hier.",
@@ -10556,7 +11177,7 @@
    "Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen."
   ],
   "correct_index": 0,
-  "explanation": "Gehweg: Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken.",
+  "explanation": "Gehweg. Blau mit Fußgänger = Gehweg.",
   "rule": "Gehweg: Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken.",
   "option_notes": [
    "Richtig. Nur für Fußgänger; mit dem Auto darf man hier nicht halten oder parken.",
@@ -10614,7 +11235,7 @@
    "Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht."
   ],
   "correct_index": 3,
-  "explanation": "Gemeinsamer Geh- und Radweg: Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht.",
+  "explanation": "Gemeinsamer Geh- und Radweg. Beide in einem Kreis = teilen.",
   "rule": "Gemeinsamer Geh- und Radweg: Fußgänger und Radfahrer benutzen den Weg gemeinsam und nehmen Rücksicht.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Kreisverkehr“, nicht hier.",
@@ -10672,7 +11293,7 @@
    "Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen."
   ],
   "correct_index": 3,
-  "explanation": "Bussonderfahrstreifen: Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen.",
+  "explanation": "Bussonderfahrstreifen. Bus auf Blau = Spur freihalten.",
   "rule": "Bussonderfahrstreifen: Nur für Linienbusse; andere Fahrzeuge nur mit Zusatzzeichen.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Gehweg“, nicht hier.",
@@ -10730,7 +11351,7 @@
    "Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können."
   ],
   "correct_index": 2,
-  "explanation": "Einbahnstraße: Die Straße darf nur in Pfeilrichtung befahren werden.",
+  "explanation": "Einbahnstraße. Rechteckiger Pfeil = Einbahnstraße.",
   "rule": "Einbahnstraße: Die Straße darf nur in Pfeilrichtung befahren werden.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Verkehrsberuhigter Bereich“, nicht hier.",
@@ -10788,7 +11409,7 @@
    "Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten."
   ],
   "correct_index": 1,
-  "explanation": "Ortstafel: Ab hier gelten die Regeln innerorts, in der Regel höchstens 50 km/h.",
+  "explanation": "Ortstafel. Gelbes Schild = Tempo 50 ohne weitere Zahl.",
   "rule": "Ortstafel: Ab hier gelten die Regeln innerorts, in der Regel höchstens 50 km/h.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Tunnel“, nicht hier.",
@@ -10846,7 +11467,7 @@
    "Die Straße darf nur in Pfeilrichtung befahren werden."
   ],
   "correct_index": 2,
-  "explanation": "Verkehrsberuhigter Bereich: Schrittgeschwindigkeit; Kinder dürfen überall spielen, Parken nur in markierten Flächen.",
+  "explanation": "Verkehrsberuhigter Bereich. Spielendes Kind = Schritttempo.",
   "rule": "Verkehrsberuhigter Bereich: Schrittgeschwindigkeit; Kinder dürfen überall spielen, Parken nur in markierten Flächen.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Ende der Autobahn“, nicht hier.",
@@ -10904,7 +11525,7 @@
    "Die Straße hat für Fahrzeuge keine Weiterfahrt."
   ],
   "correct_index": 0,
-  "explanation": "Tunnel: Abblendlicht einschalten; im Tunnel nicht wenden.",
+  "explanation": "Tunnel. Tunnel = Licht an, auch am Tag.",
   "rule": "Tunnel: Abblendlicht einschalten; im Tunnel nicht wenden.",
   "option_notes": [
    "Richtig. Abblendlicht einschalten; im Tunnel nicht wenden.",
@@ -10962,7 +11583,7 @@
    "Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen."
   ],
   "correct_index": 0,
-  "explanation": "Autobahn: Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
+  "explanation": "Autobahn. Brücke über zwei Fahrbahnen = Autobahn.",
   "rule": "Autobahn: Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
   "option_notes": [
    "Richtig. Beginn der Autobahn: Wenden, Rückwärtsfahren und Halten sind verboten.",
@@ -11020,7 +11641,7 @@
    "Die Straße hat für Fahrzeuge keine Weiterfahrt."
   ],
   "correct_index": 2,
-  "explanation": "Ende der Autobahn: Die Autobahnregeln enden; mit Gegenverkehr und Kreuzungen rechnen.",
+  "explanation": "Ende der Autobahn. Roter Strich = Autobahn vorbei.",
   "rule": "Ende der Autobahn: Die Autobahnregeln enden; mit Gegenverkehr und Kreuzungen rechnen.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Ortstafel“, nicht hier.",
@@ -11078,7 +11699,7 @@
    "Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen."
   ],
   "correct_index": 2,
-  "explanation": "Kraftfahrstraße: Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
+  "explanation": "Kraftfahrstraße. Weißes Auto auf Blau = nur schnelle Kfz.",
   "rule": "Kraftfahrstraße: Nur für Kraftfahrzeuge, die mehr als 60 km/h fahren können.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Sackgasse“, nicht hier.",
@@ -11136,7 +11757,7 @@
    "Abblendlicht einschalten; im Tunnel nicht wenden."
   ],
   "correct_index": 0,
-  "explanation": "Fußgängerüberweg: Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
+  "explanation": "Fußgängerüberweg. Blaues Quadrat = hier haben Fußgänger Vorrang.",
   "rule": "Fußgängerüberweg: Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
   "option_notes": [
    "Richtig. Fußgängern, die erkennbar überqueren wollen, das Überqueren ermöglichen; auf dem Überweg nicht überholen.",
@@ -11194,7 +11815,7 @@
    "Die Straße hat für Fahrzeuge keine Weiterfahrt."
   ],
   "correct_index": 3,
-  "explanation": "Sackgasse: Die Straße hat für Fahrzeuge keine Weiterfahrt.",
+  "explanation": "Sackgasse. Roter Balken oben = hier geht es nicht weiter.",
   "rule": "Sackgasse: Die Straße hat für Fahrzeuge keine Weiterfahrt.",
   "option_notes": [
    "Falsch. Das gilt bei dem Zeichen „Kraftfahrstraße“, nicht hier.",

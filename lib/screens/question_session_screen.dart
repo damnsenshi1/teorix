@@ -420,7 +420,7 @@ class _QuestionSessionScreenState extends State<QuestionSessionScreen> {
                 const SizedBox(height: 18),
               ] else
                 const SizedBox(height: 18),
-              Text(q.text, style: const TextStyle(fontSize: 20, height: 1.35, fontWeight: FontWeight.w900)),
+              Text(q.text, style: TextStyle(fontSize: q.tags.contains('kavsak') ? 17 : 20, height: 1.35, fontWeight: FontWeight.w900)),
             ])),
             const SizedBox(height: 14),
             ...List.generate(q.options.length, (i) => _option(q, i, selected, showFeedback)),

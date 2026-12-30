@@ -1,0 +1,239 @@
+@ gb_alert_01 | medium
+? You are about to pass a row of parked cars. In which order should you act?
++ Mirrors, signal if needed, then move out = Correct: you know what is behind before you change position.
+- Move out first, then check that nobody is alongside you = Wrong: a cyclist or motorcyclist could already be next to you.
+- Signal, move out, then check the mirrors = Wrong: a signal does not tell you whether the space is free.
+> Passing parked cars is a hazard, so it needs the full routine even at low speed.
+! Use your mirrors frequently, and in good time before you signal or change direction or speed.
+* Look, tell, then move.
+# Highway Code rules 159, 161
+
+@ gb_alert_02 | medium
+? You are following your sat nav and it tells you to turn right into a road with a 'No entry' sign. What should you do?
++ Obey the sign and find another route = Correct: signs on the road always override the device.
+- Turn right slowly, because the sat nav has newer information than the sign = Wrong: map data can be old or simply mistaken.
+- Stop in the junction and reset the device = Wrong: stopping there blocks traffic and distracts you.
+> The driver stays responsible, whatever the device says.
+! You must obey all traffic signs giving orders, and must not rely on driver assistance systems.
+* Signs beat sat navs.
+# Highway Code rules 109, 150
+
+@ gb_alert_03 | medium
+? You have planned a drive straight after a night shift. What is the safest choice?
++ Sleep first and drive later = Correct: being awake all night slows your reactions much as alcohol does.
+- Drive with the window open and the radio on loud = Wrong: these may distract you, but they do not remove tiredness.
+- Drive faster so that you get home before you feel sleepy = Wrong: speed adds danger and does nothing for tiredness.
+> Most sleep-related crashes happen when drivers ignore early signs.
+! Make sure that you are fit to drive, and do not begin a journey if you are tired.
+* Sleep is the only cure for sleepiness.
+# Highway Code rule 91
+
+@ gb_att_02 | hard
+? You are driving at 60 mph. About how many metres do you travel in the two-second gap?
++ 54 metres = Correct: 60 mph is about 27 metres per second, so two seconds is about 54.
+- 18 metres = Wrong: this is only the thinking distance at 60 mph.
+- 120 metres = Wrong: you would need to travel at well over 130 mph.
+> The overall stopping distance at 60 mph is 73 metres, so two seconds is a minimum, not a target.
+! Allow at least a two-second gap on high-speed roads, and never less than the thinking distance.
+* 60 mph is 27 metres every second.
+# Highway Code rule 126
+
+@ gb_att_03 | medium
+? You hear a siren but cannot see the emergency vehicle. What should you do first?
++ Stay calm, check mirrors and look around = Correct: you need to know where it is before you react.
+- Brake hard and stop exactly where you are = Wrong: a sudden stop can cause a collision and block the way.
+- Speed up to clear the road for it = Wrong: you might drive into its path at the next junction.
+> Once you see it, take suitable action to let it pass without breaking any rules yourself.
+! Look and listen for emergency vehicles, do not panic, and consider their route.
+* Find it, then let it by.
+# Highway Code rule 219
+
+@ gb_veh_01 | medium
+? Your car pulls to one side whenever you brake. What should you do?
++ Have the brakes checked as soon as possible = Correct: uneven braking can make you swerve in an emergency.
+- Hold the steering wheel tighter and carry on for a few weeks = Wrong: the fault gets worse and you may lose control.
+- Pump more air into the tyre on that side = Wrong: guessing at pressure does not repair a brake fault.
+> A seized caliper or worn pad on one side is a common reason.
+! Brakes must be kept in good working order, and faults should be put right by a qualified mechanic.
+* Pulls when braking means brakes first.
+# Highway Code rule 89, Annex 6
+
+@ gb_veh_03 | easy
+? You carry a heavy load on a roof rack. How does it change the way your car handles?
++ It becomes less stable in bends and wind = Correct: weight up high raises the centre of gravity.
+- It grips the road better because the extra weight presses it down = Wrong: weight on the roof makes it lean more, not grip more.
+- It stops in a shorter distance = Wrong: a heavier car normally needs more distance to stop.
+> Take the rack off when you do not need it; it also uses extra fuel.
+! Loads must be secured, must not stick out dangerously, and must not overload the vehicle.
+* High load, slow bends.
+# Highway Code rule 98
+
+@ gb_marg_01 | medium
+? You are driving at 20 mph. What is the typical overall stopping distance?
++ 12 metres = Correct: 6 metres thinking plus 6 metres braking.
+- 6 metres = Wrong: that is only the thinking part or only the braking part.
+- 23 metres = Wrong: that is the overall stopping distance at 30 mph.
+> Going from 20 to 30 mph almost doubles the distance you need.
+! Drive at a speed that will allow you to stop well within the distance you can see to be clear.
+* 20 is 12, 30 is 23.
+# Highway Code rule 126
+
+@ gb_marg_02 | medium
+? The outside temperature is close to freezing. A shaded bend looks wet but there has been no rain. What should you suspect?
++ Black ice = Correct: it is almost invisible and often forms in shade.
+- Fresh tar, which gives you extra grip = Wrong: assuming extra grip near freezing is dangerous.
+- Diesel, which is harmless at low speed = Wrong: spilled diesel is very slippery at any speed.
+> If the steering feels light and tyre noise drops, you may already be on ice.
+! Drive extremely carefully when the roads are icy, and avoid sudden actions.
+* Wet look, no rain: think ice.
+# Highway Code rules 230, 231
+
+@ gb_marg_03 | medium
+? You are braking for a sharp bend. When should most of the braking be finished?
++ Before you start to turn = Correct: the tyres then have their grip available for steering.
+- Halfway round, when you can see the exit = Wrong: braking and steering together can start a skid.
+- As you leave the bend = Wrong: at that point you should be accelerating gently.
+> Slow in, smooth out keeps the car balanced.
+! Before a bend, reduce your speed, take account of the road and weather, and be able to stop within the distance you can see.
+* Brake straight, then steer.
+# Highway Code rules 125, 160
+
+@ gb_haz_01 | medium
+? You see a wheelie bin lorry stopped on the left with nobody in sight. What hazard should you expect?
++ Workers stepping out from behind it = Correct: crews cross the road without always looking.
+- The lorry reversing at high speed towards you = Wrong: it may move, but people on foot are the more likely risk.
+- No hazard, as the crew must be inside = Wrong: the opposite is far more likely when it has stopped.
+> What you cannot see is often the real hazard.
+! Look out for people on foot around stationary vehicles, and slow down.
+* Stopped lorry, hidden people.
+# Highway Code rules 205, 206
+
+@ gb_haz_01 | medium
+? You are driving past a parked car and see its front wheels start to turn. What does this tell you?
++ It may be about to pull out = Correct: moving wheels often show this before any signal.
+- The driver has just parked and is locking the steering = Wrong: this is possible, but you must plan for the riskier case.
+- Nothing, because no indicator is flashing = Wrong: drivers do forget to signal.
+> Other clues are brake lights, exhaust smoke and a person in the driver's seat.
+! Try to anticipate what other road users might do, and be ready to slow down or stop.
+* Watch the wheels, not just the lights.
+# Highway Code rule 146
+
+@ gb_haz_03 | medium
+? You are stopped in a queue before a level crossing without barriers down or lights showing. The exit is full. What should you do?
++ Wait until there is room on the other side = Correct: you must never stop on the tracks.
+- Move onto the crossing, because the lights are off = Wrong: the lights can start while you are trapped there.
+- Drive round the queue on the right = Wrong: you would face oncoming traffic on a railway crossing.
+> A train cannot steer and may need more than a mile to stop.
+! Never drive onto a crossing until the road is clear on the other side.
+* Exit clear, then go.
+# Highway Code rule 291
+
+@ gb_vru_01 | medium
+? You want to turn right into a side road. A pedestrian has started to cross that road. What must you do?
++ Give way and wait = Correct: people already crossing have priority when you turn.
+- Turn in front of them if you can do it quickly = Wrong: this forces the pedestrian to stop or jump back.
+- Sound your horn so that they hurry up = Wrong: the horn is not for rushing people who have priority.
+> Look into the side road before you begin the turn, not halfway through it.
+! Give way to pedestrians crossing or waiting to cross a road into which or from which you are turning.
+* Turning means giving way to people on foot.
+# Highway Code rules H2, 170
+
+@ gb_vru_03 | medium
+? At a red light a cyclist stops on your left near the front of your car. The light turns green. What should you do?
++ Let the cyclist move off first = Correct: they may wobble or need more room when starting.
+- Pull away quickly to get ahead before the junction = Wrong: you could squeeze or cut across them.
+- Edge closer so they stay on the pavement side = Wrong: this takes away the space they need.
+> If you turn left, the cyclist going ahead has priority over you.
+! Give cyclists time and space, and do not cut across them when moving off or turning.
+* Bikes go first, you go second.
+# Highway Code rules H3, 178
+
+@ gb_otv_02 | medium
+? A tram approaches a junction showing a white vertical bar signal. What does this signal mean for you?
++ Nothing, it is only for the tram = Correct: tram drivers have their own separate signals.
+- You may go ahead, as it works like a green light = Wrong: your own lights may still be red.
+- All traffic must stop = Wrong: only your normal traffic lights tell you to stop.
+> A tram may therefore move while your light is still red.
+! Trams may have their own signals, which may give them permission to move when other traffic must wait.
+* White bar: tram only.
+# Highway Code rule 300 and tram signals
+
+@ gb_hand_02 | medium
+? On a steep downhill road your brakes begin to feel less effective. What should you have done earlier?
++ Selected a lower gear at the top = Correct: engine braking holds the speed and keeps the brakes cool.
+- Used the brakes lightly without a pause all the way down = Wrong: constant braking is what overheats them.
+- Put the car in neutral to rest the engine = Wrong: coasting removes engine braking and reduces control.
+> Overheated brakes fade, and only cooling brings them back.
+! On hills, a lower gear helps to control speed; brakes can overheat if used continuously.
+* Low gear down the hill.
+# Highway Code rule 160 and rule 122
+
+@ gb_hand_03 | medium
+? A main road has standing water and you cannot judge its depth. What is the best decision?
++ Turn round and take another route = Correct: even 30 cm of moving water can float a car.
+- Drive through fast, so the engine has no time to stall = Wrong: speed pushes water into the engine and causes aquaplaning.
+- Follow the car in front closely so you know the depth = Wrong: if it stops, you are stuck in the water behind it.
+> Most flood deaths on the road happen when drivers think they can get through.
+! Avoid the water if it is too deep; if you must go through, drive slowly in a low gear and test your brakes afterwards.
+* If in doubt, turn about.
+# Highway Code rule 121
+
+@ gb_mwy_01 | medium
+? You are in the left-hand lane of a motorway and see vehicles joining from a slip road. What is a helpful action?
++ Adjust speed or move over if safe = Correct: this gives joining traffic a gap without surprising anybody.
+- Brake hard to let every joining car in = Wrong: hard braking endangers the traffic behind you.
+- Close the gap so that nobody can push in = Wrong: this leaves joining drivers with nowhere to go.
+> Joining drivers must give way to you, but making room keeps everyone safer.
+! Motorway traffic has priority, and drivers joining should match speed and give way.
+* See the slip road, make a gap.
+# Highway Code rules 259, 264
+
+@ gb_mwy_03 | hard
+? Your car can still move but shows a red warning light on a smart motorway. Where should you try to go?
++ Next exit, services or emergency area = Correct: leaving the live lanes is the safest result.
+- The nearest gap beside the central reservation = Wrong: there is no safe space next to the fastest traffic.
+- Stop in the left lane at once with hazard lights on = Wrong: a live lane is the last resort when the car cannot move.
+> Emergency areas have orange surfaces and SOS phones.
+! If your vehicle develops a problem, leave at the next exit or pull into a service area; otherwise use a place of relative safety.
+* Keep moving to a refuge.
+# Highway Code rule 275
+
+@ gb_rotr_01 | medium
+? You leave a village and pass the national speed limit sign. The road is narrow and winding. How fast should you drive?
++ As fast as is safe there, often well below 60 = Correct: the limit is a maximum and not a target.
+- Exactly 60 mph, because slower driving is an offence there = Wrong: driving to the conditions is never an offence.
+- 70 mph, because the sign cancels all limits = Wrong: 70 applies to cars on dual carriageways and motorways only.
+> Most fatal crashes in Britain happen on country roads.
+! The speed limit is the absolute maximum and does not mean it is safe to drive at that speed in all conditions.
+* Limit is a ceiling, not a goal.
+# Highway Code rules 125, 154
+
+@ gb_rotr_05 | medium
+? You drop off a friend on a road with a cycle lane marked by a solid white line. May you stop in it?
++ No, not during its hours of operation = Correct: a stopped car forces cyclists into fast traffic.
+- Yes, if you stay in the car with the engine running = Wrong: staying in the car does not clear the lane.
+- Yes, if you use your hazard warning lights = Wrong: hazard lights never make illegal stopping legal.
+> Find a place a few metres further on where your friend can step out safely.
+! You must not drive or park in a cycle lane marked by a solid white line during its times of operation.
+* Solid line, no wheels.
+# Highway Code rule 140
+
+@ gb_doc_02 | medium
+? You lend your car to a friend. Which insurance question matters most before they drive?
++ Whether they are insured to drive your car = Correct: a policy often covers only the drivers it names.
+- Whether they have ever made a claim on their own home insurance = Wrong: home insurance has nothing to do with driving your car.
+- Whether your car has full breakdown cover = Wrong: breakdown cover is useful but not a legal requirement.
+> If they are not insured, both of you can be prosecuted.
+! To use a motor vehicle on the road, you must have valid insurance covering your use of it.
+* Ask the insurer before the keys change hands.
+# Highway Code Annex 3
+
+@ gb_inc_02 | medium
+? A car has crashed ahead and smoke is coming from its bonnet. People are inside and awake. What is most urgent?
++ Get them out and well away = Correct: fire is one of the few reasons to move people at once.
+- Open the bonnet fully to see where the smoke comes from = Wrong: air rushing in can make a fire flare up.
+- Wait for the fire service before you do anything = Wrong: a car can burn fiercely within minutes.
+> Call 999 as soon as everybody is at a safe distance.
+! Do not move casualties unless there is danger, such as fire or explosion.
+* Fire first, everything else second.
+# Highway Code rule 283, Annex 7

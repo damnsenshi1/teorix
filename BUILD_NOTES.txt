@@ -1,3 +1,15 @@
+TeoriX v1.7.0+30
+================
+- "Kim önce geçer?": 3B kavşaklarda sıra oyunu; kurallar ülkeye göre (TR, NL, DE, GB, Kaliforniya).
+- Soru sayısı (levha ve kavşak soruları dahil): TR 709, GB 580, US-CA 507, NL 496, DE 476. Toplam 2.768.
+  Sorular resmî kaynaklara göre yazıldı; dışarıdan bir uzman tarafından onaylanmadı.
+- Levha kütüphanesi: TR 86, NL 74, GB 72, DE 70, US-CA 66. Levhalar vektör çizim.
+- Bulut yedeği üç yönlü birleşir; iki cihazdaki ilerleme birbirini silmez.
+- Satın alma yalnız ödeyen hesaba bağlanır. Sunucu tarafı (supabase/migrations/20261230_play_tag_owner.sql
+  ve play-verify) ayrıca yayınlanmalıdır.
+- Uzaktan içerik yalnızca sürümü RemoteContentService.bundledVersion'dan büyükse kullanılır.
+
+
 TeoriX v1.2.0+12 — GLOBAL ZERO-COST FULL BUILD CANDIDATE
 =========================================================
 

@@ -9,7 +9,10 @@ class RemoteContentService {
   RemoteContentService._();
   static final instance = RemoteContentService._();
 
-  static const _cachePrefix = 'remote_content_pack_v12';
+  /// Uygulamayla gelen paketin sürümü. Sunucudaki daha eski paket (ilk kurulumdaki
+  /// sürüm 1 dahil) yeni soruların ve levhaların önüne geçemez.
+  static const bundledVersion = 17;
+  static const _cachePrefix = 'remote_content_pack_v$bundledVersion';
 
   String _cacheKey(String countryId, String type, String locale) =>
       '${_cachePrefix}_${countryId}_${type}_$locale';
@@ -29,6 +32,7 @@ class RemoteContentService {
             .eq('content_type', type)
             .eq('locale', locale)
             .eq('is_active', true)
+            .gt('version', bundledVersion)
             .order('version', ascending: false)
             .limit(1);
         if (rows.isNotEmpty) {

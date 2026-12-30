@@ -3883,7 +3883,7 @@
   "tags": [
    "parkeerborden"
   ],
-  "visual_key": "info"
+  "visual_key": null
  },
  {
   "id": "nl_vt_02_q05",
@@ -4175,7 +4175,7 @@
   "tags": [
    "informatieborden"
   ],
-  "visual_key": "info"
+  "visual_key": null
  },
  {
   "id": "nl_vt_03_q08",
@@ -7076,6 +7076,578 @@
   "visual_key": null
  },
  {
+  "id": "nl_weg_01_e01",
+  "lesson_id": "nl_weg_01",
+  "category": "Gebruik van de weg",
+  "text": "Op een brede weg zonder rijstrookstrepen rijd je met een personenauto. Waar op de rijbaan hoor je te rijden?",
+  "options": [
+   "Zoveel mogelijk rechts",
+   "In het midden, zodat je aan beide kanten evenveel ruimte hebt",
+   "Links, als er niemand aankomt"
+  ],
+  "correct_index": 0,
+  "explanation": "Rechts houden laat ruimte voor tegenliggers en voor wie je wil inhalen.",
+  "rule": "Bestuurders zijn verplicht zoveel mogelijk rechts te houden.",
+  "option_notes": [
+   "Goed: rechts houden is de basisregel voor alle bestuurders.",
+   "Fout: in het midden kom je tegenliggers onnodig dicht tegen.",
+   "Fout: een lege weg geeft je niet het recht links te rijden."
+  ],
+  "tip": "Geen strepen? Toch rechts.",
+  "source": "RVV 1990 art. 3",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_weg_02_e01",
+  "lesson_id": "nl_weg_02",
+  "category": "Gebruik van de weg",
+  "text": "Je rijdt 90 km/h. Hoeveel meter leg je per seconde af?",
+  "options": [
+   "9 meter",
+   "25 meter",
+   "45 meter"
+  ],
+  "correct_index": 1,
+  "explanation": "In twee seconden, de minimale volgafstand, ben je dus al 50 meter verder.",
+  "rule": "Een bestuurder moet kunnen stoppen binnen de afstand waarover hij de weg kan overzien en waarover die vrij is.",
+  "option_notes": [
+   "Fout: dat hoort bij ongeveer 32 km/h.",
+   "Goed: 90 gedeeld door 3,6 is precies 25.",
+   "Fout: dat zou bij 162 km/h horen."
+  ],
+  "tip": "km/h ÷ 3,6 = m/s.",
+  "source": "RVV 1990 art. 19",
+  "difficulty": "hard",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_weg_03_e01",
+  "lesson_id": "nl_weg_03",
+  "category": "Gebruik van de weg",
+  "text": "Tijdens het inhalen op een 80 km/h-weg merk je dat je te weinig ruimte hebt. Wat doe je?",
+  "options": [
+   "Gas geven en erop rekenen dat de tegenligger naar de berm uitwijkt",
+   "Grootlicht voeren en links blijven rijden",
+   "Remmen en weer achteraan invoegen"
+  ],
+  "correct_index": 2,
+  "explanation": "Een inhaalmanoeuvre mag je altijd afbreken, ook als je al naast de ander rijdt.",
+  "rule": "Je mag het verkeer niet in gevaar brengen of hinderen.",
+  "option_notes": [
+   "Fout: je mag een ander nooit tot een noodmanoeuvre dwingen.",
+   "Fout: licht maakt de ruimte niet groter.",
+   "Goed: afbreken is veiliger dan doorduwen."
+  ],
+  "tip": "Twijfel = terug.",
+  "source": "Wegenverkeerswet art. 5",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_weg_04_e01",
+  "lesson_id": "nl_weg_04",
+  "category": "Gebruik van de weg",
+  "text": "Je wilt je auto parkeren voor een inrit van een woning. De poort is dicht. Mag dat?",
+  "options": [
+   "Nee, voor een inrit is parkeren verboten",
+   "Ja, zolang de poort gesloten is en er geen auto achter staat",
+   "Ja, maar hoogstens vijftien minuten"
+  ],
+  "correct_index": 0,
+  "explanation": "Even stoppen om iemand uit te laten stappen valt niet onder parkeren.",
+  "rule": "Een bestuurder mag zijn voertuig niet parkeren voor een inrit of een uitrit.",
+  "option_notes": [
+   "Goed: het maakt niet uit of de poort open of dicht is.",
+   "Fout: de bewoner moet er altijd in en uit kunnen.",
+   "Fout: de wet kent hier geen korte uitzondering."
+  ],
+  "tip": "Inrit vrijhouden.",
+  "source": "RVV 1990 art. 24",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_01_e01",
+  "lesson_id": "nl_vr_01",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Er komt een militaire colonne over de kruisende weg. Je hebt voorrang van rechts. Mag je ertussendoor rijden?",
+  "options": [
+   "Ja, want verkeer van rechts gaat altijd voor en dat ben jij hier",
+   "Nee, een colonne mag je niet doorsnijden",
+   "Ja, als er meer dan 20 meter tussen twee voertuigen zit"
+  ],
+  "correct_index": 1,
+  "explanation": "Ook een uitvaartstoet van motorvoertuigen mag je niet doorsnijden.",
+  "rule": "Weggebruikers mogen militaire colonnes en uitvaartstoeten van motorvoertuigen niet doorsnijden.",
+  "option_notes": [
+   "Fout: voor een colonne geldt een aparte bescherming.",
+   "Goed: de hele colonne geldt als één geheel.",
+   "Fout: zo'n afstand staat niet in de regel."
+  ],
+  "tip": "Colonne = één lang voertuig.",
+  "source": "RVV 1990 art. 16",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_02_e01",
+  "lesson_id": "nl_vr_02",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je staat bij haaientanden. Een fietser op de kruisende weg nadert van links. Wie gaat voor?",
+  "options": [
+   "Jij, want een fietser van links hoeft geen voorrang te krijgen",
+   "Wie het eerst bij het kruispunt is",
+   "De fietser"
+  ],
+  "correct_index": 2,
+  "explanation": "Ook een fietser is een bestuurder.",
+  "rule": "Haaientanden: bestuurders moeten voorrang verlenen aan bestuurders op de kruisende weg.",
+  "option_notes": [
+   "Fout: haaientanden gelden voor beide richtingen.",
+   "Fout: aankomsttijd bepaalt in Nederland geen voorrang.",
+   "Goed: bij haaientanden verleen je voorrang aan alle bestuurders op de kruisende weg."
+  ],
+  "tip": "Haaientanden = iedereen laten gaan.",
+  "source": "RVV 1990 art. 80",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_03_e01",
+  "lesson_id": "nl_vr_03",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Je wilt linksaf een uitrit in. Achter je rijdt een motor die je wil inhalen. Wat controleer je vlak voor het sturen?",
+  "options": [
+   "Linkerspiegel en dode hoek",
+   "Alleen de weg voor je, want wie inhaalt moet zelf opletten",
+   "Alleen de binnenspiegel"
+  ],
+  "correct_index": 0,
+  "explanation": "Op tijd richting aangeven maakt inhalers duidelijk wat je van plan bent.",
+  "rule": "Bestuurders die willen afslaan, geven een teken met hun richtingaanwijzer en brengen niemand in gevaar.",
+  "option_notes": [
+   "Goed: de motor kan al naast je rijden.",
+   "Fout: jij voert de bijzondere manoeuvre uit en moet kijken.",
+   "Fout: daarin zie je een motor schuin naast je niet."
+  ],
+  "tip": "Spiegel, schouder, sturen.",
+  "source": "RVV 1990 art. 17",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vr_04_e01",
+  "lesson_id": "nl_vr_04",
+  "category": "Voorrang en voor laten gaan",
+  "text": "Een brandweerauto met alleen blauw zwaailicht, zonder sirene, rijdt achter je. Is dat een voorrangsvoertuig?",
+  "options": [
+   "Ja, want blauw licht geeft altijd recht op vrije doorgang",
+   "Nee, daarvoor zijn licht én sirene nodig",
+   "Ja, maar alleen op de autosnelweg"
+  ],
+  "correct_index": 1,
+  "explanation": "Ruimte maken mag natuurlijk altijd als dat veilig kan.",
+  "rule": "Voorrangsvoertuigen voeren blauw zwaai-, flits- of knipperlicht én een tweetonige hoorn.",
+  "option_notes": [
+   "Fout: alleen blauw licht waarschuwt, maar geeft geen voorrang.",
+   "Goed: pas samen maken ze het een voorrangsvoertuig.",
+   "Fout: de soort weg maakt voor deze regel niet uit."
+  ],
+  "tip": "Licht + geluid = voorrang.",
+  "source": "RVV 1990 art. 29 en 50",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_bw_01_e01",
+  "lesson_id": "nl_bw_01",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "De spitsstrook heeft een groene pijl op het matrixbord. Wat betekent dat?",
+  "options": [
+   "Je moet verplicht naar deze strook gaan en daar blijven rijden",
+   "De strook is alleen voor hulpdiensten",
+   "De strook is open, je mag er rijden"
+  ],
+  "correct_index": 2,
+  "explanation": "Zie je een rood kruis, dan is de strook dicht.",
+  "rule": "Een groene pijl boven een rijstrook betekent dat de strook gebruikt mag worden.",
+  "option_notes": [
+   "Fout: de pijl geeft een mogelijkheid, geen verplichting.",
+   "Fout: daarvoor wordt geen groene pijl gebruikt.",
+   "Goed: de groene pijl geeft de rijstrook vrij."
+  ],
+  "tip": "Groen open, rood kruis dicht.",
+  "source": "RVV 1990 art. 73",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_bw_03_e01",
+  "lesson_id": "nl_bw_03",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Je wilt op een rotonde met twee rijstroken driekwart rond. Welke strook kies je meestal bij het oprijden?",
+  "options": [
+   "De linkerrijstrook",
+   "De rechterrijstrook, omdat je op een rotonde altijd rechts moet houden",
+   "Maakt niet uit, pijlen op het wegdek gelden daar niet"
+  ],
+  "correct_index": 0,
+  "explanation": "Let bij het verlaten extra op verkeer rechts naast je.",
+  "rule": "Op een rotonde mag je links blijven rijden en rechts inhalen; volg de pijlen van je voorsorteervak.",
+  "option_notes": [
+   "Goed: zo houd je de rechterstrook vrij voor wie eerder afslaat.",
+   "Fout: op meerstrooksrotondes mag je de strook kiezen die past bij je richting.",
+   "Fout: voorsorteerpijlen zijn ook hier verplicht."
+  ],
+  "tip": "Verder rond = links beginnen.",
+  "source": "RVV 1990 art. 3 en 11",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_bw_04_e01",
+  "lesson_id": "nl_bw_04",
+  "category": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres",
+  "text": "Je rijdt langs een school en ziet ouders met de auto dubbel geparkeerd staan. Waar houd je vooral rekening mee?",
+  "options": [
+   "Ouders die ruimte maken zodat je vlot kunt doorrijden",
+   "Kinderen die tussen auto's vandaan komen",
+   "Extra parkeerplaatsen verderop"
+  ],
+  "correct_index": 1,
+  "explanation": "Bij het in- en uitgaan van de school is 30 vaak nog te hard.",
+  "rule": "Pas je snelheid aan de omstandigheden aan en zorg dat je altijd kunt stoppen.",
+  "option_notes": [
+   "Fout: daar mag je bij drukte niet op rekenen.",
+   "Goed: ze zijn klein en letten op hun ouders, niet op jou.",
+   "Fout: dat is geen gevaar waarop je je snelheid aanpast."
+  ],
+  "tip": "School = stapvoets denken.",
+  "source": "RVV 1990 art. 19",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vv_01_e01",
+  "lesson_id": "nl_vv_01",
+  "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
+  "text": "Je volgt een motor bij regen op 2 seconden. Waarom is dat te weinig?",
+  "options": [
+   "Een motor rijdt bij regen altijd harder dan een auto",
+   "Bij regen geldt een wettelijk minimum van precies 100 meter",
+   "Op nat wegdek heb je meer remweg nodig"
+  ],
+  "correct_index": 2,
+  "explanation": "Een motorrijder kan bovendien vallen; dan ligt hij in jouw remweg.",
+  "rule": "Vergroot je volgafstand bij nat, glad of slecht zicht.",
+  "option_notes": [
+   "Fout: daar is geen vaste regel voor.",
+   "Fout: de wet noemt zo'n vaste afstand niet.",
+   "Goed: de tweesecondenregel is het minimum bij goed weer."
+  ],
+  "tip": "Nat = minstens drie tellen.",
+  "source": "RVV 1990 art. 19; CBR theorie auto",
+  "difficulty": "hard",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vv_02_e01",
+  "lesson_id": "nl_vv_02",
+  "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
+  "text": "Je rijdt een donkere tunnel in terwijl het buiten zonnig is. Welke verlichting voer je?",
+  "options": [
+   "Dimlicht",
+   "Dagrijlicht, want buiten is het licht genoeg",
+   "Mistlicht voor en achter, zodat je extra goed opvalt"
+  ],
+  "correct_index": 0,
+  "explanation": "Zet je zonnebril af en houd meer afstand tot je ogen gewend zijn.",
+  "rule": "Bij nacht en bij dag als het zicht ernstig wordt belemmerd is dimlicht verplicht.",
+  "option_notes": [
+   "Goed: zo ben je ook van achteren zichtbaar.",
+   "Fout: bij dagrijlicht branden de achterlichten vaak niet.",
+   "Fout: mistlicht mag alleen bij slecht zicht door weer."
+  ],
+  "tip": "Tunnel in = dimlicht aan.",
+  "source": "RVV 1990 art. 32",
+  "difficulty": "easy",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vv_04_e01",
+  "lesson_id": "nl_vv_04",
+  "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
+  "text": "Gevaarherkenning: je rijdt 50 km/h. Een vuilniswagen staat stil op jouw weghelft, de vuilnismannen zijn niet te zien. Wat doe je?",
+  "options": [
+   "Doorrijden met dezelfde snelheid, want niemand loopt op de weg",
+   "Remmen",
+   "Toeteren en erlangs rijden"
+  ],
+  "correct_index": 1,
+  "explanation": "Wat je verwacht maar niet ziet, is vaak het grootste gevaar.",
+  "rule": "Pas je snelheid zo aan dat je op tijd kunt stoppen.",
+  "option_notes": [
+   "Fout: juist dat je ze niet ziet, is het gevaar.",
+   "Goed: ze kunnen elk moment achter of voor de wagen vandaan komen.",
+   "Fout: een claxon neemt het risico niet weg."
+  ],
+  "tip": "Niet zichtbaar = wel aanwezig.",
+  "source": "RVV 1990 art. 19; CBR gevaarherkenning",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vv_04_e02",
+  "lesson_id": "nl_vv_04",
+  "category": "Veilig rijden met het voertuig en reageren in noodsituaties",
+  "text": "Gevaarherkenning: je nadert met 80 km/h een kruispunt. Een auto uit de zijweg staat stil bij haaientanden en de bestuurder kijkt de andere kant op. Wat doe je?",
+  "options": [
+   "Doorrijden en versnellen om er sneller voorbij te zijn",
+   "Vol remmen tot stilstand",
+   "Gas loslaten"
+  ],
+  "correct_index": 2,
+  "explanation": "Oogcontact vertelt je of iemand je gezien heeft.",
+  "rule": "Houd rekening met fouten van anderen, ook als je zelf voorrang hebt.",
+  "option_notes": [
+   "Fout: bij hogere snelheid heb je juist minder tijd.",
+   "Fout: hij staat stil; een noodstop verrast het verkeer achter je.",
+   "Goed: je bent klaar om te remmen als hij toch optrekt."
+  ],
+  "tip": "Geen oogcontact = gas los.",
+  "source": "Wegenverkeerswet art. 5; CBR gevaarherkenning",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vt_04_e01",
+  "lesson_id": "nl_vt_04",
+  "category": "Verkeerstekens en aanwijzingen",
+  "text": "Voor jouw rijstrook staan voorsorteerpijlen naar rechts, maar jij wilt rechtdoor. Je bent al voorbij de doorgetrokken streep. Wat doe je?",
+  "options": [
+   "Rechtsaf slaan en later keren",
+   "Rechtdoor rijden als er niemand rechts naast je zit",
+   "Over de doorgetrokken streep naar het andere vak gaan"
+  ],
+  "correct_index": 0,
+  "explanation": "Een klein stukje omrijden is veiliger dan een late correctie.",
+  "rule": "Bestuurders zijn verplicht de richting te volgen die de voorsorteerstrook aangeeft.",
+  "option_notes": [
+   "Goed: je moet de richting van je vak volgen.",
+   "Fout: ook zonder ander verkeer blijft de pijl verplicht.",
+   "Fout: die streep mag je niet overschrijden."
+  ],
+  "tip": "Verkeerd vak? Mee met de pijl.",
+  "source": "RVV 1990 art. 78",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_01_e01",
+  "lesson_id": "nl_vd_01",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je vriend zegt dat hij na veel bier weer nuchter is door drie koppen koffie. Klopt dat?",
+  "options": [
+   "Ja, cafeïne zorgt dat alcohol twee keer zo snel verdwijnt",
+   "Nee, alleen tijd breekt alcohol af",
+   "Ja, maar alleen als hij er ook bij eet"
+  ],
+  "correct_index": 1,
+  "explanation": "Koffie kan je zelfs een vals gevoel van fitheid geven.",
+  "rule": "Rijden onder invloed is strafbaar, ook als je je fit voelt.",
+  "option_notes": [
+   "Fout: koffie maakt hooguit wakker, niet nuchter.",
+   "Goed: het lichaam doet ongeveer anderhalf uur over één glas.",
+   "Fout: eten na het drinken versnelt de afbraak niet."
+  ],
+  "tip": "Eén glas = anderhalf uur.",
+  "source": "Wegenverkeerswet art. 8; Trimbos-instituut",
+  "difficulty": "easy",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_02_e01",
+  "lesson_id": "nl_vd_02",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je passagier laat je tijdens het rijden een grappig filmpje zien. Wat is de beste reactie?",
+  "options": [
+   "Snel kijken op een recht stuk weg",
+   "Het filmpje op je schoot laten leggen en af en toe kijken",
+   "Zeggen dat je het na de rit bekijkt"
+  ],
+  "correct_index": 2,
+  "explanation": "Bij 100 km/h rijd je in twee seconden 56 meter zonder te kijken.",
+  "rule": "Je mag jezelf niet zo laten afleiden dat je gevaar op de weg veroorzaakt.",
+  "option_notes": [
+   "Fout: ook op een recht stuk kan plotseling iets gebeuren.",
+   "Fout: dan ben je nog langer afgeleid.",
+   "Goed: elke blik weg van de weg kost je tientallen meters."
+  ],
+  "tip": "Ogen op de weg, filmpje later.",
+  "source": "Wegenverkeerswet art. 5",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vd_04_e01",
+  "lesson_id": "nl_vd_04",
+  "category": "Verantwoorde verkeersdeelname en milieubewust rijden",
+  "text": "Je zet een passagier af aan de kant van een drukke fietsstrook. Hoe voorkom je een ongeluk met het portier?",
+  "options": [
+   "Met de verste hand openen en over je schouder kijken",
+   "Het portier snel helemaal opengooien zodat fietsers het goed zien",
+   "Alleen in de binnenspiegel kijken"
+  ],
+  "correct_index": 0,
+  "explanation": "Dit heet de Dutch Reach en werkt ook voor passagiers.",
+  "rule": "Portieren openen mag niet als je daarmee anderen in gevaar brengt.",
+  "option_notes": [
+   "Goed: zo draai je vanzelf en zie je fietsers.",
+   "Fout: een fietser heeft dan geen tijd meer om te remmen.",
+   "Fout: daarin zie je een fietser naast de auto niet."
+  ],
+  "tip": "Verste hand, dan kijk je vanzelf.",
+  "source": "Wegenverkeerswet art. 5; VVN",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_wg_04_e01",
+  "lesson_id": "nl_wg_04",
+  "category": "Wetgeving",
+  "text": "Een verkeersbord en een verkeersregelaar geven verschillende opdrachten. Wat volg je?",
+  "options": [
+   "Het bord, want dat staat er altijd en geldt daarom als sterkste regel",
+   "De verkeersregelaar",
+   "Wat het beste uitkomt voor je eigen route"
+  ],
+  "correct_index": 1,
+  "explanation": "Zo kan het verkeer bij ongelukken of evenementen anders worden geleid.",
+  "rule": "Aanwijzingen gaan boven verkeerstekens en verkeersregels.",
+  "option_notes": [
+   "Fout: een aanwijzing past zich aan de situatie van dat moment aan.",
+   "Goed: aanwijzingen gaan boven borden en lichten.",
+   "Fout: je bent verplicht de rangorde te volgen."
+  ],
+  "tip": "Mens boven bord.",
+  "source": "RVV 1990 art. 82 en 84",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_01_e01",
+  "lesson_id": "nl_vk_01",
+  "category": "Voertuigkennis",
+  "text": "Je ruitenwissers trekken strepen en je ruitensproeier is leeg. Het gaat regenen. Wat doe je voor vertrek?",
+  "options": [
+   "Vertrekken en bij regen langzamer rijden dan de rest van het verkeer",
+   "De ruit met een droge doek afvegen en verder niets doen",
+   "Vloeistof bijvullen, wissers vervangen"
+  ],
+  "correct_index": 2,
+  "explanation": "'s Nachts zijn strepen nog hinderlijker door het licht van tegenliggers.",
+  "rule": "De bestuurder moet voldoende uitzicht hebben naar voren en opzij.",
+  "option_notes": [
+   "Fout: langzamer rijden lost het slechte zicht niet op.",
+   "Fout: na de eerste regenbui heb je weer hetzelfde probleem.",
+   "Goed: goed zicht rondom is een voorwaarde om te mogen rijden."
+  ],
+  "tip": "Eerst zien, dan rijden.",
+  "source": "Regeling voertuigen; CBR theorie auto",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "nl_vk_03_e01",
+  "lesson_id": "nl_vk_03",
+  "category": "Voertuigkennis",
+  "text": "Je hebt een fietsendrager op de trekhaak en je kentekenplaat is niet meer leesbaar. Wat moet je doen?",
+  "options": [
+   "Een witte kentekenplaat op de drager zetten",
+   "Het kenteken met stift op een stuk karton schrijven en ophangen",
+   "Niets, want voor een fietsendrager geldt een uitzondering"
+  ],
+  "correct_index": 0,
+  "explanation": "Ook achterlichten en richtingaanwijzers moeten zichtbaar blijven, vaak via een lichtbalk.",
+  "rule": "Kenteken en verlichting mogen niet door lading of een drager worden afgedekt.",
+  "option_notes": [
+   "Goed: het kenteken moet altijd zichtbaar zijn.",
+   "Fout: alleen een erkende kentekenplaat is toegestaan.",
+   "Fout: die uitzondering bestaat niet."
+  ],
+  "tip": "Drager erop = plaat en licht erop.",
+  "source": "RDW, fietsendrager en kentekenplaat",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
   "id": "nl_levha_stop_ad",
   "lesson_id": "nl_vr_02",
   "category": "Voorrang en voor laten gaan",
@@ -7115,7 +7687,7 @@
    "Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg."
   ],
   "correct_index": 3,
-  "explanation": "Stop: Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg.",
+  "explanation": "Stop. Achthoek = altijd helemaal stil.",
   "rule": "Stop: Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Voorrangsweg”, niet bij dit bord.",
@@ -7171,7 +7743,7 @@
    "Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is."
   ],
   "correct_index": 3,
-  "explanation": "Verleen voorrang: Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is.",
+  "explanation": "Verleen voorrang. Punt omlaag = jij wacht.",
   "rule": "Verleen voorrang: Verleen voorrang aan bestuurders op de kruisende weg; stoppen hoeft alleen als dat nodig is.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Einde voorrangsweg”, niet bij dit bord.",
@@ -7227,7 +7799,7 @@
    "Laat tegenliggers eerst door de versmalling gaan."
   ],
   "correct_index": 0,
-  "explanation": "Voorrangsweg: Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren.",
+  "explanation": "Voorrangsweg. Gele ruit = voorrang blijft gelden.",
   "rule": "Voorrangsweg: Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren.",
   "option_notes": [
    "Goed. Je hebt voorrang op bestuurders van zijwegen; buiten de bebouwde kom mag je niet op de rijbaan parkeren.",
@@ -7283,7 +7855,7 @@
    "Bestuurders uit de tegengestelde richting moeten jou door laten gaan."
   ],
   "correct_index": 0,
-  "explanation": "Einde voorrangsweg: De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
+  "explanation": "Einde voorrangsweg. Streep door de ruit = voorrang voorbij.",
   "rule": "Einde voorrangsweg: De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
   "option_notes": [
    "Goed. De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor.",
@@ -7339,7 +7911,7 @@
    "De voorrang die bij de voorrangsweg hoort stopt; let op de volgende borden of rechts gaat voor."
   ],
   "correct_index": 0,
-  "explanation": "Voorrangskruispunt: Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
+  "explanation": "Voorrangskruispunt. Dikke pijl = alleen dit kruispunt.",
   "rule": "Voorrangskruispunt: Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
   "option_notes": [
    "Goed. Op dit ene kruispunt hebben bestuurders van zijwegen jou voorrang te verlenen.",
@@ -7395,7 +7967,7 @@
    "Bestuurders uit de tegengestelde richting moeten jou door laten gaan."
   ],
   "correct_index": 0,
-  "explanation": "Verbod door te gaan bij nadering van verkeer uit tegengestelde richting: Laat tegenliggers eerst door de versmalling gaan.",
+  "explanation": "Verbod door te gaan bij nadering van verkeer uit tegengestelde richting. Rond en rood = jij wacht.",
   "rule": "Verbod door te gaan bij nadering van verkeer uit tegengestelde richting: Laat tegenliggers eerst door de versmalling gaan.",
   "option_notes": [
    "Goed. Laat tegenliggers eerst door de versmalling gaan.",
@@ -7451,7 +8023,7 @@
    "Stop bij de stopstreep en verleen voorrang aan bestuurders op de kruisende weg."
   ],
   "correct_index": 2,
-  "explanation": "Tegenliggers moeten je voor laten gaan: Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
+  "explanation": "Tegenliggers moeten je voor laten gaan. Vierkant en blauw = jij mag eerst.",
   "rule": "Tegenliggers moeten je voor laten gaan: Bestuurders uit de tegengestelde richting moeten jou door laten gaan.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Verleen voorrang”, niet bij dit bord.",
@@ -7507,7 +8079,7 @@
    "Er volgt een drempel; rem op tijd af."
   ],
   "correct_index": 0,
-  "explanation": "Gevaar: Er is een gevaar; de aard staat op het onderbord.",
+  "explanation": "Gevaar. Uitroepteken = lees het onderbord.",
   "rule": "Gevaar: Er is een gevaar; de aard staat op het onderbord.",
   "option_notes": [
    "Goed. Er is een gevaar; de aard staat op het onderbord.",
@@ -7563,7 +8135,7 @@
    "De weg kan glad zijn: niet hard remmen of bruusk sturen."
   ],
   "correct_index": 0,
-  "explanation": "Slecht wegdek: Het wegdek is oneffen: rem af en houd je stuur goed vast.",
+  "explanation": "Slecht wegdek. Twee bulten = hobbels.",
   "rule": "Slecht wegdek: Het wegdek is oneffen: rem af en houd je stuur goed vast.",
   "option_notes": [
    "Goed. Het wegdek is oneffen: rem af en houd je stuur goed vast.",
@@ -7619,7 +8191,7 @@
    "Houd je stuur stevig vast en vang windstoten op."
   ],
   "correct_index": 2,
-  "explanation": "Bocht naar rechts: Verminder vaart voor een scherpe bocht naar rechts.",
+  "explanation": "Bocht naar rechts. De pijl buigt mee met de bocht.",
   "rule": "Bocht naar rechts: Verminder vaart voor een scherpe bocht naar rechts.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Fietsers en bromfietsers”, niet bij dit bord.",
@@ -7675,7 +8247,7 @@
    "Er volgt een overweg zonder slagbomen; kijk zelf goed uit."
   ],
   "correct_index": 0,
-  "explanation": "Bocht naar links: Verminder vaart voor een scherpe bocht naar links.",
+  "explanation": "Bocht naar links. De pijl buigt mee met de bocht.",
   "rule": "Bocht naar links: Verminder vaart voor een scherpe bocht naar links.",
   "option_notes": [
    "Goed. Verminder vaart voor een scherpe bocht naar links.",
@@ -7731,7 +8303,7 @@
    "Er volgt een overweg zonder slagbomen; kijk zelf goed uit."
   ],
   "correct_index": 1,
-  "explanation": "S-bocht, eerst naar rechts: Er volgen twee bochten; de eerste gaat naar rechts.",
+  "explanation": "S-bocht, eerst naar rechts. De onderste knik is de eerste bocht.",
   "rule": "S-bocht, eerst naar rechts: Er volgen twee bochten; de eerste gaat naar rechts.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Rotonde”, niet bij dit bord.",
@@ -7787,7 +8359,7 @@
    "Houd je stuur stevig vast en vang windstoten op."
   ],
   "correct_index": 0,
-  "explanation": "Steile helling: Je rijdt een steile helling op: schakel op tijd terug.",
+  "explanation": "Steile helling. Lijn omhoog = klimmen.",
   "rule": "Steile helling: Je rijdt een steile helling op: schakel op tijd terug.",
   "option_notes": [
    "Goed. Je rijdt een steile helling op: schakel op tijd terug.",
@@ -7843,7 +8415,7 @@
    "Houd je stuur stevig vast en vang windstoten op."
   ],
   "correct_index": 2,
-  "explanation": "Gevaarlijke daling: Je rijdt steil naar beneden: rem op de motor in een lagere versnelling.",
+  "explanation": "Gevaarlijke daling. Lijn omlaag = afdalen.",
   "rule": "Gevaarlijke daling: Je rijdt steil naar beneden: rem op de motor in een lagere versnelling.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Verkeersdrempel”, niet bij dit bord.",
@@ -7899,7 +8471,7 @@
    "Vanaf hier is er verkeer in beide richtingen."
   ],
   "correct_index": 1,
-  "explanation": "Gevaarlijk kruispunt: Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
+  "explanation": "Gevaarlijk kruispunt. Kruis = extra goed kijken.",
   "rule": "Gevaarlijk kruispunt: Nader het kruispunt met aangepaste snelheid en let op verkeer van rechts.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Bocht naar links”, niet bij dit bord.",
@@ -7955,7 +8527,7 @@
    "Er volgt een overweg zonder slagbomen; kijk zelf goed uit."
   ],
   "correct_index": 2,
-  "explanation": "Rotonde: Er volgt een rotonde: rem af en kijk naar links.",
+  "explanation": "Rotonde. Driehoek waarschuwt, blauwe cirkel verplicht.",
   "rule": "Rotonde: Er volgt een rotonde: rem af en kijk naar links.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Bocht naar rechts”, niet bij dit bord.",
@@ -8011,7 +8583,7 @@
    "Reken op stilstaand verkeer en houd afstand."
   ],
   "correct_index": 0,
-  "explanation": "Overweg met overwegbomen: Er volgt een overweg met slagbomen; stop bij rood licht.",
+  "explanation": "Overweg met overwegbomen. Hek = slagbomen.",
   "rule": "Overweg met overwegbomen: Er volgt een overweg met slagbomen; stop bij rood licht.",
   "option_notes": [
    "Goed. Er volgt een overweg met slagbomen; stop bij rood licht.",
@@ -8067,7 +8639,7 @@
    "Er volgt een overweg zonder slagbomen; kijk zelf goed uit."
   ],
   "correct_index": 3,
-  "explanation": "Overweg zonder overwegbomen: Er volgt een overweg zonder slagbomen; kijk zelf goed uit.",
+  "explanation": "Overweg zonder overwegbomen. Trein zonder hek = geen slagbomen.",
   "rule": "Overweg zonder overwegbomen: Er volgt een overweg zonder slagbomen; kijk zelf goed uit.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Laagvliegende vliegtuigen”, niet bij dit bord.",
@@ -8123,7 +8695,7 @@
    "Er kunnen voetgangers op of langs de weg lopen."
   ],
   "correct_index": 1,
-  "explanation": "Overweg met enkel spoor: Hier ligt één spoor; laat de trein voorgaan en sta nooit stil op het spoor.",
+  "explanation": "Overweg met enkel spoor. Eén kruis = één spoor.",
   "rule": "Overweg met enkel spoor: Hier ligt één spoor; laat de trein voorgaan en sta nooit stil op het spoor.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Werk in uitvoering”, niet bij dit bord.",
@@ -8179,7 +8751,7 @@
    "Je nadert een plek waar trams rijden; een tram heeft een lange remweg."
   ],
   "correct_index": 3,
-  "explanation": "Tram(kruising): Je nadert een plek waar trams rijden; een tram heeft een lange remweg.",
+  "explanation": "Tram(kruising). Tram kan niet uitwijken.",
   "rule": "Tram(kruising): Je nadert een plek waar trams rijden; een tram heeft een lange remweg.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gevaarlijk kruispunt”, niet bij dit bord.",
@@ -8235,7 +8807,7 @@
    "Er wordt aan de weg gewerkt: let op werkers en afzettingen."
   ],
   "correct_index": 2,
-  "explanation": "Beweegbare brug: Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten.",
+  "explanation": "Beweegbare brug. Brug omhoog = wachten.",
   "rule": "Beweegbare brug: Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Slipgevaar”, niet bij dit bord.",
@@ -8291,7 +8863,7 @@
    "Er is een gevaar; de aard staat op het onderbord."
   ],
   "correct_index": 0,
-  "explanation": "Werk in uitvoering: Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
+  "explanation": "Werk in uitvoering. Man met schep = wegwerk.",
   "rule": "Werk in uitvoering: Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
   "option_notes": [
    "Goed. Er wordt aan de weg gewerkt: let op werkers en afzettingen.",
@@ -8347,7 +8919,7 @@
    "De rijbaan wordt aan beide kanten smaller."
   ],
   "correct_index": 3,
-  "explanation": "Rijbaanversmalling: De rijbaan wordt aan beide kanten smaller.",
+  "explanation": "Rijbaanversmalling. Beide lijnen knikken naar binnen.",
   "rule": "Rijbaanversmalling: De rijbaan wordt aan beide kanten smaller.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “IJzel of sneeuw”, niet bij dit bord.",
@@ -8403,7 +8975,7 @@
    "Er volgt een drempel; rem op tijd af."
   ],
   "correct_index": 2,
-  "explanation": "Rijbaanversmalling rechts: De rijbaan wordt aan de rechterkant smaller.",
+  "explanation": "Rijbaanversmalling rechts. De geknikte lijn is de smalle kant.",
   "rule": "Rijbaanversmalling rechts: De rijbaan wordt aan de rechterkant smaller.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “IJzel of sneeuw”, niet bij dit bord.",
@@ -8459,7 +9031,7 @@
    "De weg kan glad zijn: niet hard remmen of bruusk sturen."
   ],
   "correct_index": 3,
-  "explanation": "Slipgevaar: De weg kan glad zijn: niet hard remmen of bruusk sturen.",
+  "explanation": "Slipgevaar. Slingerstrepen = slippen.",
   "rule": "Slipgevaar: De weg kan glad zijn: niet hard remmen of bruusk sturen.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Verkeersdrempel”, niet bij dit bord.",
@@ -8515,7 +9087,7 @@
    "Houd je stuur stevig vast en vang windstoten op."
   ],
   "correct_index": 0,
-  "explanation": "Kinderen: Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen.",
+  "explanation": "Kinderen. Kinderen = voet boven de rem.",
   "rule": "Kinderen: Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen.",
   "option_notes": [
    "Goed. Kinderen kunnen plotseling oversteken: rij langzamer en wees klaar om te remmen.",
@@ -8571,7 +9143,7 @@
    "Er volgt een brug die open kan gaan; zet de motor uit bij lang wachten."
   ],
   "correct_index": 0,
-  "explanation": "Voetgangersoversteekplaats: Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
+  "explanation": "Voetgangersoversteekplaats. Zebra in driehoek = zebra komt eraan.",
   "rule": "Voetgangersoversteekplaats: Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
   "option_notes": [
    "Goed. Je nadert een zebrapad; houd rekening met overstekende voetgangers.",
@@ -8627,7 +9199,7 @@
    "Je rijdt een steile helling op: schakel op tijd terug."
   ],
   "correct_index": 0,
-  "explanation": "Voetgangers: Er kunnen voetgangers op of langs de weg lopen.",
+  "explanation": "Voetgangers. Zonder strepen = geen zebrapad.",
   "rule": "Voetgangers: Er kunnen voetgangers op of langs de weg lopen.",
   "option_notes": [
    "Goed. Er kunnen voetgangers op of langs de weg lopen.",
@@ -8683,7 +9255,7 @@
    "Er kunnen voetgangers op of langs de weg lopen."
   ],
   "correct_index": 0,
-  "explanation": "Fietsers en bromfietsers: Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
+  "explanation": "Fietsers en bromfietsers. Fiets in driehoek = let op.",
   "rule": "Fietsers en bromfietsers: Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
   "option_notes": [
    "Goed. Er kunnen fietsers en bromfietsers oversteken of de weg op komen.",
@@ -8739,7 +9311,7 @@
    "Er kunnen fietsers en bromfietsers oversteken of de weg op komen."
   ],
   "correct_index": 0,
-  "explanation": "Groot wild: Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
+  "explanation": "Groot wild. Eén hert? Reken op meer.",
   "rule": "Groot wild: Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
   "option_notes": [
    "Goed. Er kan wild oversteken, vooral in de schemering; rem af en rij rustig door.",
@@ -8795,7 +9367,7 @@
    "Er is een gevaar; de aard staat op het onderbord."
   ],
   "correct_index": 1,
-  "explanation": "Vee: Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
+  "explanation": "Vee. Koe = rustig, niet toeteren.",
   "rule": "Vee: Er kan vee op of langs de weg lopen; rij stapvoets voorbij.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Rijbaanversmalling rechts”, niet bij dit bord.",
@@ -8851,7 +9423,7 @@
    "Het wegdek is oneffen: rem af en houd je stuur goed vast."
   ],
   "correct_index": 1,
-  "explanation": "Tegenliggers: Vanaf hier is er verkeer in beide richtingen.",
+  "explanation": "Tegenliggers. Twee pijlen = tegenliggers.",
   "rule": "Tegenliggers: Vanaf hier is er verkeer in beide richtingen.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Rijbaanversmalling”, niet bij dit bord.",
@@ -8907,7 +9479,7 @@
    "Er kunnen voetgangers op of langs de weg lopen."
   ],
   "correct_index": 2,
-  "explanation": "Laagvliegende vliegtuigen: Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
+  "explanation": "Laagvliegende vliegtuigen. Vliegtuig = lawaai verwacht.",
   "rule": "Laagvliegende vliegtuigen: Schrik niet van plotseling lawaai van laag overvliegende vliegtuigen.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Tegenliggers”, niet bij dit bord.",
@@ -8963,7 +9535,7 @@
    "Houd je stuur stevig vast en vang windstoten op."
   ],
   "correct_index": 3,
-  "explanation": "Zijwind: Houd je stuur stevig vast en vang windstoten op.",
+  "explanation": "Zijwind. Windzak = stevig sturen.",
   "rule": "Zijwind: Houd je stuur stevig vast en vang windstoten op.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Slipgevaar”, niet bij dit bord.",
@@ -9019,7 +9591,7 @@
    "Je rijdt een steile helling op: schakel op tijd terug."
   ],
   "correct_index": 2,
-  "explanation": "Verkeerslichten: Er volgen verkeerslichten die je misschien laat ziet.",
+  "explanation": "Verkeerslichten. Drie lampen = klaar om te stoppen.",
   "rule": "Verkeerslichten: Er volgen verkeerslichten die je misschien laat ziet.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Voetgangersoversteekplaats”, niet bij dit bord.",
@@ -9075,7 +9647,7 @@
    "Reken op stilstaand verkeer en houd afstand."
   ],
   "correct_index": 3,
-  "explanation": "File: Reken op stilstaand verkeer en houd afstand.",
+  "explanation": "File. Auto's achter elkaar = file.",
   "rule": "File: Reken op stilstaand verkeer en houd afstand.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gevaarlijke daling”, niet bij dit bord.",
@@ -9131,7 +9703,7 @@
    "Verminder vaart voor een scherpe bocht naar links."
   ],
   "correct_index": 2,
-  "explanation": "IJzel of sneeuw: De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.",
+  "explanation": "IJzel of sneeuw. Sneeuwvlok = gladheid.",
   "rule": "IJzel of sneeuw: De weg kan glad zijn door ijzel of sneeuw; houd veel meer afstand.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “S-bocht, eerst naar rechts”, niet bij dit bord.",
@@ -9187,7 +9759,7 @@
    "Er volgt een overweg met slagbomen; stop bij rood licht."
   ],
   "correct_index": 1,
-  "explanation": "Verkeersdrempel: Er volgt een drempel; rem op tijd af.",
+  "explanation": "Verkeersdrempel. Eén bult = drempel.",
   "rule": "Verkeersdrempel: Er volgt een drempel; rem op tijd af.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “S-bocht, eerst naar rechts”, niet bij dit bord.",
@@ -9243,7 +9815,7 @@
    "Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel."
   ],
   "correct_index": 1,
-  "explanation": "Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee: Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
+  "explanation": "Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee. Lege cirkel = voor alle voertuigen dicht.",
   "rule": "Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee: Geen enkel voertuig mag de weg in, ook geen fiets; lopen mag wel.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gesloten voor voetgangers”, niet bij dit bord.",
@@ -9299,7 +9871,7 @@
    "Fietsers mogen de weg niet op."
   ],
   "correct_index": 1,
-  "explanation": "Eenrichtingsweg, in deze richting gesloten: Van deze kant mag je de weg niet inrijden met een voertuig.",
+  "explanation": "Eenrichtingsweg, in deze richting gesloten. Witte balk = verkeerde kant.",
   "rule": "Eenrichtingsweg, in deze richting gesloten: Van deze kant mag je de weg niet inrijden met een voertuig.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die hoger zijn dan aangegeven”, niet bij dit bord.",
@@ -9355,7 +9927,7 @@
    "Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel."
   ],
   "correct_index": 1,
-  "explanation": "Gesloten voor motorvoertuigen op meer dan twee wielen: Auto's mogen de weg niet in; motorfietsen op twee wielen wel.",
+  "explanation": "Gesloten voor motorvoertuigen op meer dan twee wielen. Alleen wat getekend is, is verboden.",
   "rule": "Gesloten voor motorvoertuigen op meer dan twee wielen: Auto's mogen de weg niet in; motorfietsen op twee wielen wel.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gesloten voor vrachtauto's”, niet bij dit bord.",
@@ -9411,7 +9983,7 @@
    "Vrachtauto's mogen de weg niet in."
   ],
   "correct_index": 3,
-  "explanation": "Gesloten voor vrachtauto's: Vrachtauto's mogen de weg niet in.",
+  "explanation": "Gesloten voor vrachtauto's. Vrachtauto = boven 3.500 kg.",
   "rule": "Gesloten voor vrachtauto's: Vrachtauto's mogen de weg niet in.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Verbod voor motorvoertuigen om elkaar in te halen”, niet bij dit bord.",
@@ -9467,7 +10039,7 @@
    "Te brede voertuigen mogen niet verder, lading meegerekend."
   ],
   "correct_index": 2,
-  "explanation": "Gesloten voor motorfietsen: Motorfietsen mogen de weg niet in.",
+  "explanation": "Gesloten voor motorfietsen. Motor in rood = motor verboden.",
   "rule": "Gesloten voor motorfietsen: Motorfietsen mogen de weg niet in.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor”, niet bij dit bord.",
@@ -9523,7 +10095,7 @@
    "Auto's en motorfietsen mogen de weg niet in."
   ],
   "correct_index": 3,
-  "explanation": "Gesloten voor alle motorvoertuigen: Auto's en motorfietsen mogen de weg niet in.",
+  "explanation": "Gesloten voor alle motorvoertuigen. Motor én auto = alles met een motor.",
   "rule": "Gesloten voor alle motorvoertuigen: Auto's en motorfietsen mogen de weg niet in.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Verbod voor motorvoertuigen om elkaar in te halen”, niet bij dit bord.",
@@ -9579,7 +10151,7 @@
    "Auto's mogen de weg niet in; motorfietsen op twee wielen wel."
   ],
   "correct_index": 2,
-  "explanation": "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor: Fietsers mogen de weg niet op.",
+  "explanation": "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor. Rood = verboden, blauw = fietspad.",
   "rule": "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor: Fietsers mogen de weg niet op.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Verbod voor vrachtauto's om motorvoertuigen in te halen”, niet bij dit bord.",
@@ -9635,7 +10207,7 @@
    "Vrachtauto's mogen niet inhalen, personenauto's wel."
   ],
   "correct_index": 2,
-  "explanation": "Gesloten voor voetgangers: Voetgangers mogen hier niet lopen.",
+  "explanation": "Gesloten voor voetgangers. Voetganger in rood = niet lopen.",
   "rule": "Gesloten voor voetgangers: Voetgangers mogen hier niet lopen.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die breder zijn dan aangegeven”, niet bij dit bord.",
@@ -9691,7 +10263,7 @@
    "Voetgangers mogen hier niet lopen."
   ],
   "correct_index": 0,
-  "explanation": "Gesloten voor voertuigen die langer zijn dan aangegeven: Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
+  "explanation": "Gesloten voor voertuigen die langer zijn dan aangegeven. Aanhanger telt mee.",
   "rule": "Gesloten voor voertuigen die langer zijn dan aangegeven: Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
   "option_notes": [
    "Goed. Voertuigen en samenstellen boven deze lengte mogen niet verder, lading meegerekend.",
@@ -9747,7 +10319,7 @@
    "Voetgangers mogen hier niet lopen."
   ],
   "correct_index": 1,
-  "explanation": "Gesloten voor voertuigen die breder zijn dan aangegeven: Te brede voertuigen mogen niet verder, lading meegerekend.",
+  "explanation": "Gesloten voor voertuigen die breder zijn dan aangegeven. Pijlen opzij = breedte.",
   "rule": "Gesloten voor voertuigen die breder zijn dan aangegeven: Te brede voertuigen mogen niet verder, lading meegerekend.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die hoger zijn dan aangegeven”, niet bij dit bord.",
@@ -9803,7 +10375,7 @@
    "Vrachtauto's mogen niet inhalen, personenauto's wel."
   ],
   "correct_index": 2,
-  "explanation": "Gesloten voor voertuigen die hoger zijn dan aangegeven: Te hoge voertuigen mogen niet verder, lading meegerekend.",
+  "explanation": "Gesloten voor voertuigen die hoger zijn dan aangegeven. Pijlen boven en onder = hoogte.",
   "rule": "Gesloten voor voertuigen die hoger zijn dan aangegeven: Te hoge voertuigen mogen niet verder, lading meegerekend.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gesloten voor voetgangers”, niet bij dit bord.",
@@ -9859,7 +10431,7 @@
    "Auto's mogen de weg niet in; motorfietsen op twee wielen wel."
   ],
   "correct_index": 0,
-  "explanation": "Verbod voor motorvoertuigen om elkaar in te halen: Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
+  "explanation": "Verbod voor motorvoertuigen om elkaar in te halen. Rode auto links = niet inhalen.",
   "rule": "Verbod voor motorvoertuigen om elkaar in te halen: Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
   "option_notes": [
    "Goed. Motorvoertuigen mogen elkaar niet inhalen; een fietser of tractor inhalen mag wel.",
@@ -9915,7 +10487,7 @@
    "Van deze kant mag je de weg niet inrijden met een voertuig."
   ],
   "correct_index": 2,
-  "explanation": "Einde inhaalverbod: Motorvoertuigen mogen elkaar weer inhalen als het veilig kan.",
+  "explanation": "Einde inhaalverbod. Grijs met strepen = voorbij.",
   "rule": "Einde inhaalverbod: Motorvoertuigen mogen elkaar weer inhalen als het veilig kan.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee”, niet bij dit bord.",
@@ -9971,7 +10543,7 @@
    "Te hoge voertuigen mogen niet verder, lading meegerekend."
   ],
   "correct_index": 2,
-  "explanation": "Verbod voor vrachtauto's om motorvoertuigen in te halen: Vrachtauto's mogen niet inhalen, personenauto's wel.",
+  "explanation": "Verbod voor vrachtauto's om motorvoertuigen in te halen. De rode vrachtauto is bedoeld.",
   "rule": "Verbod voor vrachtauto's om motorvoertuigen in te halen: Vrachtauto's mogen niet inhalen, personenauto's wel.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee”, niet bij dit bord.",
@@ -10027,7 +10599,7 @@
    "Te hoge voertuigen mogen niet verder, lading meegerekend."
   ],
   "correct_index": 2,
-  "explanation": "Keerverbod: Je mag hier niet keren; linksaf slaan mag wel.",
+  "explanation": "Keerverbod. Alleen de U is doorgestreept.",
   "rule": "Keerverbod: Je mag hier niet keren; linksaf slaan mag wel.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee”, niet bij dit bord.",
@@ -10083,7 +10655,7 @@
    "Auto's mogen de weg niet in; motorfietsen op twee wielen wel."
   ],
   "correct_index": 2,
-  "explanation": "Einde van alle door verkeersborden aangegeven verboden: De verboden die voor deze weg golden, gelden niet meer.",
+  "explanation": "Einde van alle door verkeersborden aangegeven verboden. Wit met strepen = alles voorbij.",
   "rule": "Einde van alle door verkeersborden aangegeven verboden: De verboden die voor deze weg golden, gelden niet meer.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die langer zijn dan aangegeven”, niet bij dit bord.",
@@ -10139,7 +10711,7 @@
    "Rij niet harder dan 30 km/u."
   ],
   "correct_index": 3,
-  "explanation": "Maximumsnelheid 30 km/u: Rij niet harder dan 30 km/u.",
+  "explanation": "Maximumsnelheid 30 km/u. Rode rand = grens.",
   "rule": "Maximumsnelheid 30 km/u: Rij niet harder dan 30 km/u.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gesloten voor voertuigen die breder zijn dan aangegeven”, niet bij dit bord.",
@@ -10195,7 +10767,7 @@
    "Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig."
   ],
   "correct_index": 2,
-  "explanation": "Maximumsnelheid 50 km/u: Rij niet harder dan 50 km/u.",
+  "explanation": "Maximumsnelheid 50 km/u. Rode rand = grens.",
   "rule": "Maximumsnelheid 50 km/u: Rij niet harder dan 50 km/u.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Einde maximumsnelheid”, niet bij dit bord.",
@@ -10251,7 +10823,7 @@
    "Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig."
   ],
   "correct_index": 1,
-  "explanation": "Einde maximumsnelheid: De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.",
+  "explanation": "Einde maximumsnelheid. Grijs getal = voorbij.",
   "rule": "Einde maximumsnelheid: De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Maximumsnelheid 50 km/u”, niet bij dit bord.",
@@ -10307,7 +10879,7 @@
    "De aangegeven maximumsnelheid geldt niet meer; de algemene snelheid voor de weg geldt."
   ],
   "correct_index": 2,
-  "explanation": "Adviessnelheid: Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig.",
+  "explanation": "Adviessnelheid. Blauw vierkant = advies, rode cirkel = grens.",
   "rule": "Adviessnelheid: Aanbevolen snelheid, bijvoorbeeld in een bocht; je bent niet verplicht maar het is verstandig.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Maximumsnelheid 30 km/u”, niet bij dit bord.",
@@ -10363,7 +10935,7 @@
    "Verminder vaart voor een scherpe bocht naar rechts."
   ],
   "correct_index": 1,
-  "explanation": "Parkeerverbod: Parkeren mag niet; kort stilstaan om iemand in of uit te laten stappen of te laden en lossen wel.",
+  "explanation": "Parkeerverbod. Eén streep = niet parkeren.",
   "rule": "Parkeerverbod: Parkeren mag niet; kort stilstaan om iemand in of uit te laten stappen of te laden en lossen wel.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Parkeergelegenheid”, niet bij dit bord.",
@@ -10419,7 +10991,7 @@
    "Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren."
   ],
   "correct_index": 2,
-  "explanation": "Verbod stil te staan: Je mag hier niet stilstaan, ook niet even.",
+  "explanation": "Verbod stil te staan. Twee strepen = helemaal niet stilstaan.",
   "rule": "Verbod stil te staan: Je mag hier niet stilstaan, ook niet even.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Laagvliegende vliegtuigen”, niet bij dit bord.",
@@ -10475,7 +11047,7 @@
    "Parkeren mag niet; kort stilstaan om iemand in of uit te laten stappen of te laden en lossen wel."
   ],
   "correct_index": 2,
-  "explanation": "Parkeergelegenheid: Hier mag je parkeren; een onderbord kan regels geven.",
+  "explanation": "Parkeergelegenheid. Witte P = parkeren mag.",
   "rule": "Parkeergelegenheid: Hier mag je parkeren; een onderbord kan regels geven.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Verbod stil te staan”, niet bij dit bord.",
@@ -10531,7 +11103,7 @@
    "Je mag alleen rechtdoor."
   ],
   "correct_index": 1,
-  "explanation": "Gebod tot het volgen van de rijrichting rechts: Je mag alleen rechtsaf.",
+  "explanation": "Gebod tot het volgen van de rijrichting rechts. Witte pijl op blauw = verplicht.",
   "rule": "Gebod tot het volgen van de rijrichting rechts: Je mag alleen rechtsaf.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Verplicht fietspad”, niet bij dit bord.",
@@ -10587,7 +11159,7 @@
    "Fietsers moeten dit pad gebruiken; auto's mogen er niet op."
   ],
   "correct_index": 1,
-  "explanation": "Gebod tot het volgen van de rijrichting rechtdoor: Je mag alleen rechtdoor.",
+  "explanation": "Gebod tot het volgen van de rijrichting rechtdoor. Pijl omhoog = rechtdoor.",
   "rule": "Gebod tot het volgen van de rijrichting rechtdoor: Je mag alleen rechtdoor.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft”, niet bij dit bord.",
@@ -10643,7 +11215,7 @@
    "Rij rechts langs het bord of de vluchtheuvel."
   ],
   "correct_index": 1,
-  "explanation": "Rotonde, verplichte rijrichting: Ga rechtsaf de rotonde op en rij tegen de klok in.",
+  "explanation": "Rotonde, verplichte rijrichting. Pijlen in de cirkel = rijrichting.",
   "rule": "Rotonde, verplichte rijrichting: Ga rechtsaf de rotonde op en rij tegen de klok in.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Gebod tot het volgen van de rijrichting rechts”, niet bij dit bord.",
@@ -10699,7 +11271,7 @@
    "Je mag alleen rechtdoor."
   ],
   "correct_index": 0,
-  "explanation": "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft: Rij rechts langs het bord of de vluchtheuvel.",
+  "explanation": "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft. Pijl wijst naar de goede kant.",
   "rule": "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft: Rij rechts langs het bord of de vluchtheuvel.",
   "option_notes": [
    "Goed. Rij rechts langs het bord of de vluchtheuvel.",
@@ -10755,7 +11327,7 @@
    "Rij rechts langs het bord of de vluchtheuvel."
   ],
   "correct_index": 0,
-  "explanation": "Verplicht fietspad: Fietsers moeten dit pad gebruiken; auto's mogen er niet op.",
+  "explanation": "Verplicht fietspad. Rond en blauw = verplicht.",
   "rule": "Verplicht fietspad: Fietsers moeten dit pad gebruiken; auto's mogen er niet op.",
   "option_notes": [
    "Goed. Fietsers moeten dit pad gebruiken; auto's mogen er niet op.",
@@ -10811,7 +11383,7 @@
    "Je mag alleen rechtsaf."
   ],
   "correct_index": 0,
-  "explanation": "Voetpad: Dit pad is voor voetgangers.",
+  "explanation": "Voetpad. Blauw met voetganger = lopen.",
   "rule": "Voetpad: Dit pad is voor voetgangers.",
   "option_notes": [
    "Goed. Dit pad is voor voetgangers.",
@@ -10867,7 +11439,7 @@
    "Verkeer rijdt hier in één richting, die van de pijl."
   ],
   "correct_index": 3,
-  "explanation": "Eenrichtingsweg: Verkeer rijdt hier in één richting, die van de pijl.",
+  "explanation": "Eenrichtingsweg. Pijl op een liggend bord = één richting.",
   "rule": "Eenrichtingsweg: Verkeer rijdt hier in één richting, die van de pijl.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Bebouwde kom”, niet bij dit bord.",
@@ -10923,7 +11495,7 @@
    "Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren."
   ],
   "correct_index": 3,
-  "explanation": "Autosnelweg: Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren.",
+  "explanation": "Autosnelweg. Viaduct over twee banen = snelweg.",
   "rule": "Autosnelweg: Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Doodlopende weg”, niet bij dit bord.",
@@ -10979,7 +11551,7 @@
    "Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren."
   ],
   "correct_index": 2,
-  "explanation": "Autoweg: Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
+  "explanation": "Autoweg. Witte auto = autoweg.",
   "rule": "Autoweg: Alleen voor motorvoertuigen die harder dan 50 km/u mogen en kunnen; maximaal 100 km/u.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Doodlopende weg”, niet bij dit bord.",
@@ -11035,7 +11607,7 @@
    "Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u."
   ],
   "correct_index": 1,
-  "explanation": "Erf: Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken.",
+  "explanation": "Erf. Spelend kind = stapvoets.",
   "rule": "Erf: Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken.",
   "option_notes": [
    "Fout. Dat hoort bij het bord “Eenrichtingsweg”, niet bij dit bord.",
@@ -11091,7 +11663,7 @@
    "Rij stapvoets, maximaal 15 km/u; voetgangers mogen de hele weg gebruiken."
   ],
   "correct_index": 0,
-  "explanation": "Bebouwde kom: Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u.",
+  "explanation": "Bebouwde kom. Blauw bord met plaatsnaam = 50.",
   "rule": "Bebouwde kom: Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u.",
   "option_notes": [
    "Goed. Vanaf hier gelden de regels binnen de bebouwde kom, meestal maximaal 50 km/u.",
@@ -11147,7 +11719,7 @@
    "De weg loopt dood voor doorgaand verkeer."
   ],
   "correct_index": 0,
-  "explanation": "Voetgangersoversteekplaats: Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
+  "explanation": "Voetgangersoversteekplaats. Blauw vierkant = hier is de zebra.",
   "rule": "Voetgangersoversteekplaats: Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
   "option_notes": [
    "Goed. Laat voetgangers die oversteken of duidelijk willen oversteken voorgaan.",
@@ -11203,7 +11775,7 @@
    "Begin van de autosnelweg: overdag (6 tot 19 uur) meestal maximaal 100 km/u; niet stilstaan, achteruitrijden of keren."
   ],
   "correct_index": 0,
-  "explanation": "Doodlopende weg: De weg loopt dood voor doorgaand verkeer.",
+  "explanation": "Doodlopende weg. Rode balk = geen doorgang.",
   "rule": "Doodlopende weg: De weg loopt dood voor doorgaand verkeer.",
   "option_notes": [
    "Goed. De weg loopt dood voor doorgaand verkeer.",

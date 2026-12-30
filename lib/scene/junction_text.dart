@@ -128,8 +128,8 @@ class JunctionQuestions {
     return null;
   }
 
-  static List<Question> build(CountryProfile profile, String Function(String lessonId) categoryOf) {
-    final text = JunctionText(profile.primaryLocale), lessons = _lessons[profile.id], sources = _sources[profile.id];
+  static List<Question> build(CountryProfile profile, String Function(String lessonId) categoryOf, {String? locale}) {
+    final text = JunctionText(locale ?? profile.primaryLocale), lessons = _lessons[profile.id], sources = _sources[profile.id];
     if (lessons == null || sources == null) return const [];
     final out = <Question>[];
     // Tek cevabı olan sahneler ve yolları hiç kesişmeyen ikili sahneler.

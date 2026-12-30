@@ -1,0 +1,219 @@
+@ nl_weg_01 | medium
+? Op een brede weg zonder rijstrookstrepen rijd je met een personenauto. Waar op de rijbaan hoor je te rijden?
++ Zoveel mogelijk rechts = Goed: rechts houden is de basisregel voor alle bestuurders.
+- In het midden, zodat je aan beide kanten evenveel ruimte hebt = Fout: in het midden kom je tegenliggers onnodig dicht tegen.
+- Links, als er niemand aankomt = Fout: een lege weg geeft je niet het recht links te rijden.
+> Rechts houden laat ruimte voor tegenliggers en voor wie je wil inhalen.
+! Bestuurders zijn verplicht zoveel mogelijk rechts te houden.
+* Geen strepen? Toch rechts.
+# RVV 1990 art. 3
+
+@ nl_weg_02 | hard
+? Je rijdt 90 km/h. Hoeveel meter leg je per seconde af?
++ 25 meter = Goed: 90 gedeeld door 3,6 is precies 25.
+- 9 meter = Fout: dat hoort bij ongeveer 32 km/h.
+- 45 meter = Fout: dat zou bij 162 km/h horen.
+> In twee seconden, de minimale volgafstand, ben je dus al 50 meter verder.
+! Een bestuurder moet kunnen stoppen binnen de afstand waarover hij de weg kan overzien en waarover die vrij is.
+* km/h ÷ 3,6 = m/s.
+# RVV 1990 art. 19
+
+@ nl_weg_03 | medium
+? Tijdens het inhalen op een 80 km/h-weg merk je dat je te weinig ruimte hebt. Wat doe je?
++ Remmen en weer achteraan invoegen = Goed: afbreken is veiliger dan doorduwen.
+- Gas geven en erop rekenen dat de tegenligger naar de berm uitwijkt = Fout: je mag een ander nooit tot een noodmanoeuvre dwingen.
+- Grootlicht voeren en links blijven rijden = Fout: licht maakt de ruimte niet groter.
+> Een inhaalmanoeuvre mag je altijd afbreken, ook als je al naast de ander rijdt.
+! Je mag het verkeer niet in gevaar brengen of hinderen.
+* Twijfel = terug.
+# Wegenverkeerswet art. 5
+
+@ nl_weg_04 | medium
+? Je wilt je auto parkeren voor een inrit van een woning. De poort is dicht. Mag dat?
++ Nee, voor een inrit is parkeren verboten = Goed: het maakt niet uit of de poort open of dicht is.
+- Ja, zolang de poort gesloten is en er geen auto achter staat = Fout: de bewoner moet er altijd in en uit kunnen.
+- Ja, maar hoogstens vijftien minuten = Fout: de wet kent hier geen korte uitzondering.
+> Even stoppen om iemand uit te laten stappen valt niet onder parkeren.
+! Een bestuurder mag zijn voertuig niet parkeren voor een inrit of een uitrit.
+* Inrit vrijhouden.
+# RVV 1990 art. 24
+
+@ nl_vr_01 | medium
+? Er komt een militaire colonne over de kruisende weg. Je hebt voorrang van rechts. Mag je ertussendoor rijden?
++ Nee, een colonne mag je niet doorsnijden = Goed: de hele colonne geldt als één geheel.
+- Ja, want verkeer van rechts gaat altijd voor en dat ben jij hier = Fout: voor een colonne geldt een aparte bescherming.
+- Ja, als er meer dan 20 meter tussen twee voertuigen zit = Fout: zo'n afstand staat niet in de regel.
+> Ook een uitvaartstoet van motorvoertuigen mag je niet doorsnijden.
+! Weggebruikers mogen militaire colonnes en uitvaartstoeten van motorvoertuigen niet doorsnijden.
+* Colonne = één lang voertuig.
+# RVV 1990 art. 16
+
+@ nl_vr_02 | medium
+? Je staat bij haaientanden. Een fietser op de kruisende weg nadert van links. Wie gaat voor?
++ De fietser = Goed: bij haaientanden verleen je voorrang aan alle bestuurders op de kruisende weg.
+- Jij, want een fietser van links hoeft geen voorrang te krijgen = Fout: haaientanden gelden voor beide richtingen.
+- Wie het eerst bij het kruispunt is = Fout: aankomsttijd bepaalt in Nederland geen voorrang.
+> Ook een fietser is een bestuurder.
+! Haaientanden: bestuurders moeten voorrang verlenen aan bestuurders op de kruisende weg.
+* Haaientanden = iedereen laten gaan.
+# RVV 1990 art. 80
+
+@ nl_vr_03 | medium
+? Je wilt linksaf een uitrit in. Achter je rijdt een motor die je wil inhalen. Wat controleer je vlak voor het sturen?
++ Linkerspiegel en dode hoek = Goed: de motor kan al naast je rijden.
+- Alleen de weg voor je, want wie inhaalt moet zelf opletten = Fout: jij voert de bijzondere manoeuvre uit en moet kijken.
+- Alleen de binnenspiegel = Fout: daarin zie je een motor schuin naast je niet.
+> Op tijd richting aangeven maakt inhalers duidelijk wat je van plan bent.
+! Bestuurders die willen afslaan, geven een teken met hun richtingaanwijzer en brengen niemand in gevaar.
+* Spiegel, schouder, sturen.
+# RVV 1990 art. 17
+
+@ nl_vr_04 | medium
+? Een brandweerauto met alleen blauw zwaailicht, zonder sirene, rijdt achter je. Is dat een voorrangsvoertuig?
++ Nee, daarvoor zijn licht én sirene nodig = Goed: pas samen maken ze het een voorrangsvoertuig.
+- Ja, want blauw licht geeft altijd recht op vrije doorgang = Fout: alleen blauw licht waarschuwt, maar geeft geen voorrang.
+- Ja, maar alleen op de autosnelweg = Fout: de soort weg maakt voor deze regel niet uit.
+> Ruimte maken mag natuurlijk altijd als dat veilig kan.
+! Voorrangsvoertuigen voeren blauw zwaai-, flits- of knipperlicht én een tweetonige hoorn.
+* Licht + geluid = voorrang.
+# RVV 1990 art. 29 en 50
+
+@ nl_bw_01 | medium
+? De spitsstrook heeft een groene pijl op het matrixbord. Wat betekent dat?
++ De strook is open, je mag er rijden = Goed: de groene pijl geeft de rijstrook vrij.
+- Je moet verplicht naar deze strook gaan en daar blijven rijden = Fout: de pijl geeft een mogelijkheid, geen verplichting.
+- De strook is alleen voor hulpdiensten = Fout: daarvoor wordt geen groene pijl gebruikt.
+> Zie je een rood kruis, dan is de strook dicht.
+! Een groene pijl boven een rijstrook betekent dat de strook gebruikt mag worden.
+* Groen open, rood kruis dicht.
+# RVV 1990 art. 73
+
+@ nl_bw_03 | medium
+? Je wilt op een rotonde met twee rijstroken driekwart rond. Welke strook kies je meestal bij het oprijden?
++ De linkerrijstrook = Goed: zo houd je de rechterstrook vrij voor wie eerder afslaat.
+- De rechterrijstrook, omdat je op een rotonde altijd rechts moet houden = Fout: op meerstrooksrotondes mag je de strook kiezen die past bij je richting.
+- Maakt niet uit, pijlen op het wegdek gelden daar niet = Fout: voorsorteerpijlen zijn ook hier verplicht.
+> Let bij het verlaten extra op verkeer rechts naast je.
+! Op een rotonde mag je links blijven rijden en rechts inhalen; volg de pijlen van je voorsorteervak.
+* Verder rond = links beginnen.
+# RVV 1990 art. 3 en 11
+
+@ nl_bw_04 | medium
+? Je rijdt langs een school en ziet ouders met de auto dubbel geparkeerd staan. Waar houd je vooral rekening mee?
++ Kinderen die tussen auto's vandaan komen = Goed: ze zijn klein en letten op hun ouders, niet op jou.
+- Ouders die ruimte maken zodat je vlot kunt doorrijden = Fout: daar mag je bij drukte niet op rekenen.
+- Extra parkeerplaatsen verderop = Fout: dat is geen gevaar waarop je je snelheid aanpast.
+> Bij het in- en uitgaan van de school is 30 vaak nog te hard.
+! Pas je snelheid aan de omstandigheden aan en zorg dat je altijd kunt stoppen.
+* School = stapvoets denken.
+# RVV 1990 art. 19
+
+@ nl_vv_01 | hard
+? Je volgt een motor bij regen op 2 seconden. Waarom is dat te weinig?
++ Op nat wegdek heb je meer remweg nodig = Goed: de tweesecondenregel is het minimum bij goed weer.
+- Een motor rijdt bij regen altijd harder dan een auto = Fout: daar is geen vaste regel voor.
+- Bij regen geldt een wettelijk minimum van precies 100 meter = Fout: de wet noemt zo'n vaste afstand niet.
+> Een motorrijder kan bovendien vallen; dan ligt hij in jouw remweg.
+! Vergroot je volgafstand bij nat, glad of slecht zicht.
+* Nat = minstens drie tellen.
+# RVV 1990 art. 19; CBR theorie auto
+
+@ nl_vv_02 | easy
+? Je rijdt een donkere tunnel in terwijl het buiten zonnig is. Welke verlichting voer je?
++ Dimlicht = Goed: zo ben je ook van achteren zichtbaar.
+- Dagrijlicht, want buiten is het licht genoeg = Fout: bij dagrijlicht branden de achterlichten vaak niet.
+- Mistlicht voor en achter, zodat je extra goed opvalt = Fout: mistlicht mag alleen bij slecht zicht door weer.
+> Zet je zonnebril af en houd meer afstand tot je ogen gewend zijn.
+! Bij nacht en bij dag als het zicht ernstig wordt belemmerd is dimlicht verplicht.
+* Tunnel in = dimlicht aan.
+# RVV 1990 art. 32
+
+@ nl_vv_04 | medium
+? Gevaarherkenning: je rijdt 50 km/h. Een vuilniswagen staat stil op jouw weghelft, de vuilnismannen zijn niet te zien. Wat doe je?
++ Remmen = Goed: ze kunnen elk moment achter of voor de wagen vandaan komen.
+- Doorrijden met dezelfde snelheid, want niemand loopt op de weg = Fout: juist dat je ze niet ziet, is het gevaar.
+- Toeteren en erlangs rijden = Fout: een claxon neemt het risico niet weg.
+> Wat je verwacht maar niet ziet, is vaak het grootste gevaar.
+! Pas je snelheid zo aan dat je op tijd kunt stoppen.
+* Niet zichtbaar = wel aanwezig.
+# RVV 1990 art. 19; CBR gevaarherkenning
+
+@ nl_vv_04 | medium
+? Gevaarherkenning: je nadert met 80 km/h een kruispunt. Een auto uit de zijweg staat stil bij haaientanden en de bestuurder kijkt de andere kant op. Wat doe je?
++ Gas loslaten = Goed: je bent klaar om te remmen als hij toch optrekt.
+- Doorrijden en versnellen om er sneller voorbij te zijn = Fout: bij hogere snelheid heb je juist minder tijd.
+- Vol remmen tot stilstand = Fout: hij staat stil; een noodstop verrast het verkeer achter je.
+> Oogcontact vertelt je of iemand je gezien heeft.
+! Houd rekening met fouten van anderen, ook als je zelf voorrang hebt.
+* Geen oogcontact = gas los.
+# Wegenverkeerswet art. 5; CBR gevaarherkenning
+
+@ nl_vt_04 | medium
+? Voor jouw rijstrook staan voorsorteerpijlen naar rechts, maar jij wilt rechtdoor. Je bent al voorbij de doorgetrokken streep. Wat doe je?
++ Rechtsaf slaan en later keren = Goed: je moet de richting van je vak volgen.
+- Rechtdoor rijden als er niemand rechts naast je zit = Fout: ook zonder ander verkeer blijft de pijl verplicht.
+- Over de doorgetrokken streep naar het andere vak gaan = Fout: die streep mag je niet overschrijden.
+> Een klein stukje omrijden is veiliger dan een late correctie.
+! Bestuurders zijn verplicht de richting te volgen die de voorsorteerstrook aangeeft.
+* Verkeerd vak? Mee met de pijl.
+# RVV 1990 art. 78
+
+@ nl_vd_01 | easy
+? Je vriend zegt dat hij na veel bier weer nuchter is door drie koppen koffie. Klopt dat?
++ Nee, alleen tijd breekt alcohol af = Goed: het lichaam doet ongeveer anderhalf uur over één glas.
+- Ja, cafeïne zorgt dat alcohol twee keer zo snel verdwijnt = Fout: koffie maakt hooguit wakker, niet nuchter.
+- Ja, maar alleen als hij er ook bij eet = Fout: eten na het drinken versnelt de afbraak niet.
+> Koffie kan je zelfs een vals gevoel van fitheid geven.
+! Rijden onder invloed is strafbaar, ook als je je fit voelt.
+* Eén glas = anderhalf uur.
+# Wegenverkeerswet art. 8; Trimbos-instituut
+
+@ nl_vd_02 | medium
+? Je passagier laat je tijdens het rijden een grappig filmpje zien. Wat is de beste reactie?
++ Zeggen dat je het na de rit bekijkt = Goed: elke blik weg van de weg kost je tientallen meters.
+- Snel kijken op een recht stuk weg = Fout: ook op een recht stuk kan plotseling iets gebeuren.
+- Het filmpje op je schoot laten leggen en af en toe kijken = Fout: dan ben je nog langer afgeleid.
+> Bij 100 km/h rijd je in twee seconden 56 meter zonder te kijken.
+! Je mag jezelf niet zo laten afleiden dat je gevaar op de weg veroorzaakt.
+* Ogen op de weg, filmpje later.
+# Wegenverkeerswet art. 5
+
+@ nl_vd_04 | medium
+? Je zet een passagier af aan de kant van een drukke fietsstrook. Hoe voorkom je een ongeluk met het portier?
++ Met de verste hand openen en over je schouder kijken = Goed: zo draai je vanzelf en zie je fietsers.
+- Het portier snel helemaal opengooien zodat fietsers het goed zien = Fout: een fietser heeft dan geen tijd meer om te remmen.
+- Alleen in de binnenspiegel kijken = Fout: daarin zie je een fietser naast de auto niet.
+> Dit heet de Dutch Reach en werkt ook voor passagiers.
+! Portieren openen mag niet als je daarmee anderen in gevaar brengt.
+* Verste hand, dan kijk je vanzelf.
+# Wegenverkeerswet art. 5; VVN
+
+@ nl_wg_04 | medium
+? Een verkeersbord en een verkeersregelaar geven verschillende opdrachten. Wat volg je?
++ De verkeersregelaar = Goed: aanwijzingen gaan boven borden en lichten.
+- Het bord, want dat staat er altijd en geldt daarom als sterkste regel = Fout: een aanwijzing past zich aan de situatie van dat moment aan.
+- Wat het beste uitkomt voor je eigen route = Fout: je bent verplicht de rangorde te volgen.
+> Zo kan het verkeer bij ongelukken of evenementen anders worden geleid.
+! Aanwijzingen gaan boven verkeerstekens en verkeersregels.
+* Mens boven bord.
+# RVV 1990 art. 82 en 84
+
+@ nl_vk_01 | medium
+? Je ruitenwissers trekken strepen en je ruitensproeier is leeg. Het gaat regenen. Wat doe je voor vertrek?
++ Vloeistof bijvullen, wissers vervangen = Goed: goed zicht rondom is een voorwaarde om te mogen rijden.
+- Vertrekken en bij regen langzamer rijden dan de rest van het verkeer = Fout: langzamer rijden lost het slechte zicht niet op.
+- De ruit met een droge doek afvegen en verder niets doen = Fout: na de eerste regenbui heb je weer hetzelfde probleem.
+> 's Nachts zijn strepen nog hinderlijker door het licht van tegenliggers.
+! De bestuurder moet voldoende uitzicht hebben naar voren en opzij.
+* Eerst zien, dan rijden.
+# Regeling voertuigen; CBR theorie auto
+
+@ nl_vk_03 | medium
+? Je hebt een fietsendrager op de trekhaak en je kentekenplaat is niet meer leesbaar. Wat moet je doen?
++ Een witte kentekenplaat op de drager zetten = Goed: het kenteken moet altijd zichtbaar zijn.
+- Het kenteken met stift op een stuk karton schrijven en ophangen = Fout: alleen een erkende kentekenplaat is toegestaan.
+- Niets, want voor een fietsendrager geldt een uitzondering = Fout: die uitzondering bestaat niet.
+> Ook achterlichten en richtingaanwijzers moeten zichtbaar blijven, vaak via een lichtbalk.
+! Kenteken en verlichting mogen niet door lading of een drager worden afgedekt.
+* Drager erop = plaat en licht erop.
+# RDW, fietsendrager en kentekenplaat

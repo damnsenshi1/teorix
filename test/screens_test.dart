@@ -5,6 +5,9 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teorix/core/theme.dart';
+import 'package:teorix/data/question_repository.dart';
+import 'package:teorix/models/country_profile.dart';
+import 'package:teorix/models/question.dart';
 import 'package:teorix/screens/account_screen.dart';
 import 'package:teorix/screens/auth_choice_screen.dart';
 import 'package:teorix/screens/country_language_screen.dart';
@@ -22,6 +25,8 @@ import 'package:teorix/screens/stats_screen.dart';
 import 'package:teorix/screens/store_screen.dart';
 import 'package:teorix/screens/study_screen.dart';
 import 'package:teorix/screens/tour_screen.dart';
+import 'package:teorix/screens/traffic_sign_game_screen.dart';
+import 'package:teorix/screens/traffic_signs_screen.dart';
 import 'package:teorix/screens/wrongs_screen.dart';
 import 'package:teorix/services/ad_service.dart';
 import 'package:teorix/services/app_settings_service.dart';
@@ -68,6 +73,14 @@ void main() {
         'study_plan_v16_$c': jsonEncode({'minutes': 30, 'level': 3, 'start': DateTime(d.year, d.month, d.day - 3).toIso8601String()}),
       };
 
+  // Her ülkeden resimli birkaç soru.
+  late Map<String, List<Question>> questions;
+  setUpAll(() async {
+    SharedPreferences.setMockInitialValues({});
+    questions = {for (final p in CountryCatalog.all) p.id: await QuestionRepository().loadSeedQuestions(profile: p)};
+  });
+  List<String> visualIds(String tag) => [for (final q in questions[AppSettingsService.instance.country.id]!) if (q.tags.contains(tag)) q.id].take(3).toList();
+
   final screens = <String, Widget Function()>{
     'tur': () => const TourScreen(onboarding: true),
     'ana ekran': () => const HomeShell(),
@@ -86,6 +99,10 @@ void main() {
     'hatırlatıcı': () => const ReminderScreen(),
     'bildirimler': () => const NotificationsScreen(),
     'yanlışlar': () => const WrongsScreen(),
+    'levhalar': () => const TrafficSignsScreen(),
+    'levha oyunu': () => const TrafficSignGameScreen(),
+    'levha sorusu': () => QuestionSessionScreen(questionIds: visualIds('levha')),
+    'kavşak sorusu': () => QuestionSessionScreen(questionIds: visualIds('kavsak')),
     'soru': () => const QuestionSessionScreen(questionCount: 8, daily: true),
   };
 

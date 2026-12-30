@@ -1,0 +1,229 @@
+@ de_gef_01 | medium
+? Sie folgen seit einer Stunde einer eintönigen Autobahn und können sich an die letzten Kilometer kaum erinnern. Was ist das?
++ Ein Warnzeichen für Ermüdung = Richtig: Erinnerungslücken zeigen, dass die Aufmerksamkeit bereits nachgelassen hat.
+- Ein Zeichen dafür, dass Sie besonders routiniert und sicher fahren = Falsch: Routine schützt nicht, wenn Sie den Verkehr nicht mehr bewusst wahrnehmen.
+- Eine normale Folge des Tempomaten = Falsch: der Tempomat hält nur die Geschwindigkeit, er erklärt die Lücke nicht.
+> Wer sich an gefahrene Strecken nicht erinnert, hat Gefahren dort möglicherweise übersehen.
+! Wer sich wegen Müdigkeit nicht sicher im Verkehr bewegen kann, darf nicht weiterfahren.
+* Lücke im Kopf = Pause machen.
+# FeV § 2; StGB § 315c
+
+@ de_gef_01 | easy
+? Vor Ihnen leuchten mehrere Bremslichter weit vorn auf, direkt vor Ihnen noch nicht. Wie reagieren Sie?
++ Fuß vom Gas, bremsbereit sein = Richtig: Sie gewinnen Zeit, bevor die Bremswelle Sie erreicht.
+- Weiterfahren, bis das Fahrzeug direkt vor mir ebenfalls bremst = Falsch: dann bleibt Ihnen nur noch der eigene Reaktionsweg.
+- Sofort den Fahrstreifen wechseln = Falsch: ein hektischer Wechsel schafft eine zusätzliche Gefahr.
+> Wer mehrere Fahrzeuge weit vorausschaut, bremst früher und sanfter.
+! Vorausschauendes Fahren heißt, das Geschehen weit vor dem Vordermann zu beobachten.
+* Weit schauen, früh vom Gas.
+# StVO § 1; § 3 Abs. 1
+
+@ de_gef_04 | medium
+? Ein Lkw vor Ihnen blinkt rechts, zieht vor der Kreuzung aber erst nach links. Was ist die wahrscheinlichste Erklärung?
++ Er holt zum Rechtsabbiegen aus = Richtig: lange Fahrzeuge brauchen für enge Kurven mehr Platz.
+- Der Fahrer hat vergessen, den Blinker nach dem Überholen auszuschalten = Falsch: darauf dürfen Sie sich nicht verlassen und rechts vorbeifahren.
+- Er will Sie rechts vorbeilassen = Falsch: der Blinker nach rechts kündigt das Abbiegen dorthin an.
+> Wer jetzt rechts neben den Lkw fährt, wird beim Einschwenken eingeklemmt.
+! Neben einem ausholenden Lkw niemals rechts einfahren, sondern dahinter warten.
+* Ausholen links, abbiegen rechts.
+# StVO § 9; § 1
+
+@ de_ver_01 | medium
+? Sie wollen von der Autobahn abfahren. Wann verringern Sie Ihre Geschwindigkeit deutlich?
++ Auf dem Verzögerungsstreifen = Richtig: dort behindern Sie den durchgehenden Verkehr nicht.
+- Schon mehrere hundert Meter vorher auf dem rechten Fahrstreifen = Falsch: das überrascht die Nachfolgenden und verursacht Auffahrunfälle.
+- Erst in der Ausfahrtkurve = Falsch: in der Kurve ist starkes Bremsen besonders gefährlich.
+> Der Verzögerungsstreifen ist dafür gebaut, das Tempo vor der Kurve abzubauen.
+! Wer die Autobahn verlässt, ordnet sich rechtzeitig ein und bremst auf dem Ausfädelungsstreifen.
+* Erst raus, dann bremsen.
+# StVO § 7a; § 18
+
+@ de_ver_02 | hard
+? Sie fahren 100 km/h und überholen ein Fahrzeug, das 80 km/h fährt. Um wie viele Meter kommen Sie ihm pro Sekunde näher?
++ Rund 5,5 Meter = Richtig: 20 km/h Unterschied geteilt durch 3,6 ergibt etwa 5,5 m/s.
+- Rund 28 Meter = Falsch: das ist die Strecke, die Sie selbst pro Sekunde fahren.
+- Rund 20 Meter = Falsch: 20 ist der Unterschied in km/h und nicht in Metern pro Sekunde.
+> Für 100 Meter Überholweg relativ zum anderen brauchen Sie so etwa 18 Sekunden und legen rund 500 Meter zurück.
+! Überholen darf nur, wer mit wesentlich höherer Geschwindigkeit fährt als der Überholte.
+* Kleiner Unterschied = langer Überholweg.
+# StVO § 5 Abs. 2
+
+@ de_ver_03 | medium
+? Vor einer Bordsteinabsenkung ist eine Parklücke frei. Dürfen Sie dort parken?
++ Nein, das Parken ist verboten = Richtig: Rollstuhlfahrer und Kinderwagen brauchen die Absenkung.
+- Ja, aber nur, wenn ich höchstens zehn Minuten im Geschäft bleibe = Falsch: eine kurze Dauer ändert nichts am Parkverbot.
+- Ja, wenn kein Schild steht = Falsch: das Verbot gilt auch ohne Verkehrszeichen.
+> Abgesenkte Bordsteine sichern den Weg für Menschen mit eingeschränkter Mobilität.
+! Das Parken vor Bordsteinabsenkungen ist unzulässig.
+* Abgesenkt = frei lassen.
+# StVO § 12 Abs. 3 Nr. 5
+
+@ de_ver_03 | medium
+? Wie viel Platz muss auf der Fahrbahn neben Ihrem geparkten Pkw mindestens bleiben, damit die Stelle nicht als eng gilt?
++ Etwa 3 Meter = Richtig: 2,55 m Fahrzeugbreite plus Sicherheitsabstand ergeben gut 3 m.
+- Etwa 2 Meter, denn ein normaler Pkw passt dann noch vorbei = Falsch: Feuerwehr und Müllabfuhr kämen dort nicht mehr durch.
+- Etwa 5,5 Meter = Falsch: so viel Restbreite wird von den Gerichten nicht verlangt.
+> Rettungsfahrzeuge müssen jederzeit durchkommen.
+! An engen Straßenstellen ist schon das Halten verboten.
+* Feuerwehr braucht 3 Meter.
+# StVO § 12 Abs. 1 Nr. 1
+
+@ de_vor_01 | medium
+? Der Verkehr stockt auf der Vorfahrtstraße. Ein Fahrer in der Seitenstraße wartet auf eine Lücke. Was ist rücksichtsvoll?
++ Die Einmündung frei halten = Richtig: so kann der andere abbiegen und die Kreuzung bleibt offen.
+- Dicht aufschließen, damit die Schlange kürzer wird = Falsch: Sie blockieren die Einmündung und gewinnen selbst nichts.
+- Hupen, damit der Wartende zurücksetzt = Falsch: die Hupe dient der Warnung vor Gefahr.
+> Vorfahrt zu haben bedeutet nicht, sie bei stockendem Verkehr erzwingen zu müssen.
+! Bei stockendem Verkehr darf nicht in Kreuzungen und Einmündungen eingefahren werden, wenn man dort warten müsste.
+* Stau? Einmündung offen lassen.
+# StVO § 11 Abs. 1
+
+@ de_vor_03 | hard
+? Ihre Ampel zeigt einen grünen Pfeil nach links als Lichtzeichen. Was gilt für den Gegenverkehr?
++ Er wird durch Rot angehalten = Richtig: der leuchtende Pfeil gibt Ihnen ein gesichertes Abbiegen.
+- Er hat weiterhin Vorrang, ich muss ihn beim Abbiegen durchlassen = Falsch: das gilt bei normalem Grün ohne Pfeil.
+- Er darf nur rechts abbiegen = Falsch: ein solches Recht ergibt sich aus Ihrem Pfeil nicht.
+> Beim leuchtenden Pfeil ist die Spur freigegeben, trotzdem achten Sie auf Nachzügler.
+! Grüner Pfeil als Lichtzeichen: nur in Pfeilrichtung fahren, der Gegenverkehr ist angehalten.
+* Pfeil leuchtet = Gegenverkehr steht.
+# StVO § 37 Abs. 2 Nr. 1
+
+@ de_vor_04 | medium
+? Sie wollen in den Kreisverkehr (Zeichen 215 und 205) einfahren. Am Fußgängerüberweg davor will jemand queren. Was tun Sie?
++ Anhalten und den Fußgänger queren lassen = Richtig: am Zebrastreifen haben Fußgänger Vorrang.
+- Zuerst einfahren, weil der Kreisverkehr gerade frei ist = Falsch: ein freier Kreis hebt den Vorrang am Überweg nicht auf.
+- Den Fußgänger durch Handzeichen warten lassen = Falsch: Sie dürfen ihm den Vorrang nicht nehmen.
+> Viele schauen nur nach links in den Kreis und übersehen Fußgänger von rechts.
+! An Fußgängerüberwegen ist erkennbar Querungswilligen das Überqueren zu ermöglichen.
+* Erst Zebra, dann Kreis.
+# StVO § 26 Abs. 1
+
+@ de_umw_01 | easy
+? Warum lohnt es sich, die Klimaanlage nicht dauerhaft auf höchster Stufe laufen zu lassen?
++ Sie erhöht den Energieverbrauch = Richtig: der Kompressor wird vom Motor oder aus der Batterie angetrieben.
+- Sie kühlt den Motor so stark ab, dass er nicht mehr anspringt = Falsch: die Klimaanlage kühlt den Innenraum, nicht den Motor.
+- Sie verkürzt den Bremsweg = Falsch: zwischen Klimaanlage und Bremsweg besteht kein Zusammenhang.
+> Besonders im Stadtverkehr und bei Elektroautos macht sich der Mehrverbrauch bemerkbar.
+! Zusätzliche elektrische und mechanische Verbraucher nur nutzen, wenn sie gebraucht werden.
+* Was läuft, verbraucht.
+# Umweltbundesamt, Spritsparend fahren
+
+@ de_tec_01 | medium
+? Ihr Bremspedal lässt sich nach dem Anlassen ohne laufenden Motor schwer treten, mit laufendem Motor leicht. Was bedeutet das?
++ Der Bremskraftverstärker arbeitet = Richtig: er unterstützt Sie, sobald der Motor läuft.
+- Die Bremsleitung ist undicht und das Auto muss sofort abgeschleppt werden = Falsch: eine undichte Leitung zeigt sich durch ein weiches Pedal.
+- Die Bremsbeläge sind verschlissen = Falsch: verschlissene Beläge verändern diesen Unterschied nicht.
+> Senkt sich das Pedal beim Motorstart leicht, ist das die übliche Funktionsprobe.
+! Der Bremskraftverstärker wirkt nur mit Unterstützung; fällt sie aus, ist deutlich mehr Fußkraft nötig.
+* Motor an, Pedal sinkt = gut.
+# StVZO § 41
+
+@ de_tec_02 | medium
+? Am Reifen entdecken Sie eine Beule in der Seitenwand. Was tun Sie?
++ Den Reifen umgehend ersetzen = Richtig: das Gewebe ist beschädigt und der Reifen kann platzen.
+- Den Luftdruck senken, bis die Beule nicht mehr sichtbar ist = Falsch: weniger Druck belastet die beschädigte Flanke zusätzlich.
+- Bis zur nächsten Hauptuntersuchung warten = Falsch: ein Reifen kann vorher bei hoher Geschwindigkeit versagen.
+> Beulen entstehen oft durch heftiges Überfahren von Bordsteinen.
+! Fahrzeuge mit beschädigten Reifen dürfen nicht im Verkehr benutzt werden.
+* Beule = Reifen weg.
+# StVZO § 36
+
+@ de_tec_03 | medium
+? Ein Blinker blinkt plötzlich doppelt so schnell. Was ist meist die Ursache?
++ Eine Blinkerlampe ist ausgefallen = Richtig: der schnelle Takt zeigt Ihnen den Defekt an.
+- Die Batterie ist überladen und muss sofort abgeklemmt werden = Falsch: eine Überladung zeigt sich nicht am Takt nur einer Seite.
+- Der Warnblinker ist eingeschaltet = Falsch: dabei blinken beide Seiten im gewohnten Takt.
+> Bis zur Reparatur sehen andere Ihre Abbiegeabsicht nur eingeschränkt.
+! Die vorgeschriebenen Lichter müssen vor der Fahrt funktionieren und während der Fahrt sauber sein.
+* Schneller Takt = Lampe defekt.
+# StVO § 17; § 23
+
+@ de_ges_01 | medium
+? Sie fahren an einem Ortsschild (Zeichen 310, gelb) vorbei in den Ort. Ab wo gelten 50 km/h?
++ Ab dem Schild = Richtig: genau dort beginnt die geschlossene Ortschaft.
+- Erst ab den ersten Häusern, vorher darf ich noch 100 fahren = Falsch: maßgeblich ist das Schild, nicht die Bebauung.
+- Ab der ersten Kreuzung = Falsch: eine Kreuzung verschiebt die Geltung der Ortstafel nicht.
+> Sie müssen das Tempo also schon vor der Ortstafel abbauen.
+! Die Ortstafel markiert den Beginn der geschlossenen Ortschaft mit 50 km/h als Höchstgeschwindigkeit.
+* Gelbes Schild = 50.
+# StVO § 3 Abs. 3; Zeichen 310
+
+@ de_ges_02 | medium
+? Sie kommen bei Regen in eine enge Kurve und merken, dass Sie zu schnell sind. Was ist am sichersten?
++ Sanft vom Gas und Blick zum Kurvenausgang = Richtig: so verteilt sich die Haftung nicht schlagartig.
+- Voll bremsen und dabei das Lenkrad stark einschlagen = Falsch: Lenken und Vollbremsen zusammen überfordern die Reifen.
+- Beschleunigen, damit das Heck stabil bleibt = Falsch: mehr Tempo erhöht die Fliehkraft in der Kurve.
+> Die Fliehkraft wächst mit dem Quadrat der Geschwindigkeit.
+! Die Geschwindigkeit ist vor der Kurve an Straße, Wetter und Sicht anzupassen.
+* Vor der Kurve bremsen, nicht darin.
+# StVO § 3 Abs. 1
+
+@ de_ges_03 | hard
+? Sie fahren auf der Autobahn 160 km/h und halten 40 m Abstand. Wie bewerten Sie das?
++ Der Abstand ist halb so groß wie nötig = Richtig: der halbe Tachowert wäre 80 m.
+- Der Abstand reicht, weil moderne Autos schneller bremsen als früher = Falsch: die Reaktionszeit des Fahrers bleibt gleich lang.
+- Der Abstand ist größer als nötig = Falsch: 40 m legen Sie bei diesem Tempo in weniger als einer Sekunde zurück.
+> Bei 160 km/h fahren Sie rund 44 m pro Sekunde.
+! Der Abstand muss so groß sein, dass auch bei plötzlichem Bremsen des Vordermanns gehalten werden kann.
+* Halber Tacho in Metern.
+# StVO § 4 Abs. 1
+
+@ de_bes_01 | medium
+? Auf der Autobahn läuft der Verkehr zäh. Wann dürfen Sie eine Schlange auf dem linken Streifen rechts überholen?
++ Wenn sie steht oder höchstens 60 km/h fährt = Richtig: dann dürfen Sie mit höchstens 20 km/h mehr vorbei.
+- Immer, wenn der rechte Streifen frei ist und ich vorsichtig fahre = Falsch: ein freier rechter Streifen erlaubt das Überholen allein nicht.
+- Nur mit eingeschaltetem Warnblinklicht = Falsch: das Warnblinklicht gibt Ihnen dieses Recht nicht.
+> Die Ausnahme gilt nur für Fahrzeugschlangen auf dem linken Fahrstreifen.
+! Rechts darf an einer Schlange vorbeigefahren werden, die steht oder langsam mit maximal 60 km/h fährt, mit höchstens 20 km/h Mehrgeschwindigkeit.
+* Links max. 60, rechts max. +20.
+# StVO § 7 Abs. 2a
+
+@ de_bes_04 | medium
+? Im Tunnel stehen die Fahrzeuge im Stau. Was sollen Sie nach kurzer Zeit im Stand tun?
++ Motor aus und Verkehrsfunk hören = Richtig: das hält die Luft sauber und liefert Ihnen Anweisungen.
+- Wenden und den Tunnel durch die Einfahrt wieder verlassen = Falsch: Wenden ist im Tunnel verboten und lebensgefährlich.
+- Aussteigen und nach vorn zum Stauanfang gehen = Falsch: Fußgänger auf der Fahrbahn behindern Rettungskräfte.
+> Abstand zum Vordermann hält zusätzlich Platz für Notfälle frei.
+! In Tunneln (Zeichen 327) sind Wenden und Halten ohne Not verboten.
+* Stau im Tunnel: Motor aus, Radio an.
+# StVO Zeichen 327; ADAC Tunnelsicherheit
+
+@ de_zus_01 | hard
+? Wie lang ist der Anhalteweg bei 30 km/h mit normaler Bremsung nach den Faustformeln?
++ 18 m = Richtig: Reaktionsweg 9 m plus Bremsweg 9 m ergeben 18 m.
+- 9 m = Falsch: das ist nur der Bremsweg oder nur der Reaktionsweg.
+- 40 m = Falsch: das entspricht dem Anhalteweg bei 50 km/h.
+> Bei 50 km/h sind es 40 m: Wer 30 fährt, steht schon, wo der andere noch nicht einmal bremst.
+! Reaktionsweg = Tempo ÷ 10 × 3; Bremsweg = Tempo ÷ 10 × Tempo ÷ 10.
+* 30 → 18 m, 50 → 40 m.
+# Faustformeln der Fahrschulausbildung
+
+@ de_zus_04 | medium
+? Auf der Rückbank liegt ein ungesicherter Laptop. Was kann bei einer Vollbremsung passieren?
++ Er fliegt mit großer Wucht nach vorn = Richtig: auch leichte Gegenstände werden zu gefährlichen Geschossen.
+- Er bleibt liegen, weil er zu leicht ist, um sich zu bewegen = Falsch: die Trägheit wirkt unabhängig vom Gewicht.
+- Er rutscht nur in den Fußraum = Falsch: darauf können Sie sich bei einer Vollbremsung nicht verlassen.
+> Lose Teile gehören ins Handschuhfach, in den Fußraum hinter die Sitze oder in den Kofferraum.
+! Ladung ist so zu verstauen, dass sie auch bei Vollbremsung nicht verrutschen oder umherfliegen kann.
+* Lose Dinge fliegen.
+# StVO § 22 Abs. 1
+
+@ de_zus_08 | medium
+? Sie sind umgezogen und behalten Ihr Auto. Was gilt für die Zulassung?
++ Ich melde die neue Anschrift unverzüglich = Richtig: die Fahrzeugpapiere müssen den aktuellen Halterdaten entsprechen.
+- Nichts, solange die Hauptuntersuchung noch mindestens ein Jahr gültig ist = Falsch: die Hauptuntersuchung hat mit den Halterdaten nichts zu tun.
+- Ich muss in jedem Fall neue Kennzeichen kaufen = Falsch: das bisherige Kennzeichen kann bundesweit behalten werden.
+> Bei Umzug in einen anderen Zulassungsbezirk dürfen Sie Ihr altes Kennzeichen mitnehmen.
+! Änderungen der Halteranschrift sind der Zulassungsbehörde unverzüglich mitzuteilen.
+* Neue Adresse? Auto mitmelden.
+# FZV, Mitteilungspflichten bei Änderungen
+
+@ de_bes_03 | medium
+? Sie wollen das Warndreieck aufstellen. Wie gehen Sie zur Aufstellstelle?
++ Am Fahrbahnrand, dem Verkehr entgegen, Dreieck vor dem Körper = Richtig: so werden Sie gesehen und sehen den Verkehr selbst.
+- Auf dem rechten Fahrstreifen, damit mich alle Autofahrer rechtzeitig sehen = Falsch: auf der Fahrbahn schweben Sie in Lebensgefahr.
+- Das Dreieck erst dort aufklappen, wo es stehen soll = Falsch: aufgeklappt warnt es schon auf dem Weg.
+> Hinter der Schutzplanke zu gehen ist noch sicherer, wo es möglich ist.
+! Nach einer Panne wird gewarnt, ohne sich selbst zu gefährden; die Warnweste wird vor dem Aussteigen angelegt.
+* Weste an, Dreieck vor dem Bauch.
+# StVO § 15; ADAC Pannenhilfe

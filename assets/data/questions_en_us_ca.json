@@ -8294,6 +8294,578 @@
   "penalty_points": 2
  },
  {
+  "id": "ca_rr_01_e01",
+  "lesson_id": "ca_rr_01",
+  "category": "Road Rules",
+  "text": "You and a car across from you stop at a four-way stop at the same time. You go straight, the other driver signals left. Who goes first?",
+  "options": [
+   "You do",
+   "The other driver, because a turn takes longer and should be finished first",
+   "Whoever moves forward more quickly"
+  ],
+  "correct_index": 0,
+  "explanation": "If the other driver goes anyway, let them go; being right does not prevent a crash.",
+  "rule": "Drivers turning left must yield to oncoming vehicles that are close enough to be a hazard.",
+  "option_notes": [
+   "Correct: a driver turning left yields to traffic going straight.",
+   "Wrong: the length of the move does not decide who goes first.",
+   "Wrong: racing for the right-of-way causes collisions."
+  ],
+  "tip": "Straight before left.",
+  "source": "California Driver's Handbook, Right-of-Way Rules",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_rr_02_e01",
+  "lesson_id": "ca_rr_02",
+  "category": "Road Rules",
+  "text": "You want to turn right at a corner with no bike lane. How should you position your car?",
+  "options": [
+   "In the middle of the road, so that you can take the corner wide",
+   "Close to the right edge of the road",
+   "In the left part of the lane"
+  ],
+  "correct_index": 1,
+  "explanation": "Finish the turn in the right lane, not across two lanes.",
+  "rule": "For a right turn, drive close to the right edge of the road and turn into the right lane without swinging wide.",
+  "option_notes": [
+   "Wrong: a wide start invites others to pass on your right.",
+   "Correct: this shows your plan and leaves no gap for bikes on your right.",
+   "Wrong: a cyclist could move up between you and the curb."
+  ],
+  "tip": "Right turn, right edge, right lane.",
+  "source": "California Driver's Handbook, Turns",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_rr_04_e01",
+  "lesson_id": "ca_rr_04",
+  "category": "Road Rules",
+  "text": "You are driving in the far-left freeway lane at the speed limit. Faster drivers line up behind you. What should you do?",
+  "options": [
+   "Stay there, because nobody may drive faster than the limit anyway",
+   "Tap your brakes until they back off",
+   "Move right when it is safe"
+  ],
+  "correct_index": 2,
+  "explanation": "Blocking the lane encourages tailgating and passing on the right.",
+  "rule": "If you are driving slower than other traffic, move to the right lane when it is safe to do so.",
+  "option_notes": [
+   "Wrong: enforcing the limit is not your job, and blocking adds danger.",
+   "Wrong: this can cause a rear-end collision.",
+   "Correct: slower traffic keeps right, even when others are speeding."
+  ],
+  "tip": "Line behind you? Move right.",
+  "source": "California Driver's Handbook, Lane Control",
+  "difficulty": "hard",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_rr_05_e01",
+  "lesson_id": "ca_rr_05",
+  "category": "Road Rules",
+  "text": "You are on a freeway and a car is entering from the ramp next to you. What is the considerate action?",
+  "options": [
+   "Leave room or change lanes if safe",
+   "Speed up to stay beside the car until the ramp ends",
+   "Stop in your lane to let it in"
+  ],
+  "correct_index": 0,
+  "explanation": "The merging driver has to yield, but a small adjustment from you avoids conflict.",
+  "rule": "Traffic already on the freeway has the right-of-way; merging drivers must find a safe gap.",
+  "option_notes": [
+   "Correct: this helps the driver merge without sudden braking.",
+   "Wrong: matching its speed leaves it with nowhere to go.",
+   "Wrong: stopping on a freeway is extremely dangerous."
+  ],
+  "tip": "Open a gap early.",
+  "source": "California Driver's Handbook, Merging and Exiting",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_rr_06_e01",
+  "lesson_id": "ca_rr_06",
+  "category": "Road Rules",
+  "text": "The posted limit is 65 mph, but dense fog has settled on the highway. You drive 60 mph. Could you still get a ticket?",
+  "options": [
+   "No, any speed under the posted limit is always legal",
+   "Yes, 60 may be too fast for the fog",
+   "Only if you cause a collision"
+  ],
+  "correct_index": 1,
+  "explanation": "Ask yourself whether you could stop within the distance you can see.",
+  "rule": "You may never drive faster than is safe for current conditions, regardless of the posted limit.",
+  "option_notes": [
+   "Wrong: the posted limit assumes good conditions.",
+   "Correct: the Basic Speed Law looks at conditions, not just the sign.",
+   "Wrong: driving too fast for conditions is already a violation."
+  ],
+  "tip": "The sign is a maximum for perfect days.",
+  "source": "California Vehicle Code 22350",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_ss_01_e01",
+  "lesson_id": "ca_ss_01",
+  "category": "Signs and Signals",
+  "text": "The light has been green for a long time as you drive toward it. What should you be ready for?",
+  "options": [
+   "Cross traffic starting early, so you should speed up to be gone before it does",
+   "The light staying green until you pass",
+   "The light turning yellow"
+  ],
+  "correct_index": 2,
+  "explanation": "Cover the brake and check who is behind you in case you need to stop.",
+  "rule": "Watch signals from a distance and be ready to stop before the limit line when the light changes.",
+  "option_notes": [
+   "Wrong: speeding up makes a late stop harder.",
+   "Wrong: signals do not wait for you.",
+   "Correct: a \"stale\" green can change at any moment."
+  ],
+  "tip": "Old green, foot ready.",
+  "source": "California Driver's Handbook, Traffic Control",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_ss_03_e01",
+  "lesson_id": "ca_ss_03",
+  "category": "Signs and Signals",
+  "text": "A white painted arrow in your lane points left only, but you want to go straight. You are already at the intersection. What should you do?",
+  "options": [
+   "Turn left and find another way",
+   "Go straight if no car is next to you",
+   "Stop and wait until you can back out of the lane"
+  ],
+  "correct_index": 0,
+  "explanation": "Look for arrows and overhead signs early, and choose your lane before the solid line starts.",
+  "rule": "Drivers must follow the direction of lane arrows and signs at intersections.",
+  "option_notes": [
+   "Correct: you must follow the direction of the lane you are in.",
+   "Wrong: the arrow is required even in light traffic.",
+   "Wrong: backing at an intersection endangers the traffic behind."
+  ],
+  "tip": "Wrong lane? Follow the arrow.",
+  "source": "California Driver's Handbook, Lane Markings",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_ss_04_e01",
+  "lesson_id": "ca_ss_04",
+  "category": "Signs and Signals",
+  "text": "There are two sets of tracks. One train has just passed and there are no gates or lights. When may you cross?",
+  "options": [
+   "Right away, because two trains never pass at the same time",
+   "When you can see both tracks are clear",
+   "After counting to three"
+  ],
+  "correct_index": 1,
+  "explanation": "Look both ways again after the first train has moved well away.",
+  "rule": "Look for more than one track, and cross only when no train is coming on any of them.",
+  "option_notes": [
+   "Wrong: trains can come from both directions at any time.",
+   "Correct: a second train may be hidden behind the first.",
+   "Wrong: a fixed count does not show whether another train is coming."
+  ],
+  "tip": "One train can hide another.",
+  "source": "California Driver's Handbook, Railroad Crossings",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_sd_01_e01",
+  "lesson_id": "ca_sd_01",
+  "category": "Safe Driving",
+  "text": "You are driving at 60 mph. About how far do you travel during a three-second following distance?",
+  "options": [
+   "88 feet",
+   "60 feet",
+   "264 feet"
+  ],
+  "correct_index": 2,
+  "explanation": "That is almost the length of a football field, and you need all of it when traffic stops.",
+  "rule": "Use the three-second rule to keep a safe following distance.",
+  "option_notes": [
+   "Wrong: that is the distance for only one second.",
+   "Wrong: speed in mph is not the same as distance in feet.",
+   "Correct: 60 mph is 88 feet per second, and three times 88 is 264."
+  ],
+  "tip": "60 mph = 88 feet each second.",
+  "source": "California Driver's Handbook, Following Distance",
+  "difficulty": "hard",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_sd_01_e02",
+  "lesson_id": "ca_sd_01",
+  "category": "Safe Driving",
+  "text": "A ball rolls into the street half a block ahead. No child is in sight. What should you do?",
+  "options": [
+   "Slow down and be ready to stop",
+   "Steer around the ball at the same speed",
+   "Honk and continue, because children know to wait"
+  ],
+  "correct_index": 0,
+  "explanation": "Clues like balls, bikes on lawns and ice cream trucks point to children nearby.",
+  "rule": "Watch for children in residential areas and near schools and be prepared to stop.",
+  "option_notes": [
+   "Correct: a child often follows a ball without looking.",
+   "Wrong: the ball is not the danger, the child behind it is.",
+   "Wrong: small children may not notice or understand the horn."
+  ],
+  "tip": "Ball first, child second.",
+  "source": "California Driver's Handbook, Sharing the Road",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_sd_02_e01",
+  "lesson_id": "ca_sd_02",
+  "category": "Safe Driving",
+  "text": "You signaled and changed lanes on the freeway. What should you do right after the lane change?",
+  "options": [
+   "Leave it on for a mile so that everybody has seen it",
+   "Turn the signal off",
+   "Switch on the hazard lights to say thank you"
+  ],
+  "correct_index": 1,
+  "explanation": "Many motorcycles and some lane changes do not turn off the signal automatically.",
+  "rule": "Signal before the lane change and cancel the signal when the move is complete.",
+  "option_notes": [
+   "Wrong: others may think you plan another lane change.",
+   "Correct: a signal left on gives other drivers false information.",
+   "Wrong: hazard lights warn of danger and can confuse people."
+  ],
+  "tip": "Done moving? Signal off.",
+  "source": "California Driver's Handbook, Signals, Horns, and Headlights",
+  "difficulty": "easy",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_sd_03_e01",
+  "lesson_id": "ca_sd_03",
+  "category": "Safe Driving",
+  "text": "It starts to rain after three dry months. When is the road most slippery?",
+  "options": [
+   "After several hours, when all the oil has been washed away",
+   "Only when puddles are deeper than an inch",
+   "In the first few minutes"
+  ],
+  "correct_index": 2,
+  "explanation": "Slow down as soon as the first drops fall, not when the road looks flooded.",
+  "rule": "Many roads are most slippery when it first starts to rain, especially after a dry spell.",
+  "option_notes": [
+   "Wrong: by then the road is cleaner than at the start.",
+   "Wrong: a thin, oily film is already very slick.",
+   "Correct: water lifts oil and dust that have built up on the road."
+  ],
+  "tip": "First rain, worst grip.",
+  "source": "California Driver's Handbook, Slippery Roads",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_sd_04_e01",
+  "lesson_id": "ca_sd_04",
+  "category": "Safe Driving",
+  "text": "Your gas pedal sticks and the car keeps speeding up. What should you do first?",
+  "options": [
+   "Shift to neutral and brake",
+   "Turn the key to lock immediately",
+   "Open the door and prepare to jump out"
+  ],
+  "correct_index": 0,
+  "explanation": "Watch the road, warn others and steer to a safe place off the road.",
+  "rule": "If the accelerator sticks, shift to neutral, apply the brakes, keep your eyes on the road and look for a way out.",
+  "option_notes": [
+   "Correct: neutral cuts the engine's power to the wheels.",
+   "Wrong: locking the ignition can lock the steering wheel.",
+   "Wrong: jumping from a moving car is far more dangerous."
+  ],
+  "tip": "Stuck pedal: neutral.",
+  "source": "California Driver's Handbook, Vehicle Malfunctions",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_sh_01_e01",
+  "lesson_id": "ca_sh_01",
+  "category": "Sharing the Road",
+  "text": "You are turning right on a green light and people are walking across the street you are entering. Who goes first?",
+  "options": [
+   "You, because your light is green and theirs must be red",
+   "The pedestrians",
+   "Whoever reaches the crosswalk first"
+  ],
+  "correct_index": 1,
+  "explanation": "Look for people coming from both sides before you begin to turn.",
+  "rule": "Drivers must yield to pedestrians in marked and unmarked crosswalks when turning.",
+  "option_notes": [
+   "Wrong: people walking parallel to you usually have the walk signal.",
+   "Correct: a green light lets you turn only when the crosswalk is clear.",
+   "Wrong: a race between a car and a person is never fair."
+  ],
+  "tip": "Green light, check the crosswalk.",
+  "source": "California Driver's Handbook, Pedestrians",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_sh_02_e01",
+  "lesson_id": "ca_sh_02",
+  "category": "Sharing the Road",
+  "text": "A bicyclist ahead moves to the left side of the lane and signals left. What should you do?",
+  "options": [
+   "Pass on the left before the bicyclist reaches the center",
+   "Honk, because bicycles must stay at the curb",
+   "Wait behind until the turn is finished"
+  ],
+  "correct_index": 2,
+  "explanation": "The left arm held straight out is the hand signal for a left turn.",
+  "rule": "Bicyclists have the same rights and responsibilities as drivers, including turning left from the proper lane.",
+  "option_notes": [
+   "Wrong: you would cut across the path of the turn.",
+   "Wrong: bicyclists may leave the edge to turn left.",
+   "Correct: bicyclists may use the lane to turn left like other vehicles."
+  ],
+  "tip": "Arm out left: stay behind.",
+  "source": "California Driver's Handbook, Bicycles",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_sh_03_e01",
+  "lesson_id": "ca_sh_03",
+  "category": "Sharing the Road",
+  "text": "You merge in front of a large truck on the freeway. When is there enough space?",
+  "options": [
+   "When you see the whole front in your mirror",
+   "As soon as your rear bumper has passed the truck's front bumper",
+   "When the truck driver flashes the lights and slows down hard"
+  ],
+  "correct_index": 0,
+  "explanation": "A loaded truck needs far more distance to stop than your car.",
+  "rule": "Do not cut in front of large vehicles; leave them enough room to stop.",
+  "option_notes": [
+   "Correct: this shows you are well ahead of its blind spot.",
+   "Wrong: you would be in the no-zone directly in front of it.",
+   "Wrong: do not make a truck brake to create your space."
+  ],
+  "tip": "See the whole cab, then merge.",
+  "source": "California Driver's Handbook, Large Vehicles",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_sh_04_e01",
+  "lesson_id": "ca_sh_04",
+  "category": "Sharing the Road",
+  "text": "A flagger in a work zone signals you to stop, but the traffic light ahead is green. What should you do?",
+  "options": [
+   "Go, because a green light is stronger than a hand signal",
+   "Stop for the flagger",
+   "Drive slowly past the flagger to ask"
+  ],
+  "correct_index": 1,
+  "explanation": "Crews may be moving equipment across the lane where you cannot see it.",
+  "rule": "Obey the instructions of flaggers and special signs in work zones.",
+  "option_notes": [
+   "Wrong: the flagger controls traffic around the workers.",
+   "Correct: the flagger's instructions come first in a work zone.",
+   "Wrong: you could drive into workers or machines."
+  ],
+  "tip": "Flagger beats green.",
+  "source": "California Driver's Handbook, Work Zones",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_ad_01_e01",
+  "lesson_id": "ca_ad_01",
+  "category": "Alcohol and Drugs",
+  "text": "Two friends drink the same amount in one hour. Friend A weighs 120 pounds and friend B 200 pounds. Who usually has the higher BAC?",
+  "options": [
+   "Friend B, because a larger body absorbs more alcohol",
+   "Both are the same, since only the number of drinks counts",
+   "Friend A"
+  ],
+  "correct_index": 2,
+  "explanation": "BAC charts are only a guide; the only safe number before driving is zero.",
+  "rule": "BAC depends on how much you drink, how fast you drink, your weight, sex and whether you have eaten.",
+  "option_notes": [
+   "Wrong: the same alcohol is diluted more in a larger body.",
+   "Wrong: weight, sex, food and time also change the result.",
+   "Correct: with less body weight the alcohol is spread over less water in the body."
+  ],
+  "tip": "Smaller body, higher BAC.",
+  "source": "California Driver's Handbook, Alcohol and Drugs",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_ad_04_e01",
+  "lesson_id": "ca_ad_04",
+  "category": "Alcohol and Drugs",
+  "text": "You combine one beer with a prescribed sleeping pill from the night before. How does that affect your driving?",
+  "options": [
+   "The effects can add up or multiply",
+   "They cancel each other out after a good night of sleep",
+   "Only the beer counts, because the pill was prescribed"
+  ],
+  "correct_index": 0,
+  "explanation": "Ask your doctor or pharmacist before you combine any medicine with alcohol.",
+  "rule": "It is illegal to drive under the influence of alcohol, drugs or any combination of them, including legal medicines.",
+  "option_notes": [
+   "Correct: alcohol and sedatives strengthen each other.",
+   "Wrong: both slow the brain, so nothing is canceled.",
+   "Wrong: a prescription does not make impaired driving legal."
+  ],
+  "tip": "One plus one can be more than two.",
+  "source": "California Vehicle Code 23152; California Driver's Handbook",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_pk_04_e01",
+  "lesson_id": "ca_pk_04",
+  "category": "Parking and Curb Rules",
+  "text": "You are backing out of a parking space between two large vans. How should you do it?",
+  "options": [
+   "Quickly, so that you block the aisle for as short a time as possible",
+   "Slowly, stopping to check both sides",
+   "With your eyes on the backup camera only"
+  ],
+  "correct_index": 1,
+  "explanation": "Turn your head and look over your shoulder; use the camera only as an extra help.",
+  "rule": "Check behind the vehicle, back slowly and look over your shoulder before and while backing.",
+  "option_notes": [
+   "Wrong: speed takes away your chance to react.",
+   "Correct: the vans hide people and cars until the last moment.",
+   "Wrong: a camera does not show everything coming from the side."
+  ],
+  "tip": "Creep, look, creep.",
+  "source": "California Driver's Handbook, Backing Up",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_ci_04_e01",
+  "lesson_id": "ca_ci_04",
+  "category": "Collisions and Insurance",
+  "text": "A red light camera ticket arrives, but your cousin was driving your car. Which fact is true in general?",
+  "options": [
+   "The registered owner always gets the points, whoever was driving",
+   "Camera tickets have no legal effect and can be thrown away",
+   "The camera photographs vehicle and driver"
+  ],
+  "correct_index": 2,
+  "explanation": "Follow the instructions on the notice instead of ignoring it.",
+  "rule": "Running a red light is a violation of the driver, and a notice must be answered by the date shown.",
+  "option_notes": [
+   "Wrong: violation points belong to the driver who made the violation.",
+   "Wrong: ignoring the notice can lead to more trouble.",
+   "Correct: the driver who ran the light is the one responsible."
+  ],
+  "tip": "Read it, answer it.",
+  "source": "California Vehicle Code 21455.5",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "ca_ds_02_e01",
+  "lesson_id": "ca_ds_02",
+  "category": "Driver Safety",
+  "text": "A bee flies into your car while you are driving on a busy street. What is the best thing to do?",
+  "options": [
+   "Pull over safely, then let it out",
+   "Swat at it with one hand while steering with the other",
+   "Brake to a stop in your lane right away"
+  ],
+  "correct_index": 0,
+  "explanation": "Two seconds of swatting at 35 mph means about 100 feet without looking.",
+  "rule": "Avoid anything that takes your eyes off the road, your hands off the wheel or your mind off driving.",
+  "option_notes": [
+   "Correct: you deal with it when the car is no longer moving.",
+   "Wrong: you take your eyes, a hand and your mind off driving.",
+   "Wrong: a sudden stop in traffic can cause a rear-end crash."
+  ],
+  "tip": "Park first, panic later.",
+  "source": "California Driver's Handbook, Distracted Driving",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
   "id": "en_us_ca_levha_stop_ad",
   "lesson_id": "ca_ss_02",
   "category": "Signs and Signals",
@@ -8333,7 +8905,7 @@
    "Only vehicles with at least the number of people shown may use this lane during posted hours."
   ],
   "correct_index": 1,
-  "explanation": "STOP: Make a full stop before the crosswalk or limit line, then go when it is safe.",
+  "explanation": "STOP. Eight sides = full stop.",
   "rule": "STOP: Make a full stop before the crosswalk or limit line, then go when it is safe.",
   "option_notes": [
    "Wrong. That is what the sign “DO NOT ENTER” tells you, not this one.",
@@ -8389,7 +8961,7 @@
    "You are driving against traffic: stop, back up or turn around when it is safe."
   ],
   "correct_index": 2,
-  "explanation": "All-way stop plate: Every direction must stop; the vehicle that arrives first goes first.",
+  "explanation": "All-way stop plate. ALL WAY = everyone takes turns.",
   "rule": "All-way stop plate: Every direction must stop; the vehicle that arrives first goes first.",
   "option_notes": [
    "Wrong. That is what the sign “Divided highway crossing” tells you, not this one.",
@@ -8445,7 +9017,7 @@
    "The tracks are here: yield to trains and stop when lights flash or a train is near."
   ],
   "correct_index": 2,
-  "explanation": "YIELD: Slow down and be ready to stop to let vehicles, bicyclists and pedestrians pass.",
+  "explanation": "YIELD. Three sides, point down = let them pass.",
   "rule": "YIELD: Slow down and be ready to stop to let vehicles, bicyclists and pedestrians pass.",
   "option_notes": [
    "Wrong. That is what the sign “Do not pass” tells you, not this one.",
@@ -8501,7 +9073,7 @@
    "Wait for the green light before turning, even after a full stop."
   ],
   "correct_index": 2,
-  "explanation": "DO NOT ENTER: Do not drive into this road or ramp from this side.",
+  "explanation": "DO NOT ENTER. White bar on red = turn around.",
   "rule": "DO NOT ENTER: Do not drive into this road or ramp from this side.",
   "option_notes": [
    "Wrong. That is what the sign “Slower traffic keep right” tells you, not this one.",
@@ -8557,7 +9129,7 @@
    "Every direction must stop; the vehicle that arrives first goes first."
   ],
   "correct_index": 0,
-  "explanation": "WRONG WAY: You are driving against traffic: stop, back up or turn around when it is safe.",
+  "explanation": "WRONG WAY. If you see it, you are facing traffic.",
   "rule": "WRONG WAY: You are driving against traffic: stop, back up or turn around when it is safe.",
   "option_notes": [
    "Correct. You are driving against traffic: stop, back up or turn around when it is safe.",
@@ -8613,7 +9185,7 @@
    "Bicyclists may not use this road or path."
   ],
   "correct_index": 2,
-  "explanation": "No left turn: You may not turn left here.",
+  "explanation": "No left turn. Red circle with a slash = not allowed.",
   "rule": "No left turn: You may not turn left here.",
   "option_notes": [
    "Wrong. That is what the sign “No pedestrian crossing” tells you, not this one.",
@@ -8669,7 +9241,7 @@
    "You may not make a U-turn here; a left turn may still be allowed."
   ],
   "correct_index": 2,
-  "explanation": "No right turn: You may not turn right here.",
+  "explanation": "No right turn. Red circle with a slash = not allowed.",
   "rule": "No right turn: You may not turn right here.",
   "option_notes": [
    "Wrong. That is what the sign “No trucks” tells you, not this one.",
@@ -8725,7 +9297,7 @@
    "You may not turn left here."
   ],
   "correct_index": 1,
-  "explanation": "No U-turn: You may not make a U-turn here; a left turn may still be allowed.",
+  "explanation": "No U-turn. Only the U is crossed out.",
   "rule": "No U-turn: You may not make a U-turn here; a left turn may still be allowed.",
   "option_notes": [
    "Wrong. That is what the sign “No right turn” tells you, not this one.",
@@ -8781,7 +9353,7 @@
    "Wait for the green light before turning, even after a full stop."
   ],
   "correct_index": 3,
-  "explanation": "No turn on red: Wait for the green light before turning, even after a full stop.",
+  "explanation": "No turn on red. Red means stay until green.",
   "rule": "No turn on red: Wait for the green light before turning, even after a full stop.",
   "option_notes": [
    "Wrong. That is what the sign “Divided highway crossing” tells you, not this one.",
@@ -8837,7 +9409,7 @@
    "Traffic in this lane must turn right."
   ],
   "correct_index": 1,
-  "explanation": "Left turn only: Traffic in this lane must turn left.",
+  "explanation": "Left turn only. ONLY = no other choice in this lane.",
   "rule": "Left turn only: Traffic in this lane must turn left.",
   "option_notes": [
    "Wrong. That is what the sign “Divided highway crossing” tells you, not this one.",
@@ -8893,7 +9465,7 @@
    "This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner."
   ],
   "correct_index": 0,
-  "explanation": "Right turn only: Traffic in this lane must turn right.",
+  "explanation": "Right turn only. ONLY = no other choice in this lane.",
   "rule": "Right turn only: Traffic in this lane must turn right.",
   "option_notes": [
    "Correct. Traffic in this lane must turn right.",
@@ -8949,7 +9521,7 @@
    "You may turn left on a round green light, but oncoming traffic goes first."
   ],
   "correct_index": 3,
-  "explanation": "Left turn yield on green: You may turn left on a round green light, but oncoming traffic goes first.",
+  "explanation": "Left turn yield on green. Round green for a left turn = yield.",
   "rule": "Left turn yield on green: You may turn left on a round green light, but oncoming traffic goes first.",
   "option_notes": [
    "Wrong. That is what the sign “No turn on red” tells you, not this one.",
@@ -9005,7 +9577,7 @@
    "If you drive slower than the traffic around you, use the right lane."
   ],
   "correct_index": 2,
-  "explanation": "Two-way left turn lane: The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
+  "explanation": "Two-way left turn lane. Center lane = turn, do not travel.",
   "rule": "Two-way left turn lane: The center lane is only for starting or finishing left turns; do not travel in it more than 200 feet.",
   "option_notes": [
    "Wrong. That is what the sign “Carpool (HOV) lane” tells you, not this one.",
@@ -9061,7 +9633,7 @@
    "You may turn left on a round green light, but oncoming traffic goes first."
   ],
   "correct_index": 1,
-  "explanation": "Keep right: Pass the island or divider on the right.",
+  "explanation": "Keep right. Follow the arrow around the island.",
   "rule": "Keep right: Pass the island or divider on the right.",
   "option_notes": [
    "Wrong. That is what the sign “Right turn only” tells you, not this one.",
@@ -9117,7 +9689,7 @@
    "Wait for the green light before turning, even after a full stop."
   ],
   "correct_index": 0,
-  "explanation": "Do not pass: You may not pass other vehicles from here on.",
+  "explanation": "Do not pass. Read it literally: stay in line.",
   "rule": "Do not pass: You may not pass other vehicles from here on.",
   "option_notes": [
    "Correct. You may not pass other vehicles from here on.",
@@ -9173,7 +9745,7 @@
    "You are about to cross two one-way roadways separated by a median."
   ],
   "correct_index": 2,
-  "explanation": "Slower traffic keep right: If you drive slower than the traffic around you, use the right lane.",
+  "explanation": "Slower traffic keep right. Left lane is for passing.",
   "rule": "Slower traffic keep right: If you drive slower than the traffic around you, use the right lane.",
   "option_notes": [
    "Wrong. That is what the sign “Bike lane” tells you, not this one.",
@@ -9229,7 +9801,7 @@
    "Make a full stop before the crosswalk or limit line, then go when it is safe."
   ],
   "correct_index": 0,
-  "explanation": "One way: All traffic moves only in the direction of the arrow.",
+  "explanation": "One way. Never turn against the arrow.",
   "rule": "One way: All traffic moves only in the direction of the arrow.",
   "option_notes": [
    "Correct. All traffic moves only in the direction of the arrow.",
@@ -9285,7 +9857,7 @@
    "You may not pass other vehicles from here on."
   ],
   "correct_index": 2,
-  "explanation": "Divided highway crossing: You are about to cross two one-way roadways separated by a median.",
+  "explanation": "Divided highway crossing. Look left first, then right.",
   "rule": "Divided highway crossing: You are about to cross two one-way roadways separated by a median.",
   "option_notes": [
    "Wrong. That is what the sign “Slower traffic keep right” tells you, not this one.",
@@ -9341,7 +9913,7 @@
    "You may not pass other vehicles from here on."
   ],
   "correct_index": 2,
-  "explanation": "Carpool (HOV) lane: Only vehicles with at least the number of people shown may use this lane during posted hours.",
+  "explanation": "Carpool (HOV) lane. Diamond = count your passengers.",
   "rule": "Carpool (HOV) lane: Only vehicles with at least the number of people shown may use this lane during posted hours.",
   "option_notes": [
    "Wrong. That is what the sign “Right turn only” tells you, not this one.",
@@ -9397,7 +9969,7 @@
    "You may turn left on a round green light, but oncoming traffic goes first."
   ],
   "correct_index": 1,
-  "explanation": "Bike lane: This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
+  "explanation": "Bike lane. Merge into it only for your turn.",
   "rule": "Bike lane: This lane is for bicyclists; you may enter it only to turn, within 200 feet of the corner.",
   "option_notes": [
    "Wrong. That is what the sign “Two-way left turn lane” tells you, not this one.",
@@ -9453,7 +10025,7 @@
    "You may not make a U-turn here; a left turn may still be allowed."
   ],
   "correct_index": 0,
-  "explanation": "No pedestrian crossing: Pedestrians may not cross here.",
+  "explanation": "No pedestrian crossing. Slash over the walker = no walking.",
   "rule": "No pedestrian crossing: Pedestrians may not cross here.",
   "option_notes": [
    "Correct. Pedestrians may not cross here.",
@@ -9509,7 +10081,7 @@
    "You may not make a U-turn here; a left turn may still be allowed."
   ],
   "correct_index": 0,
-  "explanation": "No bicycles: Bicyclists may not use this road or path.",
+  "explanation": "No bicycles. Slash over the bike = no bikes.",
   "rule": "No bicycles: Bicyclists may not use this road or path.",
   "option_notes": [
    "Correct. Bicyclists may not use this road or path.",
@@ -9565,7 +10137,7 @@
    "You may not turn right here."
   ],
   "correct_index": 2,
-  "explanation": "No trucks: Trucks may not use this road.",
+  "explanation": "No trucks. Slash over the truck = no trucks.",
   "rule": "No trucks: Trucks may not use this road.",
   "option_notes": [
    "Wrong. That is what the sign “No pedestrian crossing” tells you, not this one.",
@@ -9621,7 +10193,7 @@
    "The tracks are here: yield to trains and stop when lights flash or a train is near."
   ],
   "correct_index": 3,
-  "explanation": "Railroad crossbuck: The tracks are here: yield to trains and stop when lights flash or a train is near.",
+  "explanation": "Railroad crossbuck. White X = tracks right here.",
   "rule": "Railroad crossbuck: The tracks are here: yield to trains and stop when lights flash or a train is near.",
   "option_notes": [
    "Wrong. That is what the sign “Carpool (HOV) lane” tells you, not this one.",
@@ -9677,7 +10249,7 @@
    "Yellow plate with the recommended speed for the curve or hazard above it."
   ],
   "correct_index": 0,
-  "explanation": "Speed limit 25: Do not drive faster than 25 mph; typical in residential and business districts.",
+  "explanation": "Speed limit 25. 25 = homes and shops.",
   "rule": "Speed limit 25: Do not drive faster than 25 mph; typical in residential and business districts.",
   "option_notes": [
    "Correct. Do not drive faster than 25 mph; typical in residential and business districts.",
@@ -9733,7 +10305,7 @@
    "Traffic in this lane must turn left."
   ],
   "correct_index": 0,
-  "explanation": "Speed limit 55: Do not drive faster than 55 mph; typical on two-lane undivided highways.",
+  "explanation": "Speed limit 55. 55 = one lane each way.",
   "rule": "Speed limit 55: Do not drive faster than 55 mph; typical on two-lane undivided highways.",
   "option_notes": [
    "Correct. Do not drive faster than 55 mph; typical on two-lane undivided highways.",
@@ -9789,7 +10361,7 @@
    "Yellow plate with the recommended speed for the curve or hazard above it."
   ],
   "correct_index": 0,
-  "explanation": "Speed limit 65: Do not drive faster than 65 mph; the usual maximum on California highways.",
+  "explanation": "Speed limit 65. 65 = the normal freeway maximum.",
   "rule": "Speed limit 65: Do not drive faster than 65 mph; the usual maximum on California highways.",
   "option_notes": [
    "Correct. Do not drive faster than 65 mph; the usual maximum on California highways.",
@@ -9845,7 +10417,7 @@
    "Do not drive faster than 65 mph; the usual maximum on California highways."
   ],
   "correct_index": 2,
-  "explanation": "Minimum speed: Do not drive slower than the posted speed unless conditions require it.",
+  "explanation": "Minimum speed. MINIMUM = not slower.",
   "rule": "Minimum speed: Do not drive slower than the posted speed unless conditions require it.",
   "option_notes": [
    "Wrong. That is what the sign “Speed limit 55” tells you, not this one.",
@@ -9901,7 +10473,7 @@
    "Do not drive slower than the posted speed unless conditions require it."
   ],
   "correct_index": 2,
-  "explanation": "Advisory speed: Yellow plate with the recommended speed for the curve or hazard above it.",
+  "explanation": "Advisory speed. White = law, yellow = advice.",
   "rule": "Advisory speed: Yellow plate with the recommended speed for the curve or hazard above it.",
   "option_notes": [
    "Wrong. That is what the sign “Speed limit 25” tells you, not this one.",
@@ -9957,7 +10529,7 @@
    "Only vehicles with a disabled person placard or plates may park here."
   ],
   "correct_index": 2,
-  "explanation": "No parking: You may not park here at any time.",
+  "explanation": "No parking. Slash over the P = move on.",
   "rule": "No parking: You may not park here at any time.",
   "option_notes": [
    "Wrong. That is what the sign “No U-turn” tells you, not this one.",
@@ -10013,7 +10585,7 @@
    "You may not stop, stand or park here."
   ],
   "correct_index": 3,
-  "explanation": "No stopping any time: You may not stop, stand or park here.",
+  "explanation": "No stopping any time. Stricter than no parking.",
   "rule": "No stopping any time: You may not stop, stand or park here.",
   "option_notes": [
    "Wrong. That is what the sign “Disabled person parking” tells you, not this one.",
@@ -10069,7 +10641,7 @@
    "You may not stop, stand or park here."
   ],
   "correct_index": 2,
-  "explanation": "Disabled person parking: Only vehicles with a disabled person placard or plates may park here.",
+  "explanation": "Disabled person parking. Blue wheelchair = leave it free.",
   "rule": "Disabled person parking: Only vehicles with a disabled person placard or plates may park here.",
   "option_notes": [
    "Wrong. That is what the sign “No parking” tells you, not this one.",
@@ -10125,7 +10697,7 @@
    "A hazard or change is ahead; slow down and look for the cause."
   ],
   "correct_index": 3,
-  "explanation": "Warning: A hazard or change is ahead; slow down and look for the cause.",
+  "explanation": "Warning. Yellow diamond = be ready.",
   "rule": "Warning: A hazard or change is ahead; slow down and look for the cause.",
   "option_notes": [
    "Wrong. That is what the sign “Yield ahead” tells you, not this one.",
@@ -10181,7 +10753,7 @@
    "The road curves right ahead; slow down before the curve."
   ],
   "correct_index": 3,
-  "explanation": "Curve to the right: The road curves right ahead; slow down before the curve.",
+  "explanation": "Curve to the right. Smooth bend = curve.",
   "rule": "Curve to the right: The road curves right ahead; slow down before the curve.",
   "option_notes": [
    "Wrong. That is what the sign “Crossroad ahead” tells you, not this one.",
@@ -10237,7 +10809,7 @@
    "Expect bicyclists and give at least three feet when passing."
   ],
   "correct_index": 2,
-  "explanation": "Sharp turn to the right: The road makes a sharp right turn; slow down more than for a curve.",
+  "explanation": "Sharp turn to the right. Square corner = sharper than a curve.",
   "rule": "Sharp turn to the right: The road makes a sharp right turn; slow down more than for a curve.",
   "option_notes": [
    "Wrong. That is what the sign “Warning” tells you, not this one.",
@@ -10293,7 +10865,7 @@
    "The road ahead is split by a median; keep right."
   ],
   "correct_index": 1,
-  "explanation": "Winding road: Several curves follow; stay in your lane and keep the speed down.",
+  "explanation": "Winding road. Zigzag = more than one curve.",
   "rule": "Winding road: Several curves follow; stay in your lane and keep the speed down.",
   "option_notes": [
    "Wrong. That is what the sign “Warning” tells you, not this one.",
@@ -10349,7 +10921,7 @@
    "There is a bump in the road; slow down."
   ],
   "correct_index": 2,
-  "explanation": "Chevron alignment: Shows the direction and sharpness of the curve you are in.",
+  "explanation": "Chevron alignment. Drive the way the points show.",
   "rule": "Chevron alignment: Shows the direction and sharpness of the curve you are in.",
   "option_notes": [
    "Wrong. That is what the sign “Merging traffic” tells you, not this one.",
@@ -10405,7 +10977,7 @@
    "A four-way intersection is ahead; watch for cross traffic."
   ],
   "correct_index": 3,
-  "explanation": "Crossroad ahead: A four-way intersection is ahead; watch for cross traffic.",
+  "explanation": "Crossroad ahead. Plus sign = four ways.",
   "rule": "Crossroad ahead: A four-way intersection is ahead; watch for cross traffic.",
   "option_notes": [
    "Wrong. That is what the sign “Two-way traffic” tells you, not this one.",
@@ -10461,7 +11033,7 @@
    "The space under the bridge is as high as shown, in feet and inches."
   ],
   "correct_index": 2,
-  "explanation": "Side road ahead: A road joins from the right; watch for entering vehicles.",
+  "explanation": "Side road ahead. One arm = one side road.",
   "rule": "Side road ahead: A road joins from the right; watch for entering vehicles.",
   "option_notes": [
    "Wrong. That is what the sign “Bicycle warning” tells you, not this one.",
@@ -10517,7 +11089,7 @@
    "Your road ends; prepare to turn and yield to traffic on the through road."
   ],
   "correct_index": 3,
-  "explanation": "T-intersection ahead: Your road ends; prepare to turn and yield to traffic on the through road.",
+  "explanation": "T-intersection ahead. Top of the T has the right-of-way.",
   "rule": "T-intersection ahead: Your road ends; prepare to turn and yield to traffic on the through road.",
   "option_notes": [
    "Wrong. That is what the sign “Slippery when wet” tells you, not this one.",
@@ -10573,7 +11145,7 @@
    "The space under the bridge is as high as shown, in feet and inches."
   ],
   "correct_index": 2,
-  "explanation": "Stop ahead: A stop sign is ahead; start slowing down.",
+  "explanation": "Stop ahead. Small octagon in a diamond = coming up.",
   "rule": "Stop ahead: A stop sign is ahead; start slowing down.",
   "option_notes": [
    "Wrong. That is what the sign “Pedestrian crossing” tells you, not this one.",
@@ -10629,7 +11201,7 @@
    "The road curves right ahead; slow down before the curve."
   ],
   "correct_index": 1,
-  "explanation": "Yield ahead: A yield sign is ahead; be ready to let traffic pass.",
+  "explanation": "Yield ahead. Small triangle in a diamond = coming up.",
   "rule": "Yield ahead: A yield sign is ahead; be ready to let traffic pass.",
   "option_notes": [
    "Wrong. That is what the sign “Steep hill” tells you, not this one.",
@@ -10685,7 +11257,7 @@
    "Traffic lights are ahead; be ready to stop."
   ],
   "correct_index": 3,
-  "explanation": "Signal ahead: Traffic lights are ahead; be ready to stop.",
+  "explanation": "Signal ahead. Three lights = cover the brake.",
   "rule": "Signal ahead: Traffic lights are ahead; be ready to stop.",
   "option_notes": [
    "Wrong. That is what the sign “T-intersection ahead” tells you, not this one.",
@@ -10741,7 +11313,7 @@
    "The right lane ends; merge left early and safely."
   ],
   "correct_index": 1,
-  "explanation": "Merging traffic: Vehicles will merge from the right; adjust your speed or change lanes to let them in.",
+  "explanation": "Merging traffic. Two lines become one.",
   "rule": "Merging traffic: Vehicles will merge from the right; adjust your speed or change lanes to let them in.",
   "option_notes": [
    "Wrong. That is what the sign “T-intersection ahead” tells you, not this one.",
@@ -10797,7 +11369,7 @@
    "The right lane ends; merge left early and safely."
   ],
   "correct_index": 3,
-  "explanation": "Lane ends: The right lane ends; merge left early and safely.",
+  "explanation": "Lane ends. The bent line is the lane that ends.",
   "rule": "Lane ends: The right lane ends; merge left early and safely.",
   "option_notes": [
    "Wrong. That is what the sign “Bicycle warning” tells you, not this one.",
@@ -10853,7 +11425,7 @@
    "A hazard or change is ahead; slow down and look for the cause."
   ],
   "correct_index": 0,
-  "explanation": "Divided highway begins: The road ahead is split by a median; keep right.",
+  "explanation": "Divided highway begins. Island at the top = split begins.",
   "rule": "Divided highway begins: The road ahead is split by a median; keep right.",
   "option_notes": [
    "Correct. The road ahead is split by a median; keep right.",
@@ -10909,7 +11481,7 @@
    "Traffic lights are ahead; be ready to stop."
   ],
   "correct_index": 1,
-  "explanation": "Two-way traffic: You are leaving a one-way or divided road; keep right for oncoming traffic.",
+  "explanation": "Two-way traffic. Up and down arrows = traffic faces you.",
   "rule": "Two-way traffic: You are leaving a one-way or divided road; keep right for oncoming traffic.",
   "option_notes": [
    "Wrong. That is what the sign “Divided highway begins” tells you, not this one.",
@@ -10965,7 +11537,7 @@
    "A steep downgrade is ahead; shift to a lower gear."
   ],
   "correct_index": 3,
-  "explanation": "Steep hill: A steep downgrade is ahead; shift to a lower gear.",
+  "explanation": "Steep hill. Slope = low gear, cool brakes.",
   "rule": "Steep hill: A steep downgrade is ahead; shift to a lower gear.",
   "option_notes": [
    "Wrong. That is what the sign “Warning” tells you, not this one.",
@@ -11021,7 +11593,7 @@
    "There is a bump in the road; slow down."
   ],
   "correct_index": 3,
-  "explanation": "Bump: There is a bump in the road; slow down.",
+  "explanation": "Bump. Read it, lift off the gas.",
   "rule": "Bump: There is a bump in the road; slow down.",
   "option_notes": [
    "Wrong. That is what the sign “T-intersection ahead” tells you, not this one.",
@@ -11077,7 +11649,7 @@
    "The road is slippery in rain; slow down and avoid hard braking."
   ],
   "correct_index": 3,
-  "explanation": "Slippery when wet: The road is slippery in rain; slow down and avoid hard braking.",
+  "explanation": "Slippery when wet. Squiggly lines = skidding.",
   "rule": "Slippery when wet: The road is slippery in rain; slow down and avoid hard braking.",
   "option_notes": [
    "Wrong. That is what the sign “Pedestrian crossing” tells you, not this one.",
@@ -11133,7 +11705,7 @@
    "A yield sign is ahead; be ready to let traffic pass."
   ],
   "correct_index": 1,
-  "explanation": "Road narrows: The road or bridge ahead is narrower; use extra caution.",
+  "explanation": "Road narrows. Both sides bend in.",
   "rule": "Road narrows: The road or bridge ahead is narrower; use extra caution.",
   "option_notes": [
    "Wrong. That is what the sign “Slippery when wet” tells you, not this one.",
@@ -11189,7 +11761,7 @@
    "Vehicles will merge from the right; adjust your speed or change lanes to let them in."
   ],
   "correct_index": 0,
-  "explanation": "Deer crossing: Deer often cross here, mostly at dawn and dusk.",
+  "explanation": "Deer crossing. See one? Expect more.",
   "rule": "Deer crossing: Deer often cross here, mostly at dawn and dusk.",
   "option_notes": [
    "Correct. Deer often cross here, mostly at dawn and dusk.",
@@ -11245,7 +11817,7 @@
    "A four-way intersection is ahead; watch for cross traffic."
   ],
   "correct_index": 1,
-  "explanation": "Pedestrian crossing: People may be crossing; slow down and be ready to stop.",
+  "explanation": "Pedestrian crossing. Walker = yield at the crosswalk.",
   "rule": "Pedestrian crossing: People may be crossing; slow down and be ready to stop.",
   "option_notes": [
    "Wrong. That is what the sign “Deer crossing” tells you, not this one.",
@@ -11301,7 +11873,7 @@
    "A steep downgrade is ahead; shift to a lower gear."
   ],
   "correct_index": 1,
-  "explanation": "Bicycle warning: Expect bicyclists and give at least three feet when passing.",
+  "explanation": "Bicycle warning. Three feet or change lanes.",
   "rule": "Bicycle warning: Expect bicyclists and give at least three feet when passing.",
   "option_notes": [
    "Wrong. That is what the sign “Truck crossing” tells you, not this one.",
@@ -11357,7 +11929,7 @@
    "Trucks enter or cross the road here and need more time."
   ],
   "correct_index": 3,
-  "explanation": "Truck crossing: Trucks enter or cross the road here and need more time.",
+  "explanation": "Truck crossing. Big truck, slow start.",
   "rule": "Truck crossing: Trucks enter or cross the road here and need more time.",
   "option_notes": [
    "Wrong. That is what the sign “Yield ahead” tells you, not this one.",
@@ -11413,7 +11985,7 @@
    "A steep downgrade is ahead; shift to a lower gear."
   ],
   "correct_index": 0,
-  "explanation": "Roundabout ahead: Slow down, yield to traffic in the roundabout and enter to the right.",
+  "explanation": "Roundabout ahead. Traffic runs counterclockwise.",
   "rule": "Roundabout ahead: Slow down, yield to traffic in the roundabout and enter to the right.",
   "option_notes": [
    "Correct. Slow down, yield to traffic in the roundabout and enter to the right.",
@@ -11469,7 +12041,7 @@
    "The space under the bridge is as high as shown, in feet and inches."
   ],
   "correct_index": 3,
-  "explanation": "Low clearance: The space under the bridge is as high as shown, in feet and inches.",
+  "explanation": "Low clearance. Know your height with roof cargo.",
   "rule": "Low clearance: The space under the bridge is as high as shown, in feet and inches.",
   "option_notes": [
    "Wrong. That is what the sign “Stop ahead” tells you, not this one.",
@@ -11525,7 +12097,7 @@
    "The road curves right ahead; slow down before the curve."
   ],
   "correct_index": 0,
-  "explanation": "Railroad crossing ahead: Railroad tracks are ahead; look, listen and be ready to stop.",
+  "explanation": "Railroad crossing ahead. Round and yellow = tracks coming up.",
   "rule": "Railroad crossing ahead: Railroad tracks are ahead; look, listen and be ready to stop.",
   "option_notes": [
    "Correct. Railroad tracks are ahead; look, listen and be ready to stop.",
@@ -11581,7 +12153,7 @@
    "A school is near; the limit is 25 mph within 500 to 1,000 feet while children are present unless posted otherwise."
   ],
   "correct_index": 3,
-  "explanation": "School zone: A school is near; the limit is 25 mph within 500 to 1,000 feet while children are present unless posted otherwise.",
+  "explanation": "School zone. Five sides = school.",
   "rule": "School zone: A school is near; the limit is 25 mph within 500 to 1,000 feet while children are present unless posted otherwise.",
   "option_notes": [
    "Wrong. That is what the sign “Lane ends” tells you, not this one.",
@@ -11637,7 +12209,7 @@
    "Workers and equipment are ahead; fines are higher in work zones."
   ],
   "correct_index": 3,
-  "explanation": "Road work ahead: Workers and equipment are ahead; fines are higher in work zones.",
+  "explanation": "Road work ahead. Orange = road work.",
   "rule": "Road work ahead: Workers and equipment are ahead; fines are higher in work zones.",
   "option_notes": [
    "Wrong. That is what the sign “No right turn” tells you, not this one.",
@@ -11693,7 +12265,7 @@
    "If you drive slower than the traffic around you, use the right lane."
   ],
   "correct_index": 2,
-  "explanation": "Flagger ahead: A flagger controls traffic; follow the directions even if a sign says otherwise.",
+  "explanation": "Flagger ahead. Obey the flagger first.",
   "rule": "Flagger ahead: A flagger controls traffic; follow the directions even if a sign says otherwise.",
   "option_notes": [
    "Wrong. That is what the sign “Road work ahead” tells you, not this one.",
@@ -11749,7 +12321,7 @@
    "Do not drive faster than 55 mph; typical on two-lane undivided highways."
   ],
   "correct_index": 1,
-  "explanation": "Detour: The road is closed; follow the detour route.",
+  "explanation": "Detour. Orange arrow = follow it.",
   "rule": "Detour: The road is closed; follow the detour route.",
   "option_notes": [
    "Wrong. That is what the sign “Flagger ahead” tells you, not this one.",
@@ -11805,7 +12377,7 @@
    "A hospital is near; blue signs show services for drivers."
   ],
   "correct_index": 1,
-  "explanation": "Freeway exit: Green signs show exits, directions and distances.",
+  "explanation": "Freeway exit. Green = where to go.",
   "rule": "Freeway exit: Green signs show exits, directions and distances.",
   "option_notes": [
    "Wrong. That is what the sign “Gas station” tells you, not this one.",
@@ -11861,7 +12433,7 @@
    "Green signs show exits, directions and distances."
   ],
   "correct_index": 1,
-  "explanation": "Hospital: A hospital is near; blue signs show services for drivers.",
+  "explanation": "Hospital. Blue = services.",
   "rule": "Hospital: A hospital is near; blue signs show services for drivers.",
   "option_notes": [
    "Wrong. That is what the sign “Recreation area” tells you, not this one.",
@@ -11917,7 +12489,7 @@
    "Brown signs show parks and places of interest."
   ],
   "correct_index": 1,
-  "explanation": "Gas station: Fuel is available at the next exit.",
+  "explanation": "Gas station. Blue = services.",
   "rule": "Gas station: Fuel is available at the next exit.",
   "option_notes": [
    "Wrong. That is what the sign “Freeway exit” tells you, not this one.",
@@ -11973,7 +12545,7 @@
    "Fuel is available at the next exit."
   ],
   "correct_index": 1,
-  "explanation": "Recreation area: Brown signs show parks and places of interest.",
+  "explanation": "Recreation area. Brown = parks.",
   "rule": "Recreation area: Brown signs show parks and places of interest.",
   "option_notes": [
    "Wrong. That is what the sign “Freeway exit” tells you, not this one.",

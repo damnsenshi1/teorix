@@ -543,7 +543,7 @@
    "tags": [
     "parkeerborden"
    ],
-   "visual_key": ""
+   "visual_key": null
   },
   {
    "id": "nl_vt_02_q05",
@@ -835,7 +835,7 @@
    "tags": [
     "informatieborden"
    ],
-   "visual_key": ""
+   "visual_key": null
   },
   {
    "id": "nl_vt_03_q08",

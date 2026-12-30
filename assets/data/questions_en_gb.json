@@ -10922,6 +10922,630 @@
   "visual_key": null
  },
  {
+  "id": "gb_alert_01_e01",
+  "lesson_id": "gb_alert_01",
+  "category": "Alertness",
+  "text": "You are about to pass a row of parked cars. In which order should you act?",
+  "options": [
+   "Mirrors, signal if needed, then move out",
+   "Move out first, then check that nobody is alongside you",
+   "Signal, move out, then check the mirrors"
+  ],
+  "correct_index": 0,
+  "explanation": "Passing parked cars is a hazard, so it needs the full routine even at low speed.",
+  "rule": "Use your mirrors frequently, and in good time before you signal or change direction or speed.",
+  "option_notes": [
+   "Correct: you know what is behind before you change position.",
+   "Wrong: a cyclist or motorcyclist could already be next to you.",
+   "Wrong: a signal does not tell you whether the space is free."
+  ],
+  "tip": "Look, tell, then move.",
+  "source": "Highway Code rules 159, 161",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_alert_02_e01",
+  "lesson_id": "gb_alert_02",
+  "category": "Alertness",
+  "text": "You are following your sat nav and it tells you to turn right into a road with a 'No entry' sign. What should you do?",
+  "options": [
+   "Turn right slowly, because the sat nav has newer information than the sign",
+   "Obey the sign and find another route",
+   "Stop in the junction and reset the device"
+  ],
+  "correct_index": 1,
+  "explanation": "The driver stays responsible, whatever the device says.",
+  "rule": "You must obey all traffic signs giving orders, and must not rely on driver assistance systems.",
+  "option_notes": [
+   "Wrong: map data can be old or simply mistaken.",
+   "Correct: signs on the road always override the device.",
+   "Wrong: stopping there blocks traffic and distracts you."
+  ],
+  "tip": "Signs beat sat navs.",
+  "source": "Highway Code rules 109, 150",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_alert_03_e01",
+  "lesson_id": "gb_alert_03",
+  "category": "Alertness",
+  "text": "You have planned a drive straight after a night shift. What is the safest choice?",
+  "options": [
+   "Drive with the window open and the radio on loud",
+   "Drive faster so that you get home before you feel sleepy",
+   "Sleep first and drive later"
+  ],
+  "correct_index": 2,
+  "explanation": "Most sleep-related crashes happen when drivers ignore early signs.",
+  "rule": "Make sure that you are fit to drive, and do not begin a journey if you are tired.",
+  "option_notes": [
+   "Wrong: these may distract you, but they do not remove tiredness.",
+   "Wrong: speed adds danger and does nothing for tiredness.",
+   "Correct: being awake all night slows your reactions much as alcohol does."
+  ],
+  "tip": "Sleep is the only cure for sleepiness.",
+  "source": "Highway Code rule 91",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_att_02_e01",
+  "lesson_id": "gb_att_02",
+  "category": "Attitude",
+  "text": "You are driving at 60 mph. About how many metres do you travel in the two-second gap?",
+  "options": [
+   "54 metres",
+   "18 metres",
+   "120 metres"
+  ],
+  "correct_index": 0,
+  "explanation": "The overall stopping distance at 60 mph is 73 metres, so two seconds is a minimum, not a target.",
+  "rule": "Allow at least a two-second gap on high-speed roads, and never less than the thinking distance.",
+  "option_notes": [
+   "Correct: 60 mph is about 27 metres per second, so two seconds is about 54.",
+   "Wrong: this is only the thinking distance at 60 mph.",
+   "Wrong: you would need to travel at well over 130 mph."
+  ],
+  "tip": "60 mph is 27 metres every second.",
+  "source": "Highway Code rule 126",
+  "difficulty": "hard",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_att_03_e01",
+  "lesson_id": "gb_att_03",
+  "category": "Attitude",
+  "text": "You hear a siren but cannot see the emergency vehicle. What should you do first?",
+  "options": [
+   "Brake hard and stop exactly where you are",
+   "Stay calm, check mirrors and look around",
+   "Speed up to clear the road for it"
+  ],
+  "correct_index": 1,
+  "explanation": "Once you see it, take suitable action to let it pass without breaking any rules yourself.",
+  "rule": "Look and listen for emergency vehicles, do not panic, and consider their route.",
+  "option_notes": [
+   "Wrong: a sudden stop can cause a collision and block the way.",
+   "Correct: you need to know where it is before you react.",
+   "Wrong: you might drive into its path at the next junction."
+  ],
+  "tip": "Find it, then let it by.",
+  "source": "Highway Code rule 219",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_veh_01_e01",
+  "lesson_id": "gb_veh_01",
+  "category": "Safety and your vehicle",
+  "text": "Your car pulls to one side whenever you brake. What should you do?",
+  "options": [
+   "Hold the steering wheel tighter and carry on for a few weeks",
+   "Pump more air into the tyre on that side",
+   "Have the brakes checked as soon as possible"
+  ],
+  "correct_index": 2,
+  "explanation": "A seized caliper or worn pad on one side is a common reason.",
+  "rule": "Brakes must be kept in good working order, and faults should be put right by a qualified mechanic.",
+  "option_notes": [
+   "Wrong: the fault gets worse and you may lose control.",
+   "Wrong: guessing at pressure does not repair a brake fault.",
+   "Correct: uneven braking can make you swerve in an emergency."
+  ],
+  "tip": "Pulls when braking means brakes first.",
+  "source": "Highway Code rule 89, Annex 6",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_veh_03_e01",
+  "lesson_id": "gb_veh_03",
+  "category": "Safety and your vehicle",
+  "text": "You carry a heavy load on a roof rack. How does it change the way your car handles?",
+  "options": [
+   "It becomes less stable in bends and wind",
+   "It grips the road better because the extra weight presses it down",
+   "It stops in a shorter distance"
+  ],
+  "correct_index": 0,
+  "explanation": "Take the rack off when you do not need it; it also uses extra fuel.",
+  "rule": "Loads must be secured, must not stick out dangerously, and must not overload the vehicle.",
+  "option_notes": [
+   "Correct: weight up high raises the centre of gravity.",
+   "Wrong: weight on the roof makes it lean more, not grip more.",
+   "Wrong: a heavier car normally needs more distance to stop."
+  ],
+  "tip": "High load, slow bends.",
+  "source": "Highway Code rule 98",
+  "difficulty": "easy",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_marg_01_e01",
+  "lesson_id": "gb_marg_01",
+  "category": "Safety margins",
+  "text": "You are driving at 20 mph. What is the typical overall stopping distance?",
+  "options": [
+   "6 metres",
+   "12 metres",
+   "23 metres"
+  ],
+  "correct_index": 1,
+  "explanation": "Going from 20 to 30 mph almost doubles the distance you need.",
+  "rule": "Drive at a speed that will allow you to stop well within the distance you can see to be clear.",
+  "option_notes": [
+   "Wrong: that is only the thinking part or only the braking part.",
+   "Correct: 6 metres thinking plus 6 metres braking.",
+   "Wrong: that is the overall stopping distance at 30 mph."
+  ],
+  "tip": "20 is 12, 30 is 23.",
+  "source": "Highway Code rule 126",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_marg_02_e01",
+  "lesson_id": "gb_marg_02",
+  "category": "Safety margins",
+  "text": "The outside temperature is close to freezing. A shaded bend looks wet but there has been no rain. What should you suspect?",
+  "options": [
+   "Fresh tar, which gives you extra grip",
+   "Diesel, which is harmless at low speed",
+   "Black ice"
+  ],
+  "correct_index": 2,
+  "explanation": "If the steering feels light and tyre noise drops, you may already be on ice.",
+  "rule": "Drive extremely carefully when the roads are icy, and avoid sudden actions.",
+  "option_notes": [
+   "Wrong: assuming extra grip near freezing is dangerous.",
+   "Wrong: spilled diesel is very slippery at any speed.",
+   "Correct: it is almost invisible and often forms in shade."
+  ],
+  "tip": "Wet look, no rain: think ice.",
+  "source": "Highway Code rules 230, 231",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_marg_03_e01",
+  "lesson_id": "gb_marg_03",
+  "category": "Safety margins",
+  "text": "You are braking for a sharp bend. When should most of the braking be finished?",
+  "options": [
+   "Before you start to turn",
+   "Halfway round, when you can see the exit",
+   "As you leave the bend"
+  ],
+  "correct_index": 0,
+  "explanation": "Slow in, smooth out keeps the car balanced.",
+  "rule": "Before a bend, reduce your speed, take account of the road and weather, and be able to stop within the distance you can see.",
+  "option_notes": [
+   "Correct: the tyres then have their grip available for steering.",
+   "Wrong: braking and steering together can start a skid.",
+   "Wrong: at that point you should be accelerating gently."
+  ],
+  "tip": "Brake straight, then steer.",
+  "source": "Highway Code rules 125, 160",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_haz_01_e01",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "You see a wheelie bin lorry stopped on the left with nobody in sight. What hazard should you expect?",
+  "options": [
+   "The lorry reversing at high speed towards you",
+   "Workers stepping out from behind it",
+   "No hazard, as the crew must be inside"
+  ],
+  "correct_index": 1,
+  "explanation": "What you cannot see is often the real hazard.",
+  "rule": "Look out for people on foot around stationary vehicles, and slow down.",
+  "option_notes": [
+   "Wrong: it may move, but people on foot are the more likely risk.",
+   "Correct: crews cross the road without always looking.",
+   "Wrong: the opposite is far more likely when it has stopped."
+  ],
+  "tip": "Stopped lorry, hidden people.",
+  "source": "Highway Code rules 205, 206",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_haz_01_e02",
+  "lesson_id": "gb_haz_01",
+  "category": "Hazard awareness",
+  "text": "You are driving past a parked car and see its front wheels start to turn. What does this tell you?",
+  "options": [
+   "The driver has just parked and is locking the steering",
+   "Nothing, because no indicator is flashing",
+   "It may be about to pull out"
+  ],
+  "correct_index": 2,
+  "explanation": "Other clues are brake lights, exhaust smoke and a person in the driver's seat.",
+  "rule": "Try to anticipate what other road users might do, and be ready to slow down or stop.",
+  "option_notes": [
+   "Wrong: this is possible, but you must plan for the riskier case.",
+   "Wrong: drivers do forget to signal.",
+   "Correct: moving wheels often show this before any signal."
+  ],
+  "tip": "Watch the wheels, not just the lights.",
+  "source": "Highway Code rule 146",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_haz_03_e01",
+  "lesson_id": "gb_haz_03",
+  "category": "Hazard awareness",
+  "text": "You are stopped in a queue before a level crossing without barriers down or lights showing. The exit is full. What should you do?",
+  "options": [
+   "Wait until there is room on the other side",
+   "Move onto the crossing, because the lights are off",
+   "Drive round the queue on the right"
+  ],
+  "correct_index": 0,
+  "explanation": "A train cannot steer and may need more than a mile to stop.",
+  "rule": "Never drive onto a crossing until the road is clear on the other side.",
+  "option_notes": [
+   "Correct: you must never stop on the tracks.",
+   "Wrong: the lights can start while you are trapped there.",
+   "Wrong: you would face oncoming traffic on a railway crossing."
+  ],
+  "tip": "Exit clear, then go.",
+  "source": "Highway Code rule 291",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_vru_01_e01",
+  "lesson_id": "gb_vru_01",
+  "category": "Vulnerable road users",
+  "text": "You want to turn right into a side road. A pedestrian has started to cross that road. What must you do?",
+  "options": [
+   "Turn in front of them if you can do it quickly",
+   "Give way and wait",
+   "Sound your horn so that they hurry up"
+  ],
+  "correct_index": 1,
+  "explanation": "Look into the side road before you begin the turn, not halfway through it.",
+  "rule": "Give way to pedestrians crossing or waiting to cross a road into which or from which you are turning.",
+  "option_notes": [
+   "Wrong: this forces the pedestrian to stop or jump back.",
+   "Correct: people already crossing have priority when you turn.",
+   "Wrong: the horn is not for rushing people who have priority."
+  ],
+  "tip": "Turning means giving way to people on foot.",
+  "source": "Highway Code rules H2, 170",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_vru_03_e01",
+  "lesson_id": "gb_vru_03",
+  "category": "Vulnerable road users",
+  "text": "At a red light a cyclist stops on your left near the front of your car. The light turns green. What should you do?",
+  "options": [
+   "Pull away quickly to get ahead before the junction",
+   "Edge closer so they stay on the pavement side",
+   "Let the cyclist move off first"
+  ],
+  "correct_index": 2,
+  "explanation": "If you turn left, the cyclist going ahead has priority over you.",
+  "rule": "Give cyclists time and space, and do not cut across them when moving off or turning.",
+  "option_notes": [
+   "Wrong: you could squeeze or cut across them.",
+   "Wrong: this takes away the space they need.",
+   "Correct: they may wobble or need more room when starting."
+  ],
+  "tip": "Bikes go first, you go second.",
+  "source": "Highway Code rules H3, 178",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_otv_02_e01",
+  "lesson_id": "gb_otv_02",
+  "category": "Other types of vehicle",
+  "text": "A tram approaches a junction showing a white vertical bar signal. What does this signal mean for you?",
+  "options": [
+   "Nothing, it is only for the tram",
+   "You may go ahead, as it works like a green light",
+   "All traffic must stop"
+  ],
+  "correct_index": 0,
+  "explanation": "A tram may therefore move while your light is still red.",
+  "rule": "Trams may have their own signals, which may give them permission to move when other traffic must wait.",
+  "option_notes": [
+   "Correct: tram drivers have their own separate signals.",
+   "Wrong: your own lights may still be red.",
+   "Wrong: only your normal traffic lights tell you to stop."
+  ],
+  "tip": "White bar: tram only.",
+  "source": "Highway Code rule 300 and tram signals",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_hand_02_e01",
+  "lesson_id": "gb_hand_02",
+  "category": "Vehicle handling",
+  "text": "On a steep downhill road your brakes begin to feel less effective. What should you have done earlier?",
+  "options": [
+   "Used the brakes lightly without a pause all the way down",
+   "Selected a lower gear at the top",
+   "Put the car in neutral to rest the engine"
+  ],
+  "correct_index": 1,
+  "explanation": "Overheated brakes fade, and only cooling brings them back.",
+  "rule": "On hills, a lower gear helps to control speed; brakes can overheat if used continuously.",
+  "option_notes": [
+   "Wrong: constant braking is what overheats them.",
+   "Correct: engine braking holds the speed and keeps the brakes cool.",
+   "Wrong: coasting removes engine braking and reduces control."
+  ],
+  "tip": "Low gear down the hill.",
+  "source": "Highway Code rule 160 and rule 122",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_hand_03_e01",
+  "lesson_id": "gb_hand_03",
+  "category": "Vehicle handling",
+  "text": "A main road has standing water and you cannot judge its depth. What is the best decision?",
+  "options": [
+   "Drive through fast, so the engine has no time to stall",
+   "Follow the car in front closely so you know the depth",
+   "Turn round and take another route"
+  ],
+  "correct_index": 2,
+  "explanation": "Most flood deaths on the road happen when drivers think they can get through.",
+  "rule": "Avoid the water if it is too deep; if you must go through, drive slowly in a low gear and test your brakes afterwards.",
+  "option_notes": [
+   "Wrong: speed pushes water into the engine and causes aquaplaning.",
+   "Wrong: if it stops, you are stuck in the water behind it.",
+   "Correct: even 30 cm of moving water can float a car."
+  ],
+  "tip": "If in doubt, turn about.",
+  "source": "Highway Code rule 121",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_mwy_01_e01",
+  "lesson_id": "gb_mwy_01",
+  "category": "Motorway rules",
+  "text": "You are in the left-hand lane of a motorway and see vehicles joining from a slip road. What is a helpful action?",
+  "options": [
+   "Adjust speed or move over if safe",
+   "Brake hard to let every joining car in",
+   "Close the gap so that nobody can push in"
+  ],
+  "correct_index": 0,
+  "explanation": "Joining drivers must give way to you, but making room keeps everyone safer.",
+  "rule": "Motorway traffic has priority, and drivers joining should match speed and give way.",
+  "option_notes": [
+   "Correct: this gives joining traffic a gap without surprising anybody.",
+   "Wrong: hard braking endangers the traffic behind you.",
+   "Wrong: this leaves joining drivers with nowhere to go."
+  ],
+  "tip": "See the slip road, make a gap.",
+  "source": "Highway Code rules 259, 264",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_mwy_03_e01",
+  "lesson_id": "gb_mwy_03",
+  "category": "Motorway rules",
+  "text": "Your car can still move but shows a red warning light on a smart motorway. Where should you try to go?",
+  "options": [
+   "The nearest gap beside the central reservation",
+   "Next exit, services or emergency area",
+   "Stop in the left lane at once with hazard lights on"
+  ],
+  "correct_index": 1,
+  "explanation": "Emergency areas have orange surfaces and SOS phones.",
+  "rule": "If your vehicle develops a problem, leave at the next exit or pull into a service area; otherwise use a place of relative safety.",
+  "option_notes": [
+   "Wrong: there is no safe space next to the fastest traffic.",
+   "Correct: leaving the live lanes is the safest result.",
+   "Wrong: a live lane is the last resort when the car cannot move."
+  ],
+  "tip": "Keep moving to a refuge.",
+  "source": "Highway Code rule 275",
+  "difficulty": "hard",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_rotr_01_e01",
+  "lesson_id": "gb_rotr_01",
+  "category": "Rules of the road",
+  "text": "You leave a village and pass the national speed limit sign. The road is narrow and winding. How fast should you drive?",
+  "options": [
+   "Exactly 60 mph, because slower driving is an offence there",
+   "70 mph, because the sign cancels all limits",
+   "As fast as is safe there, often well below 60"
+  ],
+  "correct_index": 2,
+  "explanation": "Most fatal crashes in Britain happen on country roads.",
+  "rule": "The speed limit is the absolute maximum and does not mean it is safe to drive at that speed in all conditions.",
+  "option_notes": [
+   "Wrong: driving to the conditions is never an offence.",
+   "Wrong: 70 applies to cars on dual carriageways and motorways only.",
+   "Correct: the limit is a maximum and not a target."
+  ],
+  "tip": "Limit is a ceiling, not a goal.",
+  "source": "Highway Code rules 125, 154",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_rotr_05_e01",
+  "lesson_id": "gb_rotr_05",
+  "category": "Rules of the road",
+  "text": "You drop off a friend on a road with a cycle lane marked by a solid white line. May you stop in it?",
+  "options": [
+   "No, not during its hours of operation",
+   "Yes, if you stay in the car with the engine running",
+   "Yes, if you use your hazard warning lights"
+  ],
+  "correct_index": 0,
+  "explanation": "Find a place a few metres further on where your friend can step out safely.",
+  "rule": "You must not drive or park in a cycle lane marked by a solid white line during its times of operation.",
+  "option_notes": [
+   "Correct: a stopped car forces cyclists into fast traffic.",
+   "Wrong: staying in the car does not clear the lane.",
+   "Wrong: hazard lights never make illegal stopping legal."
+  ],
+  "tip": "Solid line, no wheels.",
+  "source": "Highway Code rule 140",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_doc_02_e01",
+  "lesson_id": "gb_doc_02",
+  "category": "Documents",
+  "text": "You lend your car to a friend. Which insurance question matters most before they drive?",
+  "options": [
+   "Whether they have ever made a claim on their own home insurance",
+   "Whether they are insured to drive your car",
+   "Whether your car has full breakdown cover"
+  ],
+  "correct_index": 1,
+  "explanation": "If they are not insured, both of you can be prosecuted.",
+  "rule": "To use a motor vehicle on the road, you must have valid insurance covering your use of it.",
+  "option_notes": [
+   "Wrong: home insurance has nothing to do with driving your car.",
+   "Correct: a policy often covers only the drivers it names.",
+   "Wrong: breakdown cover is useful but not a legal requirement."
+  ],
+  "tip": "Ask the insurer before the keys change hands.",
+  "source": "Highway Code Annex 3",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
+  "id": "gb_inc_02_e01",
+  "lesson_id": "gb_inc_02",
+  "category": "Incidents and first response",
+  "text": "A car has crashed ahead and smoke is coming from its bonnet. People are inside and awake. What is most urgent?",
+  "options": [
+   "Open the bonnet fully to see where the smoke comes from",
+   "Wait for the fire service before you do anything",
+   "Get them out and well away"
+  ],
+  "correct_index": 2,
+  "explanation": "Call 999 as soon as everybody is at a safe distance.",
+  "rule": "Do not move casualties unless there is danger, such as fire or explosion.",
+  "option_notes": [
+   "Wrong: air rushing in can make a fire flare up.",
+   "Wrong: a car can burn fiercely within minutes.",
+   "Correct: fire is one of the few reasons to move people at once."
+  ],
+  "tip": "Fire first, everything else second.",
+  "source": "Highway Code rule 283, Annex 7",
+  "difficulty": "medium",
+  "tags": [
+   "ek"
+  ],
+  "visual_key": null
+ },
+ {
   "id": "en_gb_levha_stop_ad",
   "lesson_id": "gb_sign_01",
   "category": "Road and traffic signs",
@@ -10961,7 +11585,7 @@
    "You have priority through the narrow section, but be ready to stop if someone is already in it."
   ],
   "correct_index": 0,
-  "explanation": "Stop and give way: Stop completely at the line, then give way to traffic on the major road.",
+  "explanation": "Stop and give way. Octagon = wheels must stop, every time.",
   "rule": "Stop and give way: Stop completely at the line, then give way to traffic on the major road.",
   "option_notes": [
    "Correct. Stop completely at the line, then give way to traffic on the major road.",
@@ -11017,7 +11641,7 @@
    "Stop completely at the line, then give way to traffic on the major road."
   ],
   "correct_index": 1,
-  "explanation": "Give way: Give way to traffic on the major road; you need to stop only if something is coming.",
+  "explanation": "Give way. Upside-down triangle = you wait.",
   "rule": "Give way: Give way to traffic on the major road; you need to stop only if something is coming.",
   "option_notes": [
    "Wrong. That is what the sign “Priority over oncoming vehicles” tells you, not this one.",
@@ -11073,7 +11697,7 @@
    "Stop completely at the line, then give way to traffic on the major road."
   ],
   "correct_index": 2,
-  "explanation": "Give priority to vehicles from the opposite direction: Let oncoming vehicles through the narrow section first.",
+  "explanation": "Give priority to vehicles from the opposite direction. Circle with a red arrow = the other side goes first.",
   "rule": "Give priority to vehicles from the opposite direction: Let oncoming vehicles through the narrow section first.",
   "option_notes": [
    "Wrong. That is what the sign “Give way” tells you, not this one.",
@@ -11129,7 +11753,7 @@
    "Let oncoming vehicles through the narrow section first."
   ],
   "correct_index": 1,
-  "explanation": "Priority over oncoming vehicles: You have priority through the narrow section, but be ready to stop if someone is already in it.",
+  "explanation": "Priority over oncoming vehicles. Blue square, big white arrow = you go first.",
   "rule": "Priority over oncoming vehicles: You have priority through the narrow section, but be ready to stop if someone is already in it.",
   "option_notes": [
    "Wrong. That is what the sign “Stop and give way” tells you, not this one.",
@@ -11185,7 +11809,7 @@
    "Vehicles heavier than the weight shown are banned, usually to protect a weak bridge."
   ],
   "correct_index": 2,
-  "explanation": "No entry for vehicular traffic: No vehicle may enter from this side.",
+  "explanation": "No entry for vehicular traffic. White bar = wrong way in.",
   "rule": "No entry for vehicular traffic: No vehicle may enter from this side.",
   "option_notes": [
    "Wrong. That is what the sign “No vehicles over the height shown” tells you, not this one.",
@@ -11241,7 +11865,7 @@
    "Goods vehicles over 7.5 tonnes maximum gross weight are banned."
   ],
   "correct_index": 1,
-  "explanation": "No vehicles except bicycles being pushed: All vehicles are banned; you may only push a bicycle.",
+  "explanation": "No vehicles except bicycles being pushed. An empty red ring bans everything.",
   "rule": "No vehicles except bicycles being pushed: All vehicles are banned; you may only push a bicycle.",
   "option_notes": [
    "Wrong. That is what the sign “No vehicles over the height shown” tells you, not this one.",
@@ -11297,7 +11921,7 @@
    "Vehicles wider than shown must not pass."
   ],
   "correct_index": 2,
-  "explanation": "No motor vehicles: Cars and motorcycles are banned.",
+  "explanation": "No motor vehicles. Motorcycle over car = no motors.",
   "rule": "No motor vehicles: Cars and motorcycles are banned.",
   "option_notes": [
    "Wrong. That is what the sign “No overtaking” tells you, not this one.",
@@ -11353,7 +11977,7 @@
    "You must not overtake other motor vehicles until the restriction ends."
   ],
   "correct_index": 2,
-  "explanation": "No cycling: Bicycles are not allowed here.",
+  "explanation": "No cycling. Red ring bans, blue disc allows.",
   "rule": "No cycling: Bicycles are not allowed here.",
   "option_notes": [
    "Wrong. That is what the sign “No vehicles over the width shown” tells you, not this one.",
@@ -11409,7 +12033,7 @@
    "All vehicles are banned; you may only push a bicycle."
   ],
   "correct_index": 0,
-  "explanation": "No goods vehicles over 7.5 tonnes: Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
+  "explanation": "No goods vehicles over 7.5 tonnes. Lorry with a weight = heavy lorries only.",
   "rule": "No goods vehicles over 7.5 tonnes: Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
   "option_notes": [
    "Correct. Goods vehicles over 7.5 tonnes maximum gross weight are banned.",
@@ -11465,7 +12089,7 @@
    "Bicycles are not allowed here."
   ],
   "correct_index": 0,
-  "explanation": "No vehicles over the maximum gross weight shown: Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.",
+  "explanation": "No vehicles over the maximum gross weight shown. T in the ring = tonnes.",
   "rule": "No vehicles over the maximum gross weight shown: Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.",
   "option_notes": [
    "Correct. Vehicles heavier than the weight shown are banned, usually to protect a weak bridge.",
@@ -11521,7 +12145,7 @@
    "Bicycles are not allowed here."
   ],
   "correct_index": 2,
-  "explanation": "No vehicles over the height shown: Vehicles higher than shown must not pass; remember a roof box counts.",
+  "explanation": "No vehicles over the height shown. Arrows above and below = height.",
   "rule": "No vehicles over the height shown: Vehicles higher than shown must not pass; remember a roof box counts.",
   "option_notes": [
    "Wrong. That is what the sign “No vehicles over the maximum gross weight shown” tells you, not this one.",
@@ -11577,7 +12201,7 @@
    "Goods vehicles over 7.5 tonnes maximum gross weight are banned."
   ],
   "correct_index": 0,
-  "explanation": "No vehicles over the width shown: Vehicles wider than shown must not pass.",
+  "explanation": "No vehicles over the width shown. Arrows at the sides = width.",
   "rule": "No vehicles over the width shown: Vehicles wider than shown must not pass.",
   "option_notes": [
    "Correct. Vehicles wider than shown must not pass.",
@@ -11633,7 +12257,7 @@
    "You must not turn right at this junction."
   ],
   "correct_index": 0,
-  "explanation": "No left turn: You must not turn left at this junction.",
+  "explanation": "No left turn. Red bar through the arrow = not that way.",
   "rule": "No left turn: You must not turn left at this junction.",
   "option_notes": [
    "Correct. You must not turn left at this junction.",
@@ -11689,7 +12313,7 @@
    "You must not turn left at this junction."
   ],
   "correct_index": 2,
-  "explanation": "No right turn: You must not turn right at this junction.",
+  "explanation": "No right turn. Red bar through the arrow = not that way.",
   "rule": "No right turn: You must not turn right at this junction.",
   "option_notes": [
    "Wrong. That is what the sign “No U-turns” tells you, not this one.",
@@ -11745,7 +12369,7 @@
    "You must not turn round here; turning right may still be allowed."
   ],
   "correct_index": 3,
-  "explanation": "No U-turns: You must not turn round here; turning right may still be allowed.",
+  "explanation": "No U-turns. Only the U shape is banned.",
   "rule": "No U-turns: You must not turn round here; turning right may still be allowed.",
   "option_notes": [
    "Wrong. That is what the sign “No vehicles except bicycles being pushed” tells you, not this one.",
@@ -11801,7 +12425,7 @@
    "Bicycles are not allowed here."
   ],
   "correct_index": 0,
-  "explanation": "No overtaking: You must not overtake other motor vehicles until the restriction ends.",
+  "explanation": "No overtaking. The red car on the right is the one overtaking.",
   "rule": "No overtaking: You must not overtake other motor vehicles until the restriction ends.",
   "option_notes": [
    "Correct. You must not overtake other motor vehicles until the restriction ends.",
@@ -11857,7 +12481,7 @@
    "The limit is 20 mph throughout the zone, usually with humps or other traffic calming."
   ],
   "correct_index": 3,
-  "explanation": "Entry to a 20 mph zone: The limit is 20 mph throughout the zone, usually with humps or other traffic calming.",
+  "explanation": "Entry to a 20 mph zone. ZONE = it lasts until the end-of-zone sign.",
   "rule": "Entry to a 20 mph zone: The limit is 20 mph throughout the zone, usually with humps or other traffic calming.",
   "option_notes": [
    "Wrong. That is what the sign “Minimum speed 30 mph” tells you, not this one.",
@@ -11913,7 +12537,7 @@
    "For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways."
   ],
   "correct_index": 0,
-  "explanation": "Maximum speed 30 mph: Do not drive faster than 30 mph.",
+  "explanation": "Maximum speed 30 mph. Red ring = never above.",
   "rule": "Maximum speed 30 mph: Do not drive faster than 30 mph.",
   "option_notes": [
    "Correct. Do not drive faster than 30 mph.",
@@ -11969,7 +12593,7 @@
    "The minimum speed requirement ends here."
   ],
   "correct_index": 1,
-  "explanation": "Maximum speed 50 mph: Do not drive faster than 50 mph.",
+  "explanation": "Maximum speed 50 mph. Red ring = never above.",
   "rule": "Maximum speed 50 mph: Do not drive faster than 50 mph.",
   "option_notes": [
    "Wrong. That is what the sign “National speed limit applies” tells you, not this one.",
@@ -12025,7 +12649,7 @@
    "Do not drive faster than 50 mph."
   ],
   "correct_index": 0,
-  "explanation": "National speed limit applies: For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
+  "explanation": "National speed limit applies. White disc, black stripe = 60 single, 70 dual.",
   "rule": "National speed limit applies: For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
   "option_notes": [
    "Correct. For cars: 60 mph on single carriageways and 70 mph on dual carriageways and motorways.",
@@ -12081,7 +12705,7 @@
    "The minimum speed requirement ends here."
   ],
   "correct_index": 0,
-  "explanation": "Minimum speed 30 mph: You must travel at 30 mph or more unless it is unsafe or impossible.",
+  "explanation": "Minimum speed 30 mph. Blue number = at least, red ring = at most.",
   "rule": "Minimum speed 30 mph: You must travel at 30 mph or more unless it is unsafe or impossible.",
   "option_notes": [
    "Correct. You must travel at 30 mph or more unless it is unsafe or impossible.",
@@ -12137,7 +12761,7 @@
    "The minimum speed requirement ends here."
   ],
   "correct_index": 3,
-  "explanation": "End of minimum speed: The minimum speed requirement ends here.",
+  "explanation": "End of minimum speed. Red stripe through blue = rule is over.",
   "rule": "End of minimum speed: The minimum speed requirement ends here.",
   "option_notes": [
    "Wrong. That is what the sign “Minimum speed 30 mph” tells you, not this one.",
@@ -12193,7 +12817,7 @@
    "Go clockwise and give way to traffic from the right; you must pass round the central marking."
   ],
   "correct_index": 1,
-  "explanation": "No waiting: No parking; you may stop briefly to pick up, set down or load unless signs say otherwise.",
+  "explanation": "No waiting. One stripe = no waiting.",
   "rule": "No waiting: No parking; you may stop briefly to pick up, set down or load unless signs say otherwise.",
   "option_notes": [
    "Wrong. That is what the sign “Parking place” tells you, not this one.",
@@ -12249,7 +12873,7 @@
    "A place where you may park; read the plate for times and charges."
   ],
   "correct_index": 2,
-  "explanation": "No stopping (clearway): You must not stop on the main carriageway, not even to set down passengers.",
+  "explanation": "No stopping (clearway). Red cross = no stopping at all.",
   "rule": "No stopping (clearway): You must not stop on the main carriageway, not even to set down passengers.",
   "option_notes": [
    "Wrong. That is what the sign “Start of motorway” tells you, not this one.",
@@ -12305,7 +12929,7 @@
    "You must not stop on the main carriageway, not even to set down passengers."
   ],
   "correct_index": 1,
-  "explanation": "Parking place: A place where you may park; read the plate for times and charges.",
+  "explanation": "Parking place. White P on blue = parking.",
   "rule": "Parking place: A place where you may park; read the plate for times and charges.",
   "option_notes": [
    "Wrong. That is what the sign “No waiting” tells you, not this one.",
@@ -12361,7 +12985,7 @@
    "You must turn left; this sign is usually opposite the junction."
   ],
   "correct_index": 3,
-  "explanation": "Turn left: You must turn left; this sign is usually opposite the junction.",
+  "explanation": "Turn left. White arrow on blue = you must.",
   "rule": "Turn left: You must turn left; this sign is usually opposite the junction.",
   "option_notes": [
    "Wrong. That is what the sign “Ahead only” tells you, not this one.",
@@ -12417,7 +13041,7 @@
    "Only cyclists may use this route."
   ],
   "correct_index": 0,
-  "explanation": "Turn left ahead: You must turn left at the junction ahead.",
+  "explanation": "Turn left ahead. Bent arrow = the turn is still ahead.",
   "rule": "Turn left ahead: You must turn left at the junction ahead.",
   "option_notes": [
    "Correct. You must turn left at the junction ahead.",
@@ -12473,7 +13097,7 @@
    "Go clockwise and give way to traffic from the right; you must pass round the central marking."
   ],
   "correct_index": 2,
-  "explanation": "Ahead only: You must go straight on.",
+  "explanation": "Ahead only. Arrow up = no turning.",
   "rule": "Ahead only: You must go straight on.",
   "option_notes": [
    "Wrong. That is what the sign “Pass either side to reach the same destination” tells you, not this one.",
@@ -12529,7 +13153,7 @@
    "You may go left or right of the island; both routes meet again."
   ],
   "correct_index": 0,
-  "explanation": "Keep left: Pass the island or obstruction on its left side.",
+  "explanation": "Keep left. Follow the arrow round the bollard.",
   "rule": "Keep left: Pass the island or obstruction on its left side.",
   "option_notes": [
    "Correct. Pass the island or obstruction on its left side.",
@@ -12585,7 +13209,7 @@
    "Only cyclists may use this route."
   ],
   "correct_index": 2,
-  "explanation": "Pass either side to reach the same destination: You may go left or right of the island; both routes meet again.",
+  "explanation": "Pass either side to reach the same destination. Two arrows = your choice.",
   "rule": "Pass either side to reach the same destination: You may go left or right of the island; both routes meet again.",
   "option_notes": [
    "Wrong. That is what the sign “Route shared by cyclists and pedestrians” tells you, not this one.",
@@ -12641,7 +13265,7 @@
    "You may go left or right of the island; both routes meet again."
   ],
   "correct_index": 0,
-  "explanation": "Mini-roundabout: Go clockwise and give way to traffic from the right; you must pass round the central marking.",
+  "explanation": "Mini-roundabout. Arrows run clockwise.",
   "rule": "Mini-roundabout: Go clockwise and give way to traffic from the right; you must pass round the central marking.",
   "option_notes": [
    "Correct. Go clockwise and give way to traffic from the right; you must pass round the central marking.",
@@ -12697,7 +13321,7 @@
    "Only cyclists may use this route."
   ],
   "correct_index": 3,
-  "explanation": "Route for pedal cycles only: Only cyclists may use this route.",
+  "explanation": "Route for pedal cycles only. Bike on blue = bikes only.",
   "rule": "Route for pedal cycles only: Only cyclists may use this route.",
   "option_notes": [
    "Wrong. That is what the sign “Pass either side to reach the same destination” tells you, not this one.",
@@ -12753,7 +13377,7 @@
    "Pass the island or obstruction on its left side."
   ],
   "correct_index": 1,
-  "explanation": "Route shared by cyclists and pedestrians: Cyclists and pedestrians use the same path.",
+  "explanation": "Route shared by cyclists and pedestrians. Both in one disc = share.",
   "rule": "Route shared by cyclists and pedestrians: Cyclists and pedestrians use the same path.",
   "option_notes": [
    "Wrong. That is what the sign “Ahead only” tells you, not this one.",
@@ -12809,7 +13433,7 @@
    "Only trams may use this route."
   ],
   "correct_index": 3,
-  "explanation": "Trams only: Only trams may use this route.",
+  "explanation": "Trams only. Tram on blue = keep off the tracks.",
   "rule": "Trams only: Only trams may use this route.",
   "option_notes": [
    "Wrong. That is what the sign “Pass either side to reach the same destination” tells you, not this one.",
@@ -12865,7 +13489,7 @@
    "A hazard explained by the plate below; slow down and read it."
   ],
   "correct_index": 3,
-  "explanation": "Other danger: A hazard explained by the plate below; slow down and read it.",
+  "explanation": "Other danger. Exclamation mark = read the plate.",
   "rule": "Other danger: A hazard explained by the plate below; slow down and read it.",
   "option_notes": [
    "Wrong. That is what the sign “Falling or fallen rocks” tells you, not this one.",
@@ -12921,7 +13545,7 @@
    "Do not be startled by sudden noise."
   ],
   "correct_index": 0,
-  "explanation": "Crossroads: Crossroads ahead; the broader line shows the road that has priority.",
+  "explanation": "Crossroads. Thick line = priority route.",
   "rule": "Crossroads: Crossroads ahead; the broader line shows the road that has priority.",
   "option_notes": [
    "Correct. Crossroads ahead; the broader line shows the road that has priority.",
@@ -12977,7 +13601,7 @@
    "Two or more bends follow, the first to the right."
   ],
   "correct_index": 0,
-  "explanation": "Side road on the right: Vehicles may join from the side road.",
+  "explanation": "Side road on the right. Thin line = the minor road.",
   "rule": "Side road on the right: Vehicles may join from the side road.",
   "option_notes": [
    "Correct. Vehicles may join from the side road.",
@@ -13033,7 +13657,7 @@
    "Vehicles may join from the side road."
   ],
   "correct_index": 1,
-  "explanation": "T-junction ahead: The road ends at a junction with priority over traffic from the right.",
+  "explanation": "T-junction ahead. The bar across the top is the major road.",
   "rule": "T-junction ahead: The road ends at a junction with priority over traffic from the right.",
   "option_notes": [
    "Wrong. That is what the sign “Wild animals” tells you, not this one.",
@@ -13089,7 +13713,7 @@
    "A railway crossing without a barrier is ahead; stop when the lights flash."
   ],
   "correct_index": 2,
-  "explanation": "Roundabout ahead: Slow down, choose your lane and prepare to give way to the right.",
+  "explanation": "Roundabout ahead. Red triangle = still ahead; blue disc = you are there.",
   "rule": "Roundabout ahead: Slow down, choose your lane and prepare to give way to the right.",
   "option_notes": [
    "Wrong. That is what the sign “Quayside or river bank” tells you, not this one.",
@@ -13145,7 +13769,7 @@
    "A railway crossing without a barrier is ahead; stop when the lights flash."
   ],
   "correct_index": 2,
-  "explanation": "Double bend, first to the right: Two or more bends follow, the first to the right.",
+  "explanation": "Double bend, first to the right. The lowest kink shows the first bend.",
   "rule": "Double bend, first to the right: Two or more bends follow, the first to the right.",
   "option_notes": [
    "Wrong. That is what the sign “Uneven road” tells you, not this one.",
@@ -13201,7 +13825,7 @@
    "Cyclists may join or cross the road."
   ],
   "correct_index": 1,
-  "explanation": "Bend to the left: Slow down before the bend, not in it.",
+  "explanation": "Bend to the left. The arrow follows the road.",
   "rule": "Bend to the left: Slow down before the bend, not in it.",
   "option_notes": [
    "Wrong. That is what the sign “Low-flying aircraft or sudden aircraft noise” tells you, not this one.",
@@ -13257,7 +13881,7 @@
    "Humps follow for the distance shown; slow down."
   ],
   "correct_index": 1,
-  "explanation": "Road narrows on the right: The road becomes narrower on the right-hand side.",
+  "explanation": "Road narrows on the right. The bent line is the side that closes in.",
   "rule": "Road narrows on the right: The road becomes narrower on the right-hand side.",
   "option_notes": [
    "Wrong. That is what the sign “Traffic queues likely” tells you, not this one.",
@@ -13313,7 +13937,7 @@
    "A railway crossing without a barrier is ahead; stop when the lights flash."
   ],
   "correct_index": 1,
-  "explanation": "Road narrows on both sides: The road becomes narrower on both sides; be ready to give way.",
+  "explanation": "Road narrows on both sides. Both lines move in.",
   "rule": "Road narrows on both sides: The road becomes narrower on both sides; be ready to give way.",
   "option_notes": [
    "Wrong. That is what the sign “Hump bridge” tells you, not this one.",
@@ -13369,7 +13993,7 @@
    "The road becomes narrower on both sides; be ready to give way."
   ],
   "correct_index": 1,
-  "explanation": "Two-way traffic straight ahead: Oncoming traffic uses the same road from here.",
+  "explanation": "Two-way traffic straight ahead. Two arrows = someone is coming the other way.",
   "rule": "Two-way traffic straight ahead: Oncoming traffic uses the same road from here.",
   "option_notes": [
    "Wrong. That is what the sign “Hump bridge” tells you, not this one.",
@@ -13425,7 +14049,7 @@
    "Slow down before the bend, not in it."
   ],
   "correct_index": 1,
-  "explanation": "Steep hill downwards: Select a lower gear before going down so that engine braking helps you.",
+  "explanation": "Steep hill downwards. Line falls = downhill, low gear.",
   "rule": "Steep hill downwards: Select a lower gear before going down so that engine braking helps you.",
   "option_notes": [
    "Wrong. That is what the sign “Children going to or from school” tells you, not this one.",
@@ -13481,7 +14105,7 @@
    "Vehicles may join from the side road."
   ],
   "correct_index": 0,
-  "explanation": "Steep hill upwards: Select a lower gear in good time to keep the engine pulling.",
+  "explanation": "Steep hill upwards. Line rises = uphill.",
   "rule": "Steep hill upwards: Select a lower gear in good time to keep the engine pulling.",
   "option_notes": [
    "Correct. Select a lower gear in good time to keep the engine pulling.",
@@ -13537,7 +14161,7 @@
    "The surface may be slippery; avoid sudden braking and steering."
   ],
   "correct_index": 3,
-  "explanation": "Slippery road: The surface may be slippery; avoid sudden braking and steering.",
+  "explanation": "Slippery road. Wavy marks = the car is skidding.",
   "rule": "Slippery road: The surface may be slippery; avoid sudden braking and steering.",
   "option_notes": [
    "Wrong. That is what the sign “Side road on the right” tells you, not this one.",
@@ -13593,7 +14217,7 @@
    "The road ends at a junction with priority over traffic from the right."
   ],
   "correct_index": 1,
-  "explanation": "Uneven road: Expect bumps and hold the wheel firmly.",
+  "explanation": "Uneven road. Two humps = rough surface.",
   "rule": "Uneven road: Expect bumps and hold the wheel firmly.",
   "option_notes": [
    "Wrong. That is what the sign “Hump bridge” tells you, not this one.",
@@ -13649,7 +14273,7 @@
    "Expect workers, cones, narrow lanes and temporary limits."
   ],
   "correct_index": 1,
-  "explanation": "Road humps: Humps follow for the distance shown; slow down.",
+  "explanation": "Road humps. One bump = speed hump.",
   "rule": "Road humps: Humps follow for the distance shown; slow down.",
   "option_notes": [
    "Wrong. That is what the sign “Traffic queues likely” tells you, not this one.",
@@ -13705,7 +14329,7 @@
    "Vehicles may join from the side road."
   ],
   "correct_index": 0,
-  "explanation": "Hump bridge: The brow of the bridge hides what is coming: slow down and keep well to the left.",
+  "explanation": "Hump bridge. Arch = you cannot see over it.",
   "rule": "Hump bridge: The brow of the bridge hides what is coming: slow down and keep well to the left.",
   "option_notes": [
    "Correct. The brow of the bridge hides what is coming: slow down and keep well to the left.",
@@ -13761,7 +14385,7 @@
    "The surface may be slippery; avoid sudden braking and steering."
   ],
   "correct_index": 2,
-  "explanation": "Side winds: Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
+  "explanation": "Side winds. Windsock = grip the wheel.",
   "rule": "Side winds: Strong side winds are likely; hold the wheel firmly and give cyclists more room.",
   "option_notes": [
    "Wrong. That is what the sign “Bend to the left” tells you, not this one.",
@@ -13817,7 +14441,7 @@
    "Two or more bends follow, the first to the right."
   ],
   "correct_index": 2,
-  "explanation": "Falling or fallen rocks: Look out for rocks on the road as well as falling ones.",
+  "explanation": "Falling or fallen rocks. Watch the road, not only the cliff.",
   "rule": "Falling or fallen rocks: Look out for rocks on the road as well as falling ones.",
   "option_notes": [
    "Wrong. That is what the sign “Children going to or from school” tells you, not this one.",
@@ -13873,7 +14497,7 @@
    "Select a lower gear in good time to keep the engine pulling."
   ],
   "correct_index": 2,
-  "explanation": "Roadworks: Expect workers, cones, narrow lanes and temporary limits.",
+  "explanation": "Roadworks. Digging man = roadworks.",
   "rule": "Roadworks: Expect workers, cones, narrow lanes and temporary limits.",
   "option_notes": [
    "Wrong. That is what the sign “Children going to or from school” tells you, not this one.",
@@ -13929,7 +14553,7 @@
    "Signals ahead that you may not see until late."
   ],
   "correct_index": 3,
-  "explanation": "Traffic signals: Signals ahead that you may not see until late.",
+  "explanation": "Traffic signals. Three lights = be ready to stop.",
   "rule": "Traffic signals: Signals ahead that you may not see until late.",
   "option_notes": [
    "Wrong. That is what the sign “Bend to the left” tells you, not this one.",
@@ -13985,7 +14609,7 @@
    "Slow down and be ready to stop for children."
   ],
   "correct_index": 1,
-  "explanation": "Traffic queues likely: Expect stationary traffic and check your mirrors before slowing.",
+  "explanation": "Traffic queues likely. Cars in a row = queue.",
   "rule": "Traffic queues likely: Expect stationary traffic and check your mirrors before slowing.",
   "option_notes": [
    "Wrong. That is what the sign “Roundabout ahead” tells you, not this one.",
@@ -14041,7 +14665,7 @@
    "Look out for rocks on the road as well as falling ones."
   ],
   "correct_index": 0,
-  "explanation": "Children going to or from school: Slow down and be ready to stop for children.",
+  "explanation": "Children going to or from school. Children = foot over the brake.",
   "rule": "Children going to or from school: Slow down and be ready to stop for children.",
   "option_notes": [
    "Correct. Slow down and be ready to stop for children.",
@@ -14097,7 +14721,7 @@
    "A hazard explained by the plate below; slow down and read it."
   ],
   "correct_index": 1,
-  "explanation": "Zebra crossing: A zebra crossing is ahead; look for people waiting to cross.",
+  "explanation": "Zebra crossing. Stripes under the walker = crossing ahead.",
   "rule": "Zebra crossing: A zebra crossing is ahead; look for people waiting to cross.",
   "option_notes": [
    "Wrong. That is what the sign “Slippery road” tells you, not this one.",
@@ -14153,7 +14777,7 @@
    "Two or more bends follow, the first to the right."
   ],
   "correct_index": 0,
-  "explanation": "Pedestrians in the road ahead: People may be walking in the road because there is no footway.",
+  "explanation": "Pedestrians in the road ahead. Walker without stripes = no crossing, no pavement.",
   "rule": "Pedestrians in the road ahead: People may be walking in the road because there is no footway.",
   "option_notes": [
    "Correct. People may be walking in the road because there is no footway.",
@@ -14209,7 +14833,7 @@
    "Cyclists may join or cross the road."
   ],
   "correct_index": 3,
-  "explanation": "Cycle route ahead: Cyclists may join or cross the road.",
+  "explanation": "Cycle route ahead. Bike in a triangle warns, in a disc orders.",
   "rule": "Cycle route ahead: Cyclists may join or cross the road.",
   "option_notes": [
    "Wrong. That is what the sign “Double bend, first to the right” tells you, not this one.",
@@ -14265,7 +14889,7 @@
    "Animals may run out, especially at dawn and dusk."
   ],
   "correct_index": 3,
-  "explanation": "Wild animals: Animals may run out, especially at dawn and dusk.",
+  "explanation": "Wild animals. One deer is often followed by more.",
   "rule": "Wild animals: Animals may run out, especially at dawn and dusk.",
   "option_notes": [
    "Wrong. That is what the sign “Slippery road” tells you, not this one.",
@@ -14321,7 +14945,7 @@
    "Two or more bends follow, the first to the right."
   ],
   "correct_index": 1,
-  "explanation": "Cattle: Cattle may be on or crossing the road; pass slowly and do not sound the horn.",
+  "explanation": "Cattle. Cow = slow and quiet.",
   "rule": "Cattle: Cattle may be on or crossing the road; pass slowly and do not sound the horn.",
   "option_notes": [
    "Wrong. That is what the sign “Other danger” tells you, not this one.",
@@ -14377,7 +15001,7 @@
    "A railway crossing with a barrier or gate is ahead."
   ],
   "correct_index": 2,
-  "explanation": "Low-flying aircraft or sudden aircraft noise: Do not be startled by sudden noise.",
+  "explanation": "Low-flying aircraft or sudden aircraft noise. Plane = noise, keep steady.",
   "rule": "Low-flying aircraft or sudden aircraft noise: Do not be startled by sudden noise.",
   "option_notes": [
    "Wrong. That is what the sign “Pedestrians in the road ahead” tells you, not this one.",
@@ -14433,7 +15057,7 @@
    "A railway crossing with a barrier or gate is ahead."
   ],
   "correct_index": 3,
-  "explanation": "Level crossing with barrier or gate: A railway crossing with a barrier or gate is ahead.",
+  "explanation": "Level crossing with barrier or gate. Fence = barrier.",
   "rule": "Level crossing with barrier or gate: A railway crossing with a barrier or gate is ahead.",
   "option_notes": [
    "Wrong. That is what the sign “Wild animals” tells you, not this one.",
@@ -14489,7 +15113,7 @@
    "The surface may be slippery; avoid sudden braking and steering."
   ],
   "correct_index": 0,
-  "explanation": "Level crossing without barrier or gate: A railway crossing without a barrier is ahead; stop when the lights flash.",
+  "explanation": "Level crossing without barrier or gate. Train, no fence = no barrier.",
   "rule": "Level crossing without barrier or gate: A railway crossing without a barrier is ahead; stop when the lights flash.",
   "option_notes": [
    "Correct. A railway crossing without a barrier is ahead; stop when the lights flash.",
@@ -14545,7 +15169,7 @@
    "Trams cross the road; they cannot steer around you."
   ],
   "correct_index": 3,
-  "explanation": "Trams crossing ahead: Trams cross the road; they cannot steer around you.",
+  "explanation": "Trams crossing ahead. A tram cannot swerve.",
   "rule": "Trams crossing ahead: Trams cross the road; they cannot steer around you.",
   "option_notes": [
    "Wrong. That is what the sign “Children going to or from school” tells you, not this one.",
@@ -14601,7 +15225,7 @@
    "The surface may be slippery; avoid sudden braking and steering."
   ],
   "correct_index": 1,
-  "explanation": "Quayside or river bank: The road ends at or runs along water.",
+  "explanation": "Quayside or river bank. Car tipping into waves = water ahead.",
   "rule": "Quayside or river bank: The road ends at or runs along water.",
   "option_notes": [
    "Wrong. That is what the sign “Level crossing with barrier or gate” tells you, not this one.",
@@ -14657,7 +15281,7 @@
    "A hospital is ahead; avoid unnecessary noise and expect ambulances."
   ],
   "correct_index": 2,
-  "explanation": "Start of motorway: Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
+  "explanation": "Start of motorway. Blue with the bridge = motorway rules.",
   "rule": "Start of motorway: Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car.",
   "option_notes": [
    "Wrong. That is what the sign “No through road” tells you, not this one.",
@@ -14713,7 +15337,7 @@
    "The road has no exit for vehicles."
   ],
   "correct_index": 1,
-  "explanation": "End of motorway: Motorway regulations end; expect two-way traffic, junctions and lower limits.",
+  "explanation": "End of motorway. Red stripe = motorway is over.",
   "rule": "End of motorway: Motorway regulations end; expect two-way traffic, junctions and lower limits.",
   "option_notes": [
    "Wrong. That is what the sign “Start of motorway” tells you, not this one.",
@@ -14769,7 +15393,7 @@
    "Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car."
   ],
   "correct_index": 2,
-  "explanation": "One-way traffic: Traffic flows only in the direction of the arrow.",
+  "explanation": "One-way traffic. Rectangle with an arrow = one way; round with an arrow = you must turn.",
   "rule": "One-way traffic: Traffic flows only in the direction of the arrow.",
   "option_notes": [
    "Wrong. That is what the sign “Home zone entry” tells you, not this one.",
@@ -14825,7 +15449,7 @@
    "Motorway regulations end; expect two-way traffic, junctions and lower limits."
   ],
   "correct_index": 2,
-  "explanation": "No through road: The road has no exit for vehicles.",
+  "explanation": "No through road. Red bar = no way out.",
   "rule": "No through road: The road has no exit for vehicles.",
   "option_notes": [
    "Wrong. That is what the sign “Hospital ahead” tells you, not this one.",
@@ -14881,7 +15505,7 @@
    "Motorway regulations apply from here; learner drivers need an approved instructor in a dual-control car."
   ],
   "correct_index": 2,
-  "explanation": "Home zone entry: People may be using the whole street; drive very slowly.",
+  "explanation": "Home zone entry. Playing child = walking pace.",
   "rule": "Home zone entry: People may be using the whole street; drive very slowly.",
   "option_notes": [
    "Wrong. That is what the sign “End of motorway” tells you, not this one.",
@@ -14937,7 +15561,7 @@
    "The road has no exit for vehicles."
   ],
   "correct_index": 1,
-  "explanation": "Hospital ahead: A hospital is ahead; avoid unnecessary noise and expect ambulances.",
+  "explanation": "Hospital ahead. H on a square = hospital.",
   "rule": "Hospital ahead: A hospital is ahead; avoid unnecessary noise and expect ambulances.",
   "option_notes": [
    "Wrong. That is what the sign “Start of motorway” tells you, not this one.",
