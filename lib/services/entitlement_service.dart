@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'billing/play_billing_service.dart';
@@ -101,10 +103,17 @@ class EntitlementService extends ChangeNotifier {
       _lastVerified = DateTime.now();
       await _saveCachedState();
       notifyListeners();
+      unawaited(_checkPlay());
     } catch (_) {
       // Network error: keep the last verified state instead of silently
       // downgrading a paying user.
     }
+  }
+
+  /// The server only learns about a renewal when it is asked. If Google Play
+  /// says something is owned but it is not active here, ask and read again.
+  Future<void> _checkPlay() async {
+    if (await PlayBillingService.instance.syncOwned(plus: _plus, pro: pro)) await refresh(force: true);
   }
 
   Future<bool> currentPro() async {

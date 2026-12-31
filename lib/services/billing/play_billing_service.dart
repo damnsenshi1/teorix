@@ -9,6 +9,7 @@ import 'package:in_app_purchase_android/billing_client_wrappers.dart';
 import 'package:in_app_purchase_android/in_app_purchase_android.dart';
 
 import '../supabase_service.dart';
+import 'renewal_checker.dart';
 import 'store_catalog.dart';
 
 enum CatalogStatus { idle, loading, ready, unavailable, error }
@@ -214,6 +215,40 @@ class PlayBillingService extends ChangeNotifier {
       await SupabaseService.signInAnonymouslyIfNeeded();
     }
     await _iap.restorePurchases(applicationUserName: _accountTag());
+  }
+
+  late final RenewalChecker _renewals = RenewalChecker(queryOwned: _queryOwned, verify: _verifyQuietly);
+
+  /// Quietly re-verifies purchases that Google Play reports as owned but this
+  /// account has no access for, e.g. a subscription that just renewed. Shows no
+  /// message and never creates an account. True when access was granted.
+  Future<bool> syncOwned({required bool plus, required bool pro}) async {
+    final uid = SupabaseService.client?.auth.currentUser?.id;
+    if (!_supported || uid == null || busyKey != null) return false;
+    return _renewals.run(accountId: uid, plus: plus, pro: pro, plusId: StoreIds.plus);
+  }
+
+  Future<List<OwnedPurchase>> _queryOwned() async {
+    final addition = _iap.getPlatformAddition<InAppPurchaseAndroidPlatformAddition>();
+    final res = await addition.queryPastPurchases();
+    if (res.error != null) throw StateError(res.error!.message);
+    return [
+      for (final p in res.pastPurchases)
+        if (p.status == PurchaseStatus.purchased && StoreIds.all.contains(p.productID))
+          OwnedPurchase(productId: p.productID, token: p.verificationData.serverVerificationData, handle: p),
+    ];
+  }
+
+  Future<bool> _verifyQuietly(OwnedPurchase o) async {
+    final p = o.handle! as PurchaseDetails;
+    final res = await SupabaseService.client!.functions.invoke('play-verify', body: {'productId': o.productId, 'purchaseToken': o.token});
+    final granted = res.data is Map && (res.data as Map)['state'] == 'granted';
+    if (granted && p.pendingCompletePurchase) {
+      try {
+        await _iap.completePurchase(p);
+      } catch (_) {}
+    }
+    return granted;
   }
 
   Future<void> _onPurchases(List<PurchaseDetails> list) async {

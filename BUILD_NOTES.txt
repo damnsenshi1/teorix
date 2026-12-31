@@ -1,3 +1,9 @@
+TeoriX v1.7.1+31
+================
+- Abonelik Google Play'de yenilenince Pro kesilmez: uygulama açılışta ve öne gelince Google'da sahip olunan
+  satın almaları sunucuya yeniden doğrulatır. Fiyat, plan ve hesap kuralları aynıdır.
+- play-verify ve account_by_play_tag 31.12.2026'da yayınlandı.
+
 TeoriX v1.7.0+30
 ================
 - "Kim önce geçer?": 3B kavşaklarda sıra oyunu; kurallar ülkeye göre (TR, NL, DE, GB, Kaliforniya).
