@@ -1,0 +1,9 @@
+sha=d0a194abbdeb15736971e307282df4ff6b0ce701
+ref=main
+pubget=success
+analyze=success
+test=success
+motor=success
+apk=success
+release_apk=success
+smoke=success

@@ -1,0 +1,8 @@
+
+::group::✅ Passing tests
+✅ açılış ve tur telefon motorunda çizilir
+açılış: 3461 µs/kare
+tur: 1926 µs/kare
+::endgroup::
+
+🎉 1 test passed.

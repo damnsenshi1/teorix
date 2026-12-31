@@ -1,0 +1,36 @@
+Performing Streamed Install
+Success
+  bash arg: -p
+  bash arg: com.senshilabs.teorix
+  bash arg: -c
+  bash arg: android.intent.category.LAUNCHER
+  bash arg: 1
+args: [-p, com.senshilabs.teorix, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.senshilabs.teorix"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.senshilabs.teorix"
+data="android.intent.category.LAUNCHER"
+Events injected: 1
+## Network stats: elapsed time=862ms (0ms mobile, 0ms wifi, 862ms not connected)
+pid=3121
+----- crashes -----
+(none)
+----- flutter -----
+tap Set off [33, 557, 287, 611]
+tap Skip tour [223, 32, 312, 80]
+tap Continue as Guest [20, 456, 300, 510]
+tap Continue [16, 572, 304, 626]
+tap Within 2 weeks [20, 259, 300, 323]
+tap Continue [20, 570, 300, 624]
+tap Continue [20, 570, 300, 624]
+tap Continue [20, 570, 300, 624]
+tap Skip the check [31, 592, 289, 640]
+tap Start my plan [20, 570, 300, 624]
+reminder alarms: 24 mentions, 14 intents
+tap Today: 5 minutes [16, 338, 304, 470]
+WALK OK
+----- after walk -----
+(no crash)

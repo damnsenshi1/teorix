@@ -1,0 +1,49 @@
+== tr: OK  lessons=69 questions=649 errors=0 warnings=12
+   warn    tr_levha_no_stop_ad: explanation repeats the correct option verbatim
+   warn    tr_levha_falling_rocks_ad: explanation repeats the correct option verbatim
+   warn    tr_levha_curves_ad: explanation repeats the correct option verbatim
+   warn    tr_levha_quay_ad: explanation repeats the correct option verbatim
+   warn    tr_levha_height_limit_ad: explanation repeats the correct option verbatim
+   warn    tr_levha_width_limit_ad: explanation repeats the correct option verbatim
+   warn    tr_levha_weight_limit_ad: explanation repeats the correct option verbatim
+   warn    tr_levha_length_limit_ad: explanation repeats the correct option verbatim
+   warn    tr_levha_min_gap_ad: explanation repeats the correct option verbatim
+   warn    tr_levha_no_truck_overtaking_ad: explanation repeats the correct option verbatim
+   … 2 more warnings
+== nl: OK  lessons=32 questions=436 errors=0 warnings=17
+   warn    nl_levha_oncoming_priority_ad: explanation repeats the correct option verbatim
+   warn    nl_levha_own_priority_ad: explanation repeats the correct option verbatim
+   warn    nl_levha_closed_ad: explanation repeats the correct option verbatim
+   warn    nl_levha_no_entry_ad: explanation repeats the correct option verbatim
+   warn    nl_levha_no_cars_ad: explanation repeats the correct option verbatim
+   warn    nl_levha_no_motor_ad: explanation repeats the correct option verbatim
+   warn    nl_levha_no_bikes_ad: explanation repeats the correct option verbatim
+   warn    nl_levha_max_length_ad: explanation repeats the correct option verbatim
+   warn    nl_levha_max_width_ad: explanation repeats the correct option verbatim
+   warn    nl_levha_max_height_ad: explanation repeats the correct option verbatim
+   … 7 more warnings
+== de: OK  lessons=32 questions=416 errors=0 warnings=13
+   warn    de_levha_crossroads_ad: explanation repeats the correct option verbatim
+   warn    de_levha_narrow_right_ad: explanation repeats the correct option verbatim
+   warn    de_levha_no_trucks_ad: explanation repeats the correct option verbatim
+   warn    de_levha_min_distance_ad: explanation repeats the correct option verbatim
+   warn    de_levha_no_overtaking_ad: explanation repeats the correct option verbatim
+   warn    de_levha_no_overtaking_trucks_ad: explanation repeats the correct option verbatim
+   warn    de_levha_end_all_ad: explanation repeats the correct option verbatim
+   warn    de_levha_speed30_ad: explanation repeats the correct option verbatim
+   warn    de_levha_speed50_ad: explanation repeats the correct option verbatim
+   warn    de_levha_min_speed_ad: explanation repeats the correct option verbatim
+   … 3 more warnings
+== en_gb: OK  lessons=43 questions=520 errors=0 warnings=14
+   warn    en_gb_levha_priority_oncoming_ad: explanation repeats the correct option verbatim
+   warn    en_gb_levha_priority_you_ad: explanation repeats the correct option verbatim
+   warn    en_gb_levha_no_vehicles_ad: explanation repeats the correct option verbatim
+   warn    en_gb_levha_no_goods_ad: explanation repeats the correct option verbatim
+   warn    en_gb_levha_weight_limit_ad: explanation repeats the correct option verbatim
+   warn    en_gb_levha_height_limit_ad: explanation repeats the correct option verbatim
+   warn    en_gb_levha_width_limit_ad: explanation repeats the correct option verbatim
+   warn    en_gb_levha_pass_either_ad: explanation repeats the correct option verbatim
+   warn    en_gb_levha_shared_route_ad: explanation repeats the correct option verbatim
+   warn    en_gb_levha_staggered_bend_ad: explanation repeats the correct option verbatim
+   … 4 more warnings
+== en_us_ca: OK  lessons=34 questions=447 errors=0 warnings=0

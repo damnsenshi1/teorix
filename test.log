@@ -1,0 +1,84 @@
+
+::group::✅ Passing tests
+✅ /home/runner/work/teorix/teorix/test/sync_test.dart: iki telefonda çözülen sorular toplanır
+✅ /home/runner/work/teorix/teorix/test/sync_test.dart: değişiklik yoksa buluta yazmaz, tekrar eşitlemek sayıları büyütmez
+✅ /home/runner/work/teorix/teorix/test/sync_test.dart: yazma anında öbür telefon araya girerse onun çalışması kaybolmaz
+✅ /home/runner/work/teorix/teorix/test/sync_test.dart: silinen favori ve düzelen yanlış öbür telefonda da kalkar
+✅ /home/runner/work/teorix/teorix/test/sync_test.dart: iki telefonda da değişen notun ikisi de kalır
+✅ /home/runner/work/teorix/teorix/test/sync_test.dart: sıfırlama buluta işler, eski çalışma geri gelmez
+✅ /home/runner/work/teorix/teorix/test/sync_test.dart: bağlantı yokken telefondaki çalışmaya dokunulmaz
+Kendiliğinden yedek atlandı: Exception: offline
+Yedeklenemedi: Exception: offline
+✅ /home/runner/work/teorix/teorix/test/sync_test.dart: başka hesaba geçince eski hesabın ortak hâli sayılmaz
+✅ /home/runner/work/teorix/teorix/test/sync_test.dart: 1.6.0 yedeği ortak hâl olmadan birleşir, sayılar ikiye katlanmaz
+✅ /home/runner/work/teorix/teorix/test/renewal_test.dart: yenilenen abonelik sunucuya sorulur, Plus yeniden sorulmaz
+✅ /home/runner/work/teorix/teorix/test/renewal_test.dart: her şey açıkken sunucuya hiç gidilmez
+✅ /home/runner/work/teorix/teorix/test/renewal_test.dart: Google sahip değil derse bir şey açılmaz
+✅ /home/runner/work/teorix/teorix/test/renewal_test.dart: reddedilen satın alma yarım saatte bir sorulur, başka hesapta hemen
+✅ /home/runner/work/teorix/teorix/test/renewal_test.dart: ağ hatası sonraki açılışta yeniden denenir
+✅ /home/runner/work/teorix/teorix/test/store_catalog_test.dart: ISO periods convert to months
+✅ /home/runner/work/teorix/teorix/test/store_catalog_test.dart: savings are computed from live prices, not fixed percentages
+✅ /home/runner/work/teorix/teorix/test/store_catalog_test.dart: a price change in Play changes savings and best value
+✅ /home/runner/work/teorix/teorix/test/store_catalog_test.dart: different currencies are never compared
+✅ /home/runner/work/teorix/teorix/test/store_catalog_test.dart: eligible promotional offer is preferred over the plain base plan
+✅ /home/runner/work/teorix/teorix/test/store_catalog_test.dart: cheapest first-year promotion wins when several are eligible
+✅ /home/runner/work/teorix/teorix/test/store_catalog_test.dart: missing base plans are skipped and plus is optional
+✅ /home/runner/work/teorix/teorix/test/junction_game_test.dart: oyun tr
+✅ /home/runner/work/teorix/teorix/test/motor_test.dart: açılış ve tur telefon motorunda çizilir
+açılış: 3167 µs/kare
+tur: 1954 µs/kare
+✅ /home/runner/work/teorix/teorix/test/account_safety_test.dart: only a revoked session signs the phone out, never a network error
+✅ /home/runner/work/teorix/teorix/test/junction_game_test.dart: oyun de
+✅ /home/runner/work/teorix/teorix/test/junction_game_test.dart: oyun nl
+✅ /home/runner/work/teorix/teorix/test/junction_game_test.dart: oyun gb
+✅ /home/runner/work/teorix/teorix/test/junction_game_test.dart: oyun us_ca
+✅ /home/runner/work/teorix/teorix/test/junction_game_test.dart: sahnedeki araca dokunulduğu bulunur
+✅ /home/runner/work/teorix/teorix/test/junction_test.dart: eşit kavşak: sağdan gelen önce, sola dönen karşıdan geleni bekler
+✅ /home/runner/work/teorix/teorix/test/junction_test.dart: ana yol levhası sağdan gelen kuralından üstündür
+✅ /home/runner/work/teorix/teorix/test/junction_test.dart: soldan akan trafikte sağa dönen karşıdan geleni bekler
+✅ /home/runner/work/teorix/teorix/test/junction_test.dart: yaya, bisikletli, tramvay ve ambulans
+✅ /home/runner/work/teorix/teorix/test/junction_test.dart: dört taraftan gelirse kilitlenir ve sorulmaz
+✅ /home/runner/work/teorix/teorix/test/junction_test.dart: her ülkede yeterli, tartışmasız ve değişmeyen sahne var
+✅ /home/runner/work/teorix/teorix/test/junction_test.dart: çizilen yollar kural tablosuyla uyuşur
+✅ /home/runner/work/teorix/teorix/test/smart_teacher_test.dart: Question parses Smart Teacher fields
+✅ /home/runner/work/teorix/teorix/test/smart_teacher_test.dart: Older content without teacher fields still loads
+✅ /home/runner/work/teorix/teorix/test/plan_test.dart: takvim günü farkı saate ve yaz saatine takılmaz
+✅ /home/runner/work/teorix/teorix/test/plan_test.dart: plan sınav günü biter, evreler geri dönmez, dersler aşılmaz
+✅ /home/runner/work/teorix/teorix/test/plan_test.dart: yeterli süre varsa bütün dersler sınavdan önce biter, yoksa uyarı verir
+✅ /home/runner/work/teorix/teorix/test/plan_test.dart: sınav bugünse, geçmişse ve tarih yoksa plan yine oluşur
+✅ /home/runner/work/teorix/teorix/test/plan_test.dart: yol yüzdesi 0 ile 1 arasında kalır
+✅ /home/runner/work/teorix/teorix/test/plan_test.dart: bugünün soruları: en çok üç yanlış, tekrarsız sekiz soru, her ülkede
+✅ /home/runner/work/teorix/teorix/test/plan_test.dart: ders bitince görev tamam olur, gün başındaki sayı korunur; plan yedekle taşınır
+✅ /home/runner/work/teorix/teorix/test/plan_test.dart: akıllı hatırlatıcı geçmiş saate bildirim kurulmaz, bugün çalışana bugün gelmez
+✅ /home/runner/work/teorix/teorix/test/plan_test.dart: akıllı hatırlatıcı metin duruma göre değişir ve sınavdan sonra susar
+✅ /home/runner/work/teorix/teorix/test/plan_test.dart: akıllı hatırlatıcı dört dilde de dolu metin üretir
+✅ /home/runner/work/teorix/teorix/test/plan_test.dart: GitHub yayınlarından en yeni APK seçilir, yabancı adres kabul edilmez
+✅ /home/runner/work/teorix/teorix/test/plan_test.dart: güncellemeyle gelen kullanıcı ilk giriş adımlarına dönmez, tur bir kez önerilir
+✅ /home/runner/work/teorix/teorix/test/widget_test.dart: app config has stable product ids
+✅ /home/runner/work/teorix/teorix/test/widget_test.dart: country packs expose all four supported study languages
+✅ /home/runner/work/teorix/teorix/test/update_test.dart: builds without the direct flavor follow the Play list and never self-update
+✅ /home/runner/work/teorix/teorix/test/update_test.dart: Play builds never show the APK update bar
+✅ /home/runner/work/teorix/teorix/test/content_test.dart: all country packs load and every lesson has practice questions
+✅ /home/runner/work/teorix/teorix/test/content_test.dart: Turkey full mock exam follows 23-12-9-6 distribution
+✅ /home/runner/work/teorix/teorix/test/content_test.dart: Netherlands pack uses the eight CBR study areas configured by TeoriX
+✅ /home/runner/work/teorix/teorix/test/content_test.dart: Germany practice exam has 30 questions and 10 class-B supplementary items
+✅ /home/runner/work/teorix/teorix/test/content_test.dart: United Kingdom pack uses 50-question 57-minute multiple-choice practice
+✅ /home/runner/work/teorix/teorix/test/content_test.dart: California pack is explicitly a practice simulation
+✅ /home/runner/work/teorix/teorix/test/flows_test.dart: ilk giriş baştan sona: tur, misafir, isim, ülke, plan, ana ekran
+Hatırlatıcı kurulamadı: LateInitializationError: Field '_instance@1545271368' has not been initialized.
+Hatırlatıcı yenilenemedi: LateInitializationError: Field '_instance@1545271368' has not been initialized.
+✅ /home/runner/work/teorix/teorix/test/flows_test.dart: Bugün 5 dakika: cevaplanır, sonuç çıkar, görev işlenir
+✅ /home/runner/work/teorix/teorix/test/screens_test.dart: tr ekranları taşmaz (yazı x1.0)
+Hatırlatıcı yenilenemedi: LateInitializationError: Field '_instance@751271368' has not been initialized.
+Hatırlatıcı yenilenemedi: LateInitializationError: Field '_instance@751271368' has not been initialized.
+Hatırlatıcı yenilenemedi: LateInitializationError: Field '_instance@751271368' has not been initialized.
+Hatırlatıcı yenilenemedi: LateInitializationError: Field '_instance@751271368' has not been initialized.
+✅ /home/runner/work/teorix/teorix/test/screens_test.dart: nl ekranları taşmaz (yazı x1.0)
+✅ /home/runner/work/teorix/teorix/test/screens_test.dart: de ekranları taşmaz (yazı x1.0)
+✅ /home/runner/work/teorix/teorix/test/screens_test.dart: gb ekranları taşmaz (yazı x1.0)
+✅ /home/runner/work/teorix/teorix/test/screens_test.dart: us_ca ekranları taşmaz (yazı x1.0)
+✅ /home/runner/work/teorix/teorix/test/screens_test.dart: tr ekranları taşmaz (yazı x1.3)
+✅ /home/runner/work/teorix/teorix/test/screens_test.dart: de ekranları taşmaz (yazı x1.3)
+::endgroup::
+
+🎉 69 tests passed.
